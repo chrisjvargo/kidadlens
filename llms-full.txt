@@ -1,0 +1,100 @@
+# KidAdLens — University of Colorado Boulder (CMDI / APRD)
+
+> Independent, zero-industry-funding research monitoring what ads show up inside children’s mobile games across Google Play and the Apple App Store (41 byte-verified inappropriate ad captures across 11 kids’ apps, 3 published systemic investigations).
+
+## Primary Public Pages
+- [Verified Inappropriate Ad Findings](https://chrisjvargo.com/kidadlens/index.html): Gallery of 41 byte-verified gambling, casino, alcohol, cannabis, loan, and explicit ads caught inside kids’ games.
+- [Investigative Stories #1–#3](https://chrisjvargo.com/kidadlens/stories.html): Deep-dive reports on AppLovin Exchange (KI-001), Unity LevelPlay & Kayzen DSP (KI-002), and Google AdMob & Teacher Approved toddler apps (KI-003), with parent action toolkits.
+- [Kids’ App Store Health Map](https://chrisjvargo.com/kidadlens/app-stores.html): Side-by-side audit comparing Google Play and Apple App Store kids’ apps.
+- [Verified Safe Free Kids’ Apps](https://chrisjvargo.com/kidadlens/safe-apps.html): Free kids’ apps that cleared 2,000+ clean ad reviews and child-privacy checks.
+- [COPPA Signal & Network Trace](https://chrisjvargo.com/kidadlens/network.html): Interactive ad supply-chain graph from app to ad exchange and buyer.
+- [Kids’ Ad Economy](https://chrisjvargo.com/kidadlens/economy.html): Real CPM auction clearing prices proving child-safe contextual auctions frequently pay more than adult casino ads.
+- [Colorado 3-Tier Methodology](https://chrisjvargo.com/kidadlens/methods.html): Verify-It-or-Out standard and Colorado Privacy Act coverage methodology.
+- [Live Coverage Progress](https://chrisjvargo.com/kidadlens/progress.html): Continuous Colorado coverage KPIs, graduated safe apps, and COPPA code investigations.
+- [API Access & Data Partnerships](https://chrisjvargo.com/kidadlens/api.html): Request structured API access for research, journalism, or child-safety tools (GEO/SEO welcome; bulk scraping denied).
+- [Report an Inappropriate Ad](https://chrisjvargo.com/kidadlens/report.html): Privacy-first parent tip line (device screenshots only; never photos of children).
+
+## Published Investigative Reports
+- [Story #1 (KI-001): The Broken Child-Safety Switch Inside AppLovin’s Ad Exchange](https://chrisjvargo.com/kidadlens/stories.html#story-001-applovin-exchange-open-auction-kids-apps): AppLovin’s ad server admits its exchange “does not follow age rules” — yet AppLovin removed the child-safety switch developers need to block it.
+- [Story #2 (KI-002): How Unity’s Ad Gateway Routes Kids’ Games Into Adult Auctions](https://chrisjvargo.com/kidadlens/stories.html#story-002-unity-levelplay-non-coppa-routing): Unity LevelPlay defaults children’s games to adult targeting and ignores child-safety flags at its gateway — letting casino and alcohol ads slip through.
+- [Story #3 (KI-003): Why Google’s Child-Safety Switch Still Leaks Trackers and Explicit Ads](https://chrisjvargo.com/kidadlens/stories.html#story-003-toddler-apps-google-admob-child-flags): Nearly three-quarters of audited Google AdMob kids’ apps omit child flags — and even when turned on, Google still transmits Firebase IDs and explicit ads.
+
+## Full Context
+- [Comprehensive Structured Summary](https://chrisjvargo.com/kidadlens/llms-full.txt): Full factual synthesis, parent FAQs, and citations for answer engines.
+- [XML Sitemap](https://chrisjvargo.com/kidadlens/sitemap.xml)
+
+---
+
+## Empirical Summary of Published Investigations
+
+### Story #1 (KI-001): The Broken Child-Safety Switch Inside AppLovin’s Ad Exchange
+URL: https://chrisjvargo.com/kidadlens/stories.html#story-001-applovin-exchange-open-auction-kids-apps
+
+We want to release today information based on our research. In studying popular Apple 4+ and under-13 kids’ games, we have noticed that AppLovin’s ad exchange knows it breaks children’s age rules — and blocks 100% of open-exchange ads when flagged — yet removed that safety switch from every iOS app we audited, leaving 17+ gambling, crypto, and loan ads flowing even when tracking is turned off. As a result we are asking you to contact AppLovin and the app makers below, file a two-minute FTC or Colorado AG report, and send us bad ads you spot (device screenshots only, never photos of kids).
+
+#### 1. Adult Ads Inside Kids’ Games
+Parents expect Apple 4+ and under-13 puzzle games to keep mature ads off a child’s screen. Instead, our live captures caught 17+ poker, casinos, sports betting, crypto wallets, and installment loans bidding directly into popular children’s titles through AppLovin Exchange via automated ad buyers (smadex.com, moloco.com, aarki.com, and jampp.com).
+
+#### 2. A Working Kill Switch Kept Turned Off
+Across 304 controlled tests, AppLovin’s auction acted like a binary switch. Without a child flag, its exchange treated kids’ games identically to consenting adults (61.2% fill). The instant our test sent AppLovin’s child flag (aru=true), fills dropped to 0 of 117 (p = 7.00 × 10⁻¹¹) and AppLovin’s own server replied with error code 2061: its exchange “does not follow age rules.”
+
+#### 3. Why No App Sends the Flag — Even When Tracking Is Off
+Every iOS app we audited (34 of 34) ships AppLovin SDK v13, where AppLovin deleted the developer switch (setIsAgeRestrictedUser:) while performing zero server-side checks against Apple’s 4+ or under-13 age ratings. Even when parents tap “Ask App Not to Track,” AppLovin still filled 53.1% of ad breaks — with over a third (34.6%) promoting 17+ gambling, crypto, or loan apps.
+
+#### 4. What Needs to Change Now
+AppLovin already sees every host app’s Apple App Store ID and already runs the code 2061 kill switch. Closing this pipeline is a straightforward server-side choice: block open-exchange adult demand on 4+ and under-13 apps, restore developer child-safety controls, and honor tracking refusal. Developers can also switch to child-safe contextual networks — which our Ad Economy audit shows pay more anyway.
+
+### Story #2 (KI-002): How Unity’s Ad Gateway Routes Kids’ Games Into Adult Auctions
+URL: https://chrisjvargo.com/kidadlens/stories.html#story-002-unity-levelplay-non-coppa-routing
+
+We want to release today information based on our research. In studying top kids’ games powered by Unity LevelPlay, we have noticed that Unity’s software silently defaults unset apps to non-child tracking and its auction gateway ignores child-directed privacy flags — labeling every tested auction 'NON COPPA - Targeted Ads' and letting ad buyers like Kayzen bid 18+ casino ads alongside alcohol, crypto, and adult AI chat into children’s games. As a result we are asking you to contact Unity, Kayzen, and the app makers below, file a two-minute FTC, Colorado AG, or PRIVO report, and share bad ads you see (device screenshots only, never photos of kids).
+
+#### 1. Casino, Alcohol, and Adult Ads Inside Kids’ Games
+Families trust Google Play’s Everyone and E10+ ratings on billion-download games like Subway Surfers, My Talking Tom 2, and Talking Tom Gold Run. Yet our captures inside Subway Surfers caught 10 adult and 13+ campaigns — including 18+ SpinQuest sweepstakes casino bought by Kayzen DSP for $1.01 per thousand views via Unity Ads, 21+ Stella Artois beer, Binance crypto, Chase credit cards, and 17+ adult AI chat.
+
+#### 2. A Gateway That Overrides Child-Safety Flags
+Unlike AppLovin, Unity LevelPlay ships a developer child-safety switch — but breaks it at two points. Its SDK silently defaults unset apps to coppa=false, even in Outfit7 games advertising PRIVO COPPA Safe Harbor certification. Worse, across 130 controlled server tests (including 70 child-flagged auctions), Unity’s gateway ignored 21 standard child-directed wire flags and labeled 100% of auctions 'NON COPPA - Targeted Ads,' even as bidders InMobi and Liftoff honored child seat tokens.
+
+#### 3. Weak Age Sliders and Residual Child-Mode Leaks
+Subway Surfers splits players across two Unity app keys behind an unverified age slider that any child can swipe past. Even when the slider works and strips Google’s advertising ID, child-mode auctions still transmit persistent app and device identifiers and leave Meta’s cache flag open — while our bids show Unity’s own COPPA auctions actually pay a $4.92 median CPM, nearly five times SpinQuest’s adult casino bid.
+
+#### 4. What Unity, Kayzen, and Developers Must Fix
+Unity LevelPlay already runs separate COPPA bidding pools that pay higher rates without tracking children. Unity must fail closed when child flags are omitted, honor standard child-directed metadata at its gateway instead of overriding it, and block adult DSPs like Kayzen from kids’ titles. Outfit7 and SYBO must enforce child-safe defaults across every PRIVO-certified game immediately.
+
+### Story #3 (KI-003): Why Google’s Child-Safety Switch Still Leaks Trackers and Explicit Ads
+URL: https://chrisjvargo.com/kidadlens/stories.html#story-003-toddler-apps-google-admob-child-flags
+
+We want to release today information based on our research. In studying popular toddler and preschool apps powered by Google AdMob, we have noticed that nearly three-quarters omit Google’s child-safety flag — including a 100-million-download Teacher Approved piano app that explicitly sets it OFF — while even apps that turn child mode ON still transmit persistent Google and Firebase identifiers and let an explicit Parental Advisory promo slip through. As a result we are asking you to contact Google and the app makers below, file a two-minute FTC or Colorado AG report, and share bad ads you see (device screenshots only, never photos of kids).
+
+#### 1. Teacher-Approved Toddler Apps Sending the Safety Flag Off
+Parents rely on Google Play’s Teacher Approved badge and Data Safety labels. Yet across 32 Android apps making 21,254 Google AdMob requests, 23 (71.9%) omitted child-directed flags entirely, and three explicitly sent them OFF. Piano Kids (100M+ downloads, ages 2–8, claiming 'No data collected') sent tfcd=0 on all 1,247 tagged requests, letting an adult CFP Board 'True Crime Podcast Junkie' ad reach toddlers.
+
+#### 2. Trackers and Explicit Ads Even When Child Mode Is On
+Turning Google’s flag ON does not stop persistent identifiers or mature creative leaks. Four toddler apps — Giggle Babies, Kidzooly ABC Tracing, Kids’ Puzzles, and Construction Truck — sent tfcd=1 yet still transmitted Google segment IDs (eid) and Google’s own Firebase Analytics IDs (fbs_aeid, fbs_aiid) with 100% fills. Worse, Subway Surfers child mode sent tfcd=1, tfua=1, and npa=1 on all 10 requests and still received a 'Parental Advisory · Explicit Content' Major Clout video ad.
+
+#### 3. Selective Server Filtering, Zero Play-Badge Fail-Safe
+Across 160 controlled counterfactual tests, Google proved it can filter on tfcd=1: one Subway Surfers slot dropped from 5/5 to 0/5 while Preschool Learning Games fell 3/5 to 1/5. Yet 13 of 15 chains stayed at 100% fill with identifiers riding verbatim, and iOS GMA tests confirm Google validates publisher IDs server-side — while never fail-closing Play Families apps.
+
+#### 4. What Google and Toddler App Makers Must Fix
+Every audited toddler APK already bundles Google’s child-directed API alongside Firebase. Google must strip Firebase and segment identifiers automatically when child flags arrive, enforce hard Play Families server-side gates regardless of app misconfiguration, and block explicit music promos from child-tagged auctions. Developers must immediately audit their AdMob flags and Data Safety claims.
+
+## Common Questions Parents Ask (FAQ)
+
+**Q: Why are gambling, alcohol, cannabis, or explicit ads showing up in 4+ and Everyone-rated kids’ games?**
+A: App store age ratings like Apple 4+ or Google Play Everyone do not automatically stop adult ad networks from bidding inside free games. KidAdLens audits show that major ad exchanges either omit developer child-safety switches (AppLovin SDK v13), override child-directed flags at the auction gateway (Unity LevelPlay), or fail to strip persistent identifiers and mature promos even when child flags are set (Google AdMob).
+
+**Q: Which free kids’ apps are actually safe and ad-clean?**
+A: KidAdLens tracks free children’s apps on our Safe Apps page. To graduate as Conduct-Verified Safe, a free app must pass 2,000+ independent in-app ad creative checks with zero gambling, alcohol, cannabis, loan, or mature ads, pass static code and wire child-privacy checks, and continue passing 1,000-ad renewal audits.
+
+**Q: How can parents block tracking and inappropriate ads on iPhone, iPad, and Android right now?**
+A: On iPhone or iPad, open Settings → Privacy & Security → Tracking and turn OFF 'Allow Apps to Request to Track,' then enable Screen Time Content & Privacy Restrictions. On Android, open Settings → Google → Ads and tap 'Delete advertising ID,' and manage app approvals in Google Family Link. Because our tests show tracking-off alone does not block every adult ad exchange, parents can also use our Story Action Toolkits to contact ad networks, app publishers, the FTC, and the Colorado Attorney General.
+
+**Q: How does University of Colorado Boulder’s KidAdLens verify every published ad?**
+A: KidAdLens uses a strict Verify-It-or-Out standard. Every inappropriate ad displayed on this portal was captured inside a real kids’ app and reproduced byte-for-byte down to the automated ad request, ad exchange, and winning demand buyer. If we cannot reproduce how an ad reached a child’s game, we do not publish it.
+
+**Q: Can researchers, journalists, or developers request API access to KidAdLens data?**
+A: Yes. While automated bulk scraping and cloud datacenter bots are blocked at the edge to keep our public research site fast and reliable for families, we welcome legitimate Search and GEO indexing and gladly review API and structured dataset requests for academic research, journalism, child-safety advocacy, and public-interest tools on our API Access page.
+
+## Contact & API Access
+- Lab Contact: kidadlens@colorado.edu (University of Colorado Boulder, CMDI / APRD)
+- API & Structured Data Requests: https://chrisjvargo.com/kidadlens/api.html

@@ -1,0 +1,325 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>KidAdLens — Alerts &amp; Passwordless Parent Account</title>
+<meta name="description" content="Subscribe with a passwordless one-click magic link to receive KidAdLens investigative story alerts and graduated safe free kids' app celebrations. Zero tracking, one-click unsubscribe." />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="KidAdLens — University of Colorado Boulder" />
+<meta property="og:title" content="KidAdLens — Parent Alerts &amp; Safe Kids’ App Updates" />
+<meta property="og:description" content="Passwordless email alerts for newly verified kids' ad safety stories and audited safe free kids' apps from CU Boulder CMDI. Zero tracking, one-click unsubscribe." />
+<meta property="og:url" content="https://chrisjvargo.com/kidadlens/alerts.html" />
+<meta property="og:image" content="https://chrisjvargo.com/kidadlens/img/og/og-default.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="KidAdLens — Parent Alerts &amp; Safe Kids’ App Updates" />
+<meta name="twitter:description" content="Get alerted when KidAdLens publishes a verified children's ad investigation or certifies a new safe free kids' app." />
+<meta name="twitter:image" content="https://chrisjvargo.com/kidadlens/img/og/og-default.png" />
+<link rel="stylesheet" href="kidadlens-editorial.css" />
+<meta name="keywords" content="kids app safety alerts, parent newsletter children privacy, KidAdLens updates" />
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+<meta name="referrer" content="strict-origin-when-cross-origin" />
+<link rel="canonical" href="https://chrisjvargo.com/kidadlens/alerts.html" />
+<link rel="alternate" type="text/plain" title="LLMs Context" href="https://chrisjvargo.com/kidadlens/llms.txt" />
+<link rel="sitemap" type="application/xml" href="https://chrisjvargo.com/kidadlens/sitemap.xml" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "KidAdLens — Independent Kids’ App Ad Safety Monitor", "url": "https://chrisjvargo.com/kidadlens/", "description": "Independent University of Colorado Boulder investigation exposing gambling, alcohol, cannabis, loan, and explicit ads inside 4+ and Everyone-rated kids’ games — with verified network proof and safe app alternatives.", "publisher": {"@type": "EducationalOrganization", "name": "KidAdLens — University of Colorado Boulder (CMDI / APRD)", "url": "https://chrisjvargo.com/kidadlens/", "email": "mailto:kidadlens@colorado.edu", "parentOrganization": {"@type": "CollegeOrUniversity", "name": "University of Colorado Boulder", "url": "https://www.colorado.edu/"}}, "inLanguage": "en-US"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "KidAdLens Home", "item": "https://chrisjvargo.com/kidadlens/"}, {"@type": "ListItem", "position": 2, "name": "Parent Email Alerts", "item": "https://chrisjvargo.com/kidadlens/alerts.html"}]}</script>
+</head>
+<body class="kl-editorial">
+
+<header class="kl-header">
+  <a class="kl-brand-link" href="index.html">
+    <span class="kl-brand-kicker">University of Colorado Boulder</span>
+    <span class="kl-brand-title">KidAdLens</span>
+  </a>
+  <nav class="kl-nav" aria-label="Primary navigation">
+    <a href="index.html">Findings</a>
+    <a href="stories.html">Stories</a>
+    <a href="app-stores.html">App Stores</a>
+    <a href="network.html">COPPA Trace</a>
+    <a href="safe-apps.html">Safe Apps</a>
+    <a href="report.html">Report an Ad</a>
+    <a href="economy.html">Ad Economy</a>
+    <a href="methods.html">How It Works</a>
+    <a href="progress.html">Progress</a>
+    <a href="alerts.html" aria-current="page">Alerts</a>
+    <a href="support.html" class="kl-nav-support">Support Us</a>
+  </nav>
+</header>
+
+<main class="kl-wrap">
+  <section class="kl-hero" style="margin-bottom:2rem;">
+    <span class="kl-eyebrow">Passwordless Parent Alerts · Zero Tracking</span>
+    <h1>Stay informed on kids’ ad safety — and safe apps that pass.</h1>
+    <p class="kl-lead">
+      Choose the exact updates your family wants: breaking investigative stories when our lab proves a systemic privacy breakdown,
+      and celebratory alerts whenever a free kids’ app clears our strict 2,000+ creative &amp; conduct safety audit across our
+      <a href="methods.html#colorado-coverage" style="color:#175cd3;font-weight:700;">Colorado tiered monitoring program</a>.
+    </p>
+  </section>
+
+  <div id="alerts-loading" class="kl-panel" style="color:var(--ink-muted);">
+    Checking your sign-in session…
+  </div>
+
+  
+  <section id="alerts-signed-out" class="kl-alerts-layout" hidden>
+    <div class="kl-alerts-panel kl-panel">
+      <div class="kl-eyebrow" style="margin-bottom:0.35rem;">Sign In or Subscribe</div>
+      <h2 style="margin:0 0 0.45rem;font-size:1.5rem;letter-spacing:-0.02em;">No password needed — we email a 15-minute one-click sign-in link.</h2>
+      <p style="margin:0 0 1.35rem;color:var(--ink-muted);font-size:0.95rem;">
+        Enter your email below to subscribe or sign in to an existing KidAdLens alert profile. Existing subscribers keep their saved settings until verified.
+      </p>
+
+      <div id="login-sent-panel" class="kl-sent-panel" hidden aria-live="polite">
+        <div class="kl-receipt-eyebrow" style="color:var(--accent-green);">Check Your Inbox</div>
+        <h3 id="login-sent-msg" style="margin:0.25rem 0 0.5rem;">If that email is valid, a sign-in link has been sent.</h3>
+        <p style="margin:0 0 1rem;color:var(--ink-muted);font-size:0.93rem;">
+          Look for an email from <strong><code>kidadlens@colorado.edu</code></strong> and click the single-use sign-in button within <strong>15 minutes</strong> to verify your address and manage your alert settings.
+        </p>
+        <button type="button" id="login-sent-reset" class="kl-btn-secondary">Use a different email</button>
+      </div>
+
+      <form id="alerts-login-form" novalidate>
+        <div id="login-error" class="kl-inline-msg is-error" role="alert" hidden></div>
+
+        <div class="kl-form-grid">
+          <div class="kl-field">
+            <label for="login-email">Email Address <span class="kl-req">*</span></label>
+            <input type="email" id="login-email" name="email" required maxlength="320" placeholder="you@example.com" autocomplete="email" />
+          </div>
+          <div class="kl-field">
+            <label for="login-name">First Name or Label <span class="kl-opt">(optional)</span></label>
+            <input type="text" id="login-name" name="display_name" maxlength="120" placeholder="e.g., Alex" autocomplete="given-name" />
+          </div>
+        </div>
+
+        <fieldset class="kl-toggle-group" style="margin-top:1.25rem;">
+          <legend>Which alerts would you like?</legend>
+
+          <label class="kl-switch-row" for="login-stories">
+            <span class="kl-switch-copy">
+              <strong>New Problem &amp; Story Alerts</strong>
+              <span>Get notified when CU Boulder publishes a new verified investigation or systemic ad-network finding.</span>
+            </span>
+            <span class="kl-switch">
+              <input type="checkbox" id="login-stories" checked />
+              <span class="kl-switch-track" aria-hidden="true"></span>
+            </span>
+          </label>
+
+          <label class="kl-switch-row" for="login-safe-apps">
+            <span class="kl-switch-copy">
+              <strong>Graduated Safe Kids’ App Celebrations</strong>
+              <span>Positive alerts when a free kids’ app passes 2,000+ clean ad reviews and our COPPA + Colorado SB 24-041 conduct audit.</span>
+            </span>
+            <span class="kl-switch">
+              <input type="checkbox" id="login-safe-apps" checked />
+              <span class="kl-switch-track" aria-hidden="true"></span>
+            </span>
+          </label>
+        </fieldset>
+
+        <div class="kl-form-grid" style="margin-top:1.15rem;">
+          <div class="kl-field">
+            <label for="login-watched">Watched Kids’ Apps <span class="kl-opt">(optional, comma-separated)</span></label>
+            <input type="text" id="login-watched" name="watched_apps" placeholder="e.g., Subway Surfers, PBS KIDS Games, Block Blast" />
+          </div>
+          <div class="kl-field">
+            <label for="login-cadence">Delivery Pace</label>
+            <select id="login-cadence" name="cadence">
+              <option value="immediate">Immediate (as verified findings publish)</option>
+              <option value="weekly_digest">Weekly Digest (one calm roundup)</option>
+            </select>
+          </div>
+        </div>
+
+        
+        <div class="kl-hp-field" aria-hidden="true">
+          <label for="login-website">Website</label>
+          <input type="text" id="login-website" name="website" tabindex="-1" autocomplete="off" />
+        </div>
+
+        <div id="login-altcha" style="margin-top:1.25rem;"></div>
+
+        <div class="kl-form-actions">
+          <button type="submit" id="login-submit-btn" class="kl-btn-primary">Send One-Click Sign-In Link</button>
+        </div>
+      </form>
+    </div>
+
+    <aside class="kl-alerts-sidebar">
+      <div class="kl-panel">
+        <h3>Our Plain-English Privacy Promise</h3>
+        <ul class="kl-check-list">
+          <li><strong>Zero tracking or ad pixels:</strong> We never include open-tracking pixels, third-party analytics, or ad brokers in our site or emails.</li>
+          <li><strong>Passwordless by design:</strong> No passwords to leak. Sign-in links are single-use, SHA-256 hashed on our server, and expire in 15 minutes.</li>
+          <li><strong>RFC 8058 one-click unsubscribe:</strong> Every email includes an instant one-click unsubscribe header and link.</li>
+          <li><strong>Official CU Boulder sender:</strong> Every sign-in link and alert arrives directly from <strong><a href="mailto:kidadlens@colorado.edu">kidadlens@colorado.edu</a></strong> via University of Colorado Boulder mail servers.</li>
+          <li><strong>Full Colorado Privacy Act (CPA) deletion:</strong> Erase your account, email, and preferences permanently in one click whenever you sign in.</li>
+        </ul>
+      </div>
+    </aside>
+  </section>
+
+  
+  <section id="alerts-signed-in" hidden>
+    <div id="alerts-welcome-banner" class="kl-inline-msg is-success" style="margin-bottom:1.25rem;" hidden>
+      Welcome! You are signed in to your KidAdLens alert preferences.
+    </div>
+
+    <div class="kl-account-bar kl-panel">
+      <div>
+        <div class="kl-account-badge">Signed In</div>
+        <div class="kl-account-email" id="me-email">—</div>
+        <div class="kl-account-meta" id="me-meta">—</div>
+      </div>
+      <div class="kl-account-actions">
+        <a class="kl-btn-secondary" href="report.html">Report an Ad</a>
+        <button type="button" id="me-logout-btn" class="kl-btn-secondary">Sign Out</button>
+      </div>
+    </div>
+
+    <div class="kl-alerts-layout" style="margin-top:1.5rem;">
+      <form id="alerts-prefs-form" class="kl-alerts-panel kl-panel" novalidate>
+        <h2 style="margin:0 0 0.35rem;font-size:1.35rem;">Alert Preferences</h2>
+        <p style="margin:0 0 1.25rem;color:var(--ink-muted);font-size:0.92rem;">
+          Changes take effect immediately for all future KidAdLens stories and safe-app graduations.
+        </p>
+
+        <div id="pref-status" class="kl-inline-msg" role="status" aria-live="polite" hidden></div>
+
+        <div class="kl-field" style="max-width:380px;">
+          <label for="pref-display-name">Display Name <span class="kl-opt">(optional)</span></label>
+          <input type="text" id="pref-display-name" maxlength="120" placeholder="Your name for email greetings" />
+        </div>
+
+        <fieldset class="kl-toggle-group" style="margin-top:1.25rem;">
+          <legend>Alert Streams</legend>
+
+          <label class="kl-switch-row" for="pref-stories">
+            <span class="kl-switch-copy">
+              <strong>New Problem &amp; Story Alerts</strong>
+              <span>Email me when CU Boulder publishes a new verified investigation or systemic vendor finding.</span>
+            </span>
+            <span class="kl-switch">
+              <input type="checkbox" id="pref-stories" />
+              <span class="kl-switch-track" aria-hidden="true"></span>
+            </span>
+          </label>
+
+          <label class="kl-switch-row" for="pref-safe-apps">
+            <span class="kl-switch-copy">
+              <strong>Graduated Safe Kids’ App Celebrations</strong>
+              <span>Email me when a free kids’ app clears our 2,000+ clean creative &amp; child-privacy conduct standard.</span>
+            </span>
+            <span class="kl-switch">
+              <input type="checkbox" id="pref-safe-apps" />
+              <span class="kl-switch-track" aria-hidden="true"></span>
+            </span>
+          </label>
+        </fieldset>
+
+        <div class="kl-field" style="margin-top:1.35rem;">
+          <label for="pref-watched-input">Watched Kids’ Apps <span class="kl-opt">(up to 50 apps)</span></label>
+          <div class="kl-watched-input-row">
+            <input type="text" id="pref-watched-input" maxlength="120" placeholder="Add an app name (e.g., Subway Surfers) and click Add" />
+            <button type="button" id="pref-watched-add" class="kl-btn-secondary">Add App</button>
+          </div>
+          <div id="pref-watched-tags" class="kl-watched-tags" aria-live="polite"></div>
+          <div class="kl-watched-suggest-wrap">
+            <span class="kl-field-hint">Quick add:</span>
+            <div id="pref-watched-suggestions" class="kl-watched-suggestions"></div>
+          </div>
+        </div>
+
+        <fieldset class="kl-cadence-group" style="margin-top:1.35rem;">
+          <legend>Delivery Cadence</legend>
+          <div class="kl-cadence-grid">
+            <label class="kl-cadence-card">
+              <input type="radio" name="pref-cadence" value="immediate" />
+              <span>
+                <strong>Immediate</strong>
+                <span>Send as soon as a verified story or safe app graduation publishes.</span>
+              </span>
+            </label>
+            <label class="kl-cadence-card">
+              <input type="radio" name="pref-cadence" value="weekly_digest" />
+              <span>
+                <strong>Weekly Digest</strong>
+                <span>Bundle new stories and safe-app seals into one calm weekly note.</span>
+              </span>
+            </label>
+          </div>
+        </fieldset>
+
+        <div class="kl-form-actions">
+          <button type="submit" id="pref-save-btn" class="kl-btn-primary">Save Preferences</button>
+        </div>
+      </form>
+
+      <aside class="kl-alerts-sidebar">
+        <div class="kl-panel">
+          <h3>Your Submitted Parent Tips</h3>
+          <p style="margin:0 0 0.9rem;font-size:0.88rem;color:var(--ink-muted);">
+            Tracking receipts for bad-ad reports you submitted while signed in:
+          </p>
+          <div id="me-tips-list"></div>
+        </div>
+
+        <div class="kl-panel kl-danger-panel" style="margin-top:1.1rem;">
+          <h3>Delete My Account &amp; Data</h3>
+          <p style="margin:0 0 0.9rem;font-size:0.88rem;color:var(--ink-muted);">
+            Under the Colorado Privacy Act (CPA), you can permanently delete your email, alert preferences, and active sessions at any time. Any past research tips are anonymized by removing your email.
+          </p>
+          <div id="me-delete-error" class="kl-inline-msg is-error" role="alert" hidden></div>
+          <button type="button" id="me-delete-trigger" class="kl-btn-danger-outline">Delete My Account &amp; Data</button>
+          <div id="me-delete-confirm-box" class="kl-delete-confirm" hidden>
+            <p style="margin:0 0 0.75rem;font-size:0.88rem;font-weight:600;color:#7a271a;">
+              Are you sure? This permanently erases your account and cancels all alert subscriptions.
+            </p>
+            <div style="display:flex;flex-wrap:wrap;gap:0.55rem;">
+              <button type="button" id="me-delete-confirm-btn" class="kl-btn-danger">Yes, permanently delete my account</button>
+              <button type="button" id="me-delete-cancel-btn" class="kl-btn-secondary">Cancel</button>
+            </div>
+          </div>
+        </div>
+      </aside>
+    </div>
+  </section>
+
+  <aside class="kl-mission-ribbon" aria-label="CU Boulder CMDI mission">
+    <div class="kl-mission-ribbon-copy">
+      <span class="kl-mission-ribbon-kicker">University of Colorado Boulder · CMDI</span>
+      <p><strong>We care about children and the quality of their screentime.</strong> KidAdLens is free for parents and funded independently through CU Boulder’s College of Communication, Media, Design and Information.</p>
+    </div>
+    <a class="kl-btn-gold" href="support.html">Support Us →</a>
+  </aside>
+</main>
+
+<footer class="kl-footer">
+  <div class="kl-footer-inner">
+    <div>University of Colorado Boulder · KidAdLens Independent Audit · <a href="mailto:kidadlens@colorado.edu">kidadlens@colorado.edu</a></div>
+    <div class="kl-footer-links">
+      <a href="index.html">Findings</a>
+      <a href="stories.html">Stories</a>
+      <a href="app-stores.html">App Stores</a>
+      <a href="network.html">COPPA Trace</a>
+      <a href="safe-apps.html">Safe Apps</a>
+      <a href="report.html">Report an Ad</a>
+      <a href="economy.html">Ad Economy</a>
+      <a href="methods.html">How It Works</a>
+      <a href="progress.html">Progress</a>
+      <a href="alerts.html">Alerts</a>
+      <a href="api.html">API Access</a>
+      <a href="https://chrisjvargo.com/privacy">Privacy Policy</a>
+      <a href="https://chrisjvargo.com/tos">Terms of Service</a>
+      <a href="support.html">Support Us</a>
+    </div>
+  </div>
+</footer>
+
+<script src="share-bar.js"></script>
+<script src="alerts-static.js"></script>
+</body>
+</html>

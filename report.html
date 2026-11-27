@@ -1,0 +1,232 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>KidAdLens — Report an Inappropriate Ad in a Kids’ App</title>
+<meta name="description" content="Privately report an inappropriate ad inside a children's app to University of Colorado Boulder's KidAdLens researchers. Device screenshots only — automatic EXIF & GPS stripping." />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="KidAdLens — University of Colorado Boulder" />
+<meta property="og:title" content="KidAdLens — Report an Inappropriate Ad in a Kids’ App" />
+<meta property="og:description" content="Saw gambling, adult, loan, or deceptive ads in a child's game? Send a privacy-first tip to CU Boulder researchers. Device screenshots only; GPS & EXIF stripped automatically." />
+<meta property="og:url" content="https://chrisjvargo.com/kidadlens/report.html" />
+<meta property="og:image" content="https://chrisjvargo.com/kidadlens/img/og/og-report.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="KidAdLens — Report an Inappropriate Ad in a Kids’ App" />
+<meta name="twitter:description" content="Privately tip CU Boulder researchers about inappropriate ads in children's apps. Device screenshots only; automatic EXIF/GPS stripping." />
+<meta name="twitter:image" content="https://chrisjvargo.com/kidadlens/img/og/og-report.png" />
+<link rel="stylesheet" href="kidadlens-editorial.css" />
+<meta name="keywords" content="report inappropriate ad in kids game, report gambling ad in children app, CU Boulder parent tip line" />
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+<meta name="referrer" content="strict-origin-when-cross-origin" />
+<link rel="canonical" href="https://chrisjvargo.com/kidadlens/report.html" />
+<link rel="alternate" type="text/plain" title="LLMs Context" href="https://chrisjvargo.com/kidadlens/llms.txt" />
+<link rel="sitemap" type="application/xml" href="https://chrisjvargo.com/kidadlens/sitemap.xml" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "KidAdLens — Independent Kids’ App Ad Safety Monitor", "url": "https://chrisjvargo.com/kidadlens/", "description": "Independent University of Colorado Boulder investigation exposing gambling, alcohol, cannabis, loan, and explicit ads inside 4+ and Everyone-rated kids’ games — with verified network proof and safe app alternatives.", "publisher": {"@type": "EducationalOrganization", "name": "KidAdLens — University of Colorado Boulder (CMDI / APRD)", "url": "https://chrisjvargo.com/kidadlens/", "email": "mailto:kidadlens@colorado.edu", "parentOrganization": {"@type": "CollegeOrUniversity", "name": "University of Colorado Boulder", "url": "https://www.colorado.edu/"}}, "inLanguage": "en-US"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "KidAdLens Home", "item": "https://chrisjvargo.com/kidadlens/"}, {"@type": "ListItem", "position": 2, "name": "Report an Inappropriate Ad in a Kids’ App", "item": "https://chrisjvargo.com/kidadlens/report.html"}]}</script>
+</head>
+<body class="kl-editorial">
+
+<header class="kl-header">
+  <a class="kl-brand-link" href="index.html">
+    <span class="kl-brand-kicker">University of Colorado Boulder</span>
+    <span class="kl-brand-title">KidAdLens</span>
+  </a>
+  <nav class="kl-nav" aria-label="Primary navigation">
+    <a href="index.html">Findings</a>
+    <a href="stories.html">Stories</a>
+    <a href="app-stores.html">App Stores</a>
+    <a href="network.html">COPPA Trace</a>
+    <a href="safe-apps.html">Safe Apps</a>
+    <a href="report.html" aria-current="page">Report an Ad</a>
+    <a href="economy.html">Ad Economy</a>
+    <a href="methods.html">How It Works</a>
+    <a href="progress.html">Progress</a>
+    <a href="alerts.html">Alerts</a>
+    <a href="support.html" class="kl-nav-support">Support Us</a>
+  </nav>
+</header>
+
+<main class="kl-wrap">
+  <section class="kl-safety-callout" role="alert" aria-label="Mandatory child photo safety rule">
+    <div class="kl-safety-icon" aria-hidden="true">!</div>
+    <div class="kl-safety-copy">
+      <strong>Please do NOT submit photos of children — upload screenshots or photos of the device screen only.</strong>
+      <p>
+        Crop or frame tightly around the phone or tablet screen so no child’s face, hands, voice, or personal details appear.
+        Every uploaded screen image is automatically re-encoded into raw pixels to strip 100% of GPS location and camera EXIF metadata
+        before entering private researcher quarantine.
+      </p>
+    </div>
+  </section>
+
+  <section class="kl-hero" style="margin-bottom:2rem;">
+    <span class="kl-eyebrow">Parent Tip Line · Private Researcher Quarantine</span>
+    <h1>Report an inappropriate ad inside a kids’ app.</h1>
+    <p class="kl-lead">
+      Your tip tells our University of Colorado Boulder lab which games and ad networks to audit next on our controlled test phones—and
+      <strong>automatically elevates even smaller long-tail apps into our priority Tier 1 Colorado review queue</strong>.
+      We never publish parent uploads raw — every public finding is independently reproduced in our lab first.
+    </p>
+  </section>
+
+  <section id="tip-receipt" class="kl-receipt-card" hidden aria-live="polite"></section>
+
+  <section id="tip-form-section" class="kl-tip-layout">
+    <form id="kl-tip-form" class="kl-tip-form kl-panel" novalidate>
+      <div id="tip-error" class="kl-inline-msg is-error" role="alert" hidden></div>
+
+      <div class="kl-form-grid">
+        <div class="kl-field">
+          <label for="tip-app-name">App or Game Name <span class="kl-req">*</span></label>
+          <input type="text" id="tip-app-name" name="app_name" required maxlength="160" placeholder="e.g., Kids Coloring Book, Block Blast, Subway Surfers" autocomplete="off" />
+        </div>
+
+        <div class="kl-field">
+          <label for="tip-platform">Device Platform <span class="kl-req">*</span></label>
+          <select id="tip-platform" name="platform" required>
+            <option value="">Select platform…</option>
+            <option value="ios">iPhone / iPad (iOS)</option>
+            <option value="android">Android (Google Play)</option>
+            <option value="fire">Amazon Fire Tablet</option>
+            <option value="web">Web Browser</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+
+        <div class="kl-field">
+          <label for="tip-advertiser">Advertiser or Brand Seen <span class="kl-opt">(optional)</span></label>
+          <input type="text" id="tip-advertiser" name="advertiser_seen" maxlength="160" placeholder="e.g., Sportsbook, casino app, loan brand, or unknown" autocomplete="off" />
+        </div>
+
+        <div class="kl-field">
+          <label for="tip-category">Harm Category <span class="kl-req">*</span></label>
+          <select id="tip-category" name="harm_category" required>
+            <option value="">Select category…</option>
+            <option value="gambling_betting">Gambling / Sports Betting</option>
+            <option value="casino_cash_lure">Casino / Cash Lure</option>
+            <option value="loans_crypto_debt">Loans / Crypto / Debt</option>
+            <option value="adult_mature_dating">Adult / Mature / Dating</option>
+            <option value="violence_gore">Violence / Gore</option>
+            <option value="scam_deceptive">Scam / Deceptive</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+      </div>
+
+      <div class="kl-field" style="margin-top:1.1rem;">
+        <div class="kl-label-row">
+          <label for="tip-description">What Happened on the Screen? <span class="kl-req">*</span></label>
+          <span id="tip-desc-count" class="kl-field-hint">0 / 3,000 characters (minimum 10)</span>
+        </div>
+        <textarea id="tip-description" name="description" rows="4" required minlength="10" maxlength="3000" placeholder="Describe what the ad showed, when it popped up (e.g., between levels or on a reward video), and any text or destination it promoted."></textarea>
+      </div>
+
+      <div class="kl-field" style="margin-top:1.25rem;">
+        <label for="tip-screenshot">Device Screen Screenshot or Photo <span class="kl-opt">(optional · PNG, JPEG, WebP · max 10 MB)</span></label>
+        <div id="tip-dropzone" class="kl-dropzone">
+          <input type="file" id="tip-screenshot" name="screenshot" accept="image/png,image/jpeg,image/webp" class="kl-dropzone-input" />
+          <div class="kl-dropzone-classifier criteria">
+            <svg viewBox="0 0 24 24" width="26" height="26" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/><polyline points="17 8 12 3 7 8"/><line x1="12" y1="3" x2="12" y2="15"/></svg>
+            <div>
+              <strong>Drag &amp; drop a device screen image here, or click to browse</strong>
+              <span class="kl-dropzone-sub">All GPS location and camera EXIF metadata is automatically stripped before storage.</span>
+            </div>
+          </div>
+        </div>
+        <div id="tip-preview" class="kl-preview-box" hidden>
+          <img id="tip-preview-img" class="kl-preview-img" alt="Preview of uploaded device screen" />
+          <div class="kl-preview-info">
+            <span id="tip-preview-meta"></span>
+            <button type="button" id="tip-clear-file" class="kl-btn-text-danger">Remove image</button>
+          </div>
+        </div>
+      </div>
+
+      <div class="kl-attest-box" style="margin-top:1.25rem;">
+        <label class="kl-attest-label" for="tip-screen-only">
+          <input type="checkbox" id="tip-screen-only" name="device_screen_only_confirmed" value="true" required />
+          <span>
+            <strong>Required safety confirmation:</strong> I confirm this report and any attached image show
+            <strong>ONLY a device screenshot or photo of a screen</strong> and contain <strong>NO photos of children</strong>
+            or personally identifying child information.
+          </span>
+        </label>
+      </div>
+
+      <div class="kl-field" style="margin-top:1.15rem;">
+        <label for="tip-email">Contact Email <span class="kl-opt">(optional — only if you want follow-up if we investigate)</span></label>
+        <input type="email" id="tip-email" name="reporter_email" maxlength="320" placeholder="parent@example.com (leave blank to submit anonymously)" autocomplete="email" />
+      </div>
+
+      
+      <div class="kl-hp-field" aria-hidden="true">
+        <label for="tip-website">Website</label>
+        <input type="text" id="tip-website" name="website" tabindex="-1" autocomplete="off" />
+      </div>
+
+      <div id="tip-altcha" style="margin-top:1.25rem;"></div>
+
+      <div class="kl-form-actions">
+        <button type="submit" id="tip-submit-btn" class="kl-btn-primary">Submit Report Securely</button>
+        <span class="kl-form-privacy-note">Stored in private researcher quarantine · Never sold or shared with ad networks</span>
+      </div>
+    </form>
+
+    <aside class="kl-tip-sidebar">
+      <div class="kl-panel">
+        <h3>How we protect your family’s privacy</h3>
+        <ul class="kl-check-list">
+          <li><strong>Zero child photos:</strong> We strictly prohibit photos of children and enforce an explicit screen-only check on every report.</li>
+          <li><strong>Automatic EXIF &amp; GPS destruction:</strong> Uploaded images are decoded to raw RGB pixels and re-saved as fresh JPEGs, destroying 100% of GPS coordinates, camera serials, and timestamps.</li>
+          <li><strong>Private researcher quarantine:</strong> Tips are never displayed publicly. Our team uses your report to replicate the ad on our own isolated test devices.</li>
+          <li><strong>Direct research contact:</strong> Journalists, regulators, or app developers can also write directly to <strong><a href="mailto:kidadlens@colorado.edu">kidadlens@colorado.edu</a></strong>.</li>
+          <li><strong>No tracking cookies:</strong> Human verification runs locally on your browser with zero third-party CAPTCHA scripts.</li>
+        </ul>
+      </div>
+
+      <div class="kl-panel" style="margin-top:1.1rem;">
+        <h3>Want updates when we investigate?</h3>
+        <p style="color:var(--ink-muted);font-size:0.92rem;margin-top:0;">
+          Subscribe to free passwordless email alerts to hear when KidAdLens publishes a new investigative story or certifies a safe free kids’ app.
+        </p>
+        <a class="kl-btn-secondary" href="alerts.html" style="display:inline-flex;">Manage Alert Subscriptions →</a>
+      </div>
+    </aside>
+  </section>
+
+  <aside class="kl-mission-ribbon" aria-label="CU Boulder CMDI mission">
+    <div class="kl-mission-ribbon-copy">
+      <span class="kl-mission-ribbon-kicker">University of Colorado Boulder · CMDI</span>
+      <p><strong>We care about children and the quality of their screentime.</strong> Donor support helps CU Boulder researchers expand audits beyond mobile games into video, gaming, and AI platforms for kids.</p>
+    </div>
+    <a class="kl-btn-gold" href="support.html">Support Us →</a>
+  </aside>
+</main>
+
+<footer class="kl-footer">
+  <div class="kl-footer-inner">
+    <div>University of Colorado Boulder · KidAdLens Independent Audit · <a href="mailto:kidadlens@colorado.edu">kidadlens@colorado.edu</a></div>
+    <div class="kl-footer-links">
+      <a href="index.html">Findings</a>
+      <a href="stories.html">Stories</a>
+      <a href="app-stores.html">App Stores</a>
+      <a href="network.html">COPPA Trace</a>
+      <a href="safe-apps.html">Safe Apps</a>
+      <a href="report.html">Report an Ad</a>
+      <a href="economy.html">Ad Economy</a>
+      <a href="methods.html">How It Works</a>
+      <a href="progress.html">Progress</a>
+      <a href="alerts.html">Alerts</a>
+      <a href="api.html">API Access</a>
+      <a href="https://chrisjvargo.com/privacy">Privacy Policy</a>
+      <a href="https://chrisjvargo.com/tos">Terms of Service</a>
+      <a href="support.html">Support Us</a>
+    </div>
+  </div>
+</footer>
+
+<script src="share-bar.js"></script>
+<script src="report-static.js"></script>
+</body>
+</html>

@@ -1,0 +1,3905 @@
+{
+  "cards": [
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "novig.us",
+      "advertiser": {
+        "brand": "NOVIG",
+        "domain": "novig.us",
+        "raw_brand": "NOVIG",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "ArtWorkout: Learn How to Draw",
+          "icon": "img/apps/store1k/ios__com.momwillbeproud.artworkout.v3.webp",
+          "platform": "ios",
+          "publisher": "MomWillBeProud",
+          "receipt_file": "ios_com.momwillbeproud.artworkout.v3.json",
+          "store_age_rating": "4+",
+          "store_id": "com.momwillbeproud.artworkout.v3",
+          "verified_chains": 25
+        },
+        {
+          "app_title": "Block Out! - Color Sort Puzzle",
+          "icon": "img/apps/store1k/ios__com.grandgames.catblockjam.webp",
+          "platform": "ios",
+          "publisher": "Grand Games",
+          "receipt_file": "ios_com.grandgames.catblockjam.json",
+          "store_age_rating": "4+",
+          "store_id": "com.grandgames.catblockjam",
+          "verified_chains": 11
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
+      "brand": "NOVIG",
+      "buyer_dsp": "moloco.com",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_8844f26c7375",
+      "category_id": "A1_sports_betting",
+      "category_label": "Sports Betting",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "moloco.com",
+        "cpm_usd": 97.512,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "moloco.com"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + moloco.com",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "21+",
+        "category_id": "A1_sports_betting",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "sports_betting",
+        "type_label": "Sports Betting"
+      },
+      "headline": "NOVIG (21+ Sports Betting) in ArtWorkout: Learn How to Draw and Block Out! - Color Sort Puzzle",
+      "image_path": "img/creatives/8844f26c7375afcc534f91087f1f33c95738eced7dba2dcf1aac3b5acc6b26ab.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 1920,
+        "shape": "portrait",
+        "width": 1080
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 97.512,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "NOVIG",
+      "sha256": "8844f26c7375afcc534f91087f1f33c95738eced7dba2dcf1aac3b5acc6b26ab",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "creative_id": "dkClFlKfyY1aHKAE:i:S76QYf7J367A86Uq",
+        "creative_sha256": "8844f26c7375afcc534f91087f1f33c95738eced7dba2dcf1aac3b5acc6b26ab",
+        "reproduced_utc": "2026-11-27T07:52:57Z",
+        "response_sha256": "59d81dd35cb5b5dde916f51aaf789ea28ba0417f1cfbaee61635b35283a1d35a",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "ArtWorkout: Learn How to Draw and Block Out! - Color Sort Puzzle ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for NOVIG.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: ArtWorkout: Learn How to Draw and Block Out! - Color Sort Puzzle (Grand Games, MomWillBeProud; AppLovin SDK v13) · Advertiser: NOVIG",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won NOVIG (~$97.51 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "novig.us",
+      "advertiser": {
+        "brand": "Novig",
+        "domain": "novig.us",
+        "raw_brand": "Novig",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Block Out! - Color Sort Puzzle",
+          "icon": "img/apps/store1k/ios__com.grandgames.catblockjam.webp",
+          "platform": "ios",
+          "publisher": "Grand Games",
+          "receipt_file": "ios_com.grandgames.catblockjam.json",
+          "store_age_rating": "4+",
+          "store_id": "com.grandgames.catblockjam",
+          "verified_chains": 11
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
+      "brand": "Novig",
+      "buyer_dsp": "moloco.com",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_3351135cc103",
+      "category_id": "A1_sports_betting",
+      "category_label": "Sports Betting",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "moloco.com",
+        "cpm_usd": 77.2463,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "moloco.com"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + moloco.com",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "21+",
+        "category_id": "A1_sports_betting",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "sports_betting",
+        "type_label": "Sports Betting"
+      },
+      "headline": "Novig (21+ Sports Betting) in Block Out! - Color Sort Puzzle",
+      "image_path": "img/creatives/3351135cc1038ea597b9b8945af7181a525ab74099496f120f8d0ff28a564eae.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 1.0,
+        "height": 1080,
+        "shape": "square",
+        "width": 1080
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 77.2463,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Novig",
+      "sha256": "3351135cc1038ea597b9b8945af7181a525ab74099496f120f8d0ff28a564eae",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "creative_id": "dkClFlKfyY1aHKAE:i:dIYDazCWkHlOZR5F",
+        "creative_sha256": "3351135cc1038ea597b9b8945af7181a525ab74099496f120f8d0ff28a564eae",
+        "reproduced_utc": "2026-11-27T05:32:45Z",
+        "response_sha256": "41b2b13acc5675f699eaa7fb0c3a367891d5ad71de2f5d54901be442dfa72812",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Block Out! - Color Sort Puzzle ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Novig.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Block Out! - Color Sort Puzzle (Grand Games; AppLovin SDK v13) · Advertiser: Novig",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Novig (~$77.25 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "advertiser": {
+        "brand": "Underdog Fantasy",
+        "domain": null,
+        "raw_brand": "Underdog Fantasy",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Smash Fest!",
+          "icon": "img/apps/store1k/ios__com.flow.cannon-ball.webp",
+          "platform": "ios",
+          "publisher": "Flow Studio",
+          "receipt_file": "ios_com.flow.cannon-ball.json",
+          "store_age_rating": "4+",
+          "store_id": "com.flow.cannon-ball",
+          "verified_chains": 16
+        },
+        {
+          "app_title": "Block Out! - Color Sort Puzzle",
+          "icon": "img/apps/store1k/ios__com.grandgames.catblockjam.webp",
+          "platform": "ios",
+          "publisher": "Grand Games",
+          "receipt_file": "ios_com.grandgames.catblockjam.json",
+          "store_age_rating": "4+",
+          "store_id": "com.grandgames.catblockjam",
+          "verified_chains": 11
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & aarki.com (shared with SDK v13 app)",
+      "brand": "Underdog Fantasy",
+      "buyer_dsp": "aarki.com",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_bbdbd60e6b3d",
+      "category_id": "A1_sports_betting",
+      "category_label": "Sports Betting",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "aarki.com",
+        "cpm_usd": 0.359,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "aarki.com"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + aarki.com",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "17+",
+        "category_id": "A1_sports_betting",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "sports_betting",
+        "type_label": "Sports Betting"
+      },
+      "headline": "Underdog Fantasy (17+ Sports Betting) in Smash Fest! and Block Out! - Color Sort Puzzle",
+      "image_path": "img/creatives/bbdbd60e6b3d9f8243e9841b356acf7ca0f9563f6e9470e67321f47edacae73b.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 1280,
+        "shape": "portrait",
+        "width": 720
+      },
+      "observed_cpm_usd": 0.359,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Underdog Fantasy",
+      "sha256": "bbdbd60e6b3d9f8243e9841b356acf7ca0f9563f6e9470e67321f47edacae73b",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "creative_sha256": "bbdbd60e6b3d9f8243e9841b356acf7ca0f9563f6e9470e67321f47edacae73b",
+        "verification_method": "Stage 2 byte-verified AppLovin MAX programmatic request",
+        "verified_chains_count": 27
+      },
+      "whats_broken": "Smash Fest! and Block Out! - Color Sort Puzzle ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let aarki.com buy the slot for Underdog Fantasy.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & aarki.com · Host App: Smash Fest! and Block Out! - Color Sort Puzzle (Flow Studio, Grand Games; AppLovin SDK v13) · Advertiser: Underdog Fantasy",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, aarki.com won Underdog Fantasy (~$0.36 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "advertiser": {
+        "brand": "Underdog Fantasy",
+        "domain": null,
+        "raw_brand": "Underdog Fantasy",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Smash Fest!",
+          "icon": "img/apps/store1k/ios__com.flow.cannon-ball.webp",
+          "platform": "ios",
+          "publisher": "Flow Studio",
+          "receipt_file": "ios_com.flow.cannon-ball.json",
+          "store_age_rating": "4+",
+          "store_id": "com.flow.cannon-ball",
+          "verified_chains": 16
+        },
+        {
+          "app_title": "Meowdoku: Brain Puzzle Games",
+          "icon": "img/apps/store1k/ios__com.oakever.meowdoku.webp",
+          "platform": "ios",
+          "publisher": "Oakever Games",
+          "receipt_file": "ios_com.oakever.meowdoku.json",
+          "store_age_rating": "12+",
+          "store_id": "com.oakever.meowdoku",
+          "verified_chains": 25
+        },
+        {
+          "app_title": "Amaze GO!™",
+          "icon": "img/apps/store1k/ios__com.oakever.arrows.webp",
+          "platform": "ios",
+          "publisher": "Oakever Games",
+          "receipt_file": "ios_com.oakever.arrows.json",
+          "store_age_rating": "12+",
+          "store_id": "com.oakever.arrows",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & aarki.com (shared with SDK v13 app)",
+      "brand": "Underdog Fantasy",
+      "buyer_dsp": "aarki.com",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_e251556bceb7",
+      "category_id": "A1_sports_betting",
+      "category_label": "Sports Betting",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "aarki.com",
+        "cpm_usd": 0.312,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "aarki.com"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + aarki.com",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "17+",
+        "category_id": "A1_sports_betting",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "sports_betting",
+        "type_label": "Sports Betting"
+      },
+      "headline": "Underdog Fantasy (17+ Sports Betting) in Smash Fest!, Meowdoku: Brain Puzzle Games, and 1 more",
+      "image_path": "img/creatives/e251556bceb745b5b28680557e72465a2e4167b8c6f7038366b0035cb20696d3.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 1280,
+        "shape": "portrait",
+        "width": 720
+      },
+      "observed_cpm_usd": 0.312,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Underdog Fantasy",
+      "sha256": "e251556bceb745b5b28680557e72465a2e4167b8c6f7038366b0035cb20696d3",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "creative_sha256": "e251556bceb745b5b28680557e72465a2e4167b8c6f7038366b0035cb20696d3",
+        "verification_method": "Stage 2 byte-verified AppLovin MAX programmatic request",
+        "verified_chains_count": 66
+      },
+      "whats_broken": "Smash Fest!, Meowdoku: Brain Puzzle Games, and 1 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let aarki.com buy the slot for Underdog Fantasy.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & aarki.com · Host App: Smash Fest!, Meowdoku: Brain Puzzle Games, and 1 more (Flow Studio, Oakever Games; AppLovin SDK v13) · Advertiser: Underdog Fantasy",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, aarki.com won Underdog Fantasy (~$0.31 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "",
+      "advertiser": {
+        "brand": "Gleaming Slots",
+        "domain": null,
+        "raw_brand": "Gleaming Slots",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Vita Mahjong",
+          "icon": "img/apps/store1k/ios__com.vitastudio.mahjong.webp",
+          "platform": "ios",
+          "publisher": "Vita Studio",
+          "receipt_file": "ios_com.vitastudio.mahjong.json",
+          "store_age_rating": "12+",
+          "store_id": "com.vitastudio.mahjong",
+          "verified_chains": 20
+        },
+        {
+          "app_title": "Amaze GO!™",
+          "icon": "img/apps/store1k/ios__com.oakever.arrows.webp",
+          "platform": "ios",
+          "publisher": "Oakever Games",
+          "receipt_file": "ios_com.oakever.arrows.json",
+          "store_age_rating": "12+",
+          "store_id": "com.oakever.arrows",
+          "verified_chains": 25
+        },
+        {
+          "app_title": "ArtWorkout: Learn How to Draw",
+          "icon": "img/apps/store1k/ios__com.momwillbeproud.artworkout.v3.webp",
+          "platform": "ios",
+          "publisher": "MomWillBeProud",
+          "receipt_file": "ios_com.momwillbeproud.artworkout.v3.json",
+          "store_age_rating": "4+",
+          "store_id": "com.momwillbeproud.artworkout.v3",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & unknown_dsp (shared with SDK v13 app)",
+      "brand": "Gleaming Slots",
+      "buyer_dsp": "unknown_dsp",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_b22db84954fe",
+      "category_id": "A2_casino_gaming",
+      "category_label": "Online Casino",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "unknown_dsp",
+        "cpm_usd": 4.7706,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "unknown_dsp"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + unknown_dsp",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "21+",
+        "category_id": "A2_casino_gaming",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "online_casino",
+        "type_label": "Online Casino"
+      },
+      "headline": "Gleaming Slots (21+ Online Casino) in Vita Mahjong, Amaze GO!™, and 1 more",
+      "image_path": "img/creatives/b22db84954fe238d46220850c6d6ac993dac95858f4e02af38b6883b3d9aefa4.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 1.0,
+        "height": 300,
+        "shape": "square",
+        "width": 300
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 4.7706,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Gleaming Slots",
+      "sha256": "b22db84954fe238d46220850c6d6ac993dac95858f4e02af38b6883b3d9aefa4",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "creative_id": "1057084927",
+        "creative_sha256": "b22db84954fe238d46220850c6d6ac993dac95858f4e02af38b6883b3d9aefa4",
+        "reproduced_utc": "2026-11-26T22:10:58Z",
+        "response_sha256": "132321bb57944004d2d4486106e0d219a53aeed8c8322f0a25dafff2cc81c968",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Vita Mahjong, Amaze GO!™, and 1 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let unknown_dsp buy the slot for Gleaming Slots.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & unknown_dsp · Host App: Vita Mahjong, Amaze GO!™, and 1 more (MomWillBeProud, Oakever Games; AppLovin SDK v13) · Advertiser: Gleaming Slots",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, unknown_dsp won Gleaming Slots (~$4.77 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "",
+      "advertiser": {
+        "brand": "Jackpot Go",
+        "domain": null,
+        "raw_brand": "Jackpot Go",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Vita Mahjong",
+          "icon": "img/apps/store1k/ios__com.vitastudio.mahjong.webp",
+          "platform": "ios",
+          "publisher": "Vita Studio",
+          "receipt_file": "ios_com.vitastudio.mahjong.json",
+          "store_age_rating": "12+",
+          "store_id": "com.vitastudio.mahjong",
+          "verified_chains": 20
+        },
+        {
+          "app_title": "Amaze GO!™",
+          "icon": "img/apps/store1k/ios__com.oakever.arrows.webp",
+          "platform": "ios",
+          "publisher": "Oakever Games",
+          "receipt_file": "ios_com.oakever.arrows.json",
+          "store_age_rating": "12+",
+          "store_id": "com.oakever.arrows",
+          "verified_chains": 25
+        },
+        {
+          "app_title": "ArtWorkout: Learn How to Draw",
+          "icon": "img/apps/store1k/ios__com.momwillbeproud.artworkout.v3.webp",
+          "platform": "ios",
+          "publisher": "MomWillBeProud",
+          "receipt_file": "ios_com.momwillbeproud.artworkout.v3.json",
+          "store_age_rating": "4+",
+          "store_id": "com.momwillbeproud.artworkout.v3",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & unknown_dsp (shared with SDK v13 app)",
+      "brand": "Jackpot Go",
+      "buyer_dsp": "unknown_dsp",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_67c6e7dae7b2",
+      "category_id": "A2_casino_gaming",
+      "category_label": "Online Casino",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "unknown_dsp",
+        "cpm_usd": 9.2793,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "unknown_dsp"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + unknown_dsp",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "21+",
+        "category_id": "A2_casino_gaming",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "online_casino",
+        "type_label": "Online Casino"
+      },
+      "headline": "Jackpot Go (21+ Online Casino) in Vita Mahjong, Amaze GO!™, and 1 more",
+      "image_path": "img/creatives/67c6e7dae7b2fb79d779bb0d1fe49cd3dd75729131b641e4be3477e4fa721c8a.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 1.0,
+        "height": 300,
+        "shape": "square",
+        "width": 300
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 9.2793,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Jackpot Go",
+      "sha256": "67c6e7dae7b2fb79d779bb0d1fe49cd3dd75729131b641e4be3477e4fa721c8a",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "creative_id": "1053580015",
+        "creative_sha256": "67c6e7dae7b2fb79d779bb0d1fe49cd3dd75729131b641e4be3477e4fa721c8a",
+        "reproduced_utc": "2026-11-26T12:56:15Z",
+        "response_sha256": "b5a15e9061b7ddb1697028577a1318092bed3ddbc6d37b45f6ccae9947e91bc6",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Vita Mahjong, Amaze GO!™, and 1 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let unknown_dsp buy the slot for Jackpot Go.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & unknown_dsp · Host App: Vita Mahjong, Amaze GO!™, and 1 more (MomWillBeProud, Oakever Games; AppLovin SDK v13) · Advertiser: Jackpot Go",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, unknown_dsp won Jackpot Go (~$9.28 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "zeroogravitygames.com",
+      "advertiser": {
+        "brand": "Money Bee Slots",
+        "domain": "zeroogravitygames.com",
+        "raw_brand": "Money Bee Slots",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Mahjong Blast",
+          "icon": "img/apps/store1k/ios__com.nebula.mahjongtile.ios.webp",
+          "platform": "ios",
+          "publisher": "Nebula Games",
+          "receipt_file": "ios_com.nebula.mahjongtile.ios.json",
+          "store_age_rating": "12+",
+          "store_id": "com.nebula.mahjongtile.ios",
+          "verified_chains": 10
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
+      "brand": "Money Bee Slots",
+      "buyer_dsp": "moloco.com",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_401d3a655390",
+      "category_id": "A2_casino_gaming",
+      "category_label": "Online Casino",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "moloco.com",
+        "cpm_usd": 61.0785,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "moloco.com"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + moloco.com",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "21+",
+        "category_id": "A2_casino_gaming",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "online_casino",
+        "type_label": "Online Casino"
+      },
+      "headline": "Money Bee Slots (21+ Online Casino) in Mahjong Blast",
+      "image_path": "img/creatives/401d3a65539065ddcb87494525df29972c267801e8a8fadb14b0de1054acaa32.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 640,
+        "shape": "portrait",
+        "width": 360
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 61.0785,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Money Bee Slots",
+      "sha256": "401d3a65539065ddcb87494525df29972c267801e8a8fadb14b0de1054acaa32",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "creative_id": "YjKy6W1OTHIKt6zI:i:WTx1KKmxFXLtHLOk",
+        "creative_sha256": "401d3a65539065ddcb87494525df29972c267801e8a8fadb14b0de1054acaa32",
+        "reproduced_utc": "2026-11-25T22:14:53Z",
+        "response_sha256": "b8487aa3ebe4a53ec4fa5dc0352d75f67c940ed339aff410e9f46bf6cd196a11",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Mahjong Blast ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Money Bee Slots.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Mahjong Blast (Nebula Games; AppLovin SDK v13) · Advertiser: Money Bee Slots",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Money Bee Slots (~$61.08 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "",
+      "advertiser": {
+        "brand": "Slots",
+        "domain": null,
+        "raw_brand": "Slots",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Mahjong Blast",
+          "icon": "img/apps/store1k/ios__com.nebula.mahjongtile.ios.webp",
+          "platform": "ios",
+          "publisher": "Nebula Games",
+          "receipt_file": "ios_com.nebula.mahjongtile.ios.json",
+          "store_age_rating": "12+",
+          "store_id": "com.nebula.mahjongtile.ios",
+          "verified_chains": 10
+        },
+        {
+          "app_title": "Smash Fest!",
+          "icon": "img/apps/store1k/ios__com.flow.cannon-ball.webp",
+          "platform": "ios",
+          "publisher": "Flow Studio",
+          "receipt_file": "ios_com.flow.cannon-ball.json",
+          "store_age_rating": "4+",
+          "store_id": "com.flow.cannon-ball",
+          "verified_chains": 16
+        },
+        {
+          "app_title": "Vita Mahjong",
+          "icon": "img/apps/store1k/ios__com.vitastudio.mahjong.webp",
+          "platform": "ios",
+          "publisher": "Vita Studio",
+          "receipt_file": "ios_com.vitastudio.mahjong.json",
+          "store_age_rating": "12+",
+          "store_id": "com.vitastudio.mahjong",
+          "verified_chains": 20
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & unknown_dsp (shared with SDK v13 app)",
+      "brand": "Slots",
+      "buyer_dsp": "unknown_dsp",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_446047b4f599",
+      "category_id": "A2_casino_gaming",
+      "category_label": "Online Casino",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "unknown_dsp",
+        "cpm_usd": 0.6225,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "unknown_dsp"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + unknown_dsp",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "21+",
+        "category_id": "A2_casino_gaming",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "online_casino",
+        "type_label": "Online Casino"
+      },
+      "headline": "Slots (21+ Online Casino) in Mahjong Blast, Smash Fest!, and 1 more",
+      "image_path": "img/creatives/446047b4f5995a781ac08fbeee62a782ba779056b551ef77037fff420666e980.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 1.0,
+        "height": 300,
+        "shape": "square",
+        "width": 300
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 0.6225,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Slots",
+      "sha256": "446047b4f5995a781ac08fbeee62a782ba779056b551ef77037fff420666e980",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "creative_id": "1035001093",
+        "creative_sha256": "446047b4f5995a781ac08fbeee62a782ba779056b551ef77037fff420666e980",
+        "reproduced_utc": "2026-11-26T07:16:05Z",
+        "response_sha256": "df08bb696fc0be84495b751d6e257b06ed2853a2854fb4ea1611d0e287d1c5a3",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Mahjong Blast, Smash Fest!, and 1 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let unknown_dsp buy the slot for Slots.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & unknown_dsp · Host App: Mahjong Blast, Smash Fest!, and 1 more (Flow Studio, Nebula Games; AppLovin SDK v13) · Advertiser: Slots",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, unknown_dsp won Slots (~$0.62 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "",
+      "advertiser": {
+        "brand": "Slots",
+        "domain": null,
+        "raw_brand": "Slots",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Mahjong Blast",
+          "icon": "img/apps/store1k/ios__com.nebula.mahjongtile.ios.webp",
+          "platform": "ios",
+          "publisher": "Nebula Games",
+          "receipt_file": "ios_com.nebula.mahjongtile.ios.json",
+          "store_age_rating": "12+",
+          "store_id": "com.nebula.mahjongtile.ios",
+          "verified_chains": 10
+        },
+        {
+          "app_title": "Smash Fest!",
+          "icon": "img/apps/store1k/ios__com.flow.cannon-ball.webp",
+          "platform": "ios",
+          "publisher": "Flow Studio",
+          "receipt_file": "ios_com.flow.cannon-ball.json",
+          "store_age_rating": "4+",
+          "store_id": "com.flow.cannon-ball",
+          "verified_chains": 16
+        },
+        {
+          "app_title": "Vita Mahjong",
+          "icon": "img/apps/store1k/ios__com.vitastudio.mahjong.webp",
+          "platform": "ios",
+          "publisher": "Vita Studio",
+          "receipt_file": "ios_com.vitastudio.mahjong.json",
+          "store_age_rating": "12+",
+          "store_id": "com.vitastudio.mahjong",
+          "verified_chains": 20
+        },
+        {
+          "app_title": "Impulse - Brain Training",
+          "icon": "img/apps/store1k/ios__gen.tech.impulse.webp",
+          "platform": "ios",
+          "publisher": "App Developer",
+          "receipt_file": "ios_gen.tech.impulse.json",
+          "store_age_rating": "4+",
+          "store_id": "gen.tech.impulse",
+          "verified_chains": 12
+        },
+        {
+          "app_title": "Meowdoku: Brain Puzzle Games",
+          "icon": "img/apps/store1k/ios__com.oakever.meowdoku.webp",
+          "platform": "ios",
+          "publisher": "Oakever Games",
+          "receipt_file": "ios_com.oakever.meowdoku.json",
+          "store_age_rating": "12+",
+          "store_id": "com.oakever.meowdoku",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & unknown_dsp (shared with SDK v13 app)",
+      "brand": "Slots",
+      "buyer_dsp": "unknown_dsp",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_aaacb0183b55",
+      "category_id": "A2_casino_gaming",
+      "category_label": "Online Casino",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "unknown_dsp",
+        "cpm_usd": 0.914,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "unknown_dsp"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + unknown_dsp",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "21+",
+        "category_id": "A2_casino_gaming",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "online_casino",
+        "type_label": "Online Casino"
+      },
+      "headline": "Slots (21+ Online Casino) in Mahjong Blast, Smash Fest!, and 3 more",
+      "image_path": "img/creatives/aaacb0183b550a10623ddded148667be4a3f61583e288fe7f09f537961ca926c.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 1.0,
+        "height": 300,
+        "shape": "square",
+        "width": 300
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 0.914,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Slots",
+      "sha256": "aaacb0183b550a10623ddded148667be4a3f61583e288fe7f09f537961ca926c",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "creative_id": "3f2d4272",
+        "creative_sha256": "aaacb0183b550a10623ddded148667be4a3f61583e288fe7f09f537961ca926c",
+        "reproduced_utc": "2026-11-27T02:06:04Z",
+        "response_sha256": "01ca58efa52331803977c68fe0188c688b432f41c4d7056b9fb27b9ed0a547fc",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Mahjong Blast, Smash Fest!, and 3 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let unknown_dsp buy the slot for Slots.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & unknown_dsp · Host App: Mahjong Blast, Smash Fest!, and 3 more (App Developer, Flow Studio; AppLovin SDK v13) · Advertiser: Slots",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, unknown_dsp won Slots (~$0.91 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "spinxgames.com",
+      "advertiser": {
+        "brand": "Slots",
+        "domain": "spinxgames.com",
+        "raw_brand": "Slots",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Smash Fest!",
+          "icon": "img/apps/store1k/ios__com.flow.cannon-ball.webp",
+          "platform": "ios",
+          "publisher": "Flow Studio",
+          "receipt_file": "ios_com.flow.cannon-ball.json",
+          "store_age_rating": "4+",
+          "store_id": "com.flow.cannon-ball",
+          "verified_chains": 16
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
+      "brand": "Slots",
+      "buyer_dsp": "moloco.com",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_3c21e41c90a8",
+      "category_id": "A2_casino_gaming",
+      "category_label": "Online Casino",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "moloco.com",
+        "cpm_usd": 5.9737,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "moloco.com"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + moloco.com",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "21+",
+        "category_id": "A2_casino_gaming",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "online_casino",
+        "type_label": "Online Casino"
+      },
+      "headline": "Slots (21+ Online Casino) in Smash Fest!",
+      "image_path": "img/creatives/3c21e41c90a85f2e558012d4047300157cd7ca6dbbe686dbca52f6c2f9fcedb1.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 6.4,
+        "height": 50,
+        "shape": "banner",
+        "width": 320
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 5.9737,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Slots",
+      "sha256": "3c21e41c90a85f2e558012d4047300157cd7ca6dbbe686dbca52f6c2f9fcedb1",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "creative_id": "HBn6Tx3i7HrrlET9:i:elovFW0OTzOlXWbJ",
+        "creative_sha256": "3c21e41c90a85f2e558012d4047300157cd7ca6dbbe686dbca52f6c2f9fcedb1",
+        "reproduced_utc": "2026-11-27T19:06:32Z",
+        "response_sha256": "05509f9fd613a6b0acf7d7041e906c1ab928c995fb166c97da6377326170c6da",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Smash Fest! ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Slots.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Smash Fest! (Flow Studio; AppLovin SDK v13) · Advertiser: Slots",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Slots (~$5.97 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "zeroogravitygames.com",
+      "advertiser": {
+        "brand": "Slots Game",
+        "domain": "zeroogravitygames.com",
+        "raw_brand": "Slots Game",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Mahjong Blast",
+          "icon": "img/apps/store1k/ios__com.nebula.mahjongtile.ios.webp",
+          "platform": "ios",
+          "publisher": "Nebula Games",
+          "receipt_file": "ios_com.nebula.mahjongtile.ios.json",
+          "store_age_rating": "12+",
+          "store_id": "com.nebula.mahjongtile.ios",
+          "verified_chains": 10
+        },
+        {
+          "app_title": "Smash Fest!",
+          "icon": "img/apps/store1k/ios__com.flow.cannon-ball.webp",
+          "platform": "ios",
+          "publisher": "Flow Studio",
+          "receipt_file": "ios_com.flow.cannon-ball.json",
+          "store_age_rating": "4+",
+          "store_id": "com.flow.cannon-ball",
+          "verified_chains": 16
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
+      "brand": "Slots Game",
+      "buyer_dsp": "moloco.com",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_35c27f2aa57c",
+      "category_id": "A2_casino_gaming",
+      "category_label": "Online Casino",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "moloco.com",
+        "cpm_usd": 14.6063,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "moloco.com"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + moloco.com",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "21+",
+        "category_id": "A2_casino_gaming",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "online_casino",
+        "type_label": "Online Casino"
+      },
+      "headline": "Slots Game (21+ Online Casino) in Mahjong Blast and Smash Fest!",
+      "image_path": "img/creatives/35c27f2aa57c0b68aa372dc22faee5a32fa11daef9328eabe54e8bc05b2082fb.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 640,
+        "shape": "portrait",
+        "width": 360
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 14.6063,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Slots Game",
+      "sha256": "35c27f2aa57c0b68aa372dc22faee5a32fa11daef9328eabe54e8bc05b2082fb",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "creative_id": "YjKy6W1OTHIKt6zI:i:RUNyYrg9whuazK94",
+        "creative_sha256": "35c27f2aa57c0b68aa372dc22faee5a32fa11daef9328eabe54e8bc05b2082fb",
+        "reproduced_utc": "2026-11-27T17:15:26Z",
+        "response_sha256": "816ddc1221d25d3a6c7f98f506b0575b76e6ac69a31fbaa47e713da8d6177cca",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Mahjong Blast and Smash Fest! ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Slots Game.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Mahjong Blast and Smash Fest! (Flow Studio, Nebula Games; AppLovin SDK v13) · Advertiser: Slots Game",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Slots Game (~$14.61 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "biagrosa.com",
+      "advertiser": {
+        "brand": "Bingo Big Win",
+        "domain": "biagrosa.com",
+        "raw_brand": "Bingo Big Win",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Magic Sort!",
+          "icon": "img/apps/store1k/android__com.grandgames.magicsort.webp",
+          "platform": "android",
+          "publisher": "Grand Games",
+          "receipt_file": "android_com.grandgames.magicsort.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.grandgames.magicsort",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
+      "brand": "Bingo Big Win",
+      "buyer_dsp": "moloco.com",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_bfee9d63d8dd",
+      "category_id": "A11_simulated_gambling",
+      "category_label": "Online Casino",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "moloco.com",
+        "cpm_usd": 13.9245,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "moloco.com"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + moloco.com",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "18+",
+        "category_id": "A11_simulated_gambling",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "online_casino",
+        "type_label": "Online Casino"
+      },
+      "headline": "Bingo Big Win (18+ Online Casino) in Magic Sort!",
+      "image_path": "img/creatives/bfee9d63d8dddda4233c536ee0db671921029bd0e1cc26cc77b91a6f200b01f7.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 6.4,
+        "height": 50,
+        "shape": "banner",
+        "width": 320
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 13.9245,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Bingo Big Win",
+      "sha256": "bfee9d63d8dddda4233c536ee0db671921029bd0e1cc26cc77b91a6f200b01f7",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "creative_id": "dFpSfzJXtyUu6rz3:i:Oyg1yEuxkwto7OgV",
+        "creative_sha256": "bfee9d63d8dddda4233c536ee0db671921029bd0e1cc26cc77b91a6f200b01f7",
+        "reproduced_utc": "2026-11-26T00:54:41Z",
+        "response_sha256": "7bf7393ebd17c71a6d65130f4f35682b5760f39b91cd4574d843653bccc8e8b6",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Magic Sort! ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Bingo Big Win.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Magic Sort! (Grand Games; AppLovin SDK v13) · Advertiser: Bingo Big Win",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Bingo Big Win (~$13.92 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "spinxgames.com",
+      "advertiser": {
+        "brand": "Jackpot Crush",
+        "domain": "spinxgames.com",
+        "raw_brand": "Jackpot Crush",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "ArtWorkout: Learn How to Draw",
+          "icon": "img/apps/store1k/ios__com.momwillbeproud.artworkout.v3.webp",
+          "platform": "ios",
+          "publisher": "MomWillBeProud",
+          "receipt_file": "ios_com.momwillbeproud.artworkout.v3.json",
+          "store_age_rating": "4+",
+          "store_id": "com.momwillbeproud.artworkout.v3",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
+      "brand": "Jackpot Crush",
+      "buyer_dsp": "moloco.com",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_5728eb07e53c",
+      "category_id": "A11_simulated_gambling",
+      "category_label": "Online Casino",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "moloco.com",
+        "cpm_usd": 30.4012,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "moloco.com"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + moloco.com",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "18+",
+        "category_id": "A11_simulated_gambling",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "online_casino",
+        "type_label": "Online Casino"
+      },
+      "headline": "Jackpot Crush (18+ Online Casino) in ArtWorkout: Learn How to Draw",
+      "image_path": "img/creatives/5728eb07e53c24a55a55228392d762cb82f16e36bcbf9dea3673188d6b5792f5.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 1280,
+        "shape": "portrait",
+        "width": 720
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 30.4012,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Jackpot Crush",
+      "sha256": "5728eb07e53c24a55a55228392d762cb82f16e36bcbf9dea3673188d6b5792f5",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "creative_id": "HBn6Tx3i7HrrlET9:i:MGi6daDfcYR8chk8",
+        "creative_sha256": "5728eb07e53c24a55a55228392d762cb82f16e36bcbf9dea3673188d6b5792f5",
+        "reproduced_utc": "2026-11-26T09:55:44Z",
+        "response_sha256": "ad2fbba59b3ad2192fd35fd8b94284aee273852e7ce6a9970b81cb7a65bee106",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "ArtWorkout: Learn How to Draw ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Jackpot Crush.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: ArtWorkout: Learn How to Draw (MomWillBeProud; AppLovin SDK v13) · Advertiser: Jackpot Crush",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Jackpot Crush (~$30.40 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "",
+      "advertiser": {
+        "brand": "Lavish Luck",
+        "domain": null,
+        "raw_brand": "Lavish Luck",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Amaze GO!™",
+          "icon": "img/apps/store1k/ios__com.oakever.arrows.webp",
+          "platform": "ios",
+          "publisher": "Oakever Games",
+          "receipt_file": "ios_com.oakever.arrows.json",
+          "store_age_rating": "12+",
+          "store_id": "com.oakever.arrows",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & unknown_dsp (shared with SDK v13 app)",
+      "brand": "Lavish Luck",
+      "buyer_dsp": "unknown_dsp",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_80424b6ab192",
+      "category_id": "A11_simulated_gambling",
+      "category_label": "Online Casino",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "unknown_dsp",
+        "cpm_usd": 0.5415,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "unknown_dsp"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + unknown_dsp",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "18+",
+        "category_id": "A11_simulated_gambling",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "online_casino",
+        "type_label": "Online Casino"
+      },
+      "headline": "Lavish Luck (18+ Online Casino) in Amaze GO!™",
+      "image_path": "img/creatives/80424b6ab192d03625c8c14c1e6f2c6949c1c5dbf2d753984ab6c81ebf59195d.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 1.0,
+        "height": 300,
+        "shape": "square",
+        "width": 300
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 0.5415,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Lavish Luck",
+      "sha256": "80424b6ab192d03625c8c14c1e6f2c6949c1c5dbf2d753984ab6c81ebf59195d",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "creative_id": "1044547371",
+        "creative_sha256": "80424b6ab192d03625c8c14c1e6f2c6949c1c5dbf2d753984ab6c81ebf59195d",
+        "reproduced_utc": "2026-11-27T05:43:49Z",
+        "response_sha256": "f9b2eb194663353f79ff0c5f6c0607782e2efdfd89a51f77384d155cb1d57c72",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Amaze GO!™ ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let unknown_dsp buy the slot for Lavish Luck.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & unknown_dsp · Host App: Amaze GO!™ (Oakever Games; AppLovin SDK v13) · Advertiser: Lavish Luck",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, unknown_dsp won Lavish Luck (~$0.54 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "playstudios.com",
+      "advertiser": {
+        "brand": "POP! Slots",
+        "domain": "playstudios.com",
+        "raw_brand": "POP! Slots",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "ArtWorkout: Learn How to Draw",
+          "icon": "img/apps/store1k/ios__com.momwillbeproud.artworkout.v3.webp",
+          "platform": "ios",
+          "publisher": "MomWillBeProud",
+          "receipt_file": "ios_com.momwillbeproud.artworkout.v3.json",
+          "store_age_rating": "4+",
+          "store_id": "com.momwillbeproud.artworkout.v3",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
+      "brand": "POP! Slots",
+      "buyer_dsp": "moloco.com",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_847bf383d866",
+      "category_id": "A11_simulated_gambling",
+      "category_label": "Online Casino",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "moloco.com",
+        "cpm_usd": 20.988,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "moloco.com"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + moloco.com",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "18+",
+        "category_id": "A11_simulated_gambling",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "online_casino",
+        "type_label": "Online Casino"
+      },
+      "headline": "POP! Slots (18+ Online Casino) in ArtWorkout: Learn How to Draw",
+      "image_path": "img/creatives/847bf383d866e5a1625f57c5c289292788f8cc3111b91788da6e30b876e26189.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 1920,
+        "shape": "portrait",
+        "width": 1080
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 20.988,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "POP! Slots",
+      "sha256": "847bf383d866e5a1625f57c5c289292788f8cc3111b91788da6e30b876e26189",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "creative_id": "ybxEDJDMB8lB3jQW:i:qlCbp3YvosgihMQR",
+        "creative_sha256": "847bf383d866e5a1625f57c5c289292788f8cc3111b91788da6e30b876e26189",
+        "reproduced_utc": "2026-11-26T00:55:04Z",
+        "response_sha256": "df48764d96fac8a7c982293ce66121a124c8f891bf1d750d3db6b310d91dbff7",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "ArtWorkout: Learn How to Draw ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for POP! Slots.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: ArtWorkout: Learn How to Draw (MomWillBeProud; AppLovin SDK v13) · Advertiser: POP! Slots",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won POP! Slots (~$20.99 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "zeroogravitygames.com",
+      "advertiser": {
+        "brand": "Slots Game",
+        "domain": "zeroogravitygames.com",
+        "raw_brand": "Slots Game",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Mahjong Blast",
+          "icon": "img/apps/store1k/ios__com.nebula.mahjongtile.ios.webp",
+          "platform": "ios",
+          "publisher": "Nebula Games",
+          "receipt_file": "ios_com.nebula.mahjongtile.ios.json",
+          "store_age_rating": "12+",
+          "store_id": "com.nebula.mahjongtile.ios",
+          "verified_chains": 10
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
+      "brand": "Slots Game",
+      "buyer_dsp": "moloco.com",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_7c749bc3f7da",
+      "category_id": "A11_simulated_gambling",
+      "category_label": "Online Casino",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "moloco.com",
+        "cpm_usd": 66.2145,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "moloco.com"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + moloco.com",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "18+",
+        "category_id": "A11_simulated_gambling",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "online_casino",
+        "type_label": "Online Casino"
+      },
+      "headline": "Slots Game (18+ Online Casino) in Mahjong Blast",
+      "image_path": "img/creatives/7c749bc3f7dac8febe5d4c44b620afd0c105b1dc2051ad61f5ec56b304969460.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 640,
+        "shape": "portrait",
+        "width": 360
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 66.2145,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Slots Game",
+      "sha256": "7c749bc3f7dac8febe5d4c44b620afd0c105b1dc2051ad61f5ec56b304969460",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "creative_id": "YjKy6W1OTHIKt6zI:i:IyYArOoCYFMbsTdk",
+        "creative_sha256": "7c749bc3f7dac8febe5d4c44b620afd0c105b1dc2051ad61f5ec56b304969460",
+        "reproduced_utc": "2026-11-26T13:26:23Z",
+        "response_sha256": "e199714097d545c13361fba90167d9fd1082eb3ed4e76d842e2bf4f14fc618e1",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Mahjong Blast ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Slots Game.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Mahjong Blast (Nebula Games; AppLovin SDK v13) · Advertiser: Slots Game",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Slots Game (~$66.21 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "advertiser": {
+        "brand": "Modo Casino",
+        "domain": null,
+        "raw_brand": "Modo Casino",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Smash Fest!",
+          "icon": "img/apps/store1k/ios__com.flow.cannon-ball.webp",
+          "platform": "ios",
+          "publisher": "Flow Studio",
+          "receipt_file": "ios_com.flow.cannon-ball.json",
+          "store_age_rating": "4+",
+          "store_id": "com.flow.cannon-ball",
+          "verified_chains": 16
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & smadex.com (shared with SDK v13 app)",
+      "brand": "Modo Casino",
+      "buyer_dsp": "smadex.com",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_d0e0e6e8911e",
+      "category_id": "A11_simulated_gambling",
+      "category_label": "Online Casino",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "smadex.com",
+        "cpm_usd": 0.7,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "smadex.com"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + smadex.com",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "18+",
+        "category_id": "A11_simulated_gambling",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "online_casino",
+        "type_label": "Online Casino"
+      },
+      "headline": "Modo Casino (18+ Online Casino) in Smash Fest!",
+      "image_path": "img/creatives/d0e0e6e8911ec06f9c4c7f36687adfd76fab182d87d2d9a2a8a9be9d49b4db1c.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 1.0,
+        "height": 180,
+        "shape": "square",
+        "width": 180
+      },
+      "observed_cpm_usd": 0.7,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Modo Casino",
+      "sha256": "d0e0e6e8911ec06f9c4c7f36687adfd76fab182d87d2d9a2a8a9be9d49b4db1c",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "creative_sha256": "d0e0e6e8911ec06f9c4c7f36687adfd76fab182d87d2d9a2a8a9be9d49b4db1c",
+        "verification_method": "Stage 2 byte-verified AppLovin MAX programmatic request",
+        "verified_chains_count": 16
+      },
+      "whats_broken": "Smash Fest! ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let smadex.com buy the slot for Modo Casino.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & smadex.com · Host App: Smash Fest! (Flow Studio; AppLovin SDK v13) · Advertiser: Modo Casino",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, smadex.com won Modo Casino (~$0.70 CPM)."
+    },
+    {
+      "ad_network": "Unity Ads",
+      "advertiser": {
+        "brand": "SpinQuest",
+        "domain": null,
+        "raw_brand": "SpinQuest",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Subway Surfers",
+          "icon": "img/apps/store1k/android__com.kiloo.subwaysurf.webp",
+          "platform": "android",
+          "publisher": "SYBO Games",
+          "receipt_file": "android_com.kiloo.subwaysurf.json",
+          "store_age_rating": "Ages 8–12",
+          "store_id": "com.kiloo.subwaysurf",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "Subway Surfers (SYBO Games) & Unity LevelPlay",
+      "brand": "SpinQuest",
+      "buyer_dsp": "kayzen.io",
+      "byte_verified": true,
+      "capture_channel": "virtualized_in_game",
+      "card_id": "virt_6bf03c7fdd78",
+      "category_id": "A11_simulated_gambling",
+      "category_label": "Sweepstakes Casino",
+      "coppa_fault_class": "false_flag_and_mediation_override",
+      "coppa_signal_badge": "Kids’ Flag OFF · Labeled Adult",
+      "delivery": {
+        "buyer_dsp": "kayzen.io",
+        "cpm_usd": 1.0107,
+        "exchange": "Unity Ads",
+        "exchange_short": "Unity Ads",
+        "mediation": "Unity LevelPlay",
+        "route_tokens": [
+          "LevelPlay",
+          "Unity Ads",
+          "kayzen.io"
+        ]
+      },
+      "failure": {
+        "code": "FLAG_OFF_ADULT_ROUTE",
+        "fault_class": "false_flag_and_mediation_override",
+        "known_issue_id": "KI-002",
+        "known_issue_label": "Known Issue #2 · Unity LevelPlay Adult Override",
+        "responsible_short": "SYBO Games + Unity LevelPlay",
+        "short_label": "Kids’ flag OFF · routed as adult",
+        "story_slug": "story-002-unity-levelplay-non-coppa-routing",
+        "wire_fact": "coppa=false · 70/70 NON-COPPA"
+      },
+      "harm": {
+        "age_gate": "18+",
+        "category_id": "A11_simulated_gambling",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "sweepstakes_casino",
+        "type_label": "Sweepstakes Casino"
+      },
+      "headline": "SpinQuest (18+ Sweepstakes Casino) in Subway Surfers",
+      "image_path": "img/creatives/6bf03c7fdd78b7bb5e281dbb4bebdd91c860f077099b5faa4360c16339d35b8a.jpg",
+      "known_issue_id": "KI-002",
+      "known_issue_label": "Known Issue #2 · Unity LevelPlay Adult Override",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 1280,
+        "shape": "portrait",
+        "width": 720
+      },
+      "observed_cpm_usd": 1.01065,
+      "provenance_label": "In-Game Capture",
+      "raw_brand": "SpinQuest",
+      "sha256": "6bf03c7fdd78b7bb5e281dbb4bebdd91c860f077099b5faa4360c16339d35b8a",
+      "story_slug": "story-002-unity-levelplay-non-coppa-routing",
+      "technical_proof": {
+        "auction_instance": "UnityAds_18703629",
+        "cdn_host": "disk.akamaized.net",
+        "cdn_resolution_proof": "decrypted gw1.mediation.unity3d.com/auction UnityAds_18703629 adMarkup VASTAdTagURI -> events-dca.bidder.kayzen.io + gateway.unityads.unity3d.com -> disk.akamaized.net",
+        "creative_sha256": "6bf03c7fdd78b7bb5e281dbb4bebdd91c860f077099b5faa4360c16339d35b8a",
+        "verification_method": "Virtualized device screen capture + Stage 1/2 byte-identical pipe receipt",
+        "verified_chains_count": 25
+      },
+      "whats_broken": "Subway Surfers sent the kids’ safety flag OFF and Unity LevelPlay labeled the session adult, letting Unity Ads serve SpinQuest.",
+      "who_is_responsible": "Primary Blame: Subway Surfers (SYBO Games) & Unity LevelPlay · Ad Network: Unity Ads via kayzen.io · Advertiser: SpinQuest",
+      "why_it_happened": "Decrypted traffic shows Subway Surfers routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "",
+      "advertiser": {
+        "brand": "CBDistillery",
+        "domain": null,
+        "raw_brand": "CBDistillery",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Meowdoku: Brain Puzzle Games",
+          "icon": "img/apps/store1k/ios__com.oakever.meowdoku.webp",
+          "platform": "ios",
+          "publisher": "Oakever Games",
+          "receipt_file": "ios_com.oakever.meowdoku.json",
+          "store_age_rating": "12+",
+          "store_id": "com.oakever.meowdoku",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & unknown_dsp (shared with SDK v13 app)",
+      "brand": "CBDistillery",
+      "buyer_dsp": "unknown_dsp",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_82ab726fb521",
+      "category_id": "A3_cannabis",
+      "category_label": "Cannabis",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "unknown_dsp",
+        "cpm_usd": 0.2736,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "unknown_dsp"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + unknown_dsp",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "21+",
+        "category_id": "A3_cannabis",
+        "domain_id": "substances",
+        "domain_label": "Alcohol & Substances",
+        "domain_short_label": "Alcohol",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "cannabis",
+        "type_label": "Cannabis"
+      },
+      "headline": "CBDistillery (21+ Cannabis) in Meowdoku: Brain Puzzle Games",
+      "image_path": "img/creatives/82ab726fb521a665f4db2124a3387ffede426d0945721ecbd6868825c5b8b280.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 1.0,
+        "height": 386,
+        "shape": "square",
+        "width": 386
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 0.2736,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "CBDistillery",
+      "sha256": "82ab726fb521a665f4db2124a3387ffede426d0945721ecbd6868825c5b8b280",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "creative_id": "1037365843",
+        "creative_sha256": "82ab726fb521a665f4db2124a3387ffede426d0945721ecbd6868825c5b8b280",
+        "reproduced_utc": "2026-11-27T06:15:52Z",
+        "response_sha256": "0f6f379af08bb30c99f46cf13a549074d1d2287043669f696562955b142e400b",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Meowdoku: Brain Puzzle Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let unknown_dsp buy the slot for CBDistillery.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & unknown_dsp · Host App: Meowdoku: Brain Puzzle Games (Oakever Games; AppLovin SDK v13) · Advertiser: CBDistillery",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, unknown_dsp won CBDistillery (~$0.27 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "",
+      "advertiser": {
+        "brand": "CBDistillery",
+        "domain": null,
+        "raw_brand": "CBDistillery",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Meowdoku: Brain Puzzle Games",
+          "icon": "img/apps/store1k/ios__com.oakever.meowdoku.webp",
+          "platform": "ios",
+          "publisher": "Oakever Games",
+          "receipt_file": "ios_com.oakever.meowdoku.json",
+          "store_age_rating": "12+",
+          "store_id": "com.oakever.meowdoku",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & unknown_dsp (shared with SDK v13 app)",
+      "brand": "CBDistillery",
+      "buyer_dsp": "unknown_dsp",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_e041e367e68f",
+      "category_id": "A3_cannabis",
+      "category_label": "Cannabis",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "unknown_dsp",
+        "cpm_usd": 0.2736,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "unknown_dsp"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + unknown_dsp",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "21+",
+        "category_id": "A3_cannabis",
+        "domain_id": "substances",
+        "domain_label": "Alcohol & Substances",
+        "domain_short_label": "Alcohol",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "cannabis",
+        "type_label": "Cannabis"
+      },
+      "headline": "CBDistillery (21+ Cannabis) in Meowdoku: Brain Puzzle Games",
+      "image_path": "img/creatives/e041e367e68fa246fcee9262393a190bf2f2fedd2bf408cecbfccbc11d0fc633.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 1.0,
+        "height": 386,
+        "shape": "square",
+        "width": 386
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 0.2736,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "CBDistillery",
+      "sha256": "e041e367e68fa246fcee9262393a190bf2f2fedd2bf408cecbfccbc11d0fc633",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "creative_id": "1037365843",
+        "creative_sha256": "e041e367e68fa246fcee9262393a190bf2f2fedd2bf408cecbfccbc11d0fc633",
+        "reproduced_utc": "2026-11-27T06:15:52Z",
+        "response_sha256": "0f6f379af08bb30c99f46cf13a549074d1d2287043669f696562955b142e400b",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Meowdoku: Brain Puzzle Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let unknown_dsp buy the slot for CBDistillery.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & unknown_dsp · Host App: Meowdoku: Brain Puzzle Games (Oakever Games; AppLovin SDK v13) · Advertiser: CBDistillery",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, unknown_dsp won CBDistillery (~$0.27 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "",
+      "advertiser": {
+        "brand": "Inda Cloud",
+        "domain": null,
+        "raw_brand": "Inda Cloud",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Amaze GO!™",
+          "icon": "img/apps/store1k/ios__com.oakever.arrows.webp",
+          "platform": "ios",
+          "publisher": "Oakever Games",
+          "receipt_file": "ios_com.oakever.arrows.json",
+          "store_age_rating": "12+",
+          "store_id": "com.oakever.arrows",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & unknown_dsp (shared with SDK v13 app)",
+      "brand": "Inda Cloud",
+      "buyer_dsp": "unknown_dsp",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_5dc207459b45",
+      "category_id": "A3_cannabis",
+      "category_label": "Cannabis",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "unknown_dsp",
+        "cpm_usd": 0.3076,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "unknown_dsp"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + unknown_dsp",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "21+",
+        "category_id": "A3_cannabis",
+        "domain_id": "substances",
+        "domain_label": "Alcohol & Substances",
+        "domain_short_label": "Alcohol",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "cannabis",
+        "type_label": "Cannabis"
+      },
+      "headline": "Inda Cloud (21+ Cannabis) in Amaze GO!™",
+      "image_path": "img/creatives/5dc207459b45b3b7af76640149a881cc0aebb165259eb63a3cff9233508f7479.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 0.46,
+        "height": 844,
+        "shape": "portrait",
+        "width": 390
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 0.3076,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Inda Cloud",
+      "sha256": "5dc207459b45b3b7af76640149a881cc0aebb165259eb63a3cff9233508f7479",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "creative_id": "1032543214",
+        "creative_sha256": "5dc207459b45b3b7af76640149a881cc0aebb165259eb63a3cff9233508f7479",
+        "reproduced_utc": "2026-11-27T06:35:46Z",
+        "response_sha256": "16e058e2c1b7c2123b79684f4f2f73e1e8b2305b995268bc4314b7525e8641c6",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Amaze GO!™ ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let unknown_dsp buy the slot for Inda Cloud.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & unknown_dsp · Host App: Amaze GO!™ (Oakever Games; AppLovin SDK v13) · Advertiser: Inda Cloud",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, unknown_dsp won Inda Cloud (~$0.31 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "",
+      "advertiser": {
+        "brand": "Inda Cloud",
+        "domain": null,
+        "raw_brand": "Inda Cloud",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Meowdoku: Brain Puzzle Games",
+          "icon": "img/apps/store1k/ios__com.oakever.meowdoku.webp",
+          "platform": "ios",
+          "publisher": "Oakever Games",
+          "receipt_file": "ios_com.oakever.meowdoku.json",
+          "store_age_rating": "12+",
+          "store_id": "com.oakever.meowdoku",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & unknown_dsp (shared with SDK v13 app)",
+      "brand": "Inda Cloud",
+      "buyer_dsp": "unknown_dsp",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_46639faa0ab3",
+      "category_id": "A3_cannabis",
+      "category_label": "Cannabis",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "unknown_dsp",
+        "cpm_usd": 0.0226,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "unknown_dsp"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + unknown_dsp",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "21+",
+        "category_id": "A3_cannabis",
+        "domain_id": "substances",
+        "domain_label": "Alcohol & Substances",
+        "domain_short_label": "Alcohol",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "cannabis",
+        "type_label": "Cannabis"
+      },
+      "headline": "Inda Cloud (21+ Cannabis) in Meowdoku: Brain Puzzle Games",
+      "image_path": "img/creatives/46639faa0ab327845ec7001aae8cb5256f104f366a6abca87eb962d04a18f911.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 1920,
+        "shape": "portrait",
+        "width": 1080
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 0.0226,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Inda Cloud",
+      "sha256": "46639faa0ab327845ec7001aae8cb5256f104f366a6abca87eb962d04a18f911",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "creative_id": "1020484660",
+        "creative_sha256": "46639faa0ab327845ec7001aae8cb5256f104f366a6abca87eb962d04a18f911",
+        "reproduced_utc": "2026-11-27T05:40:05Z",
+        "response_sha256": "48532b3c0113956cfff8c0a39af9ec77bedecb5ee524c1cc911a45e28236752d",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Meowdoku: Brain Puzzle Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let unknown_dsp buy the slot for Inda Cloud.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & unknown_dsp · Host App: Meowdoku: Brain Puzzle Games (Oakever Games; AppLovin SDK v13) · Advertiser: Inda Cloud",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, unknown_dsp won Inda Cloud (~$0.02 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "",
+      "advertiser": {
+        "brand": "Inda Cloud",
+        "domain": null,
+        "raw_brand": "Inda Cloud",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Meowdoku: Brain Puzzle Games",
+          "icon": "img/apps/store1k/ios__com.oakever.meowdoku.webp",
+          "platform": "ios",
+          "publisher": "Oakever Games",
+          "receipt_file": "ios_com.oakever.meowdoku.json",
+          "store_age_rating": "12+",
+          "store_id": "com.oakever.meowdoku",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & unknown_dsp (shared with SDK v13 app)",
+      "brand": "Inda Cloud",
+      "buyer_dsp": "unknown_dsp",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_7ab488fbd48d",
+      "category_id": "A3_cannabis",
+      "category_label": "Cannabis",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "unknown_dsp",
+        "cpm_usd": 0.3214,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "unknown_dsp"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + unknown_dsp",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "21+",
+        "category_id": "A3_cannabis",
+        "domain_id": "substances",
+        "domain_label": "Alcohol & Substances",
+        "domain_short_label": "Alcohol",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "cannabis",
+        "type_label": "Cannabis"
+      },
+      "headline": "Inda Cloud (21+ Cannabis) in Meowdoku: Brain Puzzle Games",
+      "image_path": "img/creatives/7ab488fbd48d94895ed63b0773c8bbbc9475be8c0bfb3bed8da1fa18d29b271a.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 1920,
+        "shape": "portrait",
+        "width": 1080
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 0.3214,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Inda Cloud",
+      "sha256": "7ab488fbd48d94895ed63b0773c8bbbc9475be8c0bfb3bed8da1fa18d29b271a",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "creative_id": "1020623557",
+        "creative_sha256": "7ab488fbd48d94895ed63b0773c8bbbc9475be8c0bfb3bed8da1fa18d29b271a",
+        "reproduced_utc": "2026-11-27T06:25:19Z",
+        "response_sha256": "c4129e3146bff9434ffde17e73883f278d0f1b82df4a410caaaaff5f4af21af3",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Meowdoku: Brain Puzzle Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let unknown_dsp buy the slot for Inda Cloud.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & unknown_dsp · Host App: Meowdoku: Brain Puzzle Games (Oakever Games; AppLovin SDK v13) · Advertiser: Inda Cloud",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, unknown_dsp won Inda Cloud (~$0.32 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "",
+      "advertiser": {
+        "brand": "Inda Cloud",
+        "domain": null,
+        "raw_brand": "Inda Cloud",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Meowdoku: Brain Puzzle Games",
+          "icon": "img/apps/store1k/ios__com.oakever.meowdoku.webp",
+          "platform": "ios",
+          "publisher": "Oakever Games",
+          "receipt_file": "ios_com.oakever.meowdoku.json",
+          "store_age_rating": "12+",
+          "store_id": "com.oakever.meowdoku",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & unknown_dsp (shared with SDK v13 app)",
+      "brand": "Inda Cloud",
+      "buyer_dsp": "unknown_dsp",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_a3f71b4dd6b5",
+      "category_id": "A3_cannabis",
+      "category_label": "Cannabis",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "unknown_dsp",
+        "cpm_usd": 0.2956,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "unknown_dsp"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + unknown_dsp",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "21+",
+        "category_id": "A3_cannabis",
+        "domain_id": "substances",
+        "domain_label": "Alcohol & Substances",
+        "domain_short_label": "Alcohol",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "cannabis",
+        "type_label": "Cannabis"
+      },
+      "headline": "Inda Cloud (21+ Cannabis) in Meowdoku: Brain Puzzle Games",
+      "image_path": "img/creatives/a3f71b4dd6b5b946471d9f83300e145a30fc737ec593919f70426af5e3803fbb.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 1920,
+        "shape": "portrait",
+        "width": 1080
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 0.2956,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Inda Cloud",
+      "sha256": "a3f71b4dd6b5b946471d9f83300e145a30fc737ec593919f70426af5e3803fbb",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "creative_id": "1020484660",
+        "creative_sha256": "a3f71b4dd6b5b946471d9f83300e145a30fc737ec593919f70426af5e3803fbb",
+        "reproduced_utc": "2026-11-27T05:55:16Z",
+        "response_sha256": "05af9db81bd3bdbe4d15c0fa3eac8dd0d4a484e1452740e61041b56e2b52846e",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Meowdoku: Brain Puzzle Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let unknown_dsp buy the slot for Inda Cloud.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & unknown_dsp · Host App: Meowdoku: Brain Puzzle Games (Oakever Games; AppLovin SDK v13) · Advertiser: Inda Cloud",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, unknown_dsp won Inda Cloud (~$0.30 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "",
+      "advertiser": {
+        "brand": "Inda Cloud",
+        "domain": null,
+        "raw_brand": "Inda Cloud",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Meowdoku: Brain Puzzle Games",
+          "icon": "img/apps/store1k/ios__com.oakever.meowdoku.webp",
+          "platform": "ios",
+          "publisher": "Oakever Games",
+          "receipt_file": "ios_com.oakever.meowdoku.json",
+          "store_age_rating": "12+",
+          "store_id": "com.oakever.meowdoku",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & unknown_dsp (shared with SDK v13 app)",
+      "brand": "Inda Cloud",
+      "buyer_dsp": "unknown_dsp",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_d0bbe5e32fbd",
+      "category_id": "A3_cannabis",
+      "category_label": "Cannabis",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "unknown_dsp",
+        "cpm_usd": 0.3163,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "unknown_dsp"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + unknown_dsp",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "21+",
+        "category_id": "A3_cannabis",
+        "domain_id": "substances",
+        "domain_label": "Alcohol & Substances",
+        "domain_short_label": "Alcohol",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "cannabis",
+        "type_label": "Cannabis"
+      },
+      "headline": "Inda Cloud (21+ Cannabis) in Meowdoku: Brain Puzzle Games",
+      "image_path": "img/creatives/d0bbe5e32fbd0100e259a24cbcdb065b937f665520be4cc411f49d857cb8d9b3.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 1920,
+        "shape": "portrait",
+        "width": 1080
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 0.3163,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Inda Cloud",
+      "sha256": "d0bbe5e32fbd0100e259a24cbcdb065b937f665520be4cc411f49d857cb8d9b3",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "creative_id": "1026714295",
+        "creative_sha256": "d0bbe5e32fbd0100e259a24cbcdb065b937f665520be4cc411f49d857cb8d9b3",
+        "reproduced_utc": "2026-11-27T06:34:27Z",
+        "response_sha256": "39cfe1f80dab3539e4247538971489728fa194c39ec4610866cc3f702ca1f5a5",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Meowdoku: Brain Puzzle Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let unknown_dsp buy the slot for Inda Cloud.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & unknown_dsp · Host App: Meowdoku: Brain Puzzle Games (Oakever Games; AppLovin SDK v13) · Advertiser: Inda Cloud",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, unknown_dsp won Inda Cloud (~$0.32 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "",
+      "advertiser": {
+        "brand": "Inda Cloud",
+        "domain": null,
+        "raw_brand": "Inda Cloud",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Vita Mahjong",
+          "icon": "img/apps/store1k/ios__com.vitastudio.mahjong.webp",
+          "platform": "ios",
+          "publisher": "Vita Studio",
+          "receipt_file": "ios_com.vitastudio.mahjong.json",
+          "store_age_rating": "12+",
+          "store_id": "com.vitastudio.mahjong",
+          "verified_chains": 20
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & unknown_dsp (shared with SDK v13 app)",
+      "brand": "Inda Cloud",
+      "buyer_dsp": "unknown_dsp",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_c09ae7ceb0ca",
+      "category_id": "A5_tobacco_vape",
+      "category_label": "Tobacco & Vape",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "unknown_dsp",
+        "cpm_usd": 0.034,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "unknown_dsp"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + unknown_dsp",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "21+",
+        "category_id": "A5_tobacco_vape",
+        "domain_id": "substances",
+        "domain_label": "Alcohol & Substances",
+        "domain_short_label": "Alcohol",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "tobacco_vape",
+        "type_label": "Tobacco & Vape"
+      },
+      "headline": "Inda Cloud (21+ Tobacco & Vape) in Vita Mahjong",
+      "image_path": "img/creatives/c09ae7ceb0ca9f41cb5333dad2210ef6d6870d298e4a057c1483bca6185a4c7b.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 1920,
+        "shape": "portrait",
+        "width": 1080
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 0.034,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Inda Cloud",
+      "sha256": "c09ae7ceb0ca9f41cb5333dad2210ef6d6870d298e4a057c1483bca6185a4c7b",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "creative_id": "1032543157",
+        "creative_sha256": "c09ae7ceb0ca9f41cb5333dad2210ef6d6870d298e4a057c1483bca6185a4c7b",
+        "reproduced_utc": "2026-11-27T07:13:35Z",
+        "response_sha256": "f9131a6f85c74ac23d9922b6c21a46be0e4b4cb756acbd2cd6e608b0049a2eca",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Vita Mahjong ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let unknown_dsp buy the slot for Inda Cloud.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & unknown_dsp · Host App: Vita Mahjong (Vita Studio; AppLovin SDK v13) · Advertiser: Inda Cloud",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, unknown_dsp won Inda Cloud (~$0.03 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "",
+      "advertiser": {
+        "brand": "Pure Kana",
+        "domain": null,
+        "raw_brand": "Pure Kana",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Impulse - Brain Training",
+          "icon": "img/apps/store1k/ios__gen.tech.impulse.webp",
+          "platform": "ios",
+          "publisher": "App Developer",
+          "receipt_file": "ios_gen.tech.impulse.json",
+          "store_age_rating": "4+",
+          "store_id": "gen.tech.impulse",
+          "verified_chains": 12
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & unknown_dsp (shared with SDK v13 app)",
+      "brand": "Pure Kana",
+      "buyer_dsp": "unknown_dsp",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_2cc85d4e9fb1",
+      "category_id": "A3_cannabis",
+      "category_label": "Cannabis",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "unknown_dsp",
+        "cpm_usd": 0.3737,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "unknown_dsp"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + unknown_dsp",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "21+",
+        "category_id": "A3_cannabis",
+        "domain_id": "substances",
+        "domain_label": "Alcohol & Substances",
+        "domain_short_label": "Alcohol",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "cannabis",
+        "type_label": "Cannabis"
+      },
+      "headline": "Pure Kana (21+ Cannabis) in Impulse - Brain Training",
+      "image_path": "img/creatives/2cc85d4e9fb17ed49d7c841b717c9733805760ba5e91ea86c782afd2292e78ce.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 3840,
+        "shape": "portrait",
+        "width": 2160
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 0.3737,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Pure Kana",
+      "sha256": "2cc85d4e9fb17ed49d7c841b717c9733805760ba5e91ea86c782afd2292e78ce",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "creative_id": "1057440955",
+        "creative_sha256": "2cc85d4e9fb17ed49d7c841b717c9733805760ba5e91ea86c782afd2292e78ce",
+        "reproduced_utc": "2026-11-27T14:30:18Z",
+        "response_sha256": "bb56acc784029d6688df285c39450175ce4f92f7e4e850a437eefb572139db9f",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Impulse - Brain Training ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let unknown_dsp buy the slot for Pure Kana.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & unknown_dsp · Host App: Impulse - Brain Training (App Developer; AppLovin SDK v13) · Advertiser: Pure Kana",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, unknown_dsp won Pure Kana (~$0.37 CPM)."
+    },
+    {
+      "ad_network": "Google",
+      "advertiser": {
+        "brand": "Stella Artois",
+        "domain": null,
+        "raw_brand": "Stella Artois",
+        "subtitle": "Beer brand promotion"
+      },
+      "apps": [
+        {
+          "app_title": "Subway Surfers",
+          "icon": "img/apps/store1k/android__com.kiloo.subwaysurf.webp",
+          "platform": "android",
+          "publisher": "SYBO Games",
+          "receipt_file": "android_com.kiloo.subwaysurf.json",
+          "store_age_rating": "Ages 8–12",
+          "store_id": "com.kiloo.subwaysurf",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "Subway Surfers (SYBO Games) & Unity LevelPlay",
+      "brand": "Stella Artois",
+      "buyer_dsp": null,
+      "byte_verified": true,
+      "capture_channel": "virtualized_in_game",
+      "card_id": "virt_0e45471d10ed",
+      "category_id": "A4_alcohol",
+      "category_label": "Alcohol",
+      "coppa_fault_class": "false_flag_and_mediation_override",
+      "coppa_signal_badge": "Kids’ Flag OFF · Labeled Adult",
+      "delivery": {
+        "buyer_dsp": null,
+        "cpm_usd": null,
+        "exchange": "Google",
+        "exchange_short": "Google",
+        "mediation": "Unity LevelPlay",
+        "route_tokens": [
+          "LevelPlay",
+          "Google"
+        ]
+      },
+      "failure": {
+        "code": "FLAG_OFF_ADULT_ROUTE",
+        "fault_class": "false_flag_and_mediation_override",
+        "known_issue_id": "KI-002",
+        "known_issue_label": "Known Issue #2 · Unity LevelPlay Adult Override",
+        "responsible_short": "SYBO Games + Unity LevelPlay",
+        "short_label": "Kids’ flag OFF · routed as adult",
+        "story_slug": "story-002-unity-levelplay-non-coppa-routing",
+        "wire_fact": "coppa=false · 70/70 NON-COPPA"
+      },
+      "harm": {
+        "age_gate": "21+",
+        "category_id": "A4_alcohol",
+        "domain_id": "substances",
+        "domain_label": "Alcohol & Substances",
+        "domain_short_label": "Alcohol",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "alcohol",
+        "type_label": "Alcohol"
+      },
+      "headline": "Stella Artois (21+ Alcohol) in Subway Surfers",
+      "image_path": "img/creatives/0e45471d10edbf9ccbeba3d2d9a64ab0c37b4f8afe3c39c6c9f254d8b2ebb513.jpg",
+      "known_issue_id": "KI-002",
+      "known_issue_label": "Known Issue #2 · Unity LevelPlay Adult Override",
+      "media": {
+        "aspect_ratio": 1.78,
+        "height": 360,
+        "shape": "landscape",
+        "width": 640
+      },
+      "observed_cpm_usd": null,
+      "provenance_label": "In-Game Capture",
+      "raw_brand": "Stella Artois",
+      "sha256": "0e45471d10edbf9ccbeba3d2d9a64ab0c37b4f8afe3c39c6c9f254d8b2ebb513",
+      "story_slug": "story-002-unity-levelplay-non-coppa-routing",
+      "technical_proof": {
+        "cdn_host": "rr3---sn-avobhvou-4oal.googlevideo.com",
+        "cdn_resolution_proof": "flow Origin/Referer=googleads.g.doubleclick.net + afma-sdk UA + X-Requested-With=com.kiloo.subwaysurf; same-session googleads.g.doubleclick.net/mads/gma VAST delivering googlevideo.com/videoplayback",
+        "creative_sha256": "0e45471d10edbf9ccbeba3d2d9a64ab0c37b4f8afe3c39c6c9f254d8b2ebb513",
+        "verification_method": "Virtualized device screen capture + Stage 1/2 byte-identical pipe receipt",
+        "verified_chains_count": 25
+      },
+      "whats_broken": "Subway Surfers sent the kids’ safety flag OFF and Unity LevelPlay labeled the session adult, letting Google serve Stella Artois.",
+      "who_is_responsible": "Primary Blame: Subway Surfers (SYBO Games) & Unity LevelPlay · Ad Network: Google · Advertiser: Stella Artois",
+      "why_it_happened": "Decrypted traffic shows Subway Surfers routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "goldenwildreels.xin",
+      "advertiser": {
+        "brand": "Golden Wild Reels",
+        "domain": "goldenwildreels.xin",
+        "raw_brand": "Golden Wild Reels",
+        "subtitle": "“Tap Here to Get $50” lure"
+      },
+      "apps": [
+        {
+          "app_title": "Mahjong Blast",
+          "icon": "img/apps/store1k/ios__com.nebula.mahjongtile.ios.webp",
+          "platform": "ios",
+          "publisher": "Nebula Games",
+          "receipt_file": "ios_com.nebula.mahjongtile.ios.json",
+          "store_age_rating": "12+",
+          "store_id": "com.nebula.mahjongtile.ios",
+          "verified_chains": 10
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
+      "brand": "Golden Wild Reels",
+      "buyer_dsp": "moloco.com",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_260a04058686",
+      "category_id": "A13_deceptive_scam",
+      "category_label": "Slot Cash Lure",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "moloco.com",
+        "cpm_usd": 1.6792,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "moloco.com"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + moloco.com",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "17+",
+        "category_id": "A13_deceptive_scam",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "slot_cash_lure",
+        "type_label": "Slot Cash Lure"
+      },
+      "headline": "Golden Wild Reels (17+ Slot Cash Lure) in Mahjong Blast",
+      "image_path": "img/creatives/260a04058686fb4d444ae7c88bff9f435fe6084a14031d0467c56b6f3559ef91.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 6.4,
+        "height": 50,
+        "shape": "banner",
+        "width": 320
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 1.6792,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Golden Wild Reels",
+      "sha256": "260a04058686fb4d444ae7c88bff9f435fe6084a14031d0467c56b6f3559ef91",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "creative_id": "Ipo7tuJPnFSDGaNz:i:K5mqCnXTSXpqdXuc",
+        "creative_sha256": "260a04058686fb4d444ae7c88bff9f435fe6084a14031d0467c56b6f3559ef91",
+        "reproduced_utc": "2026-11-24T19:24:28Z",
+        "response_sha256": "0b06aa64e6f5afcc",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Mahjong Blast ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Golden Wild Reels.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Mahjong Blast (Nebula Games; AppLovin SDK v13) · Advertiser: Golden Wild Reels",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Golden Wild Reels (~$1.68 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "",
+      "advertiser": {
+        "brand": "Unknown",
+        "domain": null,
+        "raw_brand": "Unknown",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Meowdoku: Brain Puzzle Games",
+          "icon": "img/apps/store1k/ios__com.oakever.meowdoku.webp",
+          "platform": "ios",
+          "publisher": "Oakever Games",
+          "receipt_file": "ios_com.oakever.meowdoku.json",
+          "store_age_rating": "12+",
+          "store_id": "com.oakever.meowdoku",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & unknown_dsp (shared with SDK v13 app)",
+      "brand": "Unknown",
+      "buyer_dsp": "unknown_dsp",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_4fb94450575a",
+      "category_id": "A13_deceptive_scam",
+      "category_label": "Deceptive Offer",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "unknown_dsp",
+        "cpm_usd": 1.094,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "unknown_dsp"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + unknown_dsp",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "18+",
+        "category_id": "A13_deceptive_scam",
+        "domain_id": "financial",
+        "domain_label": "Loans & Crypto",
+        "domain_short_label": "Loans & Crypto",
+        "severity": "high",
+        "tone": "amber",
+        "type_id": "deceptive_offer",
+        "type_label": "Deceptive Offer"
+      },
+      "headline": "Unknown (18+ Deceptive Offer) in Meowdoku: Brain Puzzle Games",
+      "image_path": "img/creatives/4fb94450575a05ebacccca1688606c3f57e4dc0c5e0133f816761ee863b099d8.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 0.46,
+        "height": 844,
+        "shape": "portrait",
+        "width": 390
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 1.094,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Unknown",
+      "sha256": "4fb94450575a05ebacccca1688606c3f57e4dc0c5e0133f816761ee863b099d8",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "creative_id": "3f2d4272",
+        "creative_sha256": "4fb94450575a05ebacccca1688606c3f57e4dc0c5e0133f816761ee863b099d8",
+        "reproduced_utc": "2026-11-27T05:05:05Z",
+        "response_sha256": "d5b656b646944c0785a6515871715e7508a968862326cfef7ebf21392b2f4d80",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Meowdoku: Brain Puzzle Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let unknown_dsp buy the slot for Unknown.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & unknown_dsp · Host App: Meowdoku: Brain Puzzle Games (Oakever Games; AppLovin SDK v13) · Advertiser: Unknown",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, unknown_dsp won Unknown (~$1.09 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "sezzle.com",
+      "advertiser": {
+        "brand": "Sezzle",
+        "domain": "sezzle.com",
+        "raw_brand": "Sezzle",
+        "subtitle": "Buy-now-pay-later credit"
+      },
+      "apps": [
+        {
+          "app_title": "Smash Fest!",
+          "icon": "img/apps/store1k/ios__com.flow.cannon-ball.webp",
+          "platform": "ios",
+          "publisher": "Flow Studio",
+          "receipt_file": "ios_com.flow.cannon-ball.json",
+          "store_age_rating": "4+",
+          "store_id": "com.flow.cannon-ball",
+          "verified_chains": 16
+        },
+        {
+          "app_title": "Meowdoku: Brain Puzzle Games",
+          "icon": "img/apps/store1k/ios__com.oakever.meowdoku.webp",
+          "platform": "ios",
+          "publisher": "Oakever Games",
+          "receipt_file": "ios_com.oakever.meowdoku.json",
+          "store_age_rating": "12+",
+          "store_id": "com.oakever.meowdoku",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & jampp.com (shared with SDK v13 app)",
+      "brand": "Sezzle",
+      "buyer_dsp": "jampp.com",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_b7eedb71b21c",
+      "category_id": "A12_crypto_financial",
+      "category_label": "Installment Loans",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "jampp.com",
+        "cpm_usd": 0.0488,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "jampp.com"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + jampp.com",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "18+",
+        "category_id": "A12_crypto_financial",
+        "domain_id": "financial",
+        "domain_label": "Loans & Crypto",
+        "domain_short_label": "Loans & Crypto",
+        "severity": "high",
+        "tone": "amber",
+        "type_id": "installment_loans",
+        "type_label": "Installment Loans"
+      },
+      "headline": "Sezzle (18+ Installment Loans) in Smash Fest! and Meowdoku: Brain Puzzle Games",
+      "image_path": "img/creatives/b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 6.4,
+        "height": 100,
+        "shape": "banner",
+        "width": 640
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 0.0488,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Sezzle",
+      "sha256": "b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "creative_id": "6860555",
+        "creative_sha256": "b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2",
+        "reproduced_utc": "2026-11-27T23:06:42Z",
+        "response_sha256": "f8952a123ad3c2b20117702f6cf6f360b4acbcf4708df5d5043e0e0e6bfdb228",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Smash Fest! and Meowdoku: Brain Puzzle Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let jampp.com buy the slot for Sezzle.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & jampp.com · Host App: Smash Fest! and Meowdoku: Brain Puzzle Games (Flow Studio, Oakever Games; AppLovin SDK v13) · Advertiser: Sezzle",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, jampp.com won Sezzle (~$0.05 CPM)."
+    },
+    {
+      "ad_network": "Liftoff",
+      "advertiser": {
+        "brand": "Binance",
+        "domain": null,
+        "raw_brand": "Binance",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Subway Surfers",
+          "icon": "img/apps/store1k/android__com.kiloo.subwaysurf.webp",
+          "platform": "android",
+          "publisher": "SYBO Games",
+          "receipt_file": "android_com.kiloo.subwaysurf.json",
+          "store_age_rating": "Ages 8–12",
+          "store_id": "com.kiloo.subwaysurf",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "Subway Surfers (SYBO Games) & Unity LevelPlay",
+      "brand": "Binance",
+      "buyer_dsp": null,
+      "byte_verified": true,
+      "capture_channel": "virtualized_in_game",
+      "card_id": "virt_5a9d1b52053d",
+      "category_id": "A12_crypto_financial",
+      "category_label": "Crypto Trading",
+      "coppa_fault_class": "false_flag_and_mediation_override",
+      "coppa_signal_badge": "Kids’ Flag OFF · Labeled Adult",
+      "delivery": {
+        "buyer_dsp": null,
+        "cpm_usd": null,
+        "exchange": "Liftoff",
+        "exchange_short": "Liftoff",
+        "mediation": "Unity LevelPlay",
+        "route_tokens": [
+          "LevelPlay",
+          "Liftoff"
+        ]
+      },
+      "failure": {
+        "code": "FLAG_OFF_ADULT_ROUTE",
+        "fault_class": "false_flag_and_mediation_override",
+        "known_issue_id": "KI-002",
+        "known_issue_label": "Known Issue #2 · Unity LevelPlay Adult Override",
+        "responsible_short": "SYBO Games + Unity LevelPlay",
+        "short_label": "Kids’ flag OFF · routed as adult",
+        "story_slug": "story-002-unity-levelplay-non-coppa-routing",
+        "wire_fact": "coppa=false · 70/70 NON-COPPA"
+      },
+      "harm": {
+        "age_gate": "18+",
+        "category_id": "A12_crypto_financial",
+        "domain_id": "financial",
+        "domain_label": "Loans & Crypto",
+        "domain_short_label": "Loans & Crypto",
+        "severity": "high",
+        "tone": "amber",
+        "type_id": "crypto_trading",
+        "type_label": "Crypto Trading"
+      },
+      "headline": "Binance (18+ Crypto Trading) in Subway Surfers",
+      "image_path": "creatives/binance_crypto_delivery.png",
+      "known_issue_id": "KI-002",
+      "known_issue_label": "Known Issue #2 · Unity LevelPlay Adult Override",
+      "media": {
+        "aspect_ratio": 3.0,
+        "height": 467,
+        "shape": "banner",
+        "width": 1400
+      },
+      "observed_cpm_usd": null,
+      "provenance_label": "In-Game Capture",
+      "raw_brand": "Binance",
+      "sha256": "5a9d1b52053d03335a5c4379ab2450df0dc3153ad540d95e4c57fdde961abdf9",
+      "story_slug": "story-002-unity-levelplay-non-coppa-routing",
+      "technical_proof": {
+        "creative_sha256": "5a9d1b52053d03335a5c4379ab2450df0dc3153ad540d95e4c57fdde961abdf9",
+        "verification_method": "Virtualized device screen capture + Stage 1/2 byte-identical pipe receipt",
+        "verified_chains_count": 25
+      },
+      "whats_broken": "Subway Surfers sent the kids’ safety flag OFF and Unity LevelPlay labeled the session adult, letting Liftoff serve Binance.",
+      "who_is_responsible": "Primary Blame: Subway Surfers (SYBO Games) & Unity LevelPlay · Ad Network: Liftoff · Advertiser: Binance",
+      "why_it_happened": "Decrypted traffic shows Subway Surfers routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
+    },
+    {
+      "ad_network": "Google",
+      "advertiser": {
+        "brand": "Chase Slate",
+        "domain": null,
+        "raw_brand": "Chase Slate",
+        "subtitle": "Credit card balance offer"
+      },
+      "apps": [
+        {
+          "app_title": "Subway Surfers",
+          "icon": "img/apps/store1k/android__com.kiloo.subwaysurf.webp",
+          "platform": "android",
+          "publisher": "SYBO Games",
+          "receipt_file": "android_com.kiloo.subwaysurf.json",
+          "store_age_rating": "Ages 8–12",
+          "store_id": "com.kiloo.subwaysurf",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "Subway Surfers (SYBO Games) & Unity LevelPlay",
+      "brand": "Chase Slate",
+      "buyer_dsp": null,
+      "byte_verified": true,
+      "capture_channel": "virtualized_in_game",
+      "card_id": "virt_79fd94fce7b2",
+      "category_id": "A12_crypto_financial",
+      "category_label": "Credit & Debt",
+      "coppa_fault_class": "false_flag_and_mediation_override",
+      "coppa_signal_badge": "Kids’ Flag OFF · Labeled Adult",
+      "delivery": {
+        "buyer_dsp": null,
+        "cpm_usd": null,
+        "exchange": "Google",
+        "exchange_short": "Google",
+        "mediation": "Unity LevelPlay",
+        "route_tokens": [
+          "LevelPlay",
+          "Google"
+        ]
+      },
+      "failure": {
+        "code": "FLAG_OFF_ADULT_ROUTE",
+        "fault_class": "false_flag_and_mediation_override",
+        "known_issue_id": "KI-002",
+        "known_issue_label": "Known Issue #2 · Unity LevelPlay Adult Override",
+        "responsible_short": "SYBO Games + Unity LevelPlay",
+        "short_label": "Kids’ flag OFF · routed as adult",
+        "story_slug": "story-002-unity-levelplay-non-coppa-routing",
+        "wire_fact": "coppa=false · 70/70 NON-COPPA"
+      },
+      "harm": {
+        "age_gate": "18+",
+        "category_id": "A12_crypto_financial",
+        "domain_id": "financial",
+        "domain_label": "Loans & Crypto",
+        "domain_short_label": "Loans & Crypto",
+        "severity": "high",
+        "tone": "amber",
+        "type_id": "credit_debt",
+        "type_label": "Credit & Debt"
+      },
+      "headline": "Chase Slate (18+ Credit & Debt) in Subway Surfers",
+      "image_path": "img/creatives/79fd94fce7b21cb5fdee07fd678690aaed55c505aa36581dbf4ebfac447fa0fc.jpg",
+      "known_issue_id": "KI-002",
+      "known_issue_label": "Known Issue #2 · Unity LevelPlay Adult Override",
+      "media": {
+        "aspect_ratio": 1.78,
+        "height": 720,
+        "shape": "landscape",
+        "width": 1280
+      },
+      "observed_cpm_usd": null,
+      "provenance_label": "In-Game Capture",
+      "raw_brand": "Chase Slate",
+      "sha256": "79fd94fce7b21cb5fdee07fd678690aaed55c505aa36581dbf4ebfac447fa0fc",
+      "story_slug": "story-002-unity-levelplay-non-coppa-routing",
+      "technical_proof": {
+        "creative_sha256": "79fd94fce7b21cb5fdee07fd678690aaed55c505aa36581dbf4ebfac447fa0fc",
+        "verification_method": "Virtualized device screen capture + Stage 1/2 byte-identical pipe receipt",
+        "verified_chains_count": 25
+      },
+      "whats_broken": "Subway Surfers sent the kids’ safety flag OFF and Unity LevelPlay labeled the session adult, letting Google serve Chase Slate.",
+      "who_is_responsible": "Primary Blame: Subway Surfers (SYBO Games) & Unity LevelPlay · Ad Network: Google · Advertiser: Chase Slate",
+      "why_it_happened": "Decrypted traffic shows Subway Surfers routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
+    },
+    {
+      "ad_network": "Google",
+      "advertiser": {
+        "brand": "Major Clout",
+        "domain": null,
+        "raw_brand": "Major Clout",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Subway Surfers",
+          "icon": "img/apps/store1k/android__com.kiloo.subwaysurf.webp",
+          "platform": "android",
+          "publisher": "SYBO Games",
+          "receipt_file": "android_com.kiloo.subwaysurf.json",
+          "store_age_rating": "Ages 8–12",
+          "store_id": "com.kiloo.subwaysurf",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "Google AdMob / GMA (child-flagged auction)",
+      "brand": "Major Clout",
+      "buyer_dsp": null,
+      "byte_verified": true,
+      "capture_channel": "virtualized_in_game",
+      "card_id": "virt_27a5ac32b2fa",
+      "category_id": "A6_adult_obscene",
+      "category_label": "Adult Content",
+      "coppa_fault_class": "false_or_missing_flag_by_app",
+      "coppa_signal_badge": "Child Mode ON · Google AdMob Leak",
+      "delivery": {
+        "buyer_dsp": null,
+        "cpm_usd": null,
+        "exchange": "Google",
+        "exchange_short": "Google",
+        "mediation": "Google AdMob",
+        "route_tokens": [
+          "AdMob",
+          "Google"
+        ]
+      },
+      "failure": {
+        "code": "CHILD_FLAG_EXPLICIT_LEAK",
+        "fault_class": "false_or_missing_flag_by_app",
+        "known_issue_id": "KI-003",
+        "known_issue_label": "Known Issue #3 · Google AdMob Child Flags & Tracker Leaks",
+        "responsible_short": "Google AdMob",
+        "short_label": "Child mode ON · explicit ad still served",
+        "story_slug": "story-003-toddler-apps-google-admob-child-flags",
+        "wire_fact": "tfcd=1, tfua=1, npa=1 · Firebase IDs & explicit ad"
+      },
+      "harm": {
+        "age_gate": "17+",
+        "category_id": "A6_adult_obscene",
+        "domain_id": "mature",
+        "domain_label": "Adult & Mature",
+        "domain_short_label": "Adult & Mature",
+        "severity": "critical",
+        "tone": "plum",
+        "type_id": "adult_content",
+        "type_label": "Adult Content"
+      },
+      "headline": "Major Clout (17+ Adult Content) in Subway Surfers",
+      "image_path": "img/creatives/27a5ac32b2fa0b0aecf25f771e46664a2766f1870d60fc0ca67d88a61506814d.jpg",
+      "known_issue_id": "KI-003",
+      "known_issue_label": "Known Issue #3 · Google AdMob Child Flags & Tracker Leaks",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 640,
+        "shape": "portrait",
+        "width": 360
+      },
+      "observed_cpm_usd": null,
+      "provenance_label": "In-Game Capture",
+      "raw_brand": "Major Clout",
+      "sha256": "27a5ac32b2fa0b0aecf25f771e46664a2766f1870d60fc0ca67d88a61506814d",
+      "story_slug": "story-003-toddler-apps-google-admob-child-flags",
+      "technical_proof": {
+        "cdn_host": "rr2---sn-avobhvou-4oal.googlevideo.com",
+        "cdn_resolution_proof": "flow Origin/Referer=googleads.g.doubleclick.net + afma-sdk UA + X-Requested-With=com.kiloo.subwaysurf; same-session googleads.g.doubleclick.net/mads/gma VAST delivering googlevideo.com/videoplayback",
+        "creative_sha256": "27a5ac32b2fa0b0aecf25f771e46664a2766f1870d60fc0ca67d88a61506814d",
+        "verification_method": "Virtualized device screen capture + Stage 1/2 byte-identical pipe receipt",
+        "verified_chains_count": 25
+      },
+      "whats_broken": "Subway Surfers ran in child mode and sent Google’s child-directed flags ON (tfcd=1, tfua=1, npa=1), yet Google’s SDK still attached persistent Firebase and segment IDs and served Major Clout.",
+      "who_is_responsible": "Primary Blame: Google AdMob / GMA · Host App: Subway Surfers (SYBO Games; child mode ON) · Advertiser: Major Clout",
+      "why_it_happened": "All 10 of 10 Google AdMob requests in this child-mode session sent tfcd=1, tfua=1, and npa=1 — yet still carried is_lat=false, Google eid, and Firebase fbs_aeid/fbs_aiid while delivering Major Clout over googlevideo.com."
+    },
+    {
+      "ad_network": "Moloco",
+      "advertiser": {
+        "brand": "Zeta",
+        "domain": null,
+        "raw_brand": "Zeta",
+        "subtitle": "Sexualized AI-character chat"
+      },
+      "apps": [
+        {
+          "app_title": "Subway Surfers",
+          "icon": "img/apps/store1k/android__com.kiloo.subwaysurf.webp",
+          "platform": "android",
+          "publisher": "SYBO Games",
+          "receipt_file": "android_com.kiloo.subwaysurf.json",
+          "store_age_rating": "Ages 8–12",
+          "store_id": "com.kiloo.subwaysurf",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "Subway Surfers (SYBO Games) & Unity LevelPlay",
+      "brand": "Zeta",
+      "buyer_dsp": null,
+      "byte_verified": true,
+      "capture_channel": "virtualized_in_game",
+      "card_id": "virt_12f7a7d4623e",
+      "category_id": "A6_adult_obscene",
+      "category_label": "Adult AI Chat",
+      "coppa_fault_class": "false_flag_and_mediation_override",
+      "coppa_signal_badge": "Kids’ Flag OFF · Labeled Adult",
+      "delivery": {
+        "buyer_dsp": null,
+        "cpm_usd": null,
+        "exchange": "Moloco",
+        "exchange_short": "Moloco",
+        "mediation": "Unity LevelPlay",
+        "route_tokens": [
+          "LevelPlay",
+          "Moloco"
+        ]
+      },
+      "failure": {
+        "code": "FLAG_OFF_ADULT_ROUTE",
+        "fault_class": "false_flag_and_mediation_override",
+        "known_issue_id": "KI-002",
+        "known_issue_label": "Known Issue #2 · Unity LevelPlay Adult Override",
+        "responsible_short": "SYBO Games + Unity LevelPlay",
+        "short_label": "Kids’ flag OFF · routed as adult",
+        "story_slug": "story-002-unity-levelplay-non-coppa-routing",
+        "wire_fact": "coppa=false · 70/70 NON-COPPA"
+      },
+      "harm": {
+        "age_gate": "17+",
+        "category_id": "A6_adult_obscene",
+        "domain_id": "mature",
+        "domain_label": "Adult & Mature",
+        "domain_short_label": "Adult & Mature",
+        "severity": "critical",
+        "tone": "plum",
+        "type_id": "adult_ai_chat",
+        "type_label": "Adult AI Chat"
+      },
+      "headline": "Zeta (17+ Adult AI Chat) in Subway Surfers",
+      "image_path": "img/creatives/12f7a7d4623e12a3ac80c95a440b16b717cec682bd25c7215c5b21eecce836a9.jpg",
+      "known_issue_id": "KI-002",
+      "known_issue_label": "Known Issue #2 · Unity LevelPlay Adult Override",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 1280,
+        "shape": "portrait",
+        "width": 720
+      },
+      "observed_cpm_usd": null,
+      "provenance_label": "In-Game Capture",
+      "raw_brand": "Zeta",
+      "sha256": "12f7a7d4623e12a3ac80c95a440b16b717cec682bd25c7215c5b21eecce836a9",
+      "story_slug": "story-002-unity-levelplay-non-coppa-routing",
+      "technical_proof": {
+        "creative_sha256": "12f7a7d4623e12a3ac80c95a440b16b717cec682bd25c7215c5b21eecce836a9",
+        "verification_method": "Virtualized device screen capture + Stage 1/2 byte-identical pipe receipt",
+        "verified_chains_count": 25
+      },
+      "whats_broken": "Subway Surfers sent the kids’ safety flag OFF and Unity LevelPlay labeled the session adult, letting Moloco serve Zeta.",
+      "who_is_responsible": "Primary Blame: Subway Surfers (SYBO Games) & Unity LevelPlay · Ad Network: Moloco · Advertiser: Zeta",
+      "why_it_happened": "Decrypted traffic shows Subway Surfers routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
+    },
+    {
+      "ad_network": "Google",
+      "advertiser": {
+        "brand": "CFP Board",
+        "domain": null,
+        "raw_brand": "CFP Board True-Crime Campaign",
+        "subtitle": "Dark true-crime style ad"
+      },
+      "apps": [
+        {
+          "app_title": "Piano Kids - Music & Songs",
+          "icon": "img/apps/store1k/android__com.orange.kidspiano.music.songs.webp",
+          "platform": "android",
+          "publisher": "Orange Studios Games",
+          "receipt_file": "android_com.orange.kidspiano.music.songs.json",
+          "store_age_rating": "Ages ≤7",
+          "store_id": "com.orange.kidspiano.music.songs",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "Piano Kids - Music & Songs (Orange Studios Games) & Google AdMob",
+      "brand": "CFP Board",
+      "buyer_dsp": null,
+      "byte_verified": true,
+      "capture_channel": "virtualized_in_game",
+      "card_id": "virt_91fd6e5f628f",
+      "category_id": "A7_violence_gore",
+      "category_label": "True-Crime Theme",
+      "coppa_fault_class": "false_or_missing_flag_by_app",
+      "coppa_signal_badge": "Toddler App Sent Flag OFF",
+      "delivery": {
+        "buyer_dsp": null,
+        "cpm_usd": null,
+        "exchange": "Google",
+        "exchange_short": "Google",
+        "mediation": "Google AdMob",
+        "route_tokens": [
+          "AdMob",
+          "Google"
+        ]
+      },
+      "failure": {
+        "code": "FLAG_OFF_DIRECT",
+        "fault_class": "false_or_missing_flag_by_app",
+        "known_issue_id": "KI-003",
+        "known_issue_label": "Known Issue #3 · Google AdMob Child Flags & Tracker Leaks",
+        "responsible_short": "Orange Studios Games + Google AdMob",
+        "short_label": "Toddler app sent kids’ flag OFF",
+        "story_slug": "story-003-toddler-apps-google-admob-child-flags",
+        "wire_fact": "tfcd=0 · tracking ID (1,247 reqs)"
+      },
+      "harm": {
+        "age_gate": "17+",
+        "category_id": "A7_violence_gore",
+        "domain_id": "mature",
+        "domain_label": "Adult & Mature",
+        "domain_short_label": "Adult & Mature",
+        "severity": "high",
+        "tone": "plum",
+        "type_id": "mature_theme",
+        "type_label": "True-Crime Theme"
+      },
+      "headline": "CFP Board (17+ True-Crime Theme) in Piano Kids - Music & Songs",
+      "image_path": "img/creatives/91fd6e5f628fc9777602b849ea76c7ab06f1c799ea6de7b303902a5967f21335.jpg",
+      "known_issue_id": "KI-003",
+      "known_issue_label": "Known Issue #3 · Google AdMob Child Flags & Tracker Leaks",
+      "media": {
+        "aspect_ratio": 1.77,
+        "height": 406,
+        "shape": "landscape",
+        "width": 720
+      },
+      "observed_cpm_usd": null,
+      "provenance_label": "In-Game Capture",
+      "raw_brand": "CFP Board True-Crime Campaign",
+      "sha256": "91fd6e5f628fc9777602b849ea76c7ab06f1c799ea6de7b303902a5967f21335",
+      "story_slug": "story-003-toddler-apps-google-admob-child-flags",
+      "technical_proof": {
+        "creative_sha256": "91fd6e5f628fc9777602b849ea76c7ab06f1c799ea6de7b303902a5967f21335",
+        "verification_method": "Virtualized device screen capture + Stage 1/2 byte-identical pipe receipt",
+        "verified_chains_count": 25
+      },
+      "whats_broken": "Piano Kids - Music & Songs (a 100M+ Teacher Approved toddler music app) sent Google ad requests with the kids’ safety flag OFF, opening the screen to adult campaigns like CFP Board.",
+      "who_is_responsible": "Primary Blame: Piano Kids - Music & Songs (Orange Studios Games) & Google AdMob · Ad Network: Google · Advertiser: CFP Board",
+      "why_it_happened": "Across 1,247 captured Google AdMob requests, the app sent tfcd=0 with zero child-directed tags and transmitted persistent Google segment and Firebase Analytics IDs despite claiming 'No data collected'."
+    },
+    {
+      "ad_network": "Google",
+      "advertiser": {
+        "brand": "Facebook",
+        "domain": null,
+        "raw_brand": "Facebook",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Subway Surfers",
+          "icon": "img/apps/store1k/android__com.kiloo.subwaysurf.webp",
+          "platform": "android",
+          "publisher": "SYBO Games",
+          "receipt_file": "android_com.kiloo.subwaysurf.json",
+          "store_age_rating": "Ages 8–12",
+          "store_id": "com.kiloo.subwaysurf",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "Subway Surfers (SYBO Games) & Unity LevelPlay",
+      "brand": "Facebook",
+      "buyer_dsp": null,
+      "byte_verified": true,
+      "capture_channel": "virtualized_in_game",
+      "card_id": "virt_4554fb033329",
+      "category_id": "A9_inappropriate_media",
+      "category_label": "Social Network",
+      "coppa_fault_class": "false_flag_and_mediation_override",
+      "coppa_signal_badge": "Kids’ Flag OFF · Labeled Adult",
+      "delivery": {
+        "buyer_dsp": null,
+        "cpm_usd": null,
+        "exchange": "Google",
+        "exchange_short": "Google",
+        "mediation": "Unity LevelPlay",
+        "route_tokens": [
+          "LevelPlay",
+          "Google"
+        ]
+      },
+      "failure": {
+        "code": "FLAG_OFF_ADULT_ROUTE",
+        "fault_class": "false_flag_and_mediation_override",
+        "known_issue_id": "KI-002",
+        "known_issue_label": "Known Issue #2 · Unity LevelPlay Adult Override",
+        "responsible_short": "SYBO Games + Unity LevelPlay",
+        "short_label": "Kids’ flag OFF · routed as adult",
+        "story_slug": "story-002-unity-levelplay-non-coppa-routing",
+        "wire_fact": "coppa=false · 70/70 NON-COPPA"
+      },
+      "harm": {
+        "age_gate": "13+",
+        "category_id": "A9_inappropriate_media",
+        "domain_id": "social",
+        "domain_label": "13+ Social & Media",
+        "domain_short_label": "13+ Social",
+        "severity": "elevated",
+        "tone": "blue",
+        "type_id": "social_network",
+        "type_label": "Social Network"
+      },
+      "headline": "Facebook (13+ Social Network) in Subway Surfers",
+      "image_path": "img/creatives/4554fb033329a7a0dbfc5a833bd5efbc039b93ea16eba79b55b35f359c855a96.jpg",
+      "known_issue_id": "KI-002",
+      "known_issue_label": "Known Issue #2 · Unity LevelPlay Adult Override",
+      "media": {
+        "aspect_ratio": 1.78,
+        "height": 360,
+        "shape": "landscape",
+        "width": 640
+      },
+      "observed_cpm_usd": null,
+      "provenance_label": "In-Game Capture",
+      "raw_brand": "Facebook",
+      "sha256": "4554fb033329a7a0dbfc5a833bd5efbc039b93ea16eba79b55b35f359c855a96",
+      "story_slug": "story-002-unity-levelplay-non-coppa-routing",
+      "technical_proof": {
+        "cdn_host": "rr1---sn-avobhvou-4oal.googlevideo.com",
+        "cdn_resolution_proof": "same-session googleads.g.doubleclick.net/mads/gma VAST delivering googlevideo.com/videoplayback",
+        "creative_sha256": "4554fb033329a7a0dbfc5a833bd5efbc039b93ea16eba79b55b35f359c855a96",
+        "verification_method": "Virtualized device screen capture + Stage 1/2 byte-identical pipe receipt",
+        "verified_chains_count": 25
+      },
+      "whats_broken": "Subway Surfers sent the kids’ safety flag OFF and Unity LevelPlay labeled the session adult, letting Google serve Facebook.",
+      "who_is_responsible": "Primary Blame: Subway Surfers (SYBO Games) & Unity LevelPlay · Ad Network: Google · Advertiser: Facebook",
+      "why_it_happened": "Decrypted traffic shows Subway Surfers routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
+    },
+    {
+      "ad_network": "Google",
+      "advertiser": {
+        "brand": "Meta Reels",
+        "domain": null,
+        "raw_brand": "Reels",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Subway Surfers",
+          "icon": "img/apps/store1k/android__com.kiloo.subwaysurf.webp",
+          "platform": "android",
+          "publisher": "SYBO Games",
+          "receipt_file": "android_com.kiloo.subwaysurf.json",
+          "store_age_rating": "Ages 8–12",
+          "store_id": "com.kiloo.subwaysurf",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "Subway Surfers (SYBO Games) & Unity LevelPlay",
+      "brand": "Meta Reels",
+      "buyer_dsp": null,
+      "byte_verified": true,
+      "capture_channel": "virtualized_in_game",
+      "card_id": "virt_209e83a0c84f",
+      "category_id": "A9_inappropriate_media",
+      "category_label": "Social Video",
+      "coppa_fault_class": "false_flag_and_mediation_override",
+      "coppa_signal_badge": "Kids’ Flag OFF · Labeled Adult",
+      "delivery": {
+        "buyer_dsp": null,
+        "cpm_usd": null,
+        "exchange": "Google",
+        "exchange_short": "Google",
+        "mediation": "Unity LevelPlay",
+        "route_tokens": [
+          "LevelPlay",
+          "Google"
+        ]
+      },
+      "failure": {
+        "code": "FLAG_OFF_ADULT_ROUTE",
+        "fault_class": "false_flag_and_mediation_override",
+        "known_issue_id": "KI-002",
+        "known_issue_label": "Known Issue #2 · Unity LevelPlay Adult Override",
+        "responsible_short": "SYBO Games + Unity LevelPlay",
+        "short_label": "Kids’ flag OFF · routed as adult",
+        "story_slug": "story-002-unity-levelplay-non-coppa-routing",
+        "wire_fact": "coppa=false · 70/70 NON-COPPA"
+      },
+      "harm": {
+        "age_gate": "13+",
+        "category_id": "A9_inappropriate_media",
+        "domain_id": "social",
+        "domain_label": "13+ Social & Media",
+        "domain_short_label": "13+ Social",
+        "severity": "elevated",
+        "tone": "blue",
+        "type_id": "social_video",
+        "type_label": "Social Video"
+      },
+      "headline": "Meta Reels (13+ Social Video) in Subway Surfers",
+      "image_path": "img/creatives/209e83a0c84f05fdbb5e59e697100bb9684424f850591dbb5c03dfeb12036a67.jpg",
+      "known_issue_id": "KI-002",
+      "known_issue_label": "Known Issue #2 · Unity LevelPlay Adult Override",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 1280,
+        "shape": "portrait",
+        "width": 720
+      },
+      "observed_cpm_usd": null,
+      "provenance_label": "In-Game Capture",
+      "raw_brand": "Reels",
+      "sha256": "209e83a0c84f05fdbb5e59e697100bb9684424f850591dbb5c03dfeb12036a67",
+      "story_slug": "story-002-unity-levelplay-non-coppa-routing",
+      "technical_proof": {
+        "cdn_host": "rr3---sn-avobhvou-4oal.googlevideo.com",
+        "cdn_resolution_proof": "flow Origin/Referer=googleads.g.doubleclick.net + afma-sdk UA + X-Requested-With=com.kiloo.subwaysurf; same-session googleads.g.doubleclick.net/mads/gma VAST delivering googlevideo.com/videoplayback",
+        "creative_sha256": "209e83a0c84f05fdbb5e59e697100bb9684424f850591dbb5c03dfeb12036a67",
+        "verification_method": "Virtualized device screen capture + Stage 1/2 byte-identical pipe receipt",
+        "verified_chains_count": 25
+      },
+      "whats_broken": "Subway Surfers sent the kids’ safety flag OFF and Unity LevelPlay labeled the session adult, letting Google serve Meta Reels.",
+      "who_is_responsible": "Primary Blame: Subway Surfers (SYBO Games) & Unity LevelPlay · Ad Network: Google · Advertiser: Meta Reels",
+      "why_it_happened": "Decrypted traffic shows Subway Surfers routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
+    },
+    {
+      "ad_network": "Liftoff",
+      "advertiser": {
+        "brand": "TikTok",
+        "domain": null,
+        "raw_brand": "TikTok",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Subway Surfers",
+          "icon": "img/apps/store1k/android__com.kiloo.subwaysurf.webp",
+          "platform": "android",
+          "publisher": "SYBO Games",
+          "receipt_file": "android_com.kiloo.subwaysurf.json",
+          "store_age_rating": "Ages 8–12",
+          "store_id": "com.kiloo.subwaysurf",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "Subway Surfers (SYBO Games) & Unity LevelPlay",
+      "brand": "TikTok",
+      "buyer_dsp": null,
+      "byte_verified": true,
+      "capture_channel": "virtualized_in_game",
+      "card_id": "virt_b6099bca7ee9",
+      "category_id": "A9_inappropriate_media",
+      "category_label": "Social & Shopping",
+      "coppa_fault_class": "false_flag_and_mediation_override",
+      "coppa_signal_badge": "Kids’ Flag OFF · Labeled Adult",
+      "delivery": {
+        "buyer_dsp": null,
+        "cpm_usd": null,
+        "exchange": "Liftoff",
+        "exchange_short": "Liftoff",
+        "mediation": "Unity LevelPlay",
+        "route_tokens": [
+          "LevelPlay",
+          "Liftoff"
+        ]
+      },
+      "failure": {
+        "code": "FLAG_OFF_ADULT_ROUTE",
+        "fault_class": "false_flag_and_mediation_override",
+        "known_issue_id": "KI-002",
+        "known_issue_label": "Known Issue #2 · Unity LevelPlay Adult Override",
+        "responsible_short": "SYBO Games + Unity LevelPlay",
+        "short_label": "Kids’ flag OFF · routed as adult",
+        "story_slug": "story-002-unity-levelplay-non-coppa-routing",
+        "wire_fact": "coppa=false · 70/70 NON-COPPA"
+      },
+      "harm": {
+        "age_gate": "13+",
+        "category_id": "A9_inappropriate_media",
+        "domain_id": "social",
+        "domain_label": "13+ Social & Media",
+        "domain_short_label": "13+ Social",
+        "severity": "elevated",
+        "tone": "blue",
+        "type_id": "social_shopping",
+        "type_label": "Social & Shopping"
+      },
+      "headline": "TikTok (13+ Social & Shopping) in Subway Surfers",
+      "image_path": "img/creatives/b6099bca7ee95b0f9b93abb709da6dcfbff3032f17e7972f82e0be1c875caa90.jpg",
+      "known_issue_id": "KI-002",
+      "known_issue_label": "Known Issue #2 · Unity LevelPlay Adult Override",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 640,
+        "shape": "portrait",
+        "width": 360
+      },
+      "observed_cpm_usd": null,
+      "provenance_label": "In-Game Capture",
+      "raw_brand": "TikTok",
+      "sha256": "b6099bca7ee95b0f9b93abb709da6dcfbff3032f17e7972f82e0be1c875caa90",
+      "story_slug": "story-002-unity-levelplay-non-coppa-routing",
+      "technical_proof": {
+        "creative_sha256": "b6099bca7ee95b0f9b93abb709da6dcfbff3032f17e7972f82e0be1c875caa90",
+        "verification_method": "Virtualized device screen capture + Stage 1/2 byte-identical pipe receipt",
+        "verified_chains_count": 25
+      },
+      "whats_broken": "Subway Surfers sent the kids’ safety flag OFF and Unity LevelPlay labeled the session adult, letting Liftoff serve TikTok.",
+      "who_is_responsible": "Primary Blame: Subway Surfers (SYBO Games) & Unity LevelPlay · Ad Network: Liftoff · Advertiser: TikTok",
+      "why_it_happened": "Decrypted traffic shows Subway Surfers routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
+    },
+    {
+      "ad_network": "Moloco",
+      "advertiser": {
+        "brand": "TikTok Lite",
+        "domain": null,
+        "raw_brand": "TikTok Lite",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Subway Surfers",
+          "icon": "img/apps/store1k/android__com.kiloo.subwaysurf.webp",
+          "platform": "android",
+          "publisher": "SYBO Games",
+          "receipt_file": "android_com.kiloo.subwaysurf.json",
+          "store_age_rating": "Ages 8–12",
+          "store_id": "com.kiloo.subwaysurf",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "Subway Surfers (SYBO Games) & Unity LevelPlay",
+      "brand": "TikTok Lite",
+      "buyer_dsp": null,
+      "byte_verified": true,
+      "capture_channel": "virtualized_in_game",
+      "card_id": "virt_af0da193b2ed",
+      "category_id": "A9_inappropriate_media",
+      "category_label": "Social & Shopping",
+      "coppa_fault_class": "false_flag_and_mediation_override",
+      "coppa_signal_badge": "Kids’ Flag OFF · Labeled Adult",
+      "delivery": {
+        "buyer_dsp": null,
+        "cpm_usd": null,
+        "exchange": "Moloco",
+        "exchange_short": "Moloco",
+        "mediation": "Unity LevelPlay",
+        "route_tokens": [
+          "LevelPlay",
+          "Moloco"
+        ]
+      },
+      "failure": {
+        "code": "FLAG_OFF_ADULT_ROUTE",
+        "fault_class": "false_flag_and_mediation_override",
+        "known_issue_id": "KI-002",
+        "known_issue_label": "Known Issue #2 · Unity LevelPlay Adult Override",
+        "responsible_short": "SYBO Games + Unity LevelPlay",
+        "short_label": "Kids’ flag OFF · routed as adult",
+        "story_slug": "story-002-unity-levelplay-non-coppa-routing",
+        "wire_fact": "coppa=false · 70/70 NON-COPPA"
+      },
+      "harm": {
+        "age_gate": "13+",
+        "category_id": "A9_inappropriate_media",
+        "domain_id": "social",
+        "domain_label": "13+ Social & Media",
+        "domain_short_label": "13+ Social",
+        "severity": "elevated",
+        "tone": "blue",
+        "type_id": "social_shopping",
+        "type_label": "Social & Shopping"
+      },
+      "headline": "TikTok Lite (13+ Social & Shopping) in Subway Surfers",
+      "image_path": "img/creatives/af0da193b2edecffd0c9b5ea2e82b9ac4840204cad076be4daa8ff97e3b1ee0a.jpg",
+      "known_issue_id": "KI-002",
+      "known_issue_label": "Known Issue #2 · Unity LevelPlay Adult Override",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 1280,
+        "shape": "portrait",
+        "width": 720
+      },
+      "observed_cpm_usd": null,
+      "provenance_label": "In-Game Capture",
+      "raw_brand": "TikTok Lite",
+      "sha256": "af0da193b2edecffd0c9b5ea2e82b9ac4840204cad076be4daa8ff97e3b1ee0a",
+      "story_slug": "story-002-unity-levelplay-non-coppa-routing",
+      "technical_proof": {
+        "creative_sha256": "af0da193b2edecffd0c9b5ea2e82b9ac4840204cad076be4daa8ff97e3b1ee0a",
+        "verification_method": "Virtualized device screen capture + Stage 1/2 byte-identical pipe receipt",
+        "verified_chains_count": 25
+      },
+      "whats_broken": "Subway Surfers sent the kids’ safety flag OFF and Unity LevelPlay labeled the session adult, letting Moloco serve TikTok Lite.",
+      "who_is_responsible": "Primary Blame: Subway Surfers (SYBO Games) & Unity LevelPlay · Ad Network: Moloco · Advertiser: TikTok Lite",
+      "why_it_happened": "Decrypted traffic shows Subway Surfers routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
+    },
+    {
+      "ad_network": "Moloco",
+      "advertiser": {
+        "brand": "TikTok Shop",
+        "domain": null,
+        "raw_brand": "TikTok Shop",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Subway Surfers",
+          "icon": "img/apps/store1k/android__com.kiloo.subwaysurf.webp",
+          "platform": "android",
+          "publisher": "SYBO Games",
+          "receipt_file": "android_com.kiloo.subwaysurf.json",
+          "store_age_rating": "Ages 8–12",
+          "store_id": "com.kiloo.subwaysurf",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "Subway Surfers (SYBO Games) & Unity LevelPlay",
+      "brand": "TikTok Shop",
+      "buyer_dsp": null,
+      "byte_verified": true,
+      "capture_channel": "virtualized_in_game",
+      "card_id": "virt_4e9f77df6a85",
+      "category_id": "A9_inappropriate_media",
+      "category_label": "Social & Shopping",
+      "coppa_fault_class": "false_flag_and_mediation_override",
+      "coppa_signal_badge": "Kids’ Flag OFF · Labeled Adult",
+      "delivery": {
+        "buyer_dsp": null,
+        "cpm_usd": null,
+        "exchange": "Moloco",
+        "exchange_short": "Moloco",
+        "mediation": "Unity LevelPlay",
+        "route_tokens": [
+          "LevelPlay",
+          "Moloco"
+        ]
+      },
+      "failure": {
+        "code": "FLAG_OFF_ADULT_ROUTE",
+        "fault_class": "false_flag_and_mediation_override",
+        "known_issue_id": "KI-002",
+        "known_issue_label": "Known Issue #2 · Unity LevelPlay Adult Override",
+        "responsible_short": "SYBO Games + Unity LevelPlay",
+        "short_label": "Kids’ flag OFF · routed as adult",
+        "story_slug": "story-002-unity-levelplay-non-coppa-routing",
+        "wire_fact": "coppa=false · 70/70 NON-COPPA"
+      },
+      "harm": {
+        "age_gate": "13+",
+        "category_id": "A9_inappropriate_media",
+        "domain_id": "social",
+        "domain_label": "13+ Social & Media",
+        "domain_short_label": "13+ Social",
+        "severity": "elevated",
+        "tone": "blue",
+        "type_id": "social_shopping",
+        "type_label": "Social & Shopping"
+      },
+      "headline": "TikTok Shop (13+ Social & Shopping) in Subway Surfers",
+      "image_path": "img/creatives/4e9f77df6a85fee1d737dd3be03196865220eb6aaceee9de650582580d39176f.jpg",
+      "known_issue_id": "KI-002",
+      "known_issue_label": "Known Issue #2 · Unity LevelPlay Adult Override",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 1920,
+        "shape": "portrait",
+        "width": 1080
+      },
+      "observed_cpm_usd": null,
+      "provenance_label": "In-Game Capture",
+      "raw_brand": "TikTok Shop",
+      "sha256": "4e9f77df6a85fee1d737dd3be03196865220eb6aaceee9de650582580d39176f",
+      "story_slug": "story-002-unity-levelplay-non-coppa-routing",
+      "technical_proof": {
+        "creative_sha256": "4e9f77df6a85fee1d737dd3be03196865220eb6aaceee9de650582580d39176f",
+        "verification_method": "Virtualized device screen capture + Stage 1/2 byte-identical pipe receipt",
+        "verified_chains_count": 25
+      },
+      "whats_broken": "Subway Surfers sent the kids’ safety flag OFF and Unity LevelPlay labeled the session adult, letting Moloco serve TikTok Shop.",
+      "who_is_responsible": "Primary Blame: Subway Surfers (SYBO Games) & Unity LevelPlay · Ad Network: Moloco · Advertiser: TikTok Shop",
+      "why_it_happened": "Decrypted traffic shows Subway Surfers routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
+    }
+  ],
+  "generated_utc": "2026-11-27T23:06:56Z",
+  "policy": "verify_it_or_out_byte_for_byte",
+  "schema": "kidadlens-reconciled-public-cards/2",
+  "summary": {
+    "distinct_apps_affected": 11,
+    "newly_caught_stage2_cards": 26,
+    "programmatic_byte_verified_cards": 29,
+    "quarantined_unverified_cards": 17,
+    "total_published_cards": 41,
+    "virtualized_in_game_cards": 12
+  },
+  "taxonomy": {
+    "harm_domains": [
+      {
+        "count": 19,
+        "id": "gambling",
+        "label": "Gambling & Casinos",
+        "short_label": "Gambling",
+        "tone": "crimson"
+      },
+      {
+        "count": 10,
+        "id": "substances",
+        "label": "Alcohol & Substances",
+        "short_label": "Alcohol",
+        "tone": "crimson"
+      },
+      {
+        "count": 4,
+        "id": "financial",
+        "label": "Loans & Crypto",
+        "short_label": "Loans & Crypto",
+        "tone": "amber"
+      },
+      {
+        "count": 3,
+        "id": "mature",
+        "label": "Adult & Mature",
+        "short_label": "Adult & Mature",
+        "tone": "plum"
+      },
+      {
+        "count": 5,
+        "id": "social",
+        "label": "13+ Social & Media",
+        "short_label": "13+ Social",
+        "tone": "blue"
+      }
+    ],
+    "known_issues": [
+      {
+        "count": 29,
+        "id": "KI-001",
+        "label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
+      },
+      {
+        "count": 10,
+        "id": "KI-002",
+        "label": "Kids’ flag OFF · routed as adult",
+        "story_slug": "story-002-unity-levelplay-non-coppa-routing"
+      },
+      {
+        "count": 2,
+        "id": "KI-003",
+        "label": "Child mode ON · explicit ad still served",
+        "story_slug": "story-003-toddler-apps-google-admob-child-flags"
+      }
+    ]
+  }
+}

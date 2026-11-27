@@ -1,0 +1,72 @@
+# KidAdLens Public Mirror — Search & GEO Welcome, Bulk Scrapers Denied
+# Full data & API partnership requests: https://chrisjvargo.com/kidadlens/api.html
+
+# Welcome major search engines
+User-agent: Googlebot
+Allow: /
+
+User-agent: Bingbot
+Allow: /
+
+User-agent: Applebot
+Allow: /
+
+User-agent: DuckDuckBot
+Allow: /
+
+# Kindly encourage live AI search & Generative Engine Optimization (GEO)
+User-agent: OAI-SearchBot
+Allow: /
+
+User-agent: ChatGPT-User
+Allow: /
+
+User-agent: PerplexityBot
+Allow: /
+
+User-agent: Claude-SearchBot
+Allow: /
+
+User-agent: Claude-User
+Allow: /
+
+# Deny aggressive SEO/bulk scraping & unauthorized harvesting bots
+User-agent: Bytespider
+Disallow: /
+
+User-agent: CCBot
+Disallow: /
+
+User-agent: Diffbot
+Disallow: /
+
+User-agent: Scrapy
+Disallow: /
+
+User-agent: AhrefsBot
+Disallow: /
+
+User-agent: SemrushBot
+Disallow: /
+
+User-agent: MJ12bot
+Disallow: /
+
+User-agent: DotBot
+Disallow: /
+
+User-agent: PetalBot
+Disallow: /
+
+User-agent: BLEXBot
+Disallow: /
+
+User-agent: DataForSeoBot
+Disallow: /
+
+User-agent: *
+Allow: /
+Crawl-delay: 5
+
+Sitemap: https://chrisjvargo.com/kidadlens/sitemap.xml
+# LLMs GEO Index: https://chrisjvargo.com/kidadlens/llms.txt

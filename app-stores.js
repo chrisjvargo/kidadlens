@@ -1,0 +1,758 @@
+
+(function () {
+  "use strict";
+
+  var DATA = null;
+  var TIER_MAP = {};
+  var STATE = {
+    metric: "overall",   // "overall" | "creatives" | "coppa"
+    store: "both",       // "both" | "android" | "ios"
+    scale: "sqrt",       // "sqrt" | "linear"
+    tier: "all",         // "all" | tier id
+    query: "",
+    sort: "audience",
+    dirLimit: 40
+  };
+  var APP_BY_UID = {};
+
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+
+  function appUid(a) {
+    return a.p + ":" + a.id;
+  }
+
+  function activeScore(a) {
+    if (STATE.metric === "creatives") return a.cr_sc;
+    if (STATE.metric === "coppa") return a.cp_sc;
+    return a.sc;
+  }
+
+  function activeTier(a) {
+    if (STATE.metric === "creatives") return a.cr_tier;
+    if (STATE.metric === "coppa") return a.cp_tier;
+    return a.tier;
+  }
+
+  function areaWeight(a) {
+    var raw = Math.max(1, Number(a.aud || 1));
+    if (STATE.scale === "linear") return raw;
+    return Math.sqrt(raw);
+  }
+
+  function matchesFilter(a) {
+    if (STATE.tier !== "all" && activeTier(a) !== STATE.tier) return false;
+    if (STATE.query) {
+      var hay = (a.n + " " + (a.dev || "") + " " + a.id + " " + (a.st || "") + " " + (a.ki || []).join(" ")).toLowerCase();
+      if (hay.indexOf(STATE.query) < 0) return false;
+    }
+    return true;
+  }
+
+  
+  function squarifyLayout(items, x, y, width, height) {
+    var rects = [];
+    if (!items.length || width <= 2 || height <= 2) return rects;
+
+    var totalVal = 0;
+    for (var i = 0; i < items.length; i++) totalVal += items[i].weight;
+    if (totalVal <= 0) return rects;
+
+    var scale = (width * height) / totalVal;
+    var nodes = items.map(function (it) {
+      return { item: it.item, area: Math.max(0.0001, it.weight * scale) };
+    });
+
+    var rx = x, ry = y, rw = width, rh = height;
+    var row = [];
+
+    function worstAspect(r, sideLen) {
+      if (!r.length || sideLen <= 0) return Infinity;
+      var s = 0, mn = Infinity, mx = 0;
+      for (var k = 0; k < r.length; k++) {
+        var a = r[k].area;
+        s += a;
+        if (a < mn) mn = a;
+        if (a > mx) mx = a;
+      }
+      var s2 = s * s;
+      var w2 = sideLen * sideLen;
+      return Math.max((w2 * mx) / s2, s2 / (w2 * mn));
+    }
+
+    function flushRow(r) {
+      var sum = 0;
+      for (var k = 0; k < r.length; k++) sum += r[k].area;
+      if (rw >= rh) {
+        var colW = rh > 0 ? sum / rh : 0;
+        var cy = ry;
+        for (var j = 0; j < r.length; j++) {
+          var h = colW > 0 ? r[j].area / colW : 0;
+          rects.push({ item: r[j].item, x: rx, y: cy, w: colW, h: h });
+          cy += h;
+        }
+        rx += colW;
+        rw = Math.max(0, rw - colW);
+      } else {
+        var rowH = rw > 0 ? sum / rw : 0;
+        var cx = rx;
+        for (var j2 = 0; j2 < r.length; j2++) {
+          var w = rowH > 0 ? r[j2].area / rowH : 0;
+          rects.push({ item: r[j2].item, x: cx, y: ry, w: w, h: rowH });
+          cx += w;
+        }
+        ry += rowH;
+        rh = Math.max(0, rh - rowH);
+      }
+    }
+
+    for (var idx = 0; idx < nodes.length; idx++) {
+      var node = nodes[idx];
+      var shortSide = Math.min(rw, rh);
+      if (!row.length) {
+        row.push(node);
+      } else {
+        var nextRow = row.concat([node]);
+        if (worstAspect(nextRow, shortSide) <= worstAspect(row, shortSide)) {
+          row = nextRow;
+        } else {
+          flushRow(row);
+          row = [node];
+        }
+      }
+    }
+    if (row.length) flushRow(row);
+    return rects;
+  }
+
+  
+  function renderStoreCard(elId, storeKey) {
+    var el = document.getElementById(elId);
+    if (!el || !DATA || !DATA.stores || !DATA.stores[storeKey]) return;
+    var st = DATA.stores[storeKey];
+    var plat = st.platform;
+
+    var sub = (DATA.apps || []).filter(function (a) { return a.p === plat; });
+    var totalAud = 0;
+    var scoredAud = 0;
+    var weightedSum = 0;
+    var scoredCt = 0;
+    var tierCounts = {};
+    var tierAud = {};
+    (DATA.tiers || []).forEach(function (t) { tierCounts[t.id] = 0; tierAud[t.id] = 0; });
+
+    sub.forEach(function (a) {
+      var t = activeTier(a);
+      var sc = activeScore(a);
+      var aud = Number(a.aud || 1);
+      totalAud += aud;
+      tierCounts[t] = (tierCounts[t] || 0) + 1;
+      tierAud[t] = (tierAud[t] || 0) + aud;
+      if (sc != null) {
+        scoredCt += 1;
+        scoredAud += aud;
+        weightedSum += sc * aud;
+      }
+    });
+    if (totalAud <= 0) totalAud = 1;
+    var awScore = scoredCt > 0 && scoredAud > 0 ? Math.round(weightedSum / scoredAud) : null;
+    var awTier = awScore == null ? "unscored" : (awScore >= 90 ? "verified_safe" : awScore >= 70 ? "clean_so_far" : awScore >= 45 ? "caution" : "critical");
+    var awColor = (TIER_MAP[awTier] || {}).accent || "#52565e";
+
+    var segsHtml = (DATA.tiers || []).map(function (t) {
+      var pct = (100 * (tierAud[t.id] || 0)) / totalAud;
+      if (pct <= 0.15) return "";
+      return '<div class="as-bar-seg" style="width:' + pct.toFixed(2) + '%;background:' + esc(t.border) + ';" title="' +
+        esc(t.label + ": " + tierCounts[t.id] + " apps (" + pct.toFixed(1) + "% of reach)") + '"></div>';
+    }).join("");
+
+    var metricCaption = STATE.metric === "creatives"
+      ? "Ad creatives score (audience-weighted)"
+      : STATE.metric === "coppa"
+      ? "COPPA privacy score (audience-weighted)"
+      : "Ecosystem score across scored apps";
+
+    el.innerHTML =
+      '<div class="as-sc-top">' +
+        '<div>' +
+          '<span class="as-sc-kicker">' + (plat === "android" ? "Android · " + st.apps_total + " Unique Apps" : "iOS · " + st.apps_total + " Unique Apps") + '</span>' +
+          '<h2 class="as-sc-title">' + esc(st.label) + '</h2>' +
+        '</div>' +
+        '<div class="as-sc-score-box">' +
+          '<span class="as-sc-score" style="color:' + esc(awColor) + ';">' + (awScore != null ? esc(awScore) : "—") + '<small>/100</small></span>' +
+          '<span class="as-sc-score-cap">' + esc(metricCaption) + '</span>' +
+        '</div>' +
+      '</div>' +
+      '<div class="as-bar-meta">' +
+        '<span><strong>' + esc(scoredCt) + ' / ' + esc(sub.length) + '</strong> apps scored (' + Math.round((100 * scoredAud) / totalAud) + '% of reach)</span>' +
+        '<span>' + esc(sub.length - scoredCt) + ' unscored (grey)</span>' +
+      '</div>' +
+      '<div class="as-health-bar" role="img" aria-label="' + esc(st.label) + ' audience-weighted score breakdown">' + segsHtml + '</div>' +
+      '<div class="as-sc-kpis">' +
+        '<div><span class="as-kpi-val is-green">' + esc(tierCounts.verified_safe || 0) + '</span><span class="as-kpi-lbl">Verified Safe</span></div>' +
+        '<div><span class="as-kpi-val is-red">' + esc(tierCounts.critical || 0) + '</span><span class="as-kpi-lbl">Critical</span></div>' +
+        '<div><span class="as-kpi-val is-amber">' + esc(tierCounts.caution || 0) + '</span><span class="as-kpi-lbl">Caution</span></div>' +
+        '<div><span class="as-kpi-val">' + esc(st.median_sdks) + '</span><span class="as-kpi-lbl">Median SDKs</span></div>' +
+      '</div>';
+  }
+
+  
+  function renderTierLegend() {
+    var wrap = document.getElementById("as-tier-pills");
+    if (!wrap || !DATA) return;
+    var pool = (DATA.apps || []).filter(function (a) {
+      if (STATE.store !== "both" && a.p !== STATE.store) return false;
+      return true;
+    });
+    var counts = {};
+    pool.forEach(function (a) {
+      var t = activeTier(a);
+      counts[t] = (counts[t] || 0) + 1;
+    });
+
+    var html = ['<button type="button" class="kl-pill' + (STATE.tier === "all" ? " is-active" : "") + '" data-tier="all">All <span class="kl-pill-ct">' + pool.length + '</span></button>'];
+    (DATA.tiers || []).forEach(function (t) {
+      var ct = counts[t.id] || 0;
+      html.push(
+        '<button type="button" class="kl-pill' + (STATE.tier === t.id ? " is-active" : "") + '" data-tier="' + esc(t.id) + '" title="' + esc(t.description) + '">' +
+          '<span class="as-swatch" style="background:' + esc(t.fill) + ';border-color:' + esc(t.border) + ';"></span>' +
+          esc(t.label) +
+          ' <span class="kl-pill-ct">' + ct + '</span>' +
+        '</button>'
+      );
+    });
+    wrap.innerHTML = html.join("");
+    wrap.querySelectorAll(".kl-pill[data-tier]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        STATE.tier = btn.getAttribute("data-tier") || "all";
+        STATE.dirLimit = 40;
+        renderAll();
+      });
+    });
+  }
+
+  
+  function renderStoreTreemap(containerId, countId, plat) {
+    var box = document.getElementById(containerId);
+    var countEl = document.getElementById(countId);
+    if (!box || !DATA) return;
+
+    var pool = (DATA.apps || []).filter(function (a) {
+      return a.p === plat && matchesFilter(a);
+    });
+
+    var totalInStore = (DATA.apps || []).filter(function (a) { return a.p === plat; }).length;
+    if (countEl) {
+      countEl.textContent = pool.length === totalInStore
+        ? totalInStore + " unique apps"
+        : pool.length + " of " + totalInStore + " shown";
+    }
+
+    if (!pool.length) {
+      box.innerHTML = '<div class="as-empty">No apps in this store match the active filters.</div>';
+      return;
+    }
+
+    var W = Math.max(300, Math.floor(box.clientWidth || 620));
+    var H = STATE.store === "both"
+      ? (W < 460 ? 520 : 620)
+      : (W < 460 ? 560 : 700);
+    box.style.height = H + "px";
+
+    var items = pool.map(function (a) {
+      return { item: a, weight: areaWeight(a) };
+    });
+    items.sort(function (u, v) { return v.weight - u.weight; });
+
+    var rects = squarifyLayout(items, 0, 0, W, H);
+    var parts = [];
+
+    for (var i = 0; i < rects.length; i++) {
+      var r = rects[i];
+      var a = r.item;
+      var tId = activeTier(a);
+      var tObj = TIER_MAP[tId] || TIER_MAP.unscored;
+      var sc = activeScore(a);
+
+      var gap = (r.w >= 26 && r.h >= 26) ? 2 : (r.w >= 10 && r.h >= 10 ? 1 : 0);
+      var lx = r.x + gap / 2;
+      var ty = r.y + gap / 2;
+      var tw = Math.max(1, r.w - gap);
+      var th = Math.max(1, r.h - gap);
+
+      var sizeCls = "is-micro";
+      var inner = "";
+      var showIcon = a.ico && tw >= 24 && th >= 22;
+      var isConfirmedBad = a.bad > 0 && STATE.metric !== "coppa";
+
+      if (tw >= 104 && th >= 68) {
+        sizeCls = "is-lg";
+        var icoHtml = showIcon
+          ? '<img class="as-tile-ico is-lg" src="' + esc(a.ico) + '" alt="' + esc(a.n) + '" loading="eager" />'
+          : '<span class="as-tile-ico is-lg as-tile-mono">' + esc((a.n || "?").slice(0, 1)) + '</span>';
+        inner =
+          '<div class="as-tile-top">' +
+            icoHtml +
+            '<span class="as-tile-score" style="background:' + (isConfirmedBad ? '#7a271a' : esc(tObj.border)) + ';">' + (sc != null ? esc(sc) : "—") + '</span>' +
+          '</div>' +
+          '<div class="as-tile-name">' + esc(a.n) + '</div>' +
+          '<div class="as-tile-meta">' + esc(a.aud_s) + (a.bad > 0 ? ' · ' + a.bad + ' bad ad' + (a.bad > 1 ? 's' : '') : '') + '</div>';
+      } else if (tw >= 60 && th >= 48) {
+        sizeCls = "is-md";
+        var icoMd = showIcon
+          ? '<img class="as-tile-ico is-md" src="' + esc(a.ico) + '" alt="' + esc(a.n) + '" loading="eager" />'
+          : '<span class="as-tile-ico is-md as-tile-mono">' + esc((a.n || "?").slice(0, 1)) + '</span>';
+        inner =
+          '<div class="as-tile-top">' +
+            icoMd +
+            (sc != null ? '<span class="as-tile-score is-compact" style="background:' + (isConfirmedBad ? '#7a271a' : esc(tObj.border)) + ';">' + esc(sc) + '</span>' : '') +
+          '</div>' +
+          '<div class="as-tile-name is-clamp2">' + esc(a.n) + '</div>' +
+          (th >= 72 ? '<div class="as-tile-meta">' + esc(a.aud_s) + '</div>' : '');
+      } else if (tw >= 26 && th >= 24) {
+        sizeCls = "is-sm";
+        inner = showIcon
+          ? '<img class="as-tile-ico is-sm" src="' + esc(a.ico) + '" alt="' + esc(a.n) + '" loading="eager" />'
+          : '<span class="as-tile-sm-abbr">' + esc((a.n || "").slice(0, 2)) + '</span>';
+      }
+
+      var hasBadCls = isConfirmedBad ? " has-bad-ad" : "";
+      var rad = tw >= 48 && th >= 38 ? 7 : (tw >= 20 && th >= 20 ? 4 : 1);
+      var tileBg = isConfirmedBad ? "#b42318" : tObj.fill;
+      var tileBorder = isConfirmedBad ? "#7a271a" : tObj.border;
+      var tileInk = isConfirmedBad ? "#ffffff" : tObj.text;
+
+      parts.push(
+        '<button type="button" class="as-tile ' + sizeCls + ' tier-' + esc(tId) + hasBadCls + '" ' +
+          'data-uid="' + esc(appUid(a)) + '" ' +
+          'aria-label="' + esc(a.n + ", " + a.aud_f + ", " + (sc != null ? "score " + sc + " of 100" : "not yet scored")) + '" ' +
+          'style="left:' + lx.toFixed(1) + 'px;top:' + ty.toFixed(1) + 'px;width:' + tw.toFixed(1) + 'px;height:' + th.toFixed(1) + 'px;border-radius:' + rad + 'px;' +
+          'background:' + esc(tileBg) + ';border-color:' + esc(tileBorder) + ';color:' + esc(tileInk) + ';">' +
+          inner +
+        '</button>'
+      );
+    }
+
+    box.innerHTML = parts.join("");
+  }
+
+  
+  function showHoverCard(a, clientX, clientY) {
+    var hc = document.getElementById("as-hover-card");
+    if (!hc || !a) return;
+    var tId = activeTier(a);
+    var tObj = TIER_MAP[tId] || TIER_MAP.unscored;
+    var sc = activeScore(a);
+
+    var ico = a.ico
+      ? '<img class="as-hc-ico" src="' + esc(a.ico) + '" alt="" />'
+      : '<span class="as-hc-ico as-tile-mono">' + esc((a.n || "?").slice(0, 1)) + '</span>';
+
+    var findingsBit = "";
+    if (a.bad > 0) {
+      findingsBit = '<div class="as-hc-alert">Confirmed harmful ads: ' + esc(a.cards.map(function (c) { return c.brand; }).slice(0, 3).join(", ")) + '</div>';
+    } else if (a.coppa && a.coppa.length) {
+      findingsBit = '<div class="as-hc-flag">' + esc(a.coppa[0]) + (a.coppa.length > 1 ? ' (+' + (a.coppa.length - 1) + ' more)' : '') + '</div>';
+    } else if (a.safe) {
+      findingsBit = '<div class="as-hc-safe">Cleared 2,000+ clean ads &amp; COPPA conduct gate</div>';
+    } else if (a.rev > 0) {
+      findingsBit = '<div class="as-hc-note">' + esc(a.rev.toLocaleString("en-US")) + ' clean ads reviewed so far</div>';
+    } else {
+      findingsBit = '<div class="as-hc-note">Not yet scored — queued in our 1,000-app audit</div>';
+    }
+
+    hc.innerHTML =
+      '<div class="as-hc-head">' +
+        ico +
+        '<div class="as-hc-title-wrap">' +
+          '<div class="as-hc-title">' + esc(a.n) + '</div>' +
+          '<div class="as-hc-sub">' + esc(a.dev || (a.p === "android" ? "Google Play" : "Apple App Store")) + ' · ' + esc(a.age) + ' · Rank #' + esc(a.rk) + '</div>' +
+        '</div>' +
+        '<span class="as-hc-pill" style="background:' + esc(tObj.border) + ';">' + (sc != null ? esc(sc) : "—") + '</span>' +
+      '</div>' +
+      '<div class="as-hc-metrics">' +
+        '<div><span>Audience</span><strong>' + esc(a.aud_s) + '</strong></div>' +
+        '<div><span>Creatives</span><strong>' + (a.cr_sc != null ? esc(a.cr_sc + "/100") : "Unscored") + '</strong></div>' +
+        '<div><span>COPPA</span><strong>' + (a.cp_sc != null ? esc(a.cp_sc + "/100") : "Unscored") + '</strong></div>' +
+      '</div>' +
+      findingsBit +
+      '<div class="as-hc-hint">Click tile for full audit record</div>';
+
+    hc.classList.add("is-visible");
+    hc.setAttribute("aria-hidden", "false");
+
+    var pad = 14;
+    var hw = hc.offsetWidth || 310;
+    var hh = hc.offsetHeight || 180;
+    var left = clientX + 16;
+    var top = clientY + 16;
+    if (left + hw + pad > window.innerWidth) left = Math.max(pad, clientX - hw - 16);
+    if (top + hh + pad > window.innerHeight) top = Math.max(pad, clientY - hh - 16);
+    hc.style.left = left + "px";
+    hc.style.top = top + "px";
+  }
+
+  function hideHoverCard() {
+    var hc = document.getElementById("as-hover-card");
+    if (!hc) return;
+    hc.classList.remove("is-visible");
+    hc.setAttribute("aria-hidden", "true");
+  }
+
+  function openDrawer(a) {
+    var drawer = document.getElementById("as-drawer");
+    var head = document.getElementById("as-drawer-head-inner");
+    var body = document.getElementById("as-drawer-body");
+    if (!drawer || !head || !body || !a) return;
+    hideHoverCard();
+
+    var tObj = TIER_MAP[a.tier] || TIER_MAP.unscored;
+    var ico = a.ico
+      ? '<img class="as-dr-ico" src="' + esc(a.ico) + '" alt="' + esc(a.n) + '" />'
+      : '<span class="as-dr-ico as-tile-mono">' + esc((a.n || "?").slice(0, 1)) + '</span>';
+
+    head.innerHTML =
+      '<div class="as-dr-head-row">' +
+        ico +
+        '<div style="min-width:0;">' +
+          '<div class="as-dr-store">' + (a.p === "android" ? "Google Play · Android" : "Apple App Store · iOS") + ' · Rank #' + esc(a.rk) + ' of 500</div>' +
+          '<h3 class="as-dr-title">' + esc(a.n) + '</h3>' +
+          '<div class="as-dr-dev">' + esc(a.dev || a.id) + ' · ' + esc(a.age) + (a.genre ? ' · ' + esc(a.genre) : '') + '</div>' +
+        '</div>' +
+      '</div>';
+
+    var cardsHtml = "";
+    if (a.cards && a.cards.length) {
+      cardsHtml =
+        '<div class="as-dr-section">' +
+          '<h4>Confirmed Harmful Ads Shown in This App (' + a.cards.length + ')</h4>' +
+          '<div class="as-dr-card-list">' +
+            a.cards.map(function (c) {
+              return (
+                '<div class="as-dr-bad-item">' +
+                  '<div><strong>' + esc(c.brand) + '</strong> <span class="as-dr-tag">' + esc((c.age_gate ? c.age_gate + ' ' : '') + (c.harm_type || '')) + '</span></div>' +
+                  '<div class="as-dr-links">' +
+                    '<a href="index.html#card-' + encodeURIComponent(c.card_id) + '">View verified ad card \u2192</a>' +
+                    '<a href="network.html?card=' + encodeURIComponent(c.card_id) + '">Trace COPPA chain \u2192</a>' +
+                  '</div>' +
+                '</div>'
+              );
+            }).join("") +
+          '</div>' +
+        '</div>';
+    }
+
+    var coppaHtml = "";
+    if (a.coppa && a.coppa.length) {
+      coppaHtml =
+        '<div class="as-dr-section">' +
+          '<h4>COPPA &amp; Child-Privacy Findings (' + a.coppa.length + ')</h4>' +
+          '<ul class="as-dr-list">' +
+            a.coppa.map(function (lbl) { return '<li>' + esc(lbl) + '</li>'; }).join("") +
+          '</ul>' +
+        '</div>';
+    } else if (a.safe) {
+      coppaHtml =
+        '<div class="as-dr-section">' +
+          '<div class="as-dr-safe-box">' +
+            '<strong>Verified Safe Kids’ App</strong> — Cleared 2,000+ clean ad creative checks with zero child-privacy conduct flags. ' +
+            '<a href="safe-apps.html">See Safe Apps showcase \u2192</a>' +
+          '</div>' +
+        '</div>';
+    }
+
+    var kiHtml = "";
+    if (a.ki && a.ki.length) {
+      kiHtml =
+        '<div class="as-dr-section">' +
+          '<h4>Linked Systemic Investigations</h4>' +
+          '<div style="display:flex;flex-wrap:wrap;gap:0.45rem;">' +
+            a.ki.map(function (kid) {
+              var href = kid === "KI-001"
+                ? "stories.html#story-001-applovin-exchange-open-auction-kids-apps"
+                : "stories.html#known-issues";
+              return '<a class="kl-issue-pill" href="' + href + '">' + esc(kid) + (kid === "KI-001" ? " · Read Story #1 \u2192" : " · Known Issue \u2192") + '</a>';
+            }).join("") +
+          '</div>' +
+        '</div>';
+    }
+
+    body.innerHTML =
+      '<div class="as-dr-status-banner" style="background:' + esc(tObj.fill) + ';border-color:' + esc(tObj.border) + ';color:' + esc(tObj.text) + ';">' +
+        '<strong>' + esc(tObj.label) + '</strong>' +
+        '<span>' + esc(a.st) + '</span>' +
+      '</div>' +
+
+      '<div class="as-dr-score-grid">' +
+        '<div class="as-dr-score-tile">' +
+          '<span>Combined</span>' +
+          '<strong style="color:' + esc(tObj.accent) + ';">' + (a.sc != null ? esc(a.sc) : "—") + '</strong>' +
+          '<small>' + (a.sc != null ? "out of 100" : "Not yet scored") + '</small>' +
+        '</div>' +
+        '<div class="as-dr-score-tile">' +
+          '<span>Ad Creatives</span>' +
+          '<strong>' + (a.cr_sc != null ? esc(a.cr_sc) : "—") + '</strong>' +
+          '<small>' + (a.rev > 0 ? esc(a.rev.toLocaleString("en-US") + " reviewed") : (a.bad > 0 ? esc(a.bad + " verified bad") : "Pending")) + '</small>' +
+        '</div>' +
+        '<div class="as-dr-score-tile">' +
+          '<span>COPPA Privacy</span>' +
+          '<strong>' + (a.cp_sc != null ? esc(a.cp_sc) : "—") + '</strong>' +
+          '<small>' + (a.coppa && a.coppa.length ? esc(a.coppa.length + " finding" + (a.coppa.length > 1 ? "s" : "")) : (a.safe ? "Clean conduct" : "Pending")) + '</small>' +
+        '</div>' +
+      '</div>' +
+
+      '<div class="as-dr-section">' +
+        '<h4>Store Profile</h4>' +
+        '<dl class="as-dr-kv">' +
+          '<div><dt>Audience Reach</dt><dd>' + esc(a.aud_f) + '</dd></div>' +
+          '<div><dt>Store ID</dt><dd><code>' + esc(a.id) + '</code></dd></div>' +
+          '<div><dt>Embedded SDKs</dt><dd>' + esc(a.sdks) + ' ad &amp; analytics libraries detected in binary</dd></div>' +
+        '</dl>' +
+      '</div>' +
+      cardsHtml +
+      coppaHtml +
+      kiHtml +
+      (a.sc == null
+        ? '<p style="font-size:0.84rem;color:var(--ink-muted);margin-top:0.75rem;">This app is in our Top 1,000 monitoring queue and has not yet completed creative or privacy scoring. Grey tiles are updated automatically as new audit runs finish.</p>'
+        : '');
+
+    drawer.classList.add("is-open");
+    drawer.setAttribute("aria-hidden", "false");
+  }
+
+  function closeDrawer() {
+    var drawer = document.getElementById("as-drawer");
+    if (!drawer) return;
+    drawer.classList.remove("is-open");
+    drawer.setAttribute("aria-hidden", "true");
+  }
+
+  
+  function renderDirectory() {
+    var tbody = document.getElementById("as-dir-tbody");
+    var moreBtn = document.getElementById("as-dir-more");
+    var subEl = document.getElementById("as-dir-sub");
+    if (!tbody || !DATA) return;
+
+    var rows = (DATA.apps || []).filter(function (a) {
+      if (STATE.store !== "both" && a.p !== STATE.store) return false;
+      return matchesFilter(a);
+    });
+
+    rows.sort(function (a, b) {
+      if (STATE.sort === "score_asc") {
+        var sa = activeScore(a), sb = activeScore(b);
+        if (sa == null && sb == null) return b.aud - a.aud;
+        if (sa == null) return 1;
+        if (sb == null) return -1;
+        return sa - sb || b.aud - a.aud;
+      }
+      if (STATE.sort === "score_desc") {
+        var sa2 = activeScore(a), sb2 = activeScore(b);
+        if (sa2 == null && sb2 == null) return b.aud - a.aud;
+        if (sa2 == null) return 1;
+        if (sb2 == null) return -1;
+        return sb2 - sa2 || b.aud - a.aud;
+      }
+      if (STATE.sort === "reviewed") {
+        return (b.rev - a.rev) || (b.bad - a.bad) || (b.aud - a.aud);
+      }
+      if (STATE.sort === "sdks") {
+        return (b.sdks - a.sdks) || (b.aud - a.aud);
+      }
+      if (STATE.store === "both") {
+        return (a.rk - b.rk) || (a.p < b.p ? -1 : 1);
+      }
+      return (b.aud - a.aud) || (a.rk - b.rk);
+    });
+
+    var shown = rows.slice(0, STATE.dirLimit);
+    if (subEl) {
+      subEl.textContent = "Showing " + shown.length + " of " + rows.length + " matching apps. Click any row or treemap tile to open its full audit record.";
+    }
+
+    if (!shown.length) {
+      tbody.innerHTML = '<tr><td colspan="7" style="color:var(--ink-subtle);">No apps match these filters.</td></tr>';
+      if (moreBtn) moreBtn.hidden = true;
+      return;
+    }
+
+    function scoreChip(val, tierId) {
+      var tObj = TIER_MAP[tierId] || TIER_MAP.unscored;
+      if (val == null) return '<span class="as-dir-chip is-grey">—</span>';
+      return '<span class="as-dir-chip" style="background:' + esc(tObj.fill) + ';border-color:' + esc(tObj.border) + ';color:' + esc(tObj.text) + ';">' + esc(val) + '</span>';
+    }
+
+    tbody.innerHTML = shown.map(function (a) {
+      var ico = a.ico
+        ? '<img class="as-dir-ico" src="' + esc(a.ico) + '" alt="" loading="lazy" />'
+        : '<span class="as-dir-ico as-tile-mono">' + esc((a.n || "?").slice(0, 1)) + '</span>';
+      return (
+        '<tr class="as-dir-row" data-uid="' + esc(appUid(a)) + '" tabindex="0">' +
+          '<td>' +
+            '<div class="as-dir-app">' +
+              ico +
+              '<div><strong>' + esc(a.n) + '</strong><span>' + esc(a.dev || a.id) + ' · ' + esc(a.age) + '</span></div>' +
+            '</div>' +
+          '</td>' +
+          '<td><span class="as-store-tag is-' + esc(a.p) + '">' + (a.p === "android" ? "Google Play" : "App Store") + '</span></td>' +
+          '<td class="kl-num">' + esc(a.aud_s) + '</td>' +
+          '<td>' + scoreChip(a.sc, a.tier) + '</td>' +
+          '<td>' + scoreChip(a.cr_sc, a.cr_tier) + '</td>' +
+          '<td>' + scoreChip(a.cp_sc, a.cp_tier) + '</td>' +
+          '<td style="font-size:0.84rem;color:var(--ink-muted);">' + esc(a.st) + '</td>' +
+        '</tr>'
+      );
+    }).join("");
+
+    if (moreBtn) {
+      if (rows.length > shown.length) {
+        moreBtn.hidden = false;
+        moreBtn.textContent = "Show 60 more (" + (rows.length - shown.length) + " remaining)";
+      } else {
+        moreBtn.hidden = true;
+      }
+    }
+  }
+
+  
+  function renderAll() {
+    if (!DATA) return;
+    renderStoreCard("as-card-android", "google_play");
+    renderStoreCard("as-card-ios", "apple_app_store");
+    renderTierLegend();
+
+    var grid = document.getElementById("as-stage-grid");
+    var pAnd = document.getElementById("as-panel-android");
+    var pIos = document.getElementById("as-panel-ios");
+    if (grid) grid.classList.toggle("is-single", STATE.store !== "both");
+    if (pAnd) pAnd.hidden = STATE.store === "ios";
+    if (pIos) pIos.hidden = STATE.store === "android";
+
+    if (STATE.store !== "ios") renderStoreTreemap("as-map-android", "as-count-android", "android");
+    if (STATE.store !== "android") renderStoreTreemap("as-map-ios", "as-count-ios", "ios");
+    renderDirectory();
+  }
+
+  function bindControls() {
+    document.querySelectorAll("#as-metric-pills .kl-seg").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        STATE.metric = btn.getAttribute("data-metric") || "overall";
+        document.querySelectorAll("#as-metric-pills .kl-seg").forEach(function (b) { b.classList.remove("is-active"); });
+        btn.classList.add("is-active");
+        renderAll();
+      });
+    });
+
+    document.querySelectorAll("#as-store-pills .kl-seg").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        STATE.store = btn.getAttribute("data-store") || "both";
+        document.querySelectorAll("#as-store-pills .kl-seg").forEach(function (b) { b.classList.remove("is-active"); });
+        btn.classList.add("is-active");
+        renderAll();
+      });
+    });
+
+    document.querySelectorAll("#as-scale-pills .kl-seg").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        STATE.scale = btn.getAttribute("data-scale") || "sqrt";
+        document.querySelectorAll("#as-scale-pills .kl-seg").forEach(function (b) { b.classList.remove("is-active"); });
+        btn.classList.add("is-active");
+        renderAll();
+      });
+    });
+
+    var searchEl = document.getElementById("as-search");
+    if (searchEl) {
+      searchEl.addEventListener("input", function () {
+        STATE.query = String(searchEl.value || "").trim().toLowerCase();
+        STATE.dirLimit = 40;
+        renderAll();
+      });
+    }
+
+    var sortEl = document.getElementById("as-sort");
+    if (sortEl) {
+      sortEl.addEventListener("change", function () {
+        STATE.sort = sortEl.value || "audience";
+        renderDirectory();
+      });
+    }
+
+    var moreBtn = document.getElementById("as-dir-more");
+    if (moreBtn) {
+      moreBtn.addEventListener("click", function () {
+        STATE.dirLimit += 60;
+        renderDirectory();
+      });
+    }
+
+    var stage = document.getElementById("as-stage-grid");
+    if (stage) {
+      stage.addEventListener("mousemove", function (e) {
+        var tile = e.target.closest(".as-tile[data-uid]");
+        if (!tile) { hideHoverCard(); return; }
+        var a = APP_BY_UID[tile.getAttribute("data-uid")];
+        if (a) showHoverCard(a, e.clientX, e.clientY);
+      });
+      stage.addEventListener("mouseleave", hideHoverCard);
+      stage.addEventListener("click", function (e) {
+        var tile = e.target.closest(".as-tile[data-uid]");
+        if (!tile) return;
+        var a = APP_BY_UID[tile.getAttribute("data-uid")];
+        if (a) openDrawer(a);
+      });
+    }
+
+    var tbody = document.getElementById("as-dir-tbody");
+    if (tbody) {
+      tbody.addEventListener("click", function (e) {
+        var tr = e.target.closest("tr.as-dir-row[data-uid]");
+        if (!tr) return;
+        var a = APP_BY_UID[tr.getAttribute("data-uid")];
+        if (a) openDrawer(a);
+      });
+      tbody.addEventListener("keydown", function (e) {
+        if (e.key !== "Enter" && e.key !== " ") return;
+        var tr = e.target.closest("tr.as-dir-row[data-uid]");
+        if (!tr) return;
+        e.preventDefault();
+        var a = APP_BY_UID[tr.getAttribute("data-uid")];
+        if (a) openDrawer(a);
+      });
+    }
+
+    var closeBtn = document.getElementById("as-drawer-close");
+    if (closeBtn) closeBtn.addEventListener("click", closeDrawer);
+    document.addEventListener("keydown", function (e) {
+      if (e.key === "Escape") { hideHoverCard(); closeDrawer(); }
+    });
+
+    var resizeTimer = null;
+    window.addEventListener("resize", function () {
+      clearTimeout(resizeTimer);
+      resizeTimer = setTimeout(function () {
+        if (!DATA) return;
+        if (STATE.store !== "ios") renderStoreTreemap("as-map-android", "as-count-android", "android");
+        if (STATE.store !== "android") renderStoreTreemap("as-map-ios", "as-count-ios", "ios");
+      }, 160);
+    });
+  }
+
+  fetch("data/app_stores.json", { cache: "no-store" })
+    .then(function (r) { return r.json(); })
+    .then(function (doc) {
+      DATA = doc;
+      (doc.tiers || []).forEach(function (t) { TIER_MAP[t.id] = t; });
+      (doc.apps || []).forEach(function (a) { APP_BY_UID[appUid(a)] = a; });
+      bindControls();
+      renderAll();
+    })
+    .catch(function () {
+      var g = document.getElementById("as-stage-grid");
+      if (g) g.innerHTML = '<p style="color:#b42318;">Unable to load App Stores ecosystem dataset right now.</p>';
+    });
+})();

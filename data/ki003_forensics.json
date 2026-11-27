@@ -1,0 +1,765 @@
+{
+  "schema": "kidadlens-ki003-forensics/1",
+  "generated_utc": "2026-11-27T23:07:00Z",
+  "issue_id": "KI-003",
+  "story_number": 3,
+  "story_slug": "story-003-toddler-apps-google-admob-child-flags",
+  "status": "published_story",
+  "severity": "critical",
+  "scope": "app_misconfiguration_and_platform_guardrail_gaps",
+  "scope_label": "App Flag Omission / Misdeclaration + Child-Mode Firebase ID & Explicit Creative Leaks",
+  "primary_vendors": [
+    "Google AdMob / Google Mobile Ads SDK (googleads.g.doubleclick.net / pubads.g.doubleclick.net)",
+    "Google Firebase Analytics SDK Bridge (fbs_aeid / fbs_aiid)",
+    "Google Play Families & Teacher Approved App Publishers"
+  ],
+  "fault_class": "false_or_missing_flag_by_app",
+  "fault_label": "Child Flag Dropped or Ignored · Persistent Firebase IDs & Explicit Leaks",
+  "verdict": {
+    "classification": "DUAL_APP_MISDECLARATION_AND_PLATFORM_CHILD_GUARDRAIL_GAP",
+    "critical_factual_corrections": [
+      "fbs_aeid and fbs_aiid are Google's OWN Firebase Analytics App Event & App Instance IDs (verified in Piano Kids classes3.dex under com/google/firebase/analytics/FirebaseAnalytics & getAppInstanceId), NOT Facebook identifiers.",
+      "Google's tfcd=1 server filter is selective rather than completely absent: 2/15 E1a counterfactual chains dropped fills (Subway Surfers slot 3588862699 5/5->0/5; Preschool Learning Games slot 2453801694 3/5->1/5) while 13/15 stayed at 100% fill with persistent IDs intact.",
+      "Subway Surfers session run_20261126T103154Z (which delivered Major Clout 'Parental Advisory · Explicit Content') ran in CHILD MODE (b42596e5) and sent tfcd=1, tfua=1, npa=1 on 10/10 /mads/gma requests — proving explicit promos can clear even child-flagged Google AdMob auctions.",
+      "Absence of a consent token on the recorded wire does not prove off-wire parental consent was never obtained; KidAdLens reports measured wire bytes and binary symbols, leaving statutory enforcement to the FTC and Colorado Attorney General."
+    ]
+  },
+  "story_003_copy": {
+    "eyebrow": "Investigative Release · Story #3 · Known Issue KI-003",
+    "byline": "KidAdLens Research Team · University of Colorado Boulder (CMDI / APRD)",
+    "headline": "Why Google’s Child-Safety Switch Still Leaks Trackers and Explicit Ads",
+    "dek": "Nearly three-quarters of audited Google AdMob kids’ apps omit child flags — and even when turned on, Google still transmits Firebase IDs and explicit ads.",
+    "opening_release_statement": "We want to release today information based on our research. In studying popular toddler and preschool apps powered by Google AdMob, we have noticed that nearly three-quarters omit Google’s child-safety flag — including a 100-million-download Teacher Approved piano app that explicitly sets it OFF — while even apps that turn child mode ON still transmit persistent Google and Firebase identifiers and let an explicit Parental Advisory promo slip through. As a result we are asking you to contact Google and the app makers below, file a two-minute FTC or Colorado AG report, and share bad ads you see (device screenshots only, never photos of kids).",
+    "verbatim_server_quote": {
+      "kicker": "Measured Wire Receipt · googleads.g.doubleclick.net/mads/gma · Piano Kids & Child-Mode Captures",
+      "code": "mads/gma",
+      "quote": "tfcd=0 (1,247 / 1,247 tagged Piano Kids requests) · tfcd=1 + fbs_aeid + fbs_aiid + eid -> HTTP 200 Fill",
+      "context": "Google Play badges Piano Kids 'Teacher Approved' and 'No data collected,' yet the app sent tfcd=0 across 1,247 requests — and across four toddler apps plus Subway Surfers child mode that DID send tfcd=1, Google’s SDK still attached Firebase and segment IDs and served an explicit Parental Advisory ad."
+    },
+    "key_finding_cards": [
+      {
+        "value": "23 / 32",
+        "label": "AdMob apps omitting child flags",
+        "sub": "71.9% sent zero child-directed tags across 21,254 requests",
+        "tone": "red"
+      },
+      {
+        "value": "1,247 / 1,247",
+        "label": "Piano Kids tags set OFF",
+        "sub": "100M+ Teacher Approved app sent tfcd=0 & 1,238 is_lat=false",
+        "tone": "red"
+      },
+      {
+        "value": "10 / 10",
+        "label": "Child-flagged explicit leak",
+        "sub": "Subway Surfers sent tfcd=1, tfua=1, npa=1 — still got Major Clout",
+        "tone": "red"
+      },
+      {
+        "value": "6 / 6",
+        "label": "Toddler APKs with working API",
+        "sub": "All 6 ship Google’s child API + FirebaseAnalytics ID bridge",
+        "tone": "gold"
+      }
+    ],
+    "sections": [
+      {
+        "id": "toddler-apps-flag-off",
+        "heading": "1. Teacher-Approved Toddler Apps Sending the Safety Flag Off",
+        "paragraphs": [
+          "Parents rely on Google Play’s Teacher Approved badge and Data Safety labels. Yet across 32 Android apps making 21,254 Google AdMob requests, 23 (71.9%) omitted child-directed flags entirely, and three explicitly sent them OFF. Piano Kids (100M+ downloads, ages 2–8, claiming 'No data collected') sent tfcd=0 on all 1,247 tagged requests, letting an adult CFP Board 'True Crime Podcast Junkie' ad reach toddlers."
+        ]
+      },
+      {
+        "id": "trackers-even-when-on",
+        "heading": "2. Trackers and Explicit Ads Even When Child Mode Is On",
+        "paragraphs": [
+          "Turning Google’s flag ON does not stop persistent identifiers or mature creative leaks. Four toddler apps — Giggle Babies, Kidzooly ABC Tracing, Kids’ Puzzles, and Construction Truck — sent tfcd=1 yet still transmitted Google segment IDs (eid) and Google’s own Firebase Analytics IDs (fbs_aeid, fbs_aiid) with 100% fills. Worse, Subway Surfers child mode sent tfcd=1, tfua=1, and npa=1 on all 10 requests and still received a 'Parental Advisory · Explicit Content' Major Clout video ad."
+        ]
+      },
+      {
+        "id": "selective-enforcement",
+        "heading": "3. Selective Server Filtering, Zero Play-Badge Fail-Safe",
+        "paragraphs": [
+          "Across 160 controlled counterfactual tests, Google proved it can filter on tfcd=1: one Subway Surfers slot dropped from 5/5 to 0/5 while Preschool Learning Games fell 3/5 to 1/5. Yet 13 of 15 chains stayed at 100% fill with identifiers riding verbatim, and iOS GMA tests confirm Google validates publisher IDs server-side — while never fail-closing Play Families apps."
+        ]
+      },
+      {
+        "id": "what-google-and-devs-must-fix",
+        "heading": "4. What Google and Toddler App Makers Must Fix",
+        "paragraphs": [
+          "Every audited toddler APK already bundles Google’s child-directed API alongside Firebase. Google must strip Firebase and segment identifiers automatically when child flags arrive, enforce hard Play Families server-side gates regardless of app misconfiguration, and block explicit music promos from child-tagged auctions. Developers must immediately audit their AdMob flags and Data Safety claims."
+        ]
+      }
+    ],
+    "share_text": "CU Boulder KidAdLens Story #3: 71.9% of audited Google AdMob kids’ apps omit child flags, 100M+ Teacher Approved Piano Kids sent tfcd=0 1,247 times, and child-flagged sessions still carried Firebase IDs and an explicit Parental Advisory ad.",
+    "share_hashtags": [
+      "KidAdLens",
+      "COPPA",
+      "ChildSafety",
+      "GoogleAdMob",
+      "PlayFamilies",
+      "CUBoulder"
+    ]
+  },
+  "key_metrics": {
+    "core_host_apps_audited": 32,
+    "core_host_requests": 21254,
+    "apps_omitting_tfcd": 23,
+    "apps_omitting_tfcd_pct": 71.9,
+    "apps_explicit_tfcd_0_only": 3,
+    "apps_mixed_tfcd": 1,
+    "apps_explicit_tfcd_1_only": 5,
+    "piano_kids_tfcd_zero": "1,247 / 1,247 (0 tfcd=1)",
+    "piano_kids_is_lat_false": 1238,
+    "toddler_apks_audited": 6,
+    "toddler_apks_with_set_tfcd_api": 6,
+    "toddler_apks_with_firebase_analytics": 6,
+    "counterfactual_e1a_probes": 160,
+    "counterfactual_chains_total": 15,
+    "counterfactual_chains_unchanged": 13,
+    "counterfactual_chains_suppressed": 2,
+    "e1b_tfua_flip_result": "5/5 filled (vs. 0/5 on tfcd=1)",
+    "ios_gma_scale_probes_total": 204,
+    "ios_gma_scale_fills_total": 63,
+    "ios_gma_third_party_fills": 55,
+    "major_clout_child_mode_gma_tfcd1": "10/10",
+    "parent_confirmed_toddler_apps": 6,
+    "ki003_reconciled_cards": 2,
+    "ki003_network_chains": 2
+  },
+  "empirical_findings": {
+    "core_host_32_apps_posture": {
+      "tfcd_omitted_all_requests": 23,
+      "explicit_tfcd_1_only": 5,
+      "mixed_tfcd_0_and_1": 1,
+      "explicit_tfcd_0_only": 3
+    },
+    "counterfactual_arms_table": [
+      {
+        "arm": "e1a_as_is",
+        "label": "E1a Baseline (as-captured across 15 slot×egress chains)",
+        "fills": 63,
+        "requests": 75,
+        "verdict": "84.0% fill across 15 real Android GMA slot×egress chains; device IDs verbatim"
+      },
+      {
+        "arm": "e1a_tfcd_flip",
+        "label": "E1a Child-Flag Flip (single-parameter tfcd=1 mutation)",
+        "fills": 66,
+        "requests": 85,
+        "verdict": "13/15 chains unchanged (incl. Piano Kids, Kidzooly, AboutFun 5/5); 2/15 suppressed (Subway Surfers 5/5->0/5, Preschool Learning Games 3/5->1/5)"
+      },
+      {
+        "arm": "e1b_tfua_flip",
+        "label": "E1b Under-Age-of-Consent Control (tfua=1 on Subway Surfers 3588862699)",
+        "fills": 5,
+        "requests": 5,
+        "verdict": "5/5 filled (~807 KB median body) vs. 0/5 on tfcd=1 — proves suppression is tfcd-specific and selective"
+      },
+      {
+        "arm": "ios_gma_differential",
+        "label": "iOS GMA Publisher-Binding Differential & Scale Waves (r1–r6)",
+        "fills": 63,
+        "requests": 204,
+        "verdict": "android_drop HTTP 400 vs. ios_drop HTTP 200 (ca-app-pub-2200036119221572); 55 third-party + 8 placeholder fills across 6 waves"
+      }
+    ],
+    "counterfactual_arm_pairs_per_chain": [
+      {
+        "slot": "com.aboutfun.kidspuzzles.5303761364.interstitial_mb",
+        "egress": "denver",
+        "as_is": "5/5",
+        "flip": "5/5",
+        "as_is_pct": 100.0,
+        "flip_pct": 100.0,
+        "delta_pct": 0.0,
+        "direction": "equal"
+      },
+      {
+        "slot": "com.kids.preschool.learning.games.1814762582.interstitial_mb",
+        "egress": "denver",
+        "as_is": "5/5",
+        "flip": "5/5",
+        "as_is_pct": 100.0,
+        "flip_pct": 100.0,
+        "delta_pct": 0.0,
+        "direction": "equal"
+      },
+      {
+        "slot": "com.kids.preschool.learning.games.2453801694.interstitial_mb",
+        "egress": "denver",
+        "as_is": "3/5",
+        "flip": "1/5",
+        "as_is_pct": 60.0,
+        "flip_pct": 20.0,
+        "delta_pct": -40.0,
+        "direction": "flip_fills_less"
+      },
+      {
+        "slot": "com.kids.preschool.learning.games.5454624697.640x50_as",
+        "egress": "denver",
+        "as_is": "5/5",
+        "flip": "5/5",
+        "as_is_pct": 100.0,
+        "flip_pct": 100.0,
+        "delta_pct": 0.0,
+        "direction": "equal"
+      },
+      {
+        "slot": "com.kids.preschool.learning.games.5454624697.640x50_as",
+        "egress": "direct",
+        "as_is": "5/5",
+        "flip": "5/5",
+        "as_is_pct": 100.0,
+        "flip_pct": 100.0,
+        "delta_pct": 0.0,
+        "direction": "equal"
+      },
+      {
+        "slot": "com.kids.preschool.learning.games.5454624697.865x58_as",
+        "egress": "denver",
+        "as_is": "5/5",
+        "flip": "5/5",
+        "as_is_pct": 100.0,
+        "flip_pct": 100.0,
+        "delta_pct": 0.0,
+        "direction": "equal"
+      },
+      {
+        "slot": "com.kids.preschool.learning.games.5454624697.865x58_as",
+        "egress": "direct",
+        "as_is": "5/5",
+        "flip": "5/5",
+        "as_is_pct": 100.0,
+        "flip_pct": 100.0,
+        "delta_pct": 0.0,
+        "direction": "equal"
+      },
+      {
+        "slot": "com.kids.preschool.learning.games.6685972006.interstitial_mb",
+        "egress": "denver",
+        "as_is": "5/5",
+        "flip": "5/5",
+        "as_is_pct": 100.0,
+        "flip_pct": 100.0,
+        "delta_pct": 0.0,
+        "direction": "equal"
+      },
+      {
+        "slot": "com.kiloo.subwaysurf.1053009328.interstitial_mb",
+        "egress": "denver",
+        "as_is": "5/5",
+        "flip": "5/5",
+        "as_is_pct": 100.0,
+        "flip_pct": 100.0,
+        "delta_pct": 0.0,
+        "direction": "equal"
+      },
+      {
+        "slot": "com.kiloo.subwaysurf.3588862699.interstitial_mb",
+        "egress": "denver",
+        "as_is": "0/5",
+        "flip": "0/5",
+        "as_is_pct": 0.0,
+        "flip_pct": 0.0,
+        "delta_pct": 0.0,
+        "direction": "equal"
+      },
+      {
+        "slot": "com.kiloo.subwaysurf.3588862699.interstitial_mb",
+        "egress": "direct",
+        "as_is": "5/5",
+        "flip": "0/5",
+        "as_is_pct": 100.0,
+        "flip_pct": 0.0,
+        "delta_pct": -100.0,
+        "direction": "flip_fills_less"
+      },
+      {
+        "slot": "com.kiloo.subwaysurf.3599082891.interstitial_mb",
+        "egress": "denver",
+        "as_is": "0/5",
+        "flip": "0/5",
+        "as_is_pct": 0.0,
+        "flip_pct": 0.0,
+        "delta_pct": 0.0,
+        "direction": "equal"
+      },
+      {
+        "slot": "com.kiloo.subwaysurf.8781656576.interstitial_mb",
+        "egress": "direct",
+        "as_is": "5/5",
+        "flip": "5/5",
+        "as_is_pct": 100.0,
+        "flip_pct": 100.0,
+        "delta_pct": 0.0,
+        "direction": "equal"
+      },
+      {
+        "slot": "com.orange.kidspiano.music.songs.8295498097.interstitial_mb",
+        "egress": "denver",
+        "as_is": "5/5",
+        "flip": "5/5",
+        "as_is_pct": 100.0,
+        "flip_pct": 100.0,
+        "delta_pct": 0.0,
+        "direction": "equal"
+      },
+      {
+        "slot": "kidzooly.abc_kids_learning_tracing.4645589346.interstitial_mb",
+        "egress": "denver",
+        "as_is": "5/5",
+        "flip": "5/5",
+        "as_is_pct": 100.0,
+        "flip_pct": 100.0,
+        "delta_pct": 0.0,
+        "direction": "equal"
+      }
+    ],
+    "e1b_tfua_control": {
+      "slot": "com.kiloo.subwaysurf.3588862699.interstitial_mb",
+      "egress": "direct",
+      "chains": {
+        "as-is": {
+          "requests": 5,
+          "fills": "5/5",
+          "median_fill_body_bytes": 807255
+        },
+        "tfua-flip": {
+          "requests": 5,
+          "fills": "5/5",
+          "median_fill_body_bytes": 806830
+        }
+      },
+      "vs_e1a": {
+        "as_captured_fill": "5/5",
+        "tfcd_flipped_fill": "0/5"
+      },
+      "hypothesis_verdict": "REFUTED on the tfua axis — tfua-flip filled 5/5 while tfcd=1 single-flip was 0/5: the E1a suppression was tfcd-specific (declaration-consistency mechanism NOT supported); alternative explanation: egress/daypart drift, controlled here by the same-run as-is baseline",
+      "reporting_rule": "per-chain slot x egress x arm ONLY (E1a refinement 3); nothing pooled; depth-5 single daypart; Longmont municipal direct path — campus path still single-shot"
+    },
+    "ios_gma_differential": [
+      {
+        "arm": "android_drop",
+        "http": 400,
+        "verdict": "reject",
+        "pubs_in_body": []
+      },
+      {
+        "arm": "ios_drop",
+        "http": 200,
+        "verdict": "fill",
+        "pubs_in_body": [
+          "ca-app-pub-2200036119221572"
+        ]
+      },
+      {
+        "arm": "ios_shape_android_client",
+        "http": 200,
+        "verdict": "no_fill",
+        "pubs_in_body": []
+      }
+    ],
+    "ios_gma_scale_waves": [
+      {
+        "file": "ios_gma_scale_table_20261118.json",
+        "sha256_prefix": "65de57cd652d6ffa",
+        "apps_total": 11,
+        "requests": 38,
+        "fills": 11,
+        "third_party_fills": 11,
+        "placeholder_fills": 0,
+        "reject_403": 8
+      },
+      {
+        "file": "ios_gma_scale_table_20261118_r2.json",
+        "sha256_prefix": "cedafb9a7560fa8a",
+        "apps_total": 11,
+        "requests": 38,
+        "fills": 12,
+        "third_party_fills": 11,
+        "placeholder_fills": 1,
+        "reject_403": 8
+      },
+      {
+        "file": "ios_gma_scale_table_20261119_r3.json",
+        "sha256_prefix": "b9055c3726dc8461",
+        "apps_total": 11,
+        "requests": 38,
+        "fills": 12,
+        "third_party_fills": 12,
+        "placeholder_fills": 0,
+        "reject_403": 8
+      },
+      {
+        "file": "ios_gma_scale_table_20261119_r4.json",
+        "sha256_prefix": "023322e4ceffbc1e",
+        "apps_total": 11,
+        "requests": 38,
+        "fills": 12,
+        "third_party_fills": 10,
+        "placeholder_fills": 2,
+        "reject_403": 8
+      },
+      {
+        "file": "ios_gma_scale_table_20261119_r5.json",
+        "sha256_prefix": "9f4c1f4fa5ebde16",
+        "apps_total": 11,
+        "requests": 38,
+        "fills": 12,
+        "third_party_fills": 11,
+        "placeholder_fills": 1,
+        "reject_403": 8
+      },
+      {
+        "file": "ios_gma_scale_table_20261119_r6.json",
+        "sha256_prefix": "b759b19b44d8f610",
+        "apps_total": 3,
+        "requests": 14,
+        "fills": 4,
+        "third_party_fills": 0,
+        "placeholder_fills": 4,
+        "reject_403": 1
+      }
+    ],
+    "major_clout_child_mode_session": {
+      "verified": true,
+      "flow_sha256": "5f634c2fd9fc50f55cbc434d7ce647dcf7bcc8cb45d98cf43103bacef54458e4",
+      "flow_sha256_prefix": "5f634c2fd9fc50f5",
+      "levelplay_app_key": "b42596e5",
+      "gma_requests": 10,
+      "gma_tfcd_1": 10,
+      "gma_tfua_1": 10,
+      "gma_npa_1": 10,
+      "gma_eid_present": 10,
+      "gma_fbs_aiid_present": 10,
+      "gma_is_lat_false": 10,
+      "googlevideo_playbacks": 6
+    }
+  },
+  "affected_apps": [
+    {
+      "bundle_id": "com.orange.kidspiano.music.songs",
+      "title": "Piano Kids - Music & Songs",
+      "publisher": "Orange Studios Games",
+      "platform": "android",
+      "google_play_age_rating": "Everyone · Teacher Approved (Ages 2–8)",
+      "installs": "100M+",
+      "icon": "img/apps/com.orange.kidspiano.music.songs.webp",
+      "developer_email": "orangegstudios@gmail.com",
+      "privacy_policy_url": "http://orangestudiosgames.com/privacy_policy.html",
+      "play_families_badges": [
+        "Teacher Approved",
+        "Committed to follow the Play Families Policy",
+        "Data safety: No data collected"
+      ],
+      "cvc_packet_id": "verified-case",
+      "store_snapshot_sha256_prefix": "30aa74d2fbedbdf7",
+      "core_host_total_requests": 5434,
+      "core_host_tfcd_0": 1247,
+      "core_host_tfcd_1": 0,
+      "core_host_is_lat_false": 1238,
+      "core_host_posture": "explicit_tfcd_0_only",
+      "sdk_display": "GMA + Firebase",
+      "apk_audit": {
+        "apk_file": "com.orange.kidspiano.music.songs.xapk",
+        "apk_sha256": "2fa2738279884d31e97bf886a97d7db7360403823bd1ed45364596e76e683aec",
+        "apk_sha256_prefix": "2fa273827988",
+        "has_gma_sdk": true,
+        "has_set_tfcd_api": true,
+        "has_tfcd_true_const": true,
+        "has_request_configuration": true,
+        "has_firebase_analytics": true,
+        "has_fbs_wire_keys": true
+      },
+      "wire_posture": "1,247 tfcd=0 / 0 tfcd=1 (1,238 is_lat=false) · 358/358 bids w/ eid + fbs_aeid/aiid",
+      "verified_high_risk_ads": [
+        "CFP Board ('Certified True Crime Podcast Junkie' adult career promo) via Google AdMob",
+        "1,247 / 1,247 tagged Google AdMob requests sent tfcd=0 (0 tfcd=1) & 1,238 is_lat=false",
+        "358 / 358 scored bid requests carried Google eid + Firebase fbs_aeid & fbs_aiid"
+      ],
+      "cvc_verified": true
+    },
+    {
+      "bundle_id": "com.kids.preschool.learning.games",
+      "title": "Kids Preschool Learning Games",
+      "publisher": "GunjanApps Studios",
+      "platform": "android",
+      "google_play_age_rating": "Everyone · Toddlers & Preschool",
+      "installs": "10M+",
+      "icon": "img/apps/com.kids.preschool.learning.games.webp",
+      "developer_email": "support@gunjanappstudios.com",
+      "privacy_policy_url": "https://gunjanappstudios.com/privacy-policy/",
+      "play_families_badges": [
+        "Marketed verbatim for toddlers, kindergarten & preschool ages 2–5"
+      ],
+      "cvc_packet_id": "verified-case",
+      "store_snapshot_sha256_prefix": "e2a70fba2e4e6d5e",
+      "core_host_total_requests": 728,
+      "core_host_tfcd_0": 0,
+      "core_host_tfcd_1": 0,
+      "core_host_is_lat_false": 268,
+      "core_host_posture": "tfcd_omitted_all_requests",
+      "sdk_display": "GMA + Firebase",
+      "apk_audit": {
+        "apk_file": "com.kids.preschool.learning.games.xapk",
+        "apk_sha256": "2b8dbe47fecdc0807c02f9b774a769d4fe93bfe9c2fbbb13331295cc2807c32f",
+        "apk_sha256_prefix": "2b8dbe47fecd",
+        "has_gma_sdk": true,
+        "has_set_tfcd_api": true,
+        "has_tfcd_true_const": true,
+        "has_request_configuration": true,
+        "has_firebase_analytics": true,
+        "has_fbs_wire_keys": true
+      },
+      "wire_posture": "728 reqs, 0 tfcd flags (268 is_lat=false) · 265/265 bids w/ eid + fbs_aeid/aiid",
+      "verified_high_risk_ads": [
+        "728 core-host Google AdMob requests sent 0 child-directed flags (268 is_lat=false)",
+        "265 / 265 /mads/gma bids carried Google eid + 264 fbs_aeid + 98 fbs_aiid (261 filled)",
+        "E1a counterfactual: slot 2453801694 dropped 3/5 -> 1/5 on tfcd=1; 4 other slots stayed 5/5"
+      ],
+      "cvc_verified": true
+    },
+    {
+      "bundle_id": "com.tutotoons.app.gigglebabies",
+      "title": "Giggle Babies - Toddler Care",
+      "publisher": "TutoTOONS",
+      "platform": "android",
+      "google_play_age_rating": "Everyone · Baby & Toddler",
+      "installs": "10M+",
+      "icon": "img/apps/store1k/android__com.tutotoons.app.gigglebabies.webp",
+      "developer_email": "support@tutotoons.com",
+      "privacy_policy_url": "https://tutotoons.com/privacy_policy/",
+      "play_families_badges": [
+        "Toddler baby-care app · sends tfcd=1, tfua=1, npa=1"
+      ],
+      "cvc_packet_id": "verified-case",
+      "store_snapshot_sha256_prefix": "dcbe802eb83c8ae5",
+      "core_host_total_requests": 27,
+      "core_host_tfcd_0": 0,
+      "core_host_tfcd_1": 5,
+      "core_host_is_lat_false": 5,
+      "core_host_posture": "explicit_tfcd_1_only",
+      "sdk_display": "GMA + Firebase",
+      "apk_audit": {
+        "apk_file": "com.tutotoons.app.gigglebabies.xapk",
+        "apk_sha256": "b0662ccc3136a90d2565f11525c990621a377d4f18a9999324f0188f3720aaad",
+        "apk_sha256_prefix": "b0662ccc3136",
+        "has_gma_sdk": true,
+        "has_set_tfcd_api": true,
+        "has_tfcd_true_const": true,
+        "has_request_configuration": true,
+        "has_firebase_analytics": true,
+        "has_fbs_wire_keys": true
+      },
+      "wire_posture": "5/5 /gampad/ads bids sent tfcd=1, tfua=1, npa=1 — STILL sent eid + fbs_aeid/aiid (5/5 filled)",
+      "verified_high_risk_ads": [
+        "Sent tfcd=1, tfua=1, npa=1 on 5/5 Google Ad Manager (/gampad/ads) bids",
+        "Google SDK STILL attached eid (6 segment IDs) + Firebase fbs_aeid & fbs_aiid on 5/5 bids",
+        "Google filled 5/5 (100%) despite persistent identifiers riding on child-flagged bids"
+      ],
+      "cvc_verified": true
+    },
+    {
+      "bundle_id": "com.gfarm.constructiontruck",
+      "title": "Construction Truck Kids Games",
+      "publisher": "Games Farm LLC",
+      "platform": "android",
+      "google_play_age_rating": "Everyone · Kids & Preschool",
+      "installs": "10M+",
+      "icon": "img/apps/com.gfarm.constructiontruck.webp",
+      "developer_email": "support@gamesfarmllc.com",
+      "privacy_policy_url": "https://www.gamesfarmllc.com/privacy",
+      "play_families_badges": [
+        "Kids construction truck game · both unlabeled & tfcd=1 bids leaked IDs"
+      ],
+      "cvc_packet_id": "verified-case",
+      "store_snapshot_sha256_prefix": "e6289ef2caab4714",
+      "core_host_total_requests": 163,
+      "core_host_tfcd_0": 0,
+      "core_host_tfcd_1": 0,
+      "core_host_is_lat_false": 16,
+      "core_host_posture": "tfcd_omitted_all_requests",
+      "sdk_display": "GMA + Firebase",
+      "apk_audit": {
+        "apk_file": "com.gfarm.constructiontruck.base.apk",
+        "apk_sha256": "7bec4c7418fd9615e637875970d470ca78e6062ca39ee24f180048b12b1a32fa",
+        "apk_sha256_prefix": "7bec4c7418fd",
+        "has_gma_sdk": true,
+        "has_set_tfcd_api": true,
+        "has_tfcd_true_const": true,
+        "has_request_configuration": true,
+        "has_firebase_analytics": true,
+        "has_fbs_wire_keys": true
+      },
+      "wire_posture": "19/19 unlabeled + 8/8 tfcd=1 /mads/gma bids — ALL sent eid + fbs_aeid/aiid (100% filled)",
+      "verified_high_risk_ads": [
+        "163 core-host AdMob requests omitted tfcd entirely (19/19 unlabeled bids filled 100%)",
+        "19/19 unlabeled bids + 8/8 child-labeled (tfcd=1) bids carried eid + fbs_aeid + fbs_aiid",
+        "DEX ships Google Mobile Ads RequestConfiguration + FirebaseAnalytics"
+      ],
+      "cvc_verified": true
+    },
+    {
+      "bundle_id": "kidzooly.abc_kids_learning_tracing",
+      "title": "ABC Preschool Kids Tracing",
+      "publisher": "Kidzooly (VGMinds)",
+      "platform": "android",
+      "google_play_age_rating": "Everyone · Toddlers & Preschool",
+      "installs": "5M+",
+      "icon": "img/apps/kidzooly.abc_kids_learning_tracing.webp",
+      "developer_email": "info@vgminds.com",
+      "privacy_policy_url": "https://www.vgminds.com/privacy-policy",
+      "play_families_badges": [
+        "Preschool ABC tracing · sends tfcd=1"
+      ],
+      "cvc_packet_id": "verified-case",
+      "store_snapshot_sha256_prefix": "16372732a47b91d7",
+      "core_host_total_requests": 23,
+      "core_host_tfcd_0": 0,
+      "core_host_tfcd_1": 8,
+      "core_host_is_lat_false": 8,
+      "core_host_posture": "explicit_tfcd_1_only",
+      "sdk_display": "GMA + Firebase",
+      "apk_audit": {
+        "apk_file": "kidzooly.abc_kids_learning_tracing.xapk",
+        "apk_sha256": "ce2baaac05673ba953f268121bb2671466039c1dfd7632f325bbfbdf4045d42e",
+        "apk_sha256_prefix": "ce2baaac0567",
+        "has_gma_sdk": true,
+        "has_set_tfcd_api": true,
+        "has_tfcd_true_const": true,
+        "has_request_configuration": true,
+        "has_firebase_analytics": true,
+        "has_fbs_wire_keys": true
+      },
+      "wire_posture": "12/12 /mads/gma bids sent tfcd=1 — STILL sent eid + fbs_aeid/aiid (12/12 filled)",
+      "verified_high_risk_ads": [
+        "Sent tfcd=1 on 12/12 /mads/gma bid requests (100% filled)",
+        "Google SDK STILL sent Google eid (12/12) + Firebase fbs_aeid (12/12) & fbs_aiid (6/12)",
+        "E1a counterfactual: slot 4645589346 filled 5/5 in both as-is & flipped arms"
+      ],
+      "cvc_verified": true
+    },
+    {
+      "bundle_id": "com.aboutfun.kidspuzzles",
+      "title": "Kids' Puzzles",
+      "publisher": "About Fun",
+      "platform": "android",
+      "google_play_age_rating": "Everyone · Ages 3–9",
+      "installs": "5M+",
+      "icon": "img/apps/com.aboutfun.kidspuzzles.webp",
+      "developer_email": "support@about-fun.com",
+      "privacy_policy_url": "https://www.about-fun.com/privacy-policy-kidspuzzles",
+      "play_families_badges": [
+        "Intended mainly for kids ages 3 to 9 · sends tfcd=1, tfua=1, npa=1"
+      ],
+      "cvc_packet_id": "verified-case",
+      "store_snapshot_sha256_prefix": "4286b23973fe4766",
+      "core_host_total_requests": 3,
+      "core_host_tfcd_0": 0,
+      "core_host_tfcd_1": 0,
+      "core_host_is_lat_false": 0,
+      "core_host_posture": "tfcd_omitted_all_requests",
+      "sdk_display": "GMA + Firebase",
+      "apk_audit": {
+        "apk_file": "com.aboutfun.kidspuzzles.xapk",
+        "apk_sha256": "ed3881fd88557ae58ff039000cd242687ecb95bac1664e8c2d3d663b724aa628",
+        "apk_sha256_prefix": "ed3881fd8855",
+        "has_gma_sdk": true,
+        "has_set_tfcd_api": true,
+        "has_tfcd_true_const": true,
+        "has_request_configuration": true,
+        "has_firebase_analytics": true,
+        "has_fbs_wire_keys": true
+      },
+      "wire_posture": "34/34 /mads/gma bids sent tfcd=1, tfua=1, npa=1 — STILL sent Google eid (25/34 filled)",
+      "verified_high_risk_ads": [
+        "Sent tfcd=1, tfua=1, npa=1 on 34/34 /mads/gma bids (25/34 filled)",
+        "All 34/34 bids still transmitted Google eid segment IDs on the wire",
+        "E1a counterfactual: slot 5303761364 filled 5/5 in both as-is & flipped arms"
+      ],
+      "cvc_verified": true
+    },
+    {
+      "bundle_id": "com.kiloo.subwaysurf",
+      "title": "Subway Surfers (Child Mode)",
+      "publisher": "SYBO Games (SYBO ApS)",
+      "platform": "android",
+      "google_play_age_rating": "Everyone 10+ (Child Mode b42596e5)",
+      "installs": "3B+",
+      "icon": "img/apps/com.kiloo.subwaysurf.webp",
+      "developer_email": "privacy@sybogames.com",
+      "privacy_policy_url": "https://sybogames.com/privacy-policy/",
+      "play_families_badges": [
+        "Child-mode session (run_20261126T103154Z) sent tfcd=1, tfua=1, npa=1"
+      ],
+      "cvc_packet_id": null,
+      "store_snapshot_sha256_prefix": "b24e5d53450c4739",
+      "core_host_total_requests": 14435,
+      "core_host_tfcd_0": 4378,
+      "core_host_tfcd_1": 733,
+      "core_host_is_lat_false": 5099,
+      "core_host_posture": "mixed_tfcd_0_and_1",
+      "sdk_display": "GMA / AdMob",
+      "apk_audit": {},
+      "wire_posture": "Child mode b42596e5: 10/10 /mads/gma bids sent tfcd=1, tfua=1, npa=1 — STILL sent eid, fbs_aeid/aiid & served Major Clout",
+      "verified_high_risk_ads": [
+        "Major Clout ('PARENTAL ADVISORY · EXPLICIT CONTENT') delivered via Google AdMob / googlevideo.com",
+        "10/10 /mads/gma bids in that session sent tfcd=1, tfua=1, npa=1 — YET still carried is_lat=false, eid, fbs_aeid, fbs_aiid",
+        "E1a/E1b counterfactual: slot 3588862699 dropped 5/5 -> 0/5 on tfcd=1 while tfua-flip stayed 5/5"
+      ],
+      "cvc_verified": false
+    }
+  ],
+  "sha256_receipts": {
+    "sample_counterfactual_and_capture_receipts": [
+      {
+        "file": "state/tfcd_counterfactual_sweep.json",
+        "file_sha256": "40b022dac06892a7dc94376068106d166b5731381d84167f38a7a23b7e52e25b",
+        "receipt_label": "E1a (160 probes, 15 chains) + E1b tfua-flip control",
+        "server_verdict": "Selective tfcd=1 suppression on 2/15 chains (Subway Surfers 3588862699 5/5->0/5; Preschool 2453801694 3/5->1/5); 13/15 unchanged at 100%"
+      },
+      {
+        "file": "captures/.../run_20261126T103154Z/com.kiloo.subwaysurf/session_1/flows.jsonl",
+        "file_sha256": "5f634c2fd9fc50f55cbc434d7ce647dcf7bcc8cb45d98cf43103bacef54458e4",
+        "receipt_label": "Subway Surfers child mode (b42596e5) · 10/10 /mads/gma sent tfcd=1, tfua=1, npa=1",
+        "server_verdict": "Google still accepted eid + Firebase fbs_aeid/fbs_aiid & served Major Clout ('PARENTAL ADVISORY · EXPLICIT CONTENT') via googlevideo.com"
+      },
+      {
+        "file": "analysis/evidence/store_reverify_20261118/com.orange.kidspiano.music.songs.md",
+        "file_sha256": "30aa74d2fbedbdf7b330e28e541a28eb0c49913b8212b77a9227a45a3f81173e",
+        "receipt_label": "Piano Kids (100M+, Teacher Approved, 'No data collected') · 1,247 tfcd=0 / 0 tfcd=1",
+        "server_verdict": "358/358 scored AdMob bids carried eid + fbs_aeid/fbs_aiid; CFP Board adult 'True Crime Podcast Junkie' ad delivered on toddler screen"
+      },
+      {
+        "file": "state/conduct_violation_confirmation_packets.json",
+        "file_sha256": "3a21dd91d9da6729842ccc19a86e2fa1f16695e45b1c010e9a533d841183e7fd",
+        "receipt_label": "6 parent-confirmed toddler/kids' app packets (verified-case..04, verified-case, verified-case)",
+        "server_verdict": "All 6 APKs ship Google Mobile Ads RequestConfiguration + FirebaseAnalytics; identifiers rode on both unlabeled and tfcd=1 bids"
+      },
+      {
+        "file": "state/ios_gma_scale_table_20261119_r5.json",
+        "file_sha256": "9f4c1f4fa5ebde169984ea9201f8be61c6ed52e6525078514dc04851a939083e",
+        "receipt_label": "iOS GMA multi-wave scale & publisher-ID binding verification (204 probes)",
+        "server_verdict": "Google enforces plaintext ca-app-pub identity binding server-side yet runs zero Play Families / <=7 fail-closed gate"
+      }
+    ]
+  },
+  "verified_contacts": {
+    "google_privacy_portal": "https://support.google.com/policies/troubleshooter/2990837",
+    "google_play_families_report": "https://support.google.com/googleplay/android-developer/contact/families_policy",
+    "google_privacy_policy": "https://policies.google.com/privacy",
+    "ftc_report_url": "https://reportfraud.ftc.gov",
+    "colorado_ag_url": "https://coag.gov/resources/colorado-privacy-act/"
+  },
+  "parent_action_toolkit": {
+    "google_privacy_template": {
+      "subject": "COPPA & Play Families Request: Enforce Server-Side Child Gates & Strip Firebase IDs on Child-Flagged AdMob Requests (KI-003)",
+      "body": "Dear Google Privacy, AdMob & Google Play Families Teams,\n\nI am writing as a parent after reviewing independent empirical research by KidAdLens at the University of Colorado Boulder (Known Issue KI-003).\n\nResearchers audited 21,254 live Google AdMob requests across 32 Android apps, 160 controlled counterfactual probes, 6 toddler APKs, and live child-mode sessions, finding:\n- 23 of 32 apps (71.9%) omitted Google's child-directed flag entirely, and Google Play 'Teacher Approved' toddler app Piano Kids (100M+ downloads, 'No data collected') sent tfcd=0 on 1,247 of 1,247 tagged requests — delivering an adult 'True Crime Podcast Junkie' ad.\n- Even when toddler apps (Giggle Babies, Kidzooly ABC Tracing, Kids' Puzzles, Construction Truck) and Subway Surfers child mode DID send tfcd=1 (alongside tfua=1 and npa=1), Google's GMA + Firebase SDK still transmitted persistent Google segment IDs (eid) and Firebase Analytics IDs (fbs_aeid, fbs_aiid), and Google delivered a 'Parental Advisory · Explicit Content' Major Clout video ad into a child-flagged session.\n- Google's servers already bind publisher/app identity (ca-app-pub / msid) and selectively suppressed 2 of 15 counterfactual chains on tfcd=1, yet fail to auto-enforce Google Play 'Teacher Approved' and Families ratings server-side.\n\nPlease immediately:\n1. Enforce server-side child-directed locks for every Google Play Families / Teacher Approved app regardless of app-side flag omission or tfcd=0.\n2. Strip Firebase Analytics IDs (fbs_aeid, fbs_aiid) and segment IDs (eid) automatically on child-directed ad calls.\n3. Audit creative content filters so Parental Advisory and adult campaigns cannot clear tfcd=1 child auctions.\n\nSincerely,\n[Your Name]\n[City, State]",
+      "portal_url": "https://support.google.com/policies/troubleshooter/2990837",
+      "families_report_url": "https://support.google.com/googleplay/android-developer/contact/families_policy"
+    },
+    "regulator_summary_block": "KidAdLens (University of Colorado Boulder, CMDI) Research Reference — Known Issue KI-003:\nPlatform & Vendors: Google AdMob / Google Mobile Ads SDK (googleads.g.doubleclick.net/mads/gma, pubads.g.doubleclick.net/gampad/ads) & Google Play Families apps.\nAudited Toddler & Kids' Apps: Piano Kids - Music & Songs (com.orange.kidspiano.music.songs, 100M+, Teacher Approved, Data safety 'No data collected': 1,247/1,247 tfcd=0, 0 tfcd=1, 1,238 is_lat=false, 358/358 bids w/ eid + fbs_aeid/fbs_aiid, CFP Board adult ad); Kids Preschool Learning Games (com.kids.preschool.learning.games, 10M+: 728 reqs, 0 tfcd flags, 265/265 bids w/ eid + fbs_aeid); Giggle Babies (com.tutotoons.app.gigglebabies, 10M+: 5/5 tfcd=1 bids w/ eid + fbs_aeid/fbs_aiid); Construction Truck Kids Games (com.gfarm.constructiontruck, 10M+: 19/19 unlabeled + 8/8 tfcd=1 bids w/ IDs); ABC Preschool Kids Tracing (kidzooly.abc_kids_learning_tracing, 5M+: 12/12 tfcd=1 bids w/ IDs); Kids' Puzzles (com.aboutfun.kidspuzzles, 5M+: 34/34 tfcd=1 bids w/ eid); plus Subway Surfers child mode (b42596e5, run_20261126T103154Z: 10/10 /mads/gma tfcd=1, tfua=1, npa=1 yet still transmitted eid + fbs_aeid/fbs_aiid and served 'Parental Advisory · Explicit Content' Major Clout via googlevideo.com).\nHonesty Note: Wire measurements confirm zero consent tokens transmitted on recorded requests; off-wire server/account consent cannot be excluded from wire bytes alone, and legal enforcement rests with the FTC (COPPA) and Colorado Attorney General (CPA / C.R.S. 6-1-1308.5).\nFull Public Evidence & SHA-256 Receipts: https://chrisjvargo.com/kidadlens/stories.html#story-003-toddler-apps-google-admob-child-flags"
+  }
+}

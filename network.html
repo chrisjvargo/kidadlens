@@ -1,0 +1,233 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>KidAdLens — COPPA Signal &amp; Ad-Network Trace</title>
+<meta name="description" content="Interactive confirmed-positive COPPA signal trace showing every verified kids' app ad call that delivered an inappropriate creative—highlighting the exact red blame painpoint where child-safety signals were omitted, overridden, or broken." />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="KidAdLens — University of Colorado Boulder" />
+<meta property="og:title" content="KidAdLens — COPPA Signal &amp; Ad-Network Trace" />
+<meta property="og:description" content="Follow the kids' safety flag from app to exchange to ad buyer — see exact red blame painpoints and researcher wire telemetry." />
+<meta property="og:url" content="https://chrisjvargo.com/kidadlens/network.html" />
+<meta property="og:image" content="https://chrisjvargo.com/kidadlens/img/og/og-network.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="KidAdLens — COPPA Signal &amp; Ad-Network Trace" />
+<meta name="twitter:description" content="Interactive confirmed-positive COPPA signal trace from CU Boulder CMDI showing exactly where child protection broke." />
+<meta name="twitter:image" content="https://chrisjvargo.com/kidadlens/img/og/og-network.png" />
+<link rel="stylesheet" href="kidadlens-editorial.css" />
+<meta name="keywords" content="COPPA signal trace, kids app ad network graph, mobile ad exchange child safety, DSP gambling ads in games" />
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+<meta name="referrer" content="strict-origin-when-cross-origin" />
+<link rel="canonical" href="https://chrisjvargo.com/kidadlens/network.html" />
+<link rel="alternate" type="text/plain" title="LLMs Context" href="https://chrisjvargo.com/kidadlens/llms.txt" />
+<link rel="sitemap" type="application/xml" href="https://chrisjvargo.com/kidadlens/sitemap.xml" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "KidAdLens — Independent Kids’ App Ad Safety Monitor", "url": "https://chrisjvargo.com/kidadlens/", "description": "Independent University of Colorado Boulder investigation exposing gambling, alcohol, cannabis, loan, and explicit ads inside 4+ and Everyone-rated kids’ games — with verified network proof and safe app alternatives.", "publisher": {"@type": "EducationalOrganization", "name": "KidAdLens — University of Colorado Boulder (CMDI / APRD)", "url": "https://chrisjvargo.com/kidadlens/", "email": "mailto:kidadlens@colorado.edu", "parentOrganization": {"@type": "CollegeOrUniversity", "name": "University of Colorado Boulder", "url": "https://www.colorado.edu/"}}, "inLanguage": "en-US"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "KidAdLens Home", "item": "https://chrisjvargo.com/kidadlens/"}, {"@type": "ListItem", "position": 2, "name": "COPPA Ad Network Supply-Chain Trace", "item": "https://chrisjvargo.com/kidadlens/network.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "COPPA Ad Network Supply-Chain Trace — AppLovin, Unity & Google AdMob | KidAdLens", "description": "Interactive hop-by-hop trace showing how adult ads travel from kids’ games through AppLovin MAX, Unity LevelPlay, Google AdMob, and programmatic ad buyers.", "url": "https://chrisjvargo.com/kidadlens/network.html", "creator": {"@type": "EducationalOrganization", "name": "KidAdLens — University of Colorado Boulder (CMDI / APRD)", "url": "https://chrisjvargo.com/kidadlens/", "email": "mailto:kidadlens@colorado.edu", "parentOrganization": {"@type": "CollegeOrUniversity", "name": "University of Colorado Boulder", "url": "https://www.colorado.edu/"}}, "spatialCoverage": {"@type": "Place", "name": "Colorado, United States"}, "variableMeasured": ["41 byte-verified inappropriate in-app ad captures", "COPPA child-directed wire signal compliance", "Mobile ad auction CPM clearing prices"], "isAccessibleForFree": true, "distribution": {"@type": "DataDownload", "encodingFormat": "text/html", "contentUrl": "https://chrisjvargo.com/kidadlens/api.html"}}</script>
+</head>
+<body class="kl-editorial">
+
+<header class="kl-header">
+  <a class="kl-brand-link" href="index.html">
+    <span class="kl-brand-kicker">University of Colorado Boulder</span>
+    <span class="kl-brand-title">KidAdLens</span>
+  </a>
+  <nav class="kl-nav" aria-label="Primary navigation">
+    <a href="index.html">Findings</a>
+    <a href="stories.html">Stories</a>
+    <a href="app-stores.html">App Stores</a>
+    <a href="network.html" aria-current="page">COPPA Trace</a>
+    <a href="safe-apps.html">Safe Apps</a>
+    <a href="report.html">Report an Ad</a>
+    <a href="economy.html">Ad Economy</a>
+    <a href="methods.html">How It Works</a>
+    <a href="progress.html">Progress</a>
+    <a href="alerts.html">Alerts</a>
+    <a href="support.html" class="kl-nav-support">Support Us</a>
+  </nav>
+</header>
+
+<main class="kl-wrap kl-wrap-wide">
+  <section class="kl-hero kl-hero-wide" style="margin-bottom:2rem;">
+    <span class="kl-eyebrow">Confirmed-Positive Child-Safety Signal Forensics</span>
+    <h1>Follow the kids’ safety flag — and see exactly who ignored or turned it off.</h1>
+    <p class="kl-lead kl-lead-wide" id="net-narrative-lead">
+      Loading verified child-safety breakdown across all confirmed inappropriate ads…
+    </p>
+  </section>
+
+  <section class="kl-stat-row" aria-label="COPPA trace summary" style="margin:1.5rem 0 2rem;">
+    <div class="kl-stat-card">
+      <span class="kl-stat-num" id="net-stat-chains">—</span>
+      <span class="kl-stat-label">Confirmed bad-ad paths</span>
+      <span class="kl-stat-sub" id="net-stat-chains-sub">Loading verified paths…</span>
+    </div>
+    <div class="kl-stat-card">
+      <span class="kl-stat-num" id="net-stat-occ">—</span>
+      <span class="kl-stat-label">Times caught on kids’ screens</span>
+      <span class="kl-stat-sub">Confirmed deliveries driving line thickness below</span>
+    </div>
+    <div class="kl-stat-card" style="border-top:3px solid #b42318;">
+      <span class="kl-stat-num" id="net-stat-ignored" style="color:#b42318;">—</span>
+      <span class="kl-stat-label">SDK v13 safety-switch trap</span>
+      <span class="kl-stat-sub" id="net-stat-ignored-sub">AppLovin SDK v13 removed child switch; zero 4+/&lt;13 gating</span>
+    </div>
+    <div class="kl-stat-card" style="border-top:3px solid #b42318;">
+      <span class="kl-stat-num" id="net-stat-false" style="color:#b42318;">—</span>
+      <span class="kl-stat-label">Kids’ flag turned OFF by app</span>
+      <span class="kl-stat-sub" id="net-stat-false-sub">App sent ad requests as adult or gatekeeper overrode safety</span>
+    </div>
+  </section>
+
+  <section class="kl-net-controls" aria-label="Network analysis filters">
+    <div class="kl-net-row">
+      <div class="kl-net-group" role="group" aria-label="View mode">
+        <span class="kl-net-group-label">View</span>
+        <button class="kl-pill is-active" data-view="graph" id="btn-view-graph">Supply-Chain Flow Map</button>
+        <button class="kl-pill" data-view="matrix" id="btn-view-matrix">Path-by-Path Breakdown</button>
+      </div>
+      <div class="kl-net-group">
+        <input type="search" id="net-search" class="kl-net-search" placeholder="Search app, broker, buyer, or brand…" aria-label="Search network entities" />
+        <button class="kl-pill" id="btn-reset-view" type="button">Reset View</button>
+      </div>
+    </div>
+
+    <div class="kl-net-row">
+      <div class="kl-net-group" role="group" aria-label="Filter by blame painpoint">
+        <span class="kl-net-group-label">Who Broke Safety</span>
+        <button class="kl-pill is-active" data-fault="all">All Breakdowns</button>
+        <button class="kl-pill" data-fault="ignored_by_exchange_dsp">AppLovin SDK v13 Trap (KI-001)</button>
+        <button class="kl-pill" data-fault="false_flag_and_mediation_override">App Flag OFF + Labeled Adult (KI-002)</button>
+        <button class="kl-pill" data-fault="false_or_missing_flag_by_app">Toddler App Flag OFF (KI-003)</button>
+      </div>
+    </div>
+
+    <div class="kl-net-row">
+      <div class="kl-net-group" role="group" aria-label="Filter by harm category">
+        <span class="kl-net-group-label">Harm</span>
+        <button class="kl-pill is-active" data-harm="all">All Verified</button>
+        <button class="kl-pill" data-harm="gambling">Gambling &amp; Casino</button>
+        <button class="kl-pill" data-harm="finance">Loans &amp; Crypto</button>
+        <button class="kl-pill" data-harm="adult">Adult &amp; 13+</button>
+      </div>
+      <div class="kl-net-group" role="group" aria-label="Display options">
+        <label class="kl-net-toggle"><input type="checkbox" id="chk-painpoints" /> Highlight Only Blame Points</label>
+        <label class="kl-net-toggle"><input type="checkbox" id="chk-occ-pills" checked /> Occurrence Counts</label>
+        <label class="kl-net-toggle"><input type="checkbox" id="chk-thumbs" checked /> Ad Previews</label>
+      </div>
+    </div>
+  </section>
+
+  <div class="kl-net-legend" aria-label="COPPA signal color key">
+    <div class="kl-legend-items">
+      <span class="kl-legend-item"><span class="kl-dot kl-dot-red"></span> Where Protection Broke (Primary Blame)</span>
+      <span class="kl-legend-item"><span class="kl-dot kl-dot-green"></span> Kids’ Safety Flag Sent Properly</span>
+      <span class="kl-legend-item"><span class="kl-dot kl-dot-amber"></span> Downstream After Break</span>
+      <span class="kl-legend-item"><span class="kl-dot kl-dot-slate"></span> Hidden Server-to-Server Auction</span>
+    </div>
+    <div><strong>Tip:</strong> Hover any box or line for researcher-level wire telemetry · <strong>Click</strong> to isolate a path or open full proof</div>
+  </div>
+
+  <div class="kl-focus-banner" id="net-focus-banner" role="status">
+    <span id="net-focus-text">Focused chain</span>
+    <button class="kl-pill" id="btn-clear-focus" type="button">Clear Focus ×</button>
+  </div>
+
+  <section id="net-graph-view" aria-label="Interactive COPPA Supply-Chain Flow Graph">
+    <div class="kl-graph-shell">
+      <div class="kl-graph-canvas" id="kl-graph-canvas">
+        <div class="kl-stage-headers" id="kl-stage-headers"></div>
+        <div class="kl-graph-inner" id="kl-graph-inner">
+          <svg class="kl-graph-svg" id="kl-graph-svg" role="img" aria-label="Confirmed-positive COPPA signal supply-chain flow graph"></svg>
+          <div class="kl-node-layer" id="kl-node-layer"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="net-matrix-view" aria-label="COPPA Chain-by-Chain Audit Matrix" style="display:none;">
+    <div class="kl-matrix-list" id="net-matrix-list"></div>
+  </section>
+
+  <section class="kl-section" aria-label="Blame painpoint taxonomy">
+    <div class="kl-section-head">
+      <h2>Three ways child-safety signals broke in verified ad calls</h2>
+      <p>Every blame attribution below is anchored to decoded wire requests, AppLovin mediation JSON responses, or Stage 1/2 byte-parity receipts—prioritized across Colorado’s kids’ app ecosystem via our <a href="methods.html#colorado-coverage" style="color:#175cd3;font-weight:700;">three-tier Colorado sampling methodology</a>.</p>
+    </div>
+    <div class="kl-two-col" id="net-fault-cards" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr));"></div>
+  </section>
+
+  <section class="kl-section" aria-label="Share this trace">
+    <div
+      data-kl-share
+      data-share-url="https://chrisjvargo.com/kidadlens/network.html"
+      data-share-title="COPPA Signal & Network Trace — KidAdLens (CU Boulder)"
+      data-share-text="Follow the kids’ safety flag from app to exchange to ad buyer — interactive confirmed-positive COPPA trace from CU Boulder KidAdLens:"
+      data-share-hashtags="KidAdLens,COPPA,ChildSafety"
+      data-share-label="Share this interactive COPPA network trace"
+    ></div>
+  </section>
+
+  <aside class="kl-mission-ribbon" aria-label="CU Boulder CMDI mission">
+    <div class="kl-mission-ribbon-copy">
+      <span class="kl-mission-ribbon-kicker">University of Colorado Boulder · CMDI</span>
+      <p><strong>We care about children and the quality of their screentime.</strong> Support independent kids’ media audits at CU Boulder’s College of Communication, Media, Design and Information.</p>
+    </div>
+    <a class="kl-btn-gold" href="support.html">Support Our Research →</a>
+  </aside>
+
+  <section class="kl-panel" aria-label="API access and search indexing policy" style="margin-top:2rem;display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;">
+    <div style="max-width:46rem;">
+      <span class="kl-eyebrow" style="margin-bottom:0.25rem;">Human-First Access · GEO &amp; SEO Welcome</span>
+      <h3 style="margin:0.15rem 0 0.35rem;font-size:1.12rem;">Want structured API access for journalism, research, or a child-safety tool?</h3>
+      <p style="margin:0;color:var(--ink-muted);font-size:0.92rem;">
+        Automated datacenter scraping is blocked to protect university infrastructure, while search engines and AI answer engines (GEO/SEO) are warmly encouraged. Building something impactful for kids’ safety? Request structured API access directly.
+      </p>
+    </div>
+    <a class="kl-btn-primary" href="api.html">Request API Access →</a>
+  </section>
+
+</main>
+
+<div class="kl-hover-card" id="kl-hover-card" aria-hidden="true"></div>
+<div class="kl-ctx-menu" id="kl-ctx-menu" role="menu" aria-label="Contextual actions"></div>
+<div class="kl-drawer-backdrop" id="kl-drawer-backdrop"></div>
+<aside class="kl-drawer" id="kl-evidence-drawer" aria-label="Forensic COPPA and wire evidence">
+  <div class="kl-drawer-head">
+    <div>
+      <div class="kl-ctx-head-kicker" id="drawer-kicker">FORENSIC RECEIPT</div>
+      <h3 id="drawer-title" style="margin:0.15rem 0 0;font-size:1.1rem;line-height:1.25;">—</h3>
+    </div>
+    <button class="kl-drawer-close" id="drawer-close" type="button" aria-label="Close evidence drawer">Close ×</button>
+  </div>
+  <div class="kl-drawer-body" id="drawer-body"></div>
+</aside>
+<div class="kl-toast" id="kl-toast" role="status" aria-live="polite"></div>
+
+<footer class="kl-footer">
+  <div class="kl-footer-inner">
+    <div>University of Colorado Boulder · KidAdLens Independent Audit · <a href="mailto:kidadlens@colorado.edu">kidadlens@colorado.edu</a></div>
+    <div class="kl-footer-links">
+      <a href="index.html">Findings</a>
+      <a href="stories.html">Stories</a>
+      <a href="app-stores.html">App Stores</a>
+      <a href="network.html">COPPA Trace</a>
+      <a href="safe-apps.html">Safe Apps</a>
+      <a href="report.html">Report an Ad</a>
+      <a href="economy.html">Ad Economy</a>
+      <a href="methods.html">How It Works</a>
+      <a href="progress.html">Progress</a>
+      <a href="alerts.html">Alerts</a>
+      <a href="api.html">API Access</a>
+      <a href="https://chrisjvargo.com/privacy">Privacy Policy</a>
+      <a href="https://chrisjvargo.com/tos">Terms of Service</a>
+      <a href="support.html">Support Us</a>
+    </div>
+  </div>
+</footer>
+
+<script src="share-bar.js"></script>
+<script src="network.js"></script>
+</body>
+</html>

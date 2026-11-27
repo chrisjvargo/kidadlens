@@ -1,0 +1,253 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>KidAdLens — The Kids’ Ad Economy</title>
+<meta name="description" content="What a child's attention sells for inside mobile games: real auction bid CPMs, who is bidding, which kids' apps cost the most, and a predictive price model." />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="KidAdLens — University of Colorado Boulder" />
+<meta property="og:title" content="KidAdLens — The Kids’ Ad Economy" />
+<meta property="og:description" content="Real auction CPM bids inside children's games: kid-safe networks bid $10.72 while gambling and loan ads slip into unguarded kids' games for pennies." />
+<meta property="og:url" content="https://chrisjvargo.com/kidadlens/economy.html" />
+<meta property="og:image" content="https://chrisjvargo.com/kidadlens/img/og/og-default.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="KidAdLens — The Kids’ Ad Economy" />
+<meta name="twitter:description" content="What your child's attention sells for inside mobile games — real auction telemetry from CU Boulder CMDI." />
+<meta name="twitter:image" content="https://chrisjvargo.com/kidadlens/img/og/og-default.png" />
+<link rel="stylesheet" href="kidadlens-editorial.css" />
+<meta name="keywords" content="kids app CPM rates, mobile game ad auction prices, child-safe contextual ad revenue, COPPA ad economy" />
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+<meta name="referrer" content="strict-origin-when-cross-origin" />
+<link rel="canonical" href="https://chrisjvargo.com/kidadlens/economy.html" />
+<link rel="alternate" type="text/plain" title="LLMs Context" href="https://chrisjvargo.com/kidadlens/llms.txt" />
+<link rel="sitemap" type="application/xml" href="https://chrisjvargo.com/kidadlens/sitemap.xml" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "KidAdLens — Independent Kids’ App Ad Safety Monitor", "url": "https://chrisjvargo.com/kidadlens/", "description": "Independent University of Colorado Boulder investigation exposing gambling, alcohol, cannabis, loan, and explicit ads inside 4+ and Everyone-rated kids’ games — with verified network proof and safe app alternatives.", "publisher": {"@type": "EducationalOrganization", "name": "KidAdLens — University of Colorado Boulder (CMDI / APRD)", "url": "https://chrisjvargo.com/kidadlens/", "email": "mailto:kidadlens@colorado.edu", "parentOrganization": {"@type": "CollegeOrUniversity", "name": "University of Colorado Boulder", "url": "https://www.colorado.edu/"}}, "inLanguage": "en-US"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "KidAdLens Home", "item": "https://chrisjvargo.com/kidadlens/"}, {"@type": "ListItem", "position": 2, "name": "Kids’ Mobile Ad Economy", "item": "https://chrisjvargo.com/kidadlens/economy.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "Kids’ Mobile Ad Economy — What Children’s Attention Sells For | KidAdLens", "description": "Real auction CPM prices paid inside kids’ mobile games, showing child-safe contextual auctions frequently pay more than adult casino and loan ads.", "url": "https://chrisjvargo.com/kidadlens/economy.html", "creator": {"@type": "EducationalOrganization", "name": "KidAdLens — University of Colorado Boulder (CMDI / APRD)", "url": "https://chrisjvargo.com/kidadlens/", "email": "mailto:kidadlens@colorado.edu", "parentOrganization": {"@type": "CollegeOrUniversity", "name": "University of Colorado Boulder", "url": "https://www.colorado.edu/"}}, "spatialCoverage": {"@type": "Place", "name": "Colorado, United States"}, "variableMeasured": ["41 byte-verified inappropriate in-app ad captures", "COPPA child-directed wire signal compliance", "Mobile ad auction CPM clearing prices"], "isAccessibleForFree": true, "distribution": {"@type": "DataDownload", "encodingFormat": "text/html", "contentUrl": "https://chrisjvargo.com/kidadlens/api.html"}}</script>
+</head>
+<body class="kl-editorial">
+
+<header class="kl-header">
+  <a class="kl-brand-link" href="index.html">
+    <span class="kl-brand-kicker">University of Colorado Boulder</span>
+    <span class="kl-brand-title">KidAdLens</span>
+  </a>
+  <nav class="kl-nav" aria-label="Primary navigation">
+    <a href="index.html">Findings</a>
+    <a href="stories.html">Stories</a>
+    <a href="app-stores.html">App Stores</a>
+    <a href="network.html">COPPA Trace</a>
+    <a href="safe-apps.html">Safe Apps</a>
+    <a href="report.html">Report an Ad</a>
+    <a href="economy.html" aria-current="page">Ad Economy</a>
+    <a href="methods.html">How It Works</a>
+    <a href="progress.html">Progress</a>
+    <a href="alerts.html">Alerts</a>
+    <a href="support.html" class="kl-nav-support">Support Us</a>
+  </nav>
+</header>
+
+<main class="kl-wrap">
+  <section class="kl-hero">
+    <span class="kl-eyebrow">Real-Time Auction Telemetry</span>
+    <h1>What your child’s attention sells for.</h1>
+    <p class="kl-lead">
+      Every time a pop-up or video ad interrupts a kids’ game, an invisible auction just finished in under a second.
+      Ad prices are measured in <strong>CPM</strong> — the dollar amount an advertiser pays for <strong>1,000 views</strong>.
+      Here is what real companies actually bid inside Colorado-prioritized children’s games
+      (<a href="methods.html#colorado-coverage" style="color:#175cd3;font-weight:700;">how we select &amp; sample apps →</a>).
+    </p>
+  </section>
+
+  <section class="kl-stat-row" aria-label="Economy summary">
+    <div class="kl-stat-card">
+      <span class="kl-stat-num" id="ec-avg-cpm">—</span>
+      <span class="kl-stat-label">Average winning bid (CPM)</span>
+      <span class="kl-stat-sub" id="ec-bid-count">Loading real auction bids…</span>
+    </div>
+    <div class="kl-stat-card">
+      <span class="kl-stat-num" id="ec-safe-cpm" style="color:#067647;">—</span>
+      <span class="kl-stat-label">Kid-safe network avg (SuperAwesome)</span>
+      <span class="kl-stat-sub">No behavioral tracking · COPPA-compliant</span>
+    </div>
+    <div class="kl-stat-card">
+      <span class="kl-stat-num" id="ec-gamb-cpm" style="color:#b42318;">—</span>
+      <span class="kl-stat-label">Gambling &amp; betting avg bid</span>
+      <span class="kl-stat-sub">Winning unguarded kids’ game slots cheaply</span>
+    </div>
+    <div class="kl-stat-card">
+      <span class="kl-stat-num" id="ec-ratio">—</span>
+      <span class="kl-stat-label">Video vs. banner price gap</span>
+      <span class="kl-stat-sub">Full-screen breaks vs. tiny strip banners</span>
+    </div>
+  </section>
+
+  <section class="kl-callout">
+    <h2>The myth of “we have to track kids to make money.”</h2>
+    <p id="ec-paradox-copy">
+      Loading economy analysis…
+    </p>
+  </section>
+
+  <section class="kl-section">
+    <div class="kl-section-head">
+      <h2>What drives the price of a child’s screen?</h2>
+      <p id="ec-model-meta">
+        Our statistical price model explains why one ad break costs pennies while another costs $15+ per 1,000 views.
+      </p>
+    </div>
+
+    <div class="kl-two-col">
+      <div class="kl-panel">
+        <h3>Interactive CPM Estimator</h3>
+        <p style="margin-top:0;font-size:0.9rem;color:#52565e;">
+          Change the game, ad format, or broker below to see what our model predicts advertisers will bid for 1,000 views.
+        </p>
+        <div class="kl-calc-grid">
+          <div class="kl-field">
+            <label for="calc-format">Ad Format</label>
+            <select id="calc-format">
+              <option value="interstitial">Full-Screen Break (Interstitial)</option>
+              <option value="rewarded">Full-Screen Rewarded Video</option>
+              <option value="banner">Small Strip Banner (320×50)</option>
+            </select>
+          </div>
+          <div class="kl-field">
+            <label for="calc-app">Game Scale</label>
+            <select id="calc-app">
+              <option value="mega">Blockbuster Kids’ Game (Subway Surfers)</option>
+              <option value="mid">Mid-Size Kids’ Puzzle App</option>
+            </select>
+          </div>
+          <div class="kl-field">
+            <label for="calc-broker">Ad Broker Tier</label>
+            <select id="calc-broker">
+              <option value="safe">Kid-Safe Contextual (SuperAwesome)</option>
+              <option value="tier1">Major Brand Broker (AdMob / Liftoff / InMobi)</option>
+              <option value="discount">Discount Open Exchange</option>
+            </select>
+          </div>
+          <div class="kl-field">
+            <label for="calc-adv">Advertiser Type</label>
+            <select id="calc-adv">
+              <option value="general">General Brand / Game</option>
+              <option value="risk">Gambling / Loans / Credit</option>
+            </select>
+          </div>
+        </div>
+        <div class="kl-calc-result">
+          <div>
+            <div style="font-size:0.78rem;text-transform:uppercase;letter-spacing:0.05em;font-weight:700;color:#6e737d;">Predicted Auction Bid</div>
+            <div class="kl-calc-price" id="calc-out">$—</div>
+            <div style="font-size:0.82rem;color:#52565e;">per 1,000 views on a child’s screen</div>
+          </div>
+          <div id="calc-note" style="font-size:0.88rem;color:#52565e;max-width:260px;"></div>
+        </div>
+      </div>
+
+      <div class="kl-panel">
+        <h3>Key Price Drivers (Measured Impact)</h3>
+        <div id="ec-drivers" style="display:grid;gap:0.85rem;margin-top:0.75rem;"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="kl-section">
+    <div class="kl-section-head">
+      <h2>Which kids’ apps cost the most to advertise in?</h2>
+      <p>Average, median, and top-10% (P90) real-time bids per 1,000 impressions across monitored games.</p>
+    </div>
+    <div class="kl-table-wrap">
+      <table class="kl-table">
+        <thead>
+          <tr>
+            <th>Kids’ App</th>
+            <th>Platform</th>
+            <th>Real Bids</th>
+            <th>Average CPM</th>
+            <th>Median CPM</th>
+            <th>Top 10% (P90)</th>
+          </tr>
+        </thead>
+        <tbody id="ec-apps-tbody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="kl-section">
+    <div class="kl-section-head">
+      <h2>Who is bidding on kids’ games?</h2>
+      <p>Named advertisers caught winning live auctions in children’s apps, alongside what they paid per 1,000 views.</p>
+    </div>
+    <div class="kl-table-wrap">
+      <table class="kl-table">
+        <thead>
+          <tr>
+            <th>Advertiser</th>
+            <th>Category</th>
+            <th>Ad Buyer</th>
+            <th>Bids</th>
+            <th>Avg CPM</th>
+            <th>Apps Targeted</th>
+          </tr>
+        </thead>
+        <tbody id="ec-adv-tbody"></tbody>
+      </table>
+    </div>
+  </section>
+
+  <section class="kl-section">
+    <div class="kl-section-head">
+      <h2>Ad Brokers Compared (Real-Time Bids Only)</h2>
+      <p id="ec-method-note" style="font-size:0.9rem;"></p>
+    </div>
+    <div class="kl-table-wrap">
+      <table class="kl-table">
+        <thead>
+          <tr>
+            <th>Ad Broker / Network</th>
+            <th>Real Bids</th>
+            <th>Average CPM</th>
+            <th>Median CPM</th>
+            <th>Highest Bid</th>
+          </tr>
+        </thead>
+        <tbody id="ec-net-tbody"></tbody>
+      </table>
+    </div>
+  </section>
+  <aside class="kl-mission-ribbon" aria-label="CU Boulder CMDI mission">
+    <div class="kl-mission-ribbon-copy">
+      <span class="kl-mission-ribbon-kicker">University of Colorado Boulder · CMDI</span>
+      <p><strong>We care about children and the quality of their screentime.</strong> Support independent kids’ media audits at CU Boulder’s College of Communication, Media, Design and Information.</p>
+    </div>
+    <a class="kl-btn-gold" href="support.html">Support Our Research →</a>
+  </aside>
+</main>
+
+<footer class="kl-footer">
+  <div class="kl-footer-inner">
+    <div>University of Colorado Boulder · KidAdLens Independent Audit · <a href="mailto:kidadlens@colorado.edu">kidadlens@colorado.edu</a></div>
+    <div class="kl-footer-links">
+      <a href="index.html">Findings</a>
+      <a href="stories.html">Stories</a>
+      <a href="app-stores.html">App Stores</a>
+      <a href="network.html">COPPA Trace</a>
+      <a href="safe-apps.html">Safe Apps</a>
+      <a href="report.html">Report an Ad</a>
+      <a href="economy.html">Ad Economy</a>
+      <a href="methods.html">How It Works</a>
+      <a href="progress.html">Progress</a>
+      <a href="alerts.html">Alerts</a>
+      <a href="api.html">API Access</a>
+      <a href="https://chrisjvargo.com/privacy">Privacy Policy</a>
+      <a href="https://chrisjvargo.com/tos">Terms of Service</a>
+      <a href="support.html">Support Us</a>
+    </div>
+  </div>
+</footer>
+
+<script src="economy.js"></script>
+</body>
+</html>

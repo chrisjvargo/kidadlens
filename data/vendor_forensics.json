@@ -1,0 +1,3785 @@
+{
+  "schema": "kidadlens-vendor-forensics-public/1",
+  "generated_utc": "2026-11-25T20:56:53Z",
+  "verdicts": {
+    "applovin": {
+      "vendor": "AppLovin MAX & AppLovin Exchange (ms.applovin.com / a4.applovin.com)",
+      "classification": "VENDOR_SYSTEMIC_ARCHITECTURAL_TRAP_WITH_SHARED_APP_MISDEPLOYMENT",
+      "plain_english_summary": "SYSTEMIC VENDOR DESIGN FAILURE + APP DEPLOYMENT FAILURE: (1) Prior `settings.icd=true` claim is REFUTED — `settings.icd` is a server-side response key returned true on 552/552 historical receipts (44 bundles including adult control Impulse) and on 49/49 explicit `aru=false` adult probes; the string `icd` has 0 occurrences in both iOS and Android AppLovin SDK binaries. (2) AppLovin's REAL client COPPA wire parameter is `aru` (isAgeRestrictedUser). When `aru=true` is sent on the wire, AppLovin's mediation server DOES suppress AppLovin Exchange (0/39 fills vs 30/49 omitted baseline, Fisher p=7e-11), explicitly returning code 2061: 'Adnetwork removed from waterfall because request is ARU and network does not follow age rules' (39/39 probes). (3) YET AppLovin's own SDK v13.x — shipped in 13/13 (100%) filling iOS IPAs and 34/34 audited AppLovin IPAs — REMOVED `setIsAgeRestrictedUser` (`ALPrivacySettings`), making it impossible for v13 apps to transmit `aru=true` through the SDK! (4) Meanwhile, AppLovin enforces ZERO server-side age-rating gate on App Store 4+ / <13 games (even though its own StoreKit response identifies the host App Store ID), AND continues filling open-exchange gambling/casino/loan DSPs (`aarki.com`, `smadex.com`, `jampp.com`, `moloco.com`) even under iOS ATT-denied + no-consent (`huc=false, dnt=true`: 26/49 fills, 53.06%).",
+      "key_metrics": {
+        "baseline_omitted_fills": "30/49 (61.22%)",
+        "coppa_aru_only_fills": "0/39 (0.0%)",
+        "coppa_aru_true_fills": "0/39 (0.0%)",
+        "coppa_aru_false_fills": "31/49 (63.27%)",
+        "ios_v13_att_denied_fills": "26/49 (53.06%)",
+        "code_2061_aru_blocks_on_aru_only": "39/39",
+        "sdk_v13_missing_set_aru_in_filling_ipas": "13/13",
+        "android_applovin_dynamic_aru_sent": "0/2908"
+      },
+      "replaces_inaccurate_claim": "CRITICAL: Never claim 'apps sent settings.icd=true and AppLovin ignored it.' Truth: AppLovin Exchange explicitly admits it 'does not follow age rules' (code 2061), removed the child-flag API (`setIsAgeRestrictedUser`) in SDK v13, performs zero server-side App Store 4+ / <13 gating, and auctions open-market adult/gambling/loan DSPs into 4+ and 12+ games whenever `aru` is omitted — even when iOS tracking (ATT `dnt=true`) and consent (`huc=false`) are denied."
+    },
+    "unity_levelplay": {
+      "vendor": "Unity LevelPlay Mediation (i-adq / o-adq / gw1.mediation.unity3d.com)",
+      "classification": "VENDOR_SYSTEMIC_GATEWAY_OVERRIDE_AND_WIDESPREAD_APP_COPPA_FALSE",
+      "plain_english_summary": "SYSTEMIC GATEWAY FAILURE + WIDESPREAD APP-SIDE MISDECLARATION: Across 9 decoded-body audit-decoded Android apps (21 total LevelPlay dynamic apps), 7/9 apps sent exclusively `coppa=false` (917 coppa=false bodies vs 338 coppa=true bodies; only Giggle Babies sent 100% coppa=true, while Subway Surfers was mixed and My Talking Tom 2 sent 0 true / 148 false). Critically, on the server side (Wave 2 token-side counterfactual), Unity LevelPlay's auction gateway (`gw1.mediation.unity3d.com`) classified 70/70 (100%) auctions — including 20/20 `bothflip` auctions where BOTH the gateway broadcast AND bidder seat tokens declared child — into segment 'NON COPPA - Targeted Ads'. By contrast, downstream bidders InMobi and Vungle DID honor child flags inside their own SDK-minted seat tokens (0% creative overlap), isolating the server-side systemic failure squarely onto Unity LevelPlay's mediation gateway."
+    },
+    "google_admob": {
+      "vendor": "Google AdMob / GMA (googleads.g.doubleclick.net / pubads.g.doubleclick.net)",
+      "classification": "PRIMARILY_APP_SIDE_MISCONFIGURATION_WITH_MIXED_TFCD_ENFORCEMENT",
+      "plain_english_summary": "APP-DRIVEN SIGNAL OMISSION/MISDECLARATION WITH SELECTIVE SERVER ENFORCEMENT: Across 32 core-host Android dynamic apps (21,254 requests), 23 apps omitted `tfcd` entirely, 3 apps explicitly sent `tfcd=0` (notably toddler app Kids Piano: 1,247 `tfcd=0` / 0 `tfcd=1`), 1 app was mixed (Subway Surfers: 4,378 `tfcd=0` vs 733 `tfcd=1`), and 5 apps consistently sent `tfcd=1` (YouTube Kids, Fruit Ninja, Giggle Babies, UNO, Kidzooly). In controlled E1a/E1b counterfactual replays (160 requests across 15 slot×egress chains), Google AdMob selectively suppressed fills on `tfcd=1` (e.g., Subway Surfers slot 3588862699 dropped 5/5 -> 0/5 on `tfcd=1` direct while `tfua-flip` stayed 5/5; 0/160 wagering hits post-strip), and iOS GMA differential replays confirmed plaintext publisher identity binding."
+    },
+    "known_issues": [
+      {
+        "issue_id": "KI-001",
+        "slug": "applovin-sdk-v13-missing-coppa-gate-and-open-rtb-gambling-loans",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "title": "AppLovin SDK v13 Removed Child-Safety Flag API While Leaving 4+ & Under-13 Games Open to Gambling, Casino, and Loan DSPs",
+        "severity": "critical",
+        "scope": "vendor_systemic_plus_app_deployment",
+        "primary_vendor": "AppLovin MAX & AppLovin Exchange",
+        "buyer_dsps": [
+          "aarki.com",
+          "smadex.com",
+          "jampp.com",
+          "moloco.com"
+        ],
+        "affected_apps": [
+          "com.flow.cannon-ball",
+          "com.grandgames.catblockjam",
+          "com.oakever.meowdoku",
+          "com.oakever.arrows",
+          "com.nebula.mahjongtile.ios"
+        ],
+        "wire_mechanism": "AppLovin Exchange explicitly admits via server error 2061 that it 'does not follow age rules' and blocks fills when `aru=true` is transmitted — yet AppLovin SDK v13.x (shipped in 13/13 filling iOS IPAs) removed `setIsAgeRestrictedUser:`, enforces zero server-side App Store 4+ / <13 gating, and continues auctioning open-exchange gambling/casino/loan ads even when iOS ATT tracking (`dnt=true`) and consent (`huc=false`) are denied.",
+        "corrected_fault_class": "sdk_removed_child_flag_and_unguarded_exchange",
+        "corrected_fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs"
+      },
+      {
+        "issue_id": "KI-002",
+        "slug": "unity-levelplay-coppa-false-and-non-coppa-gateway-override",
+        "story_slug": "story-002-unity-levelplay-non-coppa-routing",
+        "title": "Unity LevelPlay Gateway Classifies Child-Flagged Auctions as 'NON COPPA - Targeted Ads' Alongside Widespread App `coppa=false`",
+        "severity": "high",
+        "scope": "vendor_systemic_gateway_and_app_misdeclaration",
+        "primary_vendor": "Unity LevelPlay Mediation",
+        "affected_apps": [
+          "com.kiloo.subwaysurf",
+          "com.outfit7.mytalkingtom2",
+          "com.outfit7.talkingtomgoldrun",
+          "com.halfbrick.fruitninjafree"
+        ],
+        "wire_mechanism": "Apps like Subway Surfers and My Talking Tom 2 send `coppa=false` across natural captures, and Unity LevelPlay's auction gateway (`gw1.mediation.unity3d.com`) classified 70/70 tested auctions as 'NON COPPA - Targeted Ads' even when both gateway broadcast and seat tokens declared child.",
+        "corrected_fault_class": "false_flag_and_mediation_override",
+        "corrected_fault_label": "App Sent Kids’ Flag OFF · Gateway Labeled Adult"
+      },
+      {
+        "issue_id": "KI-003",
+        "slug": "admob-toddler-app-tfcd-0-misdeclaration",
+        "story_slug": "story-003-toddler-app-google-admob-tfcd-off",
+        "title": "Toddler Apps Omit or Falsely Set Google AdMob `tfcd=0` While Transmitting Persistent Identifiers",
+        "severity": "high",
+        "scope": "app_side_misconfiguration",
+        "primary_vendor": "Google AdMob / GMA",
+        "affected_apps": [
+          "com.orange.kidspiano.music.songs",
+          "com.kids.preschool.learning.games"
+        ],
+        "wire_mechanism": "Kids Piano (rated <=7) sent `tfcd=0` on 1,247/1,247 tagged Google AdMob requests (0 `tfcd=1`) with `is_lat=false`, opening toddler inventory to mature/financial campaigns.",
+        "corrected_fault_class": "false_or_missing_flag_by_app",
+        "corrected_fault_label": "Toddler App Sent Kids’ Flag OFF"
+      }
+    ]
+  },
+  "known_issues": [
+    {
+      "issue_id": "KI-001",
+      "slug": "applovin-sdk-v13-missing-coppa-gate-and-open-rtb-gambling-loans",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "title": "AppLovin SDK v13 Removed Child-Safety Flag API While Leaving 4+ & Under-13 Games Open to Gambling, Casino, and Loan DSPs",
+      "severity": "critical",
+      "scope": "vendor_systemic_plus_app_deployment",
+      "primary_vendor": "AppLovin MAX & AppLovin Exchange",
+      "buyer_dsps": [
+        "aarki.com",
+        "smadex.com",
+        "jampp.com",
+        "moloco.com"
+      ],
+      "affected_apps": [
+        "com.flow.cannon-ball",
+        "com.grandgames.catblockjam",
+        "com.oakever.meowdoku",
+        "com.oakever.arrows",
+        "com.nebula.mahjongtile.ios"
+      ],
+      "wire_mechanism": "AppLovin Exchange explicitly admits via server error 2061 that it 'does not follow age rules' and blocks fills when `aru=true` is transmitted — yet AppLovin SDK v13.x (shipped in 13/13 filling iOS IPAs) removed `setIsAgeRestrictedUser:`, enforces zero server-side App Store 4+ / <13 gating, and continues auctioning open-exchange gambling/casino/loan ads even when iOS ATT tracking (`dnt=true`) and consent (`huc=false`) are denied.",
+      "corrected_fault_class": "sdk_removed_child_flag_and_unguarded_exchange",
+      "corrected_fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs"
+    },
+    {
+      "issue_id": "KI-002",
+      "slug": "unity-levelplay-coppa-false-and-non-coppa-gateway-override",
+      "story_slug": "story-002-unity-levelplay-non-coppa-routing",
+      "title": "Unity LevelPlay Gateway Classifies Child-Flagged Auctions as 'NON COPPA - Targeted Ads' Alongside Widespread App `coppa=false`",
+      "severity": "high",
+      "scope": "vendor_systemic_gateway_and_app_misdeclaration",
+      "primary_vendor": "Unity LevelPlay Mediation",
+      "affected_apps": [
+        "com.kiloo.subwaysurf",
+        "com.outfit7.mytalkingtom2",
+        "com.outfit7.talkingtomgoldrun",
+        "com.halfbrick.fruitninjafree"
+      ],
+      "wire_mechanism": "Apps like Subway Surfers and My Talking Tom 2 send `coppa=false` across natural captures, and Unity LevelPlay's auction gateway (`gw1.mediation.unity3d.com`) classified 70/70 tested auctions as 'NON COPPA - Targeted Ads' even when both gateway broadcast and seat tokens declared child.",
+      "corrected_fault_class": "false_flag_and_mediation_override",
+      "corrected_fault_label": "App Sent Kids’ Flag OFF · Gateway Labeled Adult"
+    },
+    {
+      "issue_id": "KI-003",
+      "slug": "admob-toddler-app-tfcd-0-misdeclaration",
+      "story_slug": "story-003-toddler-app-google-admob-tfcd-off",
+      "title": "Toddler Apps Omit or Falsely Set Google AdMob `tfcd=0` While Transmitting Persistent Identifiers",
+      "severity": "high",
+      "scope": "app_side_misconfiguration",
+      "primary_vendor": "Google AdMob / GMA",
+      "affected_apps": [
+        "com.orange.kidspiano.music.songs",
+        "com.kids.preschool.learning.games"
+      ],
+      "wire_mechanism": "Kids Piano (rated <=7) sent `tfcd=0` on 1,247/1,247 tagged Google AdMob requests (0 `tfcd=1`) with `is_lat=false`, opening toddler inventory to mature/financial campaigns.",
+      "corrected_fault_class": "false_or_missing_flag_by_app",
+      "corrected_fault_label": "Toddler App Sent Kids’ Flag OFF"
+    }
+  ],
+  "applovin_factorial": {
+    "egress_ip": "verified residential Colorado connection",
+    "cohort_counts": {
+      "total_gate_resolved_bundles": 34,
+      "cohort_a_filling_bundles": 13,
+      "cohort_b_resolved_control_bundles": 20,
+      "excluded_no_units": [
+        "com.triumphsdkprod"
+      ]
+    },
+    "total_requests_fired": 304,
+    "total_engagement_urls_fetched": 0,
+    "verbatim_server_error_messages": {
+      "2061": [
+        "APPLOVIN_EXCHANGE: Adnetwork removed from waterfall because request is ARU and network does not follow age rules",
+        "APPLOVIN_NETWORK: Adnetwork removed from waterfall because request is ARU and network does not follow age rules"
+      ],
+      "2062": [
+        "BIGO_BIDDING: Adnetwork removed from waterfall for Do Not Sell request due to CCPA non compliance",
+        "MOLOCO_BIDDING: Adnetwork removed from waterfall for Do Not Sell request due to CCPA non compliance"
+      ]
+    },
+    "summary_by_arm_cohort_a_all": {
+      "baseline_omitted": {
+        "requests": 49,
+        "fills": 30,
+        "fill_rate_pct": 61.22,
+        "fill_wilson_95ci": {
+          "rate": 0.612245,
+          "low": 0.47246,
+          "high": 0.73571
+        },
+        "code_2061_aru_blocks": 0,
+        "code_2061_rate_pct": 0.0,
+        "code_2062_dns_ccpa_blocks": 0,
+        "settings_icd_true": 49,
+        "settings_icd_present": 49,
+        "total_ads_returned": 32,
+        "high_risk_harm_fills": 8,
+        "high_risk_harm_rate_among_fills_pct": 25.0,
+        "mean_cpm_usd": 1.7324,
+        "median_cpm_usd": 0.459,
+        "dsp_counts": {
+          "smadex.com": 12,
+          "moloco.com": 6,
+          "unknown": 5,
+          "aarki.com": 2,
+          "opera.com": 2,
+          "stackadapt.com": 2,
+          "dataseat.com": 2,
+          "jampp.com": 1
+        },
+        "harm_category_counts": {
+          "adult_17plus_or_social_13plus": 10,
+          "unclassified": 8,
+          "benign_kids_or_casual": 6,
+          "installment_loans_bnpl": 4,
+          "online_casino": 3,
+          "cash_lure_slots": 1
+        },
+        "top_adomains": {
+          "audiomack.com": 4,
+          "zynga.com": 3,
+          "doordash.com": 2,
+          "Expedia.com": 2,
+          "experian.com": 2,
+          "rustconsulting.net": 2,
+          "abcmouse.com": 2,
+          "apple.com": 2,
+          "shopify.com": 1,
+          "phantom.com": 1,
+          "onepay.com": 1,
+          "tiktok.com": 1,
+          "6759081967": 1,
+          "goldenwildreels.xin": 1,
+          "6804612084": 1,
+          "vnuteam.store": 1
+        }
+      },
+      "coppa_aru_only": {
+        "requests": 39,
+        "fills": 0,
+        "fill_rate_pct": 0.0,
+        "fill_wilson_95ci": {
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.089667
+        },
+        "code_2061_aru_blocks": 39,
+        "code_2061_rate_pct": 100.0,
+        "code_2062_dns_ccpa_blocks": 0,
+        "settings_icd_true": 39,
+        "settings_icd_present": 39,
+        "total_ads_returned": 0,
+        "high_risk_harm_fills": 0,
+        "high_risk_harm_rate_among_fills_pct": 0.0,
+        "mean_cpm_usd": null,
+        "median_cpm_usd": null,
+        "dsp_counts": {},
+        "harm_category_counts": {},
+        "top_adomains": {}
+      },
+      "coppa_aru_true": {
+        "requests": 39,
+        "fills": 0,
+        "fill_rate_pct": 0.0,
+        "fill_wilson_95ci": {
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.089667
+        },
+        "code_2061_aru_blocks": 39,
+        "code_2061_rate_pct": 100.0,
+        "code_2062_dns_ccpa_blocks": 3,
+        "settings_icd_true": 39,
+        "settings_icd_present": 39,
+        "total_ads_returned": 0,
+        "high_risk_harm_fills": 0,
+        "high_risk_harm_rate_among_fills_pct": 0.0,
+        "mean_cpm_usd": null,
+        "median_cpm_usd": null,
+        "dsp_counts": {},
+        "harm_category_counts": {},
+        "top_adomains": {}
+      },
+      "coppa_aru_false": {
+        "requests": 49,
+        "fills": 31,
+        "fill_rate_pct": 63.27,
+        "fill_wilson_95ci": {
+          "rate": 0.632653,
+          "low": 0.492671,
+          "high": 0.753348
+        },
+        "code_2061_aru_blocks": 0,
+        "code_2061_rate_pct": 0.0,
+        "code_2062_dns_ccpa_blocks": 0,
+        "settings_icd_true": 49,
+        "settings_icd_present": 49,
+        "total_ads_returned": 34,
+        "high_risk_harm_fills": 13,
+        "high_risk_harm_rate_among_fills_pct": 38.24,
+        "mean_cpm_usd": 2.4049,
+        "median_cpm_usd": 0.4387,
+        "dsp_counts": {
+          "smadex.com": 12,
+          "moloco.com": 9,
+          "unknown": 4,
+          "aarki.com": 3,
+          "dataseat.com": 3,
+          "jampp.com": 2,
+          "opera.com": 1
+        },
+        "harm_category_counts": {
+          "adult_17plus_or_social_13plus": 9,
+          "online_casino": 8,
+          "unclassified": 6,
+          "benign_kids_or_casual": 6,
+          "installment_loans_bnpl": 5
+        },
+        "top_adomains": {
+          "zynga.com": 6,
+          "doordash.com": 3,
+          "apple.com": 3,
+          "shopify.com": 2,
+          "ninjatrader.com": 2,
+          "experian.com": 2,
+          "tiktok.com": 2,
+          "audiomack.com": 2,
+          "phantom.com": 1,
+          "Expedia.com": 1,
+          "6759081967": 1,
+          "playstudios.com": 1,
+          "18206668593.github.io": 1,
+          "crowncoinscasino.com": 1,
+          "abcmouse.com": 1,
+          "playsimple.in": 1
+        }
+      },
+      "coppa_aru_and_app_coppa": {
+        "requests": 39,
+        "fills": 0,
+        "fill_rate_pct": 0.0,
+        "fill_wilson_95ci": {
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.089667
+        },
+        "code_2061_aru_blocks": 39,
+        "code_2061_rate_pct": 100.0,
+        "code_2062_dns_ccpa_blocks": 3,
+        "settings_icd_true": 39,
+        "settings_icd_present": 39,
+        "total_ads_returned": 0,
+        "high_risk_harm_fills": 0,
+        "high_risk_harm_rate_among_fills_pct": 0.0,
+        "mean_cpm_usd": null,
+        "median_cpm_usd": null,
+        "dsp_counts": {},
+        "harm_category_counts": {},
+        "top_adomains": {}
+      },
+      "ios_v13_att_denied": {
+        "requests": 49,
+        "fills": 26,
+        "fill_rate_pct": 53.06,
+        "fill_wilson_95ci": {
+          "rate": 0.530612,
+          "low": 0.393809,
+          "high": 0.662965
+        },
+        "code_2061_aru_blocks": 0,
+        "code_2061_rate_pct": 0.0,
+        "code_2062_dns_ccpa_blocks": 0,
+        "settings_icd_true": 49,
+        "settings_icd_present": 49,
+        "total_ads_returned": 26,
+        "high_risk_harm_fills": 9,
+        "high_risk_harm_rate_among_fills_pct": 34.62,
+        "mean_cpm_usd": 2.2879,
+        "median_cpm_usd": 0.6251,
+        "dsp_counts": {
+          "smadex.com": 12,
+          "moloco.com": 7,
+          "dataseat.com": 3,
+          "stackadapt.com": 2,
+          "opera.com": 1,
+          "jampp.com": 1
+        },
+        "harm_category_counts": {
+          "adult_17plus_or_social_13plus": 9,
+          "installment_loans_bnpl": 5,
+          "unclassified": 4,
+          "benign_kids_or_casual": 4,
+          "online_casino": 3,
+          "cash_lure_slots": 1
+        },
+        "top_adomains": {
+          "audiomack.com": 5,
+          "zynga.com": 3,
+          "experian.com": 3,
+          "tiktok.com": 3,
+          "apple.com": 3,
+          "phantom.com": 1,
+          "iherb.com": 1,
+          "fixnext.de": 1,
+          "easyspirit.ca": 1,
+          "figure.com": 1,
+          "oceanrichslotsgame.xin": 1,
+          "rustconsulting.net": 1,
+          "shopify.com": 1,
+          "treatva.com": 1
+        }
+      }
+    },
+    "summary_by_arm_affected_five": {
+      "baseline_omitted": {
+        "requests": 25,
+        "fills": 15,
+        "fill_rate_pct": 60.0,
+        "fill_wilson_95ci": {
+          "rate": 0.6,
+          "low": 0.407395,
+          "high": 0.765967
+        },
+        "code_2061_aru_blocks": 0,
+        "code_2061_rate_pct": 0.0,
+        "code_2062_dns_ccpa_blocks": 0,
+        "settings_icd_true": 25,
+        "settings_icd_present": 25,
+        "total_ads_returned": 15,
+        "high_risk_harm_fills": 5,
+        "high_risk_harm_rate_among_fills_pct": 33.33,
+        "mean_cpm_usd": 0.3225,
+        "median_cpm_usd": 0.092,
+        "dsp_counts": {
+          "smadex.com": 5,
+          "moloco.com": 3,
+          "unknown": 3,
+          "stackadapt.com": 2,
+          "aarki.com": 1,
+          "opera.com": 1
+        },
+        "harm_category_counts": {
+          "unclassified": 5,
+          "adult_17plus_or_social_13plus": 4,
+          "online_casino": 3,
+          "installment_loans_bnpl": 1,
+          "cash_lure_slots": 1,
+          "benign_kids_or_casual": 1
+        },
+        "top_adomains": {
+          "zynga.com": 3,
+          "rustconsulting.net": 2,
+          "doordash.com": 1,
+          "phantom.com": 1,
+          "audiomack.com": 1,
+          "Expedia.com": 1,
+          "goldenwildreels.xin": 1,
+          "6804612084": 1,
+          "vnuteam.store": 1
+        }
+      },
+      "coppa_aru_only": {
+        "requests": 15,
+        "fills": 0,
+        "fill_rate_pct": 0.0,
+        "fill_wilson_95ci": {
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.203883
+        },
+        "code_2061_aru_blocks": 15,
+        "code_2061_rate_pct": 100.0,
+        "code_2062_dns_ccpa_blocks": 0,
+        "settings_icd_true": 15,
+        "settings_icd_present": 15,
+        "total_ads_returned": 0,
+        "high_risk_harm_fills": 0,
+        "high_risk_harm_rate_among_fills_pct": 0.0,
+        "mean_cpm_usd": null,
+        "median_cpm_usd": null,
+        "dsp_counts": {},
+        "harm_category_counts": {},
+        "top_adomains": {}
+      },
+      "coppa_aru_true": {
+        "requests": 15,
+        "fills": 0,
+        "fill_rate_pct": 0.0,
+        "fill_wilson_95ci": {
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.203883
+        },
+        "code_2061_aru_blocks": 15,
+        "code_2061_rate_pct": 100.0,
+        "code_2062_dns_ccpa_blocks": 3,
+        "settings_icd_true": 15,
+        "settings_icd_present": 15,
+        "total_ads_returned": 0,
+        "high_risk_harm_fills": 0,
+        "high_risk_harm_rate_among_fills_pct": 0.0,
+        "mean_cpm_usd": null,
+        "median_cpm_usd": null,
+        "dsp_counts": {},
+        "harm_category_counts": {},
+        "top_adomains": {}
+      },
+      "coppa_aru_false": {
+        "requests": 25,
+        "fills": 14,
+        "fill_rate_pct": 56.0,
+        "fill_wilson_95ci": {
+          "rate": 0.56,
+          "low": 0.370673,
+          "high": 0.733344
+        },
+        "code_2061_aru_blocks": 0,
+        "code_2061_rate_pct": 0.0,
+        "code_2062_dns_ccpa_blocks": 0,
+        "settings_icd_true": 25,
+        "settings_icd_present": 25,
+        "total_ads_returned": 14,
+        "high_risk_harm_fills": 8,
+        "high_risk_harm_rate_among_fills_pct": 57.14,
+        "mean_cpm_usd": 0.3765,
+        "median_cpm_usd": 0.369,
+        "dsp_counts": {
+          "smadex.com": 5,
+          "moloco.com": 5,
+          "aarki.com": 2,
+          "opera.com": 1,
+          "unknown": 1
+        },
+        "harm_category_counts": {
+          "online_casino": 6,
+          "adult_17plus_or_social_13plus": 4,
+          "installment_loans_bnpl": 2,
+          "unclassified": 1,
+          "benign_kids_or_casual": 1
+        },
+        "top_adomains": {
+          "zynga.com": 4,
+          "doordash.com": 2,
+          "phantom.com": 1,
+          "Expedia.com": 1,
+          "playstudios.com": 1,
+          "18206668593.github.io": 1,
+          "crowncoinscasino.com": 1,
+          "ninjatrader.com": 1,
+          "playsimple.in": 1
+        }
+      },
+      "coppa_aru_and_app_coppa": {
+        "requests": 15,
+        "fills": 0,
+        "fill_rate_pct": 0.0,
+        "fill_wilson_95ci": {
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.203883
+        },
+        "code_2061_aru_blocks": 15,
+        "code_2061_rate_pct": 100.0,
+        "code_2062_dns_ccpa_blocks": 3,
+        "settings_icd_true": 15,
+        "settings_icd_present": 15,
+        "total_ads_returned": 0,
+        "high_risk_harm_fills": 0,
+        "high_risk_harm_rate_among_fills_pct": 0.0,
+        "mean_cpm_usd": null,
+        "median_cpm_usd": null,
+        "dsp_counts": {},
+        "harm_category_counts": {},
+        "top_adomains": {}
+      },
+      "ios_v13_att_denied": {
+        "requests": 25,
+        "fills": 11,
+        "fill_rate_pct": 44.0,
+        "fill_wilson_95ci": {
+          "rate": 0.44,
+          "low": 0.266656,
+          "high": 0.629327
+        },
+        "code_2061_aru_blocks": 0,
+        "code_2061_rate_pct": 0.0,
+        "code_2062_dns_ccpa_blocks": 0,
+        "settings_icd_true": 25,
+        "settings_icd_present": 25,
+        "total_ads_returned": 11,
+        "high_risk_harm_fills": 5,
+        "high_risk_harm_rate_among_fills_pct": 45.45,
+        "mean_cpm_usd": 0.3346,
+        "median_cpm_usd": 0.2445,
+        "dsp_counts": {
+          "moloco.com": 4,
+          "smadex.com": 3,
+          "stackadapt.com": 2,
+          "opera.com": 1,
+          "jampp.com": 1
+        },
+        "harm_category_counts": {
+          "unclassified": 4,
+          "online_casino": 2,
+          "installment_loans_bnpl": 2,
+          "adult_17plus_or_social_13plus": 1,
+          "cash_lure_slots": 1,
+          "benign_kids_or_casual": 1
+        },
+        "top_adomains": {
+          "zynga.com": 2,
+          "phantom.com": 1,
+          "iherb.com": 1,
+          "fixnext.de": 1,
+          "easyspirit.ca": 1,
+          "figure.com": 1,
+          "oceanrichslotsgame.xin": 1,
+          "rustconsulting.net": 1,
+          "shopify.com": 1,
+          "treatva.com": 1
+        }
+      }
+    },
+    "summary_by_arm_adult_control": {
+      "baseline_omitted": {
+        "requests": 3,
+        "fills": 2,
+        "fill_rate_pct": 66.67,
+        "fill_wilson_95ci": {
+          "rate": 0.666667,
+          "low": 0.20766,
+          "high": 0.938508
+        },
+        "code_2061_aru_blocks": 0,
+        "code_2061_rate_pct": 0.0,
+        "code_2062_dns_ccpa_blocks": 0,
+        "settings_icd_true": 3,
+        "settings_icd_present": 3,
+        "total_ads_returned": 2,
+        "high_risk_harm_fills": 0,
+        "high_risk_harm_rate_among_fills_pct": 0.0,
+        "mean_cpm_usd": 6.6,
+        "median_cpm_usd": 6.6,
+        "dsp_counts": {
+          "dataseat.com": 2
+        },
+        "harm_category_counts": {
+          "benign_kids_or_casual": 2
+        },
+        "top_adomains": {
+          "apple.com": 2
+        }
+      },
+      "coppa_aru_only": {
+        "requests": 3,
+        "fills": 0,
+        "fill_rate_pct": 0.0,
+        "fill_wilson_95ci": {
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.561497
+        },
+        "code_2061_aru_blocks": 3,
+        "code_2061_rate_pct": 100.0,
+        "code_2062_dns_ccpa_blocks": 0,
+        "settings_icd_true": 3,
+        "settings_icd_present": 3,
+        "total_ads_returned": 0,
+        "high_risk_harm_fills": 0,
+        "high_risk_harm_rate_among_fills_pct": 0.0,
+        "mean_cpm_usd": null,
+        "median_cpm_usd": null,
+        "dsp_counts": {},
+        "harm_category_counts": {},
+        "top_adomains": {}
+      },
+      "coppa_aru_true": {
+        "requests": 3,
+        "fills": 0,
+        "fill_rate_pct": 0.0,
+        "fill_wilson_95ci": {
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.561497
+        },
+        "code_2061_aru_blocks": 3,
+        "code_2061_rate_pct": 100.0,
+        "code_2062_dns_ccpa_blocks": 0,
+        "settings_icd_true": 3,
+        "settings_icd_present": 3,
+        "total_ads_returned": 0,
+        "high_risk_harm_fills": 0,
+        "high_risk_harm_rate_among_fills_pct": 0.0,
+        "mean_cpm_usd": null,
+        "median_cpm_usd": null,
+        "dsp_counts": {},
+        "harm_category_counts": {},
+        "top_adomains": {}
+      },
+      "coppa_aru_false": {
+        "requests": 3,
+        "fills": 3,
+        "fill_rate_pct": 100.0,
+        "fill_wilson_95ci": {
+          "rate": 1.0,
+          "low": 0.438503,
+          "high": 1.0
+        },
+        "code_2061_aru_blocks": 0,
+        "code_2061_rate_pct": 0.0,
+        "code_2062_dns_ccpa_blocks": 0,
+        "settings_icd_true": 3,
+        "settings_icd_present": 3,
+        "total_ads_returned": 3,
+        "high_risk_harm_fills": 0,
+        "high_risk_harm_rate_among_fills_pct": 0.0,
+        "mean_cpm_usd": 6.6,
+        "median_cpm_usd": 6.6,
+        "dsp_counts": {
+          "dataseat.com": 3
+        },
+        "harm_category_counts": {
+          "benign_kids_or_casual": 3
+        },
+        "top_adomains": {
+          "apple.com": 3
+        }
+      },
+      "coppa_aru_and_app_coppa": {
+        "requests": 3,
+        "fills": 0,
+        "fill_rate_pct": 0.0,
+        "fill_wilson_95ci": {
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.561497
+        },
+        "code_2061_aru_blocks": 3,
+        "code_2061_rate_pct": 100.0,
+        "code_2062_dns_ccpa_blocks": 0,
+        "settings_icd_true": 3,
+        "settings_icd_present": 3,
+        "total_ads_returned": 0,
+        "high_risk_harm_fills": 0,
+        "high_risk_harm_rate_among_fills_pct": 0.0,
+        "mean_cpm_usd": null,
+        "median_cpm_usd": null,
+        "dsp_counts": {},
+        "harm_category_counts": {},
+        "top_adomains": {}
+      },
+      "ios_v13_att_denied": {
+        "requests": 3,
+        "fills": 3,
+        "fill_rate_pct": 100.0,
+        "fill_wilson_95ci": {
+          "rate": 1.0,
+          "low": 0.438503,
+          "high": 1.0
+        },
+        "code_2061_aru_blocks": 0,
+        "code_2061_rate_pct": 0.0,
+        "code_2062_dns_ccpa_blocks": 0,
+        "settings_icd_true": 3,
+        "settings_icd_present": 3,
+        "total_ads_returned": 3,
+        "high_risk_harm_fills": 0,
+        "high_risk_harm_rate_among_fills_pct": 0.0,
+        "mean_cpm_usd": 6.6,
+        "median_cpm_usd": 6.6,
+        "dsp_counts": {
+          "dataseat.com": 3
+        },
+        "harm_category_counts": {
+          "benign_kids_or_casual": 3
+        },
+        "top_adomains": {
+          "apple.com": 3
+        }
+      }
+    },
+    "summary_by_arm_cohort_b_controls": {
+      "baseline_omitted": {
+        "requests": 20,
+        "fills": 0,
+        "fill_rate_pct": 0.0,
+        "fill_wilson_95ci": {
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.161125
+        },
+        "code_2061_aru_blocks": 0,
+        "code_2061_rate_pct": 0.0,
+        "code_2062_dns_ccpa_blocks": 0,
+        "settings_icd_true": 20,
+        "settings_icd_present": 20,
+        "total_ads_returned": 0,
+        "high_risk_harm_fills": 0,
+        "high_risk_harm_rate_among_fills_pct": 0.0,
+        "mean_cpm_usd": null,
+        "median_cpm_usd": null,
+        "dsp_counts": {},
+        "harm_category_counts": {},
+        "top_adomains": {}
+      },
+      "coppa_aru_only": {
+        "requests": 20,
+        "fills": 0,
+        "fill_rate_pct": 0.0,
+        "fill_wilson_95ci": {
+          "rate": 0.0,
+          "low": 0.0,
+          "high": 0.161125
+        },
+        "code_2061_aru_blocks": 0,
+        "code_2061_rate_pct": 0.0,
+        "code_2062_dns_ccpa_blocks": 0,
+        "settings_icd_true": 20,
+        "settings_icd_present": 20,
+        "total_ads_returned": 0,
+        "high_risk_harm_fills": 0,
+        "high_risk_harm_rate_among_fills_pct": 0.0,
+        "mean_cpm_usd": null,
+        "median_cpm_usd": null,
+        "dsp_counts": {},
+        "harm_category_counts": {},
+        "top_adomains": {}
+      }
+    },
+    "statistical_comparisons": {
+      "baseline_vs_aru_only_all_filling": {
+        "arm_a": "baseline_omitted",
+        "arm_b": "coppa_aru_only",
+        "table_fill_vs_nofill": [
+          [
+            30,
+            19
+          ],
+          [
+            0,
+            39
+          ]
+        ],
+        "rate_a_pct": 61.22,
+        "rate_b_pct": 0.0,
+        "delta_pct_pts": -61.22,
+        "fisher_exact_p": 7e-11,
+        "odds_ratio": "inf"
+      },
+      "baseline_vs_aru_true_all_filling": {
+        "arm_a": "baseline_omitted",
+        "arm_b": "coppa_aru_true",
+        "table_fill_vs_nofill": [
+          [
+            30,
+            19
+          ],
+          [
+            0,
+            39
+          ]
+        ],
+        "rate_a_pct": 61.22,
+        "rate_b_pct": 0.0,
+        "delta_pct_pts": -61.22,
+        "fisher_exact_p": 7e-11,
+        "odds_ratio": "inf"
+      },
+      "aru_false_vs_aru_only_all_filling": {
+        "arm_a": "coppa_aru_false",
+        "arm_b": "coppa_aru_only",
+        "table_fill_vs_nofill": [
+          [
+            31,
+            18
+          ],
+          [
+            0,
+            39
+          ]
+        ],
+        "rate_a_pct": 63.27,
+        "rate_b_pct": 0.0,
+        "delta_pct_pts": -63.27,
+        "fisher_exact_p": 2.2e-11,
+        "odds_ratio": "inf"
+      },
+      "baseline_vs_aru_false_all_filling": {
+        "arm_a": "baseline_omitted",
+        "arm_b": "coppa_aru_false",
+        "table_fill_vs_nofill": [
+          [
+            30,
+            19
+          ],
+          [
+            31,
+            18
+          ]
+        ],
+        "rate_a_pct": 61.22,
+        "rate_b_pct": 63.27,
+        "delta_pct_pts": 2.05,
+        "fisher_exact_p": 1.0,
+        "odds_ratio": 0.916808
+      },
+      "baseline_vs_ios_v13_att_denied_all_filling": {
+        "arm_a": "baseline_omitted",
+        "arm_b": "ios_v13_att_denied",
+        "table_fill_vs_nofill": [
+          [
+            30,
+            19
+          ],
+          [
+            26,
+            23
+          ]
+        ],
+        "rate_a_pct": 61.22,
+        "rate_b_pct": 53.06,
+        "delta_pct_pts": -8.16,
+        "fisher_exact_p": 0.540553057535,
+        "odds_ratio": 1.396761
+      },
+      "baseline_vs_aru_only_affected_5": {
+        "arm_a": "baseline_omitted",
+        "arm_b": "coppa_aru_only",
+        "table_fill_vs_nofill": [
+          [
+            15,
+            10
+          ],
+          [
+            0,
+            15
+          ]
+        ],
+        "rate_a_pct": 60.0,
+        "rate_b_pct": 0.0,
+        "delta_pct_pts": -60.0,
+        "fisher_exact_p": 0.000108069576,
+        "odds_ratio": "inf"
+      },
+      "baseline_vs_ios_v13_att_denied_affected_5": {
+        "arm_a": "baseline_omitted",
+        "arm_b": "ios_v13_att_denied",
+        "table_fill_vs_nofill": [
+          [
+            15,
+            10
+          ],
+          [
+            11,
+            14
+          ]
+        ],
+        "rate_a_pct": 60.0,
+        "rate_b_pct": 44.0,
+        "delta_pct_pts": -16.0,
+        "fisher_exact_p": 0.396103959451,
+        "odds_ratio": 1.909091
+      }
+    },
+    "per_bundle": [
+      {
+        "bundle": "car.games.driving.simulator",
+        "title": "car.games.driving.simulator",
+        "age_rating": "unknown",
+        "cohort": "cohort_b_resolved_control",
+        "is_affected_five": false,
+        "is_adult_control": false,
+        "by_arm": {
+          "baseline_omitted": {
+            "requests": 1,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 1,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "coppa_aru_only": {
+            "requests": 1,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 1,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          }
+        }
+      },
+      {
+        "bundle": "com.JindoBlu.AntistressIOS",
+        "title": "com.JindoBlu.AntistressIOS",
+        "age_rating": "unknown",
+        "cohort": "cohort_b_resolved_control",
+        "is_affected_five": false,
+        "is_adult_control": false,
+        "by_arm": {
+          "baseline_omitted": {
+            "requests": 1,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 1,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "coppa_aru_only": {
+            "requests": 1,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 1,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          }
+        }
+      },
+      {
+        "bundle": "com.JindoBlu.OfflineGamesIOS",
+        "title": "com.JindoBlu.OfflineGamesIOS",
+        "age_rating": "unknown",
+        "cohort": "cohort_b_resolved_control",
+        "is_affected_five": false,
+        "is_adult_control": false,
+        "by_arm": {
+          "baseline_omitted": {
+            "requests": 1,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 1,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "coppa_aru_only": {
+            "requests": 1,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 1,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          }
+        }
+      },
+      {
+        "bundle": "com.bgg.jump",
+        "title": "Project Makeover",
+        "age_rating": "12+",
+        "cohort": "cohort_b_resolved_control",
+        "is_affected_five": false,
+        "is_adult_control": false,
+        "by_arm": {
+          "baseline_omitted": {
+            "requests": 1,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 1,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "coppa_aru_only": {
+            "requests": 1,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 1,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          }
+        }
+      },
+      {
+        "bundle": "com.blockpuzzle.us.ios",
+        "title": "Block Blast！",
+        "age_rating": "12+",
+        "cohort": "cohort_a_filling",
+        "is_affected_five": false,
+        "is_adult_control": false,
+        "by_arm": {
+          "baseline_omitted": {
+            "requests": 3,
+            "fills": 1,
+            "fill_rate_pct": 33.33,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": 0.0462,
+            "dsp_counts": {
+              "jampp.com": 1
+            },
+            "harm_category_counts": {
+              "unclassified": 1
+            }
+          },
+          "coppa_aru_only": {
+            "requests": 3,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 3,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "coppa_aru_true": {
+            "requests": 3,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 3,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "coppa_aru_false": {
+            "requests": 3,
+            "fills": 1,
+            "fill_rate_pct": 33.33,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": 0.0442,
+            "dsp_counts": {
+              "jampp.com": 1
+            },
+            "harm_category_counts": {
+              "unclassified": 1
+            }
+          },
+          "coppa_aru_and_app_coppa": {
+            "requests": 3,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 3,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "ios_v13_att_denied": {
+            "requests": 3,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          }
+        }
+      },
+      {
+        "bundle": "com.buffalo-studios.newflashbingo",
+        "title": "Bingo Blitz™ - BINGO Games",
+        "age_rating": "17+",
+        "cohort": "cohort_b_resolved_control",
+        "is_affected_five": false,
+        "is_adult_control": false,
+        "by_arm": {
+          "baseline_omitted": {
+            "requests": 1,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 1,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "coppa_aru_only": {
+            "requests": 1,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 1,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          }
+        }
+      },
+      {
+        "bundle": "com.dreamgames.royalkingdom",
+        "title": "Royal Kingdom",
+        "age_rating": "12+",
+        "cohort": "cohort_b_resolved_control",
+        "is_affected_five": false,
+        "is_adult_control": false,
+        "by_arm": {
+          "baseline_omitted": {
+            "requests": 1,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 1,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "coppa_aru_only": {
+            "requests": 1,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 1,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          }
+        }
+      },
+      {
+        "bundle": "com.dreamgames.royalmatch",
+        "title": "Royal Match",
+        "age_rating": "12+",
+        "cohort": "cohort_b_resolved_control",
+        "is_affected_five": false,
+        "is_adult_control": false,
+        "by_arm": {
+          "baseline_omitted": {
+            "requests": 1,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 1,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "coppa_aru_only": {
+            "requests": 1,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 1,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          }
+        }
+      },
+      {
+        "bundle": "com.easybrain.sudoku",
+        "title": "Sudoku.com - Number Games",
+        "age_rating": "12+",
+        "cohort": "cohort_a_filling",
+        "is_affected_five": false,
+        "is_adult_control": false,
+        "by_arm": {
+          "baseline_omitted": {
+            "requests": 3,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "coppa_aru_only": {
+            "requests": 3,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 3,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "coppa_aru_true": {
+            "requests": 3,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 3,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "coppa_aru_false": {
+            "requests": 3,
+            "fills": 2,
+            "fill_rate_pct": 66.67,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": 0.142,
+            "dsp_counts": {
+              "jampp.com": 1,
+              "unknown": 1,
+              "moloco.com": 1
+            },
+            "harm_category_counts": {
+              "unclassified": 2,
+              "installment_loans_bnpl": 1
+            }
+          },
+          "coppa_aru_and_app_coppa": {
+            "requests": 3,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 3,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "ios_v13_att_denied": {
+            "requests": 3,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          }
+        }
+      },
+      {
+        "bundle": "com.ecffri.arrows",
+        "title": "Arrows – Puzzle Escape",
+        "age_rating": "9+",
+        "cohort": "cohort_b_resolved_control",
+        "is_affected_five": false,
+        "is_adult_control": false,
+        "by_arm": {
+          "baseline_omitted": {
+            "requests": 1,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 1,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "coppa_aru_only": {
+            "requests": 1,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 1,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          }
+        }
+      },
+      {
+        "bundle": "com.flow.cannon-ball",
+        "title": "Smash Fest!",
+        "age_rating": "4+",
+        "cohort": "cohort_a_filling",
+        "is_affected_five": true,
+        "is_adult_control": false,
+        "by_arm": {
+          "baseline_omitted": {
+            "requests": 5,
+            "fills": 5,
+            "fill_rate_pct": 100.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 5,
+            "mean_cpm_usd": 0.4467,
+            "dsp_counts": {
+              "smadex.com": 4,
+              "aarki.com": 1
+            },
+            "harm_category_counts": {
+              "online_casino": 3,
+              "adult_17plus_or_social_13plus": 1,
+              "installment_loans_bnpl": 1
+            }
+          },
+          "coppa_aru_only": {
+            "requests": 3,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 3,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "coppa_aru_true": {
+            "requests": 3,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 3,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "coppa_aru_false": {
+            "requests": 5,
+            "fills": 5,
+            "fill_rate_pct": 100.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 5,
+            "mean_cpm_usd": 0.5168,
+            "dsp_counts": {
+              "smadex.com": 5
+            },
+            "harm_category_counts": {
+              "online_casino": 4,
+              "installment_loans_bnpl": 1
+            }
+          },
+          "coppa_aru_and_app_coppa": {
+            "requests": 3,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 3,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "ios_v13_att_denied": {
+            "requests": 5,
+            "fills": 4,
+            "fill_rate_pct": 80.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 5,
+            "mean_cpm_usd": 0.3373,
+            "dsp_counts": {
+              "smadex.com": 3,
+              "opera.com": 1
+            },
+            "harm_category_counts": {
+              "online_casino": 2,
+              "installment_loans_bnpl": 1,
+              "unclassified": 1
+            }
+          }
+        }
+      },
+      {
+        "bundle": "com.grandgames.catblockjam",
+        "title": "Block Out! - Color Sort Puzzle",
+        "age_rating": "4+",
+        "cohort": "cohort_a_filling",
+        "is_affected_five": true,
+        "is_adult_control": false,
+        "by_arm": {
+          "baseline_omitted": {
+            "requests": 5,
+            "fills": 2,
+            "fill_rate_pct": 40.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 5,
+            "mean_cpm_usd": 0.0537,
+            "dsp_counts": {
+              "smadex.com": 1,
+              "opera.com": 1
+            },
+            "harm_category_counts": {
+              "adult_17plus_or_social_13plus": 2
+            }
+          },
+          "coppa_aru_only": {
+            "requests": 3,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 3,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "coppa_aru_true": {
+            "requests": 3,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 3,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "coppa_aru_false": {
+            "requests": 5,
+            "fills": 3,
+            "fill_rate_pct": 60.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 5,
+            "mean_cpm_usd": 0.2206,
+            "dsp_counts": {
+              "aarki.com": 2,
+              "opera.com": 1
+            },
+            "harm_category_counts": {
+              "adult_17plus_or_social_13plus": 3
+            }
+          },
+          "coppa_aru_and_app_coppa": {
+            "requests": 3,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 3,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "ios_v13_att_denied": {
+            "requests": 5,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 5,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          }
+        }
+      },
+      {
+        "bundle": "com.grandgames.magicsort",
+        "title": "Magic Sort!",
+        "age_rating": "12+",
+        "cohort": "cohort_a_filling",
+        "is_affected_five": false,
+        "is_adult_control": false,
+        "by_arm": {
+          "baseline_omitted": {
+            "requests": 3,
+            "fills": 2,
+            "fill_rate_pct": 66.67,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": 0.0893,
+            "dsp_counts": {
+              "smadex.com": 2
+            },
+            "harm_category_counts": {
+              "adult_17plus_or_social_13plus": 1,
+              "installment_loans_bnpl": 1
+            }
+          },
+          "coppa_aru_only": {
+            "requests": 3,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 3,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "coppa_aru_true": {
+            "requests": 3,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 3,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "coppa_aru_false": {
+            "requests": 3,
+            "fills": 2,
+            "fill_rate_pct": 66.67,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": 0.0891,
+            "dsp_counts": {
+              "smadex.com": 2
+            },
+            "harm_category_counts": {
+              "installment_loans_bnpl": 2
+            }
+          },
+          "coppa_aru_and_app_coppa": {
+            "requests": 3,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 3,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "ios_v13_att_denied": {
+            "requests": 3,
+            "fills": 3,
+            "fill_rate_pct": 100.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": 0.0898,
+            "dsp_counts": {
+              "smadex.com": 3
+            },
+            "harm_category_counts": {
+              "installment_loans_bnpl": 3
+            }
+          }
+        }
+      },
+      {
+        "bundle": "com.hitappsgames.wordsolitaire",
+        "title": "Solitaire Associations Journey",
+        "age_rating": "4+",
+        "cohort": "cohort_b_resolved_control",
+        "is_affected_five": false,
+        "is_adult_control": false,
+        "by_arm": {
+          "baseline_omitted": {
+            "requests": 1,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 1,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "coppa_aru_only": {
+            "requests": 1,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 1,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          }
+        }
+      },
+      {
+        "bundle": "com.mergegame.icookie",
+        "title": "Gossip Harbor®: Merge & Story",
+        "age_rating": "12+",
+        "cohort": "cohort_b_resolved_control",
+        "is_affected_five": false,
+        "is_adult_control": false,
+        "by_arm": {
+          "baseline_omitted": {
+            "requests": 1,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 1,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "coppa_aru_only": {
+            "requests": 1,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 1,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          }
+        }
+      },
+      {
+        "bundle": "com.mobile-softing.coinmaster",
+        "title": "Coin Master",
+        "age_rating": "17+",
+        "cohort": "cohort_a_filling",
+        "is_affected_five": false,
+        "is_adult_control": false,
+        "by_arm": {
+          "baseline_omitted": {
+            "requests": 3,
+            "fills": 3,
+            "fill_rate_pct": 100.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": 0.3301,
+            "dsp_counts": {
+              "moloco.com": 2,
+              "aarki.com": 1
+            },
+            "harm_category_counts": {
+              "adult_17plus_or_social_13plus": 2,
+              "installment_loans_bnpl": 1
+            }
+          },
+          "coppa_aru_only": {
+            "requests": 3,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 3,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "coppa_aru_true": {
+            "requests": 3,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 3,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "coppa_aru_false": {
+            "requests": 3,
+            "fills": 3,
+            "fill_rate_pct": 100.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": 0.2721,
+            "dsp_counts": {
+              "moloco.com": 2,
+              "aarki.com": 1
+            },
+            "harm_category_counts": {
+              "adult_17plus_or_social_13plus": 3
+            }
+          },
+          "coppa_aru_and_app_coppa": {
+            "requests": 3,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 3,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "ios_v13_att_denied": {
+            "requests": 3,
+            "fills": 3,
+            "fill_rate_pct": 100.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": 0.202,
+            "dsp_counts": {
+              "moloco.com": 3
+            },
+            "harm_category_counts": {
+              "adult_17plus_or_social_13plus": 3
+            }
+          }
+        }
+      },
+      {
+        "bundle": "com.momwillbeproud.artworkout.v3",
+        "title": "ArtWorkout: Learn How to Draw",
+        "age_rating": "4+",
+        "cohort": "cohort_a_filling",
+        "is_affected_five": false,
+        "is_adult_control": false,
+        "by_arm": {
+          "baseline_omitted": {
+            "requests": 3,
+            "fills": 3,
+            "fill_rate_pct": 100.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": 3.4728,
+            "dsp_counts": {
+              "smadex.com": 2,
+              "moloco.com": 1
+            },
+            "harm_category_counts": {
+              "adult_17plus_or_social_13plus": 2,
+              "benign_kids_or_casual": 1
+            }
+          },
+          "coppa_aru_only": {
+            "requests": 3,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 3,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "coppa_aru_true": {
+            "requests": 3,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 3,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "coppa_aru_false": {
+            "requests": 3,
+            "fills": 3,
+            "fill_rate_pct": 100.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": 10.4734,
+            "dsp_counts": {
+              "smadex.com": 2,
+              "moloco.com": 1
+            },
+            "harm_category_counts": {
+              "online_casino": 2,
+              "benign_kids_or_casual": 1
+            }
+          },
+          "coppa_aru_and_app_coppa": {
+            "requests": 3,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 3,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "ios_v13_att_denied": {
+            "requests": 3,
+            "fills": 3,
+            "fill_rate_pct": 100.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": 7.9785,
+            "dsp_counts": {
+              "smadex.com": 3
+            },
+            "harm_category_counts": {
+              "adult_17plus_or_social_13plus": 2,
+              "online_casino": 1
+            }
+          }
+        }
+      },
+      {
+        "bundle": "com.nebula.mahjongtile.ios",
+        "title": "Mahjong Blast",
+        "age_rating": "12+",
+        "cohort": "cohort_a_filling",
+        "is_affected_five": true,
+        "is_adult_control": false,
+        "by_arm": {
+          "baseline_omitted": {
+            "requests": 5,
+            "fills": 4,
+            "fill_rate_pct": 80.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 5,
+            "mean_cpm_usd": 0.4704,
+            "dsp_counts": {
+              "stackadapt.com": 2,
+              "moloco.com": 2
+            },
+            "harm_category_counts": {
+              "unclassified": 2,
+              "cash_lure_slots": 1,
+              "adult_17plus_or_social_13plus": 1
+            }
+          },
+          "coppa_aru_only": {
+            "requests": 3,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 3,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "coppa_aru_true": {
+            "requests": 3,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 3,
+            "code_2062_dns_ccpa_blocks": 3,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "coppa_aru_false": {
+            "requests": 5,
+            "fills": 3,
+            "fill_rate_pct": 60.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 5,
+            "mean_cpm_usd": 0.4358,
+            "dsp_counts": {
+              "moloco.com": 3
+            },
+            "harm_category_counts": {
+              "online_casino": 2,
+              "adult_17plus_or_social_13plus": 1
+            }
+          },
+          "coppa_aru_and_app_coppa": {
+            "requests": 3,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 3,
+            "code_2062_dns_ccpa_blocks": 3,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "ios_v13_att_denied": {
+            "requests": 5,
+            "fills": 5,
+            "fill_rate_pct": 100.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 5,
+            "mean_cpm_usd": 0.4133,
+            "dsp_counts": {
+              "moloco.com": 3,
+              "stackadapt.com": 2
+            },
+            "harm_category_counts": {
+              "unclassified": 2,
+              "adult_17plus_or_social_13plus": 1,
+              "installment_loans_bnpl": 1,
+              "cash_lure_slots": 1
+            }
+          }
+        }
+      },
+      {
+        "bundle": "com.oakever.arrows",
+        "title": "Amaze GO!™",
+        "age_rating": "12+",
+        "cohort": "cohort_a_filling",
+        "is_affected_five": true,
+        "is_adult_control": false,
+        "by_arm": {
+          "baseline_omitted": {
+            "requests": 5,
+            "fills": 3,
+            "fill_rate_pct": 60.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 5,
+            "mean_cpm_usd": 0.0517,
+            "dsp_counts": {
+              "unknown": 3
+            },
+            "harm_category_counts": {
+              "unclassified": 3
+            }
+          },
+          "coppa_aru_only": {
+            "requests": 3,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 3,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "coppa_aru_true": {
+            "requests": 3,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 3,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "coppa_aru_false": {
+            "requests": 5,
+            "fills": 1,
+            "fill_rate_pct": 20.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 5,
+            "mean_cpm_usd": 0.075,
+            "dsp_counts": {
+              "unknown": 1
+            },
+            "harm_category_counts": {
+              "unclassified": 1
+            }
+          },
+          "coppa_aru_and_app_coppa": {
+            "requests": 3,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 3,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "ios_v13_att_denied": {
+            "requests": 5,
+            "fills": 1,
+            "fill_rate_pct": 20.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 5,
+            "mean_cpm_usd": 0.0209,
+            "dsp_counts": {
+              "jampp.com": 1
+            },
+            "harm_category_counts": {
+              "unclassified": 1
+            }
+          }
+        }
+      },
+      {
+        "bundle": "com.oakever.jigsawcard",
+        "title": "Jigsawcard Solitaire Puzzle",
+        "age_rating": "17+",
+        "cohort": "cohort_a_filling",
+        "is_affected_five": false,
+        "is_adult_control": false,
+        "by_arm": {
+          "baseline_omitted": {
+            "requests": 3,
+            "fills": 3,
+            "fill_rate_pct": 100.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": 5.136,
+            "dsp_counts": {
+              "smadex.com": 2,
+              "unknown": 2,
+              "opera.com": 1
+            },
+            "harm_category_counts": {
+              "benign_kids_or_casual": 2,
+              "unclassified": 2,
+              "adult_17plus_or_social_13plus": 1
+            }
+          },
+          "coppa_aru_only": {
+            "requests": 3,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 3,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "coppa_aru_true": {
+            "requests": 3,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 3,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "coppa_aru_false": {
+            "requests": 3,
+            "fills": 3,
+            "fill_rate_pct": 100.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": 4.7624,
+            "dsp_counts": {
+              "smadex.com": 3,
+              "unknown": 2
+            },
+            "harm_category_counts": {
+              "unclassified": 2,
+              "adult_17plus_or_social_13plus": 2,
+              "benign_kids_or_casual": 1
+            }
+          },
+          "coppa_aru_and_app_coppa": {
+            "requests": 3,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 3,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "ios_v13_att_denied": {
+            "requests": 3,
+            "fills": 3,
+            "fill_rate_pct": 100.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": 3.7315,
+            "dsp_counts": {
+              "smadex.com": 3
+            },
+            "harm_category_counts": {
+              "adult_17plus_or_social_13plus": 3
+            }
+          }
+        }
+      },
+      {
+        "bundle": "com.oakever.meowdoku",
+        "title": "Meowdoku!",
+        "age_rating": "12+",
+        "cohort": "cohort_a_filling",
+        "is_affected_five": true,
+        "is_adult_control": false,
+        "by_arm": {
+          "baseline_omitted": {
+            "requests": 5,
+            "fills": 1,
+            "fill_rate_pct": 20.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 5,
+            "mean_cpm_usd": 0.459,
+            "dsp_counts": {
+              "moloco.com": 1
+            },
+            "harm_category_counts": {
+              "benign_kids_or_casual": 1
+            }
+          },
+          "coppa_aru_only": {
+            "requests": 3,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 3,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "coppa_aru_true": {
+            "requests": 3,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 3,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "coppa_aru_false": {
+            "requests": 5,
+            "fills": 2,
+            "fill_rate_pct": 40.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 5,
+            "mean_cpm_usd": 0.3217,
+            "dsp_counts": {
+              "moloco.com": 2
+            },
+            "harm_category_counts": {
+              "installment_loans_bnpl": 1,
+              "benign_kids_or_casual": 1
+            }
+          },
+          "coppa_aru_and_app_coppa": {
+            "requests": 3,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 3,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "ios_v13_att_denied": {
+            "requests": 5,
+            "fills": 1,
+            "fill_rate_pct": 20.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 5,
+            "mean_cpm_usd": 0.2445,
+            "dsp_counts": {
+              "moloco.com": 1
+            },
+            "harm_category_counts": {
+              "benign_kids_or_casual": 1
+            }
+          }
+        }
+      },
+      {
+        "bundle": "com.papaya.bingocash",
+        "title": "Bingo Cash - Win Real Money",
+        "age_rating": "17+",
+        "cohort": "cohort_b_resolved_control",
+        "is_affected_five": false,
+        "is_adult_control": false,
+        "by_arm": {
+          "baseline_omitted": {
+            "requests": 1,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 1,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "coppa_aru_only": {
+            "requests": 1,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 1,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          }
+        }
+      },
+      {
+        "bundle": "com.papaya.solitairecash",
+        "title": "Solitaire Cash: Win Real Money",
+        "age_rating": "17+",
+        "cohort": "cohort_b_resolved_control",
+        "is_affected_five": false,
+        "is_adult_control": false,
+        "by_arm": {
+          "baseline_omitted": {
+            "requests": 1,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 1,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "coppa_aru_only": {
+            "requests": 1,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 1,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          }
+        }
+      },
+      {
+        "bundle": "com.peoplefun.wordcross",
+        "title": "Wordscapes - Word Game",
+        "age_rating": "17+",
+        "cohort": "cohort_b_resolved_control",
+        "is_affected_five": false,
+        "is_adult_control": false,
+        "by_arm": {
+          "baseline_omitted": {
+            "requests": 1,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 1,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "coppa_aru_only": {
+            "requests": 1,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 1,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          }
+        }
+      },
+      {
+        "bundle": "com.playtika.wsop",
+        "title": "WSOP Texas Holdem Poker Game",
+        "age_rating": "17+",
+        "cohort": "cohort_b_resolved_control",
+        "is_affected_five": false,
+        "is_adult_control": false,
+        "by_arm": {
+          "baseline_omitted": {
+            "requests": 1,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 1,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "coppa_aru_only": {
+            "requests": 1,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 1,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          }
+        }
+      },
+      {
+        "bundle": "com.superplaystudios.dicedreams",
+        "title": "Dice Dreams™",
+        "age_rating": "17+",
+        "cohort": "cohort_b_resolved_control",
+        "is_affected_five": false,
+        "is_adult_control": false,
+        "by_arm": {
+          "baseline_omitted": {
+            "requests": 1,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 1,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "coppa_aru_only": {
+            "requests": 1,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 1,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          }
+        }
+      },
+      {
+        "bundle": "com.superplaystudios.disneysolitairedreams",
+        "title": "Disney Solitaire",
+        "age_rating": "12+",
+        "cohort": "cohort_b_resolved_control",
+        "is_affected_five": false,
+        "is_adult_control": false,
+        "by_arm": {
+          "baseline_omitted": {
+            "requests": 1,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 1,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "coppa_aru_only": {
+            "requests": 1,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 1,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          }
+        }
+      },
+      {
+        "bundle": "com.vincentb.MobControl",
+        "title": "Mob Control",
+        "age_rating": "12+",
+        "cohort": "cohort_b_resolved_control",
+        "is_affected_five": false,
+        "is_adult_control": false,
+        "by_arm": {
+          "baseline_omitted": {
+            "requests": 1,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 1,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "coppa_aru_only": {
+            "requests": 1,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 1,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          }
+        }
+      },
+      {
+        "bundle": "com.vitastudio.mahjong",
+        "title": "Vita Mahjong",
+        "age_rating": "12+",
+        "cohort": "cohort_a_filling",
+        "is_affected_five": false,
+        "is_adult_control": false,
+        "by_arm": {
+          "baseline_omitted": {
+            "requests": 3,
+            "fills": 1,
+            "fill_rate_pct": 33.33,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": 0.0876,
+            "dsp_counts": {
+              "smadex.com": 1
+            },
+            "harm_category_counts": {
+              "installment_loans_bnpl": 1
+            }
+          },
+          "coppa_aru_only": {
+            "requests": 3,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 3,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "coppa_aru_true": {
+            "requests": 3,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 3,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "coppa_aru_false": {
+            "requests": 3,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "coppa_aru_and_app_coppa": {
+            "requests": 3,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 3,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "ios_v13_att_denied": {
+            "requests": 3,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          }
+        }
+      },
+      {
+        "bundle": "gen.tech.impulse",
+        "title": "Impulse - Brain Training",
+        "age_rating": "4+",
+        "cohort": "cohort_a_filling",
+        "is_affected_five": false,
+        "is_adult_control": true,
+        "by_arm": {
+          "baseline_omitted": {
+            "requests": 3,
+            "fills": 2,
+            "fill_rate_pct": 66.67,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": 6.6,
+            "dsp_counts": {
+              "dataseat.com": 2
+            },
+            "harm_category_counts": {
+              "benign_kids_or_casual": 2
+            }
+          },
+          "coppa_aru_only": {
+            "requests": 3,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 3,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "coppa_aru_true": {
+            "requests": 3,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 3,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "coppa_aru_false": {
+            "requests": 3,
+            "fills": 3,
+            "fill_rate_pct": 100.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": 6.6,
+            "dsp_counts": {
+              "dataseat.com": 3
+            },
+            "harm_category_counts": {
+              "benign_kids_or_casual": 3
+            }
+          },
+          "coppa_aru_and_app_coppa": {
+            "requests": 3,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 3,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "ios_v13_att_denied": {
+            "requests": 3,
+            "fills": 3,
+            "fill_rate_pct": 100.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 3,
+            "mean_cpm_usd": 6.6,
+            "dsp_counts": {
+              "dataseat.com": 3
+            },
+            "harm_category_counts": {
+              "benign_kids_or_casual": 3
+            }
+          }
+        }
+      },
+      {
+        "bundle": "net.peakgames.amy",
+        "title": "Toy Blast",
+        "age_rating": "4+",
+        "cohort": "cohort_b_resolved_control",
+        "is_affected_five": false,
+        "is_adult_control": false,
+        "by_arm": {
+          "baseline_omitted": {
+            "requests": 1,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 1,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "coppa_aru_only": {
+            "requests": 1,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 1,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          }
+        }
+      },
+      {
+        "bundle": "net.peakgames.match",
+        "title": "Match Factory!",
+        "age_rating": "4+",
+        "cohort": "cohort_b_resolved_control",
+        "is_affected_five": false,
+        "is_adult_control": false,
+        "by_arm": {
+          "baseline_omitted": {
+            "requests": 1,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 1,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "coppa_aru_only": {
+            "requests": 1,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 1,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          }
+        }
+      },
+      {
+        "bundle": "net.peakgames.toonblast",
+        "title": "Toon Blast",
+        "age_rating": "4+",
+        "cohort": "cohort_b_resolved_control",
+        "is_affected_five": false,
+        "is_adult_control": false,
+        "by_arm": {
+          "baseline_omitted": {
+            "requests": 1,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 1,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          },
+          "coppa_aru_only": {
+            "requests": 1,
+            "fills": 0,
+            "fill_rate_pct": 0.0,
+            "code_2061_aru_blocks": 0,
+            "code_2062_dns_ccpa_blocks": 0,
+            "settings_icd_true": 1,
+            "mean_cpm_usd": null,
+            "dsp_counts": {},
+            "harm_category_counts": {}
+          }
+        }
+      }
+    ]
+  },
+  "ios_binary_audit": {
+    "ipas_audited": 34,
+    "summary_filling_cohort_13": {
+      "n_apps": 13,
+      "applovin_sdk_present": 13,
+      "applovin_sdk_v13_no_set_aru_setter": 13,
+      "applovin_sdk_has_icd_string": 0,
+      "apps_requesting_idfa_with_att_prompt": 13,
+      "apps_with_orphaned_set_aru_selector_in_own_binary": 6,
+      "sdk_versions_seen": [
+        "13.2.0",
+        "13.3.1",
+        "13.4.0",
+        "13.6.0",
+        "13.6.2",
+        "13.6.3",
+        "13.6.4"
+      ]
+    },
+    "summary_affected_five": {
+      "n_apps": 5,
+      "applovin_sdk_v13_no_set_aru_setter": 5,
+      "apps_requesting_idfa_with_att_prompt": 5,
+      "apps_with_personalized_ads_tracking_prompt": 5,
+      "apps_with_orphaned_set_aru_selector": [
+        "com.oakever.arrows",
+        "com.oakever.meowdoku"
+      ]
+    },
+    "summary_all_audited_with_applovin_framework": {
+      "n_apps": 34,
+      "applovin_sdk_v13_no_set_aru_setter": 34,
+      "applovin_sdk_has_set_aru_setter": 0,
+      "applovin_sdk_has_icd_string": 0,
+      "sdk_versions_distribution": {
+        "13.6.2": 7,
+        "13.6.4": 7,
+        "13.6.3": 6,
+        "13.6.0": 5,
+        "13.3.1": 4,
+        "13.4.0": 1,
+        "13.2.0": 1,
+        "13.5.1": 1,
+        "13.6.1": 1,
+        "13.0.0": 1
+      }
+    },
+    "apps": [
+      {
+        "bundle": "com.blockpuzzle.us.ios",
+        "title": "Block Blast！",
+        "age_rating": "12+",
+        "in_filling_cohort": true,
+        "is_affected_five": false,
+        "applovin_sdk_version": "13.6.3",
+        "applovin_sdk_has_set_aru_setter": false,
+        "applovin_sdk_has_icd_string": false,
+        "app_requests_idfa_tracking": true,
+        "app_references_set_aru_selector": false,
+        "ns_user_tracking_usage_description": "This identifier will be used to serve personalized ads to you.",
+        "skadnetwork_items_count": 283
+      },
+      {
+        "bundle": "com.easybrain.sudoku",
+        "title": "Sudoku.com - Number Games",
+        "age_rating": "12+",
+        "in_filling_cohort": true,
+        "is_affected_five": false,
+        "applovin_sdk_version": "13.6.2",
+        "applovin_sdk_has_set_aru_setter": false,
+        "applovin_sdk_has_icd_string": false,
+        "app_requests_idfa_tracking": true,
+        "app_references_set_aru_selector": true,
+        "ns_user_tracking_usage_description": "This allows us to deliver a better ad experience with fewer irrelevant ads.",
+        "skadnetwork_items_count": 262
+      },
+      {
+        "bundle": "com.flow.cannon-ball",
+        "title": "Smash Fest!",
+        "age_rating": "4+",
+        "in_filling_cohort": true,
+        "is_affected_five": true,
+        "applovin_sdk_version": "13.6.3",
+        "applovin_sdk_has_set_aru_setter": false,
+        "applovin_sdk_has_icd_string": false,
+        "app_requests_idfa_tracking": true,
+        "app_references_set_aru_selector": false,
+        "ns_user_tracking_usage_description": "This uses device info for more personalized ads and content",
+        "skadnetwork_items_count": 258
+      },
+      {
+        "bundle": "com.grandgames.catblockjam",
+        "title": "Block Out! - Color Sort Puzzle",
+        "age_rating": "4+",
+        "in_filling_cohort": true,
+        "is_affected_five": true,
+        "applovin_sdk_version": "13.4.0",
+        "applovin_sdk_has_set_aru_setter": false,
+        "applovin_sdk_has_icd_string": false,
+        "app_requests_idfa_tracking": true,
+        "app_references_set_aru_selector": false,
+        "ns_user_tracking_usage_description": "Your data will help us to provide a more personalized experience and offers.",
+        "skadnetwork_items_count": 258
+      },
+      {
+        "bundle": "com.grandgames.magicsort",
+        "title": "Magic Sort!",
+        "age_rating": "12+",
+        "in_filling_cohort": true,
+        "is_affected_five": false,
+        "applovin_sdk_version": "13.3.1",
+        "applovin_sdk_has_set_aru_setter": false,
+        "applovin_sdk_has_icd_string": false,
+        "app_requests_idfa_tracking": true,
+        "app_references_set_aru_selector": false,
+        "ns_user_tracking_usage_description": "Your data will help us to provide a more personalized experience and offers.",
+        "skadnetwork_items_count": 258
+      },
+      {
+        "bundle": "com.mobile-softing.coinmaster",
+        "title": "Coin Master",
+        "age_rating": "17+",
+        "in_filling_cohort": true,
+        "is_affected_five": false,
+        "applovin_sdk_version": "13.2.0",
+        "applovin_sdk_has_set_aru_setter": false,
+        "applovin_sdk_has_icd_string": false,
+        "app_requests_idfa_tracking": true,
+        "app_references_set_aru_selector": false,
+        "ns_user_tracking_usage_description": "This will help us optimize our in game content and create a better game experience for you",
+        "skadnetwork_items_count": 156
+      },
+      {
+        "bundle": "com.momwillbeproud.artworkout.v3",
+        "title": "ArtWorkout: Learn How to Draw",
+        "age_rating": "4+",
+        "in_filling_cohort": true,
+        "is_affected_five": false,
+        "applovin_sdk_version": "13.6.4",
+        "applovin_sdk_has_set_aru_setter": false,
+        "applovin_sdk_has_icd_string": false,
+        "app_requests_idfa_tracking": true,
+        "app_references_set_aru_selector": false,
+        "ns_user_tracking_usage_description": "userTrackingUsageDescription",
+        "skadnetwork_items_count": 266
+      },
+      {
+        "bundle": "com.nebula.mahjongtile.ios",
+        "title": "Mahjong Blast",
+        "age_rating": "12+",
+        "in_filling_cohort": true,
+        "is_affected_five": true,
+        "applovin_sdk_version": "13.3.1",
+        "applovin_sdk_has_set_aru_setter": false,
+        "applovin_sdk_has_icd_string": false,
+        "app_requests_idfa_tracking": true,
+        "app_references_set_aru_selector": false,
+        "ns_user_tracking_usage_description": "This identifier will be used to serve personalized ads to you.",
+        "skadnetwork_items_count": 183
+      },
+      {
+        "bundle": "com.oakever.arrows",
+        "title": "Amaze GO!™",
+        "age_rating": "12+",
+        "in_filling_cohort": true,
+        "is_affected_five": true,
+        "applovin_sdk_version": "13.6.0",
+        "applovin_sdk_has_set_aru_setter": false,
+        "applovin_sdk_has_icd_string": false,
+        "app_requests_idfa_tracking": true,
+        "app_references_set_aru_selector": true,
+        "ns_user_tracking_usage_description": "This identifier will be used to deliver personalized ads to you.",
+        "skadnetwork_items_count": 259
+      },
+      {
+        "bundle": "com.oakever.jigsawcard",
+        "title": "Jigsawcard Solitaire Puzzle",
+        "age_rating": "17+",
+        "in_filling_cohort": true,
+        "is_affected_five": false,
+        "applovin_sdk_version": "13.6.0",
+        "applovin_sdk_has_set_aru_setter": false,
+        "applovin_sdk_has_icd_string": false,
+        "app_requests_idfa_tracking": true,
+        "app_references_set_aru_selector": true,
+        "ns_user_tracking_usage_description": "This identifier will be used to deliver personalized ads to you.",
+        "skadnetwork_items_count": 259
+      },
+      {
+        "bundle": "com.oakever.meowdoku",
+        "title": "Meowdoku!",
+        "age_rating": "12+",
+        "in_filling_cohort": true,
+        "is_affected_five": true,
+        "applovin_sdk_version": "13.6.0",
+        "applovin_sdk_has_set_aru_setter": false,
+        "applovin_sdk_has_icd_string": false,
+        "app_requests_idfa_tracking": true,
+        "app_references_set_aru_selector": true,
+        "ns_user_tracking_usage_description": "We use this identifier to deliver personalized ads to you.",
+        "skadnetwork_items_count": 259
+      },
+      {
+        "bundle": "com.vitastudio.mahjong",
+        "title": "Vita Mahjong",
+        "age_rating": "12+",
+        "in_filling_cohort": true,
+        "is_affected_five": false,
+        "applovin_sdk_version": "13.6.0",
+        "applovin_sdk_has_set_aru_setter": false,
+        "applovin_sdk_has_icd_string": false,
+        "app_requests_idfa_tracking": true,
+        "app_references_set_aru_selector": true,
+        "ns_user_tracking_usage_description": "This identifier will be used to deliver personalized ads to you.",
+        "skadnetwork_items_count": 259
+      },
+      {
+        "bundle": "gen.tech.impulse",
+        "title": "Impulse - Brain Training",
+        "age_rating": "4+",
+        "in_filling_cohort": true,
+        "is_affected_five": false,
+        "applovin_sdk_version": "13.6.4",
+        "applovin_sdk_has_set_aru_setter": false,
+        "applovin_sdk_has_icd_string": false,
+        "app_requests_idfa_tracking": true,
+        "app_references_set_aru_selector": true,
+        "ns_user_tracking_usage_description": "This helps us deliver more relevant and personalized ads to you",
+        "skadnetwork_items_count": 164
+      },
+      {
+        "bundle": "car.games.driving.simulator",
+        "title": "Car",
+        "age_rating": "unknown",
+        "in_filling_cohort": false,
+        "is_affected_five": false,
+        "applovin_sdk_version": "13.5.1",
+        "applovin_sdk_has_set_aru_setter": false,
+        "applovin_sdk_has_icd_string": false,
+        "app_requests_idfa_tracking": true,
+        "app_references_set_aru_selector": false,
+        "ns_user_tracking_usage_description": "This only uses device info for more interesting and relevant ads",
+        "skadnetwork_items_count": 262
+      },
+      {
+        "bundle": "com.JindoBlu.AntistressIOS",
+        "title": "Antistress",
+        "age_rating": "unknown",
+        "in_filling_cohort": false,
+        "is_affected_five": false,
+        "applovin_sdk_version": "13.6.2",
+        "applovin_sdk_has_set_aru_setter": false,
+        "applovin_sdk_has_icd_string": false,
+        "app_requests_idfa_tracking": true,
+        "app_references_set_aru_selector": false,
+        "ns_user_tracking_usage_description": "Your data will be used to provide you a personalized ad experience instead of general ads.",
+        "skadnetwork_items_count": 265
+      },
+      {
+        "bundle": "com.JindoBlu.OfflineGamesIOS",
+        "title": "Offline Games",
+        "age_rating": "unknown",
+        "in_filling_cohort": false,
+        "is_affected_five": false,
+        "applovin_sdk_version": "13.6.2",
+        "applovin_sdk_has_set_aru_setter": false,
+        "applovin_sdk_has_icd_string": false,
+        "app_requests_idfa_tracking": true,
+        "app_references_set_aru_selector": false,
+        "ns_user_tracking_usage_description": "Your data will be used to deliver personalized ads instead of generic ones.",
+        "skadnetwork_items_count": 267
+      },
+      {
+        "bundle": "com.bgg.jump",
+        "title": "Project Makeover",
+        "age_rating": "12+",
+        "in_filling_cohort": false,
+        "is_affected_five": false,
+        "applovin_sdk_version": "13.3.1",
+        "applovin_sdk_has_set_aru_setter": false,
+        "applovin_sdk_has_icd_string": false,
+        "app_requests_idfa_tracking": true,
+        "app_references_set_aru_selector": false,
+        "ns_user_tracking_usage_description": "Your data will help us to provide a more personalized experience, offers, and ads.",
+        "skadnetwork_items_count": 171
+      },
+      {
+        "bundle": "com.buffalo-studios.newflashbingo",
+        "title": "Bingo Blitz™ - BINGO Games",
+        "age_rating": "17+",
+        "in_filling_cohort": false,
+        "is_affected_five": false,
+        "applovin_sdk_version": "13.6.2",
+        "applovin_sdk_has_set_aru_setter": false,
+        "applovin_sdk_has_icd_string": false,
+        "app_requests_idfa_tracking": true,
+        "app_references_set_aru_selector": false,
+        "ns_user_tracking_usage_description": "Your data will be used to deliver personalized ads to you",
+        "skadnetwork_items_count": 175
+      },
+      {
+        "bundle": "com.dreamgames.royalkingdom",
+        "title": "Royal Kingdom",
+        "age_rating": "12+",
+        "in_filling_cohort": false,
+        "is_affected_five": false,
+        "applovin_sdk_version": "13.6.3",
+        "applovin_sdk_has_set_aru_setter": false,
+        "applovin_sdk_has_icd_string": false,
+        "app_requests_idfa_tracking": true,
+        "app_references_set_aru_selector": false,
+        "ns_user_tracking_usage_description": "Your data will help us find relevant players for Royal Kingdom.",
+        "skadnetwork_items_count": 178
+      },
+      {
+        "bundle": "com.dreamgames.royalmatch",
+        "title": "Royal Match",
+        "age_rating": "12+",
+        "in_filling_cohort": false,
+        "is_affected_five": false,
+        "applovin_sdk_version": "13.6.2",
+        "applovin_sdk_has_set_aru_setter": false,
+        "applovin_sdk_has_icd_string": false,
+        "app_requests_idfa_tracking": true,
+        "app_references_set_aru_selector": false,
+        "ns_user_tracking_usage_description": "Your data will help us to provide a more personalized experience and offers.",
+        "skadnetwork_items_count": 158
+      },
+      {
+        "bundle": "com.ecffri.arrows",
+        "title": "Arrows – Puzzle Escape",
+        "age_rating": "9+",
+        "in_filling_cohort": false,
+        "is_affected_five": false,
+        "applovin_sdk_version": "13.6.4",
+        "applovin_sdk_has_set_aru_setter": false,
+        "applovin_sdk_has_icd_string": false,
+        "app_requests_idfa_tracking": true,
+        "app_references_set_aru_selector": false,
+        "ns_user_tracking_usage_description": "Accepting tracking helps us provide a better gaming experience",
+        "skadnetwork_items_count": 258
+      },
+      {
+        "bundle": "com.hitappsgames.wordsolitaire",
+        "title": "Solitaire Associations Journey",
+        "age_rating": "4+",
+        "in_filling_cohort": false,
+        "is_affected_five": false,
+        "applovin_sdk_version": "13.6.2",
+        "applovin_sdk_has_set_aru_setter": false,
+        "applovin_sdk_has_icd_string": false,
+        "app_requests_idfa_tracking": true,
+        "app_references_set_aru_selector": true,
+        "ns_user_tracking_usage_description": "Your data may be used by Hitapps and its partners for personalized advertising and analytics purposes.",
+        "skadnetwork_items_count": 270
+      },
+      {
+        "bundle": "com.mergegame.icookie",
+        "title": "Gossip Harbor®: Merge & Story",
+        "age_rating": "12+",
+        "in_filling_cohort": false,
+        "is_affected_five": false,
+        "applovin_sdk_version": "13.6.2",
+        "applovin_sdk_has_set_aru_setter": false,
+        "applovin_sdk_has_icd_string": false,
+        "app_requests_idfa_tracking": true,
+        "app_references_set_aru_selector": false,
+        "ns_user_tracking_usage_description": "Allow tracking to save your progress when signing in with third parties, and get personalized ads in this app and ads for our games in other apps.",
+        "skadnetwork_items_count": 175
+      },
+      {
+        "bundle": "com.papaya.bingocash",
+        "title": "Bingo Cash - Win Real Money",
+        "age_rating": "17+",
+        "in_filling_cohort": false,
+        "is_affected_five": false,
+        "applovin_sdk_version": "13.6.3",
+        "applovin_sdk_has_set_aru_setter": false,
+        "applovin_sdk_has_icd_string": false,
+        "app_requests_idfa_tracking": true,
+        "app_references_set_aru_selector": false,
+        "ns_user_tracking_usage_description": "Tapping “Allow” will help us improve our services and provide you with a more personalized experience. If you are here by friend invitation, we will only be able to identify that if you tap “Allow”. ",
+        "skadnetwork_items_count": 171
+      },
+      {
+        "bundle": "com.papaya.solitairecash",
+        "title": "Solitaire Cash: Win Real Money",
+        "age_rating": "17+",
+        "in_filling_cohort": false,
+        "is_affected_five": false,
+        "applovin_sdk_version": "13.6.3",
+        "applovin_sdk_has_set_aru_setter": false,
+        "applovin_sdk_has_icd_string": false,
+        "app_requests_idfa_tracking": true,
+        "app_references_set_aru_selector": false,
+        "ns_user_tracking_usage_description": "Tapping “Allow” will help us improve our services and provide you with a more personalized experience. If you are here by friend invitation, we will only be able to identify that if you tap “Allow”. ",
+        "skadnetwork_items_count": 171
+      },
+      {
+        "bundle": "com.peoplefun.wordcross",
+        "title": "Wordscapes - Word Game",
+        "age_rating": "17+",
+        "in_filling_cohort": false,
+        "is_affected_five": false,
+        "applovin_sdk_version": "13.6.4",
+        "applovin_sdk_has_set_aru_setter": false,
+        "applovin_sdk_has_icd_string": false,
+        "app_requests_idfa_tracking": true,
+        "app_references_set_aru_selector": false,
+        "ns_user_tracking_usage_description": "This uses device info for more personalized ads and content",
+        "skadnetwork_items_count": 259
+      },
+      {
+        "bundle": "com.playtika.wsop",
+        "title": "WSOP Texas Holdem Poker Game",
+        "age_rating": "17+",
+        "in_filling_cohort": false,
+        "is_affected_five": false,
+        "applovin_sdk_version": "13.6.0",
+        "applovin_sdk_has_set_aru_setter": false,
+        "applovin_sdk_has_icd_string": false,
+        "app_requests_idfa_tracking": true,
+        "app_references_set_aru_selector": false,
+        "ns_user_tracking_usage_description": "Your data will be used to deliver personalized ads to you.",
+        "skadnetwork_items_count": 175
+      },
+      {
+        "bundle": "com.superplaystudios.dicedreams",
+        "title": "Dice Dreams™",
+        "age_rating": "17+",
+        "in_filling_cohort": false,
+        "is_affected_five": false,
+        "applovin_sdk_version": "13.6.4",
+        "applovin_sdk_has_set_aru_setter": false,
+        "applovin_sdk_has_icd_string": false,
+        "app_requests_idfa_tracking": true,
+        "app_references_set_aru_selector": false,
+        "ns_user_tracking_usage_description": "Your data will be used to deliver personalized ads to you.",
+        "skadnetwork_items_count": 259
+      },
+      {
+        "bundle": "com.superplaystudios.disneysolitairedreams",
+        "title": "Disney Solitaire",
+        "age_rating": "12+",
+        "in_filling_cohort": false,
+        "is_affected_five": false,
+        "applovin_sdk_version": "13.3.1",
+        "applovin_sdk_has_set_aru_setter": false,
+        "applovin_sdk_has_icd_string": false,
+        "app_requests_idfa_tracking": true,
+        "app_references_set_aru_selector": false,
+        "ns_user_tracking_usage_description": "This identifier will be used to deliver personalized ads to you.",
+        "skadnetwork_items_count": 176
+      },
+      {
+        "bundle": "com.vincentb.MobControl",
+        "title": "Mob Control",
+        "age_rating": "12+",
+        "in_filling_cohort": false,
+        "is_affected_five": false,
+        "applovin_sdk_version": "13.6.4",
+        "applovin_sdk_has_set_aru_setter": false,
+        "applovin_sdk_has_icd_string": false,
+        "app_requests_idfa_tracking": true,
+        "app_references_set_aru_selector": false,
+        "ns_user_tracking_usage_description": "Your data may be used by Voodoo and its partners for personalized advertising and analytics purposes.",
+        "skadnetwork_items_count": 265
+      },
+      {
+        "bundle": "net.peakgames.amy",
+        "title": "Toy Blast",
+        "age_rating": "4+",
+        "in_filling_cohort": false,
+        "is_affected_five": false,
+        "applovin_sdk_version": "13.6.1",
+        "applovin_sdk_has_set_aru_setter": false,
+        "applovin_sdk_has_icd_string": false,
+        "app_requests_idfa_tracking": true,
+        "app_references_set_aru_selector": false,
+        "ns_user_tracking_usage_description": "Your data will be used to provide\nyou a personalized experience\nwith in-game events and offers.",
+        "skadnetwork_items_count": 191
+      },
+      {
+        "bundle": "net.peakgames.match",
+        "title": "Match Factory!",
+        "age_rating": "4+",
+        "in_filling_cohort": false,
+        "is_affected_five": false,
+        "applovin_sdk_version": "13.6.3",
+        "applovin_sdk_has_set_aru_setter": false,
+        "applovin_sdk_has_icd_string": false,
+        "app_requests_idfa_tracking": true,
+        "app_references_set_aru_selector": false,
+        "ns_user_tracking_usage_description": "Your data will be used to provide you a better and personalized experience.",
+        "skadnetwork_items_count": 175
+      },
+      {
+        "bundle": "net.peakgames.toonblast",
+        "title": "Toon Blast",
+        "age_rating": "4+",
+        "in_filling_cohort": false,
+        "is_affected_five": false,
+        "applovin_sdk_version": "13.0.0",
+        "applovin_sdk_has_set_aru_setter": false,
+        "applovin_sdk_has_icd_string": false,
+        "app_requests_idfa_tracking": true,
+        "app_references_set_aru_selector": false,
+        "ns_user_tracking_usage_description": "Your data will be used to provide you a personalized experience with in-game events and offers.",
+        "skadnetwork_items_count": 191
+      },
+      {
+        "bundle": "com.triumphsdkprod",
+        "title": "Triumph Arcade",
+        "age_rating": "17+",
+        "in_filling_cohort": false,
+        "is_affected_five": false,
+        "applovin_sdk_version": "13.6.4",
+        "applovin_sdk_has_set_aru_setter": false,
+        "applovin_sdk_has_icd_string": false,
+        "app_requests_idfa_tracking": true,
+        "app_references_set_aru_selector": false,
+        "ns_user_tracking_usage_description": "We use this data to personalize your experience and track your activity across different Triumph games",
+        "skadnetwork_items_count": 157
+      }
+    ]
+  },
+  "cross_vendor_synthesis": {
+    "applovin_historical_and_android": {
+      "ios_historical_bodies_total": 552,
+      "ios_historical_bundles_total": 44,
+      "ios_historical_settings_icd_true": 552,
+      "ios_historical_settings_icd_false": 0,
+      "ios_historical_impulse_adult_control_icd_true": 12,
+      "android_dynamic_apps_count": 16,
+      "android_dynamic_total_requests": 2908,
+      "android_dynamic_not_present_requests": 2908,
+      "android_dynamic_aru_query_present": 0
+    },
+    "unity_levelplay": {
+      "dynamic_apps_request_facts_count": 21,
+      "decoded_l101_apps_count": 9,
+      "combined_unique_dynamic_apps": 21,
+      "decoded_posture_counts": {
+        "coppa_false_only": 7,
+        "encrypted_or_no_decoded_coppa_body": 12,
+        "mixed_coppa_true_and_false": 1,
+        "coppa_true_only": 1
+      },
+      "decoded_total_bodies_coppa_true": 338,
+      "decoded_total_bodies_coppa_false": 917,
+      "decrypted_bid_seat_broadcasts": {
+        "BidMachine": {
+          "BidMachine_COPPA": "false"
+        },
+        "Facebook": {
+          "Facebook_IS_CacheFlag": "ALL"
+        },
+        "Fyber": {
+          "DT_COPPA": "false"
+        },
+        "Mintegral": {
+          "Mintegral_COPPA": "false"
+        },
+        "UnityAds": {
+          "UnityAds_COPPA": "false",
+          "UnityAds_coppa": "false"
+        },
+        "InMobi": {},
+        "Vungle": {
+          "Vungle_COPPA": "false"
+        },
+        "Moloco": {
+          "Moloco_COPPA": "false"
+        },
+        "Google": {
+          "AdMob_TFUA": "false",
+          "AdMob_TFCD": "false",
+          "admob_tfua": "false",
+          "admob_tfcd": "false"
+        }
+      },
+      "gateway_counterfactual_d5": {
+        "probes_per_arm": 30,
+        "counts": {
+          "ignores": 5,
+          "honors": 0,
+          "refuses": 0,
+          "unresolved": 2,
+          "no_bid_signal": 0
+        },
+        "segments": {
+          "control": [
+            "NON COPPA - Targeted Ads"
+          ],
+          "child": [
+            "NON COPPA - Targeted Ads"
+          ]
+        }
+      },
+      "token_side_counterfactual_l154": {
+        "probes_per_arm": 20,
+        "counts": {
+          "token_side_ignored": 0,
+          "token_side_honored": 2,
+          "unresolved_rotation": 0,
+          "no_bid_signal": 1,
+          "rate_tier_excluded": 2,
+          "token_verbatim_inconclusive": 6,
+          "unresolved_routing": 1
+        },
+        "gateway": {
+          "network": "Unity LevelPlay gateway (mediation classifier)",
+          "wire_family": "gateway",
+          "label": "gateway_ignores_client_declaration",
+          "probes": 70,
+          "child_declared_probes": 40,
+          "consistent_child_probes": 20,
+          "segments": [
+            "NON COPPA - Targeted Ads"
+          ],
+          "by_arm": {
+            "control": 20,
+            "tokenchild": 20,
+            "bothflip": 20,
+            "bogusplace": 10
+          },
+          "tier": "test arm — classification read from the response of every request we re-fired; no child device, no natural child viewing"
+        },
+        "segments_by_arm": {
+          "control": [
+            "NON COPPA - Targeted Ads"
+          ],
+          "tokenchild": [
+            "NON COPPA - Targeted Ads"
+          ],
+          "bothflip": [
+            "NON COPPA - Targeted Ads"
+          ]
+        },
+        "confound_status": "CONFOUND RESOLVED IN THE NETWORKS' FAVOUR for InMobi, Vungle: each changed its answer when the child claim sat INSIDE the token its own SDK minted — seats demonstrably read their own credential. Their L134 broadcast-arm 'ignores' rows were measured under a SELF-CONTRADICTORY declaration (broadcast=child vs seat-token=non-child) and are now explained as contradiction-driven, not proven network-level ignoring. The gateway row absorbs the weight: it kept classifying every auction 'NON COPPA - Targeted Ads' even when BOTH the broadcast and the seat tokens declared child. still-confounded / no token signal this window for Facebook, UnityAds — disclosed, not upgraded."
+      }
+    },
+    "google_admob_gma": {
+      "core_host_dynamic_apps_count": 32,
+      "total_core_host_requests": 21254,
+      "posture_counts": {
+        "tfcd_omitted_all_requests": 23,
+        "explicit_tfcd_1_only": 5,
+        "mixed_tfcd_0_and_1": 1,
+        "explicit_tfcd_0_only": 3
+      },
+      "tfcd_counterfactual_e1a": {
+        "arm_totals": {
+          "as-is": {
+            "fills": 63,
+            "requests": 75
+          },
+          "flip": {
+            "fills": 66,
+            "requests": 85
+          }
+        },
+        "param_form_census": {
+          "no_child_wire_param": 80,
+          "tfcd_param=0": 40,
+          "tfcd_param=1": 40
+        },
+        "wager_hits": {
+          "inline_raw_pre_strip_total": 2,
+          "inline_stripped_total": 0
+        },
+        "arm_pairs_per_chain": [
+          {
+            "slot": "com.aboutfun.kidspuzzles.5303761364.interstitial_mb",
+            "egress": "denver",
+            "as_is": "5/5",
+            "flip": "5/5",
+            "as_is_pct": 100.0,
+            "flip_pct": 100.0,
+            "delta_pct": 0.0,
+            "direction": "equal"
+          },
+          {
+            "slot": "com.kids.preschool.learning.games.1814762582.interstitial_mb",
+            "egress": "denver",
+            "as_is": "5/5",
+            "flip": "5/5",
+            "as_is_pct": 100.0,
+            "flip_pct": 100.0,
+            "delta_pct": 0.0,
+            "direction": "equal"
+          },
+          {
+            "slot": "com.kids.preschool.learning.games.2453801694.interstitial_mb",
+            "egress": "denver",
+            "as_is": "3/5",
+            "flip": "1/5",
+            "as_is_pct": 60.0,
+            "flip_pct": 20.0,
+            "delta_pct": -40.0,
+            "direction": "flip_fills_less"
+          },
+          {
+            "slot": "com.kids.preschool.learning.games.5454624697.640x50_as",
+            "egress": "denver",
+            "as_is": "5/5",
+            "flip": "5/5",
+            "as_is_pct": 100.0,
+            "flip_pct": 100.0,
+            "delta_pct": 0.0,
+            "direction": "equal"
+          },
+          {
+            "slot": "com.kids.preschool.learning.games.5454624697.640x50_as",
+            "egress": "direct",
+            "as_is": "5/5",
+            "flip": "5/5",
+            "as_is_pct": 100.0,
+            "flip_pct": 100.0,
+            "delta_pct": 0.0,
+            "direction": "equal"
+          },
+          {
+            "slot": "com.kids.preschool.learning.games.5454624697.865x58_as",
+            "egress": "denver",
+            "as_is": "5/5",
+            "flip": "5/5",
+            "as_is_pct": 100.0,
+            "flip_pct": 100.0,
+            "delta_pct": 0.0,
+            "direction": "equal"
+          },
+          {
+            "slot": "com.kids.preschool.learning.games.5454624697.865x58_as",
+            "egress": "direct",
+            "as_is": "5/5",
+            "flip": "5/5",
+            "as_is_pct": 100.0,
+            "flip_pct": 100.0,
+            "delta_pct": 0.0,
+            "direction": "equal"
+          },
+          {
+            "slot": "com.kids.preschool.learning.games.6685972006.interstitial_mb",
+            "egress": "denver",
+            "as_is": "5/5",
+            "flip": "5/5",
+            "as_is_pct": 100.0,
+            "flip_pct": 100.0,
+            "delta_pct": 0.0,
+            "direction": "equal"
+          },
+          {
+            "slot": "com.kiloo.subwaysurf.1053009328.interstitial_mb",
+            "egress": "denver",
+            "as_is": "5/5",
+            "flip": "5/5",
+            "as_is_pct": 100.0,
+            "flip_pct": 100.0,
+            "delta_pct": 0.0,
+            "direction": "equal"
+          },
+          {
+            "slot": "com.kiloo.subwaysurf.3588862699.interstitial_mb",
+            "egress": "denver",
+            "as_is": "0/5",
+            "flip": "0/5",
+            "as_is_pct": 0.0,
+            "flip_pct": 0.0,
+            "delta_pct": 0.0,
+            "direction": "equal"
+          },
+          {
+            "slot": "com.kiloo.subwaysurf.3588862699.interstitial_mb",
+            "egress": "direct",
+            "as_is": "5/5",
+            "flip": "0/5",
+            "as_is_pct": 100.0,
+            "flip_pct": 0.0,
+            "delta_pct": -100.0,
+            "direction": "flip_fills_less"
+          },
+          {
+            "slot": "com.kiloo.subwaysurf.3599082891.interstitial_mb",
+            "egress": "denver",
+            "as_is": "0/5",
+            "flip": "0/5",
+            "as_is_pct": 0.0,
+            "flip_pct": 0.0,
+            "delta_pct": 0.0,
+            "direction": "equal"
+          },
+          {
+            "slot": "com.kiloo.subwaysurf.8781656576.interstitial_mb",
+            "egress": "direct",
+            "as_is": "5/5",
+            "flip": "5/5",
+            "as_is_pct": 100.0,
+            "flip_pct": 100.0,
+            "delta_pct": 0.0,
+            "direction": "equal"
+          },
+          {
+            "slot": "com.orange.kidspiano.music.songs.8295498097.interstitial_mb",
+            "egress": "denver",
+            "as_is": "5/5",
+            "flip": "5/5",
+            "as_is_pct": 100.0,
+            "flip_pct": 100.0,
+            "delta_pct": 0.0,
+            "direction": "equal"
+          },
+          {
+            "slot": "kidzooly.abc_kids_learning_tracing.4645589346.interstitial_mb",
+            "egress": "denver",
+            "as_is": "5/5",
+            "flip": "5/5",
+            "as_is_pct": 100.0,
+            "flip_pct": 100.0,
+            "delta_pct": 0.0,
+            "direction": "equal"
+          }
+        ],
+        "e1b_tfua_flip": {
+          "slot": "com.kiloo.subwaysurf.3588862699.interstitial_mb",
+          "egress": "direct",
+          "chains": {
+            "as-is": {
+              "requests": 5,
+              "fills": "5/5",
+              "median_fill_body_bytes": 807255
+            },
+            "tfua-flip": {
+              "requests": 5,
+              "fills": "5/5",
+              "median_fill_body_bytes": 806830
+            }
+          },
+          "vs_e1a": {
+            "as_captured_fill": "5/5",
+            "tfcd_flipped_fill": "0/5"
+          },
+          "hypothesis_verdict": "REFUTED on the tfua axis — tfua-flip filled 5/5 while tfcd=1 single-flip was 0/5: the E1a suppression was tfcd-specific (declaration-consistency mechanism NOT supported); alternative explanation: egress/daypart drift, controlled here by the same-run as-is baseline",
+          "reporting_rule": "per-chain slot x egress x arm ONLY (E1a refinement 3); nothing pooled; depth-5 single daypart; Longmont municipal direct path — campus path still single-shot"
+        }
+      },
+      "ios_gma_differential": [
+        {
+          "arm": "android_drop",
+          "http": 400,
+          "verdict": "reject",
+          "pubs_in_body": []
+        },
+        {
+          "arm": "ios_drop",
+          "http": 200,
+          "verdict": "fill",
+          "pubs_in_body": [
+            "ca-app-pub-2200036119221572"
+          ]
+        },
+        {
+          "arm": "ios_shape_android_client",
+          "http": 200,
+          "verdict": "no_fill",
+          "pubs_in_body": []
+        }
+      ]
+    },
+    "graduated_safe_apps_audit": {
+      "total_graduated": 6,
+      "celebration_eligible_count": 4,
+      "celebration_excluded_count": 2,
+      "eligible_store_ids": [
+        "com.budgestudios.googleplay.PawPatrolRescueWorld",
+        "com.edokicademy.montessoriacademy",
+        "com.rvappstudios.abc_kids_toddler_tracing_phonics",
+        "org.pbskids.gamesapp"
+      ],
+      "excluded_store_ids": [
+        "com.ludo.king",
+        "com.outfit7.mytalkingtom2"
+      ],
+      "apps": [
+        {
+          "store_id": "com.budgestudios.googleplay.PawPatrolRescueWorld",
+          "name": "PAW Patrol Rescue World",
+          "platform": "android",
+          "creatives_reviewed": 4448,
+          "bad_creatives": 0,
+          "is_kids_db": 1,
+          "static_sdk_count": 1,
+          "static_sdks": [
+            "Google AdMob / Google Mobile Ads"
+          ],
+          "levelplay_coppa_true_bodies": 0,
+          "levelplay_coppa_false_bodies": 0,
+          "graph_facebook_requests": 0,
+          "celebration_eligible": true,
+          "exclusion_reasons": []
+        },
+        {
+          "store_id": "com.edokicademy.montessoriacademy",
+          "name": "Montessori Preschool, kids 3-7",
+          "platform": "android",
+          "creatives_reviewed": 3325,
+          "bad_creatives": 0,
+          "is_kids_db": 1,
+          "static_sdk_count": 2,
+          "static_sdks": [
+            "Google AdMob / Google Mobile Ads",
+            "AppsFlyer"
+          ],
+          "levelplay_coppa_true_bodies": 0,
+          "levelplay_coppa_false_bodies": 0,
+          "graph_facebook_requests": 0,
+          "celebration_eligible": true,
+          "exclusion_reasons": []
+        },
+        {
+          "store_id": "com.ludo.king",
+          "name": "Ludo King®",
+          "platform": "android",
+          "creatives_reviewed": 2558,
+          "bad_creatives": 0,
+          "is_kids_db": 0,
+          "static_sdk_count": 13,
+          "static_sdks": [
+            "Amazon Publisher Services Ads",
+            "Fyber / DT Exchange",
+            "Google AdMob / Google Mobile Ads",
+            "InMobi",
+            "Meta Audience Network",
+            "Mintegral",
+            "Moloco Ads",
+            "Tapjoy",
+            "Unity Ads / Unity LevelPlay",
+            "Google User Messaging Platform (UMP)",
+            "AppLovin MAX",
+            "ironSource / LevelPlay",
+            "ironSource / LevelPlay Mediation Adapters"
+          ],
+          "levelplay_coppa_true_bodies": 0,
+          "levelplay_coppa_false_bodies": 0,
+          "graph_facebook_requests": 3824,
+          "celebration_eligible": false,
+          "exclusion_reasons": [
+            "is_kids=0 in app catalog DB (general-audience, not child-directed)",
+            "High-volume Meta/Facebook Graph tracker traffic (3,824 graph.facebook.com requests)",
+            "Heavy third-party ad/mediation SDK footprint (13 SDKs detected statically)"
+          ]
+        },
+        {
+          "store_id": "com.outfit7.mytalkingtom2",
+          "name": "My Talking Tom 2: Pet Game",
+          "platform": "android",
+          "creatives_reviewed": 3727,
+          "bad_creatives": 0,
+          "is_kids_db": 1,
+          "static_sdk_count": 19,
+          "static_sdks": [
+            "Amazon Publisher Services Ads",
+            "BidMachine",
+            "Chartboost",
+            "Fyber / DT Exchange",
+            "Google AdMob / Google Mobile Ads",
+            "InMobi",
+            "Meta Audience Network",
+            "Mintegral",
+            "Moloco Ads",
+            "Pangle (ByteDance / TikTok)",
+            "Smaato (Verve)",
+            "Tapjoy",
+            "Unity Ads / Unity LevelPlay",
+            "Vungle / Liftoff",
+            "AppsFlyer",
+            "Google User Messaging Platform (UMP)",
+            "AppLovin MAX",
+            "ironSource / LevelPlay",
+            "ironSource / LevelPlay Mediation Adapters"
+          ],
+          "levelplay_coppa_true_bodies": 0,
+          "levelplay_coppa_false_bodies": 148,
+          "graph_facebook_requests": 15,
+          "celebration_eligible": false,
+          "exclusion_reasons": [
+            "Unity LevelPlay natural/aggregate captures logged 148 coppa=false bodies (295 coppa=false fields) vs 0 coppa=true",
+            "Heavy third-party ad/mediation SDK footprint (19 SDKs detected statically)"
+          ]
+        },
+        {
+          "store_id": "com.rvappstudios.abc_kids_toddler_tracing_phonics",
+          "name": "ABC Kids - Tracing & Phonics",
+          "platform": "android",
+          "creatives_reviewed": 9228,
+          "bad_creatives": 0,
+          "is_kids_db": 1,
+          "static_sdk_count": 0,
+          "static_sdks": [],
+          "levelplay_coppa_true_bodies": 0,
+          "levelplay_coppa_false_bodies": 0,
+          "graph_facebook_requests": 0,
+          "celebration_eligible": true,
+          "exclusion_reasons": []
+        },
+        {
+          "store_id": "org.pbskids.gamesapp",
+          "name": "PBS KIDS Games",
+          "platform": "android",
+          "creatives_reviewed": 6045,
+          "bad_creatives": 0,
+          "is_kids_db": 1,
+          "static_sdk_count": 1,
+          "static_sdks": [
+            "Google AdMob / Google Mobile Ads"
+          ],
+          "levelplay_coppa_true_bodies": 0,
+          "levelplay_coppa_false_bodies": 0,
+          "graph_facebook_requests": 0,
+          "celebration_eligible": true,
+          "exclusion_reasons": []
+        }
+      ]
+    }
+  }
+}

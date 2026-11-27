@@ -1,0 +1,942 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>KidAdLens — Story #1: The Broken Child-Safety Switch Inside AppLovin’s Ad Exchange</title>
+<meta name="description" content="Independent CU Boulder investigation proving AppLovin's ad server admits APPLOVIN_EXCHANGE 'does not follow age rules' (code 2061, 0/117 fills on aru=true) yet SDK v13 removed the child-safety switch in 34/34 audited iOS apps." />
+<meta property="og:type" content="article" />
+<meta property="og:site_name" content="KidAdLens — University of Colorado Boulder" />
+<meta property="og:title" content="The Broken Child-Safety Switch Inside AppLovin’s Ad Exchange — KidAdLens Story #1" />
+<meta property="og:description" content="AppLovin's server admits APPLOVIN_EXCHANGE 'does not follow age rules' (0/117 fills when aru=true), yet SDK v13 deleted the child-safety API in 34/34 audited iOS apps while 17+ poker, casino, betting, crypto, and loan ads stream into 4+ and under-13 games." />
+<meta property="og:url" content="https://chrisjvargo.com/kidadlens/stories.html" />
+<meta property="og:image" content="https://chrisjvargo.com/kidadlens/img/og/og-story-001.png" />
+<meta property="og:image:width" content="1200" />
+<meta property="og:image:height" content="630" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="The Broken Child-Safety Switch Inside AppLovin’s Ad Exchange — KidAdLens Story #1" />
+<meta name="twitter:description" content="CU Boulder forensics: 0/117 fills on aru=true (code 2061), 34/34 iOS apps on SDK v13 without setIsAgeRestrictedUser:, 53.1% fill rate even when ATT is denied." />
+<meta name="twitter:image" content="https://chrisjvargo.com/kidadlens/img/og/og-story-001.png" />
+<link rel="stylesheet" href="kidadlens-editorial.css" />
+<style>
+/* Scoped Newsroom & Investigative Story Styling (reuses kidadlens-editorial.css tokens) */
+.kl-story-shell {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr);
+  gap: 2.25rem;
+}
+.kl-story-shell > *,
+.kl-story-shell article,
+.kl-story-shell section,
+.kl-story-shell .kl-table-wrap,
+.kl-story-shell .kl-addendum-inner,
+.kl-story-shell .kl-addendum-inner > * {
+  min-width: 0;
+  max-width: 100%;
+}
+.kl-story-shell code {
+  overflow-wrap: anywhere;
+  word-break: break-word;
+}
+.kl-story-header {
+  max-width: 860px;
+}
+.kl-story-switcher {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.55rem;
+  padding: 0.5rem 0.6rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  box-shadow: var(--shadow-sm);
+}
+.kl-story-tab {
+  appearance: none;
+  border: 1px solid transparent;
+  background: transparent;
+  color: var(--ink-muted);
+  border-radius: 10px;
+  padding: 0.52rem 0.9rem;
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+  display: inline-flex;
+  align-items: center;
+  gap: 0.45rem;
+  text-decoration: none;
+  transition: background 0.14s ease, color 0.14s ease, border-color 0.14s ease;
+}
+.kl-story-tab:hover {
+  background: var(--surface-tint);
+  color: var(--ink);
+}
+.kl-story-tab.is-active {
+  background: var(--ink);
+  color: #fff;
+  border-color: var(--ink);
+}
+.kl-story-tab-badge {
+  font-size: 0.68rem;
+  font-weight: 800;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  padding: 0.12rem 0.45rem;
+  border-radius: 999px;
+  background: rgba(207, 184, 124, 0.24);
+  color: var(--gold-deep);
+}
+.kl-story-tab.is-active .kl-story-tab-badge {
+  background: var(--gold);
+  color: var(--ink);
+}
+.kl-story-meta-row {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5rem 0.9rem;
+  margin-bottom: 0.85rem;
+}
+.kl-issue-pill {
+  display: inline-flex;
+  align-items: center;
+  gap: 0.35rem;
+  font-size: 0.74rem;
+  font-weight: 800;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  padding: 0.24rem 0.68rem;
+  border-radius: 999px;
+  background: #fef3f2;
+  color: var(--accent-red);
+  border: 1px solid #fecdca;
+}
+.kl-issue-pill.is-upcoming {
+  background: #fdf8eb;
+  color: var(--gold-deep);
+  border-color: #e7d5a3;
+}
+.kl-story-dateline {
+  font-size: 0.84rem;
+  font-weight: 600;
+  color: var(--ink-subtle);
+}
+.kl-story-header h1 {
+  margin: 0 0 1rem;
+  font-size: clamp(2rem, 4.4vw, 3.2rem);
+  font-weight: 780;
+  letter-spacing: -0.03em;
+  line-height: 1.07;
+  color: var(--ink);
+}
+.kl-story-dek {
+  margin: 0 0 1.25rem;
+  font-size: clamp(1.06rem, 1.8vw, 1.24rem);
+  line-height: 1.56;
+  color: var(--ink-muted);
+  max-width: 72ch;
+}
+.kl-story-byline {
+  font-size: 0.88rem;
+  font-weight: 650;
+  color: var(--ink);
+  padding-top: 0.85rem;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem 1.25rem;
+}
+.kl-story-jump-links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+}
+.kl-story-jump-links a {
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--accent-blue);
+  text-decoration: none;
+}
+.kl-story-jump-links a:hover { text-decoration: underline; }
+
+/* Mandatory Public Research Release Box */
+.kl-release-box {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-left: 5px solid var(--gold);
+  border-radius: var(--radius);
+  padding: clamp(1.35rem, 3vw, 2rem);
+  box-shadow: var(--shadow-sm);
+}
+.kl-release-kicker {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--gold-deep);
+  margin-bottom: 0.55rem;
+}
+.kl-release-text {
+  margin: 0;
+  font-size: clamp(1.03rem, 1.55vw, 1.14rem);
+  line-height: 1.72;
+  color: var(--ink);
+}
+
+/* 4-Card Empirical Metrics Row */
+.kl-finding-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+}
+.kl-finding-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--ink);
+  border-radius: var(--radius);
+  padding: 1.2rem 1.3rem;
+  box-shadow: var(--shadow-sm);
+  min-width: 0;
+}
+.kl-finding-card.tone-green { border-top-color: var(--accent-green); }
+.kl-finding-card.tone-red { border-top-color: var(--accent-red); }
+.kl-finding-card.tone-gold { border-top-color: var(--gold); }
+.kl-finding-num {
+  display: block;
+  font-size: clamp(1.65rem, 2.8vw, 2.2rem);
+  font-weight: 800;
+  letter-spacing: -0.03em;
+  line-height: 1.1;
+  font-variant-numeric: tabular-nums;
+  color: var(--ink);
+}
+.kl-finding-card.tone-green .kl-finding-num { color: var(--accent-green); }
+.kl-finding-card.tone-red .kl-finding-num { color: var(--accent-red); }
+.kl-finding-card.tone-gold .kl-finding-num { color: var(--gold-deep); }
+.kl-finding-lbl {
+  display: block;
+  margin-top: 0.38rem;
+  font-size: 0.9rem;
+  font-weight: 700;
+  color: var(--ink);
+}
+.kl-finding-sub {
+  display: block;
+  margin-top: 0.25rem;
+  font-size: 0.8rem;
+  color: var(--ink-muted);
+  line-height: 1.42;
+}
+
+/* Verbatim Server Admission Quote */
+.kl-server-quote {
+  background: var(--ink);
+  color: #f6f4ee;
+  border-radius: var(--radius);
+  border-left: 5px solid var(--accent-red);
+  padding: clamp(1.25rem, 3vw, 1.85rem);
+  box-shadow: var(--shadow-sm);
+}
+.kl-server-quote-kicker {
+  display: inline-block;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: var(--gold);
+  margin-bottom: 0.45rem;
+}
+.kl-server-quote blockquote {
+  margin: 0 0 0.7rem;
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: clamp(0.88rem, 1.4vw, 1.02rem);
+  line-height: 1.55;
+  color: #fff;
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.14);
+  border-radius: var(--radius-sm);
+  padding: 0.85rem 1rem;
+  overflow-wrap: anywhere;
+}
+.kl-server-quote p {
+  margin: 0;
+  font-size: 0.88rem;
+  color: #dcd9d0;
+  line-height: 1.5;
+}
+
+/* Article Body Sections */
+.kl-story-body {
+  display: grid;
+  gap: 1.75rem;
+  max-width: 78ch;
+}
+.kl-story-section h2 {
+  margin: 0 0 0.65rem;
+  font-size: clamp(1.28rem, 2.2vw, 1.62rem);
+  font-weight: 760;
+  letter-spacing: -0.02em;
+  line-height: 1.22;
+  color: var(--ink);
+}
+.kl-story-section p {
+  margin: 0 0 0.9rem;
+  font-size: 1.01rem;
+  line-height: 1.7;
+  color: var(--ink);
+}
+.kl-story-section p:last-child { margin-bottom: 0; }
+
+/* Age Rating Pills */
+.kl-age-pill {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 0.75rem;
+  font-weight: 800;
+  padding: 0.16rem 0.55rem;
+  border-radius: 999px;
+  white-space: nowrap;
+}
+.kl-age-4plus {
+  background: #fef3f2;
+  color: var(--accent-red);
+  border: 1px solid #fecdca;
+}
+.kl-age-12plus {
+  background: #fffaeb;
+  color: #b54708;
+  border: 1px solid #fedf89;
+}
+
+/* Evidence Strip */
+.kl-evidence-strip {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 1.2rem;
+}
+.kl-ev-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  box-shadow: var(--shadow-sm);
+  min-width: 0;
+}
+.kl-ev-thumb-wrap {
+  background: #141519;
+  border-bottom: 1px solid var(--border);
+  max-height: 210px;
+  overflow: hidden;
+}
+.kl-ev-thumb-wrap img {
+  width: 100%;
+  height: 195px;
+  object-fit: cover;
+  display: block;
+}
+.kl-ev-body {
+  padding: 1rem 1.1rem 1.15rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.55rem;
+  flex: 1;
+}
+.kl-ev-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.35rem;
+}
+.kl-ev-title {
+  margin: 0;
+  font-size: 1.02rem;
+  font-weight: 740;
+  line-height: 1.3;
+  color: var(--ink);
+}
+.kl-ev-meta {
+  font-size: 0.82rem;
+  color: var(--ink-muted);
+  line-height: 1.45;
+  margin: 0;
+}
+.kl-ev-links {
+  margin-top: auto;
+  padding-top: 0.65rem;
+  border-top: 1px solid var(--border);
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.65rem 1rem;
+  font-size: 0.82rem;
+  font-weight: 700;
+}
+.kl-ev-links a {
+  color: var(--accent-blue);
+  text-decoration: none;
+}
+.kl-ev-links a:hover { text-decoration: underline; }
+
+/* Interactive Parent Action Toolkit */
+.kl-toolkit-wrap {
+  background: var(--surface);
+  border: 2px solid var(--ink);
+  border-top: 6px solid var(--gold);
+  border-radius: var(--radius);
+  padding: clamp(1.35rem, 3.2vw, 2.2rem);
+  box-shadow: var(--shadow-md);
+}
+.kl-toolkit-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1.25rem;
+  margin-top: 1.4rem;
+}
+.kl-action-card {
+  background: var(--paper);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.2rem 1.25rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.8rem;
+  min-width: 0;
+}
+.kl-action-card h3 {
+  margin: 0;
+  font-size: 1.08rem;
+  font-weight: 760;
+  color: var(--ink);
+}
+.kl-action-card p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--ink-muted);
+  line-height: 1.5;
+}
+.kl-template-preview {
+  width: 100%;
+  min-height: 170px;
+  padding: 0.75rem 0.85rem;
+  border-radius: var(--radius-sm);
+  border: 1px solid var(--border);
+  background: var(--surface);
+  color: var(--ink);
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.78rem;
+  line-height: 1.48;
+  resize: vertical;
+}
+.kl-action-btns {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.55rem;
+  margin-top: auto;
+}
+.kl-action-btns .kl-btn-primary,
+.kl-action-btns .kl-btn-secondary,
+.kl-action-btns .kl-btn-gold {
+  font-size: 0.84rem;
+  padding: 0.52rem 1rem;
+}
+.kl-regulator-links {
+  display: grid;
+  gap: 0.55rem;
+}
+.kl-reg-link-box {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  padding: 0.72rem 0.9rem;
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-sm);
+  text-decoration: none;
+  color: var(--ink);
+  transition: border-color 0.14s ease, background 0.14s ease;
+}
+.kl-reg-link-box:hover {
+  border-color: var(--ink);
+  background: var(--surface-tint);
+}
+.kl-reg-link-box strong { display: block; font-size: 0.9rem; color: var(--ink); }
+.kl-reg-link-box span { display: block; font-size: 0.78rem; color: var(--ink-muted); }
+
+/* Researcher Addendum Disclosure */
+.kl-addendum-details {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.15rem 1.35rem;
+  box-shadow: var(--shadow-sm);
+}
+.kl-addendum-details summary {
+  font-size: 1.02rem;
+  font-weight: 760;
+  color: var(--ink);
+}
+.kl-addendum-inner {
+  margin-top: 1.15rem;
+  display: grid;
+  gap: 1.25rem;
+}
+.kl-addendum-inner h3 {
+  margin: 0 0 0.5rem;
+  font-size: 0.98rem;
+  font-weight: 750;
+  color: var(--ink);
+}
+.kl-receipt-code {
+  font-family: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+  font-size: 0.76rem;
+  word-break: break-all;
+}
+
+/* Known Issues Directory */
+.kl-issues-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.25rem;
+}
+.kl-issue-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-top: 4px solid var(--gold);
+  border-radius: var(--radius);
+  padding: 1.3rem 1.35rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.75rem;
+  box-shadow: var(--shadow-sm);
+  min-width: 0;
+}
+.kl-issue-card.is-critical { border-top-color: var(--accent-red); }
+.kl-issue-card h3 {
+  margin: 0;
+  font-size: 1.08rem;
+  font-weight: 750;
+  line-height: 1.3;
+  color: var(--ink);
+}
+.kl-issue-card p {
+  margin: 0;
+  font-size: 0.9rem;
+  color: var(--ink-muted);
+  line-height: 1.52;
+}
+.kl-issue-metrics {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.45rem;
+}
+.kl-issue-stat-chip {
+  font-size: 0.74rem;
+  font-weight: 700;
+  padding: 0.2rem 0.58rem;
+  border-radius: 999px;
+  background: var(--surface-tint);
+  color: var(--ink);
+  border: 1px solid var(--border);
+}
+
+/* Dual Alerts + Support Callout Row */
+.kl-bottom-cta-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.25rem;
+}
+.kl-support-story-box {
+  background: var(--ink);
+  color: #f6f4ee;
+  border-radius: var(--radius);
+  border-left: 5px solid var(--gold);
+  padding: 1.5rem 1.65rem;
+  display: flex;
+  flex-direction: column;
+  gap: 0.85rem;
+}
+.kl-support-story-box h3 { margin: 0; color: #fff; font-size: 1.2rem; }
+.kl-support-story-box p { margin: 0; color: #dcd9d0; font-size: 0.94rem; line-height: 1.55; }
+
+@media (max-width: 860px) {
+  .kl-toolkit-grid { grid-template-columns: 1fr; }
+}
+@media (max-width: 680px) {
+  .kl-finding-grid,
+  .kl-evidence-strip,
+  .kl-issues-grid,
+  .kl-bottom-cta-grid {
+    grid-template-columns: 1fr;
+  }
+  .kl-toolkit-wrap { padding: 1.1rem; }
+}
+</style>
+<meta name="keywords" content="AppLovin kids ads, Unity LevelPlay COPPA, Kayzen SpinQuest Subway Surfers, Google AdMob Piano Kids child safety, FTC COPPA complaint template" />
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+<meta name="referrer" content="strict-origin-when-cross-origin" />
+<link rel="canonical" href="https://chrisjvargo.com/kidadlens/stories.html" />
+<link rel="alternate" type="text/plain" title="LLMs Context" href="https://chrisjvargo.com/kidadlens/llms.txt" />
+<link rel="sitemap" type="application/xml" href="https://chrisjvargo.com/kidadlens/sitemap.xml" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "KidAdLens — Independent Kids’ App Ad Safety Monitor", "url": "https://chrisjvargo.com/kidadlens/", "description": "Independent University of Colorado Boulder investigation exposing gambling, alcohol, cannabis, loan, and explicit ads inside 4+ and Everyone-rated kids’ games — with verified network proof and safe app alternatives.", "publisher": {"@type": "EducationalOrganization", "name": "KidAdLens — University of Colorado Boulder (CMDI / APRD)", "url": "https://chrisjvargo.com/kidadlens/", "email": "mailto:kidadlens@colorado.edu", "parentOrganization": {"@type": "CollegeOrUniversity", "name": "University of Colorado Boulder", "url": "https://www.colorado.edu/"}}, "inLanguage": "en-US"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "KidAdLens Home", "item": "https://chrisjvargo.com/kidadlens/"}, {"@type": "ListItem", "position": 2, "name": "KidAdLens Investigations", "item": "https://chrisjvargo.com/kidadlens/stories.html"}]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Report", "headline": "The Broken Child-Safety Switch Inside AppLovin’s Ad Exchange", "description": "AppLovin’s ad server admits its exchange “does not follow age rules” — yet AppLovin removed the child-safety switch developers need to block it.", "url": "https://chrisjvargo.com/kidadlens/stories.html#story-001-applovin-exchange-open-auction-kids-apps", "image": "https://chrisjvargo.com/kidadlens/img/og/og-story-001.png", "datePublished": "2026-11-25", "dateModified": "2026-11-27", "author": {"@type": "EducationalOrganization", "name": "KidAdLens — University of Colorado Boulder (CMDI / APRD)", "url": "https://chrisjvargo.com/kidadlens/", "email": "mailto:kidadlens@colorado.edu", "parentOrganization": {"@type": "CollegeOrUniversity", "name": "University of Colorado Boulder", "url": "https://www.colorado.edu/"}}, "publisher": {"@type": "EducationalOrganization", "name": "KidAdLens — University of Colorado Boulder (CMDI / APRD)", "url": "https://chrisjvargo.com/kidadlens/", "email": "mailto:kidadlens@colorado.edu", "parentOrganization": {"@type": "CollegeOrUniversity", "name": "University of Colorado Boulder", "url": "https://www.colorado.edu/"}}, "about": ["Children's Online Privacy Protection Act (COPPA)", "Mobile Advertising", "Child Online Safety"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Report", "headline": "How Unity’s Ad Gateway Routes Kids’ Games Into Adult Auctions", "description": "Unity LevelPlay defaults children’s games to adult targeting and ignores child-safety flags at its gateway — letting casino and alcohol ads slip through.", "url": "https://chrisjvargo.com/kidadlens/stories.html#story-002-unity-levelplay-non-coppa-routing", "image": "https://chrisjvargo.com/kidadlens/img/og/og-story-002.png", "datePublished": "2026-11-25", "dateModified": "2026-11-27", "author": {"@type": "EducationalOrganization", "name": "KidAdLens — University of Colorado Boulder (CMDI / APRD)", "url": "https://chrisjvargo.com/kidadlens/", "email": "mailto:kidadlens@colorado.edu", "parentOrganization": {"@type": "CollegeOrUniversity", "name": "University of Colorado Boulder", "url": "https://www.colorado.edu/"}}, "publisher": {"@type": "EducationalOrganization", "name": "KidAdLens — University of Colorado Boulder (CMDI / APRD)", "url": "https://chrisjvargo.com/kidadlens/", "email": "mailto:kidadlens@colorado.edu", "parentOrganization": {"@type": "CollegeOrUniversity", "name": "University of Colorado Boulder", "url": "https://www.colorado.edu/"}}, "about": ["Children's Online Privacy Protection Act (COPPA)", "Mobile Advertising", "Child Online Safety"]}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Report", "headline": "Why Google’s Child-Safety Switch Still Leaks Trackers and Explicit Ads", "description": "Nearly three-quarters of audited Google AdMob kids’ apps omit child flags — and even when turned on, Google still transmits Firebase IDs and explicit ads.", "url": "https://chrisjvargo.com/kidadlens/stories.html#story-003-toddler-apps-google-admob-child-flags", "image": "https://chrisjvargo.com/kidadlens/img/og/og-story-003.png", "datePublished": "2026-11-27", "dateModified": "2026-11-27", "author": {"@type": "EducationalOrganization", "name": "KidAdLens — University of Colorado Boulder (CMDI / APRD)", "url": "https://chrisjvargo.com/kidadlens/", "email": "mailto:kidadlens@colorado.edu", "parentOrganization": {"@type": "CollegeOrUniversity", "name": "University of Colorado Boulder", "url": "https://www.colorado.edu/"}}, "publisher": {"@type": "EducationalOrganization", "name": "KidAdLens — University of Colorado Boulder (CMDI / APRD)", "url": "https://chrisjvargo.com/kidadlens/", "email": "mailto:kidadlens@colorado.edu", "parentOrganization": {"@type": "CollegeOrUniversity", "name": "University of Colorado Boulder", "url": "https://www.colorado.edu/"}}, "about": ["Children's Online Privacy Protection Act (COPPA)", "Mobile Advertising", "Child Online Safety"]}</script>
+</head>
+<body class="kl-editorial">
+
+<header class="kl-header">
+  <a class="kl-brand-link" href="index.html">
+    <span class="kl-brand-kicker">University of Colorado Boulder</span>
+    <span class="kl-brand-title">KidAdLens</span>
+  </a>
+  <nav class="kl-nav" aria-label="Primary navigation">
+    <a href="index.html">Findings</a>
+    <a href="stories.html" aria-current="page">Stories</a>
+    <a href="app-stores.html">App Stores</a>
+    <a href="network.html">COPPA Trace</a>
+    <a href="safe-apps.html">Safe Apps</a>
+    <a href="report.html">Report an Ad</a>
+    <a href="economy.html">Ad Economy</a>
+    <a href="methods.html">How It Works</a>
+    <a href="progress.html">Progress</a>
+    <a href="alerts.html">Alerts</a>
+    <a href="support.html" class="kl-nav-support">Support Us</a>
+  </nav>
+</header>
+
+<main class="kl-wrap kl-story-shell">
+  
+  <nav class="kl-story-switcher" id="story-switcher" aria-label="Published investigations">
+    <button type="button" class="kl-story-tab is-active" data-story-slug="story-001-applovin-exchange-open-auction-kids-apps" aria-pressed="true">
+      <span class="kl-story-tab-badge">Story #1</span>
+      <span>AppLovin Exchange (KI-001)</span>
+    </button>
+    <button type="button" class="kl-story-tab" data-story-slug="story-002-unity-levelplay-non-coppa-routing" aria-pressed="false">
+      <span class="kl-story-tab-badge">Story #2</span>
+      <span>Unity LevelPlay &amp; Kayzen (KI-002)</span>
+    </button>
+    <button type="button" class="kl-story-tab" data-story-slug="story-003-toddler-apps-google-admob-child-flags" aria-pressed="false">
+      <span class="kl-story-tab-badge">Story #3 · New</span>
+      <span>Google AdMob &amp; Toddler Apps (KI-003)</span>
+    </button>
+    <a class="kl-story-tab" href="#known-issues" style="margin-left:auto;">Known Issues Registry ↓</a>
+  </nav>
+
+  
+  <article id="story-001-applovin-exchange-open-auction-kids-apps" aria-labelledby="story-001-title">
+    <header class="kl-story-header">
+      <div class="kl-story-meta-row">
+        <span class="kl-issue-pill" id="story-issue-pill">Story #1 · Known Issue KI-001</span>
+        <span class="kl-story-dateline" id="story-dateline">Published November 25, 2026 · Independent Investigation</span>
+      </div>
+      <h1 id="story-001-title">The Broken Child-Safety Switch Inside AppLovin’s Ad Exchange</h1>
+      <p class="kl-story-dek" id="story-dek">
+        AppLovin’s ad server admits its exchange “does not follow age rules” — yet AppLovin removed
+        the child-safety switch developers need to block it.
+      </p>
+      <div class="kl-story-byline">
+        <span id="story-byline">KidAdLens Research Team · University of Colorado Boulder (CMDI / APRD)</span>
+        <span class="kl-story-jump-links">
+          <a href="#affected-apps-section">Affected Apps</a>
+          <a href="#story-evidence-section">Verified Ads</a>
+          <a href="#parent-action-toolkit">Parent Action Toolkit</a>
+          <a href="#researcher-addendum">Technical Evidence</a>
+          <a href="#known-issues">Known Issues</a>
+        </span>
+      </div>
+    </header>
+
+    <section class="kl-release-box" aria-label="Public Research Release Statement" style="margin-top:1.75rem;">
+      <span class="kl-release-kicker">Public Research Release · University of Colorado Boulder</span>
+      <p class="kl-release-text" id="story-opening-statement">
+        We want to release today information based on our research. In studying popular Apple 4+ and under-13 kids’ games,
+        we have noticed that AppLovin’s ad exchange knows it breaks children’s age rules — and blocks 100% of open-exchange
+        ads when flagged — yet removed that safety switch from every iOS app we audited, leaving 17+ gambling, crypto, and
+        loan ads flowing even when tracking is turned off. As a result we are asking you to contact AppLovin and the app
+        makers below, file a two-minute FTC or Colorado AG report, and send us bad ads you spot (device screenshots only,
+        never photos of kids).
+      </p>
+    </section>
+
+    <section class="kl-finding-grid" id="story-key-findings" aria-label="Key empirical findings" style="margin-top:1.5rem;">
+      <div class="kl-finding-card tone-green">
+        <span class="kl-finding-num">0 / 117</span>
+        <span class="kl-finding-lbl">Fills when child flag arrives</span>
+        <span class="kl-finding-sub">100% blocked via code 2061 (Fisher p = 7.00 × 10⁻¹¹)</span>
+      </div>
+      <div class="kl-finding-card tone-red">
+        <span class="kl-finding-num">34 / 34</span>
+        <span class="kl-finding-lbl">iOS apps missing the switch</span>
+        <span class="kl-finding-sub">AppLovin SDK v13 removed the developer child-flag API</span>
+      </div>
+      <div class="kl-finding-card tone-red">
+        <span class="kl-finding-num">53.1%</span>
+        <span class="kl-finding-lbl">Fill rate with tracking denied</span>
+        <span class="kl-finding-sub">26/49 filled under ATT off (34.6% adult/risky ads)</span>
+      </div>
+      <div class="kl-finding-card tone-gold">
+        <span class="kl-finding-num">code 2061</span>
+        <span class="kl-finding-lbl">Server’s own admission</span>
+        <span class="kl-finding-sub">“APPLOVIN_EXCHANGE … does not follow age rules”</span>
+      </div>
+    </section>
+
+    <section class="kl-server-quote" aria-label="Verbatim server response" style="margin-top:1.5rem;">
+      <span class="kl-server-quote-kicker" id="story-quote-kicker">Verbatim Server Response · ms.applovin.com/1.0/mediate · Error Code 2061</span>
+      <blockquote id="story-verbatim-quote">
+        “APPLOVIN_EXCHANGE: Adnetwork removed from waterfall because request is ARU and network does not follow age rules”
+      </blockquote>
+      <p id="story-verbatim-context">
+        Returned on all 117 of 117 child-flagged tests (<code>aru=true</code>), proving AppLovin already operates a working kill switch.
+      </p>
+    </section>
+
+    <div id="story-share-top" style="margin-top:1.5rem;"></div>
+
+    
+    <section class="kl-story-body" id="story-narrative-sections" aria-label="Investigation walkthrough" style="margin-top:2rem;">
+      <p style="color:var(--ink-muted);">Loading full investigative walkthrough…</p>
+    </section>
+
+    
+    <section id="affected-apps-section" class="kl-section" aria-label="Affected apps and verified store age ratings">
+      <div class="kl-section-head">
+        <h2 id="story-apps-heading">Audited Games &amp; Verified Apple App Store Age Ratings</h2>
+        <p id="story-apps-intro">
+          Ratings verified live against Apple’s App Store catalog, distinguishing <strong>4+</strong> children’s titles
+          from <strong>12+</strong> under-13 puzzle games.
+        </p>
+      </div>
+      <div class="kl-table-wrap">
+        <table class="kl-table" aria-label="Audited apps in active investigation">
+          <thead id="story-apps-thead">
+            <tr>
+              <th>App &amp; Publisher</th>
+              <th>Apple Age Rating</th>
+              <th>AppLovin SDK</th>
+              <th>Fills: Omitted / ATT Denied / <code>aru=true</code></th>
+              <th>Verified 17+ &amp; High-Risk Ads Caught</th>
+            </tr>
+          </thead>
+          <tbody id="story-apps-tbody">
+            <tr><td colspan="5" style="color:var(--ink-muted);">Loading audited apps…</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    
+    <section id="story-evidence-section" class="kl-section" aria-label="Verified ad evidence">
+      <div class="kl-section-head">
+        <h2 id="story-evidence-heading">Verified Ad Captures (Known Issue KI-001)</h2>
+        <p id="story-evidence-intro">
+          Byte-verified ad captures linked to AppLovin Exchange and DSP buyers (<code>aarki.com</code>, <code>smadex.com</code>, <code>moloco.com</code>, <code>jampp.com</code>).
+        </p>
+      </div>
+      <div class="kl-evidence-strip" id="story-evidence-grid">
+        <p style="color:var(--ink-muted);">Loading verified ad captures…</p>
+      </div>
+    </section>
+
+    
+    <section id="parent-action-toolkit" class="kl-toolkit-wrap" aria-label="Parent Action Toolkit">
+      <div class="kl-section-head" style="margin-bottom:0.5rem;">
+        <span class="kl-eyebrow" id="toolkit-eyebrow">Parent Action Toolkit · Story #1</span>
+        <h2>Take Action in Two Minutes</h2>
+        <p id="toolkit-intro">
+          Ready-to-send templates grounded in verified receipts — copy, personalize, and send.
+        </p>
+      </div>
+
+      <div class="kl-toolkit-grid">
+        
+        <div class="kl-action-card">
+          <h3 id="toolkit-dpo-heading">1. Write to AppLovin’s Data Protection Officer</h3>
+          <p id="toolkit-dpo-meta">
+            Send directly to <strong><a href="mailto:dataprotection@applovin.com" style="color:var(--ink);">dataprotection@applovin.com</a></strong>
+            (1100 Page Mill Rd, Palo Alto, CA 94301) or submit via the
+            <a href="https://applovin.com/en/privacy-data-request" target="_blank" rel="noopener noreferrer" style="color:var(--accent-blue);font-weight:700;">AppLovin Privacy Portal ↗</a>.
+          </p>
+          <textarea id="toolkit-dpo-text" class="kl-template-preview" readonly aria-label="Pre-drafted letter to Data Protection Officer"></textarea>
+          <div class="kl-action-btns">
+            <button type="button" id="btn-copy-dpo" class="kl-btn-primary">Copy Letter</button>
+            <a id="btn-mailto-dpo" class="kl-btn-gold" href="mailto:dataprotection@applovin.com">Open in Email →</a>
+            <a id="toolkit-dpo-portal" class="kl-btn-secondary" href="https://applovin.com/en/privacy-data-request" target="_blank" rel="noopener noreferrer">Privacy Portal ↗</a>
+          </div>
+        </div>
+
+        
+        <div class="kl-action-card">
+          <h3 id="toolkit-dev-heading">2. Contact the App Developers</h3>
+          <p id="toolkit-dev-desc">Choose an audited game to tailor a polite, fact-based message with its exact Apple rating and SDK v13 version.</p>
+          <div class="kl-field">
+            <label for="toolkit-dev-select" id="toolkit-dev-label">Select Audited Game</label>
+            <select id="toolkit-dev-select" aria-label="Select recipient for pre-drafted letter"></select>
+          </div>
+          <textarea id="toolkit-dev-text" class="kl-template-preview" readonly aria-label="Pre-drafted message to app developer"></textarea>
+          <div class="kl-action-btns">
+            <button type="button" id="btn-copy-dev" class="kl-btn-primary">Copy Message</button>
+            <a id="btn-mailto-dev" class="kl-btn-secondary" href="mailto:">Open in Email →</a>
+          </div>
+        </div>
+
+        
+        <div class="kl-action-card">
+          <h3 id="toolkit-reg-heading">3. File a 2-Minute Regulator Report</h3>
+          <p id="toolkit-reg-desc">
+            Copy our verified summary below and file with federal COPPA or Colorado privacy enforcers:
+          </p>
+          <div class="kl-regulator-links" id="toolkit-reg-links">
+            <a class="kl-reg-link-box" href="https://reportfraud.ftc.gov" target="_blank" rel="noopener noreferrer">
+              <div>
+                <strong>Federal Trade Commission (FTC — COPPA)</strong>
+                <span>reportfraud.ftc.gov · Federal children’s privacy enforcement</span>
+              </div>
+              <span aria-hidden="true" style="font-weight:800;">↗</span>
+            </a>
+            <a class="kl-reg-link-box" href="https://coag.gov/resources/colorado-privacy-act/" target="_blank" rel="noopener noreferrer">
+              <div>
+                <strong>Colorado Attorney General (CPA / SB 24-041)</strong>
+                <span>coag.gov · Colorado Privacy Act &amp; minors’ heightened protections</span>
+              </div>
+              <span aria-hidden="true" style="font-weight:800;">↗</span>
+            </a>
+          </div>
+          <textarea id="toolkit-reg-text" class="kl-template-preview" style="min-height:130px;" readonly aria-label="Copy-ready factual summary for FTC and Colorado AG"></textarea>
+          <div class="kl-action-btns">
+            <button type="button" id="btn-copy-reg" class="kl-btn-primary">Copy Regulator Summary</button>
+          </div>
+        </div>
+
+        
+        <div class="kl-action-card">
+          <h3>4. Check Your Child’s Device &amp; Report Bad Ads</h3>
+          <ol class="kl-check-list" id="toolkit-device-steps">
+            <li><strong>iPhone / iPad:</strong> Turn OFF “Allow Apps to Request to Track” in Settings → Privacy &amp; Security → Tracking, and enable Screen Time Content Restrictions.</li>
+            <li><strong>Android:</strong> Delete your device advertising ID in Settings → Google → Ads and review Google Family Link app permissions.</li>
+            <li><strong>Send us a tip:</strong> If you see a gambling, casino, loan, crypto, or mature ad in a kids’ game, submit a <strong>device screenshot only</strong> so we can trace the network pipe.</li>
+          </ol>
+          <div class="kl-inline-msg is-error" style="margin:0.25rem 0 0;font-size:0.82rem;">
+            <strong>Privacy rule:</strong> Device screenshots or photos of screens only — <strong>never upload photos of children</strong>. All EXIF &amp; GPS metadata is stripped automatically.
+          </div>
+          <div class="kl-action-btns">
+            <a class="kl-btn-primary" href="report.html">Report an Inappropriate Ad →</a>
+            <a class="kl-btn-secondary" href="safe-apps.html">Browse Audited Safe Apps</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    
+    <section id="researcher-addendum" class="kl-section" aria-label="Technical research evidence">
+      <details class="kl-proof kl-addendum-details">
+        <summary>For Researchers &amp; Journalists: Full Technical Evidence, Fisher Tests &amp; SHA-256 Receipts</summary>
+        <div class="kl-addendum-inner" id="addendum-content">
+          <p style="color:var(--ink-muted);">Loading empirical factorial tables and receipt hashes…</p>
+        </div>
+      </details>
+    </section>
+  </article>
+
+  
+  <section id="known-issues" class="kl-section" style="margin-top:0.5rem;" aria-label="Known Issues registry">
+    <div class="kl-section-head">
+      <span class="kl-eyebrow">Systemic Vendor Forensics Registry</span>
+      <h2>Known Issues Across Verified Ads</h2>
+      <p>
+        Every confirmed bad ad maps to a root-cause Known Issue across ad exchanges, mediation gateways, and SDKs.
+      </p>
+    </div>
+    <div class="kl-issues-grid" id="known-issues-grid">
+      <p style="color:var(--ink-muted);">Loading Known Issues registry…</p>
+    </div>
+  </section>
+
+  
+  <section aria-label="Share this investigation">
+    <div id="story-share-bottom"></div>
+  </section>
+
+  <section class="kl-bottom-cta-grid" aria-label="Email alerts and support CU Boulder CMDI">
+    <div class="kl-panel" style="display:flex;flex-direction:column;gap:0.8rem;">
+      <span class="kl-eyebrow" style="margin:0;">Free Parent Email Alerts</span>
+      <h3 style="margin:0;font-size:1.2rem;">Get notified when new investigations publish — or when a free kids’ app passes our audit.</h3>
+      <p style="margin:0;color:var(--ink-muted);font-size:0.93rem;">
+        Choose <strong>New Problem &amp; Story Alerts</strong> (follow-ups on AppLovin, Unity LevelPlay, Google AdMob,
+        and new systemic audits) and/or <strong>Graduated Safe Kids’ App Celebrations</strong>. Passwordless magic-link sign-in,
+        zero ad tracking, one-click unsubscribe anytime.
+      </p>
+      <div style="margin-top:auto;display:flex;flex-wrap:wrap;gap:0.65rem;">
+        <a class="kl-btn-primary" href="alerts.html">Subscribe to Email Alerts →</a>
+        <a class="kl-btn-secondary" href="network.html">Open COPPA Trace Graph</a>
+      </div>
+    </div>
+
+    <div class="kl-support-story-box">
+      <span class="kl-mission-ribbon-kicker" style="margin:0;">University of Colorado Boulder · CMDI / APRD</span>
+      <h3>We care about children and the quality of their screentime.</h3>
+      <p>
+        KidAdLens is 100% academically independent and takes zero ad-network funding. Gifts to CU Boulder’s
+        <strong>Department of Advertising, Public Relations and Design (APRD)</strong> inside CMDI fund student
+        investigators, independent test devices, and our expansion across kids’ video, gaming, and AI media.
+      </p>
+      <div style="margin-top:auto;display:flex;flex-wrap:wrap;gap:0.65rem;">
+        <a
+          class="kl-btn-gold"
+          href="https://giveto.colorado.edu/campaigns/53430/donations/new?amt=50.00&amp;utm_source=kidadlens&amp;utm_medium=web&amp;utm_campaign=cmdi_child_screentime&amp;utm_content=story_001"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Donate to CU Boulder CMDI (APRD) ↗
+        </a>
+        <a class="kl-btn-outline-light" href="support.html">Learn About Our Mission</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="kl-panel" aria-label="API access and search indexing policy" style="margin-top:2rem;display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;">
+    <div style="max-width:46rem;">
+      <span class="kl-eyebrow" style="margin-bottom:0.25rem;">Human-First Access · GEO &amp; SEO Welcome</span>
+      <h3 style="margin:0.15rem 0 0.35rem;font-size:1.12rem;">Want structured API access for journalism, research, or a child-safety tool?</h3>
+      <p style="margin:0;color:var(--ink-muted);font-size:0.92rem;">
+        Automated datacenter scraping is blocked to protect university infrastructure, while search engines and AI answer engines (GEO/SEO) are warmly encouraged. Building something impactful for kids’ safety? Request structured API access directly.
+      </p>
+    </div>
+    <a class="kl-btn-primary" href="api.html">Request API Access →</a>
+  </section>
+
+</main>
+
+<footer class="kl-footer">
+  <div class="kl-footer-inner">
+    <div>University of Colorado Boulder · College of Communication, Media, Design and Information (CMDI) · KidAdLens · <a href="mailto:kidadlens@colorado.edu">kidadlens@colorado.edu</a></div>
+    <div class="kl-footer-links">
+      <a href="index.html">Findings</a>
+      <a href="stories.html">Stories</a>
+      <a href="app-stores.html">App Stores</a>
+      <a href="network.html">COPPA Trace</a>
+      <a href="safe-apps.html">Safe Apps</a>
+      <a href="report.html">Report an Ad</a>
+      <a href="economy.html">Ad Economy</a>
+      <a href="methods.html">How It Works</a>
+      <a href="progress.html">Progress</a>
+      <a href="alerts.html">Alerts</a>
+      <a href="api.html">API Access</a>
+      <a href="https://chrisjvargo.com/privacy">Privacy Policy</a>
+      <a href="https://chrisjvargo.com/tos">Terms of Service</a>
+      <a href="support.html">Support Us</a>
+    </div>
+  </div>
+</footer>
+
+<script src="share-bar.js"></script>
+<script src="stories.js"></script>
+</body>
+</html>

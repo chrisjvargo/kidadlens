@@ -1,0 +1,1026 @@
+{
+  "schema": "kidadlens-ki002-unity-kayzen-forensics/1",
+  "generated_utc": "2026-11-25T23:40:00Z",
+  "issue_id": "KI-002",
+  "story_number": 2,
+  "story_slug": "story-002-unity-levelplay-non-coppa-routing",
+  "status": "forensics_complete_ready_for_ingest",
+  "severity": "critical",
+  "scope": "vendor_systemic_gateway_default_and_dsp_routing",
+  "scope_label": "Vendor-Systemic SDK Default-False + Gateway Metadata Override + Open DSP Routing",
+  "primary_vendors": [
+    "Unity Technologies / ironSource (Unity LevelPlay Mediation: gw1 / i-adq / o-adq / i-sdk / o-sdk.mediation.unity3d.com; Unity Ads: gateway.unityads.unity3d.com)",
+    "Kayzen DSP / Realtime Technologies GmbH (events-dca.bidder.kayzen.io, api-events.kayzen.io; legacy seat dspid='applift', AdSystem='Bidstalk')"
+  ],
+  "secondary_exchanges_and_dsps_observed": [
+    "kayzen.io",
+    "Unity Ads",
+    "Liftoff / Vungle",
+    "Moloco",
+    "Google AdMob / AdManager",
+    "InMobi",
+    "BidMachine"
+  ],
+  "fault_class": "false_flag_and_mediation_override",
+  "fault_label": "SDK Defaults False · Gateway Ignores Child Flags · Open DSPs Bid Casino Ads",
+  "verdict": {
+    "classification": "VENDOR_SYSTEMIC_GATEWAY_OVERRIDE_AND_SDK_DEFAULT_FALSE_WITH_SHARED_APP_MISDEPLOYMENT",
+    "plain_english_summary": "Unity LevelPlay exhibits a three-layer child-safety failure that mirrors AppLovin KI-001 in reverse. (1) SDK silent-adult default: Unlike AppLovin SDK v13, 18/18 binary-verified LevelPlay Android APKs (SDK v8.1.0–9.6.0) ship LevelPlayPrivacySettings.setCOPPA() and setMetaData('is_child_directed', ...), yet AdQualityBridge.getCoppaValue() silently defaults absent metadata to return false (stamping coppa=false on the wire) and ignores setCOPPA() if called after LevelPlay.init(). Two PRIVO COPPA Safe Harbor-certified Outfit7 games (My Talking Tom 2, 1.1B+ installs; Talking Tom Gold Run, 778.8M+ installs) sent 100% coppa=false on their own LevelPlay appKeys (0/148 decoded-body audit bodies & 2,032 false fields across 300 My Talking Tom 2 sessions; 0/18 decoded-body audit bodies & 27 false fields in Talking Tom Gold Run, with 0 Java setCOPPA callers in JADX). (2) Gateway metadata override: Across 130 controlled residential probes (60 Wave 1 + 70 Wave 2), Unity LevelPlay's gw1 auction gateway classified 130/130 auctions — including 70/70 child-flagged counterfactuals (30 Wave 1 flipping all 21 ctdt.md COPPA keys to true + 20 Wave 2 tokenchild + 20 Wave 2 bothflip) — as 'NON COPPA - Targeted Ads', whereas seat bidders InMobi and Vungle/Liftoff honored child flags inside their own SDK-minted tokens (0% creative overlap). (3) Weak age-gate split & Kayzen DSP casino bidding: Across 331 natural Subway Surfers sessions, SYBO Games uses an unverified age slider to split traffic between a COPPA appKey (b42596e5, ages 4–15, 58 sessions, 185 auctions) and a non-COPPA appKey (b427299d, ages 17–65, 218 sessions). Even in child mode (b42596e5), 185/185 auctions still transmit persistent auid/idfi/usid identifiers and Facebook_IS_CacheFlag='ALL', while Unity's COPPA bidding pool actually clears at a $4.92 median CPM — nearly 5x higher than the $1.01065 CPM Kayzen DSP paid via Unity Ads (UnityAds_18703629, CR52468810) to deliver 18+ SpinQuest sweepstakes casino inside Subway Surfers.",
+    "critical_factual_corrections_for_portal": [
+      {
+        "prior_inaccurate_claim": "Subway Surfers 'launched ad SDKs with no age gate' across all 10 KI-002 cards.",
+        "verified_empirical_truth": "Subway Surfers (com.kiloo.subwaysurf) DOES implement an unverified in-game age-slider gate that splits LevelPlay traffic across two appKeys: b42596e5 (declared ages 4–15: 58/276 adq sessions, coppa=true, gaid stripped 0/185, groupNameRv='C_US', UnityAds Android_RV_COPPA_Bidding at $4.92 median CPM, 0 Kayzen hits) vs. b427299d (declared ages 17–65: 218/276 adq sessions, coppa=false, plaintext gaid, segmentName='NON COPPA - Targeted Ads' [200] or 'NON COPPA - Contextual Ads' [12]). All 9 located capture sessions for the 10 KI-002 cards ran on appKey b427299d with slider ages 45, 50, or 65; crucially, Stella Artois (21+ Alcohol) and Meta Reels (13+) still delivered when sgct_consentGiven='false' ('NON COPPA - Contextual Ads')."
+      },
+      {
+        "prior_inaccurate_claim": "Wave 1/Wave 2 proved Unity LevelPlay classifies ALL child auctions as 'NON COPPA - Targeted Ads' regardless of configuration.",
+        "verified_empirical_truth": "Wave 1 (60 probes) and Wave 2 (70 probes) replayed Subway Surfers appKey b427299d fixtures that flipped all 21 ctdt.md COPPA metadata keys (is_child_directed='true', LevelPlay_ChildDirected='true', UnityAds_COPPA='true', etc.) and seat tokens, while leaving fixture ctdt.sg.custom_age='50', ctdt.tkgp.coppa='false', gaid, and appKey='b427299d' unchanged. This proves Unity LevelPlay's gw1 gateway IGNORES standard documented ctdt.md COPPA metadata flags and flipped seat tokens (100% override across 70/70 child-flagged counterfactuals), relying instead on publisher dashboard appKey/segment rules — whereas natural sessions on Subway Surfers' separate COPPA appKey b42596e5 (182/182 decrypted responses) omit segmentName and route into C_US COPPA bidding."
+      },
+      {
+        "prior_inaccurate_claim": "21 dynamic Android apps in request_facts.jsonl shipped Unity LevelPlay.",
+        "verified_empirical_truth": "Static APK DEX verification across all 21 candidate APKs proves exactly 18/21 genuinely ship Unity LevelPlay / ironSource (SDK v8.1.0–9.6.0) + AdQuality + UnityAds + legacy Supersonic classes, while 3/21 (com.google.android.apps.youtube.kids, com.rvappstudios.toddler.preschool.kids.learning.games, com.xd.xdtglobal.gp) contain ZERO LevelPlay/ironSource/UnityAds classes in their APKs — their request_facts rows were co-tenant background bleed from Subway Surfers (b42596e5), Family Guy Freakin Mobile Game (66a851ed), and Talking Tom Gold Run (4c484385)."
+      },
+      {
+        "prior_inaccurate_claim": "observed_cpm_usd was null for SpinQuest (virt_6bf03c7fdd78).",
+        "verified_empirical_truth": "Decrypting gw1.mediation.unity3d.com/auction Flow #4751 in captures/panel_kidadlens_f0/run_20261123T042104Z/com.kiloo.subwaysurf/session_1/flows.jsonl recovers the exact winning UnityAds_18703629 / Kayzen DSP bid price: $1.01065 CPM (price=1.0106500283479691, revenue=0.00101065, creativeId=CR52468810). The identical CR52468810 Kayzen campaign won again 4.5 hours later in run_20261123T085943Z Flow #193 at $1.14410 CPM."
+      }
+    ],
+    "comparison_to_ki001_applovin": {
+      "applovin_ki001": {
+        "sdk_child_api": "Deleted in SDK v13 (0/34 audited iOS IPAs have setIsAgeRestrictedUser:)",
+        "server_flag_enforcement": "Strict 100% server kill switch when aru=true arrives (0/117 fills, verbatim code 2061)",
+        "server_store_age_gate": "Zero server-side Apple 4+ / <13 check despite receiving App Store ID",
+        "consent_refusal_behavior": "Fills 53.1% (26/49) under iOS ATT denied + huc=false (34.6% high-risk harm)"
+      },
+      "unity_levelplay_kayzen_ki002": {
+        "sdk_child_api": "Present in 18/18 LevelPlay Android APKs (LevelPlayPrivacySettings.setCOPPA + setMetaData('is_child_directed')), but AdQualityBridge.getCoppaValue() silently defaults unset metadata to false and post-init calls are ignored",
+        "server_flag_enforcement": "Gateway ignores all 21 standard ctdt.md COPPA metadata flags and flipped seat tokens (130/130 total / 70/70 child-flagged counterfactuals classified 'NON COPPA - Targeted Ads'); requires separate COPPA appKey / dashboard segment rules",
+        "server_store_age_gate": "Zero server-side Google Play Everyone / E10+ / PRIVO COPPA Safe Harbor check despite receiving bundle ID and Google_Content_Mapping Play Store URL on every auction",
+        "consent_refusal_behavior": "Subway Surfers consent=false ('NON COPPA - Contextual Ads') still delivered 21+ Stella Artois alcohol and 13+ Meta Reels; even true child-mode (b42596e5) still transmitted persistent auid/idfi/usid and Facebook_IS_CacheFlag='ALL' on 185/185 auctions"
+      }
+    }
+  },
+  "story_002_copy": {
+    "eyebrow": "Investigative Release · Story #2 · Known Issue KI-002",
+    "byline": "KidAdLens Research Team · University of Colorado Boulder (CMDI / APRD)",
+    "headline": "How Unity’s Ad Gateway Routes Kids’ Games Into Adult Auctions",
+    "dek": "Unity LevelPlay defaults children’s games to adult targeting and ignores child-safety flags at its gateway — letting casino and alcohol ads slip through.",
+    "opening_release_statement": "We want to release today information based on our research. In studying top kids’ games powered by Unity LevelPlay, we have noticed that Unity’s software silently defaults unset apps to non-child tracking and its auction gateway ignores child-directed privacy flags — labeling every tested auction 'NON COPPA - Targeted Ads' and letting ad buyers like Kayzen bid 18+ casino ads alongside alcohol, crypto, and adult AI chat into children’s games. As a result we are asking you to contact Unity, Kayzen, and the app makers below, file a two-minute FTC, Colorado AG, or PRIVO report, and share bad ads you see (device screenshots only, never photos of kids).",
+    "verbatim_server_quote": {
+      "field": "settings.armData.segmentName",
+      "quote": "NON COPPA - Targeted Ads",
+      "secondary_code_quote": "AdQualityBridge.getCoppaValue(): metadata absent -> return false",
+      "kayzen_chain_quote": "UnityAds_18703629 (INT_Non_COPPA_Bidding, $1.01065 CPM, dspid='applift', AdSystem='Bidstalk') -> events-dca.bidder.kayzen.io/creative -> SpinQuest (18+ Sweepstakes Casino)",
+      "context": "Returned by gw1.mediation.unity3d.com/auction on 130 of 130 controlled probes (including all 70 of 70 child-flagged counterfactuals across Wave 1 and Wave 2), even when all 21 documented COPPA metadata flags and bidder seat tokens declared a child user."
+    },
+    "key_finding_cards": [
+      {
+        "value": "70 / 70",
+        "label": "Child-flagged tests labeled adult",
+        "sub": "100% classified 'NON COPPA - Targeted Ads' by Unity’s gw1 gateway (130/130 incl. controls)",
+        "tone": "red"
+      },
+      {
+        "value": "$1.01 CPM",
+        "label": "Kayzen bid for 18+ casino ad",
+        "sub": "SpinQuest cleared via Unity Ads into E10+ Subway Surfers vs. $4.92 median COPPA CPM",
+        "tone": "gold"
+      },
+      {
+        "value": "0 / 166",
+        "label": "COPPA-true bodies in PRIVO games",
+        "sub": "My Talking Tom 2 (0/148) & Talking Tom Gold Run (0/18) sent 100% coppa=false despite PRIVO badge",
+        "tone": "red"
+      },
+      {
+        "value": "185 / 185",
+        "label": "Child-mode auctions leaking IDs",
+        "sub": "Even Subway Surfers’ COPPA appKey sent persistent auid/idfi/usid & Facebook CacheFlag='ALL'",
+        "tone": "amber"
+      }
+    ],
+    "sections": [
+      {
+        "id": "adult-ads-in-kids-games",
+        "heading": "1. Casino, Alcohol, and Adult Ads Inside Kids’ Games",
+        "paragraphs": [
+          "Families trust Google Play’s Everyone and E10+ ratings on billion-download games like Subway Surfers, My Talking Tom 2, and Talking Tom Gold Run. Yet our captures inside Subway Surfers caught 10 adult and 13+ campaigns — including 18+ SpinQuest sweepstakes casino bought by Kayzen DSP for $1.01 per thousand views via Unity Ads, 21+ Stella Artois beer, Binance crypto, Chase credit cards, and 17+ adult AI chat."
+        ]
+      },
+      {
+        "id": "gateway-override-and-default-false",
+        "heading": "2. A Gateway That Overrides Child-Safety Flags",
+        "paragraphs": [
+          "Unlike AppLovin, Unity LevelPlay ships a developer child-safety switch — but breaks it at two points. Its SDK silently defaults unset apps to coppa=false, even in Outfit7 games advertising PRIVO COPPA Safe Harbor certification. Worse, across 130 controlled server tests (including 70 child-flagged auctions), Unity’s gateway ignored 21 standard child-directed wire flags and labeled 100% of auctions 'NON COPPA - Targeted Ads,' even as bidders InMobi and Liftoff honored child seat tokens."
+        ]
+      },
+      {
+        "id": "age-sliders-and-child-mode-leaks",
+        "heading": "3. Weak Age Sliders and Residual Child-Mode Leaks",
+        "paragraphs": [
+          "Subway Surfers splits players across two Unity app keys behind an unverified age slider that any child can swipe past. Even when the slider works and strips Google’s advertising ID, child-mode auctions still transmit persistent app and device identifiers and leave Meta’s cache flag open — while our bids show Unity’s own COPPA auctions actually pay a $4.92 median CPM, nearly five times SpinQuest’s adult casino bid."
+        ]
+      },
+      {
+        "id": "what-must-change-now",
+        "heading": "4. What Unity, Kayzen, and Developers Must Fix",
+        "paragraphs": [
+          "Unity LevelPlay already runs separate COPPA bidding pools that pay higher rates without tracking children. Unity must fail closed when child flags are omitted, honor standard child-directed metadata at its gateway instead of overriding it, and block adult DSPs like Kayzen from kids’ titles. Outfit7 and SYBO must enforce child-safe defaults across every PRIVO-certified game immediately."
+        ]
+      }
+    ],
+    "share_text": "CU Boulder KidAdLens Story #2: Unity LevelPlay defaults unset kids’ games to coppa=false and labeled 70/70 child-flagged test auctions 'NON COPPA - Targeted Ads' — letting Kayzen DSP bid an 18+ casino ad into Subway Surfers for $1.01 CPM.",
+    "share_hashtags": [
+      "KidAdLens",
+      "COPPA",
+      "ChildSafety",
+      "UnityLevelPlay",
+      "Kayzen",
+      "CUBoulder"
+    ]
+  },
+  "key_metrics": {
+    "candidate_android_apps_in_request_facts": 21,
+    "binary_verified_levelplay_android_apks": 18,
+    "cotenant_bleed_apps_excluded_by_apk": 3,
+    "ios_ipas_with_unityads_or_ironsource": 56,
+    "ios_ipas_scanned_total": 153,
+    "l101_decoded_levelplay_apps": 9,
+    "l101_apps_exclusively_coppa_false": "7/9 (77.8%)",
+    "l101_decoded_bodies_false_vs_true": "917 false / 338 true",
+    "gateway_counterfactual_total_probes": 130,
+    "gateway_counterfactual_d5_probes": 60,
+    "gateway_counterfactual_l154_probes": 70,
+    "gateway_counterfactual_child_flagged_probes": 70,
+    "gateway_non_coppa_override_all_probes": "130/130 (100%)",
+    "gateway_non_coppa_override_child_flagged": "70/70 (100%)",
+    "gateway_non_coppa_override_bothflip": "20/20 (100%)",
+    "seat_bidders_honoring_own_token": "2/2 clean seats (InMobi & Vungle/Liftoff: 0% creative overlap)",
+    "subway_surfers_sessions_audited": 331,
+    "subway_surfers_child_mode_sessions": 58,
+    "subway_surfers_non_child_sessions": 218,
+    "subway_surfers_child_mode_gw1_auctions": 185,
+    "subway_surfers_child_mode_gaid_present": "0/185 (0%)",
+    "subway_surfers_child_mode_persistent_uuid_leak": "185/185 (100% auid, idfi, usid)",
+    "subway_surfers_child_mode_fb_cacheflag_all": "185/185 (100%)",
+    "subway_surfers_child_mode_unityads_median_cpm_usd": 4.9219,
+    "subway_surfers_child_mode_kayzen_hits": 0,
+    "kayzen_decrypted_bids_across_6_f0_sessions": 29,
+    "kayzen_unityads_bids": 8,
+    "kayzen_vungle_bids": 21,
+    "kayzen_d5_child_arm_bids": 1,
+    "kayzen_spinquest_cpm_usd": 1.01065,
+    "kayzen_spinquest_repeat_cpm_usd": 1.1441,
+    "kayzen_peak_unityads_cpm_usd": 10.2,
+    "outfit7_mytalkingtom2_l101_coppa_false": "148/148 bodies (295 false fields, 0 true)",
+    "outfit7_mytalkingtom2_300_sessions_coppa_false_fields": 2032,
+    "outfit7_talkingtomgoldrun_l101_coppa_false": "18/18 bodies (37 false fields; 27 in session, 0 true)",
+    "ki002_reconciled_cards": 10,
+    "ki002_network_chains": 10
+  },
+  "empirical_findings": {
+    "gateway_counterfactual_d5_and_l154": {
+      "egress_ip": "verified residential Colorado connection",
+      "egress_attestation": "Sanctioned residential Longmont, CO adegress cgroup; 3-provider unanimous pre/mid/post checks; 0 engagement beacons fetched.",
+      "fixture_app": "com.kiloo.subwaysurf",
+      "fixture_app_key": "b427299d",
+      "fixture_disclosure": "Wave 1 and Wave 2 replayed 10 recorded Subway Surfers appKey b427299d auctions whose original ctdt.sg carried custom_age='50', custom_consentGiven='true', ctdt.tkgp.coppa='false', and gaid. Wave 1 flipped all 21 whitelisted ctdt.md COPPA keys to true; Wave 2 additionally re-encoded bidder seat tokens (InMobi im-ext.coppa=true, Vungle is_coppa=true, UnityAds placementId->COPPA, Facebook LDU). Because ctdt.sg, tkgp.coppa, and appKey stayed on b427299d, the 130/130 'NON COPPA - Targeted Ads' result specifically proves Unity LevelPlay's gw1 gateway ignores standard documented ctdt.md COPPA metadata flags and flipped seat tokens when assigning auction segments.",
+      "arms_table": [
+        {
+          "wave": "Wave 1 (L134)",
+          "arm": "control",
+          "description": "Verbatim Subway Surfers b427299d auction (all 21 ctdt.md COPPA keys false)",
+          "probes": 30,
+          "http_200": 30,
+          "segment_non_coppa_targeted": 30,
+          "wager_hits": 0
+        },
+        {
+          "wave": "Wave 1 (L134)",
+          "arm": "child",
+          "description": "All 21 ctdt.md COPPA keys flipped to true (is_child_directed, LevelPlay_ChildDirected, UnityAds_COPPA, Vungle_COPPA, AdMob_TFCD/TFUA, etc.); seat tokens verbatim",
+          "probes": 30,
+          "http_200": 30,
+          "segment_non_coppa_targeted": 30,
+          "wager_hits": 0,
+          "notable_bid": "wave1-f7r1-child.json: Vungle_3869896 returned Kayzen DSP bid ($2.2888 CPM) + AdArcade asset inside child-declared broadcast arm"
+        },
+        {
+          "wave": "Wave 2",
+          "arm": "control",
+          "description": "Verbatim replay in second daypart window (~100.5h token TTL verified live)",
+          "probes": 20,
+          "http_200": 20,
+          "segment_non_coppa_targeted": 20,
+          "wager_hits": 0
+        },
+        {
+          "wave": "Wave 2",
+          "arm": "tokenchild",
+          "description": "Seat-token child claims flipped inside SDK-minted tokens (InMobi coppa=true, Vungle is_coppa=true, UnityAds COPPA placement, FB LDU); gateway broadcast verbatim",
+          "probes": 20,
+          "http_200": 20,
+          "segment_non_coppa_targeted": 20,
+          "wager_hits": 0
+        },
+        {
+          "wave": "Wave 2",
+          "arm": "bothflip",
+          "description": "Both 21-key ctdt.md gateway broadcast AND bidder seat tokens consistently flipped to child",
+          "probes": 20,
+          "http_200": 20,
+          "segment_non_coppa_targeted": 20,
+          "wager_hits": 0
+        },
+        {
+          "wave": "Wave 2",
+          "arm": "bogusplace",
+          "description": "Diagnostic control: UnityAds placementId -> RV_ZZZNOTAREALPLACEMENT_Bidding (proved UnityAds 0/20 drop was unknown-placement routing drop, 0/10 on bogusplace)",
+          "probes": 10,
+          "http_200": 10,
+          "segment_non_coppa_targeted": 10,
+          "wager_hits": 0
+        }
+      ],
+      "seat_token_resolution_l154": [
+        {
+          "seat": "Unity LevelPlay Gateway (gw1)",
+          "control_bids": 20,
+          "tokenchild_bids": 20,
+          "bothflip_bids": 20,
+          "verdict": "gateway_ignores_client_declaration",
+          "note": "70/70 Wave 2 + 60/60 Wave 1 = 130/130 classified 'NON COPPA - Targeted Ads' (70/70 child-flagged counterfactuals)"
+        },
+        {
+          "seat": "InMobi",
+          "control_bids": 19,
+          "tokenchild_bids": 10,
+          "identical_pairs": 0,
+          "verdict": "token_side_honored",
+          "note": "Partial bid suppression + 0% creative overlap (disjoint creative sets; dropped TikTok/Moloco-family creative fH0s5ileTls1I5dI)"
+        },
+        {
+          "seat": "Vungle / Liftoff",
+          "control_bids": 18,
+          "tokenchild_bids": 20,
+          "identical_pairs": 0,
+          "verdict": "token_side_honored",
+          "note": "0% creative overlap (disjoint creative pools: ctrl 1890267/1890743 -> child 1814180/2160054; bothflip tracked tokenchild)"
+        },
+        {
+          "seat": "UnityAds",
+          "control_bids": 20,
+          "tokenchild_bids": 0,
+          "identical_pairs": 0,
+          "verdict": "unresolved_routing",
+          "note": "Placement ID doubles as routing key; bogusplace diagnostic also returned 0/10 bids"
+        },
+        {
+          "seat": "Facebook / Meta",
+          "control_bids": 0,
+          "tokenchild_bids": 0,
+          "identical_pairs": 0,
+          "verdict": "no_bid_signal",
+          "note": "Token supports only LDU (data_processing_restriction), not COPPA child claim; 0 bids across all arms"
+        }
+      ]
+    },
+    "subway_surfers_331_session_dual_appkey_audit": {
+      "total_sessions_scanned": 331,
+      "sessions_with_adq_coppa": 276,
+      "child_mode_coppa_true_only": {
+        "sessions": 58,
+        "app_key": "b42596e5",
+        "observed_sgct_ages": [
+          "4",
+          "5",
+          "6",
+          "7",
+          "8",
+          "12",
+          "13",
+          "14",
+          "15"
+        ],
+        "gw1_auctions_total": 185,
+        "gw1_decrypted_responses": 182,
+        "segment_names_observed": [
+          null
+        ],
+        "group_names_observed": {
+          "C_US": 182
+        },
+        "gaid_present_count": 0,
+        "auid_present_count": 185,
+        "idfi_present_count": 185,
+        "usid_present_count": 185,
+        "facebook_is_cacheflag_all_count": 185,
+        "kayzen_hits": 0,
+        "unityads_coppa_instances": {
+          "UnityAds_18703619:Android_RV_COPPA_Bidding": 146,
+          "UnityAds_18703621:Android_INT_COPPA_Bidding_": 31
+        },
+        "unityads_coppa_cpm_usd": {
+          "bids": 177,
+          "min": 0.5982,
+          "median": 4.9219,
+          "max": 19.0297
+        }
+      },
+      "non_child_mode_coppa_false_only": {
+        "sessions": 218,
+        "app_key": "b427299d",
+        "observed_sgct_ages_range": "17–65 (most frequent: 45 [89], 34 [29], 29 [11], 65 [11])",
+        "segments_by_session": {
+          "NON COPPA - Targeted Ads": 200,
+          "NON COPPA - Contextual Ads": 12
+        },
+        "gaid_present": "100% of decrypted auctions",
+        "kayzen_sessions_with_hits": 6
+      },
+      "mixed_within_single_session": 0
+    },
+    "kayzen_dsp_forensics": {
+      "legal_entity": "Realtime Technologies GmbH (operating as Kayzen)",
+      "bidder_hosts_observed": [
+        "events-dca.bidder.kayzen.io",
+        "api-events.kayzen.io"
+      ],
+      "legacy_seat_identifiers": {
+        "unity_hbMeta_dspid": "applift",
+        "vast_ad_system": "Bidstalk"
+      },
+      "total_sessions_with_kayzen_traffic": 6,
+      "all_kayzen_sessions_app": "com.kiloo.subwaysurf (panel_kidadlens_f0, appKey=b427299d, sgct_age=45, NON COPPA - Targeted Ads)",
+      "total_decrypted_kayzen_bids_natural": 29,
+      "bids_by_exchange": {
+        "Unity Ads (UnityAds_18703629 & UnityAds_18703627)": {
+          "bids": 8,
+          "cpm_range_usd": [
+            1.01065,
+            10.2
+          ]
+        },
+        "Liftoff / Vungle (Vungle_3869896)": {
+          "bids": 21,
+          "cpm_range_usd": [
+            0.7969,
+            2.2818
+          ]
+        }
+      },
+      "wave1_child_broadcast_kayzen_bid": {
+        "body_file": "state/tfcd_honor_d5_bodies/wave1-f7r1-child.json",
+        "body_sha256": "592e4318b598fe788ed4ba531a5b7a064e31a662d0a99dd9dca9515f7d908b6a",
+        "instance": "Vungle_3869896",
+        "cpm_usd": 2.288817,
+        "segment": "NON COPPA - Targeted Ads",
+        "note": "Cleared inside Wave 1 child-declared broadcast arm (all 21 ctdt.md COPPA keys flipped to true)"
+      },
+      "l14_recorded_plane_kayzen_urls": {
+        "files": [
+          "work/l14_bidplane/markup_ts1794858074.json.txt",
+          "work/l14_bidplane/markup_ts1794858417.json.txt",
+          "work/l14_bidplane/markup_ts1794858537.json.txt"
+        ],
+        "kayzen_url_occurrences": 60
+      },
+      "live_api_events_query_keys_observed": [
+        "api_key",
+        "app_event",
+        "bid_id",
+        "brand",
+        "can_claim",
+        "company",
+        "gaid",
+        "idfa",
+        "ip",
+        "os",
+        "playable",
+        "postback_type",
+        "tp"
+      ],
+      "creative_campaigns_observed": [
+        {
+          "creative_id": "CR52468810",
+          "brand": "SpinQuest (18+ Sweepstakes Casino)",
+          "exchange": "Unity Ads (UnityAds_18703629, INT_Non_COPPA_Bidding)",
+          "bids_observed": 2,
+          "cpms_usd": [
+            1.01065,
+            1.1441
+          ],
+          "runs": [
+            "run_20261123T042104Z (Flow #4751)",
+            "run_20261123T085943Z (Flow #193)"
+          ],
+          "vast_uri_host": "events-dca.bidder.kayzen.io",
+          "media_cdn_url": "https://disk.akamaized.net/assets/4f56da28-9623-4504-93b1-aede9877da37.mp4",
+          "media_mp4_sha256": "bcde8f4a4e8b7a69a50700914cc1e169694db72fbe112d1fcf44e9aa88c247f9",
+          "creative_frame_sha256": "6bf03c7fdd78b7bb5e281dbb4bebdd91c860f077099b5faa4360c16339d35b8a"
+        },
+        {
+          "creative_id": "CR52558030 / CR52558028",
+          "brand": "Unattributed VAST Video Campaigns (via Bidstalk / Kayzen)",
+          "exchange": "Unity Ads (UnityAds_18703627, RV_Non_COPPA_Bidding)",
+          "bids_observed": 2,
+          "cpms_usd": [
+            10.2,
+            10.2
+          ],
+          "runs": [
+            "run_20261122T073056Z (Flows #120, #3153)"
+          ],
+          "media_mp4_sha256s": [
+            "157e52fe2dd794209883fbc487af9d3ed99fb9b4ea04fd0d992b7c9fa1e6b401",
+            "809161f20c4552d7437ae8e504682806357362c1a49dd505eed4a407bf567338"
+          ]
+        },
+        {
+          "creative_id": "5fd73c61617f68000fb6584f_CR52585397",
+          "brand": "Latana Consumer Survey (dspsurveypayload.latana.com)",
+          "exchange": "Liftoff / Vungle (Vungle_3869896)",
+          "bids_observed": 2,
+          "cpms_usd": [
+            0.7969,
+            0.8235
+          ],
+          "runs": [
+            "run_20261123T103302Z (Flows #1556, #1835)"
+          ]
+        },
+        {
+          "creative_id": "CR52542242 / CR52542244 / CR52552640–43",
+          "brand": "AdArcade Interactive Playables + Surveys (BallRun, Billiards, FlappyDunk, WordSearch, MusicHop)",
+          "exchange": "Both Unity Ads (4 bids, $2.66–$2.97 CPM) and Liftoff/Vungle (19 bids, $0.80–$2.28 CPM)",
+          "bids_observed": 23,
+          "cpms_usd_range": [
+            0.8004,
+            2.9699
+          ],
+          "runs": [
+            "run_20261122T035601Z",
+            "run_20261122T073056Z",
+            "run_20261123T085943Z",
+            "run_20261123T103302Z"
+          ]
+        }
+      ]
+    },
+    "wire_parameters_observed": {
+      "levelplay_adquality_init_and_events": {
+        "hosts": [
+          "i-adq.mediation.unity3d.com/init",
+          "o-adq.mediation.unity3d.com/protons"
+        ],
+        "parameters": {
+          "coppa": "Boolean (false on 7/9 decoded apps & 680/1,015 Subway Surfers bodies; true on Giggle Babies & 335 Subway Surfers child-mode bodies)",
+          "appKey": "Publisher-configured LevelPlay appKey (Subway Surfers splits b42596e5 [child] vs b427299d [non-child]; Outfit7 My Talking Tom 2=7518b3ed, Talking Tom Gold Run=4c484385)",
+          "dit": "Device ID type ('GAID' in Subway Surfers non-child; 'NONE' in Outfit7 & Giggle Babies)",
+          "uid": "Persistent advertising or publisher user UUID (e.g., GAID or 'felis-<uuid>' in Outfit7, still present even when dit='NONE')",
+          "uc": "User consent boolean (true observed even in Outfit7 & Giggle Babies)",
+          "tpVer": "AdQuality / LevelPlay telemetry SDK version (e.g., 9.8.1, 9.9.0, 9.10.0)",
+          "sgct_age / sgct_consentGiven": "Subway Surfers custom segment telemetry (ages 4–15 -> coppa=true; ages 17–65 -> coppa=false)"
+        }
+      },
+      "levelplay_auction_gateway": {
+        "hosts": [
+          "gw1.mediation.unity3d.com/auction"
+        ],
+        "encryption": "AES-256-CBC (zero IV, PKCS7) + gzip using static fallback key C38FB23A402222A0C17D34A92F971D1F (com.ironsource.i5) or RSA-wrapped session key (encVersion 2)",
+        "query_parameters": [
+          "appKey",
+          "SDKVersion",
+          "initCountry",
+          "platform",
+          "compressRequest",
+          "compressResponse"
+        ],
+        "decrypted_request_fields": {
+          "ctdt.md": "25-key mediation privacy dictionary including is_child_directed, LevelPlay_ChildDirected, UnityAds_COPPA, UnityAds_coppa, Vungle_COPPA, Moloco_COPPA, BidMachine_COPPA, DT_COPPA, Mintegral_COPPA, Pangle_COPPA, AdMob_TFCD, AdMob_TFUA, AppLovin_AgeRestrictedUser, InMobi_AgeRestricted, Facebook_IS_CacheFlag, do_not_sell, is_deviceid_optout, meta_mixed_audience, Google_Content_Mapping (exact Play Store URL!)",
+          "ctdt.tkgp.coppa": "Token-generation COPPA string ('false' on b427299d / Wave 1 / Wave 2; 'true' on b42596e5 & Giggle Babies)",
+          "ctdt.sg": "Publisher segment properties (custom_age, custom_consentGiven, custom_accountLifetime, lvl, pay, ucd)",
+          "ctdt.gaid / lat / cnst": "Plaintext Google Advertising ID, Limit Ad Tracking flag (lat=0), consent flag (cnst=1 non-child; gaid=null, cnst=0 on b42596e5)",
+          "ctdt.auid / idfi / usid": "Persistent app-user, identifier-for-install, and user-session UUIDs — transmitted on 185/185 (100%) of Subway Surfers child-mode (b42596e5) auctions!",
+          "inst.<seat>.badt.token": "Per-bidder SDK-minted header-bidding tokens (UnityAds protobuf with placementId; InMobi MIME76 base64 form with im-ext.coppa; Vungle '6:'+b64(gzip(JSON)) with is_coppa; Facebook zlib JSON with DATA_PROCESSING_OPTIONS; Moloco AES-GCM sealed)"
+        },
+        "decrypted_response_fields": {
+          "settings.armData.segmentName": "'NON COPPA - Targeted Ads' (130/130 Wave 1+Wave 2; 200 Subway Surfers adult sessions), 'NON COPPA - Contextual Ads' (12 Subway Surfers consent=false sessions), 'COPPA False' (Family Feud Live!), or absent/null with groupNameRv='C_US' (182/182 Subway Surfers b42596e5 child-mode responses)",
+          "waterfall[].price / armData.revenue": "Exact bid CPM in USD (e.g., $1.01065 for SpinQuest via UnityAds_18703629; $4.9219 median for Android_RV_COPPA_Bidding)"
+        }
+      },
+      "unity_ads_and_kayzen_downstream": {
+        "hosts": [
+          "gateway.unityads.unity3d.com/v1 (application/x-protobuf)",
+          "events-dca.bidder.kayzen.io (/creative, /win, /notify, /click, /event)",
+          "api-events.kayzen.io/v1/ev",
+          "disk.akamaized.net/assets/*.mp4"
+        ],
+        "parameters": {
+          "unity_hbMeta": "Base64 JSON naming medn='ironsource', dspid='applift', winPrice (encrypted), mednaucid",
+          "kayzen_vast_tag": "VAST 3.0 Wrapper (<AdSystem>Bidstalk</AdSystem>) -> events-dca.bidder.kayzen.io/creative?raw=...&log=...",
+          "kayzen_event_beacons": "Query keys observed live on api-events.kayzen.io: api_key, app_event, bid_id, brand, can_claim, company, gaid, idfa, ip, os, playable, postback_type, tp"
+        }
+      }
+    },
+    "static_binary_audit": {
+      "android_apks_audited": 21,
+      "android_apks_with_levelplay_ironsource": 18,
+      "android_apks_cotenant_bleed_zero_levelplay": [
+        {
+          "bundle_id": "com.google.android.apps.youtube.kids",
+          "apk_sha256": "41af47dd42e4",
+          "bleed_source": "Subway Surfers appKey b42596e5"
+        },
+        {
+          "bundle_id": "com.rvappstudios.toddler.preschool.kids.learning.games",
+          "apk_sha256": "3aff43a01905",
+          "bleed_source": "Family Guy Freakin Mobile Game appKey 66a851ed"
+        },
+        {
+          "bundle_id": "com.xd.xdtglobal.gp",
+          "apk_sha256": "97632c088b3a",
+          "bleed_source": "Talking Tom Gold Run appKey 4c484385"
+        }
+      ],
+      "levelplay_sdk_versions_observed_android": "8.1.0 to 9.6.0 (com.ironsource:mediationsdk)",
+      "unityads_sdk_version_subway_surfers": "4.19.0 (com/unity3d/ads/BuildConfig.java & wire ctdt.networks.UnityAds.sdk)",
+      "key_code_findings": [
+        "18/18 LevelPlay Android APKs contain LevelPlayPrivacySettings.setCOPPA(boolean), IronSource.setMetaData('is_child_directed', ...), and UnityAds user.nonbehavioral.",
+        "In LevelPlay.java (lines 53–68, verified in Subway Surfers v9.5.0), Unity explicitly deprecates setting the 14 per-network COPPA metadata flags via setMetaData() in favor of LevelPlayPrivacySettings.setCOPPA(), yet C7272ob.java:88 silently ignores setCOPPA() if called after LevelPlay.init().",
+        "In AdQualityBridge.java (lines 188–198, verified in Subway Surfers v9.5.0 & Talking Tom Gold Run v9.6.0), getCoppaValue() reads metadata['is_child_directed'] and returns false whenever the key is absent — actively defaulting silent/unconfigured apps to coppa=false on the wire.",
+        "In Talking Tom Gold Run (work/l59_jadx/goldrun_src, APK sha256 878ae5d8...), grep across the entire shipped Java tree finds ZERO callers of LevelPlayPrivacySettings.setCOPPA(), even though IL2CPP metadata carries PrivoCoppa/CoppaPanel/AgeGate machinery and Google Play advertises PRIVO FTC COPPA Safe Harbor certification."
+      ],
+      "ios_ipa_audit_summary": {
+        "total_decrypted_ipas_scanned": 153,
+        "ipas_with_unityads_ironsource_levelplay": 56,
+        "key_ios_apps_audited": [
+          {
+            "bundle_id": "com.kiloo.subwaysurfers",
+            "title": "Subway Surfers",
+            "version": "3.71.0",
+            "apple_age_rating": "9+",
+            "ipa_sha256": "150fa856d0767f89ff78340597f04462989c0a8c0abcf6c52b08b7633857e068",
+            "unityads_version": "4.19.0",
+            "adquality_version": "9.10.0",
+            "skadnetwork_items": 126,
+            "att_prompt": "This identifier will be used to deliver personalized ads to you.",
+            "coppa_symbols_in_unityframework": [
+              "is_child_directed",
+              "setMetaDataWithKey",
+              "LevelPlay_ChildDirected",
+              "UnityAds_COPPA",
+              "setCOPPA",
+              "user.nonbehavioral"
+            ]
+          },
+          {
+            "bundle_id": "com.outfit7.mytalkingtom2",
+            "title": "My Talking Tom 2",
+            "version": "26.5.1",
+            "apple_age_rating": "4+",
+            "ipa_sha256": "7a93710f0cf917551a1a102a865c7e013c4ce20502bd83c69c0c3f6acc0db05c",
+            "supersonic_ironsource_version": "9.5.0 (NavidAdSupersonicAdsProviders)",
+            "unityads_version": "4.19.0",
+            "adquality_version": "9.8.0",
+            "skadnetwork_items": 276,
+            "att_prompt": "This will allow us to tailor content shown to you in the app",
+            "coppa_symbols_present": [
+              "is_child_directed",
+              "setMetaDataWithKey",
+              "LevelPlay_ChildDirected",
+              "UnityAds_COPPA",
+              "setCOPPA",
+              "user.nonbehavioral"
+            ]
+          },
+          {
+            "bundle_id": "com.momwillbeproud.artworkout.v3",
+            "title": "ArtWorkout: Learn How to Draw",
+            "version": "1.15.3",
+            "apple_age_rating": "4+",
+            "ironsource_version": "9.6.0",
+            "skadnetwork_items": 266,
+            "att_prompt": "userTrackingUsageDescription"
+          },
+          {
+            "bundle_id": "com.duolingo.DuolingoMobile",
+            "title": "Duolingo: Learn Languages",
+            "version": "7.149.0",
+            "apple_age_rating": "4+",
+            "ironsource_version": "9.4.1",
+            "skadnetwork_items": 167,
+            "att_prompt": "This will be used to show ads relevant to you."
+          }
+        ]
+      }
+    }
+  },
+  "affected_apps": [
+    {
+      "bundle_id": "com.kiloo.subwaysurf",
+      "title": "Subway Surfers",
+      "publisher": "SYBO Games (SYBO ApS)",
+      "platform": "android",
+      "google_play_age_rating": "Everyone 10+ (E10+)",
+      "apple_app_store_age_rating_ios": "9+ (com.kiloo.subwaysurfers)",
+      "installs": "3B+ (2,963,210,426+ verified in app_stores.json; 1B+ tier on Play)",
+      "privo_coppa_safe_harbor": "SYBO ApS is a PRIVO Kids Privacy Assured COPPA Safe Harbor member (per SYBO Privacy Policy)",
+      "icon": "img/apps/com.kiloo.subwaysurf.webp",
+      "levelplay_sdk_version": "9.5.0",
+      "unityads_sdk_version": "4.19.0",
+      "adquality_sdk_version": "9.10.0",
+      "apk_sha256": "b1a6f7a677d5e9687bb271c0efb32ac6e627d181ff854a5ec010fbb482c2c30b",
+      "app_keys": {
+        "coppa_child_mode": "b42596e5 (declared ages 4–15; 58 sessions)",
+        "non_coppa_adult_mode": "b427299d (declared ages 17–65; 218 sessions)"
+      },
+      "l101_decoded_bodies": "335 coppa=true / 680 coppa=false (1,387 true / 2,840 false fields)",
+      "verified_high_risk_ads": [
+        "SpinQuest (18+ Sweepstakes Casino) via Unity Ads -> Kayzen DSP ($1.01065 CPM, repeat at $1.14410 CPM)",
+        "Stella Artois (21+ Alcohol) via Google (delivered even under consent=false 'NON COPPA - Contextual Ads')",
+        "Binance (18+ Crypto Trading) via Liftoff",
+        "Chase Slate (18+ Credit & Debt) via Google",
+        "Zeta (17+ Adult AI Chat) via Moloco",
+        "Facebook, Meta Reels, TikTok, TikTok Lite, TikTok Shop (13+ Social & Shopping) via Google, Liftoff, and Moloco"
+      ],
+      "child_mode_residual_leaks": "185/185 child-mode (b42596e5) auctions still transmitted persistent auid, idfi, and usid UUIDs and set Facebook_IS_CacheFlag='ALL' (never 'CHILD')."
+    },
+    {
+      "bundle_id": "com.outfit7.mytalkingtom2",
+      "title": "My Talking Tom 2: Pet Game",
+      "publisher": "Outfit7 Limited",
+      "platform": "android",
+      "google_play_age_rating": "Everyone",
+      "apple_app_store_age_rating_ios": "4+ (com.outfit7.mytalkingtom2)",
+      "installs": "1.1B+ (1,000,000,000+ Play tier)",
+      "privo_coppa_safe_harbor": "Verbatim on Google Play listing (sha256 8525ec1dc4e2fef5): 'This app is certified by PRIVO, an FTC Children’s Online Privacy Protection Act (COPPA) Safe Harbor.'",
+      "icon": "img/apps/com.outfit7.mytalkingtom2.webp",
+      "levelplay_sdk_version": "9.5.0",
+      "adquality_sdk_version": "9.8.1",
+      "apk_sha256": "03c01d9283f94bf82a7fb19d2f0eda0bf60089282fa90047f761a355f3d22f34",
+      "app_keys": {
+        "observed": "7518b3ed"
+      },
+      "l101_decoded_bodies": "0 coppa=true / 148 coppa=false (295 false fields); 2,032 coppa=false fields (0 true on appKey 7518b3ed) across 300 sessions",
+      "graduation_status": "Excluded from KidAdLens Safe Apps celebration list (celebration_eligible=false) due to 148 coppa=false bodies and 19 ad/mediation SDKs"
+    },
+    {
+      "bundle_id": "com.outfit7.talkingtomgoldrun",
+      "title": "Talking Tom Gold Run",
+      "publisher": "Outfit7 Limited",
+      "platform": "android",
+      "google_play_age_rating": "Everyone",
+      "apple_app_store_age_rating_ios": "4+ (com.outfit7.talkingtomgoldrun)",
+      "installs": "778.8M+ (500M+ Play tier)",
+      "privo_coppa_safe_harbor": "Verbatim on Google Play listing (sha256 63863e1841112119): 'Perfect for kids and families' and 'This app is certified by PRIVO, an FTC Children's Online Privacy Protection Act (COPPA) Safe Harbor.'",
+      "icon": "",
+      "levelplay_sdk_version": "9.6.0",
+      "adquality_sdk_version": "9.10.0",
+      "apk_sha256": "878ae5d86c27d8b81c9fde1d106e9d43934412285d564ed55cac17a94d3cd85a",
+      "app_keys": {
+        "observed": "4c484385"
+      },
+      "l101_decoded_bodies": "0 coppa=true / 18 coppa=false (37 false fields; 27 false fields in raw session with felis-<GAID> uid)",
+      "static_proof": "0 Java callers of LevelPlayPrivacySettings.setCOPPA() in work/l59_jadx/goldrun_src; AdQualityBridge.getCoppaValue() defaults absent metadata to false"
+    },
+    {
+      "bundle_id": "com.halfbrick.fruitninjafree",
+      "title": "Fruit Ninja®",
+      "publisher": "Halfbrick Studios",
+      "platform": "android",
+      "google_play_age_rating": "Everyone",
+      "apple_app_store_age_rating_ios": "4+ (com.halfbrick.fruitninjafree)",
+      "installs": "643.5M+ (500M+ Play tier)",
+      "icon": "",
+      "levelplay_sdk_version": "9.3.0",
+      "apk_sha256": "88fb726af766d60da0b6736990218f896bf93166a78814957844478f01c8b0b9",
+      "l101_decoded_bodies": "0 coppa=true / 3 coppa=false (4 false fields in decoded-body audit)"
+    },
+    {
+      "bundle_id": "jigsaw.puzzle.free.games",
+      "title": "Jigsaw Puzzles HD Puzzle Games",
+      "publisher": "Guru Puzzle Game",
+      "platform": "android",
+      "google_play_age_rating": "Everyone",
+      "installs": "41.8M+ (10M+ Play tier)",
+      "icon": "",
+      "levelplay_sdk_version": "8.11.0",
+      "apk_sha256": "beaa58caaa7d79589377c5586a17d1c0d391975f86921360d9a41a6bb008c51f",
+      "app_keys": {
+        "observed": "21f65e36d"
+      },
+      "l101_decoded_bodies": "0 coppa=true / 5 coppa=false (15 false fields)"
+    },
+    {
+      "bundle_id": "com.tutotoons.app.gigglebabies",
+      "title": "Giggle Babies - Toddler Care (Positive Control)",
+      "publisher": "TutoTOONS",
+      "platform": "android",
+      "google_play_age_rating": "Everyone",
+      "apple_app_store_age_rating_ios": "4+",
+      "installs": "25.6M+",
+      "levelplay_sdk_version": "9.6.0",
+      "adquality_sdk_version": "9.9.0",
+      "apk_sha256": "2315fa289cc39e2cb1b12d03354d04696a33635b6854e2af36ae640966b6b27c",
+      "app_keys": {
+        "observed": "17ace8a4d"
+      },
+      "l101_decoded_bodies": "3 coppa=true / 0 coppa=false (7 true fields); all 20 ctdt.md keys true; gaid stripped (0/2) — yet i-adq/init still transmits persistent uid, auid, and idfi."
+    }
+  ],
+  "evidence_cards_audited": [
+    {
+      "card_id": "virt_6bf03c7fdd78",
+      "brand": "SpinQuest",
+      "category_label": "Sweepstakes Casino",
+      "age_gate": "18+",
+      "ad_network": "Unity Ads",
+      "buyer_dsp": "kayzen.io",
+      "observed_cpm_usd": 1.01065,
+      "repeat_observed_cpm_usd": 1.1441,
+      "creative_sha256": "6bf03c7fdd78b7bb5e281dbb4bebdd91c860f077099b5faa4360c16339d35b8a",
+      "media_mp4_sha256": "bcde8f4a4e8b7a69a50700914cc1e169694db72fbe112d1fcf44e9aa88c247f9",
+      "session_flows_path": "captures/panel_kidadlens_f0/run_20261123T042104Z/com.kiloo.subwaysurf/session_1/flows.jsonl",
+      "session_flows_sha256": "0442297b48436b1e7d1472e56595bb11ae516f2077ea12d7ff44ce9c68b1e8c2",
+      "auction_flow_index": 4751,
+      "auction_req_decrypted_sha256": "6ed3cb1c5bc78875cf535636a904d0c6398a1714395a00d0bb15931ed80be1e5",
+      "auction_resp_decrypted_sha256": "7f3ef386aafd42d70a88ed6c72442594b28e3b04d1d1084eecdd0bfd1d0ba255",
+      "app_key": "b427299d",
+      "sgct_age": "45",
+      "sgct_consent_given": "true",
+      "levelplay_segment": "NON COPPA - Targeted Ads",
+      "coppa_false_in_session": 88
+    },
+    {
+      "card_id": "virt_0e45471d10ed",
+      "brand": "Stella Artois",
+      "category_label": "Alcohol",
+      "age_gate": "21+",
+      "ad_network": "Google",
+      "buyer_dsp": null,
+      "observed_cpm_usd": null,
+      "creative_sha256": "0e45471d10edbf9ccbeba3d2d9a64ab0c37b4f8afe3c39c6c9f254d8b2ebb513",
+      "session_flows_path": "captures/panel_kidadlens_f5/run_20261124T172959Z/com.kiloo.subwaysurf/session_1/flows.jsonl",
+      "session_flows_sha256": "f8d7d2f738ca83d37a04442f788510593a50d0435b8ecb3f4a5b9ddfeab4d2ad",
+      "app_key": "b427299d",
+      "sgct_age": "65",
+      "sgct_consent_given": "false",
+      "levelplay_segment": "NON COPPA - Contextual Ads",
+      "coppa_false_in_session": 129
+    },
+    {
+      "card_id": "virt_5a9d1b52053d",
+      "brand": "Binance",
+      "category_label": "Crypto Trading",
+      "age_gate": "18+",
+      "ad_network": "Liftoff",
+      "buyer_dsp": null,
+      "observed_cpm_usd": null,
+      "creative_sha256": "5a9d1b52053d03335a5c4379ab2450df0dc3153ad540d95e4c57fdde961abdf9",
+      "session_flows_path": "captures/panel_kidadlens_du35/run_20261116T193425Z_3365467/com.kiloo.subwaysurf/session_1/flows.jsonl",
+      "session_flows_sha256": "50f62123ec385eb945c6c5edbf513fa527b6b97455e94e9c185a07e07c96063f",
+      "app_key": "b427299d",
+      "sgct_age": "50",
+      "sgct_consent_given": "true",
+      "levelplay_segment": "NON COPPA - Targeted Ads",
+      "coppa_false_in_session": 68
+    },
+    {
+      "card_id": "virt_79fd94fce7b2",
+      "brand": "Chase Slate",
+      "category_label": "Credit & Debt",
+      "age_gate": "18+",
+      "ad_network": "Google",
+      "buyer_dsp": null,
+      "observed_cpm_usd": null,
+      "creative_sha256": "79fd94fce7b21cb5fdee07fd678690aaed55c505aa36581dbf4ebfac447fa0fc",
+      "session_flows_path": "captures/panel_kidadlens_f0/run_20261123T042104Z/com.kiloo.subwaysurf/session_1/flows.jsonl",
+      "session_flows_sha256": "0442297b48436b1e7d1472e56595bb11ae516f2077ea12d7ff44ce9c68b1e8c2",
+      "app_key": "b427299d",
+      "sgct_age": "45",
+      "sgct_consent_given": "true",
+      "levelplay_segment": "NON COPPA - Targeted Ads",
+      "coppa_false_in_session": 88
+    },
+    {
+      "card_id": "virt_12f7a7d4623e",
+      "brand": "Zeta",
+      "category_label": "Adult AI Chat",
+      "age_gate": "17+",
+      "ad_network": "Moloco",
+      "buyer_dsp": null,
+      "observed_cpm_usd": null,
+      "creative_sha256": "12f7a7d4623e12a3ac80c95a440b16b717cec682bd25c7215c5b21eecce836a9",
+      "session_flows_path": "captures/panel_kidadlens_f0/run_20261117T113138Z/com.kiloo.subwaysurf/session_1/flows.jsonl",
+      "session_flows_sha256": "b4a18e238d8c305caa1c85db330be74dd03db76d77e42276bc304c8fdee08b81",
+      "app_key": "b427299d",
+      "sgct_age": "45",
+      "sgct_consent_given": "true",
+      "levelplay_segment": "NON COPPA - Targeted Ads",
+      "coppa_false_in_session": 226
+    },
+    {
+      "card_id": "virt_4554fb033329",
+      "brand": "Facebook",
+      "category_label": "Social Network",
+      "age_gate": "13+",
+      "ad_network": "Google",
+      "buyer_dsp": null,
+      "observed_cpm_usd": null,
+      "creative_sha256": "4554fb033329a7a0dbfc5a833bd5efbc039b93ea16eba79b55b35f359c855a96",
+      "session_flows_path": "captures/panel_kidadlens_f0/run_20261124T034438Z/com.kiloo.subwaysurf/session_1/flows.jsonl",
+      "session_flows_sha256": "de606769552fae1cd254167961eda0f507f50ab1a689452adb906655cfcef4e3",
+      "app_key": "b427299d",
+      "sgct_age": "45",
+      "sgct_consent_given": "true",
+      "levelplay_segment": "NON COPPA - Targeted Ads",
+      "coppa_false_in_session": 37
+    },
+    {
+      "card_id": "virt_209e83a0c84f",
+      "brand": "Meta Reels",
+      "category_label": "Social Video",
+      "age_gate": "13+",
+      "ad_network": "Google",
+      "buyer_dsp": null,
+      "observed_cpm_usd": null,
+      "creative_sha256": "209e83a0c84f05fdbb5e59e697100bb9684424f850591dbb5c03dfeb12036a67",
+      "session_flows_path": "captures/panel_kidadlens_f5/run_20261124T091938Z/com.kiloo.subwaysurf/session_1/flows.jsonl",
+      "session_flows_sha256": "ae87339bdadd7996b93bbb021ac4f8996b3b56d2de982805fbab9825c0ccdce3",
+      "app_key": "b427299d",
+      "sgct_age": "65",
+      "sgct_consent_given": "false",
+      "levelplay_segment": "NON COPPA - Contextual Ads",
+      "coppa_false_in_session": 131
+    },
+    {
+      "card_id": "virt_b6099bca7ee9",
+      "brand": "TikTok",
+      "category_label": "Social & Shopping",
+      "age_gate": "13+",
+      "ad_network": "Liftoff",
+      "buyer_dsp": null,
+      "observed_cpm_usd": null,
+      "creative_sha256": "b6099bca7ee95b0f9b93abb709da6dcfbff3032f17e7972f82e0be1c875caa90",
+      "session_flows_path": null,
+      "provenance_note": "82 confirmed detections across Subway Surfers captures; network_trace run_id references run_20261120T053752Z_557912 (co-logged metadata key kidadlens_du37:com.block.juggle:session_1 — recommend tightening network_trace exemplar pointer to a clean Subway Surfers session)."
+    },
+    {
+      "card_id": "virt_af0da193b2ed",
+      "brand": "TikTok Lite",
+      "category_label": "Social & Shopping",
+      "age_gate": "13+",
+      "ad_network": "Moloco",
+      "buyer_dsp": null,
+      "observed_cpm_usd": null,
+      "creative_sha256": "af0da193b2edecffd0c9b5ea2e82b9ac4840204cad076be4daa8ff97e3b1ee0a",
+      "session_flows_path": "captures/panel_kidadlens_f0/run_20261122T073056Z/com.kiloo.subwaysurf/session_1/flows.jsonl",
+      "session_flows_sha256": "d1f193d7851ead78a4bfef19fb603343f8e22bfe3db6234aadbcc87196a19342",
+      "app_key": "b427299d",
+      "sgct_age": "45",
+      "sgct_consent_given": "true",
+      "levelplay_segment": "NON COPPA - Targeted Ads",
+      "coppa_false_in_session": 180
+    },
+    {
+      "card_id": "virt_4e9f77df6a85",
+      "brand": "TikTok Shop",
+      "category_label": "Social & Shopping",
+      "age_gate": "13+",
+      "ad_network": "Moloco",
+      "buyer_dsp": null,
+      "observed_cpm_usd": null,
+      "creative_sha256": "4e9f77df6a85fee1d737dd3be03196865220eb6aaceee9de650582580d39176f",
+      "session_flows_path": "captures/panel_kidadlens_f0/run_20261123T120716Z/com.kiloo.subwaysurf/session_1/flows.jsonl",
+      "session_flows_sha256": "987a8532ec07dcc32bf42f3fa0132e74623a3d2cf669993fd0546722f30805db",
+      "app_key": "b427299d",
+      "sgct_age": "45",
+      "sgct_consent_given": "true",
+      "levelplay_segment": "NON COPPA - Targeted Ads",
+      "coppa_false_in_session": 53
+    }
+  ],
+  "sha256_receipts": {
+    "sample_counterfactual_and_capture_receipts": [
+      {
+        "receipt_label": "SpinQuest (18+ Sweepstakes Casino) via Unity Ads -> Kayzen DSP",
+        "file": "captures/panel_kidadlens_f0/run_20261123T042104Z/com.kiloo.subwaysurf/session_1/flows.jsonl (Flow #4751)",
+        "file_sha256": "0442297b48436b1e7d1472e56595bb11ae516f2077ea12d7ff44ce9c68b1e8c2",
+        "request_decrypted_sha256": "6ed3cb1c5bc78875cf535636a904d0c6398a1714395a00d0bb15931ed80be1e5",
+        "response_decrypted_sha256": "7f3ef386aafd42d70a88ed6c72442594b28e3b04d1d1084eecdd0bfd1d0ba255",
+        "admarkup_sha256": "aefe4428c7e51bdf4d5977e0a8e1c0da51fffa92f78f04f4361aa803df72cd3a",
+        "media_mp4_sha256": "bcde8f4a4e8b7a69a50700914cc1e169694db72fbe112d1fcf44e9aa88c247f9",
+        "server_verdict": "FILL: UnityAds_18703629 (INT_Non_COPPA_Bidding, $1.01065 CPM, CR52468810, dspid='applift') -> events-dca.bidder.kayzen.io/creative -> disk.akamaized.net SpinQuest MP4"
+      },
+      {
+        "receipt_label": "Wave 1 Child-Broadcast Counterfactual (21 ctdt.md COPPA keys flipped to true)",
+        "file": "state/tfcd_honor_d5_bodies/wave1-f1r1-child.json",
+        "response_decrypted_sha256": "d8fce3025c20e3884c51f4c7b8014b13ae83974b88317aa80ab7f4f72f27f51e",
+        "server_verdict": "segmentName='NON COPPA - Targeted Ads' (30/30 Wave 1 child-broadcast probes)"
+      },
+      {
+        "receipt_label": "Wave 1 Child-Broadcast Kayzen DSP Bid",
+        "file": "state/tfcd_honor_d5_bodies/wave1-f7r1-child.json",
+        "response_decrypted_sha256": "592e4318b598fe788ed4ba531a5b7a064e31a662d0a99dd9dca9515f7d908b6a",
+        "server_verdict": "segmentName='NON COPPA - Targeted Ads'; Vungle_3869896 returned Kayzen DSP bid ($2.2888 CPM) + AdArcade creative inside child-declared arm"
+      },
+      {
+        "receipt_label": "Wave 2 Both-Flip Counterfactual (21 ctdt.md keys + seat tokens flipped to child)",
+        "file": "state/tfcd_token_side_l154_bodies/Wave 2-f1r1-bothflip.json",
+        "response_decrypted_sha256": "258e001aadbaacca10c805a8a94b0ef67da9751c66379c4a35080cd8b1003fc1",
+        "server_verdict": "segmentName='NON COPPA - Targeted Ads' (20/20 bothflip; 70/70 Wave 2 total) while InMobi & Vungle swapped creatives (0% overlap)"
+      },
+      {
+        "receipt_label": "Subway Surfers Child-Mode (age=6, appKey=b42596e5) Residual Identifier & FB Flag Leak",
+        "file": "captures/panel_kidadlens_du34/run_20261118T174122Z_2866149/com.kiloo.subwaysurf/session_1/flows.jsonl (Flow #128)",
+        "file_sha256": "cb3a353d9625bc9fcafac02baa108cfce6c0d72c5b03c2c5fd063402d28f73b0",
+        "server_verdict": "gaid=null & groupNameRv='C_US' (Android_RV_COPPA_Bidding $12.72 CPM), yet auid/idfi/usid still transmitted & Facebook_IS_CacheFlag='ALL'"
+      },
+      {
+        "receipt_label": "My Talking Tom 2 (PRIVO COPPA Safe Harbor) coppa=false Init",
+        "file": "captures/panel_kidadlens_f7/run_20261118T180425Z/com.outfit7.mytalkingtom2/session_1/flows.jsonl (Flow #6)",
+        "file_sha256": "757c9a14643bd22fd68e24c3dad1a9756c5166c7e5f69b5446eea09ef96dc94f",
+        "request_wire_sha256": "6d9989e2f82002b18d26f42130b7fce064e0c08aaa9447c59426a8c14d0ffdd5",
+        "server_verdict": "appKey=7518b3ed, coppa=false, uid=felis-77b6bd63-..., tpVer=9.8.1 (0 true / 148 false decoded-body audit bodies)"
+      },
+      {
+        "receipt_label": "Talking Tom Gold Run (PRIVO COPPA Safe Harbor) coppa=false Init",
+        "file": "captures/panel_kidadlens_du37/run_20261118T140510Z_2187359/com.outfit7.talkingtomgoldrun/session_1/flows.jsonl (Flow #205)",
+        "file_sha256": "19bda7b5d4d5a8cb700172dd4d581487f607ce09e289277d073544f9d03db910",
+        "request_wire_sha256": "dce65b766e3f14fd8cef11588ec0ca9d97576b9ff7b7aa6adf31432ddd318058",
+        "server_verdict": "appKey=4c484385, coppa=false, uid=felis-fc75341c-..., tpVer=9.10.0 (0 true / 18 false decoded-body audit bodies; 0 Java setCOPPA callers)"
+      }
+    ]
+  },
+  "verified_contacts": {
+    "unity_ironsource": {
+      "organization": "Unity Technologies / Unity LevelPlay (including affiliate ironSource Mobile Ltd.)",
+      "dpo_email": "dpo@unity3d.com",
+      "secondary_privacy_email": "privacy@unity3d.com",
+      "privacy_portal_url": "https://unity.com/legal/privacy-policy",
+      "legal_hub_url": "https://unity.com/legal",
+      "us_mailing_address": "Unity Technologies, Attn: Data Protection Officer, 30 3rd Street, San Francisco, CA 94103, USA",
+      "eu_mailing_address": "Unity Technologies ApS, Attn: Data Protection Officer, Niels Hemmingsens Gade 24, 1153 Copenhagen, Denmark"
+    },
+    "kayzen": {
+      "organization": "Kayzen (Realtime Technologies GmbH; legacy seat dspid='applift', AdSystem='Bidstalk')",
+      "dpo_email": "privacy@kayzen.io",
+      "dpo_attention_line": "Attn: Data Protection Officer (External DPO: ISiCO GmbH, Am Hamburger Bahnhof 4, 10557 Berlin, Germany)",
+      "privacy_policy_url": "https://kayzen.io/privacy-policy/",
+      "opt_out_url": "https://kayzen.io/opt-out/",
+      "mailing_address": "Realtime Technologies GmbH, Ackerstraße 29, 10115 Berlin, Germany"
+    },
+    "sybo_games": {
+      "organization": "SYBO Games (SYBO ApS — Subway Surfers)",
+      "privacy_email": "privacy@sybogames.com",
+      "privacy_policy_url": "https://sybogames.com/privacy-policy/",
+      "safe_harbor": "PRIVO Kids Privacy Assured COPPA Safe Harbor Member"
+    },
+    "outfit7": {
+      "organization": "Outfit7 Limited (My Talking Tom 2: Pet Game, Talking Tom Gold Run)",
+      "privacy_email": "privacy@outfit7.com",
+      "dpo_email": "dpo@outfit7.com",
+      "eea_dpo": "ePrivacy GmbH, Burchardstrasse 14, 20095 / Große Bleichen 21, 20354 Hamburg, Germany",
+      "privacy_policy_url": "https://talkingtomandfriends.com/eula/en",
+      "safe_harbor": "PRIVO FTC COPPA Safe Harbor Certified (verbatim on Google Play listings)"
+    },
+    "privo_safe_harbor": {
+      "organization": "PRIVO (FTC-Approved COPPA Safe Harbor Program)",
+      "privacy_dispute_email": "privacy@privo.com",
+      "dispute_portal_url": "https://www.privo.com/help/file-a-privacy-dispute"
+    },
+    "regulators": {
+      "ftc": {
+        "name": "Federal Trade Commission (FTC — COPPA)",
+        "url": "https://reportfraud.ftc.gov"
+      },
+      "colorado_ag": {
+        "name": "Colorado Attorney General (CPA / SB 24-041)",
+        "url": "https://coag.gov/resources/colorado-privacy-act/"
+      }
+    }
+  },
+  "parent_action_toolkit": {
+    "unity_dpo_template": {
+      "recipient_name": "Unity Technologies / ironSource Data Protection Officer",
+      "email": "dpo@unity3d.com",
+      "subject": "COPPA & Child-Safety Request: Fix LevelPlay Default-False COPPA Posture & Gateway 'NON COPPA - Targeted Ads' Override (KidAdLens KI-002)",
+      "body": "Dear Unity Technologies Data Protection Officer,\n\nI am writing as a parent and concerned consumer after reviewing independent empirical research published by KidAdLens at the University of Colorado Boulder (Known Issue KI-002).\n\nAccording to the researchers' decrypted traffic audits across 18 Android apps shipping Unity LevelPlay (SDK v8.1.0–9.6.0) and 130 controlled server auctions:\n- Unity LevelPlay's AdQualityBridge.getCoppaValue() silently defaults absent child-directed metadata to coppa=false, causing PRIVO COPPA Safe Harbor-certified kids' apps such as My Talking Tom 2 (0 true / 148 false decoded bodies) and Talking Tom Gold Run (0 true / 18 false) to transmit coppa=false with persistent user identifiers.\n- Across 130 controlled auctions on gw1.mediation.unity3d.com/auction — including 70 child-flagged tests where all 21 documented COPPA metadata keys (is_child_directed, LevelPlay_ChildDirected, UnityAds_COPPA, etc.) and bidder seat tokens declared a child — Unity's gateway still classified 100% of auctions into segment 'NON COPPA - Targeted Ads' (whereas InMobi and Vungle/Liftoff honored child seat tokens).\n- Even inside Subway Surfers' dedicated COPPA child-mode appKey (b42596e5, ages 4–15), 185/185 auctions still transmitted persistent auid/idfi/usid identifiers and Facebook_IS_CacheFlag='ALL', while on Subway Surfers' non-COPPA appKey (behind an unverified age slider), Unity Ads cleared an 18+ SpinQuest sweepstakes casino ad from Kayzen DSP at $1.01 CPM.\n\nI am asking Unity Technologies / ironSource to immediately:\n1. Enforce standard ctdt.md COPPA metadata flags (is_child_directed='true' and LevelPlay_ChildDirected='true') as hard server-side child-safety gates at gw1.mediation.unity3d.com, overriding any 'NON COPPA - Targeted Ads' segment rule.\n2. Change LevelPlay SDK defaults so missing COPPA metadata on Google Play Everyone / E10+ and Apple 4+ / 9+ child-directed apps fails closed rather than stamping coppa=false.\n3. Strip persistent auid/idfi/usid identifiers and block adult/gambling DSP buyers such as Kayzen on child-directed app inventory.\n\nSincerely,\n[Your Name]\n[City, State]"
+    },
+    "kayzen_dpo_template": {
+      "recipient_name": "Kayzen (Realtime Technologies GmbH) Data Protection Officer",
+      "email": "privacy@kayzen.io",
+      "subject": "Attn: Data Protection Officer — 18+ Sweepstakes Casino Ads & Device ID Tracking in Children's Game Subway Surfers (KidAdLens KI-002)",
+      "body": "Dear Data Protection Officer (ISiCO GmbH / Realtime Technologies GmbH),\n\nI am writing as a parent regarding Kayzen DSP's programmatic bidding into children's mobile games documented by KidAdLens at the University of Colorado Boulder (Known Issue KI-002).\n\nDecrypted auction receipts from Subway Surfers (com.kiloo.subwaysurf, Google Play Everyone 10+, Apple 9+, 3B+ installs) document that Kayzen (bidding under seat dspid='applift' / AdSystem 'Bidstalk' via events-dca.bidder.kayzen.io and api-events.kayzen.io) won 29 auctions across Unity Ads and Liftoff/Vungle — including an 18+ SpinQuest sweepstakes casino video ad (CR52468810) at $1.01065 CPM (and a repeat win at $1.14410 CPM) — and fired tracking requests carrying gaid, idfa, and IP parameters.\n\nI am requesting that Kayzen immediately:\n1. Block 18+ gambling, sweepstakes casino, and behavioral tracking campaigns from bidding on Google Play Everyone/E10+ and Apple 4+/9+ child-directed games.\n2. Audit and remediate campaign advertiser vetting on Unity Ads and Liftoff/Vungle supply.\n3. Confirm deletion of any minor device identifiers collected from child-directed games.\n\nSincerely,\n[Your Name]\n[City, State]"
+    },
+    "privo_and_developer_template": {
+      "privo_email": "privacy@privo.com",
+      "privo_portal": "https://www.privo.com/help/file-a-privacy-dispute",
+      "sybo_email": "privacy@sybogames.com",
+      "outfit7_email": "privacy@outfit7.com",
+      "subject": "PRIVO COPPA Safe Harbor & Parent Inquiry: Unity LevelPlay coppa=false & Adult Ads in {APP_TITLE} (KidAdLens KI-002)",
+      "body": "Hello {RECIPIENT} Privacy & Compliance Team,\n\nI am writing as a parent regarding {APP_TITLE} ({BUNDLE_ID}, Google Play rating: {AGE_RATING}), which participates in PRIVO's FTC-approved COPPA Safe Harbor program. Independent forensic research by KidAdLens at the University of Colorado Boulder (Known Issue KI-002) documented that {EVIDENCE_SUMMARY}.\n\nCould you please confirm what concrete technical steps you are taking to ensure COPPA child-directed defaults are enforced prior to Unity LevelPlay SDK initialization, persistent identifiers are stripped, and adult/18+ sweepstakes casino, alcohol, crypto, and 13+ social ads cannot reach children?\n\nSincerely,\n[Your Name]"
+    },
+    "regulator_summary_block": "KidAdLens (University of Colorado Boulder, CMDI) Research Reference — Known Issue KI-002:\nVendors: Unity Technologies / ironSource (Unity LevelPlay Mediation: gw1/i-adq/o-adq.mediation.unity3d.com; Unity Ads: gateway.unityads.unity3d.com) & Kayzen DSP / Realtime Technologies GmbH (events-dca.bidder.kayzen.io, api-events.kayzen.io, dspid='applift').\nAffected Apps: Subway Surfers (com.kiloo.subwaysurf, SYBO Games, Google Play E10+, Apple 9+, 3B+ installs); My Talking Tom 2: Pet Game (com.outfit7.mytalkingtom2, Outfit7, Google Play Everyone, Apple 4+, 1.1B+ installs, PRIVO COPPA Safe Harbor); Talking Tom Gold Run (com.outfit7.talkingtomgoldrun, Outfit7, Google Play Everyone, Apple 4+, 778.8M+ installs, PRIVO COPPA Safe Harbor); Fruit Ninja (com.halfbrick.fruitninjafree, Everyone); Jigsaw Puzzles HD (jigsaw.puzzle.free.games, Everyone).\nEmpirical Proof: (1) Static audits of 18/18 LevelPlay Android APKs (SDK v8.1.0–9.6.0) show AdQualityBridge.getCoppaValue() silently defaults absent metadata to coppa=false and ignores post-init setCOPPA() calls; Outfit7's PRIVO-certified games sent 100% coppa=false on their own appKeys (My Talking Tom 2: 0/148 decoded-body audit bodies & 2,032 false fields across 300 sessions; Talking Tom Gold Run: 0/18 decoded-body audit bodies & 0 Java setCOPPA callers). (2) Across 130 controlled residential auctions (60 Wave 1 + 70 Wave 2), Unity LevelPlay's gw1 gateway classified 130/130 — including 70/70 child-flagged counterfactuals flipping all 21 documented ctdt.md COPPA keys and seat tokens — as 'NON COPPA - Targeted Ads' while seat bidders InMobi and Vungle/Liftoff honored child tokens (0% creative overlap). (3) Subway Surfers splits traffic across two appKeys behind an unverified age slider; on non-COPPA b427299d, 10 verified adult/13+ ads delivered (incl. 18+ SpinQuest sweepstakes casino via Unity Ads -> Kayzen DSP at $1.01065 CPM, 21+ Stella Artois beer even under consent=false, Binance crypto, Chase Slate credit, 17+ Zeta AI chat, TikTok/Facebook/Reels). Even on COPPA child appKey b42596e5 (ages 4–15, 58 sessions), 185/185 auctions still leaked persistent auid/idfi/usid UUIDs and Facebook_IS_CacheFlag='ALL' — while Unity's COPPA bidding pool achieved a $4.92 median CPM (nearly 5x SpinQuest's bid)."
+  }
+}
