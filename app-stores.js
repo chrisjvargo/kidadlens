@@ -288,35 +288,36 @@
       var showIcon = a.ico && tw >= 24 && th >= 22;
       var isConfirmedBad = a.bad > 0 && STATE.metric !== "coppa";
 
+      var scoreBg = isConfirmedBad ? "#7a271a" : (tId === "caution" ? "#92400e" : (tId === "unscored" ? "#4b4f58" : esc(tObj.border)));
       if (tw >= 104 && th >= 68) {
         sizeCls = "is-lg";
         var icoHtml = showIcon
-          ? '<img class="as-tile-ico is-lg" src="' + esc(a.ico) + '" alt="' + esc(a.n) + '" loading="eager" />'
-          : '<span class="as-tile-ico is-lg as-tile-mono">' + esc((a.n || "?").slice(0, 1)) + '</span>';
+          ? '<img class="as-tile-ico is-lg" src="' + esc(a.ico) + '" alt="" aria-hidden="true" loading="eager" />'
+          : '<span class="as-tile-ico is-lg as-tile-mono" aria-hidden="true">' + esc((a.n || "?").slice(0, 1)) + '</span>';
         inner =
           '<div class="as-tile-top">' +
             icoHtml +
-            '<span class="as-tile-score" style="background:' + (isConfirmedBad ? '#7a271a' : esc(tObj.border)) + ';">' + (sc != null ? esc(sc) : "—") + '</span>' +
+            '<span class="as-tile-score" style="background:' + scoreBg + ';">' + (sc != null ? esc(sc) : "—") + '</span>' +
           '</div>' +
           '<div class="as-tile-name">' + esc(a.n) + '</div>' +
           '<div class="as-tile-meta">' + esc(a.aud_s) + (a.bad > 0 ? ' · ' + a.bad + ' bad ad' + (a.bad > 1 ? 's' : '') : '') + '</div>';
       } else if (tw >= 60 && th >= 48) {
         sizeCls = "is-md";
         var icoMd = showIcon
-          ? '<img class="as-tile-ico is-md" src="' + esc(a.ico) + '" alt="' + esc(a.n) + '" loading="eager" />'
-          : '<span class="as-tile-ico is-md as-tile-mono">' + esc((a.n || "?").slice(0, 1)) + '</span>';
+          ? '<img class="as-tile-ico is-md" src="' + esc(a.ico) + '" alt="" aria-hidden="true" loading="eager" />'
+          : '<span class="as-tile-ico is-md as-tile-mono" aria-hidden="true">' + esc((a.n || "?").slice(0, 1)) + '</span>';
         inner =
           '<div class="as-tile-top">' +
             icoMd +
-            (sc != null ? '<span class="as-tile-score is-compact" style="background:' + (isConfirmedBad ? '#7a271a' : esc(tObj.border)) + ';">' + esc(sc) + '</span>' : '') +
+            (sc != null ? '<span class="as-tile-score is-compact" style="background:' + scoreBg + ';">' + esc(sc) + '</span>' : '') +
           '</div>' +
           '<div class="as-tile-name is-clamp2">' + esc(a.n) + '</div>' +
           (th >= 72 ? '<div class="as-tile-meta">' + esc(a.aud_s) + '</div>' : '');
       } else if (tw >= 26 && th >= 24) {
         sizeCls = "is-sm";
         inner = showIcon
-          ? '<img class="as-tile-ico is-sm" src="' + esc(a.ico) + '" alt="' + esc(a.n) + '" loading="eager" />'
-          : '<span class="as-tile-sm-abbr">' + esc((a.n || "").slice(0, 2)) + '</span>';
+          ? '<img class="as-tile-ico is-sm" src="' + esc(a.ico) + '" alt="" aria-hidden="true" loading="eager" />'
+          : '<span class="as-tile-sm-abbr" aria-hidden="true" data-abbr="' + esc((a.n || "").slice(0, 2)) + '"></span>';
       }
 
       var hasBadCls = isConfirmedBad ? " has-bad-ad" : "";
@@ -324,11 +325,15 @@
       var tileBg = isConfirmedBad ? "#b42318" : tObj.fill;
       var tileBorder = isConfirmedBad ? "#7a271a" : tObj.border;
       var tileInk = isConfirmedBad ? "#ffffff" : tObj.text;
+      var tileSummary = a.n + ", " + a.aud_f + ", " + (sc != null ? "score " + sc + " of 100" : "not yet scored");
+      var a11yAttr = (sizeCls === "is-lg" || sizeCls === "is-md")
+        ? 'title="' + esc(tileSummary) + '" '
+        : 'aria-label="' + esc(tileSummary) + '" title="' + esc(tileSummary) + '" ';
 
       parts.push(
         '<button type="button" class="as-tile ' + sizeCls + ' tier-' + esc(tId) + hasBadCls + '" ' +
           'data-uid="' + esc(appUid(a)) + '" ' +
-          'aria-label="' + esc(a.n + ", " + a.aud_f + ", " + (sc != null ? "score " + sc + " of 100" : "not yet scored")) + '" ' +
+          a11yAttr +
           'style="left:' + lx.toFixed(1) + 'px;top:' + ty.toFixed(1) + 'px;width:' + tw.toFixed(1) + 'px;height:' + th.toFixed(1) + 'px;border-radius:' + rad + 'px;' +
           'background:' + esc(tileBg) + ';border-color:' + esc(tileBorder) + ';color:' + esc(tileInk) + ';">' +
           inner +

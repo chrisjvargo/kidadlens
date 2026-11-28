@@ -805,7 +805,7 @@
       div.setAttribute("data-chains", (n.vis_chain_ids || []).join(","));
       div.setAttribute("tabindex", "0");
       div.setAttribute("role", "button");
-      div.setAttribute("aria-label", n.label + ", " + n.role + ", " + n.vis_occurrences + " occurrences");
+      div.setAttribute("title", n.label + " — " + (n.subtitle || n.role) + " (" + n.vis_occurrences + "×)");
 
       div.innerHTML =
         '<div class="kl-node-top">' +
@@ -983,16 +983,11 @@
     el.innerHTML =
       "So far, we have caught <strong>" + nApps + " kids’ apps</strong> delivering <strong>" + nCards +
       " verified gambling, alcohol, loan, or adult ads</strong> across <strong>" + nOcc.toLocaleString("en-US") +
-      " confirmed impressions</strong>. <strong>" + nOff + " of those apps</strong>" +
+      " confirmed impressions</strong>. <strong>" + nOff + " apps</strong>" +
       (offNames ? " (" + esc(offNames) + ")" : "") +
-      " never told advertisers a child was playing — sending ad requests with the kids’ safety flag turned off" +
-      (nMedOver ? ", while Unity LevelPlay mediation labeled 100% of tested auctions on " + nMedOver + " of them as adult inventory" : "") +
-      (nToddlerOff ? " and " + nToddlerOff + " toddler app left Google’s child filter off" : "") +
-      ". Even more systemic, <strong>" + nIgn + " iOS games</strong>" +
-      (ignNames ? " (" + esc(ignNames) + ")" : "") +
-      " ship <strong>AppLovin SDK v13</strong>, where AppLovin removed the child-safety switch (<code>aru</code>) while running zero server-side App Store age checks — allowing <strong>" + nDsps +
-      " ad-buying brokers</strong> to place <strong>" + occIgn.toLocaleString("en-US") +
-      "</strong> sports-betting, casino, and loan ads even though AppLovin’s own server admits (<code>code 2061</code>) its exchange does not follow age rules. " +
+      " left the kids’ safety flag turned off, while <strong>" + nIgn + " iOS games</strong> ship <strong>AppLovin SDK v13</strong>, " +
+      "which removed the child-safety switch (<code>aru</code>) and cleared <strong>" + occIgn.toLocaleString("en-US") +
+      "</strong> adult fills across <strong>" + nDsps + " ad-buying brokers</strong> with zero server-side 4+ age gating. " +
       "<a href=\"stories.html\" style=\"font-weight:700;color:#b42318;\">Read Story #1 &amp; take action \u2192</a>";
   }
 

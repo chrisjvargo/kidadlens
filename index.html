@@ -16,6 +16,7 @@
 <meta name="twitter:description" content="Independent CU Boulder CMDI investigation proving inappropriate ads inside children's apps and celebrating safe free kids' apps." />
 <meta name="twitter:image" content="https://chrisjvargo.com/kidadlens/img/og/og-default.png" />
 <link rel="stylesheet" href="kidadlens-editorial.css" />
+<script src="kidadlens-charts.js" defer></script>
 <meta name="keywords" content="kids app ads, gambling ads in kids games, COPPA child privacy, safe free kids apps, Apple 4+ inappropriate ads, Google Play Teacher Approved ads, CU Boulder KidAdLens" />
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
 <meta name="referrer" content="strict-origin-when-cross-origin" />
@@ -34,35 +35,80 @@
     <span class="kl-brand-title">KidAdLens</span>
   </a>
   <nav class="kl-nav" aria-label="Primary navigation">
-    <a href="index.html" aria-current="page">Findings</a>
-    <a href="stories.html">Stories</a>
-    <a href="app-stores.html">App Stores</a>
-    <a href="network.html">COPPA Trace</a>
-    <a href="safe-apps.html">Safe Apps</a>
-    <a href="report.html">Report an Ad</a>
-    <a href="economy.html">Ad Economy</a>
-    <a href="methods.html">How It Works</a>
-    <a href="progress.html">Progress</a>
-    <a href="alerts.html">Alerts</a>
-    <a href="support.html" class="kl-nav-support">Support Us</a>
+    <a href="safe-apps.html">Excellent Apps</a>
+    <a href="app-stores.html">Browse App Reviews</a>
+    <a href="stories.html">Investigations</a>
+    <a href="report.html">Submit a Screenshot</a>
+    <a href="who-we-are.html">Who We Are</a>
+    <details class="kl-nav-drop">
+      <summary>Research &amp; Data</summary>
+      <div class="kl-nav-menu" role="menu">
+        <a href="datasets.html" role="menuitem">Open Datasets &amp; Charts</a>
+        <a href="index.html#gallery" aria-current="page" role="menuitem">Verified Ad Gallery</a>
+        <a href="network.html" role="menuitem">COPPA Signal Trace</a>
+        <a href="economy.html" role="menuitem">Kids’ Ad Economy</a>
+        <a href="methods.html" role="menuitem">How It Works</a>
+        <a href="progress.html" role="menuitem">Live Colorado Coverage</a>
+        <a href="alerts.html" role="menuitem">Parent Email Alerts</a>
+        <a href="api.html" role="menuitem">API Access</a>
+        <a href="support.html" role="menuitem">Support CU Boulder Research</a>
+      </div>
+    </details>
   </nav>
 </header>
 
 <main class="kl-wrap">
-  <section class="kl-hero">
-    <span class="kl-eyebrow">Independent Child-Safety Investigation</span>
-    <h1>What ads are showing up in your kid’s games — and why.</h1>
+  <section class="kl-hero" style="margin-bottom:2rem;">
+    <span class="kl-eyebrow">Independent CU Boulder Child-Safety Audit</span>
+    <h1>What ads are showing up in your kid’s games—and which apps get it right.</h1>
     <p class="kl-lead">
-      Every ad below was caught inside a children’s game and proven down to the exact automated request
-      that put it on the screen. If we cannot reproduce how an ad got there, we don’t publish it.
+      Every finding below was caught inside a real kids’ game and proven down to the network request that delivered it.
+      If we cannot reproduce how an ad got on screen, we don’t publish it.
     </p>
+  </section>
+
+  <section class="kl-doorway-section" aria-label="Start here">
+    <div class="kl-doorway-grid">
+      <a class="kl-doorway-card" href="safe-apps.html">
+        <div>
+          <div class="kl-doorway-kicker">Parents · Start Here</div>
+          <h2>Excellent Apps</h2>
+          <p>Free kids’ games that cleared 2,000+ clean ad reviews and child-privacy checks.</p>
+        </div>
+        <span class="kl-doorway-cta">See safe apps →</span>
+      </a>
+      <a class="kl-doorway-card" href="app-stores.html">
+        <div>
+          <div class="kl-doorway-kicker">1,000 Core Games</div>
+          <h2>Browse Our App Reviews</h2>
+          <p>Search Google Play and Apple 4+ kids’ apps by audience reach, ads, and privacy.</p>
+        </div>
+        <span class="kl-doorway-cta">Explore app map →</span>
+      </a>
+      <a class="kl-doorway-card" href="report.html">
+        <div>
+          <div class="kl-doorway-kicker">Parent Tip Line</div>
+          <h2>Submit a Screenshot</h2>
+          <p>Spotted a bad ad? Share a device screen image privately with our CU Boulder lab.</p>
+        </div>
+        <span class="kl-doorway-cta">Report an ad →</span>
+      </a>
+      <a class="kl-doorway-card" href="who-we-are.html">
+        <div>
+          <div class="kl-doorway-kicker">CU Boulder CMDI</div>
+          <h2>Who We Are</h2>
+          <p>Meet Dr. Chris Vargo &amp; Shahed Rahman—local-AI computational science for kids.</p>
+        </div>
+        <span class="kl-doorway-cta">Meet the team →</span>
+      </a>
+    </div>
   </section>
 
   <section class="kl-stat-row" aria-label="Headline figures">
     <div class="kl-stat-card">
-      <span class="kl-stat-num" id="stat-cards">16</span>
+      <span class="kl-stat-num" id="stat-cards">51</span>
       <span class="kl-stat-label">Verified inappropriate ads</span>
-      <span class="kl-stat-sub" id="stat-cards-sub">11 in-game captures · 5 verified scale matches</span>
+      <span class="kl-stat-sub" id="stat-cards-sub">In-game captures &amp; byte-verified scale matches</span>
     </div>
     <div class="kl-stat-card">
       <span class="kl-stat-num" id="stat-apps">1,000</span>
@@ -76,16 +122,26 @@
     </div>
   </section>
 
-  <section class="kl-callout" aria-label="Featured investigation Story #1" style="margin:0 0 2rem;">
-    <span class="kl-eyebrow" style="color:#cfb87c;">Featured Release · Known Issue #1 (KI-001)</span>
-    <h2 style="margin-top:0.25rem;">The Broken Child-Safety Switch Inside AppLovin’s Ad Exchange</h2>
+  <section class="kl-section" style="margin:0 0 2.25rem;" aria-label="Key shareable finding chart">
+    <div data-kl-chart="cpm-paradox"></div>
+    <p style="margin:0.65rem 0 0;font-size:0.86rem;color:var(--ink-muted);">
+      Need charts for a presentation or CSV tables for research?
+      <a href="datasets.html" style="color:var(--accent-blue);font-weight:700;">Open all 4 shareable charts, CSV/JSON datasets &amp; codebook →</a>
+      <span>(Aggregate research figures only — no individual ad-event logs released.)</span>
+    </p>
+  </section>
+
+  <section class="kl-callout" aria-label="Published investigations Stories 1 to 3" style="margin:0 0 2rem;">
+    <span class="kl-eyebrow" style="color:#cfb87c;">Three Published Investigations · KI-001 · KI-002 · KI-003</span>
+    <h2 style="margin-top:0.25rem;">AppLovin, Unity LevelPlay &amp; Google AdMob—How Adult Ads Reach Kids’ Games</h2>
     <p>
-      In 304 controlled tests across 34 audited iOS apps, AppLovin’s own server blocked 100% of ads when its real child-safety flag (<code>aru=true</code>) arrived — admitting verbatim that its exchange <em>“does not follow age rules.”</em> Yet AppLovin deleted that developer switch in SDK v13 while running zero App Store age checks.
+      Read our three byte-verified CU Boulder investigative reports documenting broken child-safety switches across
+      AppLovin MAX &amp; Exchange, Unity LevelPlay &amp; Kayzen DSP, and Google AdMob on Teacher Approved toddler apps—complete
+      with one-click parent and FTC complaint templates.
     </p>
     <div style="margin-top:1rem;display:flex;flex-wrap:wrap;gap:0.75rem;align-items:center;">
-      <a class="kl-btn-gold" href="stories.html">Read Story #1 &amp; Take Action →</a>
-      <a class="kl-btn-outline-light" href="safe-apps.html">See Audited Safe Free Kids’ Apps</a>
-      <a class="kl-btn-outline-light" href="report.html">Report a Bad Ad (Device Screens Only)</a>
+      <a class="kl-btn-gold" href="stories.html">Read All 3 Investigations →</a>
+      <a class="kl-btn-outline-light" href="datasets.html">Download Charts &amp; Open Datasets</a>
     </div>
   </section>
 

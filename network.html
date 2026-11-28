@@ -24,7 +24,7 @@
 <link rel="sitemap" type="application/xml" href="https://chrisjvargo.com/kidadlens/sitemap.xml" />
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "KidAdLens — Independent Kids’ App Ad Safety Monitor", "url": "https://chrisjvargo.com/kidadlens/", "description": "Independent University of Colorado Boulder investigation exposing gambling, alcohol, cannabis, loan, and explicit ads inside 4+ and Everyone-rated kids’ games — with verified network proof and safe app alternatives.", "publisher": {"@type": "EducationalOrganization", "name": "KidAdLens — University of Colorado Boulder (CMDI / APRD)", "url": "https://chrisjvargo.com/kidadlens/", "email": "mailto:kidadlens@colorado.edu", "parentOrganization": {"@type": "CollegeOrUniversity", "name": "University of Colorado Boulder", "url": "https://www.colorado.edu/"}}, "inLanguage": "en-US"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "KidAdLens Home", "item": "https://chrisjvargo.com/kidadlens/"}, {"@type": "ListItem", "position": 2, "name": "COPPA Ad Network Supply-Chain Trace", "item": "https://chrisjvargo.com/kidadlens/network.html"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "COPPA Ad Network Supply-Chain Trace — AppLovin, Unity & Google AdMob | KidAdLens", "description": "Interactive hop-by-hop trace showing how adult ads travel from kids’ games through AppLovin MAX, Unity LevelPlay, Google AdMob, and programmatic ad buyers.", "url": "https://chrisjvargo.com/kidadlens/network.html", "creator": {"@type": "EducationalOrganization", "name": "KidAdLens — University of Colorado Boulder (CMDI / APRD)", "url": "https://chrisjvargo.com/kidadlens/", "email": "mailto:kidadlens@colorado.edu", "parentOrganization": {"@type": "CollegeOrUniversity", "name": "University of Colorado Boulder", "url": "https://www.colorado.edu/"}}, "spatialCoverage": {"@type": "Place", "name": "Colorado, United States"}, "variableMeasured": ["41 byte-verified inappropriate in-app ad captures", "COPPA child-directed wire signal compliance", "Mobile ad auction CPM clearing prices"], "isAccessibleForFree": true, "distribution": {"@type": "DataDownload", "encodingFormat": "text/html", "contentUrl": "https://chrisjvargo.com/kidadlens/api.html"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "COPPA Ad Network Supply-Chain Trace — AppLovin, Unity & Google AdMob | KidAdLens", "description": "Interactive hop-by-hop trace showing how adult ads travel from kids’ games through AppLovin MAX, Unity LevelPlay, Google AdMob, and programmatic ad buyers.", "url": "https://chrisjvargo.com/kidadlens/network.html", "creator": {"@type": "EducationalOrganization", "name": "KidAdLens — University of Colorado Boulder (CMDI / APRD)", "url": "https://chrisjvargo.com/kidadlens/", "email": "mailto:kidadlens@colorado.edu", "parentOrganization": {"@type": "CollegeOrUniversity", "name": "University of Colorado Boulder", "url": "https://www.colorado.edu/"}}, "spatialCoverage": {"@type": "Place", "name": "Colorado, United States"}, "variableMeasured": ["56 byte-verified inappropriate in-app ad captures", "COPPA child-directed wire signal compliance", "Mobile ad auction CPM clearing prices"], "isAccessibleForFree": true, "distribution": {"@type": "DataDownload", "encodingFormat": "text/html", "contentUrl": "https://chrisjvargo.com/kidadlens/api.html"}}</script>
 </head>
 <body class="kl-editorial">
 
@@ -34,17 +34,25 @@
     <span class="kl-brand-title">KidAdLens</span>
   </a>
   <nav class="kl-nav" aria-label="Primary navigation">
-    <a href="index.html">Findings</a>
-    <a href="stories.html">Stories</a>
-    <a href="app-stores.html">App Stores</a>
-    <a href="network.html" aria-current="page">COPPA Trace</a>
-    <a href="safe-apps.html">Safe Apps</a>
-    <a href="report.html">Report an Ad</a>
-    <a href="economy.html">Ad Economy</a>
-    <a href="methods.html">How It Works</a>
-    <a href="progress.html">Progress</a>
-    <a href="alerts.html">Alerts</a>
-    <a href="support.html" class="kl-nav-support">Support Us</a>
+    <a href="safe-apps.html">Excellent Apps</a>
+    <a href="app-stores.html">Browse App Reviews</a>
+    <a href="stories.html">Investigations</a>
+    <a href="report.html">Submit a Screenshot</a>
+    <a href="who-we-are.html">Who We Are</a>
+    <details class="kl-nav-drop">
+      <summary>Research &amp; Data</summary>
+      <div class="kl-nav-menu" role="menu">
+        <a href="datasets.html" role="menuitem">Open Datasets &amp; Charts</a>
+        <a href="index.html#gallery" role="menuitem">Verified Ad Gallery</a>
+        <a href="network.html" aria-current="page" role="menuitem">COPPA Signal Trace</a>
+        <a href="economy.html" role="menuitem">Kids’ Ad Economy</a>
+        <a href="methods.html" role="menuitem">How It Works</a>
+        <a href="progress.html" role="menuitem">Live Colorado Coverage</a>
+        <a href="alerts.html" role="menuitem">Parent Email Alerts</a>
+        <a href="api.html" role="menuitem">API Access</a>
+        <a href="support.html" role="menuitem">Support CU Boulder Research</a>
+      </div>
+    </details>
   </nav>
 </header>
 
@@ -53,30 +61,34 @@
     <span class="kl-eyebrow">Confirmed-Positive Child-Safety Signal Forensics</span>
     <h1>Follow the kids’ safety flag — and see exactly who ignored or turned it off.</h1>
     <p class="kl-lead kl-lead-wide" id="net-narrative-lead">
-      Loading verified child-safety breakdown across all confirmed inappropriate ads…
+      So far, we have caught <strong>11 kids’ apps</strong> delivering <strong>51 verified gambling, alcohol, loan, or adult ads</strong>
+      across <strong>2,595 confirmed impressions</strong>. <strong>2 apps</strong> left the kids’ safety flag turned off, while
+      <strong>9 iOS games</strong> ship <strong>AppLovin SDK v13</strong>, which removed the child-safety switch (<code>aru</code>)
+      and cleared <strong>2,357</strong> adult fills across <strong>6 ad-buying brokers</strong> with zero server-side 4+ age gating.
+      <a href="stories.html" style="font-weight:700;color:#b42318;">Read Story #1 &amp; take action →</a>
     </p>
   </section>
 
-  <section class="kl-stat-row" aria-label="COPPA trace summary" style="margin:1.5rem 0 2rem;">
+  <section class="kl-stat-row kl-net-stats" aria-label="COPPA trace summary" style="margin:1.5rem 0 2rem;">
     <div class="kl-stat-card">
-      <span class="kl-stat-num" id="net-stat-chains">—</span>
+      <span class="kl-stat-num" id="net-stat-chains">67</span>
       <span class="kl-stat-label">Confirmed bad-ad paths</span>
-      <span class="kl-stat-sub" id="net-stat-chains-sub">Loading verified paths…</span>
+      <span class="kl-stat-sub" id="net-stat-chains-sub">51 verified bad ads across 11 kids’ apps</span>
     </div>
     <div class="kl-stat-card">
-      <span class="kl-stat-num" id="net-stat-occ">—</span>
+      <span class="kl-stat-num" id="net-stat-occ">2,595×</span>
       <span class="kl-stat-label">Times caught on kids’ screens</span>
       <span class="kl-stat-sub">Confirmed deliveries driving line thickness below</span>
     </div>
     <div class="kl-stat-card" style="border-top:3px solid #b42318;">
-      <span class="kl-stat-num" id="net-stat-ignored" style="color:#b42318;">—</span>
+      <span class="kl-stat-num" id="net-stat-ignored" style="color:#b42318;">9 apps · 55 paths</span>
       <span class="kl-stat-label">SDK v13 safety-switch trap</span>
-      <span class="kl-stat-sub" id="net-stat-ignored-sub">AppLovin SDK v13 removed child switch; zero 4+/&lt;13 gating</span>
+      <span class="kl-stat-sub" id="net-stat-ignored-sub">2,357× fills via AppLovin SDK v13 safety-switch trap (zero 4+/&lt;13 gating)</span>
     </div>
     <div class="kl-stat-card" style="border-top:3px solid #b42318;">
-      <span class="kl-stat-num" id="net-stat-false" style="color:#b42318;">—</span>
+      <span class="kl-stat-num" id="net-stat-false" style="color:#b42318;">2 apps · 12 paths</span>
       <span class="kl-stat-label">Kids’ flag turned OFF by app</span>
-      <span class="kl-stat-sub" id="net-stat-false-sub">App sent ad requests as adult or gatekeeper overrode safety</span>
+      <span class="kl-stat-sub" id="net-stat-false-sub">238× deliveries after the app left the kids’ flag OFF</span>
     </div>
   </section>
 
@@ -137,7 +149,13 @@
   <section id="net-graph-view" aria-label="Interactive COPPA Supply-Chain Flow Graph">
     <div class="kl-graph-shell">
       <div class="kl-graph-canvas" id="kl-graph-canvas">
-        <div class="kl-stage-headers" id="kl-stage-headers"></div>
+        <div class="kl-stage-headers" id="kl-stage-headers">
+          <div class="kl-stage-head"><span class="kl-stage-title">1. Kids’ App</span><span class="kl-stage-sub">Store age rating &amp; safety flag</span></div>
+          <div class="kl-stage-head"><span class="kl-stage-title">2. Ad Gatekeeper</span><span class="kl-stage-sub">In-app ad manager (mediation)</span></div>
+          <div class="kl-stage-head"><span class="kl-stage-title">3. Ad Exchange</span><span class="kl-stage-sub">Runs the split-second auction</span></div>
+          <div class="kl-stage-head"><span class="kl-stage-title">4. Ad Buyer</span><span class="kl-stage-sub">Broker bidding for the slot</span></div>
+          <div class="kl-stage-head"><span class="kl-stage-title">5. Bad Ad Shown</span><span class="kl-stage-sub">Verified harmful ad kids saw</span></div>
+        </div>
         <div class="kl-graph-inner" id="kl-graph-inner">
           <svg class="kl-graph-svg" id="kl-graph-svg" role="img" aria-label="Confirmed-positive COPPA signal supply-chain flow graph"></svg>
           <div class="kl-node-layer" id="kl-node-layer"></div>

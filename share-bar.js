@@ -103,7 +103,7 @@
         { key: "linkedin", label: "LinkedIn", title: "Share on LinkedIn", href: "https://www.linkedin.com/sharing/share-offsite/?url=" + encodeURIComponent(url), external: true },
         { key: "reddit", label: "Reddit", title: "Share on Reddit", href: "https://www.reddit.com/submit?url=" + encodeURIComponent(url) + "&title=" + encodeURIComponent(title), external: true },
         { key: "whatsapp", label: "WhatsApp", title: "Share via WhatsApp", href: "https://wa.me/?text=" + encodeURIComponent(combined), external: true },
-        { key: "sms", label: "SMS", title: "Share via text message", href: "sms:?&body=" + encodeURIComponent(combined), external: false },
+        { key: "sms", label: "SMS", title: "Share via SMS text message", href: "sms:?&body=" + encodeURIComponent(combined), external: false },
         { key: "email", label: "Email", title: "Share via email", href: "mailto:?subject=" + encodeURIComponent(title) + "&body=" + encodeURIComponent(text + "\n\n" + url), external: false }
       ]
     };
