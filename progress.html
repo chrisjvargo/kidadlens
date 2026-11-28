@@ -16,6 +16,7 @@
 <meta name="twitter:description" content="Continuous Colorado kids' app coverage, sampling tiers, throughput, and system health from CU Boulder CMDI." />
 <meta name="twitter:image" content="https://chrisjvargo.com/kidadlens/img/og/og-default.png" />
 <link rel="stylesheet" href="kidadlens-editorial.css" />
+<script src="kidadlens-charts.js" defer></script>
 <style>
   .prog-bar-outer { background: #2b2d33; border-radius: 999px; height: 14px; overflow: hidden; margin: 1rem 0 0.5rem; }
   .prog-bar-inner { background: linear-gradient(90deg, #cfb87c, #e6d29c); height: 100%; border-radius: 999px; transition: width 0.4s ease; }
@@ -67,44 +68,42 @@
 
 <main class="kl-wrap">
   <section class="kl-hero">
-    <span class="kl-eyebrow">Live Colorado Coverage, Sampling &amp; Telemetry</span>
-    <h1>Continuous Colorado Kids’ App Coverage</h1>
+    <span class="kl-eyebrow">Live Colorado Coverage, Sampling &amp; Health</span>
+    <h1>Live Colorado kids’ app coverage.</h1>
     <p class="kl-lead">
-      KidAdLens is an ongoing public-interest monitor, not a one-time finite audit. We track
-      <strong>Colorado kids’ app coverage</strong>, <strong>graduated safe apps</strong>,
-      <strong>verified inappropriate creatives</strong>, and <strong>COPPA code investigations</strong>—alongside
-      live screening throughput and system health across our
-      <a href="methods.html#colorado-coverage" style="color:#175cd3;font-weight:700;">three-tier Colorado sampling program</a>.
+      We check kids’ apps in Colorado every week, not just once. Track how much of the Colorado kids’ app market we cover,
+      which free games pass our safety bar, and how healthy our CU Boulder lab systems are right now
+      (<a href="methods.html#colorado-coverage" style="color:#175cd3;font-weight:700;">see our 3-tier method →</a>).
     </p>
   </section>
 
   <section class="kl-callout" style="margin-top:0;">
     <div style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:0.5rem;">
       <h2 style="margin:0;">Colorado Kids’ App Exposure Coverage</h2>
-      <strong id="pr-pct" style="font-size:1.75rem;font-variant-numeric:tabular-nums;">—%</strong>
+      <strong id="pr-pct" style="font-size:1.75rem;font-variant-numeric:tabular-nums;">50.33%</strong>
     </div>
-    <div class="prog-bar-outer"><div class="prog-bar-inner" id="pr-bar" style="width:0%;"></div></div>
-    <p id="pr-sub" style="font-size:0.9rem;margin-top:0.5rem;">Loading live Colorado coverage &amp; pipeline status…</p>
+    <div class="prog-bar-outer"><div class="prog-bar-inner" id="pr-bar" style="width:50.33%;"></div></div>
+    <p id="pr-sub" style="font-size:0.9rem;margin-top:0.5rem;">Continuous Colorado 3-tier monitoring · Active CU Boulder verification across Android and iOS kids’ apps.</p>
   </section>
 
   <section class="kl-stat-row" aria-label="Core Colorado mission KPIs">
     <div class="kl-stat-card">
-      <span class="kl-stat-num" id="pr-co-cov">—%</span>
+      <span class="kl-stat-num" id="pr-co-cov">50.33%</span>
       <span class="kl-stat-label">CO Kid App Coverage</span>
       <span class="kl-stat-sub" id="pr-co-cov-sub">Weighted by Colorado child installs</span>
     </div>
     <div class="kl-stat-card">
-      <span class="kl-stat-num" id="pr-grad-cnt" style="color:#067647;">—</span>
+      <span class="kl-stat-num" id="pr-grad-cnt" style="color:#067647;">2</span>
       <span class="kl-stat-label">Graduated Safe Apps</span>
       <span class="kl-stat-sub" id="pr-grad-sub">2,000+ clean ads &amp; conduct verified · <a href="safe-apps.html" style="color:#175cd3;">view →</a></span>
     </div>
     <div class="kl-stat-card">
-      <span class="kl-stat-num" id="pr-pos-cnt" style="color:#b42318;">—</span>
+      <span class="kl-stat-num" id="pr-pos-cnt" style="color:#b42318;">56</span>
       <span class="kl-stat-label">Verified Inappropriate Ads</span>
       <span class="kl-stat-sub" id="pr-pos-sub">Confirmed in kids’ games · <a href="index.html#gallery" style="color:#175cd3;">evidence →</a></span>
     </div>
     <div class="kl-stat-card">
-      <span class="kl-stat-num" id="pr-coppa-cnt">—</span>
+      <span class="kl-stat-num" id="pr-coppa-cnt">294</span>
       <span class="kl-stat-label">COPPA Code Investigations</span>
       <span class="kl-stat-sub" id="pr-coppa-sub">Deep binary &amp; privacy audits completed</span>
     </div>
@@ -113,23 +112,23 @@
   <section class="kl-section" style="margin-top:1.5rem;" aria-label="Live throughput and system health">
     <div class="kl-section-head">
       <h2>Live Throughput &amp; System Health</h2>
-      <p>Real-time screening velocity, deduplication efficiency, byte-parity verification, and automated health checks.</p>
+      <p>Real-time screening speed, deduplication savings, byte-parity checks, and automated health checks.</p>
     </div>
-    <div class="kl-stat-row" style="margin-top:0.75rem;">
-      <div class="kl-stat-card">
-        <span class="kl-stat-num" id="pr-rate">—</span>
-        <span class="kl-stat-label">Screening Throughput</span>
-        <span class="kl-stat-sub" id="pr-done-cnt">—</span>
+    <div class="kl-ops-grid">
+      <div class="kl-ops-card">
+        <span class="kl-ops-val" id="pr-rate">—</span>
+        <span class="kl-ops-label">Screening Throughput</span>
+        <span class="kl-ops-sub" id="pr-done-cnt">Updating live rate…</span>
       </div>
-      <div class="kl-stat-card">
-        <span class="kl-stat-num" id="pr-parity-num">—</span>
-        <span class="kl-stat-label">Byte-Verified Apps</span>
-        <span class="kl-stat-sub" id="pr-parity-cnt">—</span>
+      <div class="kl-ops-card">
+        <span class="kl-ops-val" id="pr-parity-num">561</span>
+        <span class="kl-ops-label">Byte-Verified Apps</span>
+        <span class="kl-ops-sub" id="pr-parity-cnt">100% request &amp; response byte parity</span>
       </div>
-      <div class="kl-stat-card">
-        <span class="kl-stat-num" id="pr-health-status" style="color:#067647;">—</span>
-        <span class="kl-stat-label">Automated System Health</span>
-        <span class="kl-stat-sub" id="pr-health-sub">Checking live audit &amp; portal status…</span>
+      <div class="kl-ops-card">
+        <span class="kl-ops-val" id="pr-health-status" style="color:#067647;">10/10 PASS</span>
+        <span class="kl-ops-label">Automated System Health</span>
+        <span class="kl-ops-sub" id="pr-health-sub">Checking live audit &amp; portal status…</span>
       </div>
     </div>
   </section>
@@ -144,23 +143,24 @@
         (<a href="methods.html#colorado-coverage" style="color:#175cd3;font-weight:700;">read full methodology →</a>).
       </p>
     </div>
-    <div class="kl-stat-row" style="margin-top:0.75rem;">
-      <div class="kl-stat-card">
-        <span class="kl-stat-num" id="pr-co-t1">2,000</span>
-        <span class="kl-stat-label">Tier 1 · Monthly (25k+ CO installs)</span>
-        <span class="kl-stat-sub" id="pr-co-t1-sub">Colorado Privacy Act benchmark · 1,000 ads/mo + code diff</span>
+    <div class="kl-ops-grid">
+      <div class="kl-ops-card">
+        <span class="kl-ops-val" id="pr-co-t1">2,000</span>
+        <span class="kl-ops-label">Tier 1 · Monthly (25k+ CO installs)</span>
+        <span class="kl-ops-sub" id="pr-co-t1-sub">Colorado Privacy Act benchmark · 1,000 ads/mo + code diff</span>
       </div>
-      <div class="kl-stat-card">
-        <span class="kl-stat-num" id="pr-co-t2">8,000</span>
-        <span class="kl-stat-label">Tier 2 · Quarterly + On Update</span>
-        <span class="kl-stat-sub" id="pr-co-t2-sub">5k–25k CO installs · instant re-check when app updates</span>
+      <div class="kl-ops-card">
+        <span class="kl-ops-val" id="pr-co-t2">8,000</span>
+        <span class="kl-ops-label">Tier 2 · Quarterly + On Update</span>
+        <span class="kl-ops-sub" id="pr-co-t2-sub">5k–25k CO installs · instant re-check when app updates</span>
       </div>
-      <div class="kl-stat-card">
-        <span class="kl-stat-num" id="pr-co-t3">4,800/yr</span>
-        <span class="kl-stat-label">Tier 3 · Rotating CO Sample</span>
-        <span class="kl-stat-sub" id="pr-co-t3-sub">400/mo Colorado-weighted sample · auto-promotes on spikes</span>
+      <div class="kl-ops-card">
+        <span class="kl-ops-val" id="pr-co-t3">4,800/yr</span>
+        <span class="kl-ops-label">Tier 3 · Rotating CO Sample</span>
+        <span class="kl-ops-sub" id="pr-co-t3-sub">400/mo Colorado-weighted sample · auto-promotes on spikes</span>
       </div>
     </div>
+    <div data-kl-chart="colorado-tiers" style="margin-top:1.25rem;"></div>
   </section>
 
   <section class="kl-section" style="margin-top:1.75rem;">
@@ -194,6 +194,8 @@
       <a href="methods.html">How It Works</a>
       <a href="progress.html">Progress</a>
       <a href="alerts.html">Alerts</a>
+      <a href="datasets.html">Open Datasets</a>
+      <a href="who-we-are.html">Who We Are</a>
       <a href="api.html">API Access</a>
       <a href="https://chrisjvargo.com/privacy">Privacy Policy</a>
       <a href="https://chrisjvargo.com/tos">Terms of Service</a>

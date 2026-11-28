@@ -4630,6 +4630,42 @@ body.kl-edit-active {
 #net-narrative-lead { min-height: 5.6em; }
 .kl-net-controls { min-height: 155px; }
 #alerts-signed-out { min-height: 240px; }
+[data-kl-chart] { min-height: 360px; }
+.kl-ops-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 1rem;
+  margin-top: 0.75rem;
+}
+.kl-ops-card {
+  background: var(--surface);
+  border: 1px solid var(--border);
+  border-radius: var(--radius);
+  padding: 1.15rem 1.3rem;
+  box-shadow: var(--shadow-sm);
+}
+.kl-ops-val {
+  display: block;
+  font-size: clamp(1.45rem, 2.2vw, 1.85rem);
+  font-weight: 750;
+  letter-spacing: -0.025em;
+  line-height: 1.15;
+  color: var(--ink);
+  font-variant-numeric: tabular-nums;
+}
+.kl-ops-label {
+  display: block;
+  margin-top: 0.35rem;
+  font-size: 0.9rem;
+  font-weight: 650;
+  color: var(--ink);
+}
+.kl-ops-sub {
+  display: block;
+  margin-top: 0.2rem;
+  font-size: 0.81rem;
+  color: var(--ink-subtle);
+}
 @media (max-width: 420px) {
   .kl-chart-card { padding: 1rem 0.95rem; }
   .kl-ethics-banner { padding: 0.95rem 1rem; }

@@ -434,7 +434,10 @@
 
   function renderColoradoTiers(el, prog) {
     var ov = (prog && prog.overall) || {};
-    var covPct = Number(ov.co_kid_app_coverage_pct || 50.33);
+    var kp = (prog && prog.kpis) || {};
+    var covPct = Number(kp.co_kid_app_coverage_pct != null ? kp.co_kid_app_coverage_pct : (ov.co_kid_app_coverage_pct || 50.33));
+    var percSkips = kp.perceptual_skips_live != null ? kp.perceptual_skips_live : (ov.perceptual_skips_live || 125160);
+    var coppaDone = kp.coppa_code_investigations_done != null ? kp.coppa_code_investigations_done : (ov.coppa_code_investigations_done || 294);
     var items = [
       {
         label: "Colorado Kid App Exposure Covered",
@@ -444,7 +447,7 @@
       },
       {
         label: "Exact + Visual Dedup Efficiency",
-        sub: fmtNum(ov.perceptual_skips_live || 125160) + " visual skips stretch fixed CU Boulder GPU capacity",
+        sub: fmtNum(percSkips) + " visual skips stretch fixed CU Boulder GPU capacity",
         value: Number(ov.memo_short_circuit_pct || 73.1),
         color: "#175cd3",
       },
@@ -456,8 +459,8 @@
       },
       {
         label: "Deep COPPA Binary Investigations",
-        sub: fmtNum(ov.coppa_code_investigations_done || 294) + " static SDK & child-flag audits completed",
-        value: Math.round(((ov.coppa_code_investigations_done || 294) / 1000) * 1000) / 10,
+        sub: fmtNum(coppaDone) + " static SDK & child-flag audits completed",
+        value: Math.round((coppaDone / 1000) * 1000) / 10,
         color: "#8f7430",
       },
     ];
