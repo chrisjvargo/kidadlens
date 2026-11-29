@@ -18,11 +18,34 @@
 
   var SVG_NS = "http://www.w3.org/2000/svg";
   var NODE_W = 212;
-  var NODE_H = 74;
+  var NODE_H = 68;
   var COL_GAP = 42;
   var PAD_X = 22;
-  var PAD_Y = 24;
-  var ROW_GAP = 16;
+  var PAD_Y = 20;
+  var ROW_GAP = 12;
+
+  function harmOutcomeBucket(catLabel) {
+    var s = String(catLabel || "").toLowerCase();
+    if (s.indexOf("slot cash") >= 0) {
+      return { id: "harm:slot_cash_lure", label: "Slot Cash Lures", short: "Cash-out slot bait", chip: "17+ CASH LURE" };
+    }
+    if (s.indexOf("loan") >= 0 || s.indexOf("credit") >= 0 || s.indexOf("crypto") >= 0 || s.indexOf("deceptive") >= 0) {
+      return { id: "harm:finance_credit", label: "Loans, Credit & Crypto", short: "Installment, credit & scam bait", chip: "18+ FINANCE" };
+    }
+    if (s.indexOf("social") >= 0) {
+      return { id: "harm:social_13plus", label: "13+ Social & Shopping", short: "TikTok & Meta Reels", chip: "13+ SOCIAL" };
+    }
+    if (s.indexOf("casino") >= 0 || s.indexOf("sweepstakes") >= 0) {
+      return { id: "harm:online_casino", label: "Online & Sweepstakes Casino", short: "Real-money & sweepstakes slots", chip: "18+/21+ CASINO" };
+    }
+    if (s.indexOf("betting") >= 0 || s.indexOf("sports") >= 0) {
+      return { id: "harm:sports_betting", label: "Sports Betting", short: "Sportsbook wagering apps", chip: "21+ BETTING" };
+    }
+    if (s.indexOf("cannabis") >= 0 || s.indexOf("tobacco") >= 0 || s.indexOf("vape") >= 0 || s.indexOf("alcohol") >= 0) {
+      return { id: "harm:substances", label: "Alcohol, Cannabis & Vape", short: "21+ age-restricted products", chip: "21+ RESTRICTED" };
+    }
+    return { id: "harm:mature_adult", label: "Adult, AI Chat & Mature", short: "17+ mature & explicit content", chip: "17+ MATURE" };
+  }
 
   function esc(s) {
     return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
@@ -98,8 +121,23 @@
       if (STATE.focus) {
         var f = STATE.focus;
         if (f.type === "card" && ch.card_id !== f.id) return false;
-        if (f.type === "node" && (ch.node_ids || []).indexOf(f.id) < 0) return false;
-        if (f.type === "edge" && (ch.edge_ids || []).indexOf(f.id) < 0) return false;
+        if (f.type === "node") {
+          if (String(f.id || "").indexOf("harm:") === 0) {
+            if (harmOutcomeBucket(ch.category_label).id !== f.id) return false;
+          } else if ((ch.node_ids || []).indexOf(f.id) < 0) {
+            return false;
+          }
+        }
+        if (f.type === "edge") {
+          if (String(f.id || "").indexOf("->harm:") >= 0) {
+            var parts = String(f.id).split("->");
+            var srcId = parts[0];
+            var dstHarm = parts[1];
+            if ((ch.node_ids || []).indexOf(srcId) < 0 || harmOutcomeBucket(ch.category_label).id !== dstHarm) return false;
+          } else if ((ch.edge_ids || []).indexOf(f.id) < 0) {
+            return false;
+          }
+        }
       }
       return true;
     });
@@ -113,18 +151,81 @@
 
     var focusMode = STATE.focus ? STATE.focus.mode : "full";
     var focusId = STATE.focus ? STATE.focus.id : null;
-    var focusStage = focusId && nodeMap[focusId] ? nodeMap[focusId].stage : null;
+    var focusStage = null;
+    if (focusId) {
+      if (String(focusId).indexOf("harm:") === 0) focusStage = 4;
+      else if (nodeMap[focusId]) focusStage = nodeMap[focusId].stage;
+    }
 
-    var visNodeOcc = {};
-    var visNodeChains = {};
-    var visEdgeOcc = {};
-    var visEdgeChains = {};
+    var visNodes = {};
+    var visEdges = {};
+
+    function ensureHarmNode(ch, crNode) {
+      var b = harmOutcomeBucket(ch.category_label);
+      if (!visNodes[b.id]) {
+        visNodes[b.id] = {
+          id: b.id,
+          stage: 4,
+          role: "Harm Category Outcome",
+          label: b.label,
+          subtitle: b.short,
+          category_label: b.chip,
+          is_harm_group: true,
+          is_painpoint: false,
+          telemetry_boundary: false,
+          signal_state: "downstream_after_break",
+          signal_in: "Adult/restricted creative delivered to kids’ screen",
+          signal_out: "Verified harmful ad caught inside kids’ game",
+          occurrences: 0,
+          vis_occurrences: 0,
+          vis_chain_ids: [],
+          chain_ids: [],
+          card_ids: [],
+          cards_count: 0,
+          sample_thumbs: [],
+          brands: [],
+          wire_signals: [],
+          wire_hosts: [],
+          receipts: [],
+          _cardSet: {},
+          _brandSet: {},
+          _hostSet: {},
+        };
+      }
+      var hn = visNodes[b.id];
+      hn.occurrences += ch.occurrences;
+      hn.vis_occurrences += ch.occurrences;
+      hn.vis_chain_ids.push(ch.chain_id);
+      hn.chain_ids.push(ch.chain_id);
+      if (ch.card_id && !hn._cardSet[ch.card_id]) {
+        hn._cardSet[ch.card_id] = true;
+        hn.card_ids.push(ch.card_id);
+        hn.cards_count = hn.card_ids.length;
+        if (ch.image_path && hn.sample_thumbs.length < 3) {
+          hn.sample_thumbs.push({ src: ch.image_path, brand: ch.brand || "" });
+        }
+      }
+      if (ch.brand && !hn._brandSet[ch.brand]) {
+        hn._brandSet[ch.brand] = true;
+        hn.brands.push(ch.brand);
+      }
+      if (crNode && crNode.wire_hosts) {
+        crNode.wire_hosts.forEach(function (h) {
+          if (h && !hn._hostSet[h]) {
+            hn._hostSet[h] = true;
+            hn.wire_hosts.push(h);
+          }
+        });
+      }
+      return hn;
+    }
 
     chains.forEach(function (ch) {
       var nids = ch.node_ids || [];
       var eids = ch.edge_ids || [];
       var blameN = new Set(ch.blame_node_ids || []);
       var blameE = new Set(ch.blame_edge_ids || []);
+      var mappedByRaw = {};
 
       nids.forEach(function (nid) {
         var n = nodeMap[nid];
@@ -133,42 +234,82 @@
           if (focusMode === "upstream" && n.stage > focusStage) return;
           if (focusMode === "downstream" && n.stage < focusStage) return;
         }
+        if (n.stage === 4) {
+          var b = harmOutcomeBucket(ch.category_label);
+          if (focusMode === "painpoints" && !blameN.has(nid) && b.id !== focusId) return;
+          var hn = ensureHarmNode(ch, n);
+          mappedByRaw[nid] = hn.id;
+          return;
+        }
         if (focusMode === "painpoints" && !blameN.has(nid) && nid !== focusId) return;
-        visNodeOcc[nid] = (visNodeOcc[nid] || 0) + ch.occurrences;
-        (visNodeChains[nid] = visNodeChains[nid] || []).push(ch.chain_id);
+        if (!visNodes[nid]) {
+          visNodes[nid] = Object.assign({}, n, {
+            vis_occurrences: 0,
+            vis_chain_ids: [],
+          });
+        }
+        visNodes[nid].vis_occurrences += ch.occurrences;
+        visNodes[nid].vis_chain_ids.push(ch.chain_id);
+        mappedByRaw[nid] = nid;
       });
 
       eids.forEach(function (eid) {
         var e = edgeMap[eid];
         if (!e) return;
-        if (!visNodeOcc[e.from] || !visNodeOcc[e.to]) return;
+        var src = mappedByRaw[e.from];
+        var dst = mappedByRaw[e.to];
+        if (!src || !dst || !visNodes[src] || !visNodes[dst]) return;
         if (focusMode === "painpoints" && !blameE.has(eid)) return;
-        visEdgeOcc[eid] = (visEdgeOcc[eid] || 0) + ch.occurrences;
-        (visEdgeChains[eid] = visEdgeChains[eid] || []).push(ch.chain_id);
+        var foldedId = dst.indexOf("harm:") === 0 ? (src + "->" + dst) : eid;
+        if (!visEdges[foldedId]) {
+          visEdges[foldedId] = Object.assign({}, e, {
+            id: foldedId,
+            from: src,
+            to: dst,
+            vis_occurrences: 0,
+            vis_chain_ids: [],
+            card_ids: [],
+            cards_count: 0,
+            _cardSet: {},
+          });
+        }
+        var fe = visEdges[foldedId];
+        fe.vis_occurrences += ch.occurrences;
+        fe.vis_chain_ids.push(ch.chain_id);
+        if (e.is_painpoint) fe.is_painpoint = true;
+        if (ch.card_id && !fe._cardSet[ch.card_id]) {
+          fe._cardSet[ch.card_id] = true;
+          fe.card_ids.push(ch.card_id);
+          fe.cards_count = fe.card_ids.length;
+        }
       });
     });
 
-    var nodes = Object.keys(visNodeOcc).map(function (nid) {
-      return Object.assign({}, nodeMap[nid], {
-        vis_occurrences: visNodeOcc[nid],
-        vis_chain_ids: visNodeChains[nid] || [],
-      });
+    var nodes = Object.keys(visNodes).map(function (nid) {
+      var n = visNodes[nid];
+      if (n.is_harm_group) {
+        var bCount = n.brands.length;
+        var sampleB = n.brands.slice(0, 3).join(", ") + (bCount > 3 ? " +" + (bCount - 3) + " more" : "");
+        n.subtitle = n.cards_count + " verified ad" + (n.cards_count === 1 ? "" : "s") + (sampleB ? " · " + sampleB : "");
+        n.wire_signals = [
+          n.cards_count + " distinct confirmed harmful creatives across " + bCount + " advertiser brand" + (bCount === 1 ? "" : "s"),
+          "Advertisers: " + n.brands.slice(0, 8).join(", ") + (bCount > 8 ? " (+" + (bCount - 8) + " more)" : ""),
+        ];
+      }
+      return n;
     });
 
     var outTotals = {};
-    Object.keys(visEdgeOcc).forEach(function (eid) {
-      var e = edgeMap[eid];
-      outTotals[e.from] = (outTotals[e.from] || 0) + visEdgeOcc[eid];
+    Object.keys(visEdges).forEach(function (eid) {
+      var e = visEdges[eid];
+      outTotals[e.from] = (outTotals[e.from] || 0) + e.vis_occurrences;
     });
 
-    var edges = Object.keys(visEdgeOcc).map(function (eid) {
-      var e = edgeMap[eid];
+    var edges = Object.keys(visEdges).map(function (eid) {
+      var e = visEdges[eid];
       var denom = Math.max(1, outTotals[e.from] || 1);
-      return Object.assign({}, e, {
-        vis_occurrences: visEdgeOcc[eid],
-        vis_share_pct: Math.round((1000 * visEdgeOcc[eid]) / denom) / 10,
-        vis_chain_ids: visEdgeChains[eid] || [],
-      });
+      e.vis_share_pct = Math.round((1000 * e.vis_occurrences) / denom) / 10;
+      return e;
     });
 
     return { nodes: nodes, edges: edges };
@@ -246,10 +387,12 @@
   function renderStageHeaders() {
     var el = document.getElementById("kl-stage-headers");
     if (!el || !TRACE) return;
-    el.innerHTML = (TRACE.stages || []).map(function (st) {
+    el.innerHTML = (TRACE.stages || []).map(function (st, idx) {
+      var title = idx === 4 ? "5. Harm Category" : st.title;
+      var sub = idx === 4 ? "Grouped bad ads kids saw (click to view)" : st.subtitle;
       return '<div class="kl-stage-head">' +
-        '<span class="kl-stage-title">' + esc(st.title) + '</span>' +
-        '<span class="kl-stage-sub">' + esc(st.subtitle) + '</span>' +
+        '<span class="kl-stage-title">' + esc(title) + '</span>' +
+        '<span class="kl-stage-sub">' + esc(sub) + '</span>' +
       '</div>';
     }).join("");
   }
@@ -641,13 +784,16 @@
           '<h4>Linked Confirmed Bad Creatives (' + linkedCards.length + ')</h4>' +
           '<div style="display:grid;gap:0.55rem;">' +
             linkedCards.map(function (cr) {
-              return '<a href="' + esc(cr.findings_anchor) + '" style="display:flex;align-items:center;gap:0.65rem;text-decoration:none;color:inherit;padding:0.4rem;border:1px solid #e5e2d9;border-radius:8px;background:#fff;">' +
-                (cr.image_path ? '<img src="' + esc(cr.image_path) + '" alt="' + esc(cr.brand) + '" style="width:52px;height:36px;object-fit:cover;border-radius:5px;background:#141519;flex-shrink:0;" />' : '') +
-                '<div style="min-width:0;">' +
-                  '<div style="font-weight:700;font-size:0.86rem;">' + esc(cr.brand) + ' <span style="font-weight:500;color:#6e737d;">· ' + esc(cr.category_label) + '</span></div>' +
-                  '<div style="font-size:0.76rem;color:#175cd3;">View card on Findings →</div>' +
-                '</div>' +
-              '</a>';
+              return '<div style="display:flex;align-items:center;justify-content:space-between;gap:0.65rem;padding:0.45rem 0.55rem;border:1px solid #e5e2d9;border-radius:8px;background:#fff;">' +
+                '<a href="' + esc(cr.findings_anchor) + '" style="display:flex;align-items:center;gap:0.65rem;text-decoration:none;color:inherit;min-width:0;flex:1;">' +
+                  (cr.image_path ? '<img src="' + esc(cr.image_path) + '" alt="' + esc(cr.brand) + '" style="width:52px;height:36px;object-fit:cover;border-radius:5px;background:#141519;flex-shrink:0;" />' : '') +
+                  '<div style="min-width:0;">' +
+                    '<div style="font-weight:700;font-size:0.86rem;">' + esc(cr.brand) + ' <span style="font-weight:500;color:#6e737d;">· ' + esc(cr.category_label) + '</span></div>' +
+                    '<div style="font-size:0.75rem;color:#175cd3;">View card on Findings →</div>' +
+                  '</div>' +
+                '</a>' +
+                '<button type="button" class="kl-pill" data-drawer-card-schain="' + esc(cr.card_id) + '" style="flex-shrink:0;">Supply Path →</button>' +
+              '</div>';
             }).join("") +
           '</div>' +
         '</div>'
@@ -673,6 +819,13 @@
     );
 
     body.innerHTML = sections.join("");
+    body.querySelectorAll("[data-drawer-card-schain]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var cid = btn.getAttribute("data-drawer-card-schain");
+        var ch = (TRACE && TRACE.chains || []).find(function (c) { return c.card_id === cid; });
+        if (ch && ch.supply_chain) openSupplyChainDrawer(ch);
+      });
+    });
     var copyBtn = document.getElementById("btn-copy-drawer-json");
     if (copyBtn) {
       copyBtn.addEventListener("click", function () {
@@ -710,88 +863,86 @@
     else badges.push('<span class="kl-schain-tag is-opaque">S2S Hidden Buyer · complete=0</span>');
 
     var roleLabels = {
-      publisher: "Publisher / Kids’ App",
-      mediation: "In-App Mediation",
-      mediation_exchange: "Mediation & Exchange",
-      exchange: "Ad Exchange / SSP",
-      dsp_buyer: "3rd-Party DSP Buyer",
-      first_party_dsp: "First-Party Direct Network",
-      s2s_opaque_buyer: "Server-to-Server Opacity Boundary",
+      publisher: "Kids’ App",
+      mediation: "Gatekeeper",
+      mediation_exchange: "Exchange",
+      exchange: "Exchange",
+      dsp_buyer: "3rd-Party DSP",
+      first_party_dsp: "Direct Network",
+      s2s_opaque_buyer: "S2S Wall",
     };
 
-    var ladderHtml = hops.map(function (h) {
-      var stCls = h.role === "s2s_opaque_buyer"
-        ? "kl-schain-step is-opaque"
-        : (h.sellers_json_verified ? "kl-schain-step is-verified" : (h.relationship === "DIRECT" ? "kl-schain-step is-direct" : "kl-schain-step"));
-      var kv = [];
-      if (h.asi) kv.push('<span>asi: <code>' + esc(h.asi) + '</code></span>');
-      if (h.sid) kv.push('<span>sid: <code>' + esc(h.sid) + '</code></span>');
-      kv.push('<span>hp: <code>' + esc(h.hp) + '</code></span>');
-      if (h.relationship) kv.push('<span>rel: <code>' + esc(h.relationship) + '</code></span>');
-      if (h.seller_type) kv.push('<span>type: <code>' + esc(h.seller_type) + '</code></span>');
-      if (h.ad_unit_id) kv.push('<span>ad_unit: <code>' + esc(h.ad_unit_id) + '</code></span>');
-      if (h.clearing_cpm_usd != null) kv.push('<span>bid: <code>' + esc(fmtCpm(h.clearing_cpm_usd)) + '</code></span>');
-      return '<div class="' + stCls + '">' +
-        '<div class="kl-schain-step-head">' +
-          '<strong>Hop ' + esc(h.hop) + ' · ' + esc(roleLabels[h.role] || h.role) + '</strong>' +
-          '<span style="font-size:0.7rem;color:#475467;">' + esc(h.verified_via || "") + '</span>' +
-        '</div>' +
-        '<div style="font-weight:700;color:#111214;">' + esc(h.name || h.asi || "Unknown") +
-          (h.domain && String(h.name || "").toLowerCase().indexOf(String(h.domain).toLowerCase()) < 0 ? ' <span style="font-weight:500;color:#667085;">(' + esc(h.domain) + ')</span>' : '') + '</div>' +
-        '<div class="kl-schain-kv">' + kv.join("") + '</div>' +
-        (h.note ? '<div style="margin-top:0.3rem;font-size:0.75rem;color:#475467;">' + esc(h.note) + '</div>' : '') +
-      '</div>';
-    }).join("");
+    var relayHtml = '<div class="kl-relay-strip">' +
+      hops.map(function (h) {
+        var isOpaque = h.role === "s2s_opaque_buyer";
+        var isFault = (h.role === "mediation_exchange" || h.role === "exchange") && chain.fault_class === "ignored_by_exchange_dsp";
+        var stCls = isOpaque
+          ? "kl-relay-station is-opaque"
+          : (isFault ? "kl-relay-station is-fault" : (h.sellers_json_verified || h.relationship === "DIRECT" || h.role === "publisher" ? "kl-relay-station is-verified" : "kl-relay-station"));
+        var glyph = isOpaque ? "?" : (isFault ? "✕" : "✓");
+        var metaBits = [];
+        if (h.asi) metaBits.push('<code>' + esc(h.asi) + '</code>');
+        if (h.relationship) metaBits.push(esc(h.relationship));
+        if (h.clearing_cpm_usd != null) metaBits.push('<strong>' + esc(fmtCpm(h.clearing_cpm_usd)) + '</strong>');
+        else if (h.sid && h.role === "dsp_buyer") metaBits.push('<code>' + esc(h.sid) + '</code>');
+        else if (isOpaque) metaBits.push('complete=0');
+        return '<div class="' + stCls + '">' +
+          '<div class="kl-relay-dot" aria-hidden="true">' + glyph + '</div>' +
+          '<div class="kl-relay-role">' + esc(roleLabels[h.role] || h.role) + '</div>' +
+          '<div class="kl-relay-name">' + esc(h.name || h.asi || "Hidden") + '</div>' +
+          '<div class="kl-relay-meta">' + metaBits.join(" · ") + '</div>' +
+        '</div>';
+      }).join("") +
+    '</div>';
 
-    var artLines = [];
-    if (da.creative_id) artLines.push('<div><strong>Creative ID:</strong> <code>' + esc(da.creative_id) + '</code></div>');
-    if (da.adomain) artLines.push('<div><strong>Advertiser Domain:</strong> <code>' + esc(da.adomain) + '</code></div>');
-    if (da.dsp_seat_id) artLines.push('<div><strong>Buyer Seat ID:</strong> <code>#' + esc(da.dsp_seat_id) + '</code></div>');
-    if (da.ad_unit_id) artLines.push('<div><strong>Ad Unit / Placement:</strong> <code>' + esc(da.ad_unit_id) + '</code></div>');
-    if (da.ad_format) artLines.push('<div><strong>Ad Format:</strong> <code>' + esc(da.ad_format) + '</code></div>');
-    if (cpm) artLines.push('<div><strong>Measured Clearing Bid:</strong> <code>' + esc(cpm) + '</code></div>');
-    if (da.cdn_hosts && da.cdn_hosts.length) artLines.push('<div><strong>Creative CDN Hosts:</strong> <code>' + esc(da.cdn_hosts.join(", ")) + '</code></div>');
-    if (da.tracker_hosts && da.tracker_hosts.length) artLines.push('<div><strong>Impression/Click Trackers:</strong> <code>' + esc(da.tracker_hosts.join(", ")) + '</code></div>');
-    if (da.skadnetwork_id) artLines.push('<div><strong>SKAdNetwork ID:</strong> <code>' + esc(da.skadnetwork_id) + '</code></div>');
-    if (tr.app_ads_txt_url) {
-      artLines.push('<div><strong>Developer app-ads.txt:</strong> <a href="' + esc(tr.app_ads_txt_url) + '" target="_blank" rel="noopener noreferrer" style="color:#175cd3;">' + esc(tr.app_ads_txt_url) + '</a> (' + Number(tr.app_ads_txt_total_entries || 0).toLocaleString("en-US") + ' lines)</div>');
-    }
-    if (tr.legal_seller_name) {
-      artLines.push('<div><strong>Verified Legal Seller (sellers.json):</strong> ' + esc(tr.legal_seller_name) + '</div>');
-    }
+    var specCells = [];
+    if (tr.legal_seller_name) specCells.push({ k: "Legal Seller (sellers.json)", v: tr.legal_seller_name + (tr.relationship ? " (" + tr.relationship + ")" : "") });
+    if (cpm) specCells.push({ k: "Measured Clearing Bid", v: cpm });
+    if (da.dsp_seat_id) specCells.push({ k: "Buyer Seat ID", v: "#" + da.dsp_seat_id });
+    if (da.ad_unit_id) specCells.push({ k: "Ad Unit / Placement", v: da.ad_unit_id + (da.ad_format ? " (" + da.ad_format + ")" : "") });
+    if (da.creative_id) specCells.push({ k: "Creative ID", v: da.creative_id });
+    if (da.adomain) specCells.push({ k: "Advertiser Domain", v: da.adomain });
+    if (da.cdn_hosts && da.cdn_hosts.length) specCells.push({ k: "Creative CDN Hosts", v: da.cdn_hosts.join(", ") });
+    if (da.tracker_hosts && da.tracker_hosts.length) specCells.push({ k: "Impression / Click Trackers", v: da.tracker_hosts.join(", ") });
+    if (tr.app_ads_txt_url) specCells.push({ k: "app-ads.txt Verification", v: tr.app_ads_txt_url + " (" + Number(tr.app_ads_txt_total_entries || 0).toLocaleString("en-US") + " lines)" });
 
     var sections = [];
     sections.push(
-      '<div style="display:flex;flex-wrap:wrap;gap:0.4rem;">' + badges.join("") + '</div>'
-    );
-    sections.push(
-      '<div class="kl-drawer-section">' +
-        '<h4>Reconstructed Supply Path (Hop by Hop)</h4>' +
-        '<div class="kl-schain-ladder">' + ladderHtml + '</div>' +
+      '<div style="display:flex;align-items:center;gap:0.85rem;padding:0.75rem;background:#fff;border:1px solid #e5e2d9;border-radius:10px;">' +
+        (chain.image_path ? '<img src="' + esc(chain.image_path) + '" alt="' + esc(chain.brand) + '" style="width:68px;height:48px;object-fit:cover;border-radius:6px;background:#141519;flex-shrink:0;" />' : '') +
+        '<div style="min-width:0;display:grid;gap:0.3rem;">' +
+          '<div style="font-size:0.8rem;color:#b42318;font-weight:700;">' + esc(chain.fault_label || "Child-safety breakdown") + '</div>' +
+          '<div style="display:flex;flex-wrap:wrap;gap:0.35rem;">' + badges.join("") + '</div>' +
+        '</div>' +
       '</div>'
     );
     sections.push(
       '<div class="kl-drawer-section">' +
-        '<h4>Wire Artifacts &amp; IAB Identity Verification</h4>' +
-        '<div style="display:grid;gap:0.35rem;font-size:0.8rem;">' + (artLines.join("") || '<div>Verified via session capture</div>') + '</div>' +
+        '<h4>Visual Supply-Path Pipeline</h4>' +
+        relayHtml +
+        '<p style="margin:0.55rem 0 0;font-size:0.77rem;color:#475467;line-height:1.45;">' + esc(tr.s2s_opacity_boundary || "No literal OpenRTB schain object was emitted to the handset (complete=0).") + '</p>' +
       '</div>'
     );
     sections.push(
       '<div class="kl-drawer-section">' +
-        '<h4>S2S Opacity &amp; Completeness Disclosure</h4>' +
-        '<p style="margin:0;font-size:0.8rem;color:#344054;line-height:1.45;">' + esc(tr.s2s_opacity_boundary || "No literal OpenRTB schain object was emitted to the handset (complete=0).") + '</p>' +
+        '<h4>Verified Wire &amp; IAB Identity Facts</h4>' +
+        '<div class="kl-spec-grid">' +
+          specCells.map(function (c) {
+            return '<div class="kl-spec-cell"><span class="kl-spec-k">' + esc(c.k) + '</span><span class="kl-spec-v">' + esc(c.v) + '</span></div>';
+          }).join("") +
+        '</div>' +
       '</div>'
     );
     sections.push(
-      '<div class="kl-drawer-section">' +
-        '<h4>IAB OpenRTB schain-Aligned JSON Object</h4>' +
+      '<details class="kl-schain-raw-toggle">' +
+        '<summary>Raw IAB OpenRTB <code>schain</code> JSON (' + hops.length + ' hops · complete=0)</summary>' +
         '<pre class="kl-drawer-code">' + esc(JSON.stringify(sc.schain || {}, null, 2)) + '</pre>' +
-      '</div>'
+      '</details>'
     );
     sections.push(
       '<div style="display:flex;flex-wrap:wrap;gap:0.5rem;">' +
         '<button type="button" class="kl-pill is-active" id="btn-copy-schain-obj">Copy IAB schain JSON</button>' +
-        '<button type="button" class="kl-pill" id="btn-dl-schain-obj">Download Full Per-Ad JSON</button>' +
+        '<button type="button" class="kl-pill" id="btn-dl-schain-obj">Download Path JSON</button>' +
         '<a class="kl-pill" href="' + esc((chain.evidence && chain.evidence.findings_anchor) || "index.html") + '" style="text-decoration:none;">Findings Card →</a>' +
       '</div>'
     );
@@ -970,6 +1121,14 @@
       var mediaHtml = "";
       if (n.stage === 0 && n.icon) {
         mediaHtml = '<img class="kl-node-icon" src="' + esc(n.icon) + '" alt="" />';
+      } else if (n.stage === 4 && STATE.showThumbs && n.sample_thumbs && n.sample_thumbs.length) {
+        var extraCnt = Math.max(0, Number(n.cards_count || 0) - n.sample_thumbs.length);
+        mediaHtml = '<div class="kl-node-thumb-stack">' +
+          n.sample_thumbs.map(function (t) {
+            return '<img class="kl-node-thumb-mini" src="' + esc(t.src) + '" alt="" />';
+          }).join("") +
+          (extraCnt > 0 ? '<span class="kl-node-thumb-more">+' + extraCnt + '</span>' : '') +
+        '</div>';
       } else if (n.stage === 4 && STATE.showThumbs && n.image_path) {
         mediaHtml = '<img class="kl-node-thumb" src="' + esc(n.image_path) + '" alt="" />';
       }
@@ -1056,35 +1215,39 @@
       var tr = sc.transparency || {};
       var da = sc.delivery_artifacts || {};
       var schainNodes = (sc.schain && sc.schain.nodes) || [];
-      var hopsHtml = (ch.hops || []).map(function (h) {
-        var n = nodeMap[h.node_id] || { label: h.label || h.node_id, role: "" };
-        var bCls = h.status === "painpoint" ? "kl-hop-box is-painpoint"
-          : (h.status === "intact" ? "kl-hop-box is-intact"
-          : (h.status === "telemetry_boundary" ? "kl-hop-box is-boundary" : "kl-hop-box"));
-        var badge = h.status === "painpoint"
-          ? '<span class="kl-sig-chip kl-sig-red">' + esc(h.painpoint_badge || "FAULT") + '</span>'
-          : (h.status === "intact" ? '<span class="kl-sig-chip kl-sig-green">INTACT</span>'
-          : (h.status === "telemetry_boundary" ? '<span class="kl-sig-chip kl-sig-slate">S2S</span>' : '<span class="kl-sig-chip kl-sig-amber">AFTER BREAK</span>'));
-        var metaHint = "";
-        if (h.stage === 0 && tr.developer_domain) {
-          metaHint = "asi: " + tr.developer_domain;
-        } else if (h.stage === 2 && tr.direct_seller_id) {
-          metaHint = (tr.relationship ? tr.relationship + " · " : "") + "sid: " + String(tr.direct_seller_id).slice(0, 18) + (String(tr.direct_seller_id).length > 18 ? "…" : "");
-        } else if (h.stage === 3) {
-          if (tr.buyer_type === "s2s_opaque") metaHint = "S2S hidden · complete=0";
-          else if (da.dsp_seat_id) metaHint = "seat #" + da.dsp_seat_id;
-          else if (tr.buyer_type === "first_party_direct") metaHint = "first-party direct";
-        } else if (h.stage === 4 && da.creative_id) {
-          metaHint = "crid: " + da.creative_id;
-        }
-        return '<div class="' + bCls + '" data-inspect-node="' + esc(h.node_id) + '">' +
-          '<div style="display:flex;justify-content:space-between;align-items:center;gap:0.3rem;margin-bottom:0.25rem;">' +
-            '<strong style="font-size:0.8rem;">' + esc(n.label) + '</strong>' + badge +
-          '</div>' +
-          '<div style="color:#52565e;line-height:1.35;">' + esc(h.signal_out) + '</div>' +
-          (metaHint ? '<div class="kl-hop-meta">' + esc(metaHint) + '</div>' : '') +
-        '</div>';
-      }).join("");
+      var stageRoleLbls = ["Kids’ App", "Gatekeeper", "Ad Exchange", "Ad Buyer", "Bad Ad"];
+      var hopsHtml = '<div class="kl-relay-strip">' +
+        (ch.hops || []).map(function (h) {
+          var n = nodeMap[h.node_id] || { label: h.label || h.node_id, role: "" };
+          var isOpaque = h.status === "telemetry_boundary";
+          var isFault = h.status === "painpoint";
+          var isOk = h.status === "intact" || (h.stage === 0 && tr.app_ads_txt_verified) || (h.stage === 2 && tr.sellers_json_verified && !isFault);
+          var stCls = isFault ? "kl-relay-station is-fault"
+            : (isOpaque ? "kl-relay-station is-opaque"
+            : (isOk ? "kl-relay-station is-verified" : "kl-relay-station"));
+          var glyph = isFault ? "✕" : (isOpaque ? "?" : (isOk ? "✓" : String((h.stage || 0) + 1)));
+          var metaHint = "";
+          if (h.stage === 0 && tr.developer_domain) {
+            metaHint = '<code>' + esc(tr.developer_domain) + '</code>' + (tr.app_ads_txt_verified ? ' · app-ads.txt ✓' : '');
+          } else if (h.stage === 2) {
+            metaHint = (tr.relationship ? esc(tr.relationship) + ' · ' : '') + (tr.sellers_json_verified ? 'sellers.json ✓' : 'exchange');
+          } else if (h.stage === 3) {
+            if (tr.buyer_type === "s2s_opaque") metaHint = 'Hidden S2S · <code>complete=0</code>';
+            else if (da.dsp_seat_id) metaHint = 'Seat <code>#' + esc(da.dsp_seat_id) + '</code>' + (cpm ? ' · ' + esc(cpm) : '');
+            else if (tr.buyer_type === "first_party_direct") metaHint = 'First-Party Direct' + (cpm ? ' · ' + esc(cpm) : '');
+          } else if (h.stage === 4) {
+            metaHint = esc(ch.category_label) + (da.adomain ? ' · <code>' + esc(da.adomain) + '</code>' : '');
+          } else {
+            metaHint = esc(h.painpoint_badge || h.signal_out || "");
+          }
+          return '<div class="' + stCls + '" data-inspect-node="' + esc(h.node_id) + '" style="cursor:pointer;">' +
+            '<div class="kl-relay-dot" aria-hidden="true">' + glyph + '</div>' +
+            '<div class="kl-relay-role">' + esc(stageRoleLbls[h.stage] || "Hop") + '</div>' +
+            '<div class="kl-relay-name">' + esc(n.label) + '</div>' +
+            '<div class="kl-relay-meta">' + metaHint + '</div>' +
+          '</div>';
+        }).join("") +
+      '</div>';
 
       var scTags = [];
       if (tr.app_ads_txt_verified) scTags.push('<span class="kl-schain-tag is-verified">app-ads.txt ✓</span>');
@@ -1111,13 +1274,13 @@
           '</div>' +
           '<div style="display:flex;align-items:center;gap:0.45rem;flex-wrap:wrap;">' +
             '<span class="kl-occ-tag" style="font-size:0.82rem;padding:0.25rem 0.6rem;">' + Number(ch.occurrences).toLocaleString("en-US") + '× observed</span>' +
-            '<button type="button" class="kl-pill is-active" data-inspect-schain="' + esc(ch.chain_id) + '">Inspect schain</button>' +
+            '<button type="button" class="kl-pill is-active" data-inspect-schain="' + esc(ch.chain_id) + '">Visual Trace →</button>' +
             '<button type="button" class="kl-pill" data-copy-schain="' + esc(ch.chain_id) + '">Copy JSON</button>' +
             '<button type="button" class="kl-pill" data-focus-card="' + esc(ch.card_id) + '">Trace in Graph</button>' +
             '<a class="kl-pill" href="' + esc(ch.evidence.findings_anchor) + '" style="text-decoration:none;">Findings Card →</a>' +
           '</div>' +
         '</div>' +
-        '<div class="kl-chain-hops">' + hopsHtml + '</div>' +
+        hopsHtml +
         '<div class="kl-schain-strip">' + scTags.join("") + metaBits.join("") + '</div>' +
       '</article>';
     }).join("");
@@ -1254,20 +1417,51 @@
     var scs = s.supply_chain_summary || {};
     var tot = Number(scs.total_chains || s.confirmed_chains || 0);
     if (tot > 0) {
+      var nAppAds = Number(scs.app_ads_txt_verified_chains || 0);
+      var nSellers = Number(scs.sellers_json_verified_chains || 0);
+      var n3p = Number(scs.third_party_dsp_chains || 0);
+      var n1p = Number(scs.first_party_direct_chains || 0);
+      var nS2s = Number(scs.s2s_opaque_buyer_chains || 0);
+      var nWire = Number(scs.literal_schain_on_wire_chains || 0);
+      var pctAppAds = Math.round((100 * nAppAds) / tot);
+      var pctSellers = Math.round((100 * nSellers) / tot);
+      var pct3p = Math.round((100 * n3p) / tot);
+      var pct1p = Math.round((100 * n1p) / tot);
+      var pctS2s = Math.round((100 * nS2s) / tot);
+
       var pAppAds = document.getElementById("sc-pill-appads");
       var pSellers = document.getElementById("sc-pill-sellers");
       var pBuyers = document.getElementById("sc-pill-buyers");
+      var pDirect = document.getElementById("sc-pill-direct");
       var pS2s = document.getElementById("sc-pill-s2s");
-      if (pAppAds) pAppAds.textContent = (scs.app_ads_txt_verified_chains || 0) + "/" + tot + " app-ads.txt verified";
-      if (pSellers) pSellers.textContent = (scs.sellers_json_verified_chains || 0) + "/" + tot + " sellers.json verified";
-      if (pBuyers) pBuyers.textContent = (scs.resolved_buyer_chains || 0) + "/" + tot + " buyer resolved (" + (scs.third_party_dsp_chains || 0) + " DSP · " + (scs.first_party_direct_chains || 0) + " direct)";
-      if (pS2s) pS2s.textContent = (scs.s2s_opaque_buyer_chains || 0) + "/" + tot + " hidden S2S buyer (complete=0)";
+      var pWire = document.getElementById("sc-pill-wire");
+      if (pAppAds) pAppAds.textContent = nAppAds + "/" + tot + " (" + pctAppAds + "%)";
+      if (pSellers) pSellers.textContent = nSellers + "/" + tot + " (" + pctSellers + "%)";
+      if (pBuyers) pBuyers.textContent = n3p + " Named 3rd-Party DSP (" + pct3p + "%)";
+      if (pDirect) pDirect.textContent = n1p + " First-Party Direct (" + pct1p + "%)";
+      if (pS2s) pS2s.textContent = nS2s + " Hidden S2S Buyer · complete=0 (" + pctS2s + "%)";
+      if (pWire) pWire.textContent = nWire + "/" + tot + " (" + Math.round((100 * nWire) / tot) + "% · stripped S2S)";
+
+      var bAppAds = document.getElementById("sc-bar-appads");
+      var bSellers = document.getElementById("sc-bar-sellers");
+      var bWire = document.getElementById("sc-bar-wire");
+      if (bAppAds) bAppAds.style.width = ((100 * nAppAds) / tot).toFixed(1) + "%";
+      if (bSellers) bSellers.style.width = ((100 * nSellers) / tot).toFixed(1) + "%";
+      if (bWire) bWire.style.width = Math.max(2, (100 * nWire) / tot).toFixed(1) + "%";
+
+      var seg3p = document.querySelector('#sc-buyer-stacked [data-buyer-seg="third_party_dsp"]');
+      var seg1p = document.querySelector('#sc-buyer-stacked [data-buyer-seg="first_party_direct"]');
+      var segS2s = document.querySelector('#sc-buyer-stacked [data-buyer-seg="s2s_opaque"]');
+      if (seg3p) { seg3p.style.width = ((100 * n3p) / tot).toFixed(1) + "%"; seg3p.innerHTML = "<span>" + n3p + " DSP</span>"; }
+      if (seg1p) { seg1p.style.width = ((100 * n1p) / tot).toFixed(1) + "%"; seg1p.innerHTML = "<span>" + n1p + " Direct</span>"; }
+      if (segS2s) { segS2s.style.width = ((100 * nS2s) / tot).toFixed(1) + "%"; segS2s.innerHTML = "<span>" + nS2s + " S2S</span>"; }
+
       var t3p = document.getElementById("sc-tbl-3p");
       var t1p = document.getElementById("sc-tbl-1p");
       var tS2s = document.getElementById("sc-tbl-s2s");
-      if (t3p) t3p.innerHTML = "<strong>" + Number(scs.third_party_dsp_chains || 0).toLocaleString("en-US") + "</strong>";
-      if (t1p) t1p.innerHTML = "<strong>" + Number(scs.first_party_direct_chains || 0).toLocaleString("en-US") + "</strong>";
-      if (tS2s) tS2s.innerHTML = "<strong>" + Number(scs.s2s_opaque_buyer_chains || 0).toLocaleString("en-US") + "</strong>";
+      if (t3p) t3p.innerHTML = "<strong>" + n3p.toLocaleString("en-US") + "</strong>";
+      if (t1p) t1p.innerHTML = "<strong>" + n1p.toLocaleString("en-US") + "</strong>";
+      if (tS2s) tS2s.innerHTML = "<strong>" + nS2s.toLocaleString("en-US") + "</strong>";
     }
   }
 
@@ -1285,6 +1479,14 @@
     });
     document.querySelectorAll(".kl-pill[data-buyer-type]").forEach(function (b) {
       b.classList.toggle("is-active", b.getAttribute("data-buyer-type") === STATE.buyerType);
+    });
+    document.querySelectorAll(".kl-stacked-seg[data-buyer-seg]").forEach(function (seg) {
+      var v = seg.getAttribute("data-buyer-seg");
+      seg.classList.toggle("is-muted", STATE.buyerType !== "all" && STATE.buyerType !== v);
+    });
+    document.querySelectorAll(".kl-stacked-leg-item[data-buyer-seg]").forEach(function (leg) {
+      var v = leg.getAttribute("data-buyer-seg");
+      leg.classList.toggle("is-active", STATE.buyerType === v);
     });
   }
 
@@ -1360,6 +1562,14 @@
     document.querySelectorAll(".kl-pill[data-buyer-type]").forEach(function (b) {
       b.addEventListener("click", function () {
         STATE.buyerType = b.getAttribute("data-buyer-type") || "all";
+        syncFilterPills();
+        renderAll();
+      });
+    });
+    document.querySelectorAll("[data-buyer-seg]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        var val = b.getAttribute("data-buyer-seg") || "all";
+        STATE.buyerType = STATE.buyerType === val ? "all" : val;
         syncFilterPills();
         renderAll();
       });

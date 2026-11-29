@@ -90,7 +90,7 @@
           "stage": 2,
           "status": "painpoint",
           "wire_evidence": [
-            "Cleared 5122 confirmed Golden Wild Reels fill(s) with zero server-side App Store 4+ gating",
+            "Cleared 5144 confirmed Golden Wild Reels fill(s) with zero server-side App Store 4+ gating",
             "Controlled counterfactual (304 live probes): aru=true -> 0/117 fills (p=7.00e-11) with verbatim AppLovin code 2061: 'APPLOVIN_EXCHANGE: Adnetwork removed from waterfall because request is ARU and network does not follow age rules'",
             "IAB sellers.json verified: DIRECT seller_id=1748d0f25bc4a8b05daa3cf021439592 (HURELAX PTE. LTD., PUBLISHER)",
             "Winning Buyer: Moloco DSP (moloco.com) (seat #111434) @ $1.15 CPM"
@@ -110,7 +110,7 @@
           "stage": 3,
           "status": "painpoint",
           "wire_evidence": [
-            "Buyer Moloco DSP (moloco.com) (seat #111434) won 5122 confirmed fill(s) for Golden Wild Reels (goldenwildreels.xin)",
+            "Buyer Moloco DSP (moloco.com) (seat #111434) won 5144 confirmed fill(s) for Golden Wild Reels (goldenwildreels.xin)",
             "Creative CDN: cdn-f.adsmoloco.com, mcdn.adsmoloco.com",
             "Tracker hosts: eventfnt-us.dsp-api.moloco.com"
           ],
@@ -150,7 +150,7 @@
         "cr:prog_260a04058686"
       ],
       "observed_cpm_usd": 1.1506,
-      "occurrences": 5122,
+      "occurrences": 5144,
       "provenance_label": "Verified Scale Match",
       "sha256": "260a04058686fb4d444ae7c88bff9f435fe6084a14031d0467c56b6f3559ef91",
       "supply_chain": {
@@ -353,7 +353,7 @@
           "stage": 2,
           "status": "painpoint",
           "wire_evidence": [
-            "Cleared 1580 confirmed Sezzle fill(s) with zero server-side App Store 4+ gating",
+            "Cleared 1583 confirmed Sezzle fill(s) with zero server-side App Store 4+ gating",
             "Controlled counterfactual (304 live probes): aru=true -> 0/117 fills (p=7.00e-11) with verbatim AppLovin code 2061: 'APPLOVIN_EXCHANGE: Adnetwork removed from waterfall because request is ARU and network does not follow age rules'",
             "app-ads.txt authorized: DIRECT seller_id=46d21a650880350af6a79f976c4f2b01",
             "Winning Buyer: Jampp (jampp.com) (seat #83135) @ $0.05 CPM"
@@ -373,7 +373,7 @@
           "stage": 3,
           "status": "painpoint",
           "wire_evidence": [
-            "Buyer Jampp (jampp.com) (seat #83135) won 1580 confirmed fill(s) for Sezzle (sezzle.com)",
+            "Buyer Jampp (jampp.com) (seat #83135) won 1583 confirmed fill(s) for Sezzle (sezzle.com)",
             "Creative CDN: assets.applovin.com, cdn.jampp.com",
             "Tracker hosts: imp-lb-us2.jampp.com"
           ],
@@ -413,7 +413,7 @@
         "cr:prog_b7eedb71b21c"
       ],
       "observed_cpm_usd": 0.0488,
-      "occurrences": 1580,
+      "occurrences": 1583,
       "provenance_label": "Verified Scale Match",
       "sha256": "b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2",
       "supply_chain": {
@@ -18717,7 +18717,7 @@
       "label": "Toddler App Sent Kids’ Flag OFF"
     }
   ],
-  "generated_utc": "2026-11-29T05:45:25Z",
+  "generated_utc": "2026-11-29T06:01:28Z",
   "graph": {
     "edges": [
       {
@@ -18897,7 +18897,7 @@
         ],
         "id": "e:app:ios:com.nebula.mahjongtile.ios__med:applovin_max",
         "is_painpoint": false,
-        "occurrences": 5200,
+        "occurrences": 5222,
         "painpoint_reasons": [],
         "receipts": [
           "com.nebula.mahjongtile.ios__02b19a8525d21a36__inter__residential.json",
@@ -18970,7 +18970,7 @@
         ],
         "id": "e:app:ios:com.flow.cannon-ball__med:applovin_max",
         "is_painpoint": false,
-        "occurrences": 1593,
+        "occurrences": 1596,
         "painpoint_reasons": [],
         "receipts": [
           "com.flow.cannon-ball__0dacddcf611abe66__inter__residential.json",
@@ -19640,7 +19640,7 @@
         ],
         "id": "e:med:applovin_max__ex:applovin_exchange",
         "is_painpoint": true,
-        "occurrences": 6852,
+        "occurrences": 6877,
         "painpoint_reasons": [
           "AppLovin SDK v13 removed setIsAgeRestrictedUser and AppLovin Exchange performed zero server-side 4+ gating, clearing Novig bids.",
           "AppLovin SDK v13 removed setIsAgeRestrictedUser and AppLovin Exchange performed zero server-side 4+ gating, clearing Underdog Fantasy bids.",
@@ -20099,7 +20099,7 @@
         ],
         "id": "e:ex:applovin_exchange__dsp:moloco.com",
         "is_painpoint": true,
-        "occurrences": 5189,
+        "occurrences": 5211,
         "painpoint_reasons": [
           "Moloco DSP (moloco.com) bid into an ungated kids’ game slot and won Novig (Sports Betting).",
           "Moloco DSP (moloco.com) bid into an ungated kids’ game slot and won Cider Casino (Online Casino).",
@@ -20126,7 +20126,7 @@
           "live_stage2_stimulation_appless.jsonl"
         ],
         "sessions": [],
-        "share_of_source_pct": 75.7,
+        "share_of_source_pct": 75.8,
         "signal_in": "Ungated kids’ game auction",
         "signal_in_all": [
           "Ungated kids’ game auction"
@@ -20180,7 +20180,7 @@
         ],
         "id": "e:ex:applovin_exchange__dsp:jampp.com",
         "is_painpoint": true,
-        "occurrences": 1582,
+        "occurrences": 1585,
         "painpoint_reasons": [
           "Jampp (jampp.com) bid into an ungated kids’ game slot and won Sezzle (Installment Loans)."
         ],
@@ -20194,7 +20194,7 @@
           "live_stage2_stimulation_appless_20261129T043426Z.jsonl.gz"
         ],
         "sessions": [],
-        "share_of_source_pct": 23.1,
+        "share_of_source_pct": 23.0,
         "signal_in": "Ungated kids’ game auction",
         "signal_in_all": [
           "Ungated kids’ game auction"
@@ -20216,9 +20216,9 @@
           "ms.applovin.com"
         ],
         "wire_signals": [
-          "Cleared 1580 confirmed Sezzle fill(s) with zero server-side App Store 4+ gating",
+          "Cleared 1583 confirmed Sezzle fill(s) with zero server-side App Store 4+ gating",
           "Controlled counterfactual (304 live probes): aru=true -> 0/117 fills (p=7.00e-11) with verbatim AppLovin code 2061: 'APPLOVIN_EXCHANGE: Adnetwork removed from waterfall because request is ARU and network does not follow age rules'",
-          "Buyer Jampp (jampp.com) (seat #83135) won 1580 confirmed fill(s) for Sezzle (sezzle.com)",
+          "Buyer Jampp (jampp.com) (seat #83135) won 1583 confirmed fill(s) for Sezzle (sezzle.com)",
           "Creative CDN: assets.applovin.com, cdn.jampp.com",
           "Cleared 2 confirmed Sezzle fill(s) with zero server-side App Store 4+ gating",
           "Buyer Jampp (jampp.com) (seat #83135) won 2 confirmed fill(s) for Sezzle (sezzle.com)"
@@ -20806,7 +20806,7 @@
         ],
         "id": "e:dsp:moloco.com__cr:prog_260a04058686",
         "is_painpoint": false,
-        "occurrences": 5122,
+        "occurrences": 5144,
         "painpoint_reasons": [],
         "receipts": [
           "com.nebula.mahjongtile.ios__02b19a8525d21a36__inter__residential.json",
@@ -20835,7 +20835,7 @@
           "moloco.com"
         ],
         "wire_signals": [
-          "Buyer Moloco DSP (moloco.com) (seat #111434) won 5122 confirmed fill(s) for Golden Wild Reels (goldenwildreels.xin)",
+          "Buyer Moloco DSP (moloco.com) (seat #111434) won 5144 confirmed fill(s) for Golden Wild Reels (goldenwildreels.xin)",
           "Creative CDN: cdn-f.adsmoloco.com, mcdn.adsmoloco.com",
           "Creative SHA-256: 260a04058686fb4d...",
           "Creative ID: Ipo7tuJPnFSDGaNz:i:K5mqCnXTSXpqdXuc"
@@ -20863,7 +20863,7 @@
         ],
         "id": "e:dsp:jampp.com__cr:prog_b7eedb71b21c",
         "is_painpoint": false,
-        "occurrences": 1582,
+        "occurrences": 1585,
         "painpoint_reasons": [],
         "receipts": [
           "com.flow.cannon-ball__dedbcf920b0a69bf__inter__residential.json",
@@ -20895,7 +20895,7 @@
           "jampp.com"
         ],
         "wire_signals": [
-          "Buyer Jampp (jampp.com) (seat #83135) won 1580 confirmed fill(s) for Sezzle (sezzle.com)",
+          "Buyer Jampp (jampp.com) (seat #83135) won 1583 confirmed fill(s) for Sezzle (sezzle.com)",
           "Creative CDN: assets.applovin.com, cdn.jampp.com",
           "Creative SHA-256: b7eedb71b21cbe0a...",
           "Creative ID: 6860555",
@@ -24110,7 +24110,7 @@
         "id": "app:ios:com.nebula.mahjongtile.ios",
         "is_painpoint": false,
         "label": "Mahjong Blast",
-        "occurrences": 5200,
+        "occurrences": 5222,
         "painpoint_badge": "",
         "painpoint_reasons": [],
         "platform": "ios",
@@ -24214,7 +24214,7 @@
         "id": "app:ios:com.flow.cannon-ball",
         "is_painpoint": false,
         "label": "Smash Fest!",
-        "occurrences": 1593,
+        "occurrences": 1596,
         "painpoint_badge": "",
         "painpoint_reasons": [],
         "platform": "ios",
@@ -25075,7 +25075,7 @@
         "id": "med:applovin_max",
         "is_painpoint": true,
         "label": "AppLovin MAX",
-        "occurrences": 6852,
+        "occurrences": 6877,
         "painpoint_badge": "SDK v13 SWITCH REMOVED",
         "painpoint_reasons": [
           "AppLovin SDK v13 (found in 34/34 audited iOS apps including ArtWorkout: Learn How to Draw) deleted the setIsAgeRestrictedUser setter, preventing apps from sending aru=true.",
@@ -25410,7 +25410,7 @@
         "id": "ex:applovin_exchange",
         "is_painpoint": true,
         "label": "AppLovin Exchange",
-        "occurrences": 6852,
+        "occurrences": 6877,
         "painpoint_badge": "NO 4+ / <13 GATING",
         "painpoint_reasons": [
           "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned ArtWorkout: Learn How to Draw to Moloco DSP (moloco.com) for Novig (Sports Betting).",
@@ -25846,7 +25846,7 @@
         "id": "dsp:moloco.com",
         "is_painpoint": true,
         "label": "Moloco DSP (moloco.com)",
-        "occurrences": 5189,
+        "occurrences": 5211,
         "painpoint_badge": "BOUGHT KIDS’ SLOT",
         "painpoint_reasons": [
           "Moloco DSP (moloco.com) bid into an ungated kids’ game slot inside ArtWorkout: Learn How to Draw and delivered a Sports Betting ad (Novig).",
@@ -25961,7 +25961,7 @@
         "id": "dsp:jampp.com",
         "is_painpoint": true,
         "label": "Jampp (jampp.com)",
-        "occurrences": 1582,
+        "occurrences": 1585,
         "painpoint_badge": "BOUGHT KIDS’ SLOT",
         "painpoint_reasons": [
           "Jampp (jampp.com) bid into an ungated kids’ game slot inside Smash Fest! and delivered a Installment Loans ad (Sezzle).",
@@ -25999,7 +25999,7 @@
           "jampp.com"
         ],
         "wire_signals": [
-          "Buyer Jampp (jampp.com) (seat #83135) won 1580 confirmed fill(s) for Sezzle (sezzle.com)",
+          "Buyer Jampp (jampp.com) (seat #83135) won 1583 confirmed fill(s) for Sezzle (sezzle.com)",
           "Creative CDN: assets.applovin.com, cdn.jampp.com",
           "Tracker hosts: imp-lb-us2.jampp.com",
           "Buyer Jampp (jampp.com) (seat #83135) won 2 confirmed fill(s) for Sezzle (sezzle.com)"
@@ -26654,7 +26654,7 @@
         "image_path": "img/creatives/260a04058686fb4d444ae7c88bff9f435fe6084a14031d0467c56b6f3559ef91.jpg",
         "is_painpoint": false,
         "label": "Golden Wild Reels",
-        "occurrences": 5122,
+        "occurrences": 5144,
         "painpoint_badge": "",
         "painpoint_reasons": [],
         "provenance_label": "Verified Scale Match",
@@ -26724,7 +26724,7 @@
         "image_path": "img/creatives/b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2.jpg",
         "is_painpoint": false,
         "label": "Sezzle",
-        "occurrences": 1582,
+        "occurrences": 1585,
         "painpoint_badge": "",
         "painpoint_reasons": [],
         "provenance_label": "Verified Scale Match",
@@ -30501,7 +30501,7 @@
     "occurrences_by_fault": {
       "false_flag_and_mediation_override": 235,
       "false_or_missing_flag_by_app": 3,
-      "ignored_by_exchange_dsp": 6852
+      "ignored_by_exchange_dsp": 6877
     },
     "painpoint_edges": 14,
     "painpoint_nodes": 13,
@@ -30531,7 +30531,7 @@
     },
     "total_edges": 84,
     "total_nodes": 85,
-    "total_occurrences": 7090
+    "total_occurrences": 7115
   },
   "supply_chain_schema": "kidadlens-ad-schain/1"
 }
