@@ -2,7 +2,7 @@
 
 - **Institution:** University of Colorado Boulder, College of Communication, Media, Design and Information (CMDI), Department of Advertising, Public Relations and Design (APRD)
 - **Principal Investigator:** Dr. Chris J. Vargo · **Doctoral Researcher:** Md Shahedur Rahman
-- **Updated (UTC):** 2026-11-29T00:22:03Z
+- **Updated (UTC):** 2026-11-29T05:50:07Z
 - **Public Portal:** https://chrisjvargo.com/kidadlens/
 - **License:** Creative Commons Attribution 4.0 International (CC BY 4.0) — attribution required; zero commercial ad-targeting or profiling resale.
 
@@ -17,7 +17,7 @@ No individual impression data are released. Like Pew Research Center's public-us
 ## Sampling & Coverage Summary
 
 - **Colorado 3-Tier Coverage Model:** Tier 1 (25,000+ Colorado installs, audited monthly), Tier 2 (active Colorado titles, audited quarterly and on version update), Tier 3 (long-tail monthly probability-proportional-to-size sample).
-- **Current Measured Colorado Kids' App Exposure Coverage:** 49.21%
+- **Current Measured Colorado Kids' App Exposure Coverage:** 49.25%
 - **Verification Standard (Verify-It-or-Out):** Every harmful creative published in `kidadlens_verified_findings.csv` is byte-verified in controlled University of Colorado Boulder test runs and linked to its reproducible network delivery path.
 
 ## Dataset Files & Variable Definitions
@@ -39,7 +39,10 @@ No individual impression data are released. Like Pew Research Center's public-us
    - `real_bids_analyzed`, `avg_cpm_usd`, `median_cpm_usd`, `max_cpm_usd`: Summary statistics strictly excluding static mediation waterfall floors.
 
 4. **`kidadlens_coppa_network_paths.csv` / `.json`** (72 rows)
-   - `chain_id`, `known_issue_id`, `fault_class`, `fault_label`: Verified delivery path and failure class (`ignored_by_exchange_dsp`, `false_flag_and_mediation_override`, `false_or_missing_flag_by_app`).
+   - `chain_id`, `known_issue_id`, `fault_class`, `fault_label`, `supply_chain_route`: Verified delivery path and failure class (`ignored_by_exchange_dsp`, `false_flag_and_mediation_override`, `false_or_missing_flag_by_app`).
+   - `developer_domain`, `app_ads_txt_verified`, `direct_seller_id`, `seller_relationship`, `sellers_json_verified`, `legal_seller_name`: IAB `app-ads.txt` and `sellers.json` supply-chain identity cross-join.
+   - `buyer_type`, `dsp_seat_id`, `creative_id`, `ad_unit_id`, `cdn_hosts`, `tracker_hosts`: Wire-observed buyer seat (`third_party_dsp`, `first_party_direct`, or `s2s_opaque`), creative CDN, and tracking domains.
+   - `iab_schain_complete`, `schain_nodes_json`: IAB OpenRTB `schain` v1.0-aligned node array (`complete=0` honestly flags server-to-server opacity where no literal `schain` is transmitted to the handset).
    - `confirmed_occurrences_aggregate`: Aggregate count of verified deliveries along that path.
 
 ## Suggested Citation

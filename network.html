@@ -62,7 +62,7 @@
     <span class="kl-eyebrow">Confirmed-Positive Child-Safety Signal Forensics</span>
     <h1>Follow the kids’ safety flag — and see exactly who ignored or turned it off.</h1>
     <p class="kl-lead kl-lead-wide" id="net-narrative-lead">
-      So far, we have caught <strong>11 kids’ apps</strong> delivering <strong>56 verified gambling, alcohol, loan, or adult ads</strong> across <strong>6,234 confirmed deliveries</strong>. <strong>2 apps</strong> left the kids’ safety flag turned off, while <strong>9 iOS games</strong> ship <strong>AppLovin SDK v13</strong>, which removed the child-safety switch (<code>aru</code>) and cleared <strong>5,996</strong> adult fills across <strong>6 ad-buying brokers</strong> with zero server-side 4+ age gating. <a href="stories.html" style="font-weight:700;color:#b42318;">Read Story #1 &amp; take action →</a>
+      So far, we have caught <strong>11 kids’ apps</strong> delivering <strong>56 verified gambling, alcohol, loan, or adult ads</strong> across <strong>7,090 confirmed deliveries</strong>. <strong>2 apps</strong> left the kids’ safety flag turned off, while <strong>9 iOS games</strong> ship <strong>AppLovin SDK v13</strong>, which removed the child-safety switch (<code>aru</code>) and cleared <strong>6,852</strong> adult fills across <strong>7 ad-buying brokers</strong> with zero server-side 4+ age gating. <a href="stories.html" style="font-weight:700;color:#b42318;">Read Story #1 &amp; take action →</a>
     </p>
   </section>
 
@@ -73,14 +73,14 @@
       <span class="kl-stat-sub" id="net-stat-chains-sub">56 verified bad ads across 11 kids’ apps</span>
     </div>
     <div class="kl-stat-card">
-      <span class="kl-stat-num" id="net-stat-occ">6,234×</span>
+      <span class="kl-stat-num" id="net-stat-occ">7,090×</span>
       <span class="kl-stat-label">Times caught on kids’ screens</span>
       <span class="kl-stat-sub">Confirmed deliveries driving line thickness below</span>
     </div>
     <div class="kl-stat-card" style="border-top:3px solid #b42318;">
       <span class="kl-stat-num" id="net-stat-ignored" style="color:#b42318;">9 apps · 60 paths</span>
       <span class="kl-stat-label">SDK v13 safety-switch trap</span>
-      <span class="kl-stat-sub" id="net-stat-ignored-sub">5,996× fills via AppLovin SDK v13 safety-switch trap (zero 4+/&lt;13 gating)</span>
+      <span class="kl-stat-sub" id="net-stat-ignored-sub">6,852× fills via AppLovin SDK v13 safety-switch trap (zero 4+/&lt;13 gating)</span>
     </div>
     <div class="kl-stat-card" style="border-top:3px solid #b42318;">
       <span class="kl-stat-num" id="net-stat-false" style="color:#b42318;">2 apps · 12 paths</span>
@@ -93,11 +93,12 @@
     <div class="kl-net-row">
       <div class="kl-net-group" role="group" aria-label="View mode">
         <span class="kl-net-group-label">View</span>
-        <button class="kl-pill is-active" data-view="graph" id="btn-view-graph">Supply-Chain Flow Map</button>
-        <button class="kl-pill" data-view="matrix" id="btn-view-matrix">Path-by-Path Breakdown</button>
+        <button class="kl-pill is-active" data-view="graph" id="btn-view-graph" type="button">Supply-Chain Flow Map</button>
+        <button class="kl-pill" data-view="matrix" id="btn-view-matrix" type="button">Supply Paths (schain)</button>
       </div>
       <div class="kl-net-group">
-        <input type="search" id="net-search" class="kl-net-search" placeholder="Search app, broker, buyer, or brand…" aria-label="Search network entities" />
+        <input type="search" id="net-search" class="kl-net-search" placeholder="Search app, seller, DSP, seat ID, or brand…" aria-label="Search network entities and supply paths" />
+        <button class="kl-pill" id="btn-download-schain" type="button">Download schain JSON</button>
         <button class="kl-pill" id="btn-reset-view" type="button">Reset View</button>
       </div>
     </div>
@@ -105,20 +106,27 @@
     <div class="kl-net-row">
       <div class="kl-net-group" role="group" aria-label="Filter by blame painpoint">
         <span class="kl-net-group-label">Who Broke Safety</span>
-        <button class="kl-pill is-active" data-fault="all">All Breakdowns</button>
-        <button class="kl-pill" data-fault="ignored_by_exchange_dsp">AppLovin SDK v13 Trap (KI-001)</button>
-        <button class="kl-pill" data-fault="false_flag_and_mediation_override">App Flag OFF + Labeled Adult (KI-002)</button>
-        <button class="kl-pill" data-fault="false_or_missing_flag_by_app">Toddler App Flag OFF (KI-003)</button>
+        <button class="kl-pill is-active" data-fault="all" type="button">All Breakdowns</button>
+        <button class="kl-pill" data-fault="ignored_by_exchange_dsp" type="button">AppLovin SDK v13 Trap (KI-001)</button>
+        <button class="kl-pill" data-fault="false_flag_and_mediation_override" type="button">App Flag OFF + Labeled Adult (KI-002)</button>
+        <button class="kl-pill" data-fault="false_or_missing_flag_by_app" type="button">Toddler App Flag OFF (KI-003)</button>
       </div>
     </div>
 
     <div class="kl-net-row">
       <div class="kl-net-group" role="group" aria-label="Filter by harm category">
         <span class="kl-net-group-label">Harm</span>
-        <button class="kl-pill is-active" data-harm="all">All Verified</button>
-        <button class="kl-pill" data-harm="gambling">Gambling &amp; Casino</button>
-        <button class="kl-pill" data-harm="finance">Loans &amp; Crypto</button>
-        <button class="kl-pill" data-harm="adult">Adult &amp; 13+</button>
+        <button class="kl-pill is-active" data-harm="all" type="button">All Verified</button>
+        <button class="kl-pill" data-harm="gambling" type="button">Gambling &amp; Casino</button>
+        <button class="kl-pill" data-harm="finance" type="button">Loans &amp; Crypto</button>
+        <button class="kl-pill" data-harm="adult" type="button">Adult &amp; 13+</button>
+      </div>
+      <div class="kl-net-group" role="group" aria-label="Filter by supply-path buyer transparency">
+        <span class="kl-net-group-label">Buyer Path</span>
+        <button class="kl-pill is-active" data-buyer-type="all" type="button">All Paths</button>
+        <button class="kl-pill" data-buyer-type="third_party_dsp" type="button">3rd-Party DSP</button>
+        <button class="kl-pill" data-buyer-type="first_party_direct" type="button">First-Party Direct</button>
+        <button class="kl-pill" data-buyer-type="s2s_opaque" type="button">Hidden S2S Auction</button>
       </div>
       <div class="kl-net-group" role="group" aria-label="Display options">
         <label class="kl-net-toggle"><input type="checkbox" id="chk-painpoints" /> Highlight Only Blame Points</label>
@@ -127,6 +135,19 @@
       </div>
     </div>
   </section>
+
+  <div class="kl-schain-bar" id="net-schain-bar" aria-label="IAB SupplyChain reconstruction summary">
+    <div class="kl-schain-bar-stats" id="net-schain-bar-stats">
+      <span class="kl-schain-tag is-verified" id="sc-pill-appads">72/72 app-ads.txt verified</span>
+      <span class="kl-schain-tag is-direct" id="sc-pill-sellers">61/72 sellers.json verified</span>
+      <span class="kl-schain-tag is-verified" id="sc-pill-buyers">61/72 buyer resolved (42 DSP · 19 direct)</span>
+      <span class="kl-schain-tag is-opaque" id="sc-pill-s2s">11/72 hidden S2S buyer (complete=0)</span>
+    </div>
+    <div style="font-size:0.79rem;color:#475467;">
+      <strong>IAB schain:</strong> 0/72 sent on handset wire — reconstructed from bid traces + <code>app-ads.txt</code> + <code>sellers.json</code>.
+      <a href="#schain-methodology" style="color:#175cd3;font-weight:700;">How each hop is verified ↓</a>
+    </div>
+  </div>
 
   <div class="kl-net-legend" aria-label="COPPA signal color key">
     <div class="kl-legend-items">
@@ -161,8 +182,59 @@
     </div>
   </section>
 
-  <section id="net-matrix-view" aria-label="COPPA Chain-by-Chain Audit Matrix" style="display:none;">
+  <section id="net-matrix-view" aria-label="Per-Ad Programmatic Supply Path and IAB schain Inspector" style="display:none;">
     <div class="kl-matrix-list" id="net-matrix-list"></div>
+  </section>
+
+  <section class="kl-section" id="schain-methodology" aria-label="Per-Ad Programmatic Supply Chain Object reconstruction">
+    <div class="kl-section-head">
+      <h2>Per-Ad Programmatic Supply Path (IAB <code>schain</code>) Reconstruction</h2>
+      <p id="schain-method-lead">
+        Mobile ad exchanges strip the IAB Tech Lab OpenRTB SupplyChain Object (<code>source.ext.schain</code>) before sending an ad to a child’s phone—<strong>0 of 72</strong> verified delivery paths carried a literal <code>schain</code> on the handset wire. KidAdLens reconstructs an IAB <code>schain</code>-aligned supply path for every confirmed ad by joining wire bid traces, developer <code>app-ads.txt</code> authorizations, and exchange <code>sellers.json</code> legal entity records while explicitly flagging hidden server-to-server (S2S) buyer boundaries (<code>complete: 0</code>).
+      </p>
+    </div>
+
+    <div class="kl-table-wrap">
+      <table class="kl-data-table" id="schain-coverage-table">
+        <thead>
+          <tr>
+            <th scope="col">Supply Path Class</th>
+            <th scope="col">Verified Paths</th>
+            <th scope="col">Observable Wire Hops</th>
+            <th scope="col">IAB Identity Verification</th>
+            <th scope="col">S2S Opacity Boundary</th>
+          </tr>
+        </thead>
+        <tbody id="schain-coverage-tbody">
+          <tr>
+            <td><strong>Third-Party DSP Auction</strong><br /><span class="kl-td-sub">AppLovin MAX/ALX &amp; Unity VAST buyers (Moloco, Aarki, Jampp, Smadex, Kayzen, Verve)</span></td>
+            <td id="sc-tbl-3p"><strong>42</strong></td>
+            <td>App &rarr; Mediation &rarr; Exchange &rarr; Named DSP + Seat ID &rarr; Clearing CPM &rarr; CDN/Trackers</td>
+            <td><code>app-ads.txt</code> + <code>sellers.json</code> legal seller entity verified</td>
+            <td><code>complete: 0</code> &mdash; any hidden reseller between exchange &amp; DSP is S2S</td>
+          </tr>
+          <tr>
+            <td><strong>First-Party Direct Network</strong><br /><span class="kl-td-sub">AppLovin Direct / Axon demand served from <code>img.applovin.com</code></span></td>
+            <td id="sc-tbl-1p"><strong>19</strong></td>
+            <td>App &rarr; AppLovin MAX &rarr; AppLovin Direct (Axon) &rarr; Clearing CPM &rarr; <code>img.applovin.com</code></td>
+            <td><code>app-ads.txt</code> DIRECT + <code>applovin.com/sellers.json</code> verified</td>
+            <td><code>complete: 0</code> &mdash; no literal OpenRTB <code>schain</code> emitted to handset</td>
+          </tr>
+          <tr>
+            <td><strong>Hidden S2S Buyer Auction</strong><br /><span class="kl-td-sub">Google AdMob / DoubleClick (<code>2mdn.net</code>), Liftoff &amp; Moloco SDK captures</span></td>
+            <td id="sc-tbl-s2s"><strong>11</strong></td>
+            <td>App &rarr; Mediation SDK &rarr; Exchange &rarr; Creative CDN (buyer seat hidden S2S)</td>
+            <td><code>app-ads.txt</code> authorized; exchange seller record cross-checked</td>
+            <td><code>complete: 0</code> &mdash; downstream buyer seat stripped before phone delivery</td>
+          </tr>
+        </tbody>
+      </table>
+    </div>
+
+    <div style="margin-top:0.9rem;display:flex;flex-wrap:wrap;gap:0.65rem;align-items:center;">
+      <button type="button" class="kl-btn-primary" id="btn-open-matrix-schain">Inspect All Programmatic Supply Paths &rarr;</button>
+      <a class="kl-btn-secondary" href="datasets.html#coppa-network-paths">Open Datasets, CSV &amp; schain JSON &rarr;</a>
+    </div>
   </section>
 
   <section class="kl-section" aria-label="Blame painpoint taxonomy">

@@ -7,6 +7,7 @@
     view: "graph", // "graph" | "matrix"
     fault: "all",
     harm: "all",
+    buyerType: "all",
     search: "",
     emphasizePainpoints: false,
     showOccPills: true,
@@ -51,6 +52,23 @@
     }
   }
 
+  function downloadJsonFile(obj, filename) {
+    try {
+      var blob = new Blob([JSON.stringify(obj, null, 2) + "\n"], { type: "application/json;charset=utf-8" });
+      var url = URL.createObjectURL(blob);
+      var a = document.createElement("a");
+      a.href = url;
+      a.download = filename;
+      document.body.appendChild(a);
+      a.click();
+      document.body.removeChild(a);
+      setTimeout(function () { URL.revokeObjectURL(url); }, 1000);
+      showToast("Downloaded " + filename);
+    } catch (_e) {
+      copyText(JSON.stringify(obj, null, 2), "Copied JSON to clipboard");
+    }
+  }
+
   function getFilteredChains() {
     if (!TRACE) return [];
     var q = STATE.search.trim().toLowerCase();
@@ -60,11 +78,21 @@
     return (TRACE.chains || []).filter(function (ch) {
       if (STATE.fault !== "all" && ch.fault_class !== STATE.fault) return false;
       if (STATE.harm !== "all" && ch.harm_group !== STATE.harm) return false;
+      var sc = ch.supply_chain || {};
+      var tr = sc.transparency || {};
+      var da = sc.delivery_artifacts || {};
+      if (STATE.buyerType !== "all" && tr.buyer_type !== STATE.buyerType) return false;
       if (q) {
         var hay = [
           ch.brand, ch.category_label, ch.fault_label,
           ch.app && ch.app.app_title, ch.app && ch.app.store_id, ch.app && ch.app.publisher,
-        ].concat((ch.node_ids || []).map(function (nid) { return (nodeMap[nid] && nodeMap[nid].label) || nid; })).join(" ").toLowerCase();
+          tr.developer_domain, tr.legal_seller_name, tr.direct_seller_id, tr.relationship,
+          da.creative_id, da.adomain, da.ad_unit_id, da.dsp_seat_id,
+        ].concat(
+          (da.cdn_hosts || []),
+          (da.tracker_hosts || []),
+          (ch.node_ids || []).map(function (nid) { return (nodeMap[nid] && nodeMap[nid].label) || nid; })
+        ).join(" ").toLowerCase();
         if (hay.indexOf(q) < 0) return false;
       }
       if (STATE.focus) {
@@ -292,9 +320,17 @@
     var cpm = fmtCpm(node.avg_cpm_usd);
     var techLines = (node.wire_signals || []).slice(0, 3);
     var hosts = (node.wire_hosts || []).slice(0, 3).join(", ");
-    var researcherHtml = (techLines.length || hosts)
+    var iabLines = [];
+    if (node.developer_domain && node.app_ads_txt_entries) {
+      iabLines.push("IAB app-ads.txt: " + node.developer_domain + " (" + Number(node.app_ads_txt_entries).toLocaleString("en-US") + " authorized lines)");
+    }
+    if (node.dsp_account_ids && node.dsp_account_ids.length) {
+      iabLines.push("Buyer seat ID(s): #" + node.dsp_account_ids.slice(0, 3).join(", #"));
+    }
+    var researcherHtml = (techLines.length || hosts || iabLines.length)
       ? '<div class="kl-hover-tech">' +
-          '<div class="kl-hover-tech-label">Researcher Wire Telemetry</div>' +
+          '<div class="kl-hover-tech-label">Researcher Wire &amp; IAB Supply Telemetry</div>' +
+          iabLines.map(function (t) { return '<div style="color:#cfb87c;">• ' + esc(t) + '</div>'; }).join("") +
           techLines.map(function (t) { return '<div>• ' + esc(t) + '</div>'; }).join("") +
           (hosts ? '<div><strong>Hosts:</strong> <code>' + esc(hosts) + '</code></div>' : "") +
         '</div>'
@@ -444,6 +480,18 @@
         badge: "Drawer →",
         onClick: function () { openEvidenceDrawer("node", node); },
       },
+    ];
+    if (TRACE && node.chain_ids && node.chain_ids.length) {
+      var firstChain = (TRACE.chains || []).find(function (c) { return c.chain_id === node.chain_ids[0]; });
+      if (firstChain && firstChain.supply_chain) {
+        items.push({
+          label: "Inspect Programmatic Supply Path (IAB schain)",
+          badge: "schain →",
+          onClick: function () { openSupplyChainDrawer(firstChain); },
+        });
+      }
+    }
+    items.push(
       {
         label: "Copy Forensic Summary",
         onClick: function () {
@@ -458,8 +506,8 @@
           ].join("\n");
           copyText(summary, "Copied node forensic summary");
         },
-      },
-    ];
+      }
+    );
     if (node.findings_anchor) {
       items.push({ sep: true });
       items.push({ label: "Jump to Creative Card on Findings →", href: node.findings_anchor });
@@ -629,6 +677,137 @@
     if (copyBtn) {
       copyBtn.addEventListener("click", function () {
         copyText(JSON.stringify(obj, null, 2), "Copied structured JSON receipt");
+      });
+    }
+
+    backdrop.classList.add("is-visible");
+    drawer.classList.add("is-open");
+  }
+
+  function openSupplyChainDrawer(chain) {
+    var drawer = document.getElementById("kl-evidence-drawer");
+    var backdrop = document.getElementById("kl-drawer-backdrop");
+    var kicker = document.getElementById("drawer-kicker");
+    var title = document.getElementById("drawer-title");
+    var body = document.getElementById("drawer-body");
+    if (!drawer || !body || !chain) return;
+
+    var sc = chain.supply_chain || {};
+    var tr = sc.transparency || {};
+    var da = sc.delivery_artifacts || {};
+    var hops = sc.hops_detailed || [];
+    var cpm = fmtCpm(da.clearing_cpm_usd != null ? da.clearing_cpm_usd : chain.observed_cpm_usd);
+
+    kicker.textContent = "PROGRAMMATIC SUPPLY PATH (IAB SCHAIN) · " + Number(chain.occurrences || 0).toLocaleString("en-US") + "× OBSERVED";
+    title.textContent = (chain.app ? chain.app.app_title : "") + " → " + chain.brand + " (" + chain.category_label + ")";
+
+    var badges = [];
+    if (tr.app_ads_txt_verified) badges.push('<span class="kl-schain-tag is-verified">app-ads.txt ✓</span>');
+    if (tr.relationship) badges.push('<span class="kl-schain-tag is-direct">' + esc(tr.relationship) + '</span>');
+    if (tr.sellers_json_verified) badges.push('<span class="kl-schain-tag is-verified">sellers.json ✓</span>');
+    if (tr.buyer_type === "third_party_dsp") badges.push('<span class="kl-schain-tag is-warn">3rd-Party DSP</span>');
+    else if (tr.buyer_type === "first_party_direct") badges.push('<span class="kl-schain-tag is-warn">First-Party Direct</span>');
+    else badges.push('<span class="kl-schain-tag is-opaque">S2S Hidden Buyer · complete=0</span>');
+
+    var roleLabels = {
+      publisher: "Publisher / Kids’ App",
+      mediation: "In-App Mediation",
+      mediation_exchange: "Mediation & Exchange",
+      exchange: "Ad Exchange / SSP",
+      dsp_buyer: "3rd-Party DSP Buyer",
+      first_party_dsp: "First-Party Direct Network",
+      s2s_opaque_buyer: "Server-to-Server Opacity Boundary",
+    };
+
+    var ladderHtml = hops.map(function (h) {
+      var stCls = h.role === "s2s_opaque_buyer"
+        ? "kl-schain-step is-opaque"
+        : (h.sellers_json_verified ? "kl-schain-step is-verified" : (h.relationship === "DIRECT" ? "kl-schain-step is-direct" : "kl-schain-step"));
+      var kv = [];
+      if (h.asi) kv.push('<span>asi: <code>' + esc(h.asi) + '</code></span>');
+      if (h.sid) kv.push('<span>sid: <code>' + esc(h.sid) + '</code></span>');
+      kv.push('<span>hp: <code>' + esc(h.hp) + '</code></span>');
+      if (h.relationship) kv.push('<span>rel: <code>' + esc(h.relationship) + '</code></span>');
+      if (h.seller_type) kv.push('<span>type: <code>' + esc(h.seller_type) + '</code></span>');
+      if (h.ad_unit_id) kv.push('<span>ad_unit: <code>' + esc(h.ad_unit_id) + '</code></span>');
+      if (h.clearing_cpm_usd != null) kv.push('<span>bid: <code>' + esc(fmtCpm(h.clearing_cpm_usd)) + '</code></span>');
+      return '<div class="' + stCls + '">' +
+        '<div class="kl-schain-step-head">' +
+          '<strong>Hop ' + esc(h.hop) + ' · ' + esc(roleLabels[h.role] || h.role) + '</strong>' +
+          '<span style="font-size:0.7rem;color:#475467;">' + esc(h.verified_via || "") + '</span>' +
+        '</div>' +
+        '<div style="font-weight:700;color:#111214;">' + esc(h.name || h.asi || "Unknown") +
+          (h.domain && String(h.name || "").toLowerCase().indexOf(String(h.domain).toLowerCase()) < 0 ? ' <span style="font-weight:500;color:#667085;">(' + esc(h.domain) + ')</span>' : '') + '</div>' +
+        '<div class="kl-schain-kv">' + kv.join("") + '</div>' +
+        (h.note ? '<div style="margin-top:0.3rem;font-size:0.75rem;color:#475467;">' + esc(h.note) + '</div>' : '') +
+      '</div>';
+    }).join("");
+
+    var artLines = [];
+    if (da.creative_id) artLines.push('<div><strong>Creative ID:</strong> <code>' + esc(da.creative_id) + '</code></div>');
+    if (da.adomain) artLines.push('<div><strong>Advertiser Domain:</strong> <code>' + esc(da.adomain) + '</code></div>');
+    if (da.dsp_seat_id) artLines.push('<div><strong>Buyer Seat ID:</strong> <code>#' + esc(da.dsp_seat_id) + '</code></div>');
+    if (da.ad_unit_id) artLines.push('<div><strong>Ad Unit / Placement:</strong> <code>' + esc(da.ad_unit_id) + '</code></div>');
+    if (da.ad_format) artLines.push('<div><strong>Ad Format:</strong> <code>' + esc(da.ad_format) + '</code></div>');
+    if (cpm) artLines.push('<div><strong>Measured Clearing Bid:</strong> <code>' + esc(cpm) + '</code></div>');
+    if (da.cdn_hosts && da.cdn_hosts.length) artLines.push('<div><strong>Creative CDN Hosts:</strong> <code>' + esc(da.cdn_hosts.join(", ")) + '</code></div>');
+    if (da.tracker_hosts && da.tracker_hosts.length) artLines.push('<div><strong>Impression/Click Trackers:</strong> <code>' + esc(da.tracker_hosts.join(", ")) + '</code></div>');
+    if (da.skadnetwork_id) artLines.push('<div><strong>SKAdNetwork ID:</strong> <code>' + esc(da.skadnetwork_id) + '</code></div>');
+    if (tr.app_ads_txt_url) {
+      artLines.push('<div><strong>Developer app-ads.txt:</strong> <a href="' + esc(tr.app_ads_txt_url) + '" target="_blank" rel="noopener noreferrer" style="color:#175cd3;">' + esc(tr.app_ads_txt_url) + '</a> (' + Number(tr.app_ads_txt_total_entries || 0).toLocaleString("en-US") + ' lines)</div>');
+    }
+    if (tr.legal_seller_name) {
+      artLines.push('<div><strong>Verified Legal Seller (sellers.json):</strong> ' + esc(tr.legal_seller_name) + '</div>');
+    }
+
+    var sections = [];
+    sections.push(
+      '<div style="display:flex;flex-wrap:wrap;gap:0.4rem;">' + badges.join("") + '</div>'
+    );
+    sections.push(
+      '<div class="kl-drawer-section">' +
+        '<h4>Reconstructed Supply Path (Hop by Hop)</h4>' +
+        '<div class="kl-schain-ladder">' + ladderHtml + '</div>' +
+      '</div>'
+    );
+    sections.push(
+      '<div class="kl-drawer-section">' +
+        '<h4>Wire Artifacts &amp; IAB Identity Verification</h4>' +
+        '<div style="display:grid;gap:0.35rem;font-size:0.8rem;">' + (artLines.join("") || '<div>Verified via session capture</div>') + '</div>' +
+      '</div>'
+    );
+    sections.push(
+      '<div class="kl-drawer-section">' +
+        '<h4>S2S Opacity &amp; Completeness Disclosure</h4>' +
+        '<p style="margin:0;font-size:0.8rem;color:#344054;line-height:1.45;">' + esc(tr.s2s_opacity_boundary || "No literal OpenRTB schain object was emitted to the handset (complete=0).") + '</p>' +
+      '</div>'
+    );
+    sections.push(
+      '<div class="kl-drawer-section">' +
+        '<h4>IAB OpenRTB schain-Aligned JSON Object</h4>' +
+        '<pre class="kl-drawer-code">' + esc(JSON.stringify(sc.schain || {}, null, 2)) + '</pre>' +
+      '</div>'
+    );
+    sections.push(
+      '<div style="display:flex;flex-wrap:wrap;gap:0.5rem;">' +
+        '<button type="button" class="kl-pill is-active" id="btn-copy-schain-obj">Copy IAB schain JSON</button>' +
+        '<button type="button" class="kl-pill" id="btn-dl-schain-obj">Download Full Per-Ad JSON</button>' +
+        '<a class="kl-pill" href="' + esc((chain.evidence && chain.evidence.findings_anchor) || "index.html") + '" style="text-decoration:none;">Findings Card →</a>' +
+      '</div>'
+    );
+
+    body.innerHTML = sections.join("");
+    var copyBtn = document.getElementById("btn-copy-schain-obj");
+    if (copyBtn) {
+      copyBtn.addEventListener("click", function () {
+        copyText(JSON.stringify(sc.schain || {}, null, 2), "Copied IAB schain JSON");
+      });
+    }
+    var dlBtn = document.getElementById("btn-dl-schain-obj");
+    if (dlBtn) {
+      dlBtn.addEventListener("click", function () {
+        var safeId = String(chain.chain_id || "ad").replace(/[^a-zA-Z0-9._-]+/g, "_");
+        downloadJsonFile(sc, "kidadlens_schain_" + safeId + ".json");
       });
     }
 
@@ -807,12 +986,17 @@
       div.setAttribute("role", "button");
       div.setAttribute("title", n.label + " — " + (n.subtitle || n.role) + " (" + n.vis_occurrences + "×)");
 
+      var subText = n.subtitle || n.role;
+      if (n.stage === 0 && n.developer_domain && n.app_ads_txt_entries) {
+        subText = n.developer_domain + " · app-ads.txt";
+      }
+
       div.innerHTML =
         '<div class="kl-node-top">' +
           mediaHtml +
           '<div class="kl-node-titles">' +
             '<div class="kl-node-name" title="' + esc(n.label) + '">' + esc(n.label) + '</div>' +
-            '<div class="kl-node-sub" title="' + esc(n.subtitle || n.role) + '">' + esc(n.subtitle || n.role) + '</div>' +
+            '<div class="kl-node-sub" title="' + esc(subText) + '">' + esc(subText) + '</div>' +
           '</div>' +
         '</div>' +
         '<div class="kl-node-foot">' +
@@ -868,8 +1052,12 @@
 
     list.innerHTML = chains.map(function (ch) {
       var cpm = fmtCpm(ch.observed_cpm_usd);
+      var sc = ch.supply_chain || {};
+      var tr = sc.transparency || {};
+      var da = sc.delivery_artifacts || {};
+      var schainNodes = (sc.schain && sc.schain.nodes) || [];
       var hopsHtml = (ch.hops || []).map(function (h) {
-        var n = nodeMap[h.node_id] || { label: h.node_id, role: "" };
+        var n = nodeMap[h.node_id] || { label: h.label || h.node_id, role: "" };
         var bCls = h.status === "painpoint" ? "kl-hop-box is-painpoint"
           : (h.status === "intact" ? "kl-hop-box is-intact"
           : (h.status === "telemetry_boundary" ? "kl-hop-box is-boundary" : "kl-hop-box"));
@@ -877,13 +1065,40 @@
           ? '<span class="kl-sig-chip kl-sig-red">' + esc(h.painpoint_badge || "FAULT") + '</span>'
           : (h.status === "intact" ? '<span class="kl-sig-chip kl-sig-green">INTACT</span>'
           : (h.status === "telemetry_boundary" ? '<span class="kl-sig-chip kl-sig-slate">S2S</span>' : '<span class="kl-sig-chip kl-sig-amber">AFTER BREAK</span>'));
+        var metaHint = "";
+        if (h.stage === 0 && tr.developer_domain) {
+          metaHint = "asi: " + tr.developer_domain;
+        } else if (h.stage === 2 && tr.direct_seller_id) {
+          metaHint = (tr.relationship ? tr.relationship + " · " : "") + "sid: " + String(tr.direct_seller_id).slice(0, 18) + (String(tr.direct_seller_id).length > 18 ? "…" : "");
+        } else if (h.stage === 3) {
+          if (tr.buyer_type === "s2s_opaque") metaHint = "S2S hidden · complete=0";
+          else if (da.dsp_seat_id) metaHint = "seat #" + da.dsp_seat_id;
+          else if (tr.buyer_type === "first_party_direct") metaHint = "first-party direct";
+        } else if (h.stage === 4 && da.creative_id) {
+          metaHint = "crid: " + da.creative_id;
+        }
         return '<div class="' + bCls + '" data-inspect-node="' + esc(h.node_id) + '">' +
           '<div style="display:flex;justify-content:space-between;align-items:center;gap:0.3rem;margin-bottom:0.25rem;">' +
             '<strong style="font-size:0.8rem;">' + esc(n.label) + '</strong>' + badge +
           '</div>' +
           '<div style="color:#52565e;line-height:1.35;">' + esc(h.signal_out) + '</div>' +
+          (metaHint ? '<div class="kl-hop-meta">' + esc(metaHint) + '</div>' : '') +
         '</div>';
       }).join("");
+
+      var scTags = [];
+      if (tr.app_ads_txt_verified) scTags.push('<span class="kl-schain-tag is-verified">app-ads.txt ✓</span>');
+      if (tr.relationship) scTags.push('<span class="kl-schain-tag is-direct">' + esc(tr.relationship) + '</span>');
+      if (tr.sellers_json_verified) scTags.push('<span class="kl-schain-tag is-verified">sellers.json ✓</span>');
+      if (tr.buyer_type === "s2s_opaque") scTags.push('<span class="kl-schain-tag is-opaque">S2S Hidden · complete=0</span>');
+      else if (tr.buyer_type === "first_party_direct") scTags.push('<span class="kl-schain-tag is-warn">First-Party Direct</span>');
+      else scTags.push('<span class="kl-schain-tag is-warn">3rd-Party DSP (' + schainNodes.length + ' hops)</span>');
+
+      var metaBits = [];
+      if (tr.legal_seller_name) metaBits.push('<span><strong>Seller:</strong> ' + esc(tr.legal_seller_name) + '</span>');
+      if (da.ad_unit_id) metaBits.push('<span><strong>Ad Unit:</strong> <code>' + esc(da.ad_unit_id) + '</code></span>');
+      if (da.cdn_hosts && da.cdn_hosts.length) metaBits.push('<span><strong>CDN:</strong> <code>' + esc(da.cdn_hosts.slice(0, 2).join(", ")) + '</code></span>');
+      if (da.tracker_hosts && da.tracker_hosts.length) metaBits.push('<span><strong>Trackers:</strong> <code>' + esc(da.tracker_hosts.slice(0, 2).join(", ")) + '</code></span>');
 
       return '<article class="kl-chain-card">' +
         '<div class="kl-chain-top">' +
@@ -894,16 +1109,37 @@
               '<div style="font-size:0.8rem;color:#b42318;font-weight:650;">' + esc(ch.fault_label) + (cpm ? ' · ' + esc(cpm) : '') + '</div>' +
             '</div>' +
           '</div>' +
-          '<div style="display:flex;align-items:center;gap:0.45rem;">' +
+          '<div style="display:flex;align-items:center;gap:0.45rem;flex-wrap:wrap;">' +
             '<span class="kl-occ-tag" style="font-size:0.82rem;padding:0.25rem 0.6rem;">' + Number(ch.occurrences).toLocaleString("en-US") + '× observed</span>' +
+            '<button type="button" class="kl-pill is-active" data-inspect-schain="' + esc(ch.chain_id) + '">Inspect schain</button>' +
+            '<button type="button" class="kl-pill" data-copy-schain="' + esc(ch.chain_id) + '">Copy JSON</button>' +
             '<button type="button" class="kl-pill" data-focus-card="' + esc(ch.card_id) + '">Trace in Graph</button>' +
             '<a class="kl-pill" href="' + esc(ch.evidence.findings_anchor) + '" style="text-decoration:none;">Findings Card →</a>' +
           '</div>' +
         '</div>' +
         '<div class="kl-chain-hops">' + hopsHtml + '</div>' +
+        '<div class="kl-schain-strip">' + scTags.join("") + metaBits.join("") + '</div>' +
       '</article>';
     }).join("");
 
+    var chainById = {};
+    chains.forEach(function (c) { chainById[c.chain_id] = c; });
+
+    list.querySelectorAll("[data-inspect-schain]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var cid = btn.getAttribute("data-inspect-schain");
+        if (chainById[cid]) openSupplyChainDrawer(chainById[cid]);
+      });
+    });
+    list.querySelectorAll("[data-copy-schain]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        var cid = btn.getAttribute("data-copy-schain");
+        var ch = chainById[cid];
+        if (ch && ch.supply_chain) {
+          copyText(JSON.stringify(ch.supply_chain.schain || ch.supply_chain, null, 2), "Copied IAB schain JSON for " + ch.brand);
+        }
+      });
+    });
     list.querySelectorAll("[data-focus-card]").forEach(function (btn) {
       btn.addEventListener("click", function () {
         var cid = btn.getAttribute("data-focus-card");
@@ -1014,6 +1250,25 @@
     var falseOcc = (obf.false_flag_and_mediation_override || 0) + (obf.false_or_missing_flag_by_app || 0);
     if (elFalse) elFalse.textContent = String(falseApps) + " apps · " + String(falseChains) + " paths";
     if (elFalseSub) elFalseSub.textContent = Number(falseOcc).toLocaleString("en-US") + "× deliveries after the app left the kids’ flag OFF";
+
+    var scs = s.supply_chain_summary || {};
+    var tot = Number(scs.total_chains || s.confirmed_chains || 0);
+    if (tot > 0) {
+      var pAppAds = document.getElementById("sc-pill-appads");
+      var pSellers = document.getElementById("sc-pill-sellers");
+      var pBuyers = document.getElementById("sc-pill-buyers");
+      var pS2s = document.getElementById("sc-pill-s2s");
+      if (pAppAds) pAppAds.textContent = (scs.app_ads_txt_verified_chains || 0) + "/" + tot + " app-ads.txt verified";
+      if (pSellers) pSellers.textContent = (scs.sellers_json_verified_chains || 0) + "/" + tot + " sellers.json verified";
+      if (pBuyers) pBuyers.textContent = (scs.resolved_buyer_chains || 0) + "/" + tot + " buyer resolved (" + (scs.third_party_dsp_chains || 0) + " DSP · " + (scs.first_party_direct_chains || 0) + " direct)";
+      if (pS2s) pS2s.textContent = (scs.s2s_opaque_buyer_chains || 0) + "/" + tot + " hidden S2S buyer (complete=0)";
+      var t3p = document.getElementById("sc-tbl-3p");
+      var t1p = document.getElementById("sc-tbl-1p");
+      var tS2s = document.getElementById("sc-tbl-s2s");
+      if (t3p) t3p.innerHTML = "<strong>" + Number(scs.third_party_dsp_chains || 0).toLocaleString("en-US") + "</strong>";
+      if (t1p) t1p.innerHTML = "<strong>" + Number(scs.first_party_direct_chains || 0).toLocaleString("en-US") + "</strong>";
+      if (tS2s) tS2s.innerHTML = "<strong>" + Number(scs.s2s_opaque_buyer_chains || 0).toLocaleString("en-US") + "</strong>";
+    }
   }
 
   function syncFilterPills() {
@@ -1028,11 +1283,15 @@
     document.querySelectorAll(".kl-pill[data-harm]").forEach(function (b) {
       b.classList.toggle("is-active", b.getAttribute("data-harm") === STATE.harm);
     });
+    document.querySelectorAll(".kl-pill[data-buyer-type]").forEach(function (b) {
+      b.classList.toggle("is-active", b.getAttribute("data-buyer-type") === STATE.buyerType);
+    });
   }
 
   function resetFilters() {
     STATE.fault = "all";
     STATE.harm = "all";
+    STATE.buyerType = "all";
     STATE.search = "";
     STATE.focus = null;
     STATE.emphasizePainpoints = false;
@@ -1098,6 +1357,36 @@
         renderAll();
       });
     });
+    document.querySelectorAll(".kl-pill[data-buyer-type]").forEach(function (b) {
+      b.addEventListener("click", function () {
+        STATE.buyerType = b.getAttribute("data-buyer-type") || "all";
+        syncFilterPills();
+        renderAll();
+      });
+    });
+    var btnDlSchain = document.getElementById("btn-download-schain");
+    if (btnDlSchain) {
+      btnDlSchain.addEventListener("click", function () {
+        var visible = getFilteredChains();
+        downloadJsonFile({
+          schema: "kidadlens-ad-schain-bundle/1",
+          generated_utc: (TRACE && TRACE.generated_utc) || "",
+          privacy_boundary: "Aggregate verified delivery paths and IAB app-ads.txt/sellers.json reconstructions only; no individual impression logs or device identifiers.",
+          count: visible.length,
+          supply_chains: visible.map(function (c) { return c.supply_chain; }),
+        }, "kidadlens_programmatic_supply_chains.json");
+      });
+    }
+    var btnOpenMatrix = document.getElementById("btn-open-matrix-schain");
+    if (btnOpenMatrix) {
+      btnOpenMatrix.addEventListener("click", function () {
+        STATE.view = "matrix";
+        syncFilterPills();
+        renderAll();
+        var m = document.getElementById("net-matrix-view");
+        if (m) m.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    }
     var sInput = document.getElementById("net-search");
     if (sInput) {
       sInput.addEventListener("input", function () {
