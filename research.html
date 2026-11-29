@@ -3,19 +3,23 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Research &amp; Evidence Hub — Telemetry, Methods &amp; Open Data | KidAdLens</title>
-<meta name="description" content="Explore University of Colorado Boulder’s KidAdLens research library organized by Evidence &amp; Supply Chain, Methodology &amp; Coverage, and Open Datasets &amp; Lab." />
+<title>Research & Open Data Hub | KidAdLens — CU Boulder</title>
+<meta name="description" content="Start with the evidence and download the data. Verified ad captures, IAB schain supply paths, auction bids, Colorado methodology, and CC BY 4.0 datasets." />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="KidAdLens — University of Colorado Boulder" />
-<meta property="og:title" content="KidAdLens Research &amp; Evidence Hub (CU Boulder CMDI)" />
-<meta property="og:description" content="Byte-verified ad evidence, IAB schain supply-chain traces, mobile ad auction CPM economics, Colorado 3-tier coverage, and CC BY 4.0 open datasets." />
+<meta property="og:title" content="KidAdLens Research & Open Data Hub — CU Boulder CMDI" />
+<meta property="og:description" content="Direct doorway to CU Boulder's byte-verified ad evidence, supply-chain traces, ad auction economics, methodology, and open datasets." />
 <meta property="og:url" content="https://chrisjvargo.com/kidadlens/research.html" />
 <meta property="og:image" content="https://chrisjvargo.com/kidadlens/img/og/og-default.png" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="KidAdLens Research &amp; Evidence Hub (CU Boulder)" />
-<meta name="twitter:description" content="Structured doorway to KidAdLens evidence, COPPA signal traces, ad economics, methodology, and CC BY 4.0 datasets." />
+<meta name="twitter:title" content="KidAdLens Research & Open Data Hub — CU Boulder CMDI" />
+<meta name="twitter:description" content="Direct doorway to CU Boulder's byte-verified ad evidence, supply-chain traces, ad auction economics, methodology, and open datasets." />
 <meta name="twitter:image" content="https://chrisjvargo.com/kidadlens/img/og/og-default.png" />
+<link rel="preload" href="fonts/roboto-condensed-700.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="fonts/roboto-400.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="fonts/roboto-700.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="stylesheet" href="kidadlens-editorial.css" />
+<script src="cu-shell.js" defer></script>
 <meta name="keywords" content="KidAdLens research hub, COPPA ad safety telemetry, kids mobile ad economics, Colorado 3-tier app sampling, CU Boulder CMDI" />
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
 <meta name="referrer" content="strict-origin-when-cross-origin" />
@@ -26,193 +30,203 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "KidAdLens Home", "item": "https://chrisjvargo.com/kidadlens/"}, {"@type": "ListItem", "position": 2, "name": "Research & Evidence Hub", "item": "https://chrisjvargo.com/kidadlens/research.html"}]}</script>
 </head>
 <body class="kl-editorial">
+<a class="ucb-skip-link" href="#main-content">Skip to main content</a>
 
-<header class="kl-header">
-  <a class="kl-brand-link" href="index.html">
-    <span class="kl-brand-kicker">University of Colorado Boulder</span>
-    <span class="kl-brand-title">KidAdLens</span>
-  </a>
-  <nav class="kl-nav" aria-label="Primary navigation">
-    <a href="rate-my-device.html">Rate My Device</a>
-    <a href="safe-apps.html">Safe Apps</a>
-    <a href="app-stores.html">App Reviews</a>
-    <a href="stories.html">Investigations</a>
-    <a href="report.html">Report an Ad</a>
-    <details class="kl-nav-drop">
-      <summary>Research</summary>
-      <div class="kl-nav-menu kl-nav-menu-grouped" role="menu">
-        <div class="kl-nav-group" role="group" aria-label="Evidence and Telemetry">
-          <span class="kl-nav-group-title" role="presentation">Evidence &amp; Telemetry</span>
-          <a href="research.html" aria-current="page" role="menuitem">Research Hub Overview</a>
-          <a href="index.html#gallery" role="menuitem">Verified Ad Gallery</a>
-          <a href="network.html" role="menuitem">COPPA &amp; Supply-Chain Trace</a>
-          <a href="economy.html" role="menuitem">Kids’ Ad Economy</a>
-        </div>
-        <div class="kl-nav-group" role="group" aria-label="Methodology and Coverage">
-          <span class="kl-nav-group-title" role="presentation">Methodology &amp; Coverage</span>
-          <a href="methods.html" role="menuitem">How It Works</a>
-          <a href="progress.html" role="menuitem">Live Colorado Coverage</a>
-        </div>
-        <div class="kl-nav-group" role="group" aria-label="Open Data and CU Boulder Lab">
-          <span class="kl-nav-group-title" role="presentation">Open Data &amp; CU Boulder Lab</span>
-          <a href="datasets.html" role="menuitem">Open Datasets &amp; Charts</a>
-          <a href="who-we-are.html" role="menuitem">Who We Are (CMDI)</a>
-          <a href="alerts.html" role="menuitem">Parent Email Alerts</a>
-          <a href="api.html" role="menuitem">API Access</a>
-        <a href="support.html" role="menuitem">Support CU Boulder Research</a>
-        </div>
+<header class="kl-header ucb-header">
+  <div class="ucb-brand-bar">
+    <div class="ucb-brand-bar-inner">
+      <a class="ucb-campus-home" href="https://www.colorado.edu" target="_blank" rel="noopener noreferrer" aria-label="University of Colorado Boulder">
+        <img class="ucb-campus-logo" src="img/cu-boulder-logo-text-black.svg" alt="University of Colorado Boulder" width="224" height="21" />
+      </a>
+      <div class="ucb-brand-meta">
+        <a href="who-we-are.html">CMDI · APRD Lab</a>
+        <span aria-hidden="true">·</span>
+        <a href="datasets.html">Open Data (CC BY 4.0)</a>
       </div>
-    </details>
-  </nav>
+    </div>
+  </div>
+  <div class="ucb-unit-banner">
+    <div class="ucb-unit-banner-inner">
+      <a class="ucb-unit-link" href="index.html">
+        <span class="ucb-site-title">KidAdLens</span>
+        <span class="ucb-site-affiliation">College of Communication, Media, Design and Information</span>
+      </a>
+    </div>
+  </div>
+  <div class="ucb-nav-slot">
+    <div class="ucb-nav-bar">
+      <div class="ucb-nav-bar-inner">
+        <a class="ucb-sticky-brand" href="index.html" aria-label="KidAdLens Home">
+          <img src="img/cu-boulder-logo-text-white.svg" alt="" width="150" height="14" />
+          <span>KidAdLens</span>
+        </a>
+        <nav class="kl-nav" aria-label="Primary navigation">
+          <a href="rate-my-device.html">Rate My Device</a>
+          <a href="safe-apps.html">Safe Apps</a>
+          <a href="app-stores.html">App Reviews</a>
+          <a href="stories.html">Investigations</a>
+          <a href="report.html">Report an Ad</a>
+          <details class="kl-nav-drop">
+            <summary>Research</summary>
+            <div class="kl-nav-menu kl-nav-menu-grouped" role="menu">
+              <div class="kl-nav-group" role="group" aria-label="Evidence and Telemetry">
+                <span class="kl-nav-group-title" role="presentation">Evidence &amp; Telemetry</span>
+                <a href="research.html" aria-current="page" role="menuitem">Research Hub Overview</a>
+                <a href="index.html#gallery" role="menuitem">Verified Ad Gallery</a>
+                <a href="network.html" role="menuitem">COPPA &amp; Supply-Chain Trace</a>
+                <a href="economy.html" role="menuitem">Kids’ Ad Economy</a>
+              </div>
+              <div class="kl-nav-group" role="group" aria-label="Methodology and Coverage">
+                <span class="kl-nav-group-title" role="presentation">Methodology &amp; Coverage</span>
+                <a href="methods.html" role="menuitem">How It Works</a>
+                <a href="progress.html" role="menuitem">Live Colorado Coverage</a>
+              </div>
+              <div class="kl-nav-group" role="group" aria-label="Open Data and CU Boulder Lab">
+                <span class="kl-nav-group-title" role="presentation">Open Data &amp; CU Boulder Lab</span>
+                <a href="datasets.html" role="menuitem">Open Datasets &amp; Charts</a>
+                <a href="who-we-are.html" role="menuitem">Who We Are (CMDI)</a>
+                <a href="alerts.html" role="menuitem">Parent Email Alerts</a>
+                <a href="api.html" role="menuitem">API Access</a>
+        <a href="support.html" role="menuitem">Support CU Boulder Research</a>
+              </div>
+            </div>
+          </details>
+        </nav>
+      </div>
+    </div>
+  </div>
 </header>
-
-<main class="kl-wrap">
-  <section class="kl-hero" style="margin-bottom:2rem;">
-    <span class="kl-eyebrow">CU Boulder · Research Library</span>
-    <h1>Evidence, methods, and open data in one place.</h1>
-    <p class="kl-lead">
-      Start with the question you want to answer. Browse verified ads, ad paths, our Colorado test plan, and open CSV files.
-    </p>
-  </section>
-
-  <section class="kl-section" style="margin-top:0;" aria-label="Group 1: Evidence and Telemetry">
-    <div class="kl-section-head">
-      <span class="kl-eyebrow">Group 1 · Evidence &amp; Telemetry</span>
-      <h2>What ads reach kids—and which companies deliver them</h2>
-      <p>Verified in-game ad captures, hop-by-hop programmatic supply chains, and live mobile auction CPM pricing.</p>
-    </div>
-    <div class="kl-research-grid">
-      <a class="kl-doorway-card" href="index.html#gallery">
-        <div>
-          <div class="kl-doorway-kicker">56 Verified Creatives</div>
-          <h3>Verified Ad Gallery</h3>
-          <p>Browse every confirmed gambling, alcohol, cannabis, loan, and mature ad caught inside kids’ games, complete with delivery receipts.</p>
-        </div>
-        <span class="kl-doorway-cta">Browse ad gallery →</span>
-      </a>
-      <a class="kl-doorway-card" href="network.html">
-        <div>
-          <div class="kl-doorway-kicker">72 IAB schain Paths</div>
-          <h3>COPPA &amp; Supply-Chain Trace</h3>
-          <p>Follow the 5-stage flow from kids’ app to mediation, exchange, DSP seat, and harm category—with <code>app-ads.txt</code> and <code>sellers.json</code> proof.</p>
-        </div>
-        <span class="kl-doorway-cta">Explore network map →</span>
-      </a>
-      <a class="kl-doorway-card" href="economy.html">
-        <div>
-          <div class="kl-doorway-kicker">Auction Telemetry</div>
-          <h3>Kids’ Ad Economy</h3>
-          <p>Compare real winning CPM bids inside kids’ games—showing kid-safe networks bid $10.72 while adult casino and loan ads pay pennies.</p>
-        </div>
-        <span class="kl-doorway-cta">Explore CPM data →</span>
-      </a>
-      <a class="kl-doorway-card" href="stories.html">
-        <div>
-          <div class="kl-doorway-kicker">3 Published Reports</div>
-          <h3>Investigative Reports</h3>
-          <p>Deep-dive case studies on AppLovin SDK v13 (KI-001), Unity LevelPlay &amp; Kayzen (KI-002), and Google AdMob (KI-003), with parent action toolkits.</p>
-        </div>
-        <span class="kl-doorway-cta">Read investigations →</span>
-      </a>
+<main id="main-content" class="kl-page-main">
+  <section class="kl-band kl-band--gold-light kl-band--compact" aria-label="Research hub overview">
+    <div class="kl-container">
+      <div class="kl-hero kl-mb-0">
+        <span class="kl-eyebrow">CU Boulder CMDI · Research Library</span>
+        <h1>Start with the evidence. Download the data.</h1>
+        <p class="kl-lead">Every verified capture, supply-chain path, auction bid, and CC BY 4.0 research table from our Boulder lab.</p>
+      </div>
     </div>
   </section>
 
-  <section class="kl-section" aria-label="Group 2: Methodology and Coverage">
-    <div class="kl-section-head">
-      <span class="kl-eyebrow">Group 2 · Methodology &amp; Coverage</span>
-      <h2>How our CU Boulder lab verifies every claim</h2>
-      <p>Plain-English protocol documentation, Verify-It-or-Out evidentiary rails, and live Colorado 3-tier ecosystem coverage.</p>
-    </div>
-    <div class="kl-two-col">
-      <a class="kl-doorway-card" href="methods.html">
-        <div>
-          <div class="kl-doorway-kicker">Protocol &amp; Guardrails</div>
-          <h3>How It Works</h3>
-          <p>Learn how virtual test phones, byte-for-byte parity checks, and stratified Colorado 3-tier sampling keep our findings reproducible and honest.</p>
-        </div>
-        <span class="kl-doorway-cta">Read methodology →</span>
-      </a>
-      <a class="kl-doorway-card" href="progress.html">
-        <div>
-          <div class="kl-doorway-kicker">Live Lab Telemetry</div>
-          <h3>Live Colorado Coverage &amp; Health</h3>
-          <p>Track deduplicated Colorado install coverage, continuous creative review depth, byte-parity verification, and automated system health.</p>
-        </div>
-        <span class="kl-doorway-cta">View live coverage →</span>
-      </a>
+  <section class="kl-section kl-band kl-band--white" aria-label="Group 1: Evidence and Telemetry">
+    <div class="kl-container">
+      <div class="kl-section-head kl-mb-1">
+        <span class="kl-eyebrow">Group 1 · Evidence &amp; Telemetry</span>
+        <h2>What reaches kids—and who sent it</h2>
+      </div>
+      <div class="kl-research-grid">
+        <a class="kl-doorway-card" href="index.html#gallery">
+          <div><div class="kl-doorway-kicker">56 Verified Ads</div><h3>Verified Ad Gallery</h3><p>Inspect every adult ad caught inside real kids’ games with delivery receipts.</p></div>
+          <span class="kl-doorway-cta">Browse gallery →</span>
+        </a>
+        <a class="kl-doorway-card" href="network.html">
+          <div><div class="kl-doorway-kicker">72 IAB schain Paths</div><h3>COPPA &amp; Supply-Chain Trace</h3><p>Follow the 5-stage ad flow from kids’ app to mediation, exchange, DSP seat, and harm category.</p></div>
+          <span class="kl-doorway-cta">Explore trace →</span>
+        </a>
+        <a class="kl-doorway-card" href="economy.html">
+          <div><div class="kl-doorway-kicker">1,030 Live Bids</div><h3>Kids’ Ad Economy</h3><p>See why kid-safe networks bid $10.72 CPM while gambling and loan ads pay pennies.</p></div>
+          <span class="kl-doorway-cta">Explore CPM data →</span>
+        </a>
+        <a class="kl-doorway-card" href="stories.html">
+          <div><div class="kl-doorway-kicker">3 Published Reports</div><h3>Investigative Reports</h3><p>Full case files on AppLovin SDK v13, Unity LevelPlay, and Google AdMob.</p></div>
+          <span class="kl-doorway-cta">Read reports →</span>
+        </a>
+      </div>
     </div>
   </section>
 
-  <section class="kl-section" aria-label="Group 3: Open Data and CU Boulder Lab">
-    <div class="kl-section-head">
-      <span class="kl-eyebrow">Group 3 · Open Data &amp; CU Boulder Lab</span>
-      <h2>Download public datasets, meet the researchers, and stay updated</h2>
-      <p>CC BY 4.0 aggregate research tables, shareable charts, team disclosures, and parent alerts.</p>
+  <section class="kl-section kl-band kl-band--gray" aria-label="Group 2: Methodology and Coverage">
+    <div class="kl-container">
+      <div class="kl-section-head kl-mb-1">
+        <span class="kl-eyebrow">Group 2 · Methodology &amp; Coverage</span>
+        <h2>How CU Boulder verifies every claim</h2>
+      </div>
+      <div class="kl-two-col">
+        <a class="kl-doorway-card" href="methods.html">
+          <div><div class="kl-doorway-kicker">Verify-It-or-Out</div><h3>How It Works</h3><p>Interactive 200ms ad-auction diagram, byte-parity rules, and Colorado 3-tier sampling.</p></div>
+          <span class="kl-doorway-cta">Read protocol →</span>
+        </a>
+        <a class="kl-doorway-card" href="progress.html">
+          <div><div class="kl-doorway-kicker">93.9% CO Installs</div><h3>Live Colorado Coverage</h3><p>Live deduplicated install coverage, byte-parity progress, and 3-tier funnel.</p></div>
+          <span class="kl-doorway-cta">View coverage →</span>
+        </a>
+      </div>
     </div>
-    <div class="kl-research-grid">
-      <a class="kl-doorway-card" href="datasets.html">
-        <div>
-          <div class="kl-doorway-kicker">CC BY 4.0 · 10 Files</div>
-          <h3>Open Datasets &amp; Shareable Charts</h3>
-          <p>Download 2× PNG/SVG infographics, aggregate CSV/JSON tables, full codebook, and BibTeX citations (no individual impression logs).</p>
-        </div>
-        <span class="kl-doorway-cta">Open datasets →</span>
-      </a>
-      <a class="kl-doorway-card" href="who-we-are.html">
-        <div>
-          <div class="kl-doorway-kicker">CU Boulder CMDI</div>
-          <h3>Who We Are</h3>
-          <p>Meet Dr. Chris J. Vargo &amp; Md Shahedur Rahman, review our independent academic funding disclosure, and browse peer-reviewed publications.</p>
-        </div>
-        <span class="kl-doorway-cta">Meet the team →</span>
-      </a>
-      <a class="kl-doorway-card" href="alerts.html">
-        <div>
-          <div class="kl-doorway-kicker">Passwordless · Zero Tracking</div>
-          <h3>Parent Email Alerts</h3>
-          <p>Receive brief email updates whenever we publish a new verified investigation or certify a new safe free kids’ app.</p>
-        </div>
-        <span class="kl-doorway-cta">Manage alerts →</span>
-      </a>
-      <a class="kl-doorway-card" href="support.html">
-        <div>
-          <div class="kl-doorway-kicker">100% Independent Research</div>
-          <h3>Support CU Boulder Research</h3>
-          <p>Help keep independent children’s digital media audits running at CU Boulder with zero ad-industry sponsorship.</p>
-        </div>
-        <span class="kl-doorway-cta">Support the lab →</span>
-      </a>
+  </section>
+
+  <section class="kl-section kl-band kl-band--gold-light" aria-label="Group 3: Open Data and CU Boulder Lab">
+    <div class="kl-container">
+      <div class="kl-section-head kl-mb-1">
+        <span class="kl-eyebrow">Group 3 · Open Data &amp; CU Boulder Lab</span>
+        <h2>Download datasets and connect with our lab</h2>
+      </div>
+      <div class="kl-research-grid">
+        <a class="kl-doorway-card" href="datasets.html">
+          <div><div class="kl-doorway-kicker">CC BY 4.0 · 10 Files</div><h3>Open Datasets &amp; Charts</h3><p>1-click CSV/JSON tables, codebook, BibTeX, and print-ready 2× PNG/SVG charts.</p></div>
+          <span class="kl-doorway-cta">Download data →</span>
+        </a>
+        <a class="kl-doorway-card" href="who-we-are.html">
+          <div><div class="kl-doorway-kicker">CU Boulder CMDI</div><h3>Who We Are</h3><p>Meet Dr. Chris J. Vargo &amp; Shahed Rahman, publications, and student independent studies.</p></div>
+          <span class="kl-doorway-cta">Meet the team →</span>
+        </a>
+        <a class="kl-doorway-card" href="alerts.html">
+          <div><div class="kl-doorway-kicker">Zero Tracking</div><h3>Parent Email Alerts</h3><p>Get short updates when new investigations publish or safe games clear 2,000 ads.</p></div>
+          <span class="kl-doorway-cta">Manage alerts →</span>
+        </a>
+        <a class="kl-doorway-card" href="support.html">
+          <div><div class="kl-doorway-kicker">100% Independent</div><h3>Support CU Boulder Research</h3><p>Fund student investigators and expansion into YouTube, gaming worlds, and kids’ AI.</p></div>
+          <span class="kl-doorway-cta">Support the lab →</span>
+        </a>
+      </div>
     </div>
   </section>
 </main>
-
-<footer class="kl-footer">
-  <div class="kl-footer-inner">
-    <div>
-      <span>University of Colorado Boulder · KidAdLens Independent Audit</span> · <a href="mailto:kidadlens@colorado.edu">kidadlens@colorado.edu</a>
-    </div>
-    <div class="kl-footer-links">
-      <a href="rate-my-device.html">Rate My Device</a>
-      <a href="index.html">Findings</a>
-      <a href="stories.html">Stories</a>
-      <a href="app-stores.html">App Stores</a>
-      <a href="network.html">COPPA Trace</a>
-      <a href="safe-apps.html">Safe Apps</a>
-      <a href="report.html">Report an Ad</a>
-      <a href="research.html">Research Hub</a>
-      <a href="economy.html">Ad Economy</a>
-      <a href="methods.html">How It Works</a>
-      <a href="progress.html">Progress</a>
-      <a href="alerts.html">Alerts</a>
-      <a href="datasets.html">Open Datasets</a>
-      <a href="who-we-are.html">Who We Are</a>
-      <a href="api.html">API Access</a>
+<footer class="kl-footer ucb-footer">
+  <div class="ucb-footer-utility">
+    <div class="ucb-footer-utility-inner">
+      <div class="kl-footer-links">
+        <a href="rate-my-device.html">Rate My Device</a>
+        <a href="index.html">Findings</a>
+        <a href="stories.html">Stories</a>
+        <a href="app-stores.html">App Stores</a>
+        <a href="network.html">COPPA Trace</a>
+        <a href="safe-apps.html">Safe Apps</a>
+        <a href="report.html">Report an Ad</a>
+        <a href="research.html">Research Hub</a>
+        <a href="economy.html">Ad Economy</a>
+        <a href="methods.html">How It Works</a>
+        <a href="progress.html">Progress</a>
+        <a href="alerts.html">Alerts</a>
+        <a href="datasets.html">Open Datasets</a>
+        <a href="who-we-are.html">Who We Are</a>
+        <a href="api.html">API Access</a>
       <a href="https://chrisjvargo.com/privacy">Privacy Policy</a>
       <a href="https://chrisjvargo.com/tos">Terms of Service</a>
       <a href="support.html">Support Us</a>
+      </div>
+    </div>
+  </div>
+  <div class="ucb-footer-main">
+    <div>
+      <p class="ucb-footer-unit-title">KidAdLens · Independent Children’s Digital Media Audit</p>
+      <address class="ucb-footer-addr">
+        Department of Advertising, Public Relations and Design (APRD)<br />
+        College of Communication, Media, Design and Information (CMDI)<br />
+        University of Colorado Boulder · CASE Building, UCB 200 · 1725 Euclid Ave., Boulder, CO 80309<br />
+        <a href="mailto:kidadlens@colorado.edu">kidadlens@colorado.edu</a>
+      </address>
+    </div>
+    <div class="ucb-footer-campus">
+      <img class="ucb-be-boulder-img" src="img/be-boulder-white.svg" alt="Be Boulder." width="175" height="31" loading="lazy" />
+      <div class="ucb-footer-cu-name">University of Colorado Boulder</div>
+      <div class="ucb-footer-legal">
+        &copy; Regents of the University of Colorado<br />
+        <a href="https://www.colorado.edu/about/privacy-statement" target="_blank" rel="noopener noreferrer">Privacy</a> &bull;
+        <a href="https://www.colorado.edu/about/legal-trademarks" target="_blank" rel="noopener noreferrer">Legal &amp; Trademarks</a> &bull;
+        <a href="https://www.colorado.edu/map" target="_blank" rel="noopener noreferrer">Campus Map</a> &bull;
+        <a href="https://www.colorado.edu/accessibility" target="_blank" rel="noopener noreferrer">Accessibility</a>
+      </div>
     </div>
   </div>
 </footer>
-
 </body>
 </html>

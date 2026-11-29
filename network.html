@@ -3,19 +3,23 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>KidAdLens — COPPA Signal &amp; Ad-Network Trace</title>
-<meta name="description" content="Interactive confirmed-positive COPPA signal trace showing every verified kids' app ad call that delivered an inappropriate creative—highlighting the exact red blame painpoint where child-safety signals were omitted, overridden, or broken." />
+<title>COPPA Signal & Programmatic Supply-Chain Trace | KidAdLens</title>
+<meta name="description" content="Follow the exact ad path from a 4-year-old's screen to an adult gambling ad. Interactive 5-stage supply chain with app-ads.txt, sellers.json, and IAB schain proof." />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="KidAdLens — University of Colorado Boulder" />
-<meta property="og:title" content="KidAdLens — COPPA Signal &amp; Ad-Network Trace" />
-<meta property="og:description" content="Follow the kids' safety flag from app to exchange to ad buyer — see exact red blame painpoints and researcher wire telemetry." />
+<meta property="og:title" content="Follow the Exact Ad Path From a Child’s Screen to an Adult Ad" />
+<meta property="og:description" content="Interactive CU Boulder COPPA signal and IAB schain supply-path trace across 72 verified delivery chains." />
 <meta property="og:url" content="https://chrisjvargo.com/kidadlens/network.html" />
 <meta property="og:image" content="https://chrisjvargo.com/kidadlens/img/og/og-network.png" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="KidAdLens — COPPA Signal &amp; Ad-Network Trace" />
-<meta name="twitter:description" content="Interactive confirmed-positive COPPA signal trace from CU Boulder CMDI showing exactly where child protection broke." />
+<meta name="twitter:title" content="Follow the Exact Ad Path From a Child’s Screen to an Adult Ad" />
+<meta name="twitter:description" content="Interactive CU Boulder COPPA signal and IAB schain supply-path trace across 72 verified delivery chains." />
 <meta name="twitter:image" content="https://chrisjvargo.com/kidadlens/img/og/og-network.png" />
+<link rel="preload" href="fonts/roboto-condensed-700.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="fonts/roboto-400.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="fonts/roboto-700.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="stylesheet" href="kidadlens-editorial.css" />
+<script src="cu-shell.js" defer></script>
 <script src="kidadlens-charts.js" defer></script>
 <meta name="keywords" content="COPPA signal trace, kids app ad network graph, mobile ad exchange child safety, DSP gambling ads in games" />
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
@@ -28,292 +32,288 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "COPPA Ad Network Supply-Chain Trace — AppLovin, Unity & Google AdMob | KidAdLens", "description": "Interactive hop-by-hop trace showing how adult ads travel from kids’ games through AppLovin MAX, Unity LevelPlay, Google AdMob, and programmatic ad buyers.", "url": "https://chrisjvargo.com/kidadlens/network.html", "creator": {"@type": "EducationalOrganization", "name": "KidAdLens — University of Colorado Boulder (CMDI / APRD)", "url": "https://chrisjvargo.com/kidadlens/", "email": "mailto:kidadlens@colorado.edu", "parentOrganization": {"@type": "CollegeOrUniversity", "name": "University of Colorado Boulder", "url": "https://www.colorado.edu/"}}, "spatialCoverage": {"@type": "Place", "name": "Colorado, United States"}, "variableMeasured": ["56 byte-verified inappropriate in-app ad captures", "COPPA child-directed wire signal compliance", "Mobile ad auction CPM clearing prices"], "isAccessibleForFree": true, "distribution": {"@type": "DataDownload", "encodingFormat": "text/html", "contentUrl": "https://chrisjvargo.com/kidadlens/api.html"}}</script>
 </head>
 <body class="kl-editorial">
+<a class="ucb-skip-link" href="#main-content">Skip to main content</a>
 
-<header class="kl-header">
-  <a class="kl-brand-link" href="index.html">
-    <span class="kl-brand-kicker">University of Colorado Boulder</span>
-    <span class="kl-brand-title">KidAdLens</span>
-  </a>
-  <nav class="kl-nav" aria-label="Primary navigation">
-    <a href="rate-my-device.html">Rate My Device</a>
-    <a href="safe-apps.html">Safe Apps</a>
-    <a href="app-stores.html">App Reviews</a>
-    <a href="stories.html">Investigations</a>
-    <a href="report.html">Report an Ad</a>
-    <details class="kl-nav-drop">
-      <summary>Research</summary>
-      <div class="kl-nav-menu kl-nav-menu-grouped" role="menu">
-        <div class="kl-nav-group" role="group" aria-label="Evidence and Telemetry">
-          <span class="kl-nav-group-title" role="presentation">Evidence &amp; Telemetry</span>
-          <a href="research.html" role="menuitem">Research Hub Overview</a>
-          <a href="index.html#gallery" role="menuitem">Verified Ad Gallery</a>
-          <a href="network.html" aria-current="page" role="menuitem">COPPA &amp; Supply-Chain Trace</a>
-          <a href="economy.html" role="menuitem">Kids’ Ad Economy</a>
-        </div>
-        <div class="kl-nav-group" role="group" aria-label="Methodology and Coverage">
-          <span class="kl-nav-group-title" role="presentation">Methodology &amp; Coverage</span>
-          <a href="methods.html" role="menuitem">How It Works</a>
-          <a href="progress.html" role="menuitem">Live Colorado Coverage</a>
-        </div>
-        <div class="kl-nav-group" role="group" aria-label="Open Data and CU Boulder Lab">
-          <span class="kl-nav-group-title" role="presentation">Open Data &amp; CU Boulder Lab</span>
-          <a href="datasets.html" role="menuitem">Open Datasets &amp; Charts</a>
-          <a href="who-we-are.html" role="menuitem">Who We Are (CMDI)</a>
-          <a href="alerts.html" role="menuitem">Parent Email Alerts</a>
-          <a href="api.html" role="menuitem">API Access</a>
+<header class="kl-header ucb-header">
+  <div class="ucb-brand-bar">
+    <div class="ucb-brand-bar-inner">
+      <a class="ucb-campus-home" href="https://www.colorado.edu" target="_blank" rel="noopener noreferrer" aria-label="University of Colorado Boulder">
+        <img class="ucb-campus-logo" src="img/cu-boulder-logo-text-black.svg" alt="University of Colorado Boulder" width="224" height="21" />
+      </a>
+      <div class="ucb-brand-meta">
+        <a href="who-we-are.html">CMDI · APRD Lab</a>
+        <span aria-hidden="true">·</span>
+        <a href="datasets.html">Open Data (CC BY 4.0)</a>
+      </div>
+    </div>
+  </div>
+  <div class="ucb-unit-banner">
+    <div class="ucb-unit-banner-inner">
+      <a class="ucb-unit-link" href="index.html">
+        <span class="ucb-site-title">KidAdLens</span>
+        <span class="ucb-site-affiliation">College of Communication, Media, Design and Information</span>
+      </a>
+    </div>
+  </div>
+  <div class="ucb-nav-slot">
+    <div class="ucb-nav-bar">
+      <div class="ucb-nav-bar-inner">
+        <a class="ucb-sticky-brand" href="index.html" aria-label="KidAdLens Home">
+          <img src="img/cu-boulder-logo-text-white.svg" alt="" width="150" height="14" />
+          <span>KidAdLens</span>
+        </a>
+        <nav class="kl-nav" aria-label="Primary navigation">
+          <a href="rate-my-device.html">Rate My Device</a>
+          <a href="safe-apps.html">Safe Apps</a>
+          <a href="app-stores.html">App Reviews</a>
+          <a href="stories.html">Investigations</a>
+          <a href="report.html">Report an Ad</a>
+          <details class="kl-nav-drop">
+            <summary>Research</summary>
+            <div class="kl-nav-menu kl-nav-menu-grouped" role="menu">
+              <div class="kl-nav-group" role="group" aria-label="Evidence and Telemetry">
+                <span class="kl-nav-group-title" role="presentation">Evidence &amp; Telemetry</span>
+                <a href="research.html" role="menuitem">Research Hub Overview</a>
+                <a href="index.html#gallery" role="menuitem">Verified Ad Gallery</a>
+                <a href="network.html" aria-current="page" role="menuitem">COPPA &amp; Supply-Chain Trace</a>
+                <a href="economy.html" role="menuitem">Kids’ Ad Economy</a>
+              </div>
+              <div class="kl-nav-group" role="group" aria-label="Methodology and Coverage">
+                <span class="kl-nav-group-title" role="presentation">Methodology &amp; Coverage</span>
+                <a href="methods.html" role="menuitem">How It Works</a>
+                <a href="progress.html" role="menuitem">Live Colorado Coverage</a>
+              </div>
+              <div class="kl-nav-group" role="group" aria-label="Open Data and CU Boulder Lab">
+                <span class="kl-nav-group-title" role="presentation">Open Data &amp; CU Boulder Lab</span>
+                <a href="datasets.html" role="menuitem">Open Datasets &amp; Charts</a>
+                <a href="who-we-are.html" role="menuitem">Who We Are (CMDI)</a>
+                <a href="alerts.html" role="menuitem">Parent Email Alerts</a>
+                <a href="api.html" role="menuitem">API Access</a>
         <a href="support.html" role="menuitem">Support CU Boulder Research</a>
-        </div>
+              </div>
+            </div>
+          </details>
+        </nav>
       </div>
-    </details>
-  </nav>
+    </div>
+  </div>
 </header>
-
-<main class="kl-wrap kl-wrap-wide">
-  <section class="kl-hero kl-hero-wide" style="margin-bottom:2rem;">
-    <span class="kl-eyebrow">Confirmed-Positive Child-Safety Signal Forensics</span>
-    <h1>Follow the kids’ safety flag — and see exactly who ignored or turned it off.</h1>
-    <p class="kl-lead kl-lead-wide" id="net-narrative-lead">
-      So far, we have caught <strong>11 kids’ apps</strong> delivering <strong>56 verified gambling, alcohol, loan, or adult ads</strong> across <strong>7,121 confirmed deliveries</strong>. <strong>2 apps</strong> left the kids’ safety flag turned off, while <strong>9 iOS games</strong> ship <strong>AppLovin SDK v13</strong>, which removed the child-safety switch (<code>aru</code>) and cleared <strong>6,883</strong> adult fills across <strong>7 ad-buying brokers</strong> with zero server-side 4+ age gating. <a href="stories.html" style="font-weight:700;color:#b42318;">Read Story #1 &amp; take action →</a>
+<main id="main-content" class="kl-page-main">
+  <section class="kl-band kl-band--black kl-band--compact" aria-label="COPPA supply-chain summary">
+    <div class="kl-container">
+      <div class="kl-hero kl-hero-wide kl-mb-2">
+        <span class="kl-eyebrow">Confirmed-Positive Child-Safety Signal Forensics</span>
+        <h1>Follow the exact ad path from a 4-year-old’s screen to an adult gambling ad.</h1>
+        <p class="kl-lead kl-lead-wide" id="net-narrative-lead">
+      So far, we have caught <strong>11 kids’ apps</strong> delivering <strong>56 verified gambling, alcohol, loan, or adult ads</strong> across <strong>7,592 confirmed deliveries</strong>. <strong>2 apps</strong> left the kids’ safety flag turned off, while <strong>9 iOS games</strong> ship <strong>AppLovin SDK v13</strong>, which removed the child-safety switch (<code>aru</code>) and cleared <strong>7,354</strong> adult fills across <strong>7 ad-buying brokers</strong> with zero server-side 4+ age gating. <a href="stories.html">Read Story #1 &amp; take action →</a>
     </p>
-  </section>
-
-  <section class="kl-stat-row kl-net-stats" aria-label="COPPA trace summary" style="margin:1.5rem 0 2rem;">
-    <div class="kl-stat-card">
-      <span class="kl-stat-num" id="net-stat-chains">72</span>
-      <span class="kl-stat-label">Confirmed bad-ad paths</span>
-      <span class="kl-stat-sub" id="net-stat-chains-sub">56 verified bad ads across 11 kids’ apps</span>
-    </div>
-    <div class="kl-stat-card">
-      <span class="kl-stat-num" id="net-stat-occ">7,121×</span>
-      <span class="kl-stat-label">Times caught on kids’ screens</span>
-      <span class="kl-stat-sub">Confirmed deliveries driving line thickness below</span>
-    </div>
-    <div class="kl-stat-card" style="border-top:3px solid #b42318;">
-      <span class="kl-stat-num" id="net-stat-ignored" style="color:#b42318;">9 apps · 60 paths</span>
-      <span class="kl-stat-label">SDK v13 safety-switch trap</span>
-      <span class="kl-stat-sub" id="net-stat-ignored-sub">6,883× fills via AppLovin SDK v13 safety-switch trap (zero 4+/&lt;13 gating)</span>
-    </div>
-    <div class="kl-stat-card" style="border-top:3px solid #b42318;">
-      <span class="kl-stat-num" id="net-stat-false" style="color:#b42318;">2 apps · 12 paths</span>
-      <span class="kl-stat-label">Kids’ flag turned OFF by app</span>
-      <span class="kl-stat-sub" id="net-stat-false-sub">238× deliveries after the app left the kids’ flag OFF</span>
-    </div>
-  </section>
-
-  <section class="kl-net-controls" aria-label="Network analysis filters">
-    <div class="kl-net-row">
-      <div class="kl-net-group" role="group" aria-label="View mode">
-        <span class="kl-net-group-label">View</span>
-        <button class="kl-pill is-active" data-view="graph" id="btn-view-graph" type="button">Supply-Chain Flow Map</button>
-        <button class="kl-pill" data-view="matrix" id="btn-view-matrix" type="button">Supply Paths (schain)</button>
       </div>
-      <div class="kl-net-group">
-        <input type="search" id="net-search" class="kl-net-search" placeholder="Search app, seller, DSP, seat ID, or brand…" aria-label="Search network entities and supply paths" />
-        <button class="kl-pill" id="btn-download-schain" type="button">Download schain JSON</button>
-        <button class="kl-pill" id="btn-reset-view" type="button">Reset View</button>
-      </div>
-    </div>
-
-    <div class="kl-net-row">
-      <div class="kl-net-group" role="group" aria-label="Filter by blame painpoint">
-        <span class="kl-net-group-label">Who Broke Safety</span>
-        <button class="kl-pill is-active" data-fault="all" type="button">All Breakdowns</button>
-        <button class="kl-pill" data-fault="ignored_by_exchange_dsp" type="button">AppLovin SDK v13 Trap (KI-001)</button>
-        <button class="kl-pill" data-fault="false_flag_and_mediation_override" type="button">App Flag OFF + Labeled Adult (KI-002)</button>
-        <button class="kl-pill" data-fault="false_or_missing_flag_by_app" type="button">Toddler App Flag OFF (KI-003)</button>
-      </div>
-    </div>
-
-    <div class="kl-net-row">
-      <div class="kl-net-group" role="group" aria-label="Filter by harm category">
-        <span class="kl-net-group-label">Harm</span>
-        <button class="kl-pill is-active" data-harm="all" type="button">All Verified</button>
-        <button class="kl-pill" data-harm="gambling" type="button">Gambling &amp; Casino</button>
-        <button class="kl-pill" data-harm="finance" type="button">Loans &amp; Crypto</button>
-        <button class="kl-pill" data-harm="adult" type="button">Adult &amp; 13+</button>
-      </div>
-      <div class="kl-net-group" role="group" aria-label="Filter by supply-path buyer transparency">
-        <span class="kl-net-group-label">Buyer Path</span>
-        <button class="kl-pill is-active" data-buyer-type="all" type="button">All Paths</button>
-        <button class="kl-pill" data-buyer-type="third_party_dsp" type="button">3rd-Party DSP</button>
-        <button class="kl-pill" data-buyer-type="first_party_direct" type="button">First-Party Direct</button>
-        <button class="kl-pill" data-buyer-type="s2s_opaque" type="button">Hidden S2S Auction</button>
-      </div>
-      <div class="kl-net-group" role="group" aria-label="Display options">
-        <label class="kl-net-toggle"><input type="checkbox" id="chk-painpoints" /> Highlight Only Blame Points</label>
-        <label class="kl-net-toggle"><input type="checkbox" id="chk-occ-pills" checked /> Occurrence Counts</label>
-        <label class="kl-net-toggle"><input type="checkbox" id="chk-thumbs" checked /> Ad Previews</label>
-      </div>
-    </div>
-  </section>
-
-  <section class="kl-schain-viz-grid" id="net-schain-bar" aria-label="Visual programmatic supply-path transparency breakdown">
-    <div class="kl-schain-viz-card">
-      <div class="kl-schain-viz-head">
-        <h3>Who Bought the Kids’ Ad Slot?</h3>
-        <span class="kl-schain-viz-sub">Click any bar segment to filter the network map</span>
-      </div>
-      <div class="kl-stacked-bar" id="sc-buyer-stacked" role="group" aria-label="Buyer transparency breakdown">
-        <button type="button" class="kl-stacked-seg is-dsp" data-buyer-seg="third_party_dsp" style="width:58.3%;" title="42 Third-Party DSP paths (58%)"><span>42 DSP</span></button>
-        <button type="button" class="kl-stacked-seg is-direct" data-buyer-seg="first_party_direct" style="width:26.4%;" title="19 First-Party Direct paths (26%)"><span>19 Direct</span></button>
-        <button type="button" class="kl-stacked-seg is-s2s" data-buyer-seg="s2s_opaque" style="width:15.3%;" title="11 Hidden S2S Auction paths (15%)"><span>11 S2S</span></button>
-      </div>
-      <div class="kl-stacked-legend">
-        <button type="button" class="kl-stacked-leg-item" data-buyer-seg="third_party_dsp"><span class="kl-leg-swatch is-dsp"></span><span id="sc-pill-buyers">42 Named 3rd-Party DSP (58%)</span></button>
-        <button type="button" class="kl-stacked-leg-item" data-buyer-seg="first_party_direct"><span class="kl-leg-swatch is-direct"></span><span id="sc-pill-direct">19 First-Party Direct (26%)</span></button>
-        <button type="button" class="kl-stacked-leg-item" data-buyer-seg="s2s_opaque"><span class="kl-leg-swatch is-s2s"></span><span id="sc-pill-s2s">11 Hidden S2S Buyer · complete=0 (15%)</span></button>
-      </div>
-    </div>
-
-    <div class="kl-schain-viz-card">
-      <div class="kl-schain-viz-head">
-        <h3>IAB Supply-Chain Transparency Audit</h3>
-        <a href="#schain-methodology" class="kl-schain-viz-link">How each hop is verified ↓</a>
-      </div>
-      <div class="kl-meter-list">
-        <div class="kl-meter-row">
-          <div class="kl-meter-labels"><span>Developer <code>app-ads.txt</code> authorized</span><strong id="sc-pill-appads">72/72 (100%)</strong></div>
-          <div class="kl-meter-track"><div class="kl-meter-fill is-verified" id="sc-bar-appads" style="width:100%;"></div></div>
+      <div class="kl-stat-row kl-net-stats kl-mt-0 kl-mb-0" aria-label="COPPA trace summary">
+        <div class="kl-stat-card">
+          <span class="kl-stat-num" id="net-stat-chains">72</span>
+          <span class="kl-stat-label">Verified bad-ad paths</span>
+          <span class="kl-stat-sub" id="net-stat-chains-sub">56 verified bad ads across 11 kids’ apps</span>
         </div>
-        <div class="kl-meter-row">
-          <div class="kl-meter-labels"><span>Exchange <code>sellers.json</code> legal entity verified</span><strong id="sc-pill-sellers">61/72 (85%)</strong></div>
-          <div class="kl-meter-track"><div class="kl-meter-fill is-direct" id="sc-bar-sellers" style="width:84.7%;"></div></div>
+        <div class="kl-stat-card">
+          <span class="kl-stat-num" id="net-stat-occ">7,592×</span>
+          <span class="kl-stat-label">Times caught on kids’ screens</span>
+          <span class="kl-stat-sub">Confirmed deliveries sizing flow ribbons</span>
         </div>
-        <div class="kl-meter-row">
-          <div class="kl-meter-labels"><span>Literal OpenRTB <code>schain</code> sent on phone wire</span><strong id="sc-pill-wire" style="color:#b42318;">0/72 (0% · stripped S2S)</strong></div>
-          <div class="kl-meter-track"><div class="kl-meter-fill is-zero" id="sc-bar-wire" style="width:2%;"></div></div>
+        <div class="kl-stat-card kl-stat-card--harm">
+          <span class="kl-stat-num kl-text-harm" id="net-stat-ignored">9 apps · 60 paths</span>
+          <span class="kl-stat-label">SDK v13 safety-switch trap</span>
+          <span class="kl-stat-sub" id="net-stat-ignored-sub">7,354× fills via AppLovin SDK v13 safety-switch trap (zero 4+/&lt;13 gating)</span>
+        </div>
+        <div class="kl-stat-card kl-stat-card--harm">
+          <span class="kl-stat-num kl-text-harm" id="net-stat-false">2 apps · 12 paths</span>
+          <span class="kl-stat-label">Kids’ flag turned OFF by app</span>
+          <span class="kl-stat-sub" id="net-stat-false-sub">238× deliveries after the app left the kids’ flag OFF</span>
         </div>
       </div>
     </div>
   </section>
 
-  <div class="kl-net-legend" aria-label="COPPA signal color key">
-    <div class="kl-legend-items">
-      <span class="kl-legend-item"><span class="kl-dot kl-dot-red"></span> Where Protection Broke (Primary Blame)</span>
-      <span class="kl-legend-item"><span class="kl-dot kl-dot-green"></span> Kids’ Safety Flag Sent Properly</span>
-      <span class="kl-legend-item"><span class="kl-dot kl-dot-amber"></span> Downstream After Break</span>
-      <span class="kl-legend-item"><span class="kl-dot kl-dot-slate"></span> Hidden Server-to-Server Auction</span>
-    </div>
-    <div><strong>Tip:</strong> Hover any box or ribbon to spotlight paths · <strong>Click</strong> any node to isolate or inspect its visual supply-chain trace &amp; caught ads</div>
-  </div>
-
-  <div class="kl-focus-banner" id="net-focus-banner" role="status">
-    <span id="net-focus-text">Focused chain</span>
-    <button class="kl-pill" id="btn-clear-focus" type="button">Clear Focus ×</button>
-  </div>
-
-  <section id="net-graph-view" aria-label="Interactive COPPA Supply-Chain Flow Graph">
-    <div class="kl-graph-shell">
-      <div class="kl-graph-canvas" id="kl-graph-canvas">
-        <div class="kl-stage-headers" id="kl-stage-headers">
-          <div class="kl-stage-head"><span class="kl-stage-title">1. Kids’ App</span><span class="kl-stage-sub">Store age rating &amp; safety flag</span></div>
-          <div class="kl-stage-head"><span class="kl-stage-title">2. Ad Gatekeeper</span><span class="kl-stage-sub">In-app ad manager (mediation)</span></div>
-          <div class="kl-stage-head"><span class="kl-stage-title">3. Ad Exchange</span><span class="kl-stage-sub">Runs the split-second auction</span></div>
-          <div class="kl-stage-head"><span class="kl-stage-title">4. Ad Buyer</span><span class="kl-stage-sub">Broker bidding for the slot</span></div>
-          <div class="kl-stage-head"><span class="kl-stage-title">5. Harm Category</span><span class="kl-stage-sub">Grouped bad ads kids saw (click to view)</span></div>
+  <section class="kl-band kl-band--white" aria-label="Interactive supply-chain explorer">
+    <div class="kl-container">
+      <section class="kl-net-controls" aria-label="Network analysis filters">
+        <div class="kl-net-row">
+          <div class="kl-net-group" role="group" aria-label="View mode">
+            <span class="kl-net-group-label">View</span>
+            <button class="kl-pill is-active" data-view="graph" id="btn-view-graph" type="button">Supply-Chain Flow Map</button>
+            <button class="kl-pill" data-view="matrix" id="btn-view-matrix" type="button">Visual Hop Relay (schain)</button>
+          </div>
+          <div class="kl-net-group">
+            <input type="search" id="net-search" class="kl-net-search" placeholder="Search app, seller, DSP, seat ID, or brand…" aria-label="Search network entities and supply paths" />
+            <button class="kl-pill" id="btn-download-schain" type="button">Download schain JSON</button>
+            <button class="kl-pill" id="btn-reset-view" type="button">Reset View</button>
+          </div>
         </div>
-        <div class="kl-graph-inner" id="kl-graph-inner">
-          <svg class="kl-graph-svg" id="kl-graph-svg" role="img" aria-label="Confirmed-positive COPPA signal supply-chain flow graph"></svg>
-          <div class="kl-node-layer" id="kl-node-layer"></div>
+        <div class="kl-net-row">
+          <div class="kl-net-group" role="group" aria-label="Filter by blame painpoint">
+            <span class="kl-net-group-label">Who Broke Safety</span>
+            <button class="kl-pill is-active" data-fault="all" type="button">All Breakdowns</button>
+            <button class="kl-pill" data-fault="ignored_by_exchange_dsp" type="button">AppLovin SDK v13 (KI-001)</button>
+            <button class="kl-pill" data-fault="false_flag_and_mediation_override" type="button">Unity Flag Override (KI-002)</button>
+            <button class="kl-pill" data-fault="false_or_missing_flag_by_app" type="button">Toddler App Flag OFF (KI-003)</button>
+          </div>
         </div>
+        <div class="kl-net-row">
+          <div class="kl-net-group" role="group" aria-label="Filter by harm category">
+            <span class="kl-net-group-label">Harm</span>
+            <button class="kl-pill is-active" data-harm="all" type="button">All Verified</button>
+            <button class="kl-pill" data-harm="gambling" type="button">Gambling &amp; Casino</button>
+            <button class="kl-pill" data-harm="finance" type="button">Loans &amp; Crypto</button>
+            <button class="kl-pill" data-harm="adult" type="button">Adult &amp; 13+</button>
+          </div>
+          <div class="kl-net-group" role="group" aria-label="Filter by buyer transparency">
+            <span class="kl-net-group-label">Buyer Path</span>
+            <button class="kl-pill is-active" data-buyer-type="all" type="button">All Paths</button>
+            <button class="kl-pill" data-buyer-type="third_party_dsp" type="button">3rd-Party DSP</button>
+            <button class="kl-pill" data-buyer-type="first_party_direct" type="button">First-Party Direct</button>
+            <button class="kl-pill" data-buyer-type="s2s_opaque" type="button">Hidden S2S Auction</button>
+          </div>
+          <div class="kl-net-group" role="group" aria-label="Display options">
+            <label class="kl-net-toggle"><input type="checkbox" id="chk-painpoints" /> Blame Points Only</label>
+            <label class="kl-net-toggle"><input type="checkbox" id="chk-occ-pills" checked /> Delivery Counts</label>
+            <label class="kl-net-toggle"><input type="checkbox" id="chk-thumbs" checked /> Ad Previews</label>
+          </div>
+        </div>
+      </section>
+
+      <section class="kl-schain-viz-grid" id="net-schain-bar" aria-label="Visual programmatic supply-path transparency breakdown">
+        <div class="kl-schain-viz-card">
+          <div class="kl-schain-viz-head">
+            <h2>Who Bought the Kids’ Ad Slot?</h2>
+            <span class="kl-schain-viz-sub">Click any bar segment to filter the flow map</span>
+          </div>
+          <div class="kl-stacked-bar" id="sc-buyer-stacked" role="group" aria-label="Buyer transparency breakdown">
+            <button type="button" class="kl-stacked-seg is-dsp kl-seg-init-dsp" data-buyer-seg="third_party_dsp" title="42 Third-Party DSP paths (58%)"><span>42 DSP</span></button>
+            <button type="button" class="kl-stacked-seg is-direct kl-seg-init-direct" data-buyer-seg="first_party_direct" title="19 First-Party Direct paths (26%)"><span>19 Direct</span></button>
+            <button type="button" class="kl-stacked-seg is-s2s kl-seg-init-s2s" data-buyer-seg="s2s_opaque" title="11 Hidden S2S Auction paths (15%)"><span>11 S2S</span></button>
+          </div>
+          <div class="kl-stacked-legend">
+            <button type="button" class="kl-stacked-leg-item" data-buyer-seg="third_party_dsp"><span class="kl-leg-swatch is-dsp"></span><span id="sc-pill-buyers">42 Named 3rd-Party DSP (58%)</span></button>
+            <button type="button" class="kl-stacked-leg-item" data-buyer-seg="first_party_direct"><span class="kl-leg-swatch is-direct"></span><span id="sc-pill-direct">19 First-Party Direct (26%)</span></button>
+            <button type="button" class="kl-stacked-leg-item" data-buyer-seg="s2s_opaque"><span class="kl-leg-swatch is-s2s"></span><span id="sc-pill-s2s">11 Hidden S2S Buyer · complete=0 (15%)</span></button>
+          </div>
+        </div>
+
+        <div class="kl-schain-viz-card">
+          <div class="kl-schain-viz-head">
+            <h2>IAB Supply-Chain Transparency Audit</h2>
+            <a href="#schain-methodology" class="kl-schain-viz-link">Technical details ↓</a>
+          </div>
+          <div class="kl-meter-list">
+            <div class="kl-meter-row">
+              <div class="kl-meter-labels"><span>Developer <code>app-ads.txt</code> authorized</span><strong id="sc-pill-appads">72/72 (100%)</strong></div>
+              <div class="kl-meter-track"><div class="kl-meter-fill is-verified kl-bar-init-100" id="sc-bar-appads"></div></div>
+            </div>
+            <div class="kl-meter-row">
+              <div class="kl-meter-labels"><span>Exchange <code>sellers.json</code> legal entity verified</span><strong id="sc-pill-sellers">61/72 (85%)</strong></div>
+              <div class="kl-meter-track"><div class="kl-meter-fill is-direct kl-bar-init-85" id="sc-bar-sellers"></div></div>
+            </div>
+            <div class="kl-meter-row">
+              <div class="kl-meter-labels"><span>Literal OpenRTB <code>schain</code> sent on phone wire</span><strong id="sc-pill-wire" class="kl-text-harm">0/72 (0% · stripped S2S)</strong></div>
+              <div class="kl-meter-track"><div class="kl-meter-fill is-zero kl-bar-init-2" id="sc-bar-wire"></div></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <div class="kl-net-legend" aria-label="COPPA signal color key">
+        <div class="kl-legend-items">
+          <span class="kl-legend-item"><span class="kl-dot kl-dot-red"></span> Where Protection Broke</span>
+          <span class="kl-legend-item"><span class="kl-dot kl-dot-green"></span> Child Flag Sent</span>
+          <span class="kl-legend-item"><span class="kl-dot kl-dot-amber"></span> Downstream After Break</span>
+          <span class="kl-legend-item"><span class="kl-dot kl-dot-slate"></span> Hidden S2S Auction</span>
+        </div>
+        <div><strong>Click any box</strong> to spotlight its path or open its hop-by-hop visual supply relay.</div>
       </div>
+
+      <div class="kl-focus-banner" id="net-focus-banner" role="status">
+        <span id="net-focus-text">Focused chain</span>
+        <button class="kl-pill" id="btn-clear-focus" type="button">Clear Focus ×</button>
+      </div>
+
+      <section id="net-graph-view" aria-label="Interactive COPPA Supply-Chain Flow Graph">
+        <div class="kl-graph-shell">
+          <div class="kl-graph-canvas" id="kl-graph-canvas">
+            <div class="kl-stage-headers" id="kl-stage-headers">
+              <div class="kl-stage-head"><span class="kl-stage-title">1. Kids’ App</span><span class="kl-stage-sub">Store rating &amp; safety flag</span></div>
+              <div class="kl-stage-head"><span class="kl-stage-title">2. Ad Gatekeeper</span><span class="kl-stage-sub">Mediation SDK</span></div>
+              <div class="kl-stage-head"><span class="kl-stage-title">3. Ad Exchange</span><span class="kl-stage-sub">Runs live auction</span></div>
+              <div class="kl-stage-head"><span class="kl-stage-title">4. Ad Buyer</span><span class="kl-stage-sub">DSP / Direct seat</span></div>
+              <div class="kl-stage-head"><span class="kl-stage-title">5. Harm Category</span><span class="kl-stage-sub">Click to view caught ads</span></div>
+            </div>
+            <div class="kl-graph-inner" id="kl-graph-inner">
+              <svg class="kl-graph-svg" id="kl-graph-svg" role="img" aria-label="Confirmed-positive COPPA signal supply-chain flow graph"></svg>
+              <div class="kl-node-layer" id="kl-node-layer"></div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="net-matrix-view" aria-label="Per-Ad Programmatic Supply Path and IAB schain Inspector">
+        <div class="kl-matrix-list" id="net-matrix-list"></div>
+      </section>
     </div>
   </section>
 
-  <section id="net-matrix-view" aria-label="Per-Ad Programmatic Supply Path and IAB schain Inspector" style="display:none;">
-    <div class="kl-matrix-list" id="net-matrix-list"></div>
+  <section class="kl-band kl-band--gold-light" id="schain-methodology" aria-label="Failure breakdown and schain technical verification">
+    <div class="kl-container">
+      <div class="kl-section-head kl-mb-1">
+        <h2>Three ways child-safety broke across verified ad calls</h2>
+        <p>Every attribution ties directly to decoded wire requests, server JSON responses, or Stage 1/2 byte-parity receipts.</p>
+      </div>
+      <div data-kl-chart="failure-modes"></div>
+      <div class="kl-fault-grid" id="net-fault-cards"></div>
+
+      <details class="kl-scholar-drawer">
+        <summary>For Researchers: IAB schain Reconstruction, app-ads.txt &amp; sellers.json Coverage</summary>
+        <div class="kl-scholar-drawer-body">
+          <p id="schain-method-lead" class="kl-muted kl-mt-0 kl-mb-1">
+            Exchanges strip literal OpenRTB <code>source.ext.schain</code> before handset delivery (<strong>0/72</strong> on wire). We reconstruct each supply path from wire bid traces, developer <code>app-ads.txt</code> records, and exchange <code>sellers.json</code> legal entities while marking hidden server-to-server hops <code>complete: 0</code>.
+          </p>
+          <div class="kl-table-wrap">
+            <table class="kl-data-table" id="schain-coverage-table">
+              <thead>
+                <tr>
+                  <th scope="col">Supply Path Class</th>
+                  <th scope="col">Verified Paths</th>
+                  <th scope="col">Observable Wire Hops</th>
+                  <th scope="col">IAB Verification</th>
+                </tr>
+              </thead>
+              <tbody id="schain-coverage-tbody">
+                <tr>
+                  <td><strong>Third-Party DSP Auction</strong></td>
+                  <td id="sc-tbl-3p"><strong>42</strong></td>
+                  <td>App &rarr; Mediation &rarr; Exchange &rarr; Named DSP + Seat ID &rarr; CDN</td>
+                  <td><code>app-ads.txt</code> + <code>sellers.json</code> verified (<code>complete: 0</code>)</td>
+                </tr>
+                <tr>
+                  <td><strong>First-Party Direct Network</strong></td>
+                  <td id="sc-tbl-1p"><strong>19</strong></td>
+                  <td>App &rarr; AppLovin MAX &rarr; AppLovin Direct (Axon) &rarr; CDN</td>
+                  <td><code>app-ads.txt</code> DIRECT + <code>sellers.json</code> verified</td>
+                </tr>
+                <tr>
+                  <td><strong>Hidden S2S Buyer Auction</strong></td>
+                  <td id="sc-tbl-s2s"><strong>11</strong></td>
+                  <td>App &rarr; Mediation SDK &rarr; Exchange &rarr; Creative CDN</td>
+                  <td><code>app-ads.txt</code> authorized; buyer seat hidden S2S</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="kl-btn-row">
+            <button type="button" class="kl-btn-blue" id="btn-open-matrix-schain">Open Visual Hop-by-Hop Inspector →</button>
+            <a class="kl-btn-ghost" href="datasets.html#downloads">Download schain CSV &amp; JSON</a>
+          </div>
+        </div>
+      </details>
+    </div>
   </section>
-
-  <section class="kl-section" id="schain-methodology" aria-label="Per-Ad Programmatic Supply Chain Object reconstruction">
-    <div class="kl-section-head">
-      <h2>Per-Ad Programmatic Supply Path (IAB <code>schain</code>) Reconstruction</h2>
-      <p id="schain-method-lead">
-        Mobile ad exchanges strip the IAB Tech Lab OpenRTB SupplyChain Object (<code>source.ext.schain</code>) before sending an ad to a child’s phone—<strong>0 of 72</strong> verified delivery paths carried a literal <code>schain</code> on the handset wire. KidAdLens reconstructs an IAB <code>schain</code>-aligned supply path for every confirmed ad by joining wire bid traces, developer <code>app-ads.txt</code> authorizations, and exchange <code>sellers.json</code> legal entity records while explicitly flagging hidden server-to-server (S2S) buyer boundaries (<code>complete: 0</code>).
-      </p>
-    </div>
-
-    <div class="kl-table-wrap">
-      <table class="kl-data-table" id="schain-coverage-table">
-        <thead>
-          <tr>
-            <th scope="col">Supply Path Class</th>
-            <th scope="col">Verified Paths</th>
-            <th scope="col">Observable Wire Hops</th>
-            <th scope="col">IAB Identity Verification</th>
-            <th scope="col">S2S Opacity Boundary</th>
-          </tr>
-        </thead>
-        <tbody id="schain-coverage-tbody">
-          <tr>
-            <td><strong>Third-Party DSP Auction</strong><br /><span class="kl-td-sub">AppLovin MAX/ALX &amp; Unity VAST buyers (Moloco, Aarki, Jampp, Smadex, Kayzen, Verve)</span></td>
-            <td id="sc-tbl-3p"><strong>42</strong></td>
-            <td>App &rarr; Mediation &rarr; Exchange &rarr; Named DSP + Seat ID &rarr; Clearing CPM &rarr; CDN/Trackers</td>
-            <td><code>app-ads.txt</code> + <code>sellers.json</code> legal seller entity verified</td>
-            <td><code>complete: 0</code> &mdash; any hidden reseller between exchange &amp; DSP is S2S</td>
-          </tr>
-          <tr>
-            <td><strong>First-Party Direct Network</strong><br /><span class="kl-td-sub">AppLovin Direct / Axon demand served from <code>img.applovin.com</code></span></td>
-            <td id="sc-tbl-1p"><strong>19</strong></td>
-            <td>App &rarr; AppLovin MAX &rarr; AppLovin Direct (Axon) &rarr; Clearing CPM &rarr; <code>img.applovin.com</code></td>
-            <td><code>app-ads.txt</code> DIRECT + <code>applovin.com/sellers.json</code> verified</td>
-            <td><code>complete: 0</code> &mdash; no literal OpenRTB <code>schain</code> emitted to handset</td>
-          </tr>
-          <tr>
-            <td><strong>Hidden S2S Buyer Auction</strong><br /><span class="kl-td-sub">Google AdMob / DoubleClick (<code>2mdn.net</code>), Liftoff &amp; Moloco SDK captures</span></td>
-            <td id="sc-tbl-s2s"><strong>11</strong></td>
-            <td>App &rarr; Mediation SDK &rarr; Exchange &rarr; Creative CDN (buyer seat hidden S2S)</td>
-            <td><code>app-ads.txt</code> authorized; exchange seller record cross-checked</td>
-            <td><code>complete: 0</code> &mdash; downstream buyer seat stripped before phone delivery</td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-
-    <div style="margin-top:0.9rem;display:flex;flex-wrap:wrap;gap:0.65rem;align-items:center;">
-      <button type="button" class="kl-btn-primary" id="btn-open-matrix-schain">Inspect All Programmatic Supply Paths &rarr;</button>
-      <a class="kl-btn-secondary" href="datasets.html#coppa-network-paths">Open Datasets, CSV &amp; schain JSON &rarr;</a>
-    </div>
-  </section>
-
-  <section class="kl-section" aria-label="Blame painpoint taxonomy">
-    <div class="kl-section-head">
-      <h2>Three ways child-safety signals broke in verified ad calls</h2>
-      <p>Every blame attribution below is anchored to decoded wire requests, AppLovin mediation JSON responses, or Stage 1/2 byte-parity receipts—prioritized across Colorado’s kids’ app ecosystem via our <a href="methods.html#colorado-coverage" style="color:#175cd3;font-weight:700;">three-tier Colorado sampling methodology</a>.</p>
-    </div>
-    <div data-kl-chart="failure-modes" style="margin-bottom:1.5rem;"></div>
-    <div class="kl-two-col" id="net-fault-cards" style="grid-template-columns:repeat(auto-fit,minmax(280px,1fr));"></div>
-  </section>
-
-  <section class="kl-section" aria-label="Share this trace">
-    <div
-      data-kl-share
-      data-share-url="https://chrisjvargo.com/kidadlens/network.html"
-      data-share-title="COPPA Signal & Network Trace — KidAdLens (CU Boulder)"
-      data-share-text="Follow the kids’ safety flag from app to exchange to ad buyer — interactive confirmed-positive COPPA trace from CU Boulder KidAdLens:"
-      data-share-hashtags="KidAdLens,COPPA,ChildSafety"
-      data-share-label="Share this interactive COPPA network trace"
-    ></div>
-  </section>
-
-  <aside class="kl-mission-ribbon" aria-label="CU Boulder CMDI mission">
-    <div class="kl-mission-ribbon-copy">
-      <span class="kl-mission-ribbon-kicker">University of Colorado Boulder · CMDI</span>
-      <p><strong>We care about children and the quality of their screentime.</strong> Support independent kids’ media audits at CU Boulder’s College of Communication, Media, Design and Information.</p>
-    </div>
-    <a class="kl-btn-gold" href="support.html">Support Our Research →</a>
-  </aside>
-
-  <section class="kl-panel" aria-label="API access and search indexing policy" style="margin-top:2rem;display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;">
-    <div style="max-width:46rem;">
-      <span class="kl-eyebrow" style="margin-bottom:0.25rem;">Human-First Access · GEO &amp; SEO Welcome</span>
-      <h3 style="margin:0.15rem 0 0.35rem;font-size:1.12rem;">Want structured API access for journalism, research, or a child-safety tool?</h3>
-      <p style="margin:0;color:var(--ink-muted);font-size:0.92rem;">
-        Automated datacenter scraping is blocked to protect university infrastructure, while search engines and AI answer engines (GEO/SEO) are warmly encouraged. Building something impactful for kids’ safety? Request structured API access directly.
-      </p>
-    </div>
-    <a class="kl-btn-primary" href="api.html">Request API Access →</a>
-  </section>
-
 </main>
 
 <div class="kl-hover-card" id="kl-hover-card" aria-hidden="true"></div>
@@ -323,40 +323,61 @@
   <div class="kl-drawer-head">
     <div>
       <div class="kl-ctx-head-kicker" id="drawer-kicker">FORENSIC RECEIPT</div>
-      <h3 id="drawer-title" style="margin:0.15rem 0 0;font-size:1.1rem;line-height:1.25;">—</h3>
+      <h2 id="drawer-title" class="kl-mb-0">—</h2>
     </div>
     <button class="kl-drawer-close" id="drawer-close" type="button" aria-label="Close evidence drawer">Close ×</button>
   </div>
   <div class="kl-drawer-body" id="drawer-body"></div>
 </aside>
 <div class="kl-toast" id="kl-toast" role="status" aria-live="polite"></div>
-
-<footer class="kl-footer">
-  <div class="kl-footer-inner">
-    <div>University of Colorado Boulder · KidAdLens Independent Audit · <a href="mailto:kidadlens@colorado.edu">kidadlens@colorado.edu</a></div>
-    <div class="kl-footer-links">
-      <a href="rate-my-device.html">Rate My Device</a>
-      <a href="index.html">Findings</a>
-      <a href="stories.html">Stories</a>
-      <a href="app-stores.html">App Stores</a>
-      <a href="network.html">COPPA Trace</a>
-      <a href="safe-apps.html">Safe Apps</a>
-      <a href="report.html">Report an Ad</a>
-      <a href="research.html">Research Hub</a>
-      <a href="economy.html">Ad Economy</a>
-      <a href="methods.html">How It Works</a>
-      <a href="progress.html">Progress</a>
-      <a href="alerts.html">Alerts</a>
-      <a href="datasets.html">Open Datasets</a>
-      <a href="who-we-are.html">Who We Are</a>
-      <a href="api.html">API Access</a>
+<footer class="kl-footer ucb-footer">
+  <div class="ucb-footer-utility">
+    <div class="ucb-footer-utility-inner">
+      <div class="kl-footer-links">
+        <a href="rate-my-device.html">Rate My Device</a>
+        <a href="index.html">Findings</a>
+        <a href="stories.html">Stories</a>
+        <a href="app-stores.html">App Stores</a>
+        <a href="network.html">COPPA Trace</a>
+        <a href="safe-apps.html">Safe Apps</a>
+        <a href="report.html">Report an Ad</a>
+        <a href="research.html">Research Hub</a>
+        <a href="economy.html">Ad Economy</a>
+        <a href="methods.html">How It Works</a>
+        <a href="progress.html">Progress</a>
+        <a href="alerts.html">Alerts</a>
+        <a href="datasets.html">Open Datasets</a>
+        <a href="who-we-are.html">Who We Are</a>
+        <a href="api.html">API Access</a>
       <a href="https://chrisjvargo.com/privacy">Privacy Policy</a>
       <a href="https://chrisjvargo.com/tos">Terms of Service</a>
       <a href="support.html">Support Us</a>
+      </div>
+    </div>
+  </div>
+  <div class="ucb-footer-main">
+    <div>
+      <p class="ucb-footer-unit-title">KidAdLens · Independent Children’s Digital Media Audit</p>
+      <address class="ucb-footer-addr">
+        Department of Advertising, Public Relations and Design (APRD)<br />
+        College of Communication, Media, Design and Information (CMDI)<br />
+        University of Colorado Boulder · CASE Building, UCB 200 · 1725 Euclid Ave., Boulder, CO 80309<br />
+        <a href="mailto:kidadlens@colorado.edu">kidadlens@colorado.edu</a>
+      </address>
+    </div>
+    <div class="ucb-footer-campus">
+      <img class="ucb-be-boulder-img" src="img/be-boulder-white.svg" alt="Be Boulder." width="175" height="31" loading="lazy" />
+      <div class="ucb-footer-cu-name">University of Colorado Boulder</div>
+      <div class="ucb-footer-legal">
+        &copy; Regents of the University of Colorado<br />
+        <a href="https://www.colorado.edu/about/privacy-statement" target="_blank" rel="noopener noreferrer">Privacy</a> &bull;
+        <a href="https://www.colorado.edu/about/legal-trademarks" target="_blank" rel="noopener noreferrer">Legal &amp; Trademarks</a> &bull;
+        <a href="https://www.colorado.edu/map" target="_blank" rel="noopener noreferrer">Campus Map</a> &bull;
+        <a href="https://www.colorado.edu/accessibility" target="_blank" rel="noopener noreferrer">Accessibility</a>
+      </div>
     </div>
   </div>
 </footer>
-
 <script src="share-bar.js"></script>
 <script src="network.js"></script>
 </body>

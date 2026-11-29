@@ -3,20 +3,23 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>App Stores — Top 1,000 Kids’ Apps Ecosystem Health · KidAdLens</title>
-<meta name="description" content="Interactive Top 1,000 kids' app ecosystem map comparing Google Play (500 Android) and Apple App Store (500 iOS) by audience size, ad-creative safety, and COPPA privacy findings." />
+<title>App Reviews — Google Play vs. Apple App Store Kids’ Health | KidAdLens</title>
+<meta name="description" content="Most top kids' games on Google Play and Apple's App Store fail basic child-privacy checks. Explore our interactive audience-weighted treemap of 1,000 core kids' apps." />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="KidAdLens — University of Colorado Boulder" />
-<meta property="og:title" content="Top 1,000 Kids’ Apps — Google Play vs. Apple App Store Health" />
-<meta property="og:description" content="Explore all 1,000 top children's apps sized by audience reach and colored by verified ad-creative and COPPA child-privacy scores." />
+<meta property="og:title" content="Google Play vs. Apple App Store: Top 1,000 Kids’ Apps Health Map" />
+<meta property="og:description" content="Interactive CU Boulder treemap sizing 1,000 core kids' games by audience reach and coloring by verified ad safety and COPPA privacy scores." />
 <meta property="og:url" content="https://chrisjvargo.com/kidadlens/app-stores.html" />
 <meta property="og:image" content="https://chrisjvargo.com/kidadlens/img/og/og-app-stores.png" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Top 1,000 Kids’ Apps — Google Play vs. Apple App Store Health" />
-<meta name="twitter:description" content="All 1,000 top kids' apps sized by audience reach and scored across ad creatives and COPPA child privacy." />
+<meta name="twitter:title" content="Google Play vs. Apple App Store: Top 1,000 Kids’ Apps Health Map" />
+<meta name="twitter:description" content="Interactive CU Boulder treemap sizing 1,000 core kids' games by audience reach and coloring by verified ad safety and COPPA privacy scores." />
 <meta name="twitter:image" content="https://chrisjvargo.com/kidadlens/img/og/og-app-stores.png" />
+<link rel="preload" href="fonts/roboto-condensed-700.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="fonts/roboto-400.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="fonts/roboto-700.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="stylesheet" href="kidadlens-editorial.css" />
-<script src="kidadlens-charts.js" defer></script>
+<script src="cu-shell.js" defer></script>
 <meta name="keywords" content="Google Play vs Apple App Store kids safety, top 1000 kids apps audit, children app ratings safety score, Colorado kids app monitor" />
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
 <meta name="referrer" content="strict-origin-when-cross-origin" />
@@ -28,257 +31,259 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "Kids’ App Store Health Map — Google Play vs. Apple App Store Audit | KidAdLens", "description": "Compare child ad safety across 1,000+ top Google Play and Apple App Store kids’ games, scored by verified ad creatives and COPPA child-privacy protection.", "url": "https://chrisjvargo.com/kidadlens/app-stores.html", "creator": {"@type": "EducationalOrganization", "name": "KidAdLens — University of Colorado Boulder (CMDI / APRD)", "url": "https://chrisjvargo.com/kidadlens/", "email": "mailto:kidadlens@colorado.edu", "parentOrganization": {"@type": "CollegeOrUniversity", "name": "University of Colorado Boulder", "url": "https://www.colorado.edu/"}}, "spatialCoverage": {"@type": "Place", "name": "Colorado, United States"}, "variableMeasured": ["56 byte-verified inappropriate in-app ad captures", "COPPA child-directed wire signal compliance", "Mobile ad auction CPM clearing prices"], "isAccessibleForFree": true, "distribution": {"@type": "DataDownload", "encodingFormat": "text/html", "contentUrl": "https://chrisjvargo.com/kidadlens/api.html"}}</script>
 </head>
 <body class="kl-editorial">
+<a class="ucb-skip-link" href="#main-content">Skip to main content</a>
 
-<header class="kl-header">
-  <a class="kl-brand-link" href="index.html">
-    <span class="kl-brand-kicker">University of Colorado Boulder</span>
-    <span class="kl-brand-title">KidAdLens</span>
-  </a>
-  <nav class="kl-nav" aria-label="Primary navigation">
-    <a href="rate-my-device.html">Rate My Device</a>
-    <a href="safe-apps.html">Safe Apps</a>
-    <a href="app-stores.html" aria-current="page">App Reviews</a>
-    <a href="stories.html">Investigations</a>
-    <a href="report.html">Report an Ad</a>
-    <details class="kl-nav-drop">
-      <summary>Research</summary>
-      <div class="kl-nav-menu kl-nav-menu-grouped" role="menu">
-        <div class="kl-nav-group" role="group" aria-label="Evidence and Telemetry">
-          <span class="kl-nav-group-title" role="presentation">Evidence &amp; Telemetry</span>
-          <a href="research.html" role="menuitem">Research Hub Overview</a>
-          <a href="index.html#gallery" role="menuitem">Verified Ad Gallery</a>
-          <a href="network.html" role="menuitem">COPPA &amp; Supply-Chain Trace</a>
-          <a href="economy.html" role="menuitem">Kids’ Ad Economy</a>
-        </div>
-        <div class="kl-nav-group" role="group" aria-label="Methodology and Coverage">
-          <span class="kl-nav-group-title" role="presentation">Methodology &amp; Coverage</span>
-          <a href="methods.html" role="menuitem">How It Works</a>
-          <a href="progress.html" role="menuitem">Live Colorado Coverage</a>
-        </div>
-        <div class="kl-nav-group" role="group" aria-label="Open Data and CU Boulder Lab">
-          <span class="kl-nav-group-title" role="presentation">Open Data &amp; CU Boulder Lab</span>
-          <a href="datasets.html" role="menuitem">Open Datasets &amp; Charts</a>
-          <a href="who-we-are.html" role="menuitem">Who We Are (CMDI)</a>
-          <a href="alerts.html" role="menuitem">Parent Email Alerts</a>
-          <a href="api.html" role="menuitem">API Access</a>
+<header class="kl-header ucb-header">
+  <div class="ucb-brand-bar">
+    <div class="ucb-brand-bar-inner">
+      <a class="ucb-campus-home" href="https://www.colorado.edu" target="_blank" rel="noopener noreferrer" aria-label="University of Colorado Boulder">
+        <img class="ucb-campus-logo" src="img/cu-boulder-logo-text-black.svg" alt="University of Colorado Boulder" width="224" height="21" />
+      </a>
+      <div class="ucb-brand-meta">
+        <a href="who-we-are.html">CMDI · APRD Lab</a>
+        <span aria-hidden="true">·</span>
+        <a href="datasets.html">Open Data (CC BY 4.0)</a>
+      </div>
+    </div>
+  </div>
+  <div class="ucb-unit-banner">
+    <div class="ucb-unit-banner-inner">
+      <a class="ucb-unit-link" href="index.html">
+        <span class="ucb-site-title">KidAdLens</span>
+        <span class="ucb-site-affiliation">College of Communication, Media, Design and Information</span>
+      </a>
+    </div>
+  </div>
+  <div class="ucb-nav-slot">
+    <div class="ucb-nav-bar">
+      <div class="ucb-nav-bar-inner">
+        <a class="ucb-sticky-brand" href="index.html" aria-label="KidAdLens Home">
+          <img src="img/cu-boulder-logo-text-white.svg" alt="" width="150" height="14" />
+          <span>KidAdLens</span>
+        </a>
+        <nav class="kl-nav" aria-label="Primary navigation">
+          <a href="rate-my-device.html">Rate My Device</a>
+          <a href="safe-apps.html">Safe Apps</a>
+          <a href="app-stores.html" aria-current="page">App Reviews</a>
+          <a href="stories.html">Investigations</a>
+          <a href="report.html">Report an Ad</a>
+          <details class="kl-nav-drop">
+            <summary>Research</summary>
+            <div class="kl-nav-menu kl-nav-menu-grouped" role="menu">
+              <div class="kl-nav-group" role="group" aria-label="Evidence and Telemetry">
+                <span class="kl-nav-group-title" role="presentation">Evidence &amp; Telemetry</span>
+                <a href="research.html" role="menuitem">Research Hub Overview</a>
+                <a href="index.html#gallery" role="menuitem">Verified Ad Gallery</a>
+                <a href="network.html" role="menuitem">COPPA &amp; Supply-Chain Trace</a>
+                <a href="economy.html" role="menuitem">Kids’ Ad Economy</a>
+              </div>
+              <div class="kl-nav-group" role="group" aria-label="Methodology and Coverage">
+                <span class="kl-nav-group-title" role="presentation">Methodology &amp; Coverage</span>
+                <a href="methods.html" role="menuitem">How It Works</a>
+                <a href="progress.html" role="menuitem">Live Colorado Coverage</a>
+              </div>
+              <div class="kl-nav-group" role="group" aria-label="Open Data and CU Boulder Lab">
+                <span class="kl-nav-group-title" role="presentation">Open Data &amp; CU Boulder Lab</span>
+                <a href="datasets.html" role="menuitem">Open Datasets &amp; Charts</a>
+                <a href="who-we-are.html" role="menuitem">Who We Are (CMDI)</a>
+                <a href="alerts.html" role="menuitem">Parent Email Alerts</a>
+                <a href="api.html" role="menuitem">API Access</a>
         <a href="support.html" role="menuitem">Support CU Boulder Research</a>
-        </div>
+              </div>
+            </div>
+          </details>
+        </nav>
       </div>
-    </details>
-  </nav>
+    </div>
+  </div>
 </header>
-
-<main class="kl-wrap kl-wrap-wide">
-  <section class="kl-hero kl-hero-wide" style="margin-bottom:1.85rem;">
-    <span class="kl-eyebrow">Ecosystem Health Map · Top 1,000 Kids’ Apps</span>
-    <h1>How healthy are the two kids’ app stores?</h1>
-    <p class="kl-lead kl-lead-wide">
-      Every rectangle below is one of our <strong>1,000 core audited kids’ apps</strong> across Google Play (500 Android) and the Apple App Store (500 iOS)—the
-      foundation of our <a href="methods.html#colorado-coverage" style="color:#175cd3;font-weight:700;">Colorado-focused three-tier monitoring program</a>.
-      <strong>Tile size</strong> shows audience reach; <strong>color</strong> shows our verified score across ad creatives and COPPA child-privacy protection.
-      <strong>Grey tiles</strong> have not been scored yet — never assumed safe or unsafe.
-    </p>
-  </section>
-
-  
-  <section class="as-scorecards" id="as-scorecards" aria-label="Google Play vs Apple App Store health summary">
-    <div class="as-store-card" id="as-card-android">
-      <p style="color:#52565e;margin:0;">Loading Google Play summary…</p>
-    </div>
-    <div class="as-store-card" id="as-card-ios">
-      <p style="color:#52565e;margin:0;">Loading Apple App Store summary…</p>
-    </div>
-  </section>
-
-  
-  <section class="as-controls" aria-label="Treemap controls">
-    <div class="as-controls-row">
-      <div class="as-ctrl-group">
-        <span class="kl-net-group-label">Color by</span>
-        <div class="kl-seg-group" id="as-metric-pills" role="group" aria-label="Score dimension">
-          <button type="button" class="kl-seg is-active" data-metric="overall">Combined Score</button>
-          <button type="button" class="kl-seg" data-metric="creatives">Ad Creatives Only</button>
-          <button type="button" class="kl-seg" data-metric="coppa">COPPA &amp; Privacy</button>
-        </div>
-      </div>
-
-      <div class="as-ctrl-group">
-        <span class="kl-net-group-label">Store</span>
-        <div class="kl-seg-group" id="as-store-pills" role="group" aria-label="Store view">
-          <button type="button" class="kl-seg is-active" data-store="both">Side by Side</button>
-          <button type="button" class="kl-seg" data-store="android">Google Play (500)</button>
-          <button type="button" class="kl-seg" data-store="ios">Apple App Store (500)</button>
-        </div>
-      </div>
-
-      <div class="as-ctrl-group">
-        <span class="kl-net-group-label">Area scale</span>
-        <div class="kl-seg-group" id="as-scale-pills" role="group" aria-label="Audience area scale">
-          <button type="button" class="kl-seg is-active" data-scale="sqrt" title="Square-root reach scale keeps icons & titles readable across hundreds of apps">Balanced Reach</button>
-          <button type="button" class="kl-seg" data-scale="linear" title="Raw linear installs / rating counts showing top-app dominance">True Linear</button>
-        </div>
-      </div>
-
-      <input type="search" id="as-search" class="kl-net-search" placeholder="Find any of the 1,000 apps…" aria-label="Search the top 1,000 apps" />
-    </div>
-
-    <div class="as-legend-row" id="as-tier-pills" role="group" aria-label="Filter by safety score tier">
-      
-    </div>
-  </section>
-
-  
-  <section class="as-stage-grid" id="as-stage-grid" aria-label="Top 1,000 apps audience treemap">
-    <div class="as-store-panel" id="as-panel-android">
-      <div class="as-panel-head">
-        <div>
-          <h2 class="as-panel-title">Google Play · Top 500 Android Kids’ Apps</h2>
-          <span class="as-panel-sub" id="as-sub-android">Tile area = Google Play installs</span>
-        </div>
-        <span class="as-panel-count" id="as-count-android">500 apps</span>
-      </div>
-      <div class="as-treemap" id="as-map-android" role="region" aria-label="Google Play 500 apps treemap"></div>
-    </div>
-
-    <div class="as-store-panel" id="as-panel-ios">
-      <div class="as-panel-head">
-        <div>
-          <h2 class="as-panel-title">Apple App Store · Top 500 iOS Kids’ Apps</h2>
-          <span class="as-panel-sub" id="as-sub-ios">Tile area = Apple App Store rating volume</span>
-        </div>
-        <span class="as-panel-count" id="as-count-ios">500 apps</span>
-      </div>
-      <div class="as-treemap" id="as-map-ios" role="region" aria-label="Apple App Store 500 apps treemap"></div>
-    </div>
-  </section>
-
-  
-  <section class="kl-section" aria-label="Top 1,000 apps sortable directory" style="margin-top:2.25rem;">
-    <div class="as-dir-head">
-      <div>
-        <h2 style="margin:0 0 0.2rem;font-size:1.35rem;">Explore the Top 1,000 Directory</h2>
-        <p style="margin:0;color:var(--ink-muted);font-size:0.92rem;" id="as-dir-sub">Sorted by audience reach. Click any row or treemap tile to open its full audit record.</p>
-      </div>
-      <div class="as-ctrl-group">
-        <label for="as-sort" class="kl-net-group-label" style="margin-right:0.3rem;">Sort</label>
-        <select id="as-sort" class="as-select" aria-label="Sort directory">
-          <option value="audience">Largest Audience First</option>
-          <option value="score_asc">Lowest Safety Score First</option>
-          <option value="score_desc">Highest Safety Score First</option>
-          <option value="reviewed">Most Ads Reviewed First</option>
-          <option value="sdks">Most Ad SDKs First</option>
-        </select>
-      </div>
-    </div>
-
-    <div class="kl-table-wrap">
-      <table class="kl-table as-dir-table">
-        <thead>
-          <tr>
-            <th>App</th>
-            <th>Store</th>
-            <th>Audience</th>
-            <th>Combined</th>
-            <th>Creatives</th>
-            <th>COPPA</th>
-            <th>Audit Summary</th>
-          </tr>
-        </thead>
-        <tbody id="as-dir-tbody">
-          <tr><td colspan="7" style="color:var(--ink-subtle);">Loading directory…</td></tr>
-        </tbody>
-      </table>
-    </div>
-    <div class="as-dir-more-wrap">
-      <button type="button" class="kl-pill" id="as-dir-more" hidden>Show more apps</button>
-    </div>
-  </section>
-
-  
-  <section class="kl-section" aria-label="Shareable app store health comparison" style="margin-top:2rem;">
-    <div data-kl-chart="store-comparison"></div>
-  </section>
-
-  
-  <section class="kl-section" aria-label="Methodology for audience size and safety scores" style="margin-top:2rem;">
-    <div class="kl-two-col">
-      <div class="kl-panel">
-        <h3>How Tile Size &amp; Colorado Prioritization Work</h3>
-        <p style="margin:0;color:var(--ink-muted);font-size:0.92rem;">
-          <strong>Google Play</strong> publishes global install counts and <strong>Apple</strong> publishes US App Store rating counts, so each store gets its own proportional canvas side by side.
-          To avoid global download distortions when prioritizing ongoing audits, our scheduling engine ranks apps strictly by <strong>Colorado popularity</strong> (Colorado store charts, Colorado search trends, and the Colorado Privacy Act 25,000-consumer threshold) across three tiers—monthly for top Colorado apps, quarterly plus on-update for active titles, and a rotating long-tail Colorado sample (<a href="methods.html#colorado-coverage" style="color:#175cd3;font-weight:700;">see full methodology →</a>).
+<main id="main-content" class="kl-page-main">
+  <section class="kl-band kl-band--black kl-band--compact" aria-label="App store health summary">
+    <div class="kl-container">
+      <div class="kl-hero kl-hero-wide kl-mb-2">
+        <span class="kl-eyebrow">Ecosystem Health Map · 1,000 Core Kids’ Games</span>
+        <h1>Most top kids’ games on Google Play and Apple’s App Store fail basic child-privacy checks.</h1>
+        <p class="kl-lead kl-lead-wide">
+          <strong>Tile size</strong> shows audience reach. <strong>Red</strong> means verified harmful ads or wire-proven tracking; <strong>green</strong> means 2,000+ clean ads; <strong>grey</strong> is not yet scored.
         </p>
       </div>
-      <div class="kl-panel">
-        <h3>How Safety Scores &amp; Grey Tiles Work</h3>
-        <p style="margin:0;color:var(--ink-muted);font-size:0.92rem;">
-          Scores combine <strong>Ad Creative Safety (55%)</strong> and <strong>COPPA Child-Privacy Conduct (45%)</strong> on a 0–100 scale, with strict safety ceilings so confirmed harmful ads always appear in crimson and only apps clearing both 2,000+ clean ads and clean conduct earn emerald <strong>Verified Safe</strong>.
-          <strong>Grey means not yet scored</strong> — never assumed safe or unsafe — and automatically lights up as our live audit pipeline completes more apps.
-        </p>
+      <section class="as-scorecards" id="as-scorecards" aria-label="Google Play vs Apple App Store health summary">
+        <div class="as-store-card" id="as-card-android">
+          <p class="kl-muted kl-mb-0">Loading Google Play summary…</p>
+        </div>
+        <div class="as-store-card" id="as-card-ios">
+          <p class="kl-muted kl-mb-0">Loading Apple App Store summary…</p>
+        </div>
+      </section>
+    </div>
+  </section>
+
+  <section class="kl-band kl-band--white" aria-label="Interactive 1,000-app treemap">
+    <div class="kl-container">
+      <section class="as-controls" aria-label="Treemap controls">
+        <div class="as-controls-row">
+          <div class="as-ctrl-group">
+            <span class="kl-net-group-label">Color by</span>
+            <div class="kl-seg-group" id="as-metric-pills" role="group" aria-label="Score dimension">
+              <button type="button" class="kl-seg is-active" data-metric="overall">Combined Score</button>
+              <button type="button" class="kl-seg" data-metric="creatives">Ad Creatives Only</button>
+              <button type="button" class="kl-seg" data-metric="coppa">COPPA &amp; Privacy</button>
+            </div>
+          </div>
+          <div class="as-ctrl-group">
+            <span class="kl-net-group-label">Store</span>
+            <div class="kl-seg-group" id="as-store-pills" role="group" aria-label="Store view">
+              <button type="button" class="kl-seg is-active" data-store="both">Side by Side</button>
+              <button type="button" class="kl-seg" data-store="android">Google Play (500)</button>
+              <button type="button" class="kl-seg" data-store="ios">Apple App Store (500)</button>
+            </div>
+          </div>
+          <div class="as-ctrl-group">
+            <span class="kl-net-group-label">Area scale</span>
+            <div class="kl-seg-group" id="as-scale-pills" role="group" aria-label="Audience area scale">
+              <button type="button" class="kl-seg is-active" data-scale="sqrt">Balanced Reach</button>
+              <button type="button" class="kl-seg" data-scale="linear">True Linear</button>
+            </div>
+          </div>
+          <input type="search" id="as-search" class="kl-net-search" placeholder="Find any of the 1,000 apps…" aria-label="Search the top 1,000 apps" />
+        </div>
+        <div class="as-legend-row" id="as-tier-pills" role="group" aria-label="Filter by safety score tier"></div>
+      </section>
+
+      <section class="as-stage-grid" id="as-stage-grid" aria-label="Top 1,000 apps audience treemap">
+        <div class="as-store-panel" id="as-panel-android">
+          <div class="as-panel-head">
+            <div>
+              <h2 class="as-panel-title">Google Play · Top 500 Android Kids’ Apps</h2>
+              <span class="as-panel-sub" id="as-sub-android">Tile area = Google Play installs</span>
+            </div>
+            <span class="as-panel-count" id="as-count-android">500 apps</span>
+          </div>
+          <div class="as-treemap" id="as-map-android" role="region" aria-label="Google Play 500 apps treemap"></div>
+        </div>
+        <div class="as-store-panel" id="as-panel-ios">
+          <div class="as-panel-head">
+            <div>
+              <h2 class="as-panel-title">Apple App Store · Top 500 iOS Kids’ Apps</h2>
+              <span class="as-panel-sub" id="as-sub-ios">Tile area = Apple App Store rating volume</span>
+            </div>
+            <span class="as-panel-count" id="as-count-ios">500 apps</span>
+          </div>
+          <div class="as-treemap" id="as-map-ios" role="region" aria-label="Apple App Store 500 apps treemap"></div>
+        </div>
+      </section>
+    </div>
+  </section>
+
+  <section class="kl-band kl-band--gray" aria-label="Searchable app directory">
+    <div class="kl-container">
+      <div class="as-dir-head">
+        <div>
+          <h2 class="kl-mb-0">Search All Audited Apps</h2>
+          <p class="kl-muted kl-small kl-mt-0 kl-mb-0" id="as-dir-sub">Click any row or treemap tile to open its full forensic audit record.</p>
+        </div>
+        <div class="as-ctrl-group">
+          <label for="as-sort" class="kl-net-group-label">Sort</label>
+          <select id="as-sort" class="as-select" aria-label="Sort directory">
+            <option value="audience">Largest Audience First</option>
+            <option value="score_asc">Lowest Safety Score First</option>
+            <option value="score_desc">Highest Safety Score First</option>
+            <option value="reviewed">Most Ads Reviewed First</option>
+            <option value="sdks">Most Ad SDKs First</option>
+          </select>
+        </div>
       </div>
+
+      <div class="kl-table-wrap">
+        <table class="kl-table as-dir-table">
+          <thead>
+            <tr>
+              <th>App</th>
+              <th>Store</th>
+              <th>Audience</th>
+              <th>Combined</th>
+              <th>Creatives</th>
+              <th>COPPA</th>
+              <th>Audit Summary</th>
+            </tr>
+          </thead>
+          <tbody id="as-dir-tbody">
+            <tr><td colspan="7" class="kl-muted">Loading directory…</td></tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="as-dir-more-wrap">
+        <button type="button" class="kl-pill" id="as-dir-more" hidden>Show more apps</button>
+      </div>
+
+      <details class="kl-scholar-drawer">
+        <summary>How we weight audience size &amp; safety scores (0–100)</summary>
+        <div class="kl-scholar-drawer-body">
+          <p class="kl-muted kl-mt-0 kl-mb-0">
+            Scores combine <strong>Ad Creative Safety (55%)</strong> and <strong>COPPA Child-Privacy Conduct (45%)</strong> with hard safety ceilings so confirmed harmful ads always turn crimson. Grey tiles are unmeasured—never assumed safe. Audit priority follows our <a href="methods.html#colorado-coverage">Colorado-focused 3-tier schedule →</a>
+          </p>
+        </div>
+      </details>
     </div>
   </section>
-
-  <aside class="kl-mission-ribbon" aria-label="CU Boulder CMDI mission">
-    <div class="kl-mission-ribbon-copy">
-      <span class="kl-mission-ribbon-kicker">University of Colorado Boulder · CMDI</span>
-      <p><strong>We care about children and the quality of their screentime.</strong> Support independent kids’ media audits at CU Boulder’s College of Communication, Media, Design and Information.</p>
-    </div>
-    <a class="kl-btn-gold" href="support.html">Support Our Research →</a>
-  </aside>
-
-  <section class="kl-panel" aria-label="API access and search indexing policy" style="margin-top:2rem;display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;">
-    <div style="max-width:46rem;">
-      <span class="kl-eyebrow" style="margin-bottom:0.25rem;">Human-First Access · GEO &amp; SEO Welcome</span>
-      <h3 style="margin:0.15rem 0 0.35rem;font-size:1.12rem;">Want structured API access for journalism, research, or a child-safety tool?</h3>
-      <p style="margin:0;color:var(--ink-muted);font-size:0.92rem;">
-        Automated datacenter scraping is blocked to protect university infrastructure, while search engines and AI answer engines (GEO/SEO) are warmly encouraged. Building something impactful for kids’ safety? Request structured API access directly.
-      </p>
-    </div>
-    <a class="kl-btn-primary" href="api.html">Request API Access →</a>
-  </section>
-
 </main>
 
-
 <div class="as-hover-card" id="as-hover-card" aria-hidden="true"></div>
-
-
 <aside class="kl-drawer" id="as-drawer" aria-hidden="true" aria-label="App audit details">
   <div class="kl-drawer-head">
-    <div id="as-drawer-head-inner" style="min-width:0;flex:1;"></div>
+    <div id="as-drawer-head-inner" class="kl-flex-1"></div>
     <button type="button" class="kl-drawer-close" id="as-drawer-close" aria-label="Close app details">&times;</button>
   </div>
   <div class="kl-drawer-body" id="as-drawer-body"></div>
 </aside>
-
-<footer class="kl-footer">
-  <div class="kl-footer-inner">
-    <div>
-      University of Colorado Boulder · KidAdLens Top 1,000 App Stores Ecosystem Audit · <a href="mailto:kidadlens@colorado.edu">kidadlens@colorado.edu</a></div>
-    <div class="kl-footer-links">
-      <a href="rate-my-device.html">Rate My Device</a>
-      <a href="index.html">Findings</a>
-      <a href="stories.html">Stories</a>
-      <a href="app-stores.html">App Stores</a>
-      <a href="network.html">COPPA Trace</a>
-      <a href="safe-apps.html">Safe Apps</a>
-      <a href="report.html">Report an Ad</a>
-      <a href="research.html">Research Hub</a>
-      <a href="economy.html">Ad Economy</a>
-      <a href="methods.html">How It Works</a>
-      <a href="progress.html">Progress</a>
-      <a href="alerts.html">Alerts</a>
-      <a href="datasets.html">Open Datasets</a>
-      <a href="who-we-are.html">Who We Are</a>
-      <a href="api.html">API Access</a>
+<footer class="kl-footer ucb-footer">
+  <div class="ucb-footer-utility">
+    <div class="ucb-footer-utility-inner">
+      <div class="kl-footer-links">
+        <a href="rate-my-device.html">Rate My Device</a>
+        <a href="index.html">Findings</a>
+        <a href="stories.html">Stories</a>
+        <a href="app-stores.html">App Stores</a>
+        <a href="network.html">COPPA Trace</a>
+        <a href="safe-apps.html">Safe Apps</a>
+        <a href="report.html">Report an Ad</a>
+        <a href="research.html">Research Hub</a>
+        <a href="economy.html">Ad Economy</a>
+        <a href="methods.html">How It Works</a>
+        <a href="progress.html">Progress</a>
+        <a href="alerts.html">Alerts</a>
+        <a href="datasets.html">Open Datasets</a>
+        <a href="who-we-are.html">Who We Are</a>
+        <a href="api.html">API Access</a>
       <a href="https://chrisjvargo.com/privacy">Privacy Policy</a>
       <a href="https://chrisjvargo.com/tos">Terms of Service</a>
       <a href="support.html">Support Us</a>
+      </div>
+    </div>
+  </div>
+  <div class="ucb-footer-main">
+    <div>
+      <p class="ucb-footer-unit-title">KidAdLens · Independent Children’s Digital Media Audit</p>
+      <address class="ucb-footer-addr">
+        Department of Advertising, Public Relations and Design (APRD)<br />
+        College of Communication, Media, Design and Information (CMDI)<br />
+        University of Colorado Boulder · CASE Building, UCB 200 · 1725 Euclid Ave., Boulder, CO 80309<br />
+        <a href="mailto:kidadlens@colorado.edu">kidadlens@colorado.edu</a>
+      </address>
+    </div>
+    <div class="ucb-footer-campus">
+      <img class="ucb-be-boulder-img" src="img/be-boulder-white.svg" alt="Be Boulder." width="175" height="31" loading="lazy" />
+      <div class="ucb-footer-cu-name">University of Colorado Boulder</div>
+      <div class="ucb-footer-legal">
+        &copy; Regents of the University of Colorado<br />
+        <a href="https://www.colorado.edu/about/privacy-statement" target="_blank" rel="noopener noreferrer">Privacy</a> &bull;
+        <a href="https://www.colorado.edu/about/legal-trademarks" target="_blank" rel="noopener noreferrer">Legal &amp; Trademarks</a> &bull;
+        <a href="https://www.colorado.edu/map" target="_blank" rel="noopener noreferrer">Campus Map</a> &bull;
+        <a href="https://www.colorado.edu/accessibility" target="_blank" rel="noopener noreferrer">Accessibility</a>
+      </div>
     </div>
   </div>
 </footer>
-
 <script src="app-stores.js"></script>
 </body>
 </html>

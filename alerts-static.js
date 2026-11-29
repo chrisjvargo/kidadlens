@@ -15,7 +15,7 @@
     if (sentPanel) {
       sentPanel.hidden = false;
       var msg = document.getElementById("login-sent-msg");
-      if (msg) msg.innerHTML = 'This public mirror is read-only — <a href="' + mailHref + '" style="color:#175cd3;text-decoration:underline;">click here to subscribe via email to kidadlens@colorado.edu</a>.';
+      if (msg) msg.innerHTML = 'This public mirror is read-only — <a href="' + mailHref + '">click here to subscribe via email to kidadlens@colorado.edu</a>.';
     }
   });
 })();

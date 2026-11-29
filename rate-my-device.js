@@ -435,12 +435,12 @@
         return;
       }
       var adultFlag = isAdultAgeLabel(a.age);
-      if (adultFlag) {
-        buckets.adult_17plus.push(entry);
-      }
       if (a.bad > 0 || a.tier === "critical") {
         buckets.critical.push(entry);
-      } else if (a.tier === "verified_safe" && a.safe === true && !adultFlag) {
+        if (adultFlag) buckets.adult_17plus.push(entry);
+      } else if (adultFlag) {
+        buckets.adult_17plus.push(entry);
+      } else if (a.tier === "verified_safe" && a.safe === true) {
         buckets.verified_safe.push(entry);
       } else if (a.tier === "caution") {
         buckets.caution.push(entry);
@@ -761,6 +761,15 @@
     });
   }
 
+  function humanizeCoppaFlag(label) {
+    var s = String(label || "").trim();
+    var low = s.toLowerCase();
+    if (low === "c6 privacy manifest contradiction") return "App Store privacy manifest contradicts embedded ad trackers";
+    if (low === "c7 il2cpp ad sdk zero coppa setters") return "Game engine bundles ad SDKs with zero COPPA child-safety setters";
+    if (low === "c8 applovin missing age restricted setter") return "AppLovin SDK missing required child age-restricted setting";
+    return s;
+  }
+
   function renderEntryCard(entry, kind) {
     var a = entry.app;
     var name = a ? a.n : (entry.query || entry.storeId);
@@ -785,20 +794,24 @@
       detailBits.push('<div class="rmd-alert-line is-red"><strong>' + a.bad + ' verified harmful ad' + (a.bad === 1 ? '' : 's') + ' caught:</strong> ' + cardLinks + (a.cards.length > 3 ? ' +' + (a.cards.length - 3) + ' more' : '') + ' · <a href="network.html">Trace supply path →</a></div>');
     }
     if (a && a.coppa && a.coppa.length) {
-      detailBits.push('<div class="rmd-alert-line is-amber"><strong>Privacy &amp; COPPA flags:</strong> ' + esc(a.coppa.slice(0, 3).join(" · ")) + '</div>');
+      detailBits.push('<div class="rmd-alert-line is-amber"><strong>Privacy &amp; COPPA flags:</strong> ' + esc(a.coppa.slice(0, 3).map(humanizeCoppaFlag).join(" · ")) + '</div>');
     }
     if (entry.telemetry && entry.telemetry.adDomains && entry.telemetry.adDomains.length) {
       var adList = entry.telemetry.adDomains.map(function (d) { return d.label + " (" + d.domain + ")"; }).slice(0, 4).join(", ");
       detailBits.push('<div class="rmd-alert-line is-blue"><strong>Observed live on this device (App Privacy Report):</strong> contacted ' + esc(adList) + (entry.telemetry.sensors && entry.telemetry.sensors.length ? ' · Sensors: ' + esc(entry.telemetry.sensors.join(", ")) : '') + '</div>');
     }
-    if (a && a.safe) {
+    if (a && a.safe && !isAdultAgeLabel(a.age)) {
       detailBits.push('<div class="rmd-alert-line is-green"><strong>Verified Safe:</strong> ' + Number(a.rev || 0).toLocaleString("en-US") + ' clean ads reviewed with zero harmful creatives and clean child-privacy conduct.</div>');
-    } else if (a && kind === "clean_so_far") {
+    } else if (a && kind === "clean_so_far" && !isAdultAgeLabel(a.age)) {
       detailBits.push('<div class="rmd-alert-line">Clean across ' + Number(a.rev || 0).toLocaleString("en-US") + ' ads reviewed so far (full certification requires 2,000+ clean ads).</div>');
     } else if (!a || kind === "unscored") {
       var reqHref = "report.html?app=" + encodeURIComponent(name) + "&platform=" + encodeURIComponent(platLbl.toLowerCase());
       detailBits.push('<div class="rmd-alert-line">Not yet scored in our lab—never assumed safe or unsafe. <a href="' + reqHref + '" style="font-weight:700;color:#175cd3;">Request CU Boulder audit →</a></div>');
     }
+
+    var rightScorePill = (a && isAdultAgeLabel(a.age))
+      ? '<span class="rmd-score-badge is-critical">17+ Adult</span>'
+      : (a && a.sc != null ? '<span class="rmd-score-badge is-' + esc(a.tier) + '">' + esc(a.sc) + '/100</span>' : '<span class="rmd-score-badge is-unscored">Unscored</span>');
 
     return '<article class="rmd-result-card is-' + esc(kind) + '">' +
       '<div class="rmd-result-head">' +
@@ -811,7 +824,7 @@
         '</div>' +
         '<div class="rmd-result-right">' +
           verBadge +
-          (a && a.sc != null ? '<span class="rmd-score-badge is-' + esc(a.tier) + '">' + esc(a.sc) + '/100</span>' : '<span class="rmd-score-badge is-unscored">Unscored</span>') +
+          rightScorePill +
         '</div>' +
       '</div>' +
       '<div class="rmd-result-body">' + detailBits.join("") + '</div>' +
@@ -833,14 +846,20 @@
     var rc = computeDeviceReportCard(STATE.selected, SAFE_ALTS);
     var bucketsOrder = [
       { key: "critical", title: "Immediate Action — Confirmed Harmful Ads or Critical Privacy Failures", tone: "critical" },
+      { key: "adult_17plus", title: "Adult-Rated Apps (17+ / Mature — Not Intended for Children)", tone: "critical" },
       { key: "caution", title: "COPPA & Ad-Privacy Flags to Watch", tone: "caution" },
       { key: "clean_so_far", title: "Clean So Far (Active Audit Underway)", tone: "clean" },
       { key: "verified_safe", title: "Verified Safe Kids’ Apps on This Device", tone: "safe" },
       { key: "unscored", title: "Not Yet Audited (Never Assumed Safe)", tone: "unscored" }
     ];
 
+    var seenInCritical = {};
+    (rc.buckets.critical || []).forEach(function (e) { seenInCritical[e.key] = true; });
     var sectionsHtml = bucketsOrder.map(function (b) {
       var arr = rc.buckets[b.key] || [];
+      if (b.key === "adult_17plus") {
+        arr = arr.filter(function (e) { return !seenInCritical[e.key]; });
+      }
       if (!arr.length) return "";
       return '<div class="rmd-bucket">' +
         '<h4 class="rmd-bucket-title is-' + b.tone + '">' + esc(b.title) + ' <span>(' + arr.length + ')</span></h4>' +
@@ -855,7 +874,7 @@
         '</div>'
       : "";
 
-    var safeSwapHtml = (rc.safeAlternatives.length && (rc.buckets.critical.length || rc.buckets.caution.length))
+    var safeSwapHtml = (rc.safeAlternatives.length && (rc.buckets.critical.length || rc.buckets.adult_17plus.length || rc.buckets.caution.length))
       ? '<div class="rmd-swaps-box">' +
           '<h4>Safer Verified Free Alternatives</h4>' +
           '<p style="margin:0 0 0.65rem;font-size:0.86rem;color:#344054;">Every title below passed 2,000+ clean ad creative reviews and clean child-privacy checks:</p>' +
@@ -883,6 +902,29 @@
           '<li><label><input type="checkbox" /> <strong>Turn OFF Personalized Ads:</strong> Google Account → Data &amp; Privacy → My Ad Center → Personalized Ads OFF.</label></li>' +
         '</ul>';
 
+    var tot = Math.max(1, rc.totalApps);
+    var adultOnlyCount = (rc.buckets.adult_17plus || []).filter(function (e) { return !seenInCritical[e.key]; }).length;
+    var gaugeSegs = [
+      { cls: "is-critical", color: "#b71c1c", label: "Critical", n: rc.buckets.critical.length },
+      { cls: "is-adult", color: "#7f1d1d", label: "17+ Adult", n: adultOnlyCount },
+      { cls: "is-caution", color: "#d97706", label: "Privacy Flags", n: rc.buckets.caution.length },
+      { cls: "is-clean", color: "#0277bd", label: "Clean So Far", n: rc.buckets.clean_so_far.length },
+      { cls: "is-safe", color: "#065f46", label: "Verified Safe", n: rc.buckets.verified_safe.length },
+      { cls: "is-unscored", color: "#a2a4a3", label: "Not Audited", n: rc.buckets.unscored.length }
+    ].filter(function (g) { return g.n > 0; });
+    var riskGaugeHtml = '<div class="rmd-risk-gauge" aria-label="Device safety breakdown">' +
+      '<div class="rmd-risk-bar">' +
+        gaugeSegs.map(function (g) {
+          return '<span class="rmd-risk-seg ' + g.cls + '" style="width:' + ((g.n / tot) * 100).toFixed(1) + '%;" title="' + g.label + ': ' + g.n + '"></span>';
+        }).join("") +
+      '</div>' +
+      '<div class="rmd-risk-legend">' +
+        gaugeSegs.map(function (g) {
+          return '<span><span class="rmd-risk-dot" style="background:' + g.color + ';"></span><strong>' + g.n + '</strong> ' + g.label + '</span>';
+        }).join("") +
+      '</div>' +
+    '</div>';
+
     rootEl.innerHTML =
       '<div class="rmd-report-card">' +
         '<div class="rmd-grade-banner is-' + esc(rc.gradeTone) + '">' +
@@ -900,10 +942,11 @@
             '</div>' +
           '</div>' +
           '<div class="rmd-report-actions">' +
-            '<button type="button" class="kl-btn-primary" id="rmd-btn-print">Print / Save PDF</button>' +
-            '<button type="button" class="kl-btn-secondary" id="rmd-btn-copy">Copy Summary</button>' +
+            '<button type="button" class="kl-btn-gold" id="rmd-btn-print">Print / Save PDF</button>' +
+            '<button type="button" class="kl-btn-ghost" id="rmd-btn-copy">Copy Summary</button>' +
           '</div>' +
         '</div>' +
+        riskGaugeHtml +
         liveTrackerBanner +
         sectionsHtml +
         safeSwapHtml +

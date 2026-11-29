@@ -11,7 +11,7 @@
     tier: "all",         // "all" | tier id
     query: "",
     sort: "audience",
-    dirLimit: 40
+    dirLimit: 25
   };
   var APP_BY_UID = {};
 
@@ -521,8 +521,12 @@
       coppaHtml +
       kiHtml +
       (a.sc == null
-        ? '<p style="font-size:0.84rem;color:var(--ink-muted);margin-top:0.75rem;">This app is in our Top 1,000 monitoring queue and has not yet completed creative or privacy scoring. Grey tiles are updated automatically as new audit runs finish.</p>'
-        : '');
+        ? '<p class="kl-note-caption">Queued in our 1,000-app audit—grey tiles update automatically as new runs complete.</p>'
+        : '') +
+      '<div class="kl-btn-row kl-mt-1">' +
+        '<a class="kl-btn-gold" href="rate-my-device.html">Check on My Kid’s Device →</a>' +
+        '<a class="kl-btn-ghost" href="report.html?app=' + encodeURIComponent(a.n || a.id) + '&platform=' + encodeURIComponent(a.p || "ios") + '">Report an Ad</a>' +
+      '</div>';
 
     drawer.classList.add("is-open");
     drawer.setAttribute("aria-hidden", "false");

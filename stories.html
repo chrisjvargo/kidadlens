@@ -3,21 +3,23 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>KidAdLens — Story #1: The Broken Child-Safety Switch Inside AppLovin’s Ad Exchange</title>
-<meta name="description" content="Independent CU Boulder investigation proving AppLovin's ad server admits APPLOVIN_EXCHANGE 'does not follow age rules' (code 2061, 0/117 fills on aru=true) yet SDK v13 removed the child-safety switch in 34/34 audited iOS apps." />
-<meta property="og:type" content="article" />
+<title>KidAdLens Investigations — AppLovin, Unity LevelPlay & Google AdMob</title>
+<meta name="description" content="Byte-verified CU Boulder investigations proving how AppLovin SDK v13, Unity LevelPlay, and Google AdMob delivered adult ads inside 4+ kids' games." />
+<meta property="og:type" content="website" />
 <meta property="og:site_name" content="KidAdLens — University of Colorado Boulder" />
-<meta property="og:title" content="The Broken Child-Safety Switch Inside AppLovin’s Ad Exchange — KidAdLens Story #1" />
-<meta property="og:description" content="AppLovin's server admits APPLOVIN_EXCHANGE 'does not follow age rules' (0/117 fills when aru=true), yet SDK v13 deleted the child-safety API in 34/34 audited iOS apps while 17+ poker, casino, betting, crypto, and loan ads stream into 4+ and under-13 games." />
+<meta property="og:title" content="KidAdLens — Story #1: The Broken Child-Safety Switch Inside AppLovin’s Ad Exchange" />
+<meta property="og:description" content="AppLovin's ad server admits its exchange does not follow age rules—yet SDK v13 removed the child-safety switch in 34 of 34 audited iOS apps." />
 <meta property="og:url" content="https://chrisjvargo.com/kidadlens/stories.html" />
 <meta property="og:image" content="https://chrisjvargo.com/kidadlens/img/og/og-story-001.png" />
-<meta property="og:image:width" content="1200" />
-<meta property="og:image:height" content="630" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="The Broken Child-Safety Switch Inside AppLovin’s Ad Exchange — KidAdLens Story #1" />
-<meta name="twitter:description" content="CU Boulder forensics: 0/117 fills on aru=true (code 2061), 34/34 iOS apps on SDK v13 without setIsAgeRestrictedUser:, 53.1% fill rate even when ATT is denied." />
+<meta name="twitter:title" content="KidAdLens — Story #1: The Broken Child-Safety Switch Inside AppLovin’s Ad Exchange" />
+<meta name="twitter:description" content="AppLovin's ad server admits its exchange does not follow age rules—yet SDK v13 removed the child-safety switch in 34 of 34 audited iOS apps." />
 <meta name="twitter:image" content="https://chrisjvargo.com/kidadlens/img/og/og-story-001.png" />
+<link rel="preload" href="fonts/roboto-condensed-700.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="fonts/roboto-400.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="fonts/roboto-700.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="stylesheet" href="kidadlens-editorial.css" />
+<script src="cu-shell.js" defer></script>
 <style>
 /* Scoped Newsroom & Investigative Story Styling (reuses kidadlens-editorial.css tokens) */
 .kl-story-shell {
@@ -49,7 +51,7 @@
   padding: 0.5rem 0.6rem;
   background: var(--surface);
   border: 1px solid var(--border);
-  border-radius: 14px;
+  border-radius: 4px;
   box-shadow: var(--shadow-sm);
 }
 .kl-story-tab {
@@ -57,7 +59,7 @@
   border: 1px solid transparent;
   background: transparent;
   color: var(--ink-muted);
-  border-radius: 10px;
+  border-radius: 3px;
   padding: 0.52rem 0.9rem;
   font: inherit;
   font-size: 0.85rem;
@@ -85,8 +87,8 @@
   letter-spacing: 0.05em;
   padding: 0.12rem 0.45rem;
   border-radius: 999px;
-  background: rgba(207, 184, 124, 0.24);
-  color: var(--gold-deep);
+  background: var(--cu-light-gold);
+  color: var(--cu-gold-ink);
 }
 .kl-story-tab.is-active .kl-story-tab-badge {
   background: var(--gold);
@@ -109,12 +111,12 @@
   text-transform: uppercase;
   padding: 0.24rem 0.68rem;
   border-radius: 999px;
-  background: #fef3f2;
+  background: #ffebee;
   color: var(--accent-red);
-  border: 1px solid #fecdca;
+  border: 1px solid #ef9a9a;
 }
 .kl-issue-pill.is-upcoming {
-  background: #fdf8eb;
+  background: #f3f0e9;
   color: var(--gold-deep);
   border-color: #e7d5a3;
 }
@@ -125,9 +127,10 @@
 }
 .kl-story-header h1 {
   margin: 0 0 1rem;
-  font-size: clamp(2rem, 4.4vw, 3.2rem);
-  font-weight: 780;
-  letter-spacing: -0.03em;
+  font-family: var(--font-display);
+  font-size: var(--kl-text-display);
+  font-weight: 700;
+  letter-spacing: -0.015em;
   line-height: 1.07;
   color: var(--ink);
 }
@@ -235,7 +238,7 @@
 /* Verbatim Server Admission Quote */
 .kl-server-quote {
   background: var(--ink);
-  color: #f6f4ee;
+  color: #f3f0e9;
   border-radius: var(--radius);
   border-left: 5px solid var(--accent-red);
   padding: clamp(1.25rem, 3vw, 1.85rem);
@@ -303,9 +306,9 @@
   white-space: nowrap;
 }
 .kl-age-4plus {
-  background: #fef3f2;
+  background: #ffebee;
   color: var(--accent-red);
-  border: 1px solid #fecdca;
+  border: 1px solid #ef9a9a;
 }
 .kl-age-12plus {
   background: #fffaeb;
@@ -553,7 +556,7 @@
 }
 .kl-support-story-box {
   background: var(--ink);
-  color: #f6f4ee;
+  color: #f3f0e9;
   border-radius: var(--radius);
   border-left: 5px solid var(--gold);
   padding: 1.5rem 1.65rem;
@@ -590,375 +593,299 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "Report", "headline": "Why Google’s Child-Safety Switch Still Leaks Trackers and Explicit Ads", "description": "Nearly three-quarters of audited Google AdMob kids’ apps omit child flags — and even when turned on, Google still transmits Firebase IDs and explicit ads.", "url": "https://chrisjvargo.com/kidadlens/stories.html#story-003-toddler-apps-google-admob-child-flags", "image": "https://chrisjvargo.com/kidadlens/img/og/og-story-003.png", "datePublished": "2026-11-27", "dateModified": "2026-11-29", "author": {"@type": "EducationalOrganization", "name": "KidAdLens — University of Colorado Boulder (CMDI / APRD)", "url": "https://chrisjvargo.com/kidadlens/", "email": "mailto:kidadlens@colorado.edu", "parentOrganization": {"@type": "CollegeOrUniversity", "name": "University of Colorado Boulder", "url": "https://www.colorado.edu/"}}, "publisher": {"@type": "EducationalOrganization", "name": "KidAdLens — University of Colorado Boulder (CMDI / APRD)", "url": "https://chrisjvargo.com/kidadlens/", "email": "mailto:kidadlens@colorado.edu", "parentOrganization": {"@type": "CollegeOrUniversity", "name": "University of Colorado Boulder", "url": "https://www.colorado.edu/"}}, "about": ["Children's Online Privacy Protection Act (COPPA)", "Mobile Advertising", "Child Online Safety"]}</script>
 </head>
 <body class="kl-editorial">
+<a class="ucb-skip-link" href="#main-content">Skip to main content</a>
 
-<header class="kl-header">
-  <a class="kl-brand-link" href="index.html">
-    <span class="kl-brand-kicker">University of Colorado Boulder</span>
-    <span class="kl-brand-title">KidAdLens</span>
-  </a>
-  <nav class="kl-nav" aria-label="Primary navigation">
-    <a href="rate-my-device.html">Rate My Device</a>
-    <a href="safe-apps.html">Safe Apps</a>
-    <a href="app-stores.html">App Reviews</a>
-    <a href="stories.html" aria-current="page">Investigations</a>
-    <a href="report.html">Report an Ad</a>
-    <details class="kl-nav-drop">
-      <summary>Research</summary>
-      <div class="kl-nav-menu kl-nav-menu-grouped" role="menu">
-        <div class="kl-nav-group" role="group" aria-label="Evidence and Telemetry">
-          <span class="kl-nav-group-title" role="presentation">Evidence &amp; Telemetry</span>
-          <a href="research.html" role="menuitem">Research Hub Overview</a>
-          <a href="index.html#gallery" role="menuitem">Verified Ad Gallery</a>
-          <a href="network.html" role="menuitem">COPPA &amp; Supply-Chain Trace</a>
-          <a href="economy.html" role="menuitem">Kids’ Ad Economy</a>
-        </div>
-        <div class="kl-nav-group" role="group" aria-label="Methodology and Coverage">
-          <span class="kl-nav-group-title" role="presentation">Methodology &amp; Coverage</span>
-          <a href="methods.html" role="menuitem">How It Works</a>
-          <a href="progress.html" role="menuitem">Live Colorado Coverage</a>
-        </div>
-        <div class="kl-nav-group" role="group" aria-label="Open Data and CU Boulder Lab">
-          <span class="kl-nav-group-title" role="presentation">Open Data &amp; CU Boulder Lab</span>
-          <a href="datasets.html" role="menuitem">Open Datasets &amp; Charts</a>
-          <a href="who-we-are.html" role="menuitem">Who We Are (CMDI)</a>
-          <a href="alerts.html" role="menuitem">Parent Email Alerts</a>
-          <a href="api.html" role="menuitem">API Access</a>
+<header class="kl-header ucb-header">
+  <div class="ucb-brand-bar">
+    <div class="ucb-brand-bar-inner">
+      <a class="ucb-campus-home" href="https://www.colorado.edu" target="_blank" rel="noopener noreferrer" aria-label="University of Colorado Boulder">
+        <img class="ucb-campus-logo" src="img/cu-boulder-logo-text-black.svg" alt="University of Colorado Boulder" width="224" height="21" />
+      </a>
+      <div class="ucb-brand-meta">
+        <a href="who-we-are.html">CMDI · APRD Lab</a>
+        <span aria-hidden="true">·</span>
+        <a href="datasets.html">Open Data (CC BY 4.0)</a>
+      </div>
+    </div>
+  </div>
+  <div class="ucb-unit-banner">
+    <div class="ucb-unit-banner-inner">
+      <a class="ucb-unit-link" href="index.html">
+        <span class="ucb-site-title">KidAdLens</span>
+        <span class="ucb-site-affiliation">College of Communication, Media, Design and Information</span>
+      </a>
+    </div>
+  </div>
+  <div class="ucb-nav-slot">
+    <div class="ucb-nav-bar">
+      <div class="ucb-nav-bar-inner">
+        <a class="ucb-sticky-brand" href="index.html" aria-label="KidAdLens Home">
+          <img src="img/cu-boulder-logo-text-white.svg" alt="" width="150" height="14" />
+          <span>KidAdLens</span>
+        </a>
+        <nav class="kl-nav" aria-label="Primary navigation">
+          <a href="rate-my-device.html">Rate My Device</a>
+          <a href="safe-apps.html">Safe Apps</a>
+          <a href="app-stores.html">App Reviews</a>
+          <a href="stories.html" aria-current="page">Investigations</a>
+          <a href="report.html">Report an Ad</a>
+          <details class="kl-nav-drop">
+            <summary>Research</summary>
+            <div class="kl-nav-menu kl-nav-menu-grouped" role="menu">
+              <div class="kl-nav-group" role="group" aria-label="Evidence and Telemetry">
+                <span class="kl-nav-group-title" role="presentation">Evidence &amp; Telemetry</span>
+                <a href="research.html" role="menuitem">Research Hub Overview</a>
+                <a href="index.html#gallery" role="menuitem">Verified Ad Gallery</a>
+                <a href="network.html" role="menuitem">COPPA &amp; Supply-Chain Trace</a>
+                <a href="economy.html" role="menuitem">Kids’ Ad Economy</a>
+              </div>
+              <div class="kl-nav-group" role="group" aria-label="Methodology and Coverage">
+                <span class="kl-nav-group-title" role="presentation">Methodology &amp; Coverage</span>
+                <a href="methods.html" role="menuitem">How It Works</a>
+                <a href="progress.html" role="menuitem">Live Colorado Coverage</a>
+              </div>
+              <div class="kl-nav-group" role="group" aria-label="Open Data and CU Boulder Lab">
+                <span class="kl-nav-group-title" role="presentation">Open Data &amp; CU Boulder Lab</span>
+                <a href="datasets.html" role="menuitem">Open Datasets &amp; Charts</a>
+                <a href="who-we-are.html" role="menuitem">Who We Are (CMDI)</a>
+                <a href="alerts.html" role="menuitem">Parent Email Alerts</a>
+                <a href="api.html" role="menuitem">API Access</a>
         <a href="support.html" role="menuitem">Support CU Boulder Research</a>
-        </div>
+              </div>
+            </div>
+          </details>
+        </nav>
       </div>
-    </details>
-  </nav>
+    </div>
+  </div>
 </header>
+<main id="main-content" class="kl-page-main">
+  <section class="kl-band kl-band--gold-light kl-band--compact" aria-label="Published investigations">
+    <div class="kl-container">
+      <nav class="kl-story-switcher" id="story-switcher" aria-label="Published investigations">
+        <button type="button" class="kl-story-tab is-active" data-story-slug="story-001-applovin-exchange-open-auction-kids-apps" aria-pressed="true">
+          <span class="kl-story-tab-badge">Story #1</span>
+          <span>AppLovin Exchange (KI-001)</span>
+        </button>
+        <button type="button" class="kl-story-tab" data-story-slug="story-002-unity-levelplay-non-coppa-routing" aria-pressed="false">
+          <span class="kl-story-tab-badge">Story #2</span>
+          <span>Unity LevelPlay &amp; Kayzen (KI-002)</span>
+        </button>
+        <button type="button" class="kl-story-tab" data-story-slug="story-003-toddler-apps-google-admob-child-flags" aria-pressed="false">
+          <span class="kl-story-tab-badge">Story #3</span>
+          <span>Google AdMob &amp; Toddler Apps (KI-003)</span>
+        </button>
+      </nav>
+    </div>
+  </section>
 
-<main class="kl-wrap kl-story-shell">
-  
-  <nav class="kl-story-switcher" id="story-switcher" aria-label="Published investigations">
-    <button type="button" class="kl-story-tab is-active" data-story-slug="story-001-applovin-exchange-open-auction-kids-apps" aria-pressed="true">
-      <span class="kl-story-tab-badge">Story #1</span>
-      <span>AppLovin Exchange (KI-001)</span>
-    </button>
-    <button type="button" class="kl-story-tab" data-story-slug="story-002-unity-levelplay-non-coppa-routing" aria-pressed="false">
-      <span class="kl-story-tab-badge">Story #2</span>
-      <span>Unity LevelPlay &amp; Kayzen (KI-002)</span>
-    </button>
-    <button type="button" class="kl-story-tab" data-story-slug="story-003-toddler-apps-google-admob-child-flags" aria-pressed="false">
-      <span class="kl-story-tab-badge">Story #3 · New</span>
-      <span>Google AdMob &amp; Toddler Apps (KI-003)</span>
-    </button>
-    <a class="kl-story-tab" href="#known-issues" style="margin-left:auto;">Known Issues Registry ↓</a>
-  </nav>
-
-  
   <article id="story-001-applovin-exchange-open-auction-kids-apps" aria-labelledby="story-001-title">
-    <header class="kl-story-header">
-      <div class="kl-story-meta-row">
-        <span class="kl-issue-pill" id="story-issue-pill">Story #1 · Known Issue KI-001</span>
-        <span class="kl-story-dateline" id="story-dateline">Published November 25, 2026 · Independent Investigation</span>
-      </div>
-      <h1 id="story-001-title">The Broken Child-Safety Switch Inside AppLovin’s Ad Exchange</h1>
-      <p class="kl-story-dek" id="story-dek">
-        AppLovin’s ad server admits its exchange “does not follow age rules” — yet AppLovin removed
-        the child-safety switch developers need to block it.
-      </p>
-      <div class="kl-story-byline">
-        <span id="story-byline">KidAdLens Research Team · University of Colorado Boulder (CMDI / APRD)</span>
-        <span class="kl-story-jump-links">
-          <a href="#affected-apps-section">Affected Apps</a>
-          <a href="#story-evidence-section">Verified Ads</a>
-          <a href="#parent-action-toolkit">Parent Action Toolkit</a>
-          <a href="#researcher-addendum">Technical Evidence</a>
-          <a href="#known-issues">Known Issues</a>
-        </span>
-      </div>
-    </header>
-
-    <section class="kl-release-box" aria-label="Public Research Release Statement" style="margin-top:1.75rem;">
-      <span class="kl-release-kicker">Public Research Release · University of Colorado Boulder</span>
-      <p class="kl-release-text" id="story-opening-statement">
-        We want to release today information based on our research. In studying popular Apple 4+ and under-13 kids’ games,
-        we have noticed that AppLovin’s ad exchange knows it breaks children’s age rules — and blocks 100% of open-exchange
-        ads when flagged — yet removed that safety switch from every iOS app we audited, leaving 17+ gambling, crypto, and
-        loan ads flowing even when tracking is turned off. As a result we are asking you to contact AppLovin and the app
-        makers below, file a two-minute FTC or Colorado AG report, and send us bad ads you spot (device screenshots only,
-        never photos of kids).
-      </p>
-    </section>
-
-    <section class="kl-finding-grid" id="story-key-findings" aria-label="Key empirical findings" style="margin-top:1.5rem;">
-      <div class="kl-finding-card tone-green">
-        <span class="kl-finding-num">0 / 117</span>
-        <span class="kl-finding-lbl">Fills when child flag arrives</span>
-        <span class="kl-finding-sub">100% blocked via code 2061 (Fisher p = 7.00 × 10⁻¹¹)</span>
-      </div>
-      <div class="kl-finding-card tone-red">
-        <span class="kl-finding-num">34 / 34</span>
-        <span class="kl-finding-lbl">iOS apps missing the switch</span>
-        <span class="kl-finding-sub">AppLovin SDK v13 removed the developer child-flag API</span>
-      </div>
-      <div class="kl-finding-card tone-red">
-        <span class="kl-finding-num">53.1%</span>
-        <span class="kl-finding-lbl">Fill rate with tracking denied</span>
-        <span class="kl-finding-sub">26/49 filled under ATT off (34.6% adult/risky ads)</span>
-      </div>
-      <div class="kl-finding-card tone-gold">
-        <span class="kl-finding-num">code 2061</span>
-        <span class="kl-finding-lbl">Server’s own admission</span>
-        <span class="kl-finding-sub">“APPLOVIN_EXCHANGE … does not follow age rules”</span>
-      </div>
-    </section>
-
-    <section class="kl-server-quote" aria-label="Verbatim server response" style="margin-top:1.5rem;">
-      <span class="kl-server-quote-kicker" id="story-quote-kicker">Verbatim Server Response · ms.applovin.com/1.0/mediate · Error Code 2061</span>
-      <blockquote id="story-verbatim-quote">
-        “APPLOVIN_EXCHANGE: Adnetwork removed from waterfall because request is ARU and network does not follow age rules”
-      </blockquote>
-      <p id="story-verbatim-context">
-        Returned on all 117 of 117 child-flagged tests (<code>aru=true</code>), proving AppLovin already operates a working kill switch.
-      </p>
-    </section>
-
-    <div id="story-share-top" style="margin-top:1.5rem;"></div>
-
-    
-    <section class="kl-story-body" id="story-narrative-sections" aria-label="Investigation walkthrough" style="margin-top:2rem;">
-      <p style="color:var(--ink-muted);">Loading full investigative walkthrough…</p>
-    </section>
-
-    
-    <section id="affected-apps-section" class="kl-section" aria-label="Affected apps and verified store age ratings">
-      <div class="kl-section-head">
-        <h2 id="story-apps-heading">Audited Games &amp; Verified Apple App Store Age Ratings</h2>
-        <p id="story-apps-intro">
-          Ratings verified live against Apple’s App Store catalog, distinguishing <strong>4+</strong> children’s titles
-          from <strong>12+</strong> under-13 puzzle games.
-        </p>
-      </div>
-      <div class="kl-table-wrap">
-        <table class="kl-table" aria-label="Audited apps in active investigation">
-          <thead id="story-apps-thead">
-            <tr>
-              <th>App &amp; Publisher</th>
-              <th>Apple Age Rating</th>
-              <th>AppLovin SDK</th>
-              <th>Fills: Omitted / ATT Denied / <code>aru=true</code></th>
-              <th>Verified 17+ &amp; High-Risk Ads Caught</th>
-            </tr>
-          </thead>
-          <tbody id="story-apps-tbody">
-            <tr><td colspan="5" style="color:var(--ink-muted);">Loading audited apps…</td></tr>
-          </tbody>
-        </table>
-      </div>
-    </section>
-
-    
-    <section id="story-evidence-section" class="kl-section" aria-label="Verified ad evidence">
-      <div class="kl-section-head">
-        <h2 id="story-evidence-heading">Verified Ad Captures (Known Issue KI-001)</h2>
-        <p id="story-evidence-intro">
-          Byte-verified ad captures linked to AppLovin Exchange and DSP buyers (<code>aarki.com</code>, <code>smadex.com</code>, <code>moloco.com</code>, <code>jampp.com</code>).
-        </p>
-      </div>
-      <div class="kl-evidence-strip" id="story-evidence-grid">
-        <p style="color:var(--ink-muted);">Loading verified ad captures…</p>
-      </div>
-    </section>
-
-    
-    <section id="parent-action-toolkit" class="kl-toolkit-wrap" aria-label="Parent Action Toolkit">
-      <div class="kl-section-head" style="margin-bottom:0.5rem;">
-        <span class="kl-eyebrow" id="toolkit-eyebrow">Parent Action Toolkit · Story #1</span>
-        <h2>Take Action in Two Minutes</h2>
-        <p id="toolkit-intro">
-          Ready-to-send templates grounded in verified receipts — copy, personalize, and send.
-        </p>
-      </div>
-
-      <div class="kl-toolkit-grid">
-        
-        <div class="kl-action-card">
-          <h3 id="toolkit-dpo-heading">1. Write to AppLovin’s Data Protection Officer</h3>
-          <p id="toolkit-dpo-meta">
-            Send directly to <strong><a href="mailto:dataprotection@applovin.com" style="color:var(--ink);">dataprotection@applovin.com</a></strong>
-            (1100 Page Mill Rd, Palo Alto, CA 94301) or submit via the
-            <a href="https://applovin.com/en/privacy-data-request" target="_blank" rel="noopener noreferrer" style="color:var(--accent-blue);font-weight:700;">AppLovin Privacy Portal ↗</a>.
+    <section class="kl-band kl-band--white kl-band--compact">
+      <div class="kl-container kl-story-shell">
+        <header class="kl-story-header">
+          <div class="kl-story-meta-row">
+            <span class="kl-issue-pill" id="story-issue-pill">Story #1 · Known Issue KI-001</span>
+            <span class="kl-story-dateline" id="story-dateline">Published November 25, 2026 · Independent CU Boulder Investigation</span>
+          </div>
+          <h1 id="story-001-title">The Broken Child-Safety Switch Inside AppLovin’s Ad Exchange</h1>
+          <p class="kl-story-dek kl-serif-deck" id="story-dek">
+            AppLovin’s ad server admits its exchange “does not follow age rules” — yet AppLovin removed the child-safety switch developers need to block it.
           </p>
-          <textarea id="toolkit-dpo-text" class="kl-template-preview" readonly aria-label="Pre-drafted letter to Data Protection Officer"></textarea>
-          <div class="kl-action-btns">
-            <button type="button" id="btn-copy-dpo" class="kl-btn-primary">Copy Letter</button>
-            <a id="btn-mailto-dpo" class="kl-btn-gold" href="mailto:dataprotection@applovin.com">Open in Email →</a>
-            <a id="toolkit-dpo-portal" class="kl-btn-secondary" href="https://applovin.com/en/privacy-data-request" target="_blank" rel="noopener noreferrer">Privacy Portal ↗</a>
+          <div class="kl-story-byline">
+            <span id="story-byline">KidAdLens Research Team · University of Colorado Boulder (CMDI / APRD)</span>
+            <span class="kl-story-jump-links">
+              <a href="#affected-apps-section">Affected Apps</a>
+              <a href="#story-evidence-section">Verified Ads</a>
+              <a href="#parent-action-toolkit">Take Action</a>
+              <a href="#researcher-addendum">Technical Proof</a>
+            </span>
           </div>
-        </div>
+        </header>
 
-        
-        <div class="kl-action-card">
-          <h3 id="toolkit-dev-heading">2. Contact the App Developers</h3>
-          <p id="toolkit-dev-desc">Choose an audited game to tailor a polite, fact-based message with its exact Apple rating and SDK v13 version.</p>
-          <div class="kl-field">
-            <label for="toolkit-dev-select" id="toolkit-dev-label">Select Audited Game</label>
-            <select id="toolkit-dev-select" aria-label="Select recipient for pre-drafted letter"></select>
-          </div>
-          <textarea id="toolkit-dev-text" class="kl-template-preview" readonly aria-label="Pre-drafted message to app developer"></textarea>
-          <div class="kl-action-btns">
-            <button type="button" id="btn-copy-dev" class="kl-btn-primary">Copy Message</button>
-            <a id="btn-mailto-dev" class="kl-btn-secondary" href="mailto:">Open in Email →</a>
-          </div>
-        </div>
-
-        
-        <div class="kl-action-card">
-          <h3 id="toolkit-reg-heading">3. File a 2-Minute Regulator Report</h3>
-          <p id="toolkit-reg-desc">
-            Copy our verified summary below and file with federal COPPA or Colorado privacy enforcers:
+        <section class="kl-release-box kl-mt-2" aria-label="Public Research Release Statement">
+          <span class="kl-release-kicker">Public Research Release · University of Colorado Boulder</span>
+          <p class="kl-release-text" id="story-opening-statement">
+            We want to release today information based on our research. In studying popular Apple 4+ and under-13 kids’ games, we have noticed that AppLovin’s ad exchange knows it breaks children’s age rules — and blocks 100% of open-exchange ads when flagged — yet removed that safety switch from every iOS app we audited, leaving 17+ gambling, crypto, and loan ads flowing even when tracking is turned off. As a result we are asking you to contact AppLovin and the app makers below, file a two-minute FTC or Colorado AG report, and send us bad ads you spot (device screenshots only, never photos of kids).
           </p>
-          <div class="kl-regulator-links" id="toolkit-reg-links">
-            <a class="kl-reg-link-box" href="https://reportfraud.ftc.gov" target="_blank" rel="noopener noreferrer">
-              <div>
-                <strong>Federal Trade Commission (FTC — COPPA)</strong>
-                <span>reportfraud.ftc.gov · Federal children’s privacy enforcement</span>
-              </div>
-              <span aria-hidden="true" style="font-weight:800;">↗</span>
-            </a>
-            <a class="kl-reg-link-box" href="https://coag.gov/resources/colorado-privacy-act/" target="_blank" rel="noopener noreferrer">
-              <div>
-                <strong>Colorado Attorney General (CPA / SB 24-041)</strong>
-                <span>coag.gov · Colorado Privacy Act &amp; minors’ heightened protections</span>
-              </div>
-              <span aria-hidden="true" style="font-weight:800;">↗</span>
-            </a>
-          </div>
-          <textarea id="toolkit-reg-text" class="kl-template-preview" style="min-height:130px;" readonly aria-label="Copy-ready factual summary for FTC and Colorado AG"></textarea>
-          <div class="kl-action-btns">
-            <button type="button" id="btn-copy-reg" class="kl-btn-primary">Copy Regulator Summary</button>
-          </div>
+        </section>
+
+        <section class="kl-finding-grid kl-mt-2" id="story-key-findings" aria-label="Key empirical findings">
+          <div class="kl-finding-card tone-green"><span class="kl-finding-num">0 / 117</span><span class="kl-finding-lbl">Fills when child flag arrives</span><span class="kl-finding-sub">100% blocked via code 2061 (p = 7.00 × 10⁻¹¹)</span></div>
+          <div class="kl-finding-card tone-red"><span class="kl-finding-num">34 / 34</span><span class="kl-finding-lbl">iOS apps missing the switch</span><span class="kl-finding-sub">AppLovin SDK v13 removed the child-flag API</span></div>
+          <div class="kl-finding-card tone-red"><span class="kl-finding-num">53.1%</span><span class="kl-finding-lbl">Fill rate with tracking denied</span><span class="kl-finding-sub">26/49 filled under ATT off (34.6% adult/risky)</span></div>
+          <div class="kl-finding-card tone-gold"><span class="kl-finding-num">code 2061</span><span class="kl-finding-lbl">Server’s own admission</span><span class="kl-finding-sub">“APPLOVIN_EXCHANGE … does not follow age rules”</span></div>
+        </section>
+
+        <section class="kl-server-quote kl-mt-2" aria-label="Verbatim server response">
+          <span class="kl-server-quote-kicker" id="story-quote-kicker">Verbatim Server Response · ms.applovin.com/1.0/mediate · Error Code 2061</span>
+          <blockquote id="story-verbatim-quote">“APPLOVIN_EXCHANGE: Adnetwork removed from waterfall because request is ARU and network does not follow age rules”</blockquote>
+          <p id="story-verbatim-context">Returned on 117 of 117 child-flagged tests (<code>aru=true</code>), proving AppLovin operates a working kill switch.</p>
+        </section>
+
+        <div id="story-share-top" class="kl-mt-2"></div>
+        <section class="kl-story-body kl-mt-2" id="story-narrative-sections" aria-label="Investigation walkthrough">
+          <p class="kl-muted">Loading investigative walkthrough…</p>
+        </section>
+      </div>
+    </section>
+
+    <section class="kl-band kl-band--gray" id="affected-apps-section" aria-label="Affected apps and verified store age ratings">
+      <div class="kl-container kl-story-shell">
+        <div class="kl-section-head kl-mb-1">
+          <h2 id="story-apps-heading">Audited Games &amp; Verified Apple Age Ratings</h2>
+          <p id="story-apps-intro">Verified live against Apple’s catalog, separating 4+ kids’ games from 12+ titles.</p>
+        </div>
+        <div class="kl-table-wrap">
+          <table class="kl-table" aria-label="Audited apps in active investigation">
+            <thead id="story-apps-thead">
+              <tr><th>App &amp; Publisher</th><th>Apple Age Rating</th><th>AppLovin SDK</th><th>Fills: Omitted / ATT Denied / <code>aru=true</code></th><th>Verified Adult Ads Caught</th></tr>
+            </thead>
+            <tbody id="story-apps-tbody"><tr><td colspan="5" class="kl-muted">Loading audited apps…</td></tr></tbody>
+          </table>
         </div>
 
-        
-        <div class="kl-action-card">
-          <h3>4. Check Your Child’s Device &amp; Report Bad Ads</h3>
-          <ol class="kl-check-list" id="toolkit-device-steps">
-            <li><strong>iPhone / iPad:</strong> Turn OFF “Allow Apps to Request to Track” in Settings → Privacy &amp; Security → Tracking, and enable Screen Time Content Restrictions.</li>
-            <li><strong>Android:</strong> Delete your device advertising ID in Settings → Google → Ads and review Google Family Link app permissions.</li>
-            <li><strong>Send us a tip:</strong> If you see a gambling, casino, loan, crypto, or mature ad in a kids’ game, submit a <strong>device screenshot only</strong> so we can trace the network pipe.</li>
-          </ol>
-          <div class="kl-inline-msg is-error" style="margin:0.25rem 0 0;font-size:0.82rem;">
-            <strong>Privacy rule:</strong> Device screenshots or photos of screens only — <strong>never upload photos of children</strong>. All EXIF &amp; GPS metadata is stripped automatically.
+        <div id="story-evidence-section" class="kl-mt-2">
+          <div class="kl-section-head kl-mb-1">
+            <h2 id="story-evidence-heading">Verified Ad Captures (Known Issue KI-001)</h2>
+            <p id="story-evidence-intro">Byte-verified ad captures linked to AppLovin Exchange and DSP buyers.</p>
           </div>
-          <div class="kl-action-btns">
-            <a class="kl-btn-primary" href="report.html">Report an Inappropriate Ad →</a>
-            <a class="kl-btn-secondary" href="safe-apps.html">Browse Audited Safe Apps</a>
+          <div class="kl-evidence-strip" id="story-evidence-grid"><p class="kl-muted">Loading verified ad captures…</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section class="kl-band kl-band--gold-light" id="parent-action-toolkit" aria-label="Parent Action Toolkit">
+      <div class="kl-container kl-story-shell">
+        <div class="kl-section-head kl-mb-1">
+          <span class="kl-eyebrow" id="toolkit-eyebrow">Parent Action Toolkit · Story #1</span>
+          <h2>Take Action in Two Minutes</h2>
+          <p id="toolkit-intro">Copy-ready messages grounded in verified receipts.</p>
+        </div>
+        <div class="kl-toolkit-grid">
+          <div class="kl-action-card">
+            <h3 id="toolkit-dpo-heading">1. Email AppLovin’s Data Protection Officer</h3>
+            <p id="toolkit-dpo-meta">Send to <strong><a href="mailto:dataprotection@applovin.com">dataprotection@applovin.com</a></strong> or via the <a href="https://applovin.com/en/privacy-data-request" target="_blank" rel="noopener noreferrer">Privacy Portal ↗</a>.</p>
+            <textarea id="toolkit-dpo-text" class="kl-template-preview" readonly aria-label="Pre-drafted letter to Data Protection Officer"></textarea>
+            <div class="kl-action-btns">
+              <button type="button" id="btn-copy-dpo" class="kl-btn-blue">Copy Letter</button>
+              <a id="btn-mailto-dpo" class="kl-btn-gold" href="mailto:dataprotection@applovin.com">Open in Email →</a>
+              <a id="toolkit-dpo-portal" class="kl-btn-ghost" href="https://applovin.com/en/privacy-data-request" target="_blank" rel="noopener noreferrer">Portal ↗</a>
+            </div>
+          </div>
+
+          <div class="kl-action-card">
+            <h3 id="toolkit-dev-heading">2. Contact the App Developers</h3>
+            <p id="toolkit-dev-desc">Pick an audited game for a pre-filled note with its store rating and SDK build.</p>
+            <div class="kl-field">
+              <label for="toolkit-dev-select" id="toolkit-dev-label">Select Audited Game</label>
+              <select id="toolkit-dev-select" aria-label="Select recipient for pre-drafted letter"></select>
+            </div>
+            <textarea id="toolkit-dev-text" class="kl-template-preview" readonly aria-label="Pre-drafted message to app developer"></textarea>
+            <div class="kl-action-btns">
+              <button type="button" id="btn-copy-dev" class="kl-btn-blue">Copy Message</button>
+              <a id="btn-mailto-dev" class="kl-btn-ghost" href="mailto:">Open in Email →</a>
+            </div>
+          </div>
+
+          <div class="kl-action-card">
+            <h3 id="toolkit-reg-heading">3. File a 2-Minute FTC or CO AG Report</h3>
+            <p id="toolkit-reg-desc">Copy our factual summary and submit directly:</p>
+            <div class="kl-regulator-links" id="toolkit-reg-links">
+              <a class="kl-reg-link-box" href="https://reportfraud.ftc.gov" target="_blank" rel="noopener noreferrer"><div><strong>FTC (COPPA)</strong><span>reportfraud.ftc.gov</span></div><span aria-hidden="true">↗</span></a>
+              <a class="kl-reg-link-box" href="https://coag.gov/resources/colorado-privacy-act/" target="_blank" rel="noopener noreferrer"><div><strong>Colorado AG (CPA / SB 24-041)</strong><span>coag.gov</span></div><span aria-hidden="true">↗</span></a>
+            </div>
+            <textarea id="toolkit-reg-text" class="kl-template-preview kl-textarea-sm" readonly aria-label="Copy-ready factual summary for FTC and Colorado AG"></textarea>
+            <div class="kl-action-btns"><button type="button" id="btn-copy-reg" class="kl-btn-blue">Copy Regulator Summary</button></div>
+          </div>
+
+          <div class="kl-action-card">
+            <h3>4. Check Your Child’s Device</h3>
+            <ol class="kl-check-list" id="toolkit-device-steps">
+              <li><strong>iOS:</strong> Turn OFF “Allow Apps to Request to Track” in Settings → Privacy &amp; Security → Tracking.</li>
+              <li><strong>Android:</strong> Delete Advertising ID in Settings → Google → Ads.</li>
+              <li><strong>Grade your device:</strong> Run our 30-second private browser check or submit a device screenshot (never photos of kids).</li>
+            </ol>
+            <div class="kl-action-btns">
+              <a class="kl-btn-gold" href="rate-my-device.html">Rate My Kid’s Device →</a>
+              <a class="kl-btn-ghost" href="report.html">Report an Ad</a>
+            </div>
           </div>
         </div>
       </div>
     </section>
 
-    
-    <section id="researcher-addendum" class="kl-section" aria-label="Technical research evidence">
-      <details class="kl-proof kl-addendum-details">
-        <summary>For Researchers &amp; Journalists: Full Technical Evidence, Fisher Tests &amp; SHA-256 Receipts</summary>
-        <div class="kl-addendum-inner" id="addendum-content">
-          <p style="color:var(--ink-muted);">Loading empirical factorial tables and receipt hashes…</p>
+    <section class="kl-band kl-band--white" id="researcher-addendum" aria-label="Technical research evidence and Known Issues">
+      <div class="kl-container kl-story-shell">
+        <details class="kl-scholar-drawer kl-mt-0">
+          <summary>For Researchers &amp; Journalists: Fisher Tests, SDK Binaries &amp; SHA-256 Receipts</summary>
+          <div class="kl-scholar-drawer-body" id="addendum-content"><p class="kl-muted">Loading empirical tables…</p></div>
+        </details>
+
+        <div id="known-issues" class="kl-mt-2">
+          <div class="kl-section-head kl-mb-1">
+            <span class="kl-eyebrow">Systemic Vendor Registry</span>
+            <h2>Known Issues Across Verified Ads</h2>
+          </div>
+          <div class="kl-issues-grid" id="known-issues-grid"><p class="kl-muted">Loading Known Issues registry…</p></div>
         </div>
-      </details>
+
+        <div id="story-share-bottom" class="kl-mt-2"></div>
+        <p class="kl-note-caption kl-mt-1">
+          Independent, zero-industry-funding research at CU Boulder.
+          <a href="https://giveto.colorado.edu/campaigns/53430/donations/new?amt=50.00&amp;utm_source=kidadlens&amp;utm_medium=web&amp;utm_campaign=cmdi_child_screentime&amp;utm_content=story_001" target="_blank" rel="noopener noreferrer">Support this work via the CU Foundation →</a>
+        </p>
+      </div>
     </section>
   </article>
-
-  
-  <section id="known-issues" class="kl-section" style="margin-top:0.5rem;" aria-label="Known Issues registry">
-    <div class="kl-section-head">
-      <span class="kl-eyebrow">Systemic Vendor Forensics Registry</span>
-      <h2>Known Issues Across Verified Ads</h2>
-      <p>
-        Every confirmed bad ad maps to a root-cause Known Issue across ad exchanges, mediation gateways, and SDKs.
-      </p>
-    </div>
-    <div class="kl-issues-grid" id="known-issues-grid">
-      <p style="color:var(--ink-muted);">Loading Known Issues registry…</p>
-    </div>
-  </section>
-
-  
-  <section aria-label="Share this investigation">
-    <div id="story-share-bottom"></div>
-  </section>
-
-  <section class="kl-bottom-cta-grid" aria-label="Email alerts and support CU Boulder CMDI">
-    <div class="kl-panel" style="display:flex;flex-direction:column;gap:0.8rem;">
-      <span class="kl-eyebrow" style="margin:0;">Free Parent Email Alerts</span>
-      <h3 style="margin:0;font-size:1.2rem;">Get notified when new investigations publish — or when a free kids’ app passes our audit.</h3>
-      <p style="margin:0;color:var(--ink-muted);font-size:0.93rem;">
-        Choose <strong>New Problem &amp; Story Alerts</strong> (follow-ups on AppLovin, Unity LevelPlay, Google AdMob,
-        and new systemic audits) and/or <strong>Graduated Safe Kids’ App Celebrations</strong>. Passwordless magic-link sign-in,
-        zero ad tracking, one-click unsubscribe anytime.
-      </p>
-      <div style="margin-top:auto;display:flex;flex-wrap:wrap;gap:0.65rem;">
-        <a class="kl-btn-primary" href="alerts.html">Subscribe to Email Alerts →</a>
-        <a class="kl-btn-secondary" href="network.html">Open COPPA Trace Graph</a>
-      </div>
-    </div>
-
-    <div class="kl-support-story-box">
-      <span class="kl-mission-ribbon-kicker" style="margin:0;">University of Colorado Boulder · CMDI / APRD</span>
-      <h3>We care about children and the quality of their screentime.</h3>
-      <p>
-        KidAdLens is 100% academically independent and takes zero ad-network funding. Gifts to CU Boulder’s
-        <strong>Department of Advertising, Public Relations and Design (APRD)</strong> inside CMDI fund student
-        investigators, independent test devices, and our expansion across kids’ video, gaming, and AI media.
-      </p>
-      <div style="margin-top:auto;display:flex;flex-wrap:wrap;gap:0.65rem;">
-        <a
-          class="kl-btn-gold"
-          href="https://giveto.colorado.edu/campaigns/53430/donations/new?amt=50.00&amp;utm_source=kidadlens&amp;utm_medium=web&amp;utm_campaign=cmdi_child_screentime&amp;utm_content=story_001"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Donate to CU Boulder CMDI (APRD) ↗
-        </a>
-        <a class="kl-btn-outline-light" href="support.html">Learn About Our Mission</a>
-      </div>
-    </div>
-  </section>
-
-  <section class="kl-panel" aria-label="API access and search indexing policy" style="margin-top:2rem;display:flex;flex-wrap:wrap;gap:1rem;align-items:center;justify-content:space-between;">
-    <div style="max-width:46rem;">
-      <span class="kl-eyebrow" style="margin-bottom:0.25rem;">Human-First Access · GEO &amp; SEO Welcome</span>
-      <h3 style="margin:0.15rem 0 0.35rem;font-size:1.12rem;">Want structured API access for journalism, research, or a child-safety tool?</h3>
-      <p style="margin:0;color:var(--ink-muted);font-size:0.92rem;">
-        Automated datacenter scraping is blocked to protect university infrastructure, while search engines and AI answer engines (GEO/SEO) are warmly encouraged. Building something impactful for kids’ safety? Request structured API access directly.
-      </p>
-    </div>
-    <a class="kl-btn-primary" href="api.html">Request API Access →</a>
-  </section>
-
 </main>
-
-<footer class="kl-footer">
-  <div class="kl-footer-inner">
-    <div>University of Colorado Boulder · College of Communication, Media, Design and Information (CMDI) · KidAdLens · <a href="mailto:kidadlens@colorado.edu">kidadlens@colorado.edu</a></div>
-    <div class="kl-footer-links">
-      <a href="rate-my-device.html">Rate My Device</a>
-      <a href="index.html">Findings</a>
-      <a href="stories.html">Stories</a>
-      <a href="app-stores.html">App Stores</a>
-      <a href="network.html">COPPA Trace</a>
-      <a href="safe-apps.html">Safe Apps</a>
-      <a href="report.html">Report an Ad</a>
-      <a href="research.html">Research Hub</a>
-      <a href="economy.html">Ad Economy</a>
-      <a href="methods.html">How It Works</a>
-      <a href="progress.html">Progress</a>
-      <a href="alerts.html">Alerts</a>
-      <a href="datasets.html">Open Datasets</a>
-      <a href="who-we-are.html">Who We Are</a>
-      <a href="api.html">API Access</a>
+<footer class="kl-footer ucb-footer">
+  <div class="ucb-footer-utility">
+    <div class="ucb-footer-utility-inner">
+      <div class="kl-footer-links">
+        <a href="rate-my-device.html">Rate My Device</a>
+        <a href="index.html">Findings</a>
+        <a href="stories.html">Stories</a>
+        <a href="app-stores.html">App Stores</a>
+        <a href="network.html">COPPA Trace</a>
+        <a href="safe-apps.html">Safe Apps</a>
+        <a href="report.html">Report an Ad</a>
+        <a href="research.html">Research Hub</a>
+        <a href="economy.html">Ad Economy</a>
+        <a href="methods.html">How It Works</a>
+        <a href="progress.html">Progress</a>
+        <a href="alerts.html">Alerts</a>
+        <a href="datasets.html">Open Datasets</a>
+        <a href="who-we-are.html">Who We Are</a>
+        <a href="api.html">API Access</a>
       <a href="https://chrisjvargo.com/privacy">Privacy Policy</a>
       <a href="https://chrisjvargo.com/tos">Terms of Service</a>
       <a href="support.html">Support Us</a>
+      </div>
+    </div>
+  </div>
+  <div class="ucb-footer-main">
+    <div>
+      <p class="ucb-footer-unit-title">KidAdLens · Independent Children’s Digital Media Audit</p>
+      <address class="ucb-footer-addr">
+        Department of Advertising, Public Relations and Design (APRD)<br />
+        College of Communication, Media, Design and Information (CMDI)<br />
+        University of Colorado Boulder · CASE Building, UCB 200 · 1725 Euclid Ave., Boulder, CO 80309<br />
+        <a href="mailto:kidadlens@colorado.edu">kidadlens@colorado.edu</a>
+      </address>
+    </div>
+    <div class="ucb-footer-campus">
+      <img class="ucb-be-boulder-img" src="img/be-boulder-white.svg" alt="Be Boulder." width="175" height="31" loading="lazy" />
+      <div class="ucb-footer-cu-name">University of Colorado Boulder</div>
+      <div class="ucb-footer-legal">
+        &copy; Regents of the University of Colorado<br />
+        <a href="https://www.colorado.edu/about/privacy-statement" target="_blank" rel="noopener noreferrer">Privacy</a> &bull;
+        <a href="https://www.colorado.edu/about/legal-trademarks" target="_blank" rel="noopener noreferrer">Legal &amp; Trademarks</a> &bull;
+        <a href="https://www.colorado.edu/map" target="_blank" rel="noopener noreferrer">Campus Map</a> &bull;
+        <a href="https://www.colorado.edu/accessibility" target="_blank" rel="noopener noreferrer">Accessibility</a>
+      </div>
     </div>
   </div>
 </footer>
-
 <script src="share-bar.js"></script>
 <script src="stories.js"></script>
 </body>

@@ -82,20 +82,14 @@ Every audited toddler APK already bundles Google’s child-directed API alongsid
 
 ## Common Questions Parents Ask (FAQ)
 
-**Q: Why are gambling, alcohol, cannabis, or explicit ads showing up in 4+ and Everyone-rated kids’ games?**
-A: App store age ratings like Apple 4+ or Google Play Everyone do not automatically stop adult ad networks from bidding inside free games. KidAdLens audits show that major ad exchanges either omit developer child-safety switches (AppLovin SDK v13), override child-directed flags at the auction gateway (Unity LevelPlay), or fail to strip persistent identifiers and mature promos even when child flags are set (Google AdMob).
+**Q: Why are gambling, casino, and loan ads showing up in 4+ kids’ games?**
+A: App store age labels like Apple 4+ do not stop adult ad exchanges from bidding inside free games. Our wire captures show AppLovin SDK v13 removed its child-safety switch in all 34 audited iOS apps, Unity LevelPlay overrode Subway Surfers’ child flag, and Google AdMob sent persistent identifiers from Teacher Approved toddler apps.
 
-**Q: Which free kids’ apps are actually safe and ad-clean?**
-A: KidAdLens tracks free children’s apps on our Safe Apps page. To graduate as Conduct-Verified Safe, a free app must pass 2,000+ independent in-app ad creative checks with zero gambling, alcohol, cannabis, loan, or mature ads, pass static code and wire child-privacy checks, and continue passing 1,000-ad renewal audits.
+**Q: Which free kids’ apps are actually ad-safe?**
+A: Check our Safe Apps directory or run Rate My Kid’s Device in 30 seconds. Every Conduct-Verified Safe app clears 2,000+ clean in-app ad checks, passes binary and network privacy audits, and completes 1,000-ad renewals.
 
-**Q: How can parents block tracking and inappropriate ads on iPhone, iPad, and Android right now?**
-A: On iPhone or iPad, open Settings → Privacy & Security → Tracking and turn OFF 'Allow Apps to Request to Track,' then enable Screen Time Content & Privacy Restrictions. On Android, open Settings → Google → Ads and tap 'Delete advertising ID,' and manage app approvals in Google Family Link. Because our tests show tracking-off alone does not block every adult ad exchange, parents can also use our Story Action Toolkits to contact ad networks, app publishers, the FTC, and the Colorado Attorney General.
-
-**Q: How does University of Colorado Boulder’s KidAdLens verify every published ad?**
-A: KidAdLens uses a strict Verify-It-or-Out standard. Every inappropriate ad displayed on this portal was captured inside a real kids’ app and reproduced byte-for-byte down to the automated ad request, ad exchange, and winning demand buyer. If we cannot reproduce how an ad reached a child’s game, we do not publish it.
-
-**Q: Can researchers, journalists, or developers request API access to KidAdLens data?**
-A: Yes. While automated bulk scraping and cloud datacenter bots are blocked at the edge to keep our public research site fast and reliable for families, we welcome legitimate Search and GEO indexing and gladly review API and structured dataset requests for academic research, journalism, child-safety advocacy, and public-interest tools on our API Access page.
+**Q: How can parents block tracking and report a bad ad right now?**
+A: Turn off Allow Apps to Request to Track on iOS or delete the Advertising ID on Android, then grade your child’s apps on Rate My Kid’s Device. Send device screenshots (never photos of children) through Report an Ad or copy a two-minute FTC and Colorado AG complaint from our Investigations.
 
 ## Contact & API Access
 - Lab Contact: kidadlens@colorado.edu (University of Colorado Boulder, CMDI / APRD)

@@ -3,30 +3,24 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>KidAdLens — Live Colorado Coverage, Sampling &amp; Health</title>
-<meta name="description" content="Continuous live telemetry for CU Boulder's KidAdLens: Colorado kids' app coverage, graduated safe apps, verified inappropriate ads, COPPA code investigations, screening throughput, and system health." />
+<title>Live Colorado Coverage — 93.9% Kids’ Installs Monitored | KidAdLens</title>
+<meta name="description" content="CU Boulder's KidAdLens monitors 93.9% of Colorado kids' game installs across 1,000 core games using deduplicated three-tier sampling." />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="KidAdLens — University of Colorado Boulder" />
-<meta property="og:title" content="KidAdLens — Live Colorado Coverage, Sampling &amp; Health" />
-<meta property="og:description" content="Live Colorado kids' app coverage, graduated safe apps, verified inappropriate creatives, COPPA code investigations, throughput, and system health." />
+<meta property="og:title" content="Live Colorado Coverage — 93.9% Kids’ Installs Monitored" />
+<meta property="og:description" content="Live deduplicated Colorado kids' app coverage, byte-parity verification, and 3-tier sampling status from CU Boulder." />
 <meta property="og:url" content="https://chrisjvargo.com/kidadlens/progress.html" />
 <meta property="og:image" content="https://chrisjvargo.com/kidadlens/img/og/og-default.png" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="KidAdLens — Live Colorado Coverage, Sampling &amp; Health" />
-<meta name="twitter:description" content="Continuous Colorado kids' app coverage, sampling tiers, throughput, and system health from CU Boulder CMDI." />
+<meta name="twitter:title" content="Live Colorado Coverage — 93.9% Kids’ Installs Monitored" />
+<meta name="twitter:description" content="Live deduplicated Colorado kids' app coverage, byte-parity verification, and 3-tier sampling status from CU Boulder." />
 <meta name="twitter:image" content="https://chrisjvargo.com/kidadlens/img/og/og-default.png" />
+<link rel="preload" href="fonts/roboto-condensed-700.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="fonts/roboto-400.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="fonts/roboto-700.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="stylesheet" href="kidadlens-editorial.css" />
+<script src="cu-shell.js" defer></script>
 <script src="kidadlens-charts.js" defer></script>
-<style>
-  .prog-bar-outer { background: #2b2d33; border-radius: 999px; height: 14px; overflow: hidden; margin: 1rem 0 0.5rem; }
-  .prog-bar-inner { background: linear-gradient(90deg, #cfb87c, #e6d29c); height: 100%; border-radius: 999px; transition: width 0.4s ease; }
-  .stage-grid { display: grid; gap: 1rem; margin-top: 1.5rem; }
-  .stage-item { background: #fff; border: 1px solid #e5e2d9; border-radius: 12px; padding: 1.2rem 1.4rem; }
-  .stage-top { display: flex; justify-content: space-between; align-items: baseline; flex-wrap: wrap; gap: 0.5rem; }
-  .stage-track { background: #f0ede4; height: 9px; border-radius: 999px; overflow: hidden; margin: 0.65rem 0 0.5rem; }
-  .stage-fill { background: #111214; height: 100%; border-radius: 999px; }
-  .stage-fill.is-done { background: #067647; }
-</style>
 <meta name="keywords" content="Colorado kids app coverage, COPPA code investigations, KidAdLens audit progress" />
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
 <meta name="referrer" content="strict-origin-when-cross-origin" />
@@ -37,186 +31,226 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "KidAdLens Home", "item": "https://chrisjvargo.com/kidadlens/"}, {"@type": "ListItem", "position": 2, "name": "Live Colorado Kids’ App Coverage & Audit Progress | KidAdLens", "item": "https://chrisjvargo.com/kidadlens/progress.html"}]}</script>
 </head>
 <body class="kl-editorial">
+<a class="ucb-skip-link" href="#main-content">Skip to main content</a>
 
-<header class="kl-header">
-  <a class="kl-brand-link" href="index.html">
-    <span class="kl-brand-kicker">University of Colorado Boulder</span>
-    <span class="kl-brand-title">KidAdLens</span>
-  </a>
-  <nav class="kl-nav" aria-label="Primary navigation">
-    <a href="rate-my-device.html">Rate My Device</a>
-    <a href="safe-apps.html">Safe Apps</a>
-    <a href="app-stores.html">App Reviews</a>
-    <a href="stories.html">Investigations</a>
-    <a href="report.html">Report an Ad</a>
-    <details class="kl-nav-drop">
-      <summary>Research</summary>
-      <div class="kl-nav-menu kl-nav-menu-grouped" role="menu">
-        <div class="kl-nav-group" role="group" aria-label="Evidence and Telemetry">
-          <span class="kl-nav-group-title" role="presentation">Evidence &amp; Telemetry</span>
-          <a href="research.html" role="menuitem">Research Hub Overview</a>
-          <a href="index.html#gallery" role="menuitem">Verified Ad Gallery</a>
-          <a href="network.html" role="menuitem">COPPA &amp; Supply-Chain Trace</a>
-          <a href="economy.html" role="menuitem">Kids’ Ad Economy</a>
-        </div>
-        <div class="kl-nav-group" role="group" aria-label="Methodology and Coverage">
-          <span class="kl-nav-group-title" role="presentation">Methodology &amp; Coverage</span>
-          <a href="methods.html" role="menuitem">How It Works</a>
-          <a href="progress.html" aria-current="page" role="menuitem">Live Colorado Coverage</a>
-        </div>
-        <div class="kl-nav-group" role="group" aria-label="Open Data and CU Boulder Lab">
-          <span class="kl-nav-group-title" role="presentation">Open Data &amp; CU Boulder Lab</span>
-          <a href="datasets.html" role="menuitem">Open Datasets &amp; Charts</a>
-          <a href="who-we-are.html" role="menuitem">Who We Are (CMDI)</a>
-          <a href="alerts.html" role="menuitem">Parent Email Alerts</a>
-          <a href="api.html" role="menuitem">API Access</a>
+<header class="kl-header ucb-header">
+  <div class="ucb-brand-bar">
+    <div class="ucb-brand-bar-inner">
+      <a class="ucb-campus-home" href="https://www.colorado.edu" target="_blank" rel="noopener noreferrer" aria-label="University of Colorado Boulder">
+        <img class="ucb-campus-logo" src="img/cu-boulder-logo-text-black.svg" alt="University of Colorado Boulder" width="224" height="21" />
+      </a>
+      <div class="ucb-brand-meta">
+        <a href="who-we-are.html">CMDI · APRD Lab</a>
+        <span aria-hidden="true">·</span>
+        <a href="datasets.html">Open Data (CC BY 4.0)</a>
+      </div>
+    </div>
+  </div>
+  <div class="ucb-unit-banner">
+    <div class="ucb-unit-banner-inner">
+      <a class="ucb-unit-link" href="index.html">
+        <span class="ucb-site-title">KidAdLens</span>
+        <span class="ucb-site-affiliation">College of Communication, Media, Design and Information</span>
+      </a>
+    </div>
+  </div>
+  <div class="ucb-nav-slot">
+    <div class="ucb-nav-bar">
+      <div class="ucb-nav-bar-inner">
+        <a class="ucb-sticky-brand" href="index.html" aria-label="KidAdLens Home">
+          <img src="img/cu-boulder-logo-text-white.svg" alt="" width="150" height="14" />
+          <span>KidAdLens</span>
+        </a>
+        <nav class="kl-nav" aria-label="Primary navigation">
+          <a href="rate-my-device.html">Rate My Device</a>
+          <a href="safe-apps.html">Safe Apps</a>
+          <a href="app-stores.html">App Reviews</a>
+          <a href="stories.html">Investigations</a>
+          <a href="report.html">Report an Ad</a>
+          <details class="kl-nav-drop">
+            <summary>Research</summary>
+            <div class="kl-nav-menu kl-nav-menu-grouped" role="menu">
+              <div class="kl-nav-group" role="group" aria-label="Evidence and Telemetry">
+                <span class="kl-nav-group-title" role="presentation">Evidence &amp; Telemetry</span>
+                <a href="research.html" role="menuitem">Research Hub Overview</a>
+                <a href="index.html#gallery" role="menuitem">Verified Ad Gallery</a>
+                <a href="network.html" role="menuitem">COPPA &amp; Supply-Chain Trace</a>
+                <a href="economy.html" role="menuitem">Kids’ Ad Economy</a>
+              </div>
+              <div class="kl-nav-group" role="group" aria-label="Methodology and Coverage">
+                <span class="kl-nav-group-title" role="presentation">Methodology &amp; Coverage</span>
+                <a href="methods.html" role="menuitem">How It Works</a>
+                <a href="progress.html" aria-current="page" role="menuitem">Live Colorado Coverage</a>
+              </div>
+              <div class="kl-nav-group" role="group" aria-label="Open Data and CU Boulder Lab">
+                <span class="kl-nav-group-title" role="presentation">Open Data &amp; CU Boulder Lab</span>
+                <a href="datasets.html" role="menuitem">Open Datasets &amp; Charts</a>
+                <a href="who-we-are.html" role="menuitem">Who We Are (CMDI)</a>
+                <a href="alerts.html" role="menuitem">Parent Email Alerts</a>
+                <a href="api.html" role="menuitem">API Access</a>
         <a href="support.html" role="menuitem">Support CU Boulder Research</a>
+              </div>
+            </div>
+          </details>
+        </nav>
+      </div>
+    </div>
+  </div>
+</header>
+<main id="main-content" class="kl-page-main">
+  <section class="kl-band kl-band--black kl-band--compact" aria-label="Live Colorado coverage summary">
+    <div class="kl-container">
+      <div class="kl-hero kl-mb-2">
+        <span class="kl-eyebrow">Live Colorado Audit Reach</span>
+        <h1>We track 93.9% of Colorado kids’ game installs—live.</h1>
+        <p class="kl-lead">
+          One clean count across Android and iPhone, ranked by Colorado child reach (<a href="methods.html#colorado-coverage">see our method →</a>).
+        </p>
+      </div>
+      <div class="kl-progress-head kl-mb-1">
+        <h2 class="kl-mb-0">Colorado Kids’ App Exposure Coverage</h2>
+        <strong id="pr-pct" class="kl-progress-pct">93.94%</strong>
+      </div>
+      <div class="prog-bar-outer"><div class="prog-bar-inner kl-bar-init-94" id="pr-bar"></div></div>
+      <p id="pr-sub" class="kl-small kl-mt-1 kl-mb-2">Continuous Colorado 3-tier monitoring across Android and iOS kids’ apps.</p>
+
+      <div class="kl-stat-row kl-mt-0 kl-mb-0" aria-label="Core Colorado mission KPIs">
+        <div class="kl-stat-card">
+          <span class="kl-stat-num" id="pr-co-cov">93.94%</span>
+          <span class="kl-stat-label">CO Kid App Coverage</span>
+          <span class="kl-stat-sub" id="pr-co-cov-sub">Weighted by Colorado child installs</span>
+        </div>
+        <div class="kl-stat-card kl-stat-card--safe">
+          <span class="kl-stat-num kl-text-safe" id="pr-grad-cnt">2</span>
+          <span class="kl-stat-label">Graduated Safe Apps</span>
+          <span class="kl-stat-sub" id="pr-grad-sub">2,000+ clean ads · <a href="safe-apps.html">view safe apps →</a></span>
+        </div>
+        <div class="kl-stat-card kl-stat-card--harm">
+          <span class="kl-stat-num kl-text-harm" id="pr-pos-cnt">56</span>
+          <span class="kl-stat-label">Verified Adult Ads Caught</span>
+          <span class="kl-stat-sub" id="pr-pos-sub">Inside kids’ games · <a href="index.html#gallery">evidence →</a></span>
+        </div>
+        <div class="kl-stat-card kl-stat-card--blue">
+          <span class="kl-stat-num" id="pr-coppa-cnt">294</span>
+          <span class="kl-stat-label">COPPA Code Audits</span>
+          <span class="kl-stat-sub" id="pr-coppa-sub">Deep binary &amp; wire privacy audits</span>
         </div>
       </div>
-    </details>
-  </nav>
-</header>
-
-<main class="kl-wrap">
-  <section class="kl-hero">
-    <span class="kl-eyebrow">Live Colorado Coverage, Sampling &amp; Health</span>
-    <h1>Live Colorado kids’ app coverage.</h1>
-    <p class="kl-lead">
-      We check kids’ apps in Colorado every week, not just once. Track how much of the Colorado kids’ app market we cover,
-      which free games pass our safety bar, and how healthy our CU Boulder lab systems are right now
-      (<a href="methods.html#colorado-coverage" style="color:#175cd3;font-weight:700;">see our 3-tier method →</a>).
-    </p>
-  </section>
-
-  <section class="kl-callout" style="margin-top:0;">
-    <div style="display:flex;justify-content:space-between;align-items:baseline;flex-wrap:wrap;gap:0.5rem;">
-      <h2 style="margin:0;">Colorado Kids’ App Exposure Coverage</h2>
-      <strong id="pr-pct" style="font-size:1.75rem;font-variant-numeric:tabular-nums;">93.94%</strong>
-    </div>
-    <div class="prog-bar-outer"><div class="prog-bar-inner" id="pr-bar" style="width:93.94%;"></div></div>
-    <p id="pr-sub" style="font-size:0.9rem;margin-top:0.5rem;">Continuous Colorado 3-tier monitoring · Active CU Boulder verification across Android and iOS kids’ apps.</p>
-  </section>
-
-  <section class="kl-stat-row" aria-label="Core Colorado mission KPIs">
-    <div class="kl-stat-card">
-      <span class="kl-stat-num" id="pr-co-cov">93.94%</span>
-      <span class="kl-stat-label">CO Kid App Coverage</span>
-      <span class="kl-stat-sub" id="pr-co-cov-sub">Weighted by Colorado child installs</span>
-    </div>
-    <div class="kl-stat-card">
-      <span class="kl-stat-num" id="pr-grad-cnt" style="color:#067647;">2</span>
-      <span class="kl-stat-label">Graduated Safe Apps</span>
-      <span class="kl-stat-sub" id="pr-grad-sub">2,000+ clean ads &amp; conduct verified · <a href="safe-apps.html" style="color:#175cd3;">view →</a></span>
-    </div>
-    <div class="kl-stat-card">
-      <span class="kl-stat-num" id="pr-pos-cnt" style="color:#b42318;">56</span>
-      <span class="kl-stat-label">Verified Inappropriate Ads</span>
-      <span class="kl-stat-sub" id="pr-pos-sub">Confirmed in kids’ games · <a href="index.html#gallery" style="color:#175cd3;">evidence →</a></span>
-    </div>
-    <div class="kl-stat-card">
-      <span class="kl-stat-num" id="pr-coppa-cnt">294</span>
-      <span class="kl-stat-label">COPPA Code Investigations</span>
-      <span class="kl-stat-sub" id="pr-coppa-sub">Deep binary &amp; privacy audits completed</span>
     </div>
   </section>
 
-  <section class="kl-section" style="margin-top:1.5rem;" aria-label="Live throughput and system health">
-    <div class="kl-section-head">
-      <h2>Live Throughput &amp; System Health</h2>
-      <p>Real-time screening speed, deduplication savings, byte-parity checks, and automated health checks.</p>
-    </div>
-    <div class="kl-ops-grid">
-      <div class="kl-ops-card">
-        <span class="kl-ops-val" id="pr-rate">—</span>
-        <span class="kl-ops-label">Screening Throughput</span>
-        <span class="kl-ops-sub" id="pr-done-cnt">Updating live rate…</span>
+  <section class="kl-band kl-band--white" aria-label="Colorado three-tier sampling funnel">
+    <div class="kl-container">
+      <div class="kl-section-head kl-mb-1">
+        <h2>Colorado Three-Tier Coverage Funnel</h2>
+        <p>Fixed university hardware scales cleanly across 10,000+ Colorado apps by matching audit cadence to real Colorado reach.</p>
       </div>
-      <div class="kl-ops-card">
-        <span class="kl-ops-val" id="pr-parity-num">561</span>
-        <span class="kl-ops-label">Byte-Verified Apps</span>
-        <span class="kl-ops-sub" id="pr-parity-cnt">100% request &amp; response byte parity</span>
+      <div class="kl-funnel-grid">
+        <div class="kl-funnel-row">
+          <div>
+            <strong>Tier 1 · Monthly (25k+ CO)</strong>
+            <div class="kl-note-caption" id="pr-co-t1-sub">Colorado Privacy Act benchmark · monthly check</div>
+          </div>
+          <div class="kl-funnel-track"><div class="kl-funnel-fill kl-bar-init-100"></div></div>
+          <strong id="pr-co-t1">2,000</strong>
+        </div>
+        <div class="kl-funnel-row">
+          <div>
+            <strong>Tier 2 · Quarterly + On Update</strong>
+            <div class="kl-note-caption" id="pr-co-t2-sub">5k–25k CO installs · instant re-check on update</div>
+          </div>
+          <div class="kl-funnel-track"><div class="kl-funnel-fill kl-funnel-fill--gold kl-bar-init-85"></div></div>
+          <strong id="pr-co-t2">8,000</strong>
+        </div>
+        <div class="kl-funnel-row">
+          <div>
+            <strong>Tier 3 · Rotating CO Sample</strong>
+            <div class="kl-note-caption" id="pr-co-t3-sub">400/mo weighted sample · promotes on spikes</div>
+          </div>
+          <div class="kl-funnel-track"><div class="kl-funnel-fill kl-funnel-fill--blue kl-seg-init-dsp"></div></div>
+          <strong id="pr-co-t3">4,800/yr</strong>
+        </div>
       </div>
-      <div class="kl-ops-card">
-        <span class="kl-ops-val" id="pr-health-status" style="color:#067647;">12/12 PASS</span>
-        <span class="kl-ops-label">Automated System Health</span>
-        <span class="kl-ops-sub" id="pr-health-sub">Checking live audit &amp; portal status…</span>
-      </div>
+      <div class="kl-mt-2" data-kl-chart="colorado-tiers"></div>
     </div>
   </section>
 
-  <section class="kl-section" style="margin-top:1.75rem;" aria-label="Colorado three-tier ecosystem sampling">
-    <div class="kl-section-head">
-      <h2>Colorado Three-Tier Sampling Architecture</h2>
-      <p>
-        We prioritize apps strictly by <strong>Colorado popularity</strong>—combining Colorado store charts,
-        Colorado Google search trends, and the Colorado Privacy Act’s 25,000-consumer benchmark—to continuously cover
-        <strong>10,000+ Colorado kids’ apps</strong> plus a rotating long-tail sample
-        (<a href="methods.html#colorado-coverage" style="color:#175cd3;font-weight:700;">read full methodology →</a>).
-      </p>
+  <section class="kl-band kl-band--gray" aria-label="Lab pipeline telemetry">
+    <div class="kl-container">
+      <details class="kl-scholar-drawer kl-mt-0">
+        <summary>For Researchers: Live Screening Throughput, Byte-Parity &amp; Lab Health</summary>
+        <div class="kl-scholar-drawer-body">
+          <div class="kl-ops-grid kl-mb-2">
+            <div class="kl-ops-card">
+              <span class="kl-ops-val" id="pr-rate">—</span>
+              <span class="kl-ops-label">Screening Throughput</span>
+              <span class="kl-ops-sub" id="pr-done-cnt">Updating live rate…</span>
+            </div>
+            <div class="kl-ops-card">
+              <span class="kl-ops-val" id="pr-parity-num">561</span>
+              <span class="kl-ops-label">Byte-Verified Apps</span>
+              <span class="kl-ops-sub" id="pr-parity-cnt">100% request &amp; response parity</span>
+            </div>
+            <div class="kl-ops-card">
+              <span class="kl-ops-val kl-text-safe" id="pr-health-status">12/12 PASS</span>
+              <span class="kl-ops-label">Automated Lab Health</span>
+              <span class="kl-ops-sub" id="pr-health-sub">Checking live audit &amp; portal status…</span>
+            </div>
+          </div>
+          <div class="stage-grid" id="pr-stages"></div>
+        </div>
+      </details>
     </div>
-    <div class="kl-ops-grid">
-      <div class="kl-ops-card">
-        <span class="kl-ops-val" id="pr-co-t1">2,000</span>
-        <span class="kl-ops-label">Tier 1 · Monthly (25k+ CO installs)</span>
-        <span class="kl-ops-sub" id="pr-co-t1-sub">Colorado Privacy Act benchmark · 1,000 ads/mo + code diff</span>
-      </div>
-      <div class="kl-ops-card">
-        <span class="kl-ops-val" id="pr-co-t2">8,000</span>
-        <span class="kl-ops-label">Tier 2 · Quarterly + On Update</span>
-        <span class="kl-ops-sub" id="pr-co-t2-sub">5k–25k CO installs · instant re-check when app updates</span>
-      </div>
-      <div class="kl-ops-card">
-        <span class="kl-ops-val" id="pr-co-t3">4,800/yr</span>
-        <span class="kl-ops-label">Tier 3 · Rotating CO Sample</span>
-        <span class="kl-ops-sub" id="pr-co-t3-sub">400/mo Colorado-weighted sample · auto-promotes on spikes</span>
-      </div>
-    </div>
-    <div data-kl-chart="colorado-tiers" style="margin-top:1.25rem;"></div>
   </section>
-
-  <section class="kl-section" style="margin-top:1.75rem;">
-    <div class="kl-section-head">
-      <h2>Continuous Pipeline Telemetry</h2>
-      <p>Live operational metrics across code auditing, virtualized capture, byte-parity verification, sampling, and deduplicated screening.</p>
-    </div>
-    <div class="stage-grid" id="pr-stages"></div>
-  </section>
-
-  <aside class="kl-mission-ribbon" aria-label="CU Boulder CMDI mission">
-    <div class="kl-mission-ribbon-copy">
-      <span class="kl-mission-ribbon-kicker">University of Colorado Boulder · CMDI</span>
-      <p><strong>We care about children and the quality of their screentime.</strong> Support independent kids’ media audits at CU Boulder’s College of Communication, Media, Design and Information.</p>
-    </div>
-    <a class="kl-btn-gold" href="support.html">Support Our Research →</a>
-  </aside>
 </main>
-
-<footer class="kl-footer">
-  <div class="kl-footer-inner">
-    <div><span id="pr-updated">University of Colorado Boulder · KidAdLens Independent Audit</span> · <a href="mailto:kidadlens@colorado.edu">kidadlens@colorado.edu</a></div>
-    <div class="kl-footer-links">
-      <a href="rate-my-device.html">Rate My Device</a>
-      <a href="index.html">Findings</a>
-      <a href="stories.html">Stories</a>
-      <a href="app-stores.html">App Stores</a>
-      <a href="network.html">COPPA Trace</a>
-      <a href="safe-apps.html">Safe Apps</a>
-      <a href="report.html">Report an Ad</a>
-      <a href="research.html">Research Hub</a>
-      <a href="economy.html">Ad Economy</a>
-      <a href="methods.html">How It Works</a>
-      <a href="progress.html">Progress</a>
-      <a href="alerts.html">Alerts</a>
-      <a href="datasets.html">Open Datasets</a>
-      <a href="who-we-are.html">Who We Are</a>
-      <a href="api.html">API Access</a>
+<footer class="kl-footer ucb-footer">
+  <div class="ucb-footer-utility">
+    <div class="ucb-footer-utility-inner">
+      <div class="kl-footer-links">
+        <a href="rate-my-device.html">Rate My Device</a>
+        <a href="index.html">Findings</a>
+        <a href="stories.html">Stories</a>
+        <a href="app-stores.html">App Stores</a>
+        <a href="network.html">COPPA Trace</a>
+        <a href="safe-apps.html">Safe Apps</a>
+        <a href="report.html">Report an Ad</a>
+        <a href="research.html">Research Hub</a>
+        <a href="economy.html">Ad Economy</a>
+        <a href="methods.html">How It Works</a>
+        <a href="progress.html">Progress</a>
+        <a href="alerts.html">Alerts</a>
+        <a href="datasets.html">Open Datasets</a>
+        <a href="who-we-are.html">Who We Are</a>
+        <a href="api.html">API Access</a>
       <a href="https://chrisjvargo.com/privacy">Privacy Policy</a>
       <a href="https://chrisjvargo.com/tos">Terms of Service</a>
       <a href="support.html">Support Us</a>
+      </div>
+    </div>
+  </div>
+  <div class="ucb-footer-main">
+    <div>
+      <p class="ucb-footer-unit-title">KidAdLens · Independent Children’s Digital Media Audit</p>
+      <address class="ucb-footer-addr">
+        Department of Advertising, Public Relations and Design (APRD)<br />
+        College of Communication, Media, Design and Information (CMDI)<br />
+        University of Colorado Boulder · CASE Building, UCB 200 · 1725 Euclid Ave., Boulder, CO 80309<br />
+        <a href="mailto:kidadlens@colorado.edu">kidadlens@colorado.edu</a><br /><span id="pr-updated">Updated continuously from CU Boulder lab telemetry</span>
+      </address>
+    </div>
+    <div class="ucb-footer-campus">
+      <img class="ucb-be-boulder-img" src="img/be-boulder-white.svg" alt="Be Boulder." width="175" height="31" loading="lazy" />
+      <div class="ucb-footer-cu-name">University of Colorado Boulder</div>
+      <div class="ucb-footer-legal">
+        &copy; Regents of the University of Colorado<br />
+        <a href="https://www.colorado.edu/about/privacy-statement" target="_blank" rel="noopener noreferrer">Privacy</a> &bull;
+        <a href="https://www.colorado.edu/about/legal-trademarks" target="_blank" rel="noopener noreferrer">Legal &amp; Trademarks</a> &bull;
+        <a href="https://www.colorado.edu/map" target="_blank" rel="noopener noreferrer">Campus Map</a> &bull;
+        <a href="https://www.colorado.edu/accessibility" target="_blank" rel="noopener noreferrer">Accessibility</a>
+      </div>
     </div>
   </div>
 </footer>
-
 <script>
 (function () {
   function esc(s) {
@@ -232,93 +266,47 @@
         var k = d.kpis || {};
         var cc = d.co_coverage || {};
         var sh = d.system_health || {};
-
         var covPct = Number(k.co_kid_app_coverage_pct != null ? k.co_kid_app_coverage_pct : (o.overall_pct || 0));
         document.getElementById("pr-pct").textContent = covPct.toFixed(2) + "%";
         document.getElementById("pr-bar").style.width = Math.min(100, covPct) + "%";
         document.getElementById("pr-sub").textContent =
-          "Continuous Colorado 3-tier monitoring · " +
           Number(k.co_apps_audited || 0).toLocaleString("en-US") + " / " + Number(k.co_apps_eligible || 0).toLocaleString("en-US") +
           " active Colorado-eligible apps audited · Deduplication: " + Number(o.memo_short_circuit_pct || 0).toFixed(1) + "% exact + " +
-          Number(k.perceptual_skips_live || 0).toLocaleString("en-US") + " visual skips · Test devices active: " +
-          (o.live_emulators_count ? Number(o.live_emulators_count) : (o.emulators_active ? "Yes" : "0"));
-
+          Number(k.perceptual_skips_live || 0).toLocaleString("en-US") + " visual skips";
         document.getElementById("pr-co-cov").textContent = covPct.toFixed(2) + "%";
         document.getElementById("pr-co-cov-sub").textContent =
-          Number(k.co_apps_audited || 0).toLocaleString("en-US") + " CO-eligible apps audited (" +
-          Number(cc.co_exposure_creative_depth_pct || 0).toFixed(2) + "% at 1,000-ad depth)";
-
+          Number(k.co_apps_audited || 0).toLocaleString("en-US") + " CO-eligible apps (" +
+          Number(cc.co_exposure_creative_depth_pct || 0).toFixed(1) + "% at 1,000-ad depth)";
         document.getElementById("pr-grad-cnt").textContent = Number(k.graduated_apps != null ? k.graduated_apps : (o.apps_graduated_2000 || 0)).toLocaleString("en-US");
         if (k.celebrated_safe_apps != null) {
-          document.getElementById("pr-grad-sub").innerHTML =
-            Number(k.celebrated_safe_apps).toLocaleString("en-US") + ' celebrated conduct-clean · <a href="safe-apps.html" style="color:#175cd3;">view safe apps →</a>';
+          document.getElementById("pr-grad-sub").innerHTML = Number(k.celebrated_safe_apps).toLocaleString("en-US") + ' celebrated safe · <a href="safe-apps.html">view safe apps →</a>';
         }
-
         document.getElementById("pr-pos-cnt").textContent = Number(k.positive_inappropriate_creatives || 0).toLocaleString("en-US");
         if (k.positive_apps_affected) {
-          document.getElementById("pr-pos-sub").innerHTML =
-            "Across " + Number(k.positive_apps_affected).toLocaleString("en-US") + ' kids’ apps · <a href="index.html#gallery" style="color:#175cd3;">view evidence →</a>';
+          document.getElementById("pr-pos-sub").innerHTML = "Across " + Number(k.positive_apps_affected).toLocaleString("en-US") + ' kids’ apps · <a href="index.html#gallery">evidence →</a>';
         }
-
         document.getElementById("pr-coppa-cnt").textContent = Number(k.coppa_code_investigations_done || 0).toLocaleString("en-US");
-        document.getElementById("pr-coppa-sub").textContent =
-          "Deep binary/AST code audits · " + Number(k.stage1_coppa_telemetry_audited || 1000).toLocaleString("en-US") + " telemetry-locked";
-
+        document.getElementById("pr-coppa-sub").textContent = "Deep binary/AST audits · " + Number(k.stage1_coppa_telemetry_audited || 1000).toLocaleString("en-US") + " telemetry-locked";
         document.getElementById("pr-rate").textContent = Math.round(o.rolling_judgments_per_hour || 0).toLocaleString("en-US") + "/hr";
-        document.getElementById("pr-done-cnt").textContent =
-          Number(o.judgments_completed || 0).toLocaleString("en-US") + " judgments · ~" +
-          Math.round(o.effective_reviews_per_hour || 0).toLocaleString("en-US") + " effective reviews/hr";
-
+        document.getElementById("pr-done-cnt").textContent = Number(o.judgments_completed || 0).toLocaleString("en-US") + " judgments completed";
         document.getElementById("pr-parity-num").textContent = Number(o.apps_byte_verified_exhaustive || 0).toLocaleString("en-US");
-        document.getElementById("pr-parity-cnt").textContent =
-          Number(cc.co_exposure_byte_parity_pct || 0).toFixed(2) + "% of CO eligible exposure byte-verified";
-
+        document.getElementById("pr-parity-cnt").textContent = Number(cc.co_exposure_byte_parity_pct || 0).toFixed(2) + "% of CO exposure byte-verified";
         var ok = sh.checks_ok !== false;
         var hEl = document.getElementById("pr-health-status");
-        hEl.textContent = (sh.checks_passed != null ? sh.checks_passed : 10) + "/" + (sh.checks_total != null ? sh.checks_total : 10) + (ok ? " PASS" : " CHECK");
-        hEl.style.color = ok ? "#067647" : "#b42318";
-        document.getElementById("pr-health-sub").textContent =
-          "Portal HTTP " + (sh.portal_status || 200) + " · " + Number(sh.failed_services || 0) + " failed services · Queue: " +
-          Number(o.batch_queue_pending || 0).toLocaleString("en-US");
-
-        var elT1 = document.getElementById("pr-co-t1");
-        var elT2 = document.getElementById("pr-co-t2");
-        var elT3 = document.getElementById("pr-co-t3");
-        var elT1Sub = document.getElementById("pr-co-t1-sub");
-        var elT2Sub = document.getElementById("pr-co-t2-sub");
-        var elT3Sub = document.getElementById("pr-co-t3-sub");
-        if (elT1 && cc.tier1_monthly_target) elT1.textContent = Number(cc.tier1_monthly_target).toLocaleString("en-US");
-        if (elT2 && cc.tier2_quarterly_update_target) elT2.textContent = Number(cc.tier2_quarterly_update_target).toLocaleString("en-US");
-        if (elT3 && cc.tier3_rotating_annual_apps) elT3.textContent = Number(cc.tier3_rotating_annual_apps).toLocaleString("en-US") + "/yr";
-        if (elT1Sub && cc.active_tier1_count) {
-          elT1Sub.textContent = Number(cc.active_tier1_count).toLocaleString("en-US") + " active corpus apps in Tier 1 · monthly 1,000 ads + code diff";
-        }
-        if (elT2Sub && cc.active_tier2_count) {
-          elT2Sub.textContent = Number(cc.active_tier2_count).toLocaleString("en-US") + " active corpus apps in Tier 2 · quarterly + on every update";
-        }
-        if (elT3Sub && cc.active_tier3_count != null) {
-          elT3Sub.textContent = Number(cc.tier3_rotating_monthly_sample || 400).toLocaleString("en-US") + "/mo rotating CO sample · " +
-            Number(cc.active_tier3_count).toLocaleString("en-US") + " active Tier 3 apps";
-        }
-
+        hEl.textContent = (sh.checks_passed != null ? sh.checks_passed : 12) + "/" + (sh.checks_total != null ? sh.checks_total : 12) + (ok ? " PASS" : " CHECK");
+        hEl.className = "kl-ops-val " + (ok ? "kl-text-safe" : "kl-text-harm");
+        document.getElementById("pr-health-sub").textContent = "Portal HTTP " + (sh.portal_status || 200) + " · " + Number(sh.failed_services || 0) + " failed services";
+        if (cc.tier1_monthly_target) document.getElementById("pr-co-t1").textContent = Number(cc.tier1_monthly_target).toLocaleString("en-US");
+        if (cc.tier2_quarterly_update_target) document.getElementById("pr-co-t2").textContent = Number(cc.tier2_quarterly_update_target).toLocaleString("en-US");
+        if (cc.tier3_rotating_annual_apps) document.getElementById("pr-co-t3").textContent = Number(cc.tier3_rotating_annual_apps).toLocaleString("en-US") + "/yr";
+        if (cc.active_tier1_count) document.getElementById("pr-co-t1-sub").textContent = Number(cc.active_tier1_count).toLocaleString("en-US") + " active corpus apps · monthly check";
+        if (cc.active_tier2_count) document.getElementById("pr-co-t2-sub").textContent = Number(cc.active_tier2_count).toLocaleString("en-US") + " active corpus apps · quarterly + on update";
+        if (cc.active_tier3_count != null) document.getElementById("pr-co-t3-sub").textContent = Number(cc.tier3_rotating_monthly_sample || 400).toLocaleString("en-US") + "/mo sample · " + Number(cc.active_tier3_count).toLocaleString("en-US") + " active Tier 3 apps";
         document.getElementById("pr-updated").textContent = "Last updated: " + (d.generated_utc || "now");
-
         document.getElementById("pr-stages").innerHTML = (d.stages || []).map(function (st) {
           var pct = Number(st.pct || 0);
           var fillCls = pct >= 99.9 ? "stage-fill is-done" : "stage-fill";
-          return (
-            '<div class="stage-item">' +
-              '<div class="stage-top">' +
-                '<strong>' + esc(st.title) + '</strong>' +
-                '<span class="kl-num">' + pct.toFixed(1) + '% · ' + esc(st.eta_display || "Continuous") + '</span>' +
-              '</div>' +
-              '<div class="stage-track"><div class="' + fillCls + '" style="width:' + Math.min(100, pct) + '%"></div></div>' +
-              '<div style="display:flex;justify-content:space-between;flex-wrap:wrap;gap:0.4rem;font-size:0.84rem;color:#52565e;">' +
-                '<span>' + Number(st.completed || 0).toLocaleString("en-US") + ' / ' + Number(st.total || 0).toLocaleString("en-US") + ' ' + esc(st.unit) + '</span>' +
-                '<span>' + esc(st.rate_label) + '</span>' +
-              '</div>' +
-            '</div>'
-          );
+          return '<div class="stage-item"><div class="stage-top"><strong>' + esc(st.title) + '</strong><span class="kl-num">' + pct.toFixed(1) + '%</span></div><div class="stage-track"><div class="' + fillCls + '" style="width:' + Math.min(100, pct) + '%"></div></div><div class="kl-note-caption">' + Number(st.completed || 0).toLocaleString("en-US") + ' / ' + Number(st.total || 0).toLocaleString("en-US") + ' ' + esc(st.unit) + ' · ' + esc(st.rate_label) + '</div></div>';
         }).join("");
       });
   }

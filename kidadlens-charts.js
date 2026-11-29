@@ -60,7 +60,8 @@
     var bodyH = cfg.svgHeight || 260;
     var footerH = 44;
     var H = headerH + bodyH + footerH;
-    var font = "-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif";
+    var displayFont = "'Roboto Condensed', 'Helvetica Neue', Helvetica, Arial, sans-serif";
+    var font = "'Roboto', 'Helvetica Neue', Helvetica, Arial, sans-serif";
     return (
       '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ' +
       W +
@@ -77,23 +78,23 @@
       W +
       '" height="' +
       H +
-      '" fill="#ffffff" rx="10" />' +
+      '" fill="#ffffff" rx="4" />' +
       '<rect x="0" y="0" width="' +
       W +
       '" height="4" fill="#cfb87c" />' +
       '<text x="28" y="34" font-family="' +
       font +
-      '" font-size="11" font-weight="700" letter-spacing="1.1" fill="#7a6021">' +
+      '" font-size="11" font-weight="700" letter-spacing="1.1" fill="#8d7334">' +
       esc(cfg.eyebrow.toUpperCase()) +
       "</text>" +
       '<text x="28" y="60" font-family="' +
-      font +
-      '" font-size="20" font-weight="750" fill="#111214">' +
+      displayFont +
+      '" font-size="21" font-weight="700" fill="#111111">' +
       esc(cfg.title) +
       "</text>" +
       '<text x="28" y="80" font-family="' +
       font +
-      '" font-size="13" fill="#4b4f58">' +
+      '" font-size="13" fill="#565a5c">' +
       esc(cfg.subtitle) +
       "</text>" +
       '<g transform="translate(0,' +
@@ -107,12 +108,12 @@
       (W - 28) +
       '" y2="' +
       (headerH + bodyH + 6) +
-      '" stroke="#e5e2d9" stroke-width="1" />' +
+      '" stroke="#d8d8d8" stroke-width="1" />' +
       '<text x="28" y="' +
       (headerH + bodyH + 28) +
       '" font-family="' +
       font +
-      '" font-size="11.5" fill="#595e68">' +
+      '" font-size="11.5" fill="#565a5c">' +
       esc(PRIVACY_FOOT) +
       "</text>" +
       "</svg>"
@@ -250,7 +251,7 @@
   }
 
   function buildHorizontalBarsSvg(items, maxVal, formatVal) {
-    var font = "-apple-system, BlinkMacSystemFont, 'Inter', 'Helvetica Neue', Arial, sans-serif";
+    var font = "'Roboto', 'Helvetica Neue', Helvetica, Arial, sans-serif";
     var labelX = 28;
     var barX = 278;
     var barMaxW = 425;
@@ -267,7 +268,7 @@
           (y + 18) +
           '" font-family="' +
           font +
-          '" font-size="13.5" font-weight="600" fill="#111214">' +
+          '" font-size="13.5" font-weight="700" fill="#111111">' +
           esc(it.label) +
           "</text>" +
           (it.sub
@@ -277,7 +278,7 @@
               (y + 33) +
               '" font-family="' +
               font +
-              '" font-size="11" fill="#595e68">' +
+              '" font-size="11" fill="#565a5c">' +
               esc(it.sub) +
               "</text>"
             : "") +
@@ -287,14 +288,14 @@
           (y + 5) +
           '" width="' +
           barMaxW +
-          '" height="24" rx="5" fill="#f3f1ea" />' +
+          '" height="24" rx="3" fill="#f2f2f2" />' +
           '<rect x="' +
           barX +
           '" y="' +
           (y + 5) +
           '" width="' +
           w +
-          '" height="24" rx="5" fill="' +
+          '" height="24" rx="3" fill="' +
           it.color +
           '" />' +
           '<text x="' +
@@ -303,7 +304,7 @@
           (y + 22) +
           '" font-family="' +
           font +
-          '" font-size="13.5" font-weight="700" fill="#111214">' +
+          '" font-size="13.5" font-weight="700" fill="#111111">' +
           esc(formatVal(it.value, it)) +
           "</text>"
       );
@@ -316,12 +317,12 @@
     var safe = Number(hm.child_safe_superawesome_avg_cpm_usd || 10.72);
     var overall = Number(hm.overall_avg_cpm_usd || 6.27);
     var median = Number(hm.overall_median_cpm_usd || 4.55);
-    var gamb = Number(hm.gambling_advertiser_avg_cpm_usd || 0.76);
+    var gamb = Number(hm.gambling_advertiser_avg_cpm_usd || 0.36);
     var items = [
-      { label: "Kid-Safe Contextual (SuperAwesome)", sub: "COPPA-compliant · zero behavioral tracking", value: safe, color: "#067647" },
-      { label: "All Measured Kids’ Game Bids (Avg)", sub: fmtNum(hm.total_real_bids_analyzed || 1030) + " real bids · waterfall floors excluded", value: overall, color: "#111214" },
-      { label: "All Measured Kids’ Game Bids (Median)", sub: "Typical clearing price per 1,000 views", value: median, color: "#6e737d" },
-      { label: "Gambling & Betting Ads in Kids’ Games", sub: "Slipping into unguarded slots for pennies", value: gamb, color: "#b42318" },
+      { label: "Kid-Safe Contextual (SuperAwesome)", sub: "COPPA-safe · zero behavioral tracking", value: safe, color: "#065f46" },
+      { label: "All Measured Kids’ Game Bids (Avg)", sub: fmtNum(hm.total_real_bids_analyzed || 1030) + " real bids · waterfall floors excluded", value: overall, color: "#111111" },
+      { label: "All Measured Kids’ Game Bids (Median)", sub: "Typical clearing price per 1,000 views", value: median, color: "#565a5c" },
+      { label: "Gambling & Loan Ads in Kids’ Games", sub: "Winning unguarded slots for pennies", value: gamb, color: "#b71c1c" },
     ];
     var built = buildHorizontalBarsSvg(items, Math.max(safe, overall) * 1.12, function (v) {
       return fmtUsd(v) + " CPM";
@@ -329,8 +330,8 @@
     renderChartCard(el, {
       id: "chart-cpm-paradox",
       eyebrow: "The Kids’ Ad Economy · Real Auction Telemetry",
-      title: "Kid-safe contextual networks bid more than gambling ads inside kids’ games",
-      subtitle: "Average winning auction bid per 1,000 ad views (USD CPM) across verified kids’ game auctions.",
+      title: "Kid-safe ads pay 30× more than adult gambling and loan ads",
+      subtitle: "Average winning auction bid per 1,000 views (USD CPM) across verified kids’ game auctions.",
       innerSvg: built.svg,
       svgHeight: built.height,
       csvHeaders: ["segment", "detail", "cpm_usd"],
@@ -344,28 +345,28 @@
     var sum = (net && net.summary) || {};
     var cbf = sum.chains_by_fault || {};
     var obf = sum.occurrences_by_fault || {};
-    var ignored = Number(cbf.ignored_by_exchange_dsp || 55);
+    var ignored = Number(cbf.ignored_by_exchange_dsp || 60);
     var override = Number(cbf.false_flag_and_mediation_override || 10);
     var appOff = Number(cbf.false_or_missing_flag_by_app || 2);
     var total = Math.max(1, ignored + override + appOff);
     var items = [
       {
         label: "Exchange / SDK v13 Safety-Switch Trap",
-        sub: fmtNum(obf.ignored_by_exchange_dsp || 2357) + " verified deliveries · KI-001 (AppLovin)",
+        sub: fmtNum(obf.ignored_by_exchange_dsp || 3730) + " verified deliveries · KI-001 (AppLovin)",
         value: ignored,
-        color: "#b42318",
+        color: "#b71c1c",
       },
       {
         label: "Adult Key / Mediation Override",
         sub: fmtNum(obf.false_flag_and_mediation_override || 235) + " verified deliveries · KI-002 (Unity / Kayzen)",
         value: override,
-        color: "#8f7430",
+        color: "#8d7334",
       },
       {
-        label: "Child-Mode Explicit Leak / Flag Omitted",
+        label: "Toddler App Flag Left OFF",
         sub: fmtNum(obf.false_or_missing_flag_by_app || 3) + " verified deliveries · KI-003 (Google AdMob)",
         value: appOff,
-        color: "#175cd3",
+        color: "#0277bd",
       },
     ];
     var built = buildHorizontalBarsSvg(items, Math.max(ignored, override, appOff) * 1.15, function (v) {
@@ -374,8 +375,8 @@
     renderChartCard(el, {
       id: "chart-failure-modes",
       eyebrow: "COPPA Signal Forensics · Verified Fault Breakdown",
-      title: "Most inappropriate ads reach kids through broken exchange safety switches",
-      subtitle: "Verified ad delivery paths (" + total + " total) grouped by the exact technical point where child protection broke.",
+      title: "AppLovin’s missing child-safety switch drives 83% of verified bad-ad paths",
+      subtitle: "Verified ad delivery paths (" + total + " total) grouped by where child protection broke.",
       innerSvg: built.svg,
       svgHeight: built.height,
       csvHeaders: ["failure_mechanism", "context", "verified_paths", "share_pct"],
@@ -394,25 +395,25 @@
         label: "Google Play — Audience Audited",
         sub: fmtNum(gp.apps_scored || 150) + " of " + fmtNum(gp.apps_total || 494) + " core Android games scored",
         value: Number(gp.scored_audience_pct || 86.2),
-        color: "#111214",
+        color: "#111111",
       },
       {
         label: "Apple App Store — Audience Audited",
         sub: fmtNum(ap.apps_scored || 196) + " of " + fmtNum(ap.apps_total || 324) + " core iOS games scored",
         value: Number(ap.scored_audience_pct || 78.1),
-        color: "#52565e",
+        color: "#565a5c",
       },
       {
         label: "Google Play — Weighted Safety Score",
         sub: fmtNum(gp.coppa_flagged_apps || 117) + " apps with privacy flags · " + fmtNum(gp.confirmed_harmful_apps || 3) + " confirmed harmful",
         value: Number(gp.audience_weighted_score || 44),
-        color: "#8f7430",
+        color: "#8d7334",
       },
       {
         label: "Apple App Store — Weighted Safety Score",
         sub: fmtNum(ap.coppa_flagged_apps || 195) + " apps with privacy flags · " + fmtNum(ap.confirmed_harmful_apps || 8) + " confirmed harmful",
         value: Number(ap.audience_weighted_score || 49),
-        color: "#175cd3",
+        color: "#0277bd",
       },
     ];
     var built = buildHorizontalBarsSvg(items, 100, function (v, it) {
@@ -421,8 +422,8 @@
     renderChartCard(el, {
       id: "chart-store-comparison",
       eyebrow: "App Store Ecosystem Health · Google Play vs. Apple",
-      title: "Both kids’ app stores average below 50/100 on audience-weighted safety",
-      subtitle: "Share of core kids’ app audience scored so far and audience-weighted safety scores (0–100) across both stores.",
+      title: "Both kids’ app stores score below 50/100 on audience-weighted safety",
+      subtitle: "Share of core kids’ app audience scored so far and audience-weighted safety scores (0–100).",
       innerSvg: built.svg,
       svgHeight: built.height,
       csvHeaders: ["metric", "detail", "value"],
@@ -435,33 +436,33 @@
   function renderColoradoTiers(el, prog) {
     var ov = (prog && prog.overall) || {};
     var kp = (prog && prog.kpis) || {};
-    var covPct = Number(kp.co_kid_app_coverage_pct != null ? kp.co_kid_app_coverage_pct : (ov.co_kid_app_coverage_pct || 50.33));
+    var covPct = Number(kp.co_kid_app_coverage_pct != null ? kp.co_kid_app_coverage_pct : (ov.co_kid_app_coverage_pct || 93.94));
     var percSkips = kp.perceptual_skips_live != null ? kp.perceptual_skips_live : (ov.perceptual_skips_live || 125160);
     var coppaDone = kp.coppa_code_investigations_done != null ? kp.coppa_code_investigations_done : (ov.coppa_code_investigations_done || 294);
     var items = [
       {
         label: "Colorado Kid App Exposure Covered",
-        sub: "Weighted by Colorado child installs · Continuous 3-tier cycle",
+        sub: "Deduplicated across Android & iOS · Continuous 3-tier cycle",
         value: covPct,
-        color: "#067647",
+        color: "#065f46",
       },
       {
         label: "Exact + Visual Dedup Efficiency",
-        sub: fmtNum(percSkips) + " visual skips stretch fixed CU Boulder GPU capacity",
+        sub: fmtNum(percSkips) + " visual skips stretch fixed CU Boulder hardware",
         value: Number(ov.memo_short_circuit_pct || 73.1),
-        color: "#175cd3",
+        color: "#0277bd",
       },
       {
         label: "Core Apps Byte-Verified In-Game",
-        sub: fmtNum(ov.apps_byte_verified_exhaustive || 561) + " of 1,000 core apps @ 100% request/response parity",
+        sub: fmtNum(ov.apps_byte_verified_exhaustive || 561) + " of 1,000 core apps @ 100% wire parity",
         value: Math.round(((ov.apps_byte_verified_exhaustive || 561) / 1000) * 1000) / 10,
-        color: "#111214",
+        color: "#111111",
       },
       {
-        label: "Deep COPPA Binary Investigations",
+        label: "Deep COPPA Binary Audits",
         sub: fmtNum(coppaDone) + " static SDK & child-flag audits completed",
         value: Math.round((coppaDone / 1000) * 1000) / 10,
-        color: "#8f7430",
+        color: "#8d7334",
       },
     ];
     var built = buildHorizontalBarsSvg(items, 100, function (v) {
@@ -469,9 +470,9 @@
     });
     renderChartCard(el, {
       id: "chart-colorado-tiers",
-      eyebrow: "Responsible Local Inference · Colorado 3-Tier Coverage",
-      title: "Local university GPU screening stretches fixed compute across Colorado’s kids’ apps",
-      subtitle: "Live audit milestones powered by open-weights multimodal models running strictly on CU Boulder hardware.",
+      eyebrow: "Colorado 3-Tier Coverage · CU Boulder Lab",
+      title: "Deduplicated screening covers 93.9% of Colorado kids’ installs on university hardware",
+      subtitle: "Live audit milestones powered by open-weights multimodal review running strictly in Boulder.",
       innerSvg: built.svg,
       svgHeight: built.height,
       csvHeaders: ["metric", "detail", "percent"],

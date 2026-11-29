@@ -3,19 +3,23 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Open Datasets, Shareable Charts &amp; Codebook | KidAdLens (CU Boulder)</title>
-<meta name="description" content="Download publication-ready KidAdLens charts (PNG/SVG) and aggregate CSV/JSON research datasets with codebooks and BibTeX citations. No individual impression data released." />
+<title>Open Datasets & Shareable Charts (CC BY 4.0) | KidAdLens</title>
+<meta name="description" content="Download every verified finding, app-store safety score, IAB schain supply path, and auction CPM benchmark under CC BY 4.0—with zero individual impression data." />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="KidAdLens — University of Colorado Boulder" />
-<meta property="og:title" content="Open Datasets, Shareable Charts &amp; Codebook — KidAdLens" />
-<meta property="og:description" content="Pew-style shareable charts and 1-click aggregate CSV/JSON datasets from CU Boulder's KidAdLens audit. No individual impression data released." />
+<meta property="og:title" content="Open Research Datasets & Shareable Charts — KidAdLens (CU Boulder)" />
+<meta property="og:description" content="CC BY 4.0 aggregate CSV/JSON tables, codebook, BibTeX citation, and 1-click 2x PNG/SVG charts from CU Boulder CMDI." />
 <meta property="og:url" content="https://chrisjvargo.com/kidadlens/datasets.html" />
-<meta property="og:image" content="https://chrisjvargo.com/kidadlens/img/og/og-default.png" />
+<meta property="og:image" content="https://chrisjvargo.com/kidadlens/img/og/og-datasets.png" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Open Datasets &amp; Shareable Charts — KidAdLens (CU Boulder)" />
-<meta name="twitter:description" content="Download aggregate CSV/JSON datasets, academic codebooks, BibTeX citations, and 2x PNG charts. No individual impression data released." />
-<meta name="twitter:image" content="https://chrisjvargo.com/kidadlens/img/og/og-default.png" />
+<meta name="twitter:title" content="Open Research Datasets & Shareable Charts — KidAdLens (CU Boulder)" />
+<meta name="twitter:description" content="CC BY 4.0 aggregate CSV/JSON tables, codebook, BibTeX citation, and 1-click 2x PNG/SVG charts from CU Boulder CMDI." />
+<meta name="twitter:image" content="https://chrisjvargo.com/kidadlens/img/og/og-datasets.png" />
+<link rel="preload" href="fonts/roboto-condensed-700.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="fonts/roboto-400.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="fonts/roboto-700.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="stylesheet" href="kidadlens-editorial.css" />
+<script src="cu-shell.js" defer></script>
 <script src="kidadlens-charts.js" defer></script>
 <meta name="keywords" content="KidAdLens open datasets, kids app safety CSV download, COPPA research dataset, mobile ad CPM dataset, shareable child safety charts" />
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
@@ -28,181 +32,226 @@
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "DataCatalog", "name": "KidAdLens Public Research Datasets (CU Boulder CMDI)", "description": "Download publication-ready KidAdLens charts (PNG/SVG) and aggregate CSV/JSON research datasets with codebooks and BibTeX citations. No individual impression data released.", "url": "https://chrisjvargo.com/kidadlens/datasets.html", "creator": {"@type": "EducationalOrganization", "name": "KidAdLens — University of Colorado Boulder (CMDI / APRD)", "url": "https://chrisjvargo.com/kidadlens/", "email": "mailto:kidadlens@colorado.edu", "parentOrganization": {"@type": "CollegeOrUniversity", "name": "University of Colorado Boulder", "url": "https://www.colorado.edu/"}}, "license": "https://creativecommons.org/licenses/by/4.0/", "dataset": [{"@type": "Dataset", "name": "Verified Inappropriate Ads in Kids' Games", "license": "https://creativecommons.org/licenses/by/4.0/", "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://chrisjvargo.com/kidadlens/datasets/kidadlens_verified_findings.csv"}, {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://chrisjvargo.com/kidadlens/datasets/kidadlens_verified_findings.json"}]}, {"@type": "Dataset", "name": "Google Play & Apple App Store Kids' App Ecosystem Scorecard", "license": "https://creativecommons.org/licenses/by/4.0/", "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://chrisjvargo.com/kidadlens/datasets/kidadlens_app_store_scores.csv"}, {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://chrisjvargo.com/kidadlens/datasets/kidadlens_app_store_scores.json"}]}, {"@type": "Dataset", "name": "Kids' Ad Economy — Real Auction CPM Benchmarks", "license": "https://creativecommons.org/licenses/by/4.0/", "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://chrisjvargo.com/kidadlens/datasets/kidadlens_ad_economy_summary.csv"}, {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://chrisjvargo.com/kidadlens/datasets/kidadlens_ad_economy_summary.json"}]}, {"@type": "Dataset", "name": "COPPA Child-Safety Signal & Delivery Paths", "license": "https://creativecommons.org/licenses/by/4.0/", "distribution": [{"@type": "DataDownload", "encodingFormat": "text/csv", "contentUrl": "https://chrisjvargo.com/kidadlens/datasets/kidadlens_coppa_network_paths.csv"}, {"@type": "DataDownload", "encodingFormat": "application/json", "contentUrl": "https://chrisjvargo.com/kidadlens/datasets/kidadlens_coppa_network_paths.json"}]}]}</script>
 </head>
 <body class="kl-editorial">
+<a class="ucb-skip-link" href="#main-content">Skip to main content</a>
 
-<header class="kl-header">
-  <a class="kl-brand-link" href="index.html">
-    <span class="kl-brand-kicker">University of Colorado Boulder</span>
-    <span class="kl-brand-title">KidAdLens</span>
-  </a>
-  <nav class="kl-nav" aria-label="Primary navigation">
-    <a href="rate-my-device.html">Rate My Device</a>
-    <a href="safe-apps.html">Safe Apps</a>
-    <a href="app-stores.html">App Reviews</a>
-    <a href="stories.html">Investigations</a>
-    <a href="report.html">Report an Ad</a>
-    <details class="kl-nav-drop">
-      <summary>Research</summary>
-      <div class="kl-nav-menu kl-nav-menu-grouped" role="menu">
-        <div class="kl-nav-group" role="group" aria-label="Evidence and Telemetry">
-          <span class="kl-nav-group-title" role="presentation">Evidence &amp; Telemetry</span>
-          <a href="research.html" role="menuitem">Research Hub Overview</a>
-          <a href="index.html#gallery" role="menuitem">Verified Ad Gallery</a>
-          <a href="network.html" role="menuitem">COPPA &amp; Supply-Chain Trace</a>
-          <a href="economy.html" role="menuitem">Kids’ Ad Economy</a>
-        </div>
-        <div class="kl-nav-group" role="group" aria-label="Methodology and Coverage">
-          <span class="kl-nav-group-title" role="presentation">Methodology &amp; Coverage</span>
-          <a href="methods.html" role="menuitem">How It Works</a>
-          <a href="progress.html" role="menuitem">Live Colorado Coverage</a>
-        </div>
-        <div class="kl-nav-group" role="group" aria-label="Open Data and CU Boulder Lab">
-          <span class="kl-nav-group-title" role="presentation">Open Data &amp; CU Boulder Lab</span>
-          <a href="datasets.html" aria-current="page" role="menuitem">Open Datasets &amp; Charts</a>
-          <a href="who-we-are.html" role="menuitem">Who We Are (CMDI)</a>
-          <a href="alerts.html" role="menuitem">Parent Email Alerts</a>
-          <a href="api.html" role="menuitem">API Access</a>
-        <a href="support.html" role="menuitem">Support CU Boulder Research</a>
-        </div>
+<header class="kl-header ucb-header">
+  <div class="ucb-brand-bar">
+    <div class="ucb-brand-bar-inner">
+      <a class="ucb-campus-home" href="https://www.colorado.edu" target="_blank" rel="noopener noreferrer" aria-label="University of Colorado Boulder">
+        <img class="ucb-campus-logo" src="img/cu-boulder-logo-text-black.svg" alt="University of Colorado Boulder" width="224" height="21" />
+      </a>
+      <div class="ucb-brand-meta">
+        <a href="who-we-are.html">CMDI · APRD Lab</a>
+        <span aria-hidden="true">·</span>
+        <a href="datasets.html">Open Data (CC BY 4.0)</a>
       </div>
-    </details>
-  </nav>
+    </div>
+  </div>
+  <div class="ucb-unit-banner">
+    <div class="ucb-unit-banner-inner">
+      <a class="ucb-unit-link" href="index.html">
+        <span class="ucb-site-title">KidAdLens</span>
+        <span class="ucb-site-affiliation">College of Communication, Media, Design and Information</span>
+      </a>
+    </div>
+  </div>
+  <div class="ucb-nav-slot">
+    <div class="ucb-nav-bar">
+      <div class="ucb-nav-bar-inner">
+        <a class="ucb-sticky-brand" href="index.html" aria-label="KidAdLens Home">
+          <img src="img/cu-boulder-logo-text-white.svg" alt="" width="150" height="14" />
+          <span>KidAdLens</span>
+        </a>
+        <nav class="kl-nav" aria-label="Primary navigation">
+          <a href="rate-my-device.html">Rate My Device</a>
+          <a href="safe-apps.html">Safe Apps</a>
+          <a href="app-stores.html">App Reviews</a>
+          <a href="stories.html">Investigations</a>
+          <a href="report.html">Report an Ad</a>
+          <details class="kl-nav-drop">
+            <summary>Research</summary>
+            <div class="kl-nav-menu kl-nav-menu-grouped" role="menu">
+              <div class="kl-nav-group" role="group" aria-label="Evidence and Telemetry">
+                <span class="kl-nav-group-title" role="presentation">Evidence &amp; Telemetry</span>
+                <a href="research.html" role="menuitem">Research Hub Overview</a>
+                <a href="index.html#gallery" role="menuitem">Verified Ad Gallery</a>
+                <a href="network.html" role="menuitem">COPPA &amp; Supply-Chain Trace</a>
+                <a href="economy.html" role="menuitem">Kids’ Ad Economy</a>
+              </div>
+              <div class="kl-nav-group" role="group" aria-label="Methodology and Coverage">
+                <span class="kl-nav-group-title" role="presentation">Methodology &amp; Coverage</span>
+                <a href="methods.html" role="menuitem">How It Works</a>
+                <a href="progress.html" role="menuitem">Live Colorado Coverage</a>
+              </div>
+              <div class="kl-nav-group" role="group" aria-label="Open Data and CU Boulder Lab">
+                <span class="kl-nav-group-title" role="presentation">Open Data &amp; CU Boulder Lab</span>
+                <a href="datasets.html" aria-current="page" role="menuitem">Open Datasets &amp; Charts</a>
+                <a href="who-we-are.html" role="menuitem">Who We Are (CMDI)</a>
+                <a href="alerts.html" role="menuitem">Parent Email Alerts</a>
+                <a href="api.html" role="menuitem">API Access</a>
+        <a href="support.html" role="menuitem">Support CU Boulder Research</a>
+              </div>
+            </div>
+          </details>
+        </nav>
+      </div>
+    </div>
+  </div>
 </header>
-
-<main class="kl-wrap">
-  <section class="kl-hero" style="margin-bottom:2rem;">
-    <span class="kl-eyebrow">Open Data · Shareable Charts &amp; Codebook</span>
-    <h1>Shareable charts and open datasets for parents, reporters, and scholars.</h1>
-    <p class="kl-lead">
-      Save any chart below as a crisp PNG, SVG, or CSV with our source built in.
-      Download our open CSV and JSON tables with a plain-English codebook and ready-to-use citation.
-    </p>
-  </section>
-
-  <section class="kl-ethics-banner" aria-label="Public dataset scope and privacy boundary">
-    <strong style="display:block;margin-bottom:0.35rem;font-size:1.02rem;">Public-Data Boundary: No individual impression data.</strong>
-    <p style="margin:0;color:var(--ink-muted);font-size:0.94rem;">
-      Just as Pew Research Center withholds individual respondent records from public downloads, KidAdLens releases
-      <strong>no individual impression data</strong>, raw packet logs, device identifiers, or personally identifiable
-      telemetry. Every downloadable file below contains verified, reproducible aggregate findings at the app, creative,
-      ad-network, and auction-tier levels. Researchers seeking deeper longitudinal collaboration can
-      <a href="who-we-are.html#partnerships" style="color:var(--accent-blue);font-weight:700;">partner with our CU Boulder lab →</a>
-    </p>
-  </section>
-
-  <section class="kl-section" aria-label="Shareable infographics and key charts">
-    <div class="kl-section-head">
-      <h2>Shareable Charts &amp; Infographics</h2>
-      <p>Click <strong>PNG (2×)</strong> for slide decks or social media, <strong>SVG</strong> for print, <strong>CSV</strong> for R/Python/Excel, or <strong>Copy Cite</strong> for instant APA attribution.</p>
-    </div>
-
-    <div class="kl-chart-stack">
-      <div data-kl-chart="cpm-paradox"></div>
-      <div data-kl-chart="failure-modes"></div>
-      <div data-kl-chart="store-comparison"></div>
-      <div data-kl-chart="colorado-tiers"></div>
+<main id="main-content" class="kl-page-main">
+  <section class="kl-band kl-band--gold-light kl-band--compact" aria-label="Open datasets overview">
+    <div class="kl-container">
+      <div class="kl-hero kl-mb-1">
+        <span class="kl-eyebrow">Open Data · CC BY 4.0 · Shareable Charts</span>
+        <h1>Download every verified finding, store score, supply path, and auction bid.</h1>
+        <p class="kl-lead">Open CSV/JSON tables, codebook, and print-ready 2× charts built directly from our verified CU Boulder audit.</p>
+      </div>
+      <div class="rmd-shield-strip kl-mb-0" role="note" aria-label="Public dataset scope and privacy boundary">
+        <span><strong>Public-Data Privacy Boundary:</strong> No individual impression data, raw packet logs, or device IDs are released—verified aggregate findings only.</span>
+        <a href="who-we-are.html#partnerships">Partner for deeper research →</a>
+      </div>
     </div>
   </section>
 
-  <section class="kl-section" id="downloads" aria-label="Downloadable aggregate datasets">
-    <div class="kl-section-head">
-      <h2>1-Click Public Datasets &amp; Codebook (CC BY 4.0)</h2>
-      <p>Static, versioned aggregate files built directly from our verified CU Boulder audit pipeline—no account or paywall required.</p>
-    </div>
-
-    <div class="kl-table-wrap">
-      <table class="kl-data-table">
-        <thead>
-          <tr>
-            <th scope="col">Dataset</th>
-            <th scope="col">Unit of Analysis</th>
-            <th scope="col">Scope</th>
-            <th scope="col">Download</th>
-          </tr>
-        </thead>
-        <tbody id="datasets-tbody">
-          <tr>
-            <td><strong>Verified Inappropriate Ads in Kids’ Games</strong><br /><span class="kl-td-sub">Gambling, alcohol, cannabis, crypto, loan &amp; explicit creatives caught in child-rated apps</span></td>
-            <td>Unique verified creative card</td>
-            <td>No raw impression logs</td>
-            <td class="kl-dl-cell">
-              <a class="kl-dl-pill" href="datasets/kidadlens_verified_findings.csv" download>CSV</a>
-              <a class="kl-dl-pill" href="datasets/kidadlens_verified_findings.json" download>JSON</a>
-            </td>
-          </tr>
-          <tr>
-            <td><strong>Google Play &amp; Apple App Store Kids’ Scorecard</strong><br /><span class="kl-td-sub">App-level safety scores, COPPA privacy conduct flags, SDK density &amp; safe graduations</span></td>
-            <td>Mobile application</td>
-            <td>Aggregate app metrics</td>
-            <td class="kl-dl-cell">
-              <a class="kl-dl-pill" href="datasets/kidadlens_app_store_scores.csv" download>CSV</a>
-              <a class="kl-dl-pill" href="datasets/kidadlens_app_store_scores.json" download>JSON</a>
-            </td>
-          </tr>
-          <tr>
-            <td><strong>Kids’ Ad Economy — Auction CPM Benchmarks</strong><br /><span class="kl-td-sub">Real winning auction bids by ad network, format &amp; child-safety tier (waterfall floors excluded)</span></td>
-            <td>Network / format aggregate</td>
-            <td>No individual bid rows</td>
-            <td class="kl-dl-cell">
-              <a class="kl-dl-pill" href="datasets/kidadlens_ad_economy_summary.csv" download>CSV</a>
-              <a class="kl-dl-pill" href="datasets/kidadlens_ad_economy_summary.json" download>JSON</a>
-            </td>
-          </tr>
-          <tr>
-            <td><strong>COPPA Child-Safety Signal &amp; Per-Ad Supply Paths (IAB <code>schain</code>)</strong><br /><span class="kl-td-sub">Verified app → mediation → exchange → DSP routes with <code>app-ads.txt</code>, <code>sellers.json</code> legal entities, buyer seats, CDN/tracker hosts &amp; S2S opacity flags</span></td>
-            <td>Unique verified delivery path</td>
-            <td>Aggregate occurrence counts</td>
-            <td class="kl-dl-cell">
-              <a class="kl-dl-pill" href="datasets/kidadlens_coppa_network_paths.csv" download>CSV</a>
-              <a class="kl-dl-pill" href="datasets/kidadlens_coppa_network_paths.json" download>JSON</a>
-            </td>
-          </tr>
-        </tbody>
-      </table>
-    </div>
-
-    <div style="margin-top:1.1rem;display:flex;flex-wrap:wrap;gap:0.75rem;">
-      <a class="kl-btn-primary" href="datasets/kidadlens_codebook.md" download>Download Full Codebook (Markdown)</a>
-      <a class="kl-btn-secondary" href="datasets/kidadlens_citation.bib" download>Download BibTeX Citation (.bib)</a>
-      <a class="kl-btn-secondary" href="datasets/manifest.json">Inspect SHA-256 Manifest (JSON)</a>
-      <a class="kl-btn-secondary" href="methods.html">Read Plain-English Methodology</a>
+  <section class="kl-band kl-band--white" id="downloads" aria-label="Downloadable aggregate datasets">
+    <div class="kl-container">
+      <div class="kl-section-head kl-mb-1">
+        <h2>1-Click Public Datasets &amp; Codebook (CC BY 4.0)</h2>
+        <p>No account or paywall. Download straight into R, Python, or Excel.</p>
+      </div>
+      <div class="kl-table-wrap">
+        <table class="kl-data-table">
+          <thead>
+            <tr>
+              <th scope="col">Dataset</th>
+              <th scope="col">Unit of Analysis</th>
+              <th scope="col">Scope</th>
+              <th scope="col">Download</th>
+            </tr>
+          </thead>
+          <tbody id="datasets-tbody">
+            <tr>
+              <td><strong>Verified Adult Ads in Kids’ Games</strong><br /><span class="kl-td-sub">Gambling, alcohol, cannabis, crypto, loan &amp; explicit creatives caught in child-rated apps</span></td>
+              <td>Unique verified creative</td>
+              <td>No raw impression logs</td>
+              <td class="kl-dl-cell">
+                <a class="kl-dl-pill" href="datasets/kidadlens_verified_findings.csv" download>CSV</a>
+                <a class="kl-dl-pill" href="datasets/kidadlens_verified_findings.json" download>JSON</a>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Google Play &amp; Apple Kids’ App Scorecard</strong><br /><span class="kl-td-sub">App-level safety scores, COPPA conduct flags, SDK density &amp; safe graduations</span></td>
+              <td>Mobile app</td>
+              <td>Aggregate app metrics</td>
+              <td class="kl-dl-cell">
+                <a class="kl-dl-pill" href="datasets/kidadlens_app_store_scores.csv" download>CSV</a>
+                <a class="kl-dl-pill" href="datasets/kidadlens_app_store_scores.json" download>JSON</a>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Kids’ Ad Economy — Auction CPM Benchmarks</strong><br /><span class="kl-td-sub">Real winning auction bids by network, format &amp; child-safety tier</span></td>
+              <td>Network / format aggregate</td>
+              <td>No individual bid rows</td>
+              <td class="kl-dl-cell">
+                <a class="kl-dl-pill" href="datasets/kidadlens_ad_economy_summary.csv" download>CSV</a>
+                <a class="kl-dl-pill" href="datasets/kidadlens_ad_economy_summary.json" download>JSON</a>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>COPPA Signal &amp; Per-Ad Supply Paths (IAB <code>schain</code>)</strong><br /><span class="kl-td-sub">Verified app → mediation → exchange → DSP paths with <code>app-ads.txt</code> &amp; <code>sellers.json</code></span></td>
+              <td>Unique verified path</td>
+              <td>Aggregate occurrence counts</td>
+              <td class="kl-dl-cell">
+                <a class="kl-dl-pill" href="datasets/kidadlens_coppa_network_paths.csv" download>CSV</a>
+                <a class="kl-dl-pill" href="datasets/kidadlens_coppa_network_paths.json" download>JSON</a>
+              </td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+      <div class="kl-btn-row">
+        <a class="kl-btn-blue" href="datasets/kidadlens_codebook.md" download>Download Codebook (.md)</a>
+        <a class="kl-btn-ghost" href="datasets/kidadlens_citation.bib" download>Download BibTeX (.bib)</a>
+        <a class="kl-btn-ghost" href="datasets/manifest.json">SHA-256 Manifest (JSON)</a>
+        <a class="kl-btn-ghost" href="datasets/kidadlens_device_usb_scan.txt">Local USB Scanner Script</a>
+      </div>
     </div>
   </section>
 
-  <section class="kl-callout" aria-label="How to cite KidAdLens">
-    <span class="kl-eyebrow" style="color:var(--gold);">Academic &amp; Press Attribution</span>
-    <h2 style="margin-top:0.2rem;">How to cite these datasets and charts</h2>
-    <p id="kl-apa-text">
-      Vargo, C. J., &amp; Rahman, M. S. (2026). <em>KidAdLens Public Research Datasets: Children’s Mobile Advertising Safety &amp; COPPA Transparency</em> [Dataset]. University of Colorado Boulder, College of Communication, Media, Design and Information (CMDI). https://chrisjvargo.com/kidadlens/datasets.html
-    </p>
-    <div style="margin-top:1rem;display:flex;flex-wrap:wrap;gap:0.65rem;">
-      <button type="button" id="btn-copy-apa" class="kl-btn-gold">Copy APA Citation</button>
-      <a class="kl-btn-secondary" style="background:rgba(255,255,255,0.1);color:#fff;border-color:rgba(255,255,255,0.28);" href="who-we-are.html#partnerships">Request Deeper Partnership Data →</a>
+  <section class="kl-band kl-band--gray" aria-label="Shareable infographics and key charts">
+    <div class="kl-container">
+      <div class="kl-section-head kl-mb-1">
+        <h2>Shareable Chart &amp; Infographic Studio</h2>
+        <p>Export any chart as 2× PNG for slides, SVG for print, CSV for replication, or copy instant APA attribution.</p>
+      </div>
+      <div class="kl-chart-grid-2x2">
+        <div data-kl-chart="cpm-paradox"></div>
+        <div data-kl-chart="failure-modes"></div>
+        <div data-kl-chart="store-comparison"></div>
+        <div data-kl-chart="colorado-tiers"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="kl-band kl-band--black kl-band--compact" aria-label="How to cite KidAdLens">
+    <div class="kl-container">
+      <span class="kl-eyebrow">Academic &amp; Press Attribution</span>
+      <h2>Cite these datasets</h2>
+      <p id="kl-apa-text" class="kl-lead">
+        Vargo, C. J., &amp; Rahman, M. S. (2026). <em>KidAdLens Public Research Datasets: Children’s Mobile Advertising Safety &amp; COPPA Transparency</em> [Dataset]. University of Colorado Boulder, College of Communication, Media, Design and Information (CMDI). https://chrisjvargo.com/kidadlens/datasets.html
+      </p>
+      <div class="kl-btn-row">
+        <button type="button" id="btn-copy-apa" class="kl-btn-gold">Copy APA Citation</button>
+        <a class="kl-btn-ghost" href="who-we-are.html#partnerships">Request Custom Research Data →</a>
+      </div>
     </div>
   </section>
 </main>
-
-<footer class="kl-footer">
-  <div class="kl-footer-inner">
-    <div>University of Colorado Boulder · College of Communication, Media, Design and Information (CMDI) · KidAdLens · <a href="mailto:kidadlens@colorado.edu">kidadlens@colorado.edu</a></div>
-    <div class="kl-footer-links">
-      <a href="rate-my-device.html">Rate My Device</a>
-      <a href="index.html">Findings</a>
-      <a href="stories.html">Stories</a>
-      <a href="app-stores.html">App Stores</a>
-      <a href="network.html">COPPA Trace</a>
-      <a href="safe-apps.html">Safe Apps</a>
-      <a href="report.html">Report an Ad</a>
-      <a href="research.html">Research Hub</a>
-      <a href="economy.html">Ad Economy</a>
-      <a href="methods.html">How It Works</a>
-      <a href="progress.html">Progress</a>
-      <a href="alerts.html">Alerts</a>
-      <a href="datasets.html">Open Datasets</a>
-      <a href="who-we-are.html">Who We Are</a>
-      <a href="api.html">API Access</a>
+<footer class="kl-footer ucb-footer">
+  <div class="ucb-footer-utility">
+    <div class="ucb-footer-utility-inner">
+      <div class="kl-footer-links">
+        <a href="rate-my-device.html">Rate My Device</a>
+        <a href="index.html">Findings</a>
+        <a href="stories.html">Stories</a>
+        <a href="app-stores.html">App Stores</a>
+        <a href="network.html">COPPA Trace</a>
+        <a href="safe-apps.html">Safe Apps</a>
+        <a href="report.html">Report an Ad</a>
+        <a href="research.html">Research Hub</a>
+        <a href="economy.html">Ad Economy</a>
+        <a href="methods.html">How It Works</a>
+        <a href="progress.html">Progress</a>
+        <a href="alerts.html">Alerts</a>
+        <a href="datasets.html">Open Datasets</a>
+        <a href="who-we-are.html">Who We Are</a>
+        <a href="api.html">API Access</a>
       <a href="https://chrisjvargo.com/privacy">Privacy Policy</a>
       <a href="https://chrisjvargo.com/tos">Terms of Service</a>
       <a href="support.html">Support Us</a>
+      </div>
+    </div>
+  </div>
+  <div class="ucb-footer-main">
+    <div>
+      <p class="ucb-footer-unit-title">KidAdLens · Independent Children’s Digital Media Audit</p>
+      <address class="ucb-footer-addr">
+        Department of Advertising, Public Relations and Design (APRD)<br />
+        College of Communication, Media, Design and Information (CMDI)<br />
+        University of Colorado Boulder · CASE Building, UCB 200 · 1725 Euclid Ave., Boulder, CO 80309<br />
+        <a href="mailto:kidadlens@colorado.edu">kidadlens@colorado.edu</a>
+      </address>
+    </div>
+    <div class="ucb-footer-campus">
+      <img class="ucb-be-boulder-img" src="img/be-boulder-white.svg" alt="Be Boulder." width="175" height="31" loading="lazy" />
+      <div class="ucb-footer-cu-name">University of Colorado Boulder</div>
+      <div class="ucb-footer-legal">
+        &copy; Regents of the University of Colorado<br />
+        <a href="https://www.colorado.edu/about/privacy-statement" target="_blank" rel="noopener noreferrer">Privacy</a> &bull;
+        <a href="https://www.colorado.edu/about/legal-trademarks" target="_blank" rel="noopener noreferrer">Legal &amp; Trademarks</a> &bull;
+        <a href="https://www.colorado.edu/map" target="_blank" rel="noopener noreferrer">Campus Map</a> &bull;
+        <a href="https://www.colorado.edu/accessibility" target="_blank" rel="noopener noreferrer">Accessibility</a>
+      </div>
     </div>
   </div>
 </footer>
