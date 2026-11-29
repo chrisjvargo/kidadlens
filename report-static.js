@@ -3,6 +3,15 @@
   var form = document.getElementById("kl-tip-form");
   var receipt = document.getElementById("tip-receipt");
   if (!form) return;
+  try {
+    var qs = new URLSearchParams(window.location.search);
+    var qApp = (qs.get("app") || "").trim();
+    var qPlat = (qs.get("platform") || "").trim().toLowerCase();
+    var appEl = document.getElementById("tip-app-name");
+    var platEl = document.getElementById("tip-platform");
+    if (qApp && appEl && !appEl.value) appEl.value = qApp.slice(0, 160);
+    if (qPlat && platEl && !platEl.value && ["ios", "android", "fire", "web", "other"].indexOf(qPlat) >= 0) platEl.value = qPlat;
+  } catch (_e) {}
   form.addEventListener("submit", function (ev) {
     ev.preventDefault();
     var app = (document.getElementById("tip-app-name") || {}).value || "Kids' App";
