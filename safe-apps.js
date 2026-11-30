@@ -46,10 +46,20 @@
     return parsed.monthName + " " + parsed.year;
   }
 
-  function formatRibbonLabel(ym, fallbackAsOf) {
+  function formatRibbonParts(ym, fallbackAsOf) {
     var parsed = parseYearMonth(ym, fallbackAsOf);
-    if (!parsed) return "Kid Ad Lens certified";
-    return "Kid Ad Lens certified " + parsed.monthName + " and " + parsed.year;
+    if (!parsed) {
+      return {
+        aria: "Kid Ad Lens certified",
+        top: "★ Kid Ad Lens ★",
+        bottom: "Certified Safe"
+      };
+    }
+    return {
+      aria: "Kid Ad Lens certified " + parsed.monthName + " and " + parsed.year,
+      top: "★ Kid Ad Lens ★",
+      bottom: "Certified " + parsed.monthName + " and " + parsed.year
+    };
   }
 
   function nextRenewalMonth(ym, fallbackAsOf) {
@@ -99,7 +109,7 @@
     }
     return (
       '<div class="kl-safe-app-icon-wrap">' +
-        '<img class="kl-safe-app-icon" src="' + esc(primary) + '" alt="' + esc(entry.name || "App") + ' icon" width="180" height="180" loading="lazy"' +
+        '<img class="kl-safe-app-icon" src="' + esc(primary) + '" alt="' + esc(entry.name || "App") + ' icon" width="280" height="280" loading="lazy"' +
           (fallback ? ' data-fallback-src="' + esc(fallback) + '"' : "") +
           ' data-initial="' + initial + '" />' +
       "</div>"
@@ -191,7 +201,7 @@
     grid.innerHTML = apps.map(function (entry) {
       var reviewed = Number(entry.creatives_reviewed || 0).toLocaleString("en-US");
       var certMonth = formatYearMonth(entry.certification_month, asOf);
-      var ribbonText = formatRibbonLabel(entry.certification_month, asOf);
+      var ribbon = formatRibbonParts(entry.certification_month, asOf);
       var renewMonth = nextRenewalMonth(entry.certification_month, asOf);
       var ageBand = inferAgeBand(entry);
       var href = storeLink(entry);
@@ -201,8 +211,11 @@
 
       return (
         '<article class="kl-safe-app-card">' +
-          '<div class="kl-safe-ribbon-corner" aria-label="' + esc(ribbonText) + '">' +
-            '<span class="kl-safe-ribbon-band">' + esc(ribbonText) + "</span>" +
+          '<div class="kl-safe-ribbon-corner" aria-label="' + esc(ribbon.aria) + '">' +
+            '<span class="kl-safe-ribbon-band">' +
+              '<span class="kl-safe-ribbon-top">' + esc(ribbon.top) + "</span>" +
+              '<span class="kl-safe-ribbon-date">' + esc(ribbon.bottom) + "</span>" +
+            "</span>" +
           "</div>" +
           '<div class="kl-safe-app-top">' +
             renderIcon(entry, manifest) +
