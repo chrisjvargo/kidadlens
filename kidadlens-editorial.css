@@ -731,20 +731,22 @@ body.kl-editorial {
 }
 
 
-.kl-spec-grid {
+dl.kl-spec-grid {
   margin: 0;
-  padding: 0.58rem 0.68rem;
+  padding: 0.62rem 0.72rem;
   background: #ffffff;
   border: 1px solid var(--border);
   border-radius: 10px;
   display: grid;
-  gap: 0.38rem;
+  grid-template-columns: 1fr;
+  gap: 0.44rem;
 }
 .kl-spec-row {
   display: grid;
-  grid-template-columns: 46px minmax(0, 1fr);
+  grid-template-columns: 52px minmax(0, 1fr);
   align-items: baseline;
-  gap: 0.42rem;
+  gap: 0.5rem;
+  min-width: 0;
 }
 .kl-spec-row dt {
   font-size: 0.64rem;
@@ -752,21 +754,29 @@ body.kl-editorial {
   text-transform: uppercase;
   letter-spacing: 0.05em;
   color: var(--ink-subtle);
+  white-space: nowrap;
 }
 .kl-spec-row dd {
   margin: 0;
   font-size: 0.8rem;
-  line-height: 1.3;
+  line-height: 1.32;
   color: var(--ink);
   font-weight: 560;
-  overflow-wrap: anywhere;
+  min-width: 0;
+  overflow-wrap: break-word;
+}
+.kl-spec-row.is-fault {
+  grid-column: 1 / -1;
+  align-items: center;
+  padding-bottom: 0.42rem;
+  border-bottom: 1px solid #f0e4e4;
 }
 .kl-spec-row.is-fault dd {
   color: #9a1b1b;
   font-weight: 700;
   display: flex;
   align-items: center;
-  gap: 0.36rem;
+  gap: 0.4rem;
 }
 .kl-fault-dot {
   width: 7px;
@@ -2120,7 +2130,7 @@ body.kl-editorial {
 }
 
 
-.kl-spec-grid {
+div.kl-spec-grid {
   display: grid;
   grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 0.5rem;
@@ -2175,7 +2185,7 @@ body.kl-editorial {
 
 @media (max-width: 860px) {
   .kl-schain-viz-grid { grid-template-columns: 1fr; }
-  .kl-spec-grid { grid-template-columns: 1fr; }
+  div.kl-spec-grid { grid-template-columns: 1fr; }
 }
 
 .kl-schain-bar {
