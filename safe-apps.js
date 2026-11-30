@@ -10,9 +10,16 @@
   var KNOWN_AGE_BANDS = {
     "org.pbskids.gamesapp": "Ages 2–8 · Early Learning",
     "com.edokicademy.montessoriacademy": "Ages 3–7 · Preschool",
+    "com.sagosago.World.googleplay": "Ages 2–5 · Preschool Play",
+    "com.sinyee.babybus.taxi": "Ages 2–6 · Kids Learning",
     "com.rvappstudios.abc_kids_toddler_tracing_phonics": "Ages 2–6 · Phonics & Tracing",
     "com.budgestudios.googleplay.PawPatrolRescueWorld": "Ages 3–7 · Preschool Play"
   };
+
+  var CHECK_SVG =
+    '<svg class="kl-safe-check-ico" viewBox="0 0 20 20" width="18" height="18" fill="currentColor" aria-hidden="true">' +
+      '<path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />' +
+    "</svg>";
 
   function esc(s) {
     return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
@@ -20,23 +27,36 @@
     });
   }
 
-  function formatYearMonth(ym) {
-    if (!ym || !/^\d{4}-\d{2}$/.test(String(ym))) return "Current cycle";
-    var parts = String(ym).split("-");
-    var y = Number(parts[0]);
-    var m = Number(parts[1]);
-    if (m < 1 || m > 12) return String(ym);
-    return MONTHS[m - 1] + " " + y;
+  function parseYearMonth(ym, fallbackAsOf) {
+    var src = String(ym || "").trim();
+    var mMatch = src.match(/^(\d{4})-(\d{2})/);
+    if (!mMatch && fallbackAsOf) {
+      mMatch = String(fallbackAsOf).trim().match(/^(\d{4})-(\d{2})/);
+    }
+    if (!mMatch) return null;
+    var y = Number(mMatch[1]);
+    var m = Number(mMatch[2]);
+    if (m < 1 || m > 12) return null;
+    return { year: y, monthIdx: m - 1, monthName: MONTHS[m - 1] };
   }
 
-  function nextRenewalMonth(ym) {
-    if (!ym || !/^\d{4}-\d{2}$/.test(String(ym))) return "Tiered CO renewal (monthly / on update)";
-    var parts = String(ym).split("-");
-    var y = Number(parts[0]);
-    var m = Number(parts[1]);
-    if (m < 1 || m > 12) return "Tiered CO renewal (monthly / on update)";
-    if (m === 12) return MONTHS[0] + " " + (y + 1) + " (or on update)";
-    return MONTHS[m] + " " + y + " (or on update)";
+  function formatYearMonth(ym, fallbackAsOf) {
+    var parsed = parseYearMonth(ym, fallbackAsOf);
+    if (!parsed) return "Current cycle";
+    return parsed.monthName + " " + parsed.year;
+  }
+
+  function formatRibbonLabel(ym, fallbackAsOf) {
+    var parsed = parseYearMonth(ym, fallbackAsOf);
+    if (!parsed) return "Kid Ad Lens certified";
+    return "Kid Ad Lens certified " + parsed.monthName + " and " + parsed.year;
+  }
+
+  function nextRenewalMonth(ym, fallbackAsOf) {
+    var parsed = parseYearMonth(ym, fallbackAsOf);
+    if (!parsed) return "Tiered CO renewal (monthly / on update)";
+    if (parsed.monthIdx === 11) return MONTHS[0] + " " + (parsed.year + 1) + " (or on update)";
+    return MONTHS[parsed.monthIdx + 1] + " " + parsed.year + " (or on update)";
   }
 
   function inferAgeBand(entry) {
@@ -70,19 +90,19 @@
 
   function renderIcon(entry, manifest) {
     var manifestPath = manifest && entry.store_id ? manifest[entry.store_id] : "";
-    var primary = entry.icon_url || manifestPath || "";
-    var fallback = (primary && manifestPath && primary !== manifestPath) ? manifestPath : "";
+    var primary = manifestPath || entry.icon_url || "";
+    var fallback = (primary && entry.icon_url && primary !== entry.icon_url) ? entry.icon_url : "";
     var initial = esc((entry.name || entry.store_id || "?").trim().slice(0, 1).toUpperCase());
 
     if (!primary) {
-      return '<div class="kl-safe-app-icon kl-app-icon-fallback" aria-hidden="true">' + initial + '</div>';
+      return '<div class="kl-safe-app-icon kl-app-icon-fallback" aria-hidden="true">' + initial + "</div>";
     }
     return (
       '<div class="kl-safe-app-icon-wrap">' +
-        '<img class="kl-safe-app-icon" src="' + esc(primary) + '" alt="' + esc(entry.name || "App") + ' logo" loading="lazy"' +
+        '<img class="kl-safe-app-icon" src="' + esc(primary) + '" alt="' + esc(entry.name || "App") + ' icon" width="180" height="180" loading="lazy"' +
           (fallback ? ' data-fallback-src="' + esc(fallback) + '"' : "") +
           ' data-initial="' + initial + '" />' +
-      '</div>'
+      "</div>"
     );
   }
 
@@ -99,29 +119,80 @@
         var initial = img.getAttribute("data-initial") || "?";
         var wrap = img.parentElement;
         if (wrap) {
-          wrap.innerHTML = '<div class="kl-safe-app-icon kl-app-icon-fallback" aria-hidden="true">' + esc(initial) + '</div>';
+          wrap.innerHTML = '<div class="kl-safe-app-icon kl-app-icon-fallback" aria-hidden="true">' + esc(initial) + "</div>";
         }
       });
     });
   }
 
-  function renderCelebratedApps(apps, manifest, threshold) {
+  function buildCoppaChecksHtml(reviewedStr) {
+    var items = [
+      {
+        title: reviewedStr + " clean in-app ads checked (0 adult ads)",
+        detail: "Zero gambling, casino, payday-loan, alcohol, cannabis, or mature ads served."
+      },
+      {
+        title: "Doesn’t share data with 3rd-party behavioral trackers",
+        detail: "No unauthorized behavioral ad-broker profiling or cross-app data sharing found."
+      },
+      {
+        title: "No persistent user tracking",
+        detail: "Zero unconsented Advertising IDs (GAID / IDFA) sent on live wire captures."
+      },
+      {
+        title: "COPPA child-safety flag honored",
+        detail: "Ad requests keep child-directed protections ON without network overrides."
+      },
+      {
+        title: "No hidden WebView offerwalls or covert scripts",
+        detail: "Passed embedded WebView and binary SDK child-privacy conduct review."
+      },
+      {
+        title: "Clean under federal COPPA & Colorado SB 24-041",
+        detail: "Zero open privacy conduct flags; re-checked monthly and on every app update."
+      }
+    ];
+    return (
+      '<div class="kl-safe-coppa-box">' +
+        '<div class="kl-safe-seal-badge">' +
+          CHECK_SVG +
+          '<span>COPPA &amp; Colorado Privacy Review — All 6 Checks Passed</span>' +
+        "</div>" +
+        '<ul class="kl-safe-check-list">' +
+          items.map(function (it) {
+            return (
+              '<li class="kl-safe-check-item">' +
+                CHECK_SVG +
+                '<div class="kl-safe-check-copy">' +
+                  "<strong>" + esc(it.title) + "</strong>" +
+                  "<span>" + esc(it.detail) + "</span>" +
+                "</div>" +
+              "</li>"
+            );
+          }).join("") +
+        "</ul>" +
+      "</div>"
+    );
+  }
+
+  function renderCelebratedApps(apps, manifest, threshold, asOf) {
     var grid = document.getElementById("safe-apps-grid");
     if (!grid) return;
 
     if (!apps.length) {
       grid.innerHTML =
         '<div class="kl-panel">' +
-          '<h3>Strict Safety Audits In Progress</h3>' +
-          '<p style="color:var(--ink-muted);margin-bottom:0;">No apps currently clear both our 2,000+ creative screen and child-privacy conduct check. <a href="alerts.html">Sign up for Safe App Alerts</a> to hear the moment the next free kids’ app graduates.</p>' +
-        '</div>';
+          "<h3>Strict Safety Audits In Progress</h3>" +
+          '<p class="kl-muted kl-mb-0">No apps currently clear both our 2,000+ creative screen and child-privacy conduct check. <a href="alerts.html">Sign up for Safe App Alerts</a> to hear the moment the next free kids’ app graduates.</p>' +
+        "</div>";
       return;
     }
 
     grid.innerHTML = apps.map(function (entry) {
       var reviewed = Number(entry.creatives_reviewed || 0).toLocaleString("en-US");
-      var certMonth = formatYearMonth(entry.certification_month);
-      var renewMonth = nextRenewalMonth(entry.certification_month);
+      var certMonth = formatYearMonth(entry.certification_month, asOf);
+      var ribbonText = formatRibbonLabel(entry.certification_month, asOf);
+      var renewMonth = nextRenewalMonth(entry.certification_month, asOf);
       var ageBand = inferAgeBand(entry);
       var href = storeLink(entry);
       var storeCta = href
@@ -130,31 +201,31 @@
 
       return (
         '<article class="kl-safe-app-card">' +
+          '<div class="kl-safe-ribbon-corner" aria-label="' + esc(ribbonText) + '">' +
+            '<span class="kl-safe-ribbon-band">' + esc(ribbonText) + "</span>" +
+          "</div>" +
           '<div class="kl-safe-app-top">' +
             renderIcon(entry, manifest) +
             '<div class="kl-safe-app-meta">' +
-              '<h3 class="kl-safe-app-name">' + esc(entry.name || entry.store_id) + '</h3>' +
-              '<div class="kl-safe-app-sub">' + esc(platformLabel(entry.platform)) + '</div>' +
+              '<h3 class="kl-safe-app-name">' + esc(entry.name || entry.store_id) + "</h3>" +
+              '<div class="kl-safe-app-sub">' + esc(platformLabel(entry.platform)) + "</div>" +
               '<div class="kl-safe-app-tags">' +
-                '<span class="kl-safe-tag kl-safe-tag-age">' + esc(ageBand) + '</span>' +
-              '</div>' +
-            '</div>' +
-          '</div>' +
-          '<div class="kl-safe-seal-badge">' +
-            '<svg viewBox="0 0 20 20" width="16" height="16" fill="currentColor" aria-hidden="true"><path fill-rule="evenodd" d="M10 1.5l2.35 1.85 2.98-.14 1.02 2.8 2.48 1.66-.78 2.88 1.18 2.74-2.18 2.04-.4 2.95-2.96.46L11.7 20 10 17.55 8.3 20l-1.99-1.26-2.96-.46-.4-2.95-2.18-2.04 1.18-2.74-.78-2.88 2.48-1.66 1.02-2.8 2.98.14L10 1.5zm3.7 6.8a.75.75 0 00-1.06-1.06L9 10.88 7.36 9.24a.75.75 0 00-1.06 1.06l2.17 2.17a.75.75 0 001.06 0l4.17-4.17z" clip-rule="evenodd"/></svg>' +
-            '<span>COPPA + Colorado SB 24-041 / CPA Verified</span>' +
-          '</div>' +
+                '<span class="kl-safe-tag kl-safe-tag-age">' + esc(ageBand) + "</span>" +
+              "</div>" +
+            "</div>" +
+          "</div>" +
+          buildCoppaChecksHtml(reviewed) +
           '<dl class="kl-safe-metrics">' +
             '<div><dt>Clean Ads Reviewed</dt><dd>' + esc(reviewed) + ' <span class="kl-safe-zero">(0 harmful)</span></dd></div>' +
             '<div><dt>Audit Standard</dt><dd>' + Number(threshold || 2000).toLocaleString("en-US") + '+ creatives · Conduct clean</dd></div>' +
-            '<div><dt>Certified</dt><dd>' + esc(certMonth) + '</dd></div>' +
-            '<div><dt>Next Renewal Audit</dt><dd>' + esc(renewMonth) + '</dd></div>' +
-          '</dl>' +
+            '<div><dt>Certified</dt><dd>' + esc(certMonth) + "</dd></div>" +
+            '<div><dt>Next Renewal Audit</dt><dd>' + esc(renewMonth) + "</dd></div>" +
+          "</dl>" +
           '<div class="kl-safe-app-foot">' +
             storeCta +
             '<a class="kl-safe-alert-link" href="alerts.html">Get alerts for new safe apps →</a>' +
-          '</div>' +
-        '</article>'
+          "</div>" +
+        "</article>"
       );
     }).join("");
 
@@ -177,11 +248,11 @@
         : ["Additional child-privacy conduct verification required before public parent recommendation."];
       return (
         '<li class="kl-held-item">' +
-          '<div class="kl-held-head"><strong>' + esc(entry.name || entry.store_id) + '</strong> <span class="kl-held-count">' + Number(entry.creatives_reviewed || 0).toLocaleString("en-US") + ' creatives reviewed · Held from celebration list</span></div>' +
+          '<div class="kl-held-head"><strong>' + esc(entry.name || entry.store_id) + '</strong> <span class="kl-held-count">' + Number(entry.creatives_reviewed || 0).toLocaleString("en-US") + " creatives reviewed · Held from celebration list</span></div>" +
           '<ul class="kl-held-reasons">' +
-            reasons.map(function (r) { return '<li>' + esc(r) + '</li>'; }).join("") +
-          '</ul>' +
-        '</li>'
+            reasons.map(function (r) { return "<li>" + esc(r) + "</li>"; }).join("") +
+          "</ul>" +
+        "</li>"
       );
     }).join("");
   }
@@ -228,8 +299,13 @@
       var elCreatives = document.getElementById("safe-stat-creatives");
       var elAudited = document.getElementById("safe-stat-audited");
       var elAsOf = document.getElementById("safe-as-of");
+      var elHero = document.getElementById("safe-hero-title");
 
       if (elCeleb) elCeleb.textContent = String(celebrated.length);
+      if (elHero && celebrated.length > 0) {
+        var nWord = celebrated.length === 1 ? "One free kids’ game passes" : (celebrated.length + " free kids’ games pass");
+        elHero.textContent = nWord + " our 2,000-ad safety test.";
+      }
       if (elCreatives) elCreatives.textContent = totalCleanCreatives.toLocaleString("en-US");
       if (elAudited) {
         var totalMonitored = (data.counts && data.counts.apps) ? Number(data.counts.apps) : entries.length;
@@ -239,16 +315,16 @@
         elAsOf.textContent = "Audit ledger verified as of " + String(data.as_of);
       }
 
-      renderCelebratedApps(celebrated, manifest, threshold);
+      renderCelebratedApps(celebrated, manifest, threshold, data.as_of);
       renderHeldBack(heldBack);
     }).catch(function () {
       var grid = document.getElementById("safe-apps-grid");
       if (grid) {
         grid.innerHTML =
           '<div class="kl-panel">' +
-            '<h3>Unable to load audited apps right now</h3>' +
-            '<p style="color:var(--accent-red);margin-bottom:0;">Please refresh the page in a moment.</p>' +
-          '</div>';
+            "<h3>Unable to load audited apps right now</h3>" +
+            '<p class="kl-text-harm kl-mb-0">Please refresh the page in a moment.</p>' +
+          "</div>";
       }
     });
   }

@@ -524,7 +524,7 @@
         ? '<p class="kl-note-caption">Queued in our 1,000-app audit—grey tiles update automatically as new runs complete.</p>'
         : '') +
       '<div class="kl-btn-row kl-mt-1">' +
-        '<a class="kl-btn-gold" href="rate-my-device.html">Check on My Kid’s Device →</a>' +
+        '<a class="kl-btn-gold" href="report.html?app=' + encodeURIComponent(a.n || a.id) + '&platform=' + encodeURIComponent(a.p || "") + '">Report an Ad in This App →</a>' +
         '<a class="kl-btn-ghost" href="report.html?app=' + encodeURIComponent(a.n || a.id) + '&platform=' + encodeURIComponent(a.p || "ios") + '">Report an Ad</a>' +
       '</div>';
 
@@ -758,7 +758,25 @@
       (doc.tiers || []).forEach(function (t) { TIER_MAP[t.id] = t; });
       (doc.apps || []).forEach(function (a) { APP_BY_UID[appUid(a)] = a; });
       bindControls();
-      renderAll();
+      try {
+        var qs = new URLSearchParams(window.location.search);
+        var qParam = (qs.get("q") || "").trim();
+        var appParam = (qs.get("app") || "").trim();
+        if (qParam) {
+          STATE.query = qParam.toLowerCase();
+          var sEl = document.getElementById("as-search");
+          if (sEl) sEl.value = qParam;
+        }
+        renderAll();
+        if (appParam) {
+          var targetApp = APP_BY_UID[appParam] || (doc.apps || []).find(function (x) {
+            return String(x.id || "").toLowerCase() === appParam.toLowerCase();
+          });
+          if (targetApp) openDrawer(targetApp);
+        }
+      } catch (_e) {
+        renderAll();
+      }
     })
     .catch(function () {
       var g = document.getElementById("as-stage-grid");

@@ -20,10 +20,12 @@
 <link rel="preload" href="fonts/roboto-700.woff2" as="font" type="font/woff2" crossorigin />
 <link rel="stylesheet" href="kidadlens-editorial.css" />
 <script src="cu-shell.js" defer></script>
+<script src="app-search.js" defer></script>
 <script src="kidadlens-charts.js" defer></script>
 <meta name="keywords" content="Colorado kids app coverage, COPPA code investigations, KidAdLens audit progress" />
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
 <meta name="referrer" content="strict-origin-when-cross-origin" />
+<meta name="kl-mirror-mode" content="static" />
 <link rel="canonical" href="https://chrisjvargo.com/kidadlens/progress.html" />
 <link rel="alternate" type="text/plain" title="LLMs Context" href="https://chrisjvargo.com/kidadlens/llms.txt" />
 <link rel="sitemap" type="application/xml" href="https://chrisjvargo.com/kidadlens/sitemap.xml" />
@@ -62,7 +64,6 @@
           <span>KidAdLens</span>
         </a>
         <nav class="kl-nav" aria-label="Primary navigation">
-          <a href="rate-my-device.html">Rate My Device</a>
           <a href="safe-apps.html">Safe Apps</a>
           <a href="app-stores.html">App Reviews</a>
           <a href="stories.html">Investigations</a>
@@ -93,6 +94,19 @@
             </div>
           </details>
         </nav>
+        <div class="kl-nav-search-wrap" data-kl-app-search>
+          <form class="kl-nav-search" role="search" action="app-stores.html" method="get">
+            <label class="kl-sr-only" for="kl-global-app-search">Search for an app</label>
+            <input id="kl-global-app-search" class="kl-nav-search-input" type="search" name="q" placeholder="Search for an app" autocomplete="off" spellcheck="false" aria-label="Search for an app" aria-controls="kl-nav-search-panel" />
+            <button type="submit" class="kl-nav-search-btn" aria-label="Search for an app">
+              <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true" focusable="false">
+                <circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="2" />
+                <line x1="12.7" y1="12.7" x2="17.5" y2="17.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+              </svg>
+            </button>
+          </form>
+          <div id="kl-nav-search-panel" class="kl-nav-search-panel" role="region" aria-label="App search results" hidden></div>
+        </div>
       </div>
     </div>
   </div>
@@ -207,7 +221,6 @@
   <div class="ucb-footer-utility">
     <div class="ucb-footer-utility-inner">
       <div class="kl-footer-links">
-        <a href="rate-my-device.html">Rate My Device</a>
         <a href="index.html">Findings</a>
         <a href="stories.html">Stories</a>
         <a href="app-stores.html">App Stores</a>
