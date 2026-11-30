@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-stories/1",
-  "generated_utc": "2026-11-30T05:28:43Z",
+  "generated_utc": "2026-11-30T06:05:20Z",
   "public_base_url": "https://chrisjvargo.com/kidadlens",
   "lead_story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
   "stories": [
@@ -88,6 +88,128 @@
           ]
         }
       ],
+      "visuals": {
+        "lead_illustration": {
+          "src": "img/stories/story-001-hero.webp",
+          "width": 1200,
+          "height": 675,
+          "alt": "Editorial illustration showing a snapped emerald child-safety toggle lever on a dark ad chute pouring casino chips, dice, and playing cards toward a child’s puzzle-block tablet.",
+          "caption": "AppLovin operates a working child-safety kill switch on its ad server—but deleted the developer API needed to flip it in SDK v13, leaving Apple 4+ games exposed to open-exchange adult demand.",
+          "credit": "Editorial illustration · KidAdLens / CU Boulder CMDI"
+        },
+        "fair_use_exhibits": {
+          "figure_num": "Exhibit A",
+          "title": "Real gambling ads caught inside Apple 4+ kids’ games",
+          "subtitle": "Unaltered ad creatives captured on CU Boulder lab devices via AppLovin Exchange and reproduced under journalistic fair use.",
+          "fair_use_note": "Fair-use journalistic exhibits · Every capture carries a verifiable SHA-256 receipt in our public evidence ledger.",
+          "items": [
+            {
+              "label": "Exhibit A1 · 21+ Sports Betting in Apple 4+ Game",
+              "brand": "Novig",
+              "harm_badge": "21+ Sports Betting",
+              "app_title": "Block Out! - Color Sort Puzzle",
+              "app_icon": "img/apps/com.grandgames.catblockjam.webp",
+              "age_rating": "Apple 4+",
+              "image_path": "img/creatives/8844f26c7375afcc534f91087f1f33c95738eced7dba2dcf1aac3b5acc6b26ab.jpg",
+              "meta_badge": "$97.51 CPM · Moloco DSP",
+              "caption": "Byte-verified Novig sportsbook ad captured inside Apple 4+ puzzle game Block Out! via AppLovin Exchange (SDK v13 omitted child flag).",
+              "trace_href": "network.html?card=prog_8844f26c7375"
+            },
+            {
+              "label": "Exhibit A2 · 17+ Daily Fantasy Sports in Apple 4+ Game",
+              "brand": "Underdog Fantasy",
+              "harm_badge": "17+ Sports Betting",
+              "app_title": "Smash Fest!",
+              "app_icon": "img/apps/com.flow.cannon-ball.webp",
+              "age_rating": "Apple 4+",
+              "image_path": "img/creatives/bbdbd60e6b3d9f8243e9841b356acf7ca0f9563f6e9470e67321f47edacae73b.jpg",
+              "meta_badge": "$0.36 CPM · AppLovin Exchange",
+              "caption": "Byte-verified Underdog Fantasy wagering promotion captured inside Apple 4+ game Smash Fest! while Apple ATT tracking was denied.",
+              "trace_href": "network.html?card=prog_bbdbd60e6b3d"
+            }
+          ]
+        },
+        "data_figure": {
+          "figure_num": "Figure 1",
+          "title": "AppLovin’s kill switch blocks 100% of open-exchange ads—when it actually receives a child flag",
+          "subtitle": "Controlled Cohort A auction fill rate across 264 live probes on 13 iOS apps (percentage of ad requests filled).",
+          "source": "Source: CU Boulder KidAdLens Lab · Cohort A Factorial Sweep (N = 264 probes, two-sided Fisher p = 7.00 × 10⁻¹¹).",
+          "bars": [
+            {
+              "label": "Explicit Adult (aru=false)",
+              "sub": "31 / 49 filled · 38.2% adult/risky",
+              "pct": 63.3,
+              "value_label": "63.3%",
+              "tone": "crimson"
+            },
+            {
+              "label": "SDK v13 Default (flag omitted)",
+              "sub": "30 / 49 filled · treated identically to adults",
+              "pct": 61.2,
+              "value_label": "61.2%",
+              "tone": "crimson"
+            },
+            {
+              "label": "iOS Tracking Denied (ATT off)",
+              "sub": "26 / 49 filled · 34.6% adult/risky ads",
+              "pct": 53.1,
+              "value_label": "53.1%",
+              "tone": "amber"
+            },
+            {
+              "label": "Child Flag Sent (aru=true)",
+              "sub": "0 / 117 filled · 100% blocked via code 2061",
+              "pct": 0.0,
+              "value_label": "0.0% (Blocked)",
+              "tone": "green"
+            }
+          ]
+        },
+        "wire_diagram": {
+          "figure_num": "Figure 2",
+          "title": "Where child protection breaks inside AppLovin’s v13 ad pipeline",
+          "subtitle": "Four-hop supply-chain trace from an Apple 4+ game on a child’s iPad to a 21+ sportsbook bid.",
+          "caption": "Diagram based on binary inspection of 34 iOS IPAs and 304 live HTTPS wire captures (ms.applovin.com/1.0/mediate).",
+          "nodes": [
+            {
+              "step": "1",
+              "role": "Kids’ App",
+              "name": "Block Out! & Smash Fest!",
+              "icon": "img/apps/com.grandgames.catblockjam.webp",
+              "status": "intact",
+              "note": "Listed Apple 4+ on the App Store; child taps play."
+            },
+            {
+              "step": "2",
+              "role": "Broken Switch",
+              "name": "AppLovin MAX SDK v13",
+              "icon": "img/partners/applovin.png",
+              "status": "broken",
+              "note": "Deleted setIsAgeRestrictedUser: across 34/34 IPAs; aru omitted on wire."
+            },
+            {
+              "step": "3",
+              "role": "Ad Exchange",
+              "name": "AppLovin Exchange",
+              "icon": "img/partners/applovin.png",
+              "status": "fault",
+              "note": "Performs zero App Store 4+ check; opens auction when aru is missing."
+            },
+            {
+              "step": "4",
+              "role": "Adult DSP Buyers",
+              "name": "Moloco · Aarki · Smadex",
+              "icon": "img/partners/moloco.png",
+              "status": "harm",
+              "note": "21+ sportsbooks & casinos win bids up to $97.51 CPM on a child’s screen."
+            }
+          ]
+        },
+        "app_lineup": {
+          "title": "Audited Apps Affected by Known Issue KI-001",
+          "note": "Store icons and live Apple App Store / Google Play ratings for every game in this investigation."
+        }
+      },
       "affected_apps": [
         {
           "bundle_id": "com.flow.cannon-ball",
@@ -1700,7 +1822,7 @@
           "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
           "provenance_label": "Verified Scale Match",
           "capture_channel": "programmatic_byte_verified",
-          "observed_cpm_usd": 0.0464,
+          "observed_cpm_usd": 0.0414,
           "image_path": "img/creatives/b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2.jpg",
           "sha256": "b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2",
           "apps": [
@@ -1719,7 +1841,7 @@
               "icon": "img/apps/store1k/ios__com.oakever.meowdoku.webp"
             }
           ],
-          "verified_summary": "Delivered inside Smash Fest!, Meowdoku: Brain Puzzle Games through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting Sezzle (Installment Loans) clear via buyer DSP jampp.com (~$0.05 per 1,000 views).",
+          "verified_summary": "Delivered inside Smash Fest!, Meowdoku: Brain Puzzle Games through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting Sezzle (Installment Loans) clear via buyer DSP jampp.com (~$0.04 per 1,000 views).",
           "findings_link": "index.html#card-prog_b7eedb71b21c",
           "network_trace_link": "network.html?card=prog_b7eedb71b21c"
         }
@@ -2198,6 +2320,128 @@
         }
       ],
       "apps_table_kind": "unity_levelplay",
+      "visuals": {
+        "lead_illustration": {
+          "src": "img/stories/story-002-hero.webp",
+          "width": 1200,
+          "height": 675,
+          "alt": "Editorial illustration showing a colorful toy subway train forced by a padlocked iron railway switch off a green safe track onto a crimson track entering a dark adult casino and alcohol auction hall.",
+          "caption": "Unity LevelPlay silently defaults unset kids’ games to coppa=false and locks its auction gateway into ‘NON COPPA - Targeted Ads’ even when child-safety keys are flipped on.",
+          "credit": "Editorial illustration · KidAdLens / CU Boulder CMDI"
+        },
+        "fair_use_exhibits": {
+          "figure_num": "Exhibit A",
+          "title": "Casino and alcohol ads delivered inside Subway Surfers",
+          "subtitle": "Unaltered in-game ad captures routed through Unity LevelPlay and downstream DSP bidders, shown under journalistic fair use.",
+          "fair_use_note": "Fair-use journalistic exhibits · Verified against decrypted LevelPlay auction payloads and SHA-256 media receipts.",
+          "items": [
+            {
+              "label": "Exhibit A1 · 18+ Sweepstakes Casino in Subway Surfers",
+              "brand": "SpinQuest",
+              "harm_badge": "18+ Sweepstakes Casino",
+              "app_title": "Subway Surfers",
+              "app_icon": "img/apps/com.kiloo.subwaysurf.webp",
+              "age_rating": "Play E10+ / iOS 9+",
+              "image_path": "img/creatives/6bf03c7fdd78b7bb5e281dbb4bebdd91c860f077099b5faa4360c16339d35b8a.jpg",
+              "meta_badge": "$1.01 CPM · Kayzen DSP",
+              "caption": "Byte-verified SpinQuest casino creative delivered via Unity LevelPlay + Kayzen DSP into E10+ Subway Surfers while carrying a PRIVO COPPA Safe Harbor seal.",
+              "trace_href": "network.html?card=virt_6bf03c7fdd78"
+            },
+            {
+              "label": "Exhibit A2 · 21+ Alcohol Ad in Subway Surfers",
+              "brand": "Stella Artois",
+              "harm_badge": "21+ Alcohol",
+              "app_title": "Subway Surfers",
+              "app_icon": "img/apps/com.kiloo.subwaysurf.webp",
+              "age_rating": "Play E10+ / iOS 9+",
+              "image_path": "img/creatives/0e45471d10edbf9ccbeba3d2d9a64ab0c37b4f8afe3c39c6c9f254d8b2ebb513.jpg",
+              "meta_badge": "In-Game Capture · LevelPlay",
+              "caption": "Byte-verified Stella Artois beer promotion captured inside Subway Surfers after Unity LevelPlay routed the session into a NON COPPA adult auction.",
+              "trace_href": "network.html?card=virt_0e45471d10ed"
+            }
+          ]
+        },
+        "data_figure": {
+          "figure_num": "Figure 1",
+          "title": "Unity LevelPlay’s gateway stamped 100% of child-flagged auctions as ‘NON COPPA’",
+          "subtitle": "Share of controlled server probes classified as ‘NON COPPA - Targeted Ads’ at gw1.mediation.unity3d.com (N = 130 probes) vs. downstream seat-bidder response.",
+          "source": "Source: CU Boulder KidAdLens Lab · Wave 1 + Wave 2 Gateway Counterfactuals (N = 130 probes).",
+          "bars": [
+            {
+              "label": "Baseline Kids’ Game Default",
+              "sub": "50 / 50 probes labeled ‘NON COPPA - Targeted Ads’",
+              "pct": 100.0,
+              "value_label": "100% NON COPPA",
+              "tone": "crimson"
+            },
+            {
+              "label": "All 21 COPPA Keys Flipped ON",
+              "sub": "30 / 30 probes STILL ‘NON COPPA’ (+$2.29 Kayzen bid)",
+              "pct": 100.0,
+              "value_label": "100% Ignored",
+              "tone": "crimson"
+            },
+            {
+              "label": "21 Keys + All Seat Tokens Child",
+              "sub": "40 / 40 probes STILL ‘NON COPPA’ at Unity gateway",
+              "pct": 100.0,
+              "value_label": "100% Ignored",
+              "tone": "crimson"
+            },
+            {
+              "label": "Downstream Bidders (InMobi/Vungle)",
+              "sub": "0% adult creative overlap once seat tokens declared child",
+              "pct": 0.0,
+              "value_label": "0% Adult Overlap",
+              "tone": "green"
+            }
+          ]
+        },
+        "wire_diagram": {
+          "figure_num": "Figure 2",
+          "title": "How Unity LevelPlay overrides child-safety signals at its gateway",
+          "subtitle": "Four-hop supply-chain trace across SYBO’s Subway Surfers, Unity LevelPlay mediation, and Kayzen DSP.",
+          "caption": "Diagram based on binary decompilation of LevelPlay v9.5–9.6 (AdQualityBridge) and 130 controlled gateway probes.",
+          "nodes": [
+            {
+              "step": "1",
+              "role": "Kids’ Game",
+              "name": "Subway Surfers & Talking Tom",
+              "icon": "img/apps/com.kiloo.subwaysurf.webp",
+              "status": "intact",
+              "note": "Rated Everyone / E10+; carries PRIVO COPPA Safe Harbor certification."
+            },
+            {
+              "step": "2",
+              "role": "Default-False SDK",
+              "name": "Unity LevelPlay (IronSource)",
+              "icon": "img/partners/unity.png",
+              "status": "broken",
+              "note": "AdQualityBridge defaults unset apps to coppa=false (0/166 true in Talking Tom)."
+            },
+            {
+              "step": "3",
+              "role": "Gateway Override",
+              "name": "gw1.mediation.unity3d.com",
+              "icon": "img/partners/ironsource.png",
+              "status": "fault",
+              "note": "Ignores 21 flipped COPPA keys; stamps 130/130 probes ‘NON COPPA - Targeted Ads’."
+            },
+            {
+              "step": "4",
+              "role": "Adult DSP Auction",
+              "name": "Kayzen · Liftoff · Moloco",
+              "icon": "img/partners/liftoff.png",
+              "status": "harm",
+              "note": "Delivers 18+ SpinQuest casino ($1.01 CPM), 21+ Stella Artois & Binance."
+            }
+          ]
+        },
+        "app_lineup": {
+          "title": "Audited Games on Unity LevelPlay (Known Issue KI-002)",
+          "note": "Six audited titles including PRIVO COPPA Safe Harbor apps and our positive-control baseline."
+        }
+      },
       "affected_apps": [
         {
           "bundle_id": "com.kiloo.subwaysurf",
@@ -2236,7 +2480,7 @@
           "bundle_id": "com.outfit7.talkingtomgoldrun",
           "title": "Talking Tom Gold Run",
           "publisher": "Outfit7 Limited",
-          "icon": "",
+          "icon": "img/apps/store1k/android__com.outfit7.talkingtomgoldrun.webp",
           "age_rating_display": "Play Everyone / iOS 4+",
           "age_pill_tone": "4plus",
           "installs": "778.8M+",
@@ -2251,7 +2495,7 @@
           "bundle_id": "com.halfbrick.fruitninjafree",
           "title": "Fruit Ninja®",
           "publisher": "Halfbrick Studios",
-          "icon": "",
+          "icon": "img/apps/com.halfbrick.fruitninjafree.webp",
           "age_rating_display": "Play Everyone / iOS 4+",
           "age_pill_tone": "4plus",
           "installs": "643.5M+",
@@ -2264,7 +2508,7 @@
           "bundle_id": "jigsaw.puzzle.free.games",
           "title": "Jigsaw Puzzles HD Puzzle Games",
           "publisher": "Guru Puzzle Game",
-          "icon": "",
+          "icon": "img/apps/store1k/android__jigsaw.puzzle.free.games.webp",
           "age_rating_display": "Play Everyone",
           "age_pill_tone": "4plus",
           "installs": "41.8M+",
@@ -2277,7 +2521,7 @@
           "bundle_id": "com.tutotoons.app.gigglebabies",
           "title": "Giggle Babies - Toddler Care (Positive Control)",
           "publisher": "TutoTOONS",
-          "icon": "",
+          "icon": "img/apps/store1k/android__com.tutotoons.app.gigglebabies.webp",
           "age_rating_display": "Play Everyone / iOS 4+",
           "age_pill_tone": "4plus",
           "installs": "25.6M+",
@@ -2939,6 +3183,128 @@
         }
       ],
       "apps_table_kind": "google_admob",
+      "visuals": {
+        "lead_illustration": {
+          "src": "img/stories/story-003-hero.webp",
+          "width": 1200,
+          "height": 675,
+          "alt": "Editorial illustration of a nursery playmat with a toy piano, wooden blocks, and toddler tablet beneath a cracked emerald teacher-apple safety badge leaking barcode trackers and red warning envelopes.",
+          "caption": "Over 80% of audited Google AdMob kids’ apps omit or turn off child-directed flags—and even when enabled, Firebase device IDs and mature ads still slip past Google’s server filters.",
+          "credit": "Editorial illustration · KidAdLens / CU Boulder CMDI"
+        },
+        "fair_use_exhibits": {
+          "figure_num": "Exhibit A",
+          "title": "Mature ads served by Google AdMob into toddler and child-mode games",
+          "subtitle": "Unaltered in-app captures from CU Boulder Android test devices reproduced under journalistic fair use.",
+          "fair_use_note": "Fair-use journalistic exhibits · Paired with APK static verification and live googleads.g.doubleclick.net wire logs.",
+          "items": [
+            {
+              "label": "Exhibit A1 · 17+ Explicit Ad Served With Child Mode ON",
+              "brand": "Major Clout",
+              "harm_badge": "17+ Explicit Adult",
+              "app_title": "Subway Surfers (Child Mode)",
+              "app_icon": "img/apps/com.kiloo.subwaysurf.webp",
+              "age_rating": "Child Mode ON",
+              "image_path": "img/creatives/27a5ac32b2fa0b0aecf25f771e46664a2766f1870d60fc0ca67d88a61506814d.jpg",
+              "meta_badge": "Google AdMob · tfcd=1 ON",
+              "caption": "Byte-verified 17+ explicit creative delivered by Google AdMob inside Subway Surfers even while child-directed flags were actively turned ON.",
+              "trace_href": "network.html?card=virt_27a5ac32b2fa"
+            },
+            {
+              "label": "Exhibit A2 · 17+ True-Crime Ad in Teacher-Approved Toddler App",
+              "brand": "CFP Board",
+              "harm_badge": "17+ True-Crime Theme",
+              "app_title": "Piano Kids - Music & Songs",
+              "app_icon": "img/apps/com.orange.kidspiano.music.songs.webp",
+              "age_rating": "Ages ≤7 · Teacher Approved",
+              "image_path": "img/creatives/91fd6e5f628fc9777602b849ea76c7ab06f1c799ea6de7b303902a5967f21335.jpg",
+              "meta_badge": "Google AdMob · tfcd=0 OFF",
+              "caption": "Byte-verified mature true-crime ad served by Google AdMob inside toddler app Piano Kids (100M+ installs) after the app explicitly sent child-safety flags OFF.",
+              "trace_href": "network.html?card=virt_91fd6e5f628f"
+            }
+          ]
+        },
+        "data_figure": {
+          "figure_num": "Figure 1",
+          "title": "Nearly 3 in 4 Google AdMob kids’ apps omit child flags—and turning tfcd=1 on still fills 13 of 15 chains",
+          "subtitle": "Measured child-flag posture across 32 audited Android kids’ apps (21,254 live AdMob requests) and 160 controlled counterfactual flips.",
+          "source": "Source: CU Boulder KidAdLens Lab · KI-003 Android AdMob Audit (32 apps, 21,254 requests) & E1a Counterfactuals (15 chains).",
+          "bars": [
+            {
+              "label": "Chains Unchanged When tfcd=1 Flipped ON",
+              "sub": "13 / 15 real Android slot chains stayed at 100% fill",
+              "pct": 86.7,
+              "value_label": "86.7% (13/15)",
+              "tone": "crimson"
+            },
+            {
+              "label": "Apps Omitting Child Flag Completely",
+              "sub": "23 / 32 audited Android kids’ apps sent no tfcd flag",
+              "pct": 71.9,
+              "value_label": "71.9% (23/32)",
+              "tone": "crimson"
+            },
+            {
+              "label": "Apps Explicitly Sending Flag OFF (tfcd=0)",
+              "sub": "3 / 32 apps (incl. Teacher Approved Piano Kids)",
+              "pct": 9.4,
+              "value_label": "9.4% (3/32)",
+              "tone": "amber"
+            },
+            {
+              "label": "Apps Sending Flag ON (tfcd=1)",
+              "sub": "6 / 32 apps — yet 4 of 6 still leaked Firebase IDs",
+              "pct": 18.8,
+              "value_label": "18.8% (6/32)",
+              "tone": "green"
+            }
+          ]
+        },
+        "wire_diagram": {
+          "figure_num": "Figure 2",
+          "title": "How trackers and explicit ads bypass Google Play’s Teacher Approved badge",
+          "subtitle": "Four-hop supply-chain trace from Teacher-Approved toddler games through Google Mobile Ads and Firebase.",
+          "caption": "Diagram grounded in APK binary inspection, 21,254 live AdMob wire captures, and 364 controlled Google AdMob counterfactual probes.",
+          "nodes": [
+            {
+              "step": "1",
+              "role": "Toddler App",
+              "name": "Piano Kids & Giggle Babies",
+              "icon": "img/apps/com.orange.kidspiano.music.songs.webp",
+              "status": "intact",
+              "note": "Rated Everyone / Teacher Approved on Google Play (100M+ installs)."
+            },
+            {
+              "step": "2",
+              "role": "Flag Omitted / ID Leak",
+              "name": "GMA + Firebase SDK",
+              "icon": "img/partners/google.png",
+              "status": "broken",
+              "note": "71.9% omit tfcd; 4 toddler apps with tfcd=1 still transmit Firebase IDs."
+            },
+            {
+              "step": "3",
+              "role": "Selective Filter",
+              "name": "Google AdMob Server",
+              "icon": "img/partners/google.png",
+              "status": "fault",
+              "note": "Zero Play Families server fail-safe; 13/15 counterfactual chains stay 100% filled."
+            },
+            {
+              "step": "4",
+              "role": "Toddler Screen",
+              "name": "Explicit & True-Crime Ads",
+              "icon": "img/apps/com.kiloo.subwaysurf.webp",
+              "status": "harm",
+              "note": "17+ Major Clout (child mode ON) & CFP Board true-crime ads reach kids."
+            }
+          ]
+        },
+        "app_lineup": {
+          "title": "Audited Toddler & Kids’ Apps on Google AdMob (Known Issue KI-003)",
+          "note": "Every audited Google Play title in this investigation, including Teacher Approved toddler apps."
+        }
+      },
       "affected_apps": [
         {
           "bundle_id": "com.orange.kidspiano.music.songs",

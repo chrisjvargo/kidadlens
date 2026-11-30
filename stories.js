@@ -79,16 +79,224 @@
     }
   }
 
+  function renderLeadIllustration(story) {
+    var fig = document.getElementById("story-lead-figure");
+    var img = document.getElementById("story-lead-img");
+    var cap = document.getElementById("story-lead-caption");
+    var cred = document.getElementById("story-lead-credit");
+    var lead = (story.visuals && story.visuals.lead_illustration) || null;
+    if (!fig || !img || !lead || !lead.src) {
+      if (fig) fig.hidden = true;
+      return;
+    }
+    fig.hidden = false;
+    img.src = lead.src;
+    img.alt = lead.alt || (story.headline || "Investigation editorial illustration");
+    if (lead.width) img.width = lead.width;
+    if (lead.height) img.height = lead.height;
+    if (cap) cap.textContent = lead.caption || "";
+    if (cred) cred.textContent = lead.credit || "Editorial illustration · KidAdLens / CU Boulder CMDI";
+  }
+
+  function buildFairUseExhibitsHtml(exhibits) {
+    if (!exhibits || !Array.isArray(exhibits.items) || !exhibits.items.length) return "";
+    var cardsHtml = exhibits.items.map(function (it) {
+      var icoHtml = it.app_icon
+        ? '<img class="kl-exhibit-app-ico" src="' + esc(it.app_icon) + '" alt="" width="40" height="40" loading="lazy" />'
+        : "";
+      return (
+        '<div class="kl-exhibit-card">' +
+          '<div class="kl-exhibit-head">' +
+            icoHtml +
+            '<div class="kl-exhibit-head-copy">' +
+              '<span class="kl-exhibit-kicker">' + esc(it.label || "Fair-Use Exhibit") + "</span>" +
+              '<strong class="kl-exhibit-app">' + esc(it.app_title || "") + "</strong>" +
+            "</div>" +
+            '<span class="kl-exhibit-age">' + esc(it.age_rating || "Kids") + "</span>" +
+          "</div>" +
+          '<div class="kl-exhibit-stage">' +
+            '<img class="kl-exhibit-img" src="' + esc(it.image_path) + '" alt="' + esc((it.brand || "Ad") + " captured inside " + (it.app_title || "kids’ game")) + '" loading="lazy" />' +
+          "</div>" +
+          '<div class="kl-exhibit-foot">' +
+            '<div class="kl-exhibit-badges">' +
+              '<span class="kl-exhibit-harm">' + esc(it.harm_badge || "Adult Ad") + "</span>" +
+              (it.meta_badge ? '<span class="kl-exhibit-meta">' + esc(it.meta_badge) + "</span>" : "") +
+            "</div>" +
+            '<p class="kl-exhibit-cap">' + esc(it.caption || "") + "</p>" +
+            '<a class="kl-exhibit-trace" href="' + esc(it.trace_href || "network.html") + '">Trace exact wire chain →</a>' +
+          "</div>" +
+        "</div>"
+      );
+    }).join("");
+    return (
+      '<figure class="kl-story-figure kl-story-exhibits" aria-label="' + esc(exhibits.title || "Fair-use evidence exhibits") + '">' +
+        '<div class="kl-story-fig-head">' +
+          '<span class="kl-story-fig-kicker">' + esc(exhibits.figure_num || "Exhibit A") + " · Fair-Use Evidence</span>" +
+          "<h3>" + esc(exhibits.title || "") + "</h3>" +
+          (exhibits.subtitle ? '<p class="kl-story-fig-sub">' + esc(exhibits.subtitle) + "</p>" : "") +
+        "</div>" +
+        '<div class="kl-exhibit-grid">' + cardsHtml + "</div>" +
+        '<figcaption class="kl-story-fig-source">' + esc(exhibits.fair_use_note || "Fair-use journalistic exhibits · CU Boulder KidAdLens Lab") + "</figcaption>" +
+      "</figure>"
+    );
+  }
+
+  function buildDataFigureHtml(fig, storyNum) {
+    if (!fig || !Array.isArray(fig.bars) || !fig.bars.length) return "";
+    var toneColors = {
+      crimson: "#b71c1c",
+      amber: "#9a3412",
+      green: "#065f46",
+      gold: "#8d7334"
+    };
+    var rowH = 66;
+    var padTop = 14;
+    var padBot = 14;
+    var svgW = 760;
+    var svgH = padTop + fig.bars.length * rowH + padBot;
+    var trackX = 24;
+    var trackW = 540;
+    var titleId = "story-" + (storyNum || 1) + "-fig1-title";
+    var descId = "story-" + (storyNum || 1) + "-fig1-desc";
+
+    var rowsSvg = fig.bars.map(function (b, idx) {
+      var y = padTop + idx * rowH;
+      var pct = Math.max(0, Math.min(100, Number(b.pct || 0)));
+      var barW = pct > 0 ? Math.max(10, Math.round((pct / 100) * trackW)) : 6;
+      var fill = toneColors[b.tone] || "#565a5c";
+      var valX = trackX + trackW + 14;
+      return (
+        '<g transform="translate(0,' + y + ')">' +
+          '<text x="' + trackX + '" y="15" font-family="Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="700" fill="#111111">' + esc(b.label || "") + "</text>" +
+          '<text x="' + trackX + '" y="56" font-family="Roboto, Helvetica, Arial, sans-serif" font-size="11.5" fill="#565a5c">' + esc(b.sub || "") + "</text>" +
+          '<rect x="' + trackX + '" y="22" width="' + trackW + '" height="20" rx="3" fill="#e9e6de" />' +
+          '<rect x="' + trackX + '" y="22" width="' + barW + '" height="20" rx="3" fill="' + fill + '" />' +
+          '<text x="' + valX + '" y="37" font-family="Roboto Condensed, Helvetica, Arial, sans-serif" font-size="15" font-weight="700" fill="' + fill + '">' + esc(b.value_label || (pct + "%")) + "</text>" +
+        "</g>"
+      );
+    }).join("");
+
+    return (
+      '<figure class="kl-story-figure kl-story-chart-fig">' +
+        '<div class="kl-story-fig-head">' +
+          '<span class="kl-story-fig-kicker">' + esc(fig.figure_num || "Figure 1") + " · Controlled Lab Data</span>" +
+          "<h3>" + esc(fig.title || "") + "</h3>" +
+          (fig.subtitle ? '<p class="kl-story-fig-sub">' + esc(fig.subtitle) + "</p>" : "") +
+        "</div>" +
+        '<div class="kl-story-svg-wrap">' +
+          '<svg viewBox="0 0 ' + svgW + " " + svgH + '" width="' + svgW + '" height="' + svgH + '" role="img" aria-labelledby="' + titleId + " " + descId + '">' +
+            '<title id="' + titleId + '">' + esc(fig.title || "Investigation data chart") + "</title>" +
+            '<desc id="' + descId + '">' + esc((fig.subtitle || "") + " " + (fig.source || "")) + "</desc>" +
+            rowsSvg +
+          "</svg>" +
+        "</div>" +
+        '<figcaption class="kl-story-fig-source">' + esc(fig.source || "Source: CU Boulder KidAdLens Lab") + "</figcaption>" +
+      "</figure>"
+    );
+  }
+
+  function buildWireDiagramHtml(diag) {
+    if (!diag || !Array.isArray(diag.nodes) || !diag.nodes.length) return "";
+    var statusLabels = {
+      intact: "Listed Kids’ App",
+      broken: "Broken Here",
+      fault: "Server Bypass",
+      harm: "Adult Ad Served"
+    };
+    var nodesHtml = diag.nodes.map(function (n, idx) {
+      var st = n.status || "fault";
+      var badge = statusLabels[st] || "Wire Hop";
+      var iconHtml = n.icon
+        ? '<img class="kl-wire-hop-ico" src="' + esc(n.icon) + '" alt="" width="40" height="40" loading="lazy" />'
+        : "";
+      var arrow = idx < diag.nodes.length - 1
+        ? '<div class="kl-wire-arrow" aria-hidden="true">→</div>'
+        : "";
+      return (
+        '<div class="kl-wire-hop-card is-' + esc(st) + '">' +
+          '<div class="kl-wire-hop-top">' +
+            '<span class="kl-wire-step">Step ' + esc(n.step || (idx + 1)) + "</span>" +
+            '<span class="kl-wire-status is-' + esc(st) + '">' + esc(badge) + "</span>" +
+          "</div>" +
+          '<div class="kl-wire-hop-id">' +
+            iconHtml +
+            '<div>' +
+              '<span class="kl-wire-role">' + esc(n.role || "") + "</span>" +
+              '<strong class="kl-wire-name">' + esc(n.name || "") + "</strong>" +
+            "</div>" +
+          "</div>" +
+          '<p class="kl-wire-note">' + esc(n.note || "") + "</p>" +
+        "</div>" +
+        arrow
+      );
+    }).join("");
+    return (
+      '<figure class="kl-story-figure kl-story-diagram-fig">' +
+        '<div class="kl-story-fig-head">' +
+          '<span class="kl-story-fig-kicker">' + esc(diag.figure_num || "Figure 2") + " · Supply-Chain Schematic</span>" +
+          "<h3>" + esc(diag.title || "") + "</h3>" +
+          (diag.subtitle ? '<p class="kl-story-fig-sub">' + esc(diag.subtitle) + "</p>" : "") +
+        "</div>" +
+        '<div class="kl-wire-flow-grid">' + nodesHtml + "</div>" +
+        '<figcaption class="kl-story-fig-source">' + esc(diag.caption || "CU Boulder KidAdLens Lab forensic wire trace") + "</figcaption>" +
+      "</figure>"
+    );
+  }
+
+  function renderAppLineupMosaic(story) {
+    var host = document.getElementById("story-app-mosaic");
+    if (!host) return;
+    var apps = story.affected_apps || [];
+    if (!apps.length) {
+      host.hidden = true;
+      return;
+    }
+    host.hidden = false;
+    var cards = apps.map(function (app) {
+      var ratingText = app.age_rating_display
+        ? app.age_rating_display
+        : ((app.platform === "android" ? "Play " : "Apple ") + (app.apple_age_rating || "Kids"));
+      var isChild = app.age_pill_tone === "4plus" || app.apple_age_rating === "4+" || app.apple_age_rating === "Everyone";
+      var iconHtml = app.icon
+        ? '<img class="kl-mosaic-ico" src="' + esc(app.icon) + '" alt="' + esc(app.title || "App") + ' icon" width="56" height="56" loading="lazy" />'
+        : '<span class="kl-mosaic-ico kl-app-icon-fallback" aria-hidden="true">' + esc((app.title || "?").charAt(0).toUpperCase()) + "</span>";
+      return (
+        '<div class="kl-mosaic-tile">' +
+          iconHtml +
+          '<div class="kl-mosaic-copy">' +
+            '<strong class="kl-mosaic-name">' + esc(app.title || app.bundle_id) + "</strong>" +
+            '<span class="kl-mosaic-pub">' + esc(app.publisher || "") + "</span>" +
+            '<span class="kl-age-pill ' + (isChild ? "kl-age-4plus" : "kl-age-12plus") + '">' + esc(ratingText) + "</span>" +
+          "</div>" +
+        "</div>"
+      );
+    }).join("");
+    host.innerHTML =
+      '<div class="kl-mosaic-head">' +
+        '<span class="kl-story-fig-kicker">Figure 3 · Audited Kids’ Games (' + esc(apps.length) + ")</span>" +
+        '<span class="kl-mosaic-sub">Store icons &amp; verified age ratings from this investigation</span>' +
+      "</div>" +
+      '<div class="kl-mosaic-grid">' + cards + "</div>";
+  }
+
   function renderNarrativeSections(story) {
     var host = document.getElementById("story-narrative-sections");
     if (!host) return;
     var sections = story.sections || [];
+    var visuals = story.visuals || {};
+    var inlineAfter = {
+      0: buildFairUseExhibitsHtml(visuals.fair_use_exhibits),
+      1: buildDataFigureHtml(visuals.data_figure, story.story_number),
+      2: buildWireDiagramHtml(visuals.wire_diagram)
+    };
     host.innerHTML = sections.map(function (sec, idx) {
       var sid = sec.id || ("story-sec-" + (idx + 1));
       var paras = (sec.paragraphs || []).map(function (p) {
         return "<p>" + esc(p) + "</p>";
       }).join("");
+      var figHtml = inlineAfter[idx] || "";
       return (
+          figHtml +
         "</section>"
       );
     }).join("");
@@ -652,8 +860,10 @@
       btn.setAttribute("aria-pressed", match ? "true" : "false");
     });
 
+    renderLeadIllustration(story);
     renderKeyFindings(story);
     renderNarrativeSections(story);
+    renderAppLineupMosaic(story);
     renderAffectedAppsTable(story);
     renderEvidenceGallery(story);
     hydrateParentActionToolkit(story);
