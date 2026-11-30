@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-datasets-manifest/1",
-  "generated_utc": "2026-11-30T06:30:18Z",
+  "generated_utc": "2026-11-30T09:29:12Z",
   "privacy_boundary": "No individual impression data are released. Like Pew Research Center's public-use files, KidAdLens withholds raw impression logs, device traces, and personally identifiable records—publishing only verified aggregate app-, creative-, network-, and auction-level datasets ready for independent replication.",
   "codebook": "datasets/kidadlens_codebook.md",
   "citation_bib": "datasets/kidadlens_citation.bib",
@@ -16,8 +16,8 @@
       "json": "datasets/kidadlens_verified_findings.json",
       "csv_bytes": 15174,
       "json_bytes": 44314,
-      "csv_sha256": "a650e58e72f7cc09",
-      "json_sha256": "c86ff50dc9f108e4"
+      "csv_sha256": "8a720913b110d7f5",
+      "json_sha256": "ff6d46044c3470f3"
     },
     {
       "id": "kidadlens_app_store_scores",
@@ -27,10 +27,10 @@
       "row_count": 818,
       "csv": "datasets/kidadlens_app_store_scores.csv",
       "json": "datasets/kidadlens_app_store_scores.json",
-      "csv_bytes": 123274,
-      "json_bytes": 532979,
-      "csv_sha256": "4db1b94c1aa476f1",
-      "json_sha256": "cf753e7c775c59c7"
+      "csv_bytes": 123494,
+      "json_bytes": 532491,
+      "csv_sha256": "6accedb053529feb",
+      "json_sha256": "5a82bf1ce866a19a"
     },
     {
       "id": "kidadlens_ad_economy_summary",
@@ -43,7 +43,7 @@
       "csv_bytes": 880,
       "json_bytes": 4197,
       "csv_sha256": "f405ea69950ed186",
-      "json_sha256": "e0b230d093b9a9d2"
+      "json_sha256": "d6b1bf568ec19a13"
     },
     {
       "id": "kidadlens_coppa_network_paths",
@@ -55,8 +55,60 @@
       "json": "datasets/kidadlens_coppa_network_paths.json",
       "csv_bytes": 68114,
       "json_bytes": 123610,
-      "csv_sha256": "bf86dee6a27b353e",
-      "json_sha256": "3805a2ab76e5ade5"
+      "csv_sha256": "65e66271b683a2eb",
+      "json_sha256": "4edf82468e8d322c"
+    },
+    {
+      "id": "kidadlens_frontier_cpm_signals",
+      "title": "Deep Measurement Expansion — Auction CPM by Plane & Child-Flag Posture",
+      "description": "Aggregate winning bid CPM statistics separated strictly by measurement plane (In-App Mobile vs Web Companion/Benchmark) and child-flag posture.",
+      "unit_of_analysis": "Plane / signal-posture aggregate (no individual bid logs)",
+      "row_count": 4,
+      "csv": "datasets/kidadlens_frontier_cpm_signals.csv",
+      "json": "datasets/kidadlens_frontier_cpm_signals.json",
+      "csv_bytes": 438,
+      "json_bytes": 1941,
+      "csv_sha256": "905e7bfee3a9c169",
+      "json_sha256": "bc4fca59678ef546"
+    },
+    {
+      "id": "kidadlens_frontier_consent_rates",
+      "title": "Deep Measurement Expansion — Multi-Hop Privacy & Consent Signal Rates",
+      "description": "Aggregate distribution of GDPR, TCF v2, Colorado GPP, and US Privacy signal presence across clean, banner-ignoring test runs.",
+      "unit_of_analysis": "Plane / signal posture aggregate",
+      "row_count": 6,
+      "csv": "datasets/kidadlens_frontier_consent_rates.csv",
+      "json": "datasets/kidadlens_frontier_consent_rates.json",
+      "csv_bytes": 259,
+      "json_bytes": 1612,
+      "csv_sha256": "6bdbecba2bf63609",
+      "json_sha256": "c791b3e0d50f2fa5"
+    },
+    {
+      "id": "kidadlens_frontier_colorado_gpc",
+      "title": "Deep Measurement Expansion — Colorado Universal Opt-Out (GPC) A/B Panel",
+      "description": "Matched clean-room browser comparisons (Sec-GPC off vs. on) from Colorado across kids' companion sites and US ad-supported benchmark domains.",
+      "unit_of_analysis": "Domain-level paired A/B aggregate (no cookies or IDs published)",
+      "row_count": 8,
+      "csv": "datasets/kidadlens_frontier_colorado_gpc.csv",
+      "json": "datasets/kidadlens_frontier_colorado_gpc.json",
+      "csv_bytes": 1108,
+      "json_bytes": 4154,
+      "csv_sha256": "8e7b6292ec5f88ec",
+      "json_sha256": "0ddefeb54bc1ea1a"
+    },
+    {
+      "id": "kidadlens_frontier_identity_assertions",
+      "title": "Deep Measurement Expansion — Unauthenticated Identity Assertions (AdCOM atype / mm)",
+      "description": "Aggregate counts of identifier types (device vs. person-level atype=3) and match-method declarations (authenticated vs. inferred) sent for never-logged-in probes.",
+      "unit_of_analysis": "Plane / AdCOM code aggregate (zero raw or hashed IDs released)",
+      "row_count": 4,
+      "csv": "datasets/kidadlens_frontier_identity_assertions.csv",
+      "json": "datasets/kidadlens_frontier_identity_assertions.json",
+      "csv_bytes": 434,
+      "json_bytes": 1862,
+      "csv_sha256": "4730938b3519400c",
+      "json_sha256": "7c484db1a44b32e7"
     }
   ]
 }

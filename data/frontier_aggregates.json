@@ -1,0 +1,394 @@
+{
+  "bid_economics_expansion": {
+    "overall_bid_count": 94,
+    "overall_mean_cpm_usd": 2.0998,
+    "overall_median_cpm_usd": 0.4242,
+    "planes": [
+      {
+        "bid_count": 92,
+        "by_child_flag": {
+          "child_off": {
+            "mean_cpm_usd": 2.4049,
+            "median_cpm_usd": 0.4242,
+            "n": 34
+          },
+          "omitted": {
+            "mean_cpm_usd": 1.9815,
+            "median_cpm_usd": 0.4504,
+            "n": 58
+          }
+        },
+        "by_eid_bucket": {
+          "0": {
+            "mean_cpm_usd": 2.138,
+            "median_cpm_usd": 0.4402,
+            "n": 92
+          }
+        },
+        "distinct_targets": 13,
+        "fe_coefficients": {},
+        "fe_model_fitted": false,
+        "mean_cpm_usd": 2.138,
+        "median_cpm_usd": 0.4402,
+        "meets_min_cell": true,
+        "plane": "in_app_mobile",
+        "plane_label": "In-App Mobile (Kids’ Apps)"
+      },
+      {
+        "bid_count": 2,
+        "by_child_flag": {},
+        "by_eid_bucket": {},
+        "distinct_targets": 1,
+        "fe_coefficients": {},
+        "fe_model_fitted": false,
+        "mean_cpm_usd": 0.3463,
+        "median_cpm_usd": 0.3463,
+        "meets_min_cell": false,
+        "plane": "web_benchmark",
+        "plane_label": "US Ad-Supported Web Benchmark"
+      }
+    ]
+  },
+  "consent_and_gpc_expansion": {
+    "colorado_gpc_experiment": {
+      "outcome_counts": {
+        "no_adtech_observed": 1,
+        "opt_out_ignored": 4,
+        "opt_out_recorded_ids_persisted": 1,
+        "tracking_reduced_without_explicit_usp": 2
+      },
+      "paired_sites_tested": 8,
+      "paired_wilcoxon_p_adtech_reqs": 0.125,
+      "sites": [
+        {
+          "adtech_reqs_gpc_off": 0.0,
+          "adtech_reqs_gpc_on": 0.0,
+          "domain": "www.people.com",
+          "opt_out_recorded_gpc_on": false,
+          "outcome": "no_adtech_observed",
+          "persistent_id_cookies_gpc_off": 0.0,
+          "persistent_id_cookies_gpc_on": 0.0,
+          "plane": "web_benchmark",
+          "plane_label": "US Ad-Supported Web Benchmark",
+          "vantage_geo": "US-CO"
+        },
+        {
+          "adtech_reqs_gpc_off": 689.0,
+          "adtech_reqs_gpc_on": 460.0,
+          "domain": "www.sfgate.com",
+          "opt_out_recorded_gpc_on": false,
+          "outcome": "tracking_reduced_without_explicit_usp",
+          "persistent_id_cookies_gpc_off": 92.0,
+          "persistent_id_cookies_gpc_on": 62.0,
+          "plane": "web_benchmark",
+          "plane_label": "US Ad-Supported Web Benchmark",
+          "vantage_geo": "US-CO"
+        },
+        {
+          "adtech_reqs_gpc_off": 80.0,
+          "adtech_reqs_gpc_on": 64.0,
+          "domain": "www.usatoday.com",
+          "opt_out_recorded_gpc_on": true,
+          "outcome": "opt_out_recorded_ids_persisted",
+          "persistent_id_cookies_gpc_off": 80.0,
+          "persistent_id_cookies_gpc_on": 45.0,
+          "plane": "web_benchmark",
+          "plane_label": "US Ad-Supported Web Benchmark",
+          "vantage_geo": "US-CO"
+        },
+        {
+          "adtech_reqs_gpc_off": 710.0,
+          "adtech_reqs_gpc_on": 206.0,
+          "domain": "www.weather.com",
+          "opt_out_recorded_gpc_on": false,
+          "outcome": "tracking_reduced_without_explicit_usp",
+          "persistent_id_cookies_gpc_off": 64.0,
+          "persistent_id_cookies_gpc_on": 4.0,
+          "plane": "web_benchmark",
+          "plane_label": "US Ad-Supported Web Benchmark",
+          "vantage_geo": "US-CO"
+        },
+        {
+          "adtech_reqs_gpc_off": 8.0,
+          "adtech_reqs_gpc_on": 9.0,
+          "domain": "www.abcya.com",
+          "opt_out_recorded_gpc_on": false,
+          "outcome": "opt_out_ignored",
+          "persistent_id_cookies_gpc_off": 2.0,
+          "persistent_id_cookies_gpc_on": 2.0,
+          "plane": "web_companion",
+          "plane_label": "Kids’ Web & App Companion Sites",
+          "vantage_geo": "US-CO"
+        },
+        {
+          "adtech_reqs_gpc_off": 41.0,
+          "adtech_reqs_gpc_on": 33.0,
+          "domain": "www.coolmathgames.com",
+          "opt_out_recorded_gpc_on": false,
+          "outcome": "opt_out_ignored",
+          "persistent_id_cookies_gpc_off": 19.0,
+          "persistent_id_cookies_gpc_on": 14.0,
+          "plane": "web_companion",
+          "plane_label": "Kids’ Web & App Companion Sites",
+          "vantage_geo": "US-CO"
+        },
+        {
+          "adtech_reqs_gpc_off": 12.0,
+          "adtech_reqs_gpc_on": 12.0,
+          "domain": "www.funbrain.com",
+          "opt_out_recorded_gpc_on": false,
+          "outcome": "opt_out_ignored",
+          "persistent_id_cookies_gpc_off": 4.0,
+          "persistent_id_cookies_gpc_on": 4.0,
+          "plane": "web_companion",
+          "plane_label": "Kids’ Web & App Companion Sites",
+          "vantage_geo": "US-CO"
+        },
+        {
+          "adtech_reqs_gpc_off": 5.0,
+          "adtech_reqs_gpc_on": 5.0,
+          "domain": "www.mathplayground.com",
+          "opt_out_recorded_gpc_on": false,
+          "outcome": "opt_out_ignored",
+          "persistent_id_cookies_gpc_off": 2.0,
+          "persistent_id_cookies_gpc_on": 2.0,
+          "plane": "web_companion",
+          "plane_label": "Kids’ Web & App Companion Sites",
+          "vantage_geo": "US-CO"
+        }
+      ],
+      "total_avg_adtech_reqs_gpc_off": 1545.0,
+      "total_avg_adtech_reqs_gpc_on": 789.0,
+      "total_avg_persistent_id_cookies_gpc_off": 263.0,
+      "total_avg_persistent_id_cookies_gpc_on": 133.0
+    },
+    "consent_signals": {
+      "by_plane": {
+        "in_app_mobile": {
+          "no_signal": 46725
+        },
+        "web_benchmark": {
+          "gdpr_0": 748,
+          "gdpr_1_no_tcstring": 58,
+          "no_signal": 3697
+        },
+        "web_companion": {
+          "gdpr_0": 53,
+          "no_signal": 962
+        }
+      },
+      "colorado_gpp_section10_observed": 40,
+      "posture_counts": {
+        "gdpr_0": 801,
+        "gdpr_1_no_tcstring": 58,
+        "no_signal": 51384
+      },
+      "posture_rates_pct": {
+        "gdpr_0": 1.53,
+        "gdpr_1_no_tcstring": 0.11,
+        "no_signal": 98.36
+      },
+      "total_requests_observed": 52243,
+      "unearned_tcf_consent_bits_on_blank_probe": 0
+    }
+  },
+  "counterfactual_arms": [
+    {
+      "arm": "real",
+      "distinct_targets": 11,
+      "instrument": "mobile_inapp",
+      "mean_cpm_usd": null,
+      "plane": "in_app_mobile",
+      "priced_bids": 0,
+      "scans": 71,
+      "vantage_geo": "US-CO"
+    },
+    {
+      "arm": "rotated",
+      "distinct_targets": 10,
+      "instrument": "mobile_inapp",
+      "mean_cpm_usd": null,
+      "plane": "in_app_mobile",
+      "priced_bids": 0,
+      "scans": 75,
+      "vantage_geo": "US-CO"
+    },
+    {
+      "arm": "stripped",
+      "distinct_targets": 11,
+      "instrument": "mobile_inapp",
+      "mean_cpm_usd": null,
+      "plane": "in_app_mobile",
+      "priced_bids": 0,
+      "scans": 76,
+      "vantage_geo": "US-CO"
+    },
+    {
+      "arm": "baseline_omitted",
+      "distinct_targets": 33,
+      "instrument": "mobile_replay",
+      "mean_cpm_usd": 1.7324,
+      "plane": "in_app_mobile",
+      "priced_bids": 32,
+      "scans": 69,
+      "vantage_geo": "US-CO"
+    },
+    {
+      "arm": "coppa_aru_and_app_coppa",
+      "distinct_targets": 13,
+      "instrument": "mobile_replay",
+      "mean_cpm_usd": null,
+      "plane": "in_app_mobile",
+      "priced_bids": 0,
+      "scans": 39,
+      "vantage_geo": "US-CO"
+    },
+    {
+      "arm": "coppa_aru_false",
+      "distinct_targets": 13,
+      "instrument": "mobile_replay",
+      "mean_cpm_usd": 2.4049,
+      "plane": "in_app_mobile",
+      "priced_bids": 34,
+      "scans": 49,
+      "vantage_geo": "US-CO"
+    },
+    {
+      "arm": "coppa_aru_only",
+      "distinct_targets": 33,
+      "instrument": "mobile_replay",
+      "mean_cpm_usd": null,
+      "plane": "in_app_mobile",
+      "priced_bids": 0,
+      "scans": 59,
+      "vantage_geo": "US-CO"
+    },
+    {
+      "arm": "coppa_aru_true",
+      "distinct_targets": 13,
+      "instrument": "mobile_replay",
+      "mean_cpm_usd": null,
+      "plane": "in_app_mobile",
+      "priced_bids": 0,
+      "scans": 39,
+      "vantage_geo": "US-CO"
+    },
+    {
+      "arm": "ios_v13_att_denied",
+      "distinct_targets": 13,
+      "instrument": "mobile_replay",
+      "mean_cpm_usd": 2.2879,
+      "plane": "in_app_mobile",
+      "priced_bids": 26,
+      "scans": 49,
+      "vantage_geo": "US-CO"
+    },
+    {
+      "arm": "gpc_off",
+      "distinct_targets": 4,
+      "instrument": "web_playwright",
+      "mean_cpm_usd": 0.3463,
+      "plane": "web_benchmark",
+      "priced_bids": 1,
+      "scans": 4,
+      "vantage_geo": "US-CO"
+    },
+    {
+      "arm": "gpc_on",
+      "distinct_targets": 4,
+      "instrument": "web_playwright",
+      "mean_cpm_usd": 0.3463,
+      "plane": "web_benchmark",
+      "priced_bids": 1,
+      "scans": 4,
+      "vantage_geo": "US-CO"
+    },
+    {
+      "arm": "gpc_off",
+      "distinct_targets": 4,
+      "instrument": "web_playwright",
+      "mean_cpm_usd": null,
+      "plane": "web_companion",
+      "priced_bids": 0,
+      "scans": 7,
+      "vantage_geo": "US-CO"
+    },
+    {
+      "arm": "gpc_on",
+      "distinct_targets": 4,
+      "instrument": "web_playwright",
+      "mean_cpm_usd": null,
+      "plane": "web_companion",
+      "priced_bids": 0,
+      "scans": 6,
+      "vantage_geo": "US-CO"
+    }
+  ],
+  "generated_utc": "2026-11-30T09:29:12Z",
+  "identity_assertions_expansion": {
+    "by_plane_atype_mm": [
+      {
+        "atype": "in_app_device",
+        "direction": "bid_request",
+        "distinct_ids": 738,
+        "mm": "no_match",
+        "occurrences": 738,
+        "plane": "in_app_mobile",
+        "plane_label": "In-App Mobile (Kids’ Apps)"
+      },
+      {
+        "atype": "browser_device",
+        "direction": "bid_request",
+        "distinct_ids": 17,
+        "mm": "unknown",
+        "occurrences": 247,
+        "plane": "web_benchmark",
+        "plane_label": "US Ad-Supported Web Benchmark"
+      },
+      {
+        "atype": "browser_device",
+        "direction": "bid_request",
+        "distinct_ids": 2,
+        "mm": "deterministic",
+        "occurrences": 32,
+        "plane": "web_benchmark",
+        "plane_label": "US Ad-Supported Web Benchmark"
+      },
+      {
+        "atype": "browser_device",
+        "direction": "bid_request",
+        "distinct_ids": 4,
+        "mm": "unknown",
+        "occurrences": 6,
+        "plane": "web_companion",
+        "plane_label": "Kids’ Web & App Companion Sites"
+      }
+    ],
+    "clean_visit_distinct_ids": 760,
+    "clean_visit_recurring_2plus_scans": 2,
+    "cross_geo_recurring_ids": 0,
+    "cross_site_or_app_recurring_ids": 1,
+    "hashed_email_by_provenance": [],
+    "hashed_email_distinct": 0,
+    "hashed_email_total_hits": 0,
+    "unauthenticated_declared_mm3_hits": 0,
+    "unauthenticated_inferred_mm5_hits": 0,
+    "unauthenticated_person_level_atype3_hits": 0,
+    "verified_end_to_end_chains_count": 0
+  },
+  "lakehouse_totals": {
+    "consent_hops": 52243,
+    "hashed_emails": 0,
+    "openrtb_eids": 1023,
+    "priced_bids": 94,
+    "provenance_chains": 0,
+    "scans": 547,
+    "storage_and_globals": 2356,
+    "transactions": 56157
+  },
+  "privacy_boundary": "No individual impression records, raw session logs, device IDs, RampIDs, UID2 tokens, hashed emails, or salted identifier hashes are released. All figures are verified aggregate measurements computed at CU Boulder.",
+  "schema": "kidadlens-frontier-public-aggregates/1",
+  "scope_note": "Expansion telemetry complements KidAdLens's core in-app children's mobile audit. In-app mobile findings are always reported strictly separately from web companion and benchmark browser probes.",
+  "source_report_utc": "2026-11-30T09:16:20Z",
+  "validity_boundary": "Measurements come from automated, cookieless, never-authenticated probes (mobile in-app Android/iOS + headless Chromium/urlscan web panels) over disclosed vantages. Mobile in-app deliveries are reported strictly separately from web/companion/offerwall observations. Directed and submission-driven scans measure technical mechanisms under stated conditions, not population-weighted traffic prevalence."
+}

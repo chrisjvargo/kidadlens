@@ -1,16 +1,16 @@
 {
   "schema": "kidadlens-app-stores/1",
-  "generated_utc": "2026-11-30T05:48:17Z",
+  "generated_utc": "2026-11-30T09:21:02Z",
   "summary": {
     "apps_total": 818,
-    "apps_scored": 346,
-    "apps_unscored": 472,
+    "apps_scored": 431,
+    "apps_unscored": 387,
     "verified_safe": 1,
-    "clean_so_far": 4,
-    "caution": 198,
-    "critical": 143,
+    "clean_so_far": 3,
+    "caution": 283,
+    "critical": 144,
     "confirmed_harmful_apps": 11,
-    "coppa_flagged_apps": 312,
+    "coppa_flagged_apps": 404,
     "icons_cached": 696
   },
   "stores": {
@@ -21,30 +21,30 @@
       "apps_total": 494,
       "manifest_entries": 500,
       "aliases_merged": 6,
-      "apps_scored": 150,
-      "apps_unscored": 344,
-      "scored_pct": 30.4,
-      "scored_audience_pct": 86.2,
-      "audience_weighted_score": 43,
-      "mean_score": 51,
+      "apps_scored": 235,
+      "apps_unscored": 259,
+      "scored_pct": 47.6,
+      "scored_audience_pct": 90.3,
+      "audience_weighted_score": 44,
+      "mean_score": 57,
       "verified_safe_apps": 1,
       "confirmed_harmful_apps": 3,
-      "coppa_flagged_apps": 117,
+      "coppa_flagged_apps": 209,
       "median_sdks": 3,
       "icons_cached": 484,
       "tier_counts": {
         "verified_safe": 1,
-        "clean_so_far": 4,
-        "caution": 87,
-        "critical": 58,
-        "unscored": 344
+        "clean_so_far": 3,
+        "caution": 172,
+        "critical": 59,
+        "unscored": 259
       },
       "tier_audience_pct": {
         "verified_safe": 0.0,
         "clean_so_far": 0.4,
-        "caution": 43.4,
-        "critical": 42.3,
-        "unscored": 13.8
+        "caution": 44.2,
+        "critical": 45.6,
+        "unscored": 9.7
       }
     },
     "apple_app_store": {
@@ -161,7 +161,7 @@
       "tier": "critical",
       "cr_tier": "critical",
       "cp_tier": "critical",
-      "rev": 46253,
+      "rev": 46936,
       "bad": 11,
       "cards": [
         {
@@ -323,7 +323,7 @@
       "tier": "critical",
       "cr_tier": "caution",
       "cp_tier": "critical",
-      "rev": 17367,
+      "rev": 17468,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -454,10 +454,10 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.innersloth.spacemafia.webp",
       "sdks": 26,
-      "sc": 47,
+      "sc": 41,
       "cr_sc": 68,
-      "cp_sc": 22,
-      "tier": "caution",
+      "cp_sc": 8,
+      "tier": "critical",
       "cr_tier": "caution",
       "cp_tier": "critical",
       "rev": 5,
@@ -468,10 +468,11 @@
         "Ad SDKs start without an age gate",
         "Persistent tracking ID wired to ad requests",
         "Ad mediation drops or overrides child flag",
-        "Embedded WebView loads third-party trackers"
+        "Embedded WebView loads third-party trackers",
+        "AppLovin SDK missing required child age-restricted setting"
       ],
       "safe": false,
-      "st": "4 privacy flags"
+      "st": "5 privacy flags"
     },
     {
       "p": "android",
@@ -525,7 +526,7 @@
       "tier": "critical",
       "cr_tier": "caution",
       "cp_tier": "critical",
-      "rev": 25393,
+      "rev": 25461,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -554,9 +555,9 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.playrix.gardenscapes.webp",
       "sdks": 17,
-      "sc": 54,
+      "sc": 47,
       "cr_sc": 68,
-      "cp_sc": 36,
+      "cp_sc": 22,
       "tier": "caution",
       "cr_tier": "caution",
       "cp_tier": "critical",
@@ -567,10 +568,11 @@
       "coppa": [
         "Persistent tracking ID wired to ad requests",
         "Ad mediation drops or overrides child flag",
-        "Embedded WebView loads third-party trackers"
+        "Embedded WebView loads third-party trackers",
+        "AppLovin SDK missing required child age-restricted setting"
       ],
       "safe": false,
-      "st": "3 privacy flags"
+      "st": "4 privacy flags"
     },
     {
       "p": "android",
@@ -590,17 +592,19 @@
       "sdks": 3,
       "sc": 68,
       "cr_sc": 68,
-      "cp_sc": null,
+      "cp_sc": 68,
       "tier": "caution",
       "cr_tier": "caution",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 10,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "AppLovin SDK missing required child age-restricted setting"
+      ],
       "safe": false,
-      "st": "10 clean ads reviewed"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -624,7 +628,7 @@
       "tier": "critical",
       "cr_tier": "caution",
       "cp_tier": "critical",
-      "rev": 2380,
+      "rev": 2717,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -653,9 +657,9 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.playrix.homescapes.webp",
       "sdks": 16,
-      "sc": 55,
+      "sc": 49,
       "cr_sc": 68,
-      "cp_sc": 40,
+      "cp_sc": 26,
       "tier": "caution",
       "cr_tier": "caution",
       "cp_tier": "critical",
@@ -666,10 +670,11 @@
       "coppa": [
         "Ad SDKs start without an age gate",
         "Persistent tracking ID wired to ad requests",
-        "Ad mediation drops or overrides child flag"
+        "Ad mediation drops or overrides child flag",
+        "AppLovin SDK missing required child age-restricted setting"
       ],
       "safe": false,
-      "st": "3 privacy flags"
+      "st": "4 privacy flags"
     },
     {
       "p": "android",
@@ -689,7 +694,7 @@
       "sdks": 5,
       "sc": 38,
       "cr_sc": 69,
-      "cp_sc": 36,
+      "cp_sc": 22,
       "tier": "critical",
       "cr_tier": "caution",
       "cp_tier": "critical",
@@ -699,7 +704,8 @@
       "ki": [],
       "coppa": [
         "Ad SDKs start without an age gate",
-        "Child-safety flag missing or sent OFF on wire"
+        "Child-safety flag missing or sent OFF on wire",
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
       ],
       "safe": false,
       "st": "COPPA signal failure"
@@ -756,7 +762,7 @@
       "tier": "critical",
       "cr_tier": "critical",
       "cp_tier": "critical",
-      "rev": 23195,
+      "rev": 23683,
       "bad": 1,
       "cards": [
         {
@@ -992,7 +998,7 @@
       "sdks": 3,
       "sc": 38,
       "cr_sc": 68,
-      "cp_sc": 36,
+      "cp_sc": 22,
       "tier": "critical",
       "cr_tier": "caution",
       "cp_tier": "critical",
@@ -1002,7 +1008,8 @@
       "ki": [],
       "coppa": [
         "Ad SDKs start without an age gate",
-        "Child-safety flag missing or sent OFF on wire"
+        "Child-safety flag missing or sent OFF on wire",
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
       ],
       "safe": false,
       "st": "COPPA signal failure"
@@ -1064,7 +1071,7 @@
       "tier": "critical",
       "cr_tier": "verified_safe",
       "cp_tier": "caution",
-      "rev": 3366,
+      "rev": 3398,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -1125,19 +1132,22 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.bgg.jump.webp",
       "sdks": 1,
-      "sc": null,
+      "sc": 58,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 58,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters",
+        "AppLovin SDK missing required child age-restricted setting"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "2 privacy flags"
     },
     {
       "p": "android",
@@ -1417,19 +1427,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.PepiPlay.PepiHospital.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "AppLovin SDK missing required child age-restricted setting"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -1477,9 +1489,9 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.scopely.monopolygo.webp",
       "sdks": 9,
-      "sc": 57,
+      "sc": 51,
       "cr_sc": 71,
-      "cp_sc": 40,
+      "cp_sc": 26,
       "tier": "caution",
       "cr_tier": "clean_so_far",
       "cp_tier": "critical",
@@ -1490,10 +1502,11 @@
       "coppa": [
         "Ad SDKs start without an age gate",
         "Persistent tracking ID wired to ad requests",
-        "Embedded WebView loads third-party trackers"
+        "Embedded WebView loads third-party trackers",
+        "AppLovin SDK missing required child age-restricted setting"
       ],
       "safe": false,
-      "st": "3 privacy flags"
+      "st": "4 privacy flags"
     },
     {
       "p": "android",
@@ -1649,7 +1662,7 @@
       "tier": "caution",
       "cr_tier": "caution",
       "cp_tier": "caution",
-      "rev": 26601,
+      "rev": 26701,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -1711,7 +1724,7 @@
       "tier": "critical",
       "cr_tier": "caution",
       "cp_tier": "critical",
-      "rev": 60332,
+      "rev": 60610,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -1800,19 +1813,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.PepiPlay.PepiShopping.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "AppLovin SDK missing required child age-restricted setting"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -1832,17 +1847,18 @@
       "sdks": 5,
       "sc": 38,
       "cr_sc": 77,
-      "cp_sc": 36,
+      "cp_sc": 22,
       "tier": "critical",
       "cr_tier": "clean_so_far",
       "cp_tier": "critical",
-      "rev": 872,
+      "rev": 905,
       "bad": 0,
       "cards": [],
       "ki": [],
       "coppa": [
         "Ad SDKs start without an age gate",
-        "Child-safety flag missing or sent OFF on wire"
+        "Child-safety flag missing or sent OFF on wire",
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
       ],
       "safe": false,
       "st": "COPPA signal failure"
@@ -1895,19 +1911,22 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.JacobVanHaag.ColorMatch.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 58,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 58,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters",
+        "AppLovin SDK missing required child age-restricted setting"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "2 privacy flags"
     },
     {
       "p": "android",
@@ -1962,19 +1981,20 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.rvappstudios.abc_kids_toddler_tracing_phonics.webp",
       "sdks": 3,
-      "sc": 42,
+      "sc": 38,
       "cr_sc": 54,
-      "cp_sc": 36,
+      "cp_sc": 22,
       "tier": "critical",
       "cr_tier": "caution",
       "cp_tier": "critical",
-      "rev": 63138,
+      "rev": 63448,
       "bad": 0,
       "cards": [],
       "ki": [],
       "coppa": [
         "Wire-verified persistent tracking ID sent",
-        "Child-safety flag missing or sent OFF on wire"
+        "Child-safety flag missing or sent OFF on wire",
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
       ],
       "safe": false,
       "st": "COPPA signal failure"
@@ -2055,19 +2075,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__jp.pokemon.pokemontcgp.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -2210,19 +2232,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.PepiPlay.KingsCastle.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -2463,19 +2487,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.Edugamus.CityPatrol.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -2558,19 +2584,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__biz.arrowstar.funnyfood2.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "AppLovin SDK missing required child age-restricted setting"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -2833,7 +2861,7 @@
       "sdks": 4,
       "sc": 38,
       "cr_sc": 68,
-      "cp_sc": 36,
+      "cp_sc": 22,
       "tier": "critical",
       "cr_tier": "caution",
       "cp_tier": "critical",
@@ -2843,7 +2871,8 @@
       "ki": [],
       "coppa": [
         "Ad SDKs start without an age gate",
-        "Child-safety flag missing or sent OFF on wire"
+        "Child-safety flag missing or sent OFF on wire",
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
       ],
       "safe": false,
       "st": "COPPA signal failure"
@@ -2960,7 +2989,7 @@
       "tier": "caution",
       "cr_tier": "verified_safe",
       "cp_tier": "critical",
-      "rev": 3862,
+      "rev": 3896,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -3021,7 +3050,7 @@
       "sdks": 7,
       "sc": 38,
       "cr_sc": 54,
-      "cp_sc": 36,
+      "cp_sc": 22,
       "tier": "critical",
       "cr_tier": "caution",
       "cp_tier": "critical",
@@ -3031,7 +3060,8 @@
       "ki": [],
       "coppa": [
         "Ad SDKs start without an age gate",
-        "Child-safety flag missing or sent OFF on wire"
+        "Child-safety flag missing or sent OFF on wire",
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
       ],
       "safe": false,
       "st": "COPPA signal failure"
@@ -3052,19 +3082,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.AXgamesoft.TurbopropFS.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "AppLovin SDK missing required child age-restricted setting"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -3112,17 +3144,19 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.pazugames.nailsalon.webp",
       "sdks": 1,
-      "sc": 54,
+      "sc": 60,
       "cr_sc": 54,
-      "cp_sc": null,
+      "cp_sc": 68,
       "tier": "caution",
       "cr_tier": "caution",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 152,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
+      ],
       "safe": false,
       "st": "Creatives under review"
     },
@@ -3148,7 +3182,7 @@
       "tier": "critical",
       "cr_tier": "caution",
       "cp_tier": "critical",
-      "rev": 569,
+      "rev": 585,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -3242,7 +3276,7 @@
       "sdks": 3,
       "sc": 38,
       "cr_sc": 68,
-      "cp_sc": 36,
+      "cp_sc": 22,
       "tier": "critical",
       "cr_tier": "caution",
       "cp_tier": "critical",
@@ -3252,7 +3286,8 @@
       "ki": [],
       "coppa": [
         "Ad SDKs start without an age gate",
-        "Child-safety flag missing or sent OFF on wire"
+        "Child-safety flag missing or sent OFF on wire",
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
       ],
       "safe": false,
       "st": "COPPA signal failure"
@@ -3453,6 +3488,7 @@
         "Wire-verified persistent tracking ID sent",
         "Ad mediation drops or overrides child flag",
         "Embedded WebView loads third-party trackers",
+        "AppLovin SDK missing required child age-restricted setting",
         "Confirmed conduct finding: behavioral targeting"
       ],
       "safe": false,
@@ -3474,19 +3510,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__air.com.eu.inove.sss2.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -3636,19 +3674,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.Kidoverse.HairSalon.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -3762,7 +3802,7 @@
       "tier": "critical",
       "cr_tier": "caution",
       "cp_tier": "critical",
-      "rev": 19494,
+      "rev": 19836,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -3794,17 +3834,18 @@
       "sdks": 4,
       "sc": 38,
       "cr_sc": 100,
-      "cp_sc": 36,
+      "cp_sc": 22,
       "tier": "critical",
       "cr_tier": "verified_safe",
       "cp_tier": "critical",
-      "rev": 4514,
+      "rev": 4534,
       "bad": 0,
       "cards": [],
       "ki": [],
       "coppa": [
         "Ad SDKs start without an age gate",
-        "Child-safety flag missing or sent OFF on wire"
+        "Child-safety flag missing or sent OFF on wire",
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
       ],
       "safe": true,
       "st": "Verified safe app"
@@ -3932,7 +3973,7 @@
       "tier": "critical",
       "cr_tier": "caution",
       "cp_tier": "critical",
-      "rev": 275,
+      "rev": 277,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -3961,19 +4002,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.AnatomyLearning.Anatomy3DViewer3.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -4092,7 +4135,7 @@
       "tier": "critical",
       "cr_tier": "caution",
       "cp_tier": "critical",
-      "rev": 46839,
+      "rev": 46975,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -4155,7 +4198,7 @@
       "tier": "critical",
       "cr_tier": "caution",
       "cp_tier": "caution",
-      "rev": 64339,
+      "rev": 65568,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -4211,19 +4254,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.KidsGames.SuperHippo.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "AppLovin SDK missing required child age-restricted setting"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -4331,19 +4376,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.KidsGames.SuperHippo2.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "AppLovin SDK missing required child age-restricted setting"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -4397,7 +4444,7 @@
       "tier": "caution",
       "cr_tier": "caution",
       "cp_tier": "caution",
-      "rev": 45204,
+      "rev": 46084,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -4430,7 +4477,7 @@
       "tier": "critical",
       "cr_tier": "caution",
       "cp_tier": "critical",
-      "rev": 40290,
+      "rev": 41070,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -4457,9 +4504,9 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.iz.baby.games.kids.toddler.learning.shark.puzzle.game.webp",
       "sdks": 9,
-      "sc": 55,
+      "sc": 49,
       "cr_sc": 68,
-      "cp_sc": 40,
+      "cp_sc": 26,
       "tier": "caution",
       "cr_tier": "caution",
       "cp_tier": "critical",
@@ -4470,10 +4517,11 @@
       "coppa": [
         "Ad SDKs start without an age gate",
         "Persistent tracking ID wired to ad requests",
-        "Ad mediation drops or overrides child flag"
+        "Ad mediation drops or overrides child flag",
+        "AppLovin SDK missing required child age-restricted setting"
       ],
       "safe": false,
-      "st": "3 privacy flags"
+      "st": "4 privacy flags"
     },
     {
       "p": "android",
@@ -4491,19 +4539,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__andrei.brusentcov.schoolcalculator.free.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "AppLovin SDK missing required child age-restricted setting"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -4558,17 +4608,19 @@
       "sdks": 3,
       "sc": 69,
       "cr_sc": 69,
-      "cp_sc": null,
+      "cp_sc": 68,
       "tier": "caution",
       "cr_tier": "caution",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 65,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
+      ],
       "safe": false,
-      "st": "65 clean ads reviewed"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -4619,20 +4671,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.pazugames.chicbaby2.webp",
       "sdks": 3,
-      "sc": 38,
+      "sc": 33,
       "cr_sc": 54,
-      "cp_sc": 22,
+      "cp_sc": 8,
       "tier": "critical",
       "cr_tier": "caution",
       "cp_tier": "critical",
-      "rev": 65920,
+      "rev": 67520,
       "bad": 0,
       "cards": [],
       "ki": [],
       "coppa": [
         "Ad SDKs start without an age gate",
         "Wire-verified persistent tracking ID sent",
-        "Child-safety flag missing or sent OFF on wire"
+        "Child-safety flag missing or sent OFF on wire",
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
       ],
       "safe": false,
       "st": "COPPA signal failure"
@@ -4653,19 +4706,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.ObscureGames.KidoPizzeria.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -4685,17 +4740,18 @@
       "sdks": 3,
       "sc": 38,
       "cr_sc": 54,
-      "cp_sc": 36,
+      "cp_sc": 22,
       "tier": "critical",
       "cr_tier": "caution",
       "cp_tier": "critical",
-      "rev": 4975,
+      "rev": 5343,
       "bad": 0,
       "cards": [],
       "ki": [],
       "coppa": [
         "Ad SDKs start without an age gate",
-        "Child-safety flag missing or sent OFF on wire"
+        "Child-safety flag missing or sent OFF on wire",
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
       ],
       "safe": false,
       "st": "COPPA signal failure"
@@ -4722,7 +4778,7 @@
       "tier": "caution",
       "cr_tier": "caution",
       "cp_tier": "caution",
-      "rev": 24284,
+      "rev": 24435,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -4754,7 +4810,7 @@
       "tier": "critical",
       "cr_tier": "caution",
       "cp_tier": "caution",
-      "rev": 63105,
+      "rev": 63623,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -5071,7 +5127,7 @@
       "tier": "caution",
       "cr_tier": "caution",
       "cp_tier": "caution",
-      "rev": 10687,
+      "rev": 11170,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -5104,7 +5160,7 @@
       "tier": "critical",
       "cr_tier": "caution",
       "cp_tier": "caution",
-      "rev": 1615,
+      "rev": 1831,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -5130,19 +5186,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.Astrelix.Ellipse.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -5220,19 +5278,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.PSVStudio.HippoDentist.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -5383,7 +5443,7 @@
       "tier": "critical",
       "cr_tier": "caution",
       "cp_tier": "critical",
-      "rev": 26724,
+      "rev": 27006,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -5544,7 +5604,7 @@
       "tier": "critical",
       "cr_tier": "caution",
       "cp_tier": "critical",
-      "rev": 29606,
+      "rev": 29688,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -5572,19 +5632,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__bebi.kids.music.instruments.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -5740,7 +5802,7 @@
       "tier": "caution",
       "cr_tier": "caution",
       "cp_tier": "caution",
-      "rev": 17881,
+      "rev": 18272,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -5950,7 +6012,7 @@
       "sdks": 2,
       "sc": 38,
       "cr_sc": 68,
-      "cp_sc": 36,
+      "cp_sc": 22,
       "tier": "critical",
       "cr_tier": "caution",
       "cp_tier": "critical",
@@ -5960,7 +6022,8 @@
       "ki": [],
       "coppa": [
         "Ad SDKs start without an age gate",
-        "Child-safety flag missing or sent OFF on wire"
+        "Child-safety flag missing or sent OFF on wire",
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
       ],
       "safe": false,
       "st": "COPPA signal failure"
@@ -5987,7 +6050,7 @@
       "tier": "caution",
       "cr_tier": "caution",
       "cp_tier": "caution",
-      "rev": 3901,
+      "rev": 4094,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -6014,19 +6077,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.ONRIStudio.JustPlayground.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "AppLovin SDK missing required child age-restricted setting"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -6044,19 +6109,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.KidsFreeGame.Piano.Rhymes.Rhymes.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "AppLovin SDK missing required child age-restricted setting"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -6104,19 +6171,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__cake.cooking.games.toddler.kids.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -6374,19 +6443,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.Edujoy.supermarket.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "AppLovin SDK missing required child age-restricted setting"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -6404,9 +6475,9 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.devgame.looloo.kids.world.baby.games.webp",
       "sdks": 4,
-      "sc": 36,
+      "sc": 22,
       "cr_sc": null,
-      "cp_sc": 36,
+      "cp_sc": 22,
       "tier": "critical",
       "cr_tier": "unscored",
       "cp_tier": "critical",
@@ -6416,7 +6487,8 @@
       "ki": [],
       "coppa": [
         "Ad SDKs start without an age gate",
-        "Child-safety flag missing or sent OFF on wire"
+        "Child-safety flag missing or sent OFF on wire",
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
       ],
       "safe": false,
       "st": "COPPA signal failure"
@@ -6561,17 +6633,19 @@
       "sdks": 3,
       "sc": 68,
       "cr_sc": 68,
-      "cp_sc": null,
+      "cp_sc": 68,
       "tier": "caution",
       "cr_tier": "caution",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 20,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "AppLovin SDK missing required child age-restricted setting"
+      ],
       "safe": false,
-      "st": "20 clean ads reviewed"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -6589,19 +6663,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.MarsalBermain.Baby.Games.Kids.Learning.Animal.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -6619,19 +6695,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.MDickie.OldSchool.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -6709,20 +6787,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__bebi.family.kids.learning.games.webp",
       "sdks": 4,
-      "sc": 38,
+      "sc": 33,
       "cr_sc": 54,
-      "cp_sc": 22,
+      "cp_sc": 8,
       "tier": "critical",
       "cr_tier": "caution",
       "cp_tier": "critical",
-      "rev": 1927,
+      "rev": 4071,
       "bad": 0,
       "cards": [],
       "ki": [],
       "coppa": [
         "Ad SDKs start without an age gate",
         "Wire-verified persistent tracking ID sent",
-        "Child-safety flag missing or sent OFF on wire"
+        "Child-safety flag missing or sent OFF on wire",
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
       ],
       "safe": false,
       "st": "COPPA signal failure"
@@ -6923,19 +7002,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.AntonBergov.Animal.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "AppLovin SDK missing required child age-restricted setting"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -6983,19 +7064,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.pazugames.petdoctor.webp",
       "sdks": 1,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -7073,19 +7156,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.EducaGames.MathLand.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "AppLovin SDK missing required child age-restricted setting"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -7103,19 +7188,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__air.origami.diagram.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "C9 Explicit Coppa False In Ast"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -7133,19 +7220,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.Ilugon.counting.learning.numbers.tracing.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -7225,19 +7314,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__ange.apps.origami.weapons.new.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "AppLovin SDK missing required child age-restricted setting"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -7345,19 +7436,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.Kidoverse.Cars.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -7375,19 +7468,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.Octagon.Ocean4D.webp",
       "sdks": 3,
-      "sc": 70,
+      "sc": 69,
       "cr_sc": 70,
-      "cp_sc": null,
-      "tier": "clean_so_far",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "clean_so_far",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 179,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
+      ],
       "safe": false,
-      "st": "179 clean ads reviewed"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -7619,19 +7714,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.KidsFreeGames.Puzzles.NurseyRhymes.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "AppLovin SDK missing required child age-restricted setting"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -7651,17 +7748,19 @@
       "sdks": 3,
       "sc": 69,
       "cr_sc": 69,
-      "cp_sc": null,
+      "cp_sc": 68,
       "tier": "caution",
       "cr_tier": "caution",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 104,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "AppLovin SDK missing required child age-restricted setting"
+      ],
       "safe": false,
-      "st": "104 clean ads reviewed"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -7889,19 +7988,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.AntonBergov.Cifri.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -8131,19 +8232,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.BigYellowTaxi.HookedPhonics.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -8221,19 +8324,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.LumiInteractive.KinderWorldGreen.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -8313,19 +8418,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__animals.games.toddler.kids.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -8405,17 +8512,19 @@
       "sdks": 3,
       "sc": 69,
       "cr_sc": 69,
-      "cp_sc": null,
+      "cp_sc": 68,
       "tier": "caution",
       "cr_tier": "caution",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 86,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "AppLovin SDK missing required child age-restricted setting"
+      ],
       "safe": false,
-      "st": "86 clean ads reviewed"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -8463,19 +8572,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__car.puzzle.games.toddlers.and.kids.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -9111,7 +9222,7 @@
       "tier": "caution",
       "cr_tier": "clean_so_far",
       "cp_tier": "critical",
-      "rev": 152,
+      "rev": 162,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -9295,19 +9406,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.DotDotFireLimited.TheNeighborMood.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -9597,19 +9710,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.EmergencyGames.CityFirefighterHeroes.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "AppLovin SDK missing required child age-restricted setting"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -9657,19 +9772,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__ange.apps.origami.finger.toys.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "AppLovin SDK missing required child age-restricted setting"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -9717,19 +9834,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.KidsAcademy123.ClockCity.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -9777,19 +9896,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__abckids.alphabetlearning.abcapp.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -9807,19 +9928,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__car.kids.girls.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -9867,19 +9990,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.Mojo.Supermarket.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -9897,19 +10022,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.HarryGames.HarryCards.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -10019,19 +10146,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__ange.apps.origami.animals.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "AppLovin SDK missing required child age-restricted setting"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -10049,19 +10178,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__by.alfasoft.ConstructionGame.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "AppLovin SDK missing required child age-restricted setting"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -10079,19 +10210,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__air.ru.sever.ElectricalEngineering.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "AppLovin SDK missing required child age-restricted setting"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -10199,19 +10332,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.CookingUtopia.Canteen.Kitchen.MadnessChef.Craze.Fever.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "AppLovin SDK missing required child age-restricted setting"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -10439,19 +10574,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.LearnyLand.Bugs2.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -10589,19 +10726,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.AntonBergov.Colors.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -10739,19 +10878,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__app.getglobo.android.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "AppLovin SDK missing required child age-restricted setting"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -10769,19 +10910,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__allcut.allinone.videoeditor.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "AppLovin SDK missing required child age-restricted setting"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -10799,19 +10942,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__bebi.family.games.dino.world.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -10829,19 +10974,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.BoldGames.FTD.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "AppLovin SDK missing required child age-restricted setting"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -11107,7 +11254,7 @@
       "tier": "critical",
       "cr_tier": "caution",
       "cp_tier": "critical",
-      "rev": 32773,
+      "rev": 33024,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -11166,19 +11313,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.EducaGames.MathLandFull.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -11196,19 +11345,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.Piagmo.Playo.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -11226,19 +11377,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.ALPAKids.English.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -11316,19 +11469,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.FunKidsStudio.KidsLearningTrain.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -11352,7 +11507,7 @@
       "tier": "critical",
       "cr_tier": "caution",
       "cp_tier": "caution",
-      "rev": 32068,
+      "rev": 32162,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -11378,19 +11533,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.Didactoons.ABCDragons.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -11528,19 +11685,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__br.com.zeroum.oxford.bigquestions.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -11648,19 +11807,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.GAMESFORYOU.Dotlings.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "AppLovin SDK missing required child age-restricted setting"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -11950,19 +12111,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.CasualArena.Checkers.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "AppLovin SDK missing required child age-restricted setting"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -11980,19 +12143,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.ANOOGAMES.WordscapesWordSearchGame.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "AppLovin SDK missing required child age-restricted setting"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -12040,19 +12205,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.LoogGuitars.com.LoogTuner.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -12100,19 +12267,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__biz.quetzal.oceananimals.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -12220,19 +12389,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__bebi.family.games.pets.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -12370,19 +12541,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__air.com.cg.dentist.care.adventure.teeth.doctor.surgery.simulator.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -12520,19 +12693,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__by.alfasoft.Labyrinth.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "AppLovin SDK missing required child age-restricted setting"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -12580,19 +12755,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.PinakStudios.SubmarineDefense.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -12610,19 +12787,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.Kidoverse.NumbersDonuts.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -12640,19 +12819,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__brain.games.kids.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -12700,19 +12881,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.KidsAcademy123.toddlerSoundbook.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -12730,19 +12913,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.HeavenBornStudios.NoahsArk.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -12760,19 +12945,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.BalAkademi.MatematikYarisi.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -12880,19 +13067,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.DCT.chomuniashky.cards.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -12910,19 +13099,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.Kidoverse.ColoringBook.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -12970,19 +13161,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__club.smartgrow.mathfortoddlers.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "AppLovin SDK missing required child age-restricted setting"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -13600,19 +13793,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.ConcapptMediaGmbH.ActivityPuzzle2.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -13690,19 +13885,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.DefaultCompany.FenomenKids.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -14292,19 +14489,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.DMDTwins.Toddlr.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -14352,19 +14551,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.EvgeniiBudanov.RealPottery.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -14502,19 +14703,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.KidsAcademy123.games.kids.car.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -14682,19 +14885,21 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.GearedKids.PhonicsLearningApp.webp",
       "sdks": 3,
-      "sc": null,
+      "sc": 68,
       "cr_sc": null,
-      "cp_sc": null,
-      "tier": "unscored",
+      "cp_sc": 68,
+      "tier": "caution",
       "cr_tier": "unscored",
-      "cp_tier": "unscored",
+      "cp_tier": "caution",
       "rev": 0,
       "bad": 0,
       "cards": [],
       "ki": [],
-      "coppa": [],
+      "coppa": [
+        "Game engine bundles ad SDKs with zero COPPA child-safety setters"
+      ],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 privacy flag"
     },
     {
       "p": "android",
@@ -15926,7 +16131,7 @@
       "tier": "critical",
       "cr_tier": "caution",
       "cp_tier": "critical",
-      "rev": 209,
+      "rev": 216,
       "bad": 0,
       "cards": [],
       "ki": [
@@ -16293,7 +16498,7 @@
       "tier": "critical",
       "cr_tier": "critical",
       "cp_tier": "critical",
-      "rev": 114,
+      "rev": 115,
       "bad": 6,
       "cards": [
         {
@@ -17208,7 +17413,7 @@
       "tier": "critical",
       "cr_tier": "critical",
       "cp_tier": "critical",
-      "rev": 331,
+      "rev": 346,
       "bad": 2,
       "cards": [
         {
@@ -17525,7 +17730,7 @@
       "tier": "critical",
       "cr_tier": "caution",
       "cp_tier": "critical",
-      "rev": 593,
+      "rev": 599,
       "bad": 0,
       "cards": [],
       "ki": [
@@ -17775,7 +17980,7 @@
       "tier": "critical",
       "cr_tier": "critical",
       "cp_tier": "critical",
-      "rev": 261,
+      "rev": 276,
       "bad": 9,
       "cards": [
         {
@@ -19932,7 +20137,7 @@
       "tier": "critical",
       "cr_tier": "critical",
       "cp_tier": "critical",
-      "rev": 192,
+      "rev": 198,
       "bad": 7,
       "cards": [
         {

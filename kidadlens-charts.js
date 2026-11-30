@@ -482,6 +482,132 @@
     });
   }
 
+  function renderFrontierCpmSignals(el, fr) {
+    if (!fr || !fr.bid_economics_expansion) return;
+    var be = fr.bid_economics_expansion;
+    var planes = be.planes || [];
+    var items = [];
+    planes.forEach(function (pl) {
+      if (!pl || !pl.bid_count) return;
+      var color = pl.plane === "in_app_mobile" ? "#111111" : (pl.plane === "web_companion" ? "#8d7334" : "#52565e");
+      items.push({
+        label: pl.plane_label || pl.plane,
+        sub: fmtNum(pl.bid_count) + " bid" + (Number(pl.bid_count) === 1 ? "" : "s") + " · " + fmtNum(pl.distinct_targets) + " target" + (Number(pl.distinct_targets) === 1 ? "" : "s") + " · med " + fmtUsd(pl.median_cpm_usd),
+        value: Number(pl.mean_cpm_usd || 0),
+        color: color,
+      });
+      var byCf = pl.by_child_flag || {};
+      if (pl.plane === "in_app_mobile") {
+        if (byCf.child_on && byCf.child_on.n >= 5) {
+          items.push({
+            label: "In-App Mobile · Child Flag ON",
+            sub: fmtNum(byCf.child_on.n) + " bids with COPPA / ARU child signal active",
+            value: Number(byCf.child_on.mean_cpm_usd || 0),
+            color: "#067647",
+          });
+        }
+        if (byCf.omitted && byCf.omitted.n >= 5) {
+          items.push({
+            label: "In-App Mobile · Child Flag Omitted",
+            sub: fmtNum(byCf.omitted.n) + " bids sent without an explicit child flag",
+            value: Number(byCf.omitted.mean_cpm_usd || 0),
+            color: "#b42318",
+          });
+        }
+      }
+    });
+    if (!items.length) return;
+    var maxV = Math.max.apply(null, items.map(function (i) { return i.value || 0; }).concat([1]));
+    var built = buildHorizontalBarsSvg(items, maxV * 1.15, function (v) { return fmtUsd(v); });
+    renderChartCard(el, {
+      id: "chart-frontier-cpm-signals",
+      eyebrow: "Deep Measurement Expansion · In-App Mobile vs. Web Planes",
+      title: "Average winning auction CPM across mobile in-app and clean-room web probes",
+      subtitle: "Mean winning bid per 1,000 impressions (USD), keeping in-app kids’ game telemetry strictly separate from web companion probes.",
+      innerSvg: built.svg,
+      svgHeight: built.height,
+      csvHeaders: ["measurement_plane", "detail", "mean_cpm_usd"],
+      csvRows: items.map(function (i) { return [i.label, i.sub, i.value]; }),
+    });
+  }
+
+  function renderFrontierGpcOptout(el, fr) {
+    if (!fr || !fr.consent_and_gpc_expansion) return;
+    var gpc = fr.consent_and_gpc_expansion.colorado_gpc_experiment || {};
+    var cs = fr.consent_and_gpc_expansion.consent_signals || {};
+    var oc = gpc.outcome_counts || {};
+    var totalSites = Number(gpc.paired_sites_tested || 0);
+    var items = [];
+    if (totalSites > 0) {
+      items.push({
+        label: "Auction Stopped Under GPC",
+        sub: "Ad-tech traffic fell ≥90% under GPC",
+        value: Number(oc.auction_stopped || 0),
+        color: "#067647",
+      });
+      items.push({
+        label: "Tracking Reduced Under GPC",
+        sub: "Opt-out honored or IDs cut >30%",
+        value: Number(oc.opt_out_honored_ids_stripped || 0) + Number(oc.tracking_reduced_without_explicit_usp || 0),
+        color: "#175cd3",
+      });
+      items.push({
+        label: "Opt-Out Set · IDs Persisted",
+        sub: "Opt-out logged; IDs still sent",
+        value: Number(oc.opt_out_recorded_ids_persisted || 0),
+        color: "#8d7334",
+      });
+      items.push({
+        label: "GPC Signal Ignored",
+        sub: "No opt-out; tracking unchanged",
+        value: Number(oc.opt_out_ignored || 0),
+        color: "#b42318",
+      });
+      if (Number(oc.no_adtech_observed || 0) > 0) {
+        items.push({
+          label: "No Ad-Tech Observed",
+          sub: "Zero ad-tech requests or ID cookies",
+          value: Number(oc.no_adtech_observed || 0),
+          color: "#667085",
+        });
+      }
+    } else {
+      var pc = cs.posture_counts || {};
+      var tot = Math.max(1, Number(cs.total_requests_observed || 0));
+      items.push({
+        label: "No GDPR / Consent Signal Sent",
+        sub: fmtNum(pc.no_signal || 0) + " of " + fmtNum(tot) + " observed ad-tech requests",
+        value: Math.round(((pc.no_signal || 0) / tot) * 1000) / 10,
+        color: "#b42318",
+      });
+      items.push({
+        label: "Explicit Privacy Flag Present",
+        sub: "Requests carrying gdpr=0/1, TCF v2, US Privacy, or Colorado GPP",
+        value: Math.round(((tot - (pc.no_signal || 0)) / tot) * 1000) / 10,
+        color: "#111111",
+      });
+    }
+    var maxV = Math.max.apply(null, items.map(function (i) { return i.value || 0; }).concat([1]));
+    var unitFn = totalSites > 0
+      ? function (v) { return fmtNum(v) + " site" + (v === 1 ? "" : "s"); }
+      : function (v) { return v.toFixed(1) + "%"; };
+    var built = buildHorizontalBarsSvg(items, maxV * 1.2, unitFn);
+    renderChartCard(el, {
+      id: "chart-frontier-gpc-optout",
+      eyebrow: "Colorado Universal Opt-Out (GPC) · Clean-Room Browser A/B",
+      title: totalSites > 0
+        ? "How " + totalSites + " web sites responded when a Colorado browser sent Global Privacy Control (Sec-GPC: 1)"
+        : "Privacy signal presence across observed ad-tech requests",
+      subtitle: totalSites > 0
+        ? "Paired zero-cookie browser visits (GPC off vs. GPC on) from Colorado across kids’ companion sites and US ad-supported benchmarks. Separate from in-app mobile game audits."
+        : "Aggregate privacy-signal presence across clean, banner-ignoring measurement sessions.",
+      innerSvg: built.svg,
+      svgHeight: built.height,
+      csvHeaders: ["outcome", "detail", totalSites > 0 ? "sites_count" : "percent"],
+      csvRows: items.map(function (i) { return [i.label, i.sub, i.value]; }),
+    });
+  }
+
   function fetchJson(path) {
     return fetch(path)
       .then(function (r) {
@@ -500,17 +626,21 @@
       fetchJson("data/network_trace.json"),
       fetchJson("data/app_stores.json"),
       fetchJson("data/project_progress.json"),
+      fetchJson("data/frontier_aggregates.json"),
     ]).then(function (res) {
       var econ = res[0],
         net = res[1],
         stores = res[2],
-        prog = res[3];
+        prog = res[3],
+        frontier = res[4];
       targets.forEach(function (el) {
         var kind = el.getAttribute("data-kl-chart");
         if (kind === "cpm-paradox") renderCpmParadox(el, econ);
         else if (kind === "failure-modes") renderFailureModes(el, net);
         else if (kind === "store-comparison") renderStoreComparison(el, stores);
         else if (kind === "colorado-tiers") renderColoradoTiers(el, prog);
+        else if (kind === "frontier-cpm-signals") renderFrontierCpmSignals(el, frontier);
+        else if (kind === "frontier-gpc-optout") renderFrontierGpcOptout(el, frontier);
       });
     });
   }
