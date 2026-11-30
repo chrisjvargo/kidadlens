@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-known-issues/1",
-  "generated_utc": "2026-11-30T12:23:08Z",
+  "generated_utc": "2026-11-30T18:24:55Z",
   "public_base_url": "https://chrisjvargo.com/kidadlens",
   "source_schemas": {
     "vendor_forensics": "kidadlens-vendor-forensics-public/1",
@@ -14,15 +14,15 @@
     "total_reconciled_cards": 56,
     "mapped_reconciled_cards": 56,
     "unmapped_reconciled_cards": 0,
-    "total_network_chains": 75,
-    "mapped_network_chains": 75,
+    "total_network_chains": 76,
+    "mapped_network_chains": 76,
     "cards_by_issue": {
       "KI-001": 44,
       "KI-002": 10,
       "KI-003": 2
     },
     "chains_by_issue": {
-      "KI-001": 63,
+      "KI-001": 64,
       "KI-002": 10,
       "KI-003": 2
     }
@@ -515,6 +515,7 @@
     "ch:prog_46639faa0ab3:com.oakever.meowdoku": "KI-001",
     "ch:prog_7ab488fbd48d:com.oakever.meowdoku": "KI-001",
     "ch:prog_a3f71b4dd6b5:com.oakever.meowdoku": "KI-001",
+    "ch:prog_a3f71b4dd6b5:gen.tech.impulse": "KI-001",
     "ch:prog_d0bbe5e32fbd:com.oakever.meowdoku": "KI-001",
     "ch:prog_c09ae7ceb0ca:com.vitastudio.mahjong": "KI-001",
     "ch:prog_5728eb07e53c:com.momwillbeproud.artworkout.v3": "KI-001",
@@ -819,7 +820,7 @@
         "android_dynamic_aru_sent": "0/2908"
       },
       "card_count": 44,
-      "chain_count": 63,
+      "chain_count": 64,
       "card_ids": [
         "prog_8844f26c7375",
         "prog_3351135cc103",
@@ -898,6 +899,7 @@
         "ch:prog_46639faa0ab3:com.oakever.meowdoku",
         "ch:prog_7ab488fbd48d:com.oakever.meowdoku",
         "ch:prog_a3f71b4dd6b5:com.oakever.meowdoku",
+        "ch:prog_a3f71b4dd6b5:gen.tech.impulse",
         "ch:prog_d0bbe5e32fbd:com.oakever.meowdoku",
         "ch:prog_c09ae7ceb0ca:com.vitastudio.mahjong",
         "ch:prog_5728eb07e53c:com.momwillbeproud.artworkout.v3",
@@ -2137,14 +2139,14 @@
           "brand": "Inda Cloud",
           "category_id": "A3_cannabis",
           "category_label": "Cannabis",
-          "headline": "Inda Cloud (21+ Cannabis) in Meowdoku: Brain Puzzle Games",
+          "headline": "Inda Cloud (21+ Cannabis) in Meowdoku: Brain Puzzle Games and Impulse - Brain Training",
           "ad_network": "AppLovin Exchange",
           "buyer_dsp": "applovin_direct",
           "blame_owner": "AppLovin Exchange & applovin_direct",
           "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
           "provenance_label": "Verified Scale Match",
           "capture_channel": "programmatic_byte_verified",
-          "observed_cpm_usd": 0.2956,
+          "observed_cpm_usd": 0.0277,
           "image_path": "img/creatives/a3f71b4dd6b5b946471d9f83300e145a30fc737ec593919f70426af5e3803fbb.jpg",
           "sha256": "a3f71b4dd6b5b946471d9f83300e145a30fc737ec593919f70426af5e3803fbb",
           "apps": [
@@ -2154,9 +2156,16 @@
               "publisher": "Oakever Games",
               "platform": "ios",
               "icon": "img/apps/store1k/ios__com.oakever.meowdoku.webp"
+            },
+            {
+              "app_title": "Impulse - Brain Training",
+              "store_id": "gen.tech.impulse",
+              "publisher": "App Developer",
+              "platform": "ios",
+              "icon": "img/apps/store1k/ios__gen.tech.impulse.webp"
             }
           ],
-          "verified_summary": "Delivered inside Meowdoku: Brain Puzzle Games through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting Inda Cloud (Cannabis) clear via buyer DSP applovin_direct (~$0.30 per 1,000 views).",
+          "verified_summary": "Delivered inside Meowdoku: Brain Puzzle Games, Impulse - Brain Training through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting Inda Cloud (Cannabis) clear via buyer DSP applovin_direct (~$0.03 per 1,000 views).",
           "findings_link": "index.html#card-prog_a3f71b4dd6b5",
           "network_trace_link": "network.html?card=prog_a3f71b4dd6b5"
         },
@@ -2318,7 +2327,7 @@
           "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
           "provenance_label": "Verified Scale Match",
           "capture_channel": "programmatic_byte_verified",
-          "observed_cpm_usd": 0.054,
+          "observed_cpm_usd": 0.0385,
           "image_path": "img/creatives/b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2.jpg",
           "sha256": "b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2",
           "apps": [
@@ -2337,7 +2346,7 @@
               "icon": "img/apps/store1k/ios__com.oakever.meowdoku.webp"
             }
           ],
-          "verified_summary": "Delivered inside Smash Fest!, Meowdoku: Brain Puzzle Games through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting Sezzle (Installment Loans) clear via buyer DSP jampp.com (~$0.05 per 1,000 views).",
+          "verified_summary": "Delivered inside Smash Fest!, Meowdoku: Brain Puzzle Games through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting Sezzle (Installment Loans) clear via buyer DSP jampp.com (~$0.04 per 1,000 views).",
           "findings_link": "index.html#card-prog_b7eedb71b21c",
           "network_trace_link": "network.html?card=prog_b7eedb71b21c"
         }

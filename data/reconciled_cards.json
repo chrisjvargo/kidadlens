@@ -3804,6 +3804,16 @@
           "store_age_rating": "12+",
           "store_id": "com.oakever.meowdoku",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Impulse - Brain Training",
+          "icon": "img/apps/store1k/ios__gen.tech.impulse.webp",
+          "platform": "ios",
+          "publisher": "App Developer",
+          "receipt_file": "ios_gen.tech.impulse.json",
+          "store_age_rating": "4+",
+          "store_id": "gen.tech.impulse",
+          "verified_chains": 12
         }
       ],
       "blame_owner": "AppLovin Direct / MAX SDK v13 (shared with host app)",
@@ -3818,7 +3828,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "applovin_direct",
-        "cpm_usd": 0.2956,
+        "cpm_usd": 0.0277,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -3849,7 +3859,7 @@
         "type_id": "cannabis",
         "type_label": "Cannabis"
       },
-      "headline": "Inda Cloud (21+ Cannabis) in Meowdoku: Brain Puzzle Games",
+      "headline": "Inda Cloud (21+ Cannabis) in Meowdoku: Brain Puzzle Games and Impulse - Brain Training",
       "image_path": "img/creatives/a3f71b4dd6b5b946471d9f83300e145a30fc737ec593919f70426af5e3803fbb.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -3860,25 +3870,25 @@
         "width": 1080
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.2956,
+      "observed_cpm_usd": 0.0277,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Inda Cloud",
       "sha256": "a3f71b4dd6b5b946471d9f83300e145a30fc737ec593919f70426af5e3803fbb",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
         "ad_format": "inter",
-        "ad_unit_id": "e07a6a7ddd09688a",
+        "ad_unit_id": "fe5b54537f159e15",
         "cdn_host": "res1.applovin.com",
-        "creative_id": "1020484660",
+        "creative_id": "1032543157",
         "creative_sha256": "a3f71b4dd6b5b946471d9f83300e145a30fc737ec593919f70426af5e3803fbb",
         "network_name": "AppLovin",
-        "reproduced_utc": "2026-11-27T05:55:16Z",
-        "response_sha256": "05af9db81bd3bdbe4d15c0fa3eac8dd0d4a484e1452740e61041b56e2b52846e",
+        "reproduced_utc": "2026-11-30T15:19:45Z",
+        "response_sha256": "0a3b8745f96b5786ff28ff6f9562e002bd409432844fa69c996fd0c205a86e36",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Meowdoku: Brain Puzzle Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let AppLovin Direct (Axon) buy the slot for Inda Cloud.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & AppLovin Direct (Axon) · Host App: Meowdoku: Brain Puzzle Games (Oakever Games; AppLovin SDK v13) · Advertiser: Inda Cloud",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, AppLovin Direct (Axon) won Inda Cloud (~$0.30 CPM)."
+      "whats_broken": "Meowdoku: Brain Puzzle Games and Impulse - Brain Training ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let AppLovin Direct (Axon) buy the slot for Inda Cloud.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & AppLovin Direct (Axon) · Host App: Meowdoku: Brain Puzzle Games and Impulse - Brain Training (App Developer, Oakever Games; AppLovin SDK v13) · Advertiser: Inda Cloud",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, AppLovin Direct (Axon) won Inda Cloud (~$0.03 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -4482,7 +4492,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "jampp.com",
-        "cpm_usd": 0.054,
+        "cpm_usd": 0.0385,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -4524,7 +4534,7 @@
         "width": 640
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.054,
+      "observed_cpm_usd": 0.0385,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Sezzle",
       "sha256": "b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2",
@@ -4532,13 +4542,13 @@
       "technical_proof": {
         "creative_id": "6860555",
         "creative_sha256": "b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2",
-        "reproduced_utc": "2026-11-30T12:20:55Z",
-        "response_sha256": "7f9b001f077c2918caef08e1cb9dd7133e9438fdcb8a16dbdb19654f581f297f",
+        "reproduced_utc": "2026-11-30T15:50:26Z",
+        "response_sha256": "8e779c941ea8a79e6e88d58f60f262d04687b46f27028411e4ee98659a2df515",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
       "whats_broken": "Smash Fest! and Meowdoku: Brain Puzzle Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let jampp.com buy the slot for Sezzle.",
       "who_is_responsible": "Primary Blame: AppLovin Exchange & jampp.com · Host App: Smash Fest! and Meowdoku: Brain Puzzle Games (Flow Studio, Oakever Games; AppLovin SDK v13) · Advertiser: Sezzle",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, jampp.com won Sezzle (~$0.05 CPM)."
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, jampp.com won Sezzle (~$0.04 CPM)."
     },
     {
       "ad_network": "Liftoff",
@@ -5407,7 +5417,7 @@
       "why_it_happened": "Decrypted traffic shows Subway Surfers routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
     }
   ],
-  "generated_utc": "2026-11-30T12:23:00Z",
+  "generated_utc": "2026-11-30T18:24:48Z",
   "policy": "verify_it_or_out_byte_for_byte",
   "schema": "kidadlens-reconciled-public-cards/2",
   "summary": {
