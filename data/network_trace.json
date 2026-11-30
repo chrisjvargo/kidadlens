@@ -90,10 +90,10 @@
           "stage": 2,
           "status": "painpoint",
           "wire_evidence": [
-            "Cleared 6689 confirmed Golden Wild Reels fill(s) with zero server-side App Store 4+ gating",
+            "Cleared 7433 confirmed Golden Wild Reels fill(s) with zero server-side App Store 4+ gating",
             "Controlled counterfactual (304 live probes): aru=true -> 0/117 fills (p=7.00e-11) with verbatim AppLovin code 2061: 'APPLOVIN_EXCHANGE: Adnetwork removed from waterfall because request is ARU and network does not follow age rules'",
             "IAB sellers.json verified: DIRECT seller_id=1748d0f25bc4a8b05daa3cf021439592 (HURELAX PTE. LTD., PUBLISHER)",
-            "Winning Buyer: Moloco DSP (moloco.com) (seat #111434) @ $1.16 CPM"
+            "Winning Buyer: Moloco DSP (moloco.com) (seat #111434) @ $1.18 CPM"
           ],
           "wire_hosts": [
             "ms.applovin.com",
@@ -106,11 +106,11 @@
           "painpoint_badge": "BOUGHT KIDS’ SLOT",
           "painpoint_reason": "Moloco DSP (moloco.com) bid into an ungated kids’ game slot inside Mahjong Blast and delivered a Slot Cash Lure ad (Golden Wild Reels).",
           "signal_in": "Ungated kids’ game slot inside Mahjong Blast",
-          "signal_out": "Bid & served Golden Wild Reels (Slot Cash Lure) at $1.16 per 1k views",
+          "signal_out": "Bid & served Golden Wild Reels (Slot Cash Lure) at $1.18 per 1k views",
           "stage": 3,
           "status": "painpoint",
           "wire_evidence": [
-            "Buyer Moloco DSP (moloco.com) (seat #111434) won 6689 confirmed fill(s) for Golden Wild Reels (goldenwildreels.xin)",
+            "Buyer Moloco DSP (moloco.com) (seat #111434) won 7433 confirmed fill(s) for Golden Wild Reels (goldenwildreels.xin)",
             "Creative CDN: cdn-f.adsmoloco.com, mcdn.adsmoloco.com",
             "Tracker hosts: eventfnt-us.dsp-api.moloco.com"
           ],
@@ -149,8 +149,8 @@
         "dsp:moloco.com",
         "cr:prog_260a04058686"
       ],
-      "observed_cpm_usd": 1.1552,
-      "occurrences": 6689,
+      "observed_cpm_usd": 1.1779,
+      "occurrences": 7433,
       "provenance_label": "Verified Scale Match",
       "sha256": "260a04058686fb4d444ae7c88bff9f435fe6084a14031d0467c56b6f3559ef91",
       "supply_chain": {
@@ -164,7 +164,7 @@
             "cdn-f.adsmoloco.com",
             "mcdn.adsmoloco.com"
           ],
-          "clearing_cpm_usd": 1.1552,
+          "clearing_cpm_usd": 1.1779,
           "creative_id": "Ipo7tuJPnFSDGaNz:i:K5mqCnXTSXpqdXuc",
           "dsp_seat_id": "111434",
           "network_name": "APPLOVIN_EXCHANGE",
@@ -207,7 +207,7 @@
           },
           {
             "asi": "moloco.com",
-            "clearing_cpm_usd": 1.1552,
+            "clearing_cpm_usd": 1.1779,
             "domain": "moloco.com",
             "hop": 3,
             "hp": 1,
@@ -353,7 +353,7 @@
           "stage": 2,
           "status": "painpoint",
           "wire_evidence": [
-            "Cleared 4793 confirmed Sezzle fill(s) with zero server-side App Store 4+ gating",
+            "Cleared 4879 confirmed Sezzle fill(s) with zero server-side App Store 4+ gating",
             "Controlled counterfactual (304 live probes): aru=true -> 0/117 fills (p=7.00e-11) with verbatim AppLovin code 2061: 'APPLOVIN_EXCHANGE: Adnetwork removed from waterfall because request is ARU and network does not follow age rules'",
             "app-ads.txt authorized: DIRECT seller_id=46d21a650880350af6a79f976c4f2b01",
             "Winning Buyer: Jampp (jampp.com) (seat #83135) @ $0.06 CPM"
@@ -373,7 +373,7 @@
           "stage": 3,
           "status": "painpoint",
           "wire_evidence": [
-            "Buyer Jampp (jampp.com) (seat #83135) won 4793 confirmed fill(s) for Sezzle (sezzle.com)",
+            "Buyer Jampp (jampp.com) (seat #83135) won 4879 confirmed fill(s) for Sezzle (sezzle.com)",
             "Creative CDN: assets.applovin.com, cdn.jampp.com",
             "Tracker hosts: imp-lb-us2.jampp.com"
           ],
@@ -412,8 +412,8 @@
         "dsp:jampp.com",
         "cr:prog_b7eedb71b21c"
       ],
-      "observed_cpm_usd": 0.0591,
-      "occurrences": 4793,
+      "observed_cpm_usd": 0.0588,
+      "occurrences": 4879,
       "provenance_label": "Verified Scale Match",
       "sha256": "b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2",
       "supply_chain": {
@@ -427,7 +427,7 @@
             "assets.applovin.com",
             "cdn.jampp.com"
           ],
-          "clearing_cpm_usd": 0.0591,
+          "clearing_cpm_usd": 0.0588,
           "creative_id": "6860555",
           "dsp_seat_id": "83135",
           "network_name": "APPLOVIN_EXCHANGE",
@@ -470,7 +470,7 @@
           },
           {
             "asi": "jampp.com",
-            "clearing_cpm_usd": 0.0591,
+            "clearing_cpm_usd": 0.0588,
             "domain": "jampp.com",
             "hop": 3,
             "hp": 1,
@@ -3657,6 +3657,265 @@
     },
     {
       "app": {
+        "app_title": "Magic Sort!",
+        "icon": "",
+        "platform": "android",
+        "publisher": "Grand Games",
+        "store_age_band": "Everyone",
+        "store_id": "com.grandgames.magicsort"
+      },
+      "blame_edge_ids": [
+        "e:med:applovin_max__ex:applovin_exchange",
+        "e:ex:applovin_exchange__dsp:moloco.com"
+      ],
+      "blame_node_ids": [
+        "med:applovin_max",
+        "ex:applovin_exchange",
+        "dsp:moloco.com"
+      ],
+      "brand": "Bingo Big Win",
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_bfee9d63d8dd",
+      "category_id": "A11_simulated_gambling",
+      "category_label": "Online Casino",
+      "chain_id": "ch:prog_bfee9d63d8dd:com.grandgames.magicsort",
+      "edge_ids": [
+        "e:app:android:com.grandgames.magicsort__med:applovin_max",
+        "e:med:applovin_max__ex:applovin_exchange",
+        "e:ex:applovin_exchange__dsp:moloco.com",
+        "e:dsp:moloco.com__cr:prog_bfee9d63d8dd"
+      ],
+      "evidence": {
+        "coppa_finding_classes": [
+          "C2_PERSISTENT_ID_EXFILTRATION_NO_CONSENT",
+          "C8_APPLOVIN_MISSING_AGE_RESTRICTED_SETTER"
+        ],
+        "findings_anchor": "index.html#card-prog_bfee9d63d8dd",
+        "run_id": "",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "fault_class": "ignored_by_exchange_dsp",
+      "fault_label": "AppLovin SDK v13 Safety-Switch Trap · Open Exchange Auction",
+      "harm_group": "gambling",
+      "harm_group_label": "Gambling & Casino",
+      "headline": "Bingo Big Win (18+ Online Casino) in Magic Sort!",
+      "hops": [
+        {
+          "label": "Magic Sort!",
+          "node_id": "app:android:com.grandgames.magicsort",
+          "signal_in": "App Store Everyone kids’ listing",
+          "signal_out": "Ships AppLovin SDK v13 (child-flag setter deleted)",
+          "stage": 0,
+          "status": "downstream_tainted",
+          "wire_evidence": [
+            "App Store age rating: Everyone",
+            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
+            "app-ads.txt verified (https://grand.gs/app-ads.txt, 4,755 lines)",
+            "Static audit C2: ATTrackingManager/ASIdentifierManager wired for IDFA tracking"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com"
+          ]
+        },
+        {
+          "label": "AppLovin MAX",
+          "node_id": "med:applovin_max",
+          "painpoint_badge": "SDK v13 SWITCH REMOVED",
+          "painpoint_reason": "AppLovin SDK v13 (found in 34/34 audited iOS apps including Magic Sort!) deleted the setIsAgeRestrictedUser setter, preventing apps from sending aru=true.",
+          "signal_in": "Kids’ app request from Magic Sort! (Everyone)",
+          "signal_out": "No aru=true switch in SDK v13 — routed to open auction",
+          "stage": 1,
+          "status": "painpoint",
+          "wire_evidence": [
+            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
+            "Waterfall: Default Waterfall · Ad Unit: b8c1039d06ad6432",
+            "settings.icd=true is a server response constant (304/304 probes incl. 49/49 adult aru=false), not a client COPPA signal"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com/1.0/mediate"
+          ]
+        },
+        {
+          "label": "AppLovin Exchange",
+          "node_id": "ex:applovin_exchange",
+          "painpoint_badge": "NO 4+ / <13 GATING",
+          "painpoint_reason": "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned Magic Sort! to Moloco DSP (moloco.com) for Bingo Big Win (Online Casino).",
+          "signal_in": "Omitted aru · App Store ID known via StoreKit",
+          "signal_out": "NO 4+/<13 GATING — sold slot to Moloco DSP (moloco.com) for Online Casino",
+          "stage": 2,
+          "status": "painpoint",
+          "wire_evidence": [
+            "Cleared 3 confirmed Bingo Big Win fill(s) with zero server-side App Store Everyone gating",
+            "Controlled counterfactual (304 live probes): aru=true -> 0/117 fills (p=7.00e-11) with verbatim AppLovin code 2061: 'APPLOVIN_EXCHANGE: Adnetwork removed from waterfall because request is ARU and network does not follow age rules'",
+            "IAB sellers.json verified: DIRECT seller_id=8f070bfab91fb0b577a94b4ce3a87d4b (GRAND GAMES OYUN VE YAZILIM ANONİM ŞİRKETİ, PUBLISHER)",
+            "Winning Buyer: Moloco DSP (moloco.com) (seat #111434) @ $8.67 CPM"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com",
+            "a4.applovin.com"
+          ]
+        },
+        {
+          "label": "Moloco DSP (moloco.com)",
+          "node_id": "dsp:moloco.com",
+          "painpoint_badge": "BOUGHT KIDS’ SLOT",
+          "painpoint_reason": "Moloco DSP (moloco.com) bid into an ungated kids’ game slot inside Magic Sort! and delivered a Online Casino ad (Bingo Big Win).",
+          "signal_in": "Ungated kids’ game slot inside Magic Sort!",
+          "signal_out": "Bid & served Bingo Big Win (Online Casino) at $8.67 per 1k views",
+          "stage": 3,
+          "status": "painpoint",
+          "wire_evidence": [
+            "Buyer Moloco DSP (moloco.com) (seat #111434) won 3 confirmed fill(s) for Bingo Big Win (biagrosa.com)",
+            "Creative CDN: cdn-f.adsmoloco.com, mcdn.adsmoloco.com"
+          ],
+          "wire_hosts": [
+            "moloco.com",
+            "cdn-f.adsmoloco.com",
+            "mcdn.adsmoloco.com"
+          ]
+        },
+        {
+          "label": "Bingo Big Win",
+          "node_id": "cr:prog_bfee9d63d8dd",
+          "signal_in": "Delivered by Moloco DSP (moloco.com) via AppLovin Exchange",
+          "signal_out": "Shown inside Magic Sort! (Everyone)",
+          "stage": 4,
+          "status": "downstream_tainted",
+          "wire_evidence": [
+            "Creative SHA-256: bfee9d63d8dddda4...",
+            "Creative ID: dFpSfzJXtyUu6rz3:i:Oyg1yEuxkwto7OgV",
+            "Category: Online Casino",
+            "Advertiser domain: biagrosa.com"
+          ],
+          "wire_hosts": [
+            "cdn-f.adsmoloco.com",
+            "mcdn.adsmoloco.com"
+          ]
+        }
+      ],
+      "image_path": "img/creatives/bfee9d63d8dddda4233c536ee0db671921029bd0e1cc26cc77b91a6f200b01f7.jpg",
+      "known_issue_id": "KI-001",
+      "node_ids": [
+        "app:android:com.grandgames.magicsort",
+        "med:applovin_max",
+        "ex:applovin_exchange",
+        "dsp:moloco.com",
+        "cr:prog_bfee9d63d8dd"
+      ],
+      "observed_cpm_usd": 8.6722,
+      "occurrences": 3,
+      "provenance_label": "Verified Scale Match",
+      "sha256": "bfee9d63d8dddda4233c536ee0db671921029bd0e1cc26cc77b91a6f200b01f7",
+      "supply_chain": {
+        "chain_id": "ch:prog_bfee9d63d8dd:com.grandgames.magicsort",
+        "delivery_artifacts": {
+          "ad_format": "inter",
+          "ad_unit_id": "b8c1039d06ad6432",
+          "adomain": "biagrosa.com",
+          "advertised_store_id": null,
+          "cdn_hosts": [
+            "cdn-f.adsmoloco.com",
+            "mcdn.adsmoloco.com"
+          ],
+          "clearing_cpm_usd": 8.6722,
+          "creative_id": "dFpSfzJXtyUu6rz3:i:Oyg1yEuxkwto7OgV",
+          "dsp_seat_id": "111434",
+          "network_name": "APPLOVIN_EXCHANGE",
+          "skadnetwork_id": null,
+          "tracker_hosts": [],
+          "waterfall": "Default Waterfall"
+        },
+        "hops_detailed": [
+          {
+            "app_ads_txt_entries": 4755,
+            "app_ads_txt_url": "https://grand.gs/app-ads.txt",
+            "app_title": "Magic Sort!",
+            "asi": "grand.gs",
+            "domain": "grand.gs",
+            "hop": 1,
+            "hp": 1,
+            "name": "Grand Games",
+            "platform": "android",
+            "role": "publisher",
+            "sid": "com.grandgames.magicsort",
+            "verified_via": "app_store+app-ads.txt"
+          },
+          {
+            "ad_unit_id": "b8c1039d06ad6432",
+            "asi": "applovin.com",
+            "domain": "grand.gs",
+            "exchange_label": "AppLovin Exchange",
+            "hop": 2,
+            "hp": 1,
+            "name": "GRAND GAMES OYUN VE YAZILIM ANONİM ŞİRKETİ",
+            "relationship": "DIRECT",
+            "role": "mediation_exchange",
+            "seller_type": "PUBLISHER",
+            "sellers_json_verified": true,
+            "sid": "8f070bfab91fb0b577a94b4ce3a87d4b",
+            "verified_via": "wire+app-ads.txt+sellers.json",
+            "waterfall": "Default Waterfall"
+          },
+          {
+            "asi": "moloco.com",
+            "clearing_cpm_usd": 8.6722,
+            "domain": "moloco.com",
+            "hop": 3,
+            "hp": 1,
+            "name": "Moloco DSP (moloco.com)",
+            "role": "dsp_buyer",
+            "sid": "seat#111434",
+            "verified_via": "wire:bid_response"
+          }
+        ],
+        "schain": {
+          "complete": 0,
+          "nodes": [
+            {
+              "asi": "grand.gs",
+              "domain": "grand.gs",
+              "hp": 1,
+              "name": "Grand Games",
+              "sid": "com.grandgames.magicsort"
+            },
+            {
+              "asi": "applovin.com",
+              "domain": "grand.gs",
+              "hp": 1,
+              "name": "GRAND GAMES OYUN VE YAZILIM ANONİM ŞİRKETİ",
+              "sid": "8f070bfab91fb0b577a94b4ce3a87d4b"
+            },
+            {
+              "asi": "moloco.com",
+              "domain": "moloco.com",
+              "hp": 1,
+              "name": "Moloco DSP (moloco.com)",
+              "sid": "seat#111434"
+            }
+          ],
+          "ver": "1.0"
+        },
+        "schema": "kidadlens-ad-schain/1",
+        "transparency": {
+          "app_ads_txt_total_entries": 4755,
+          "app_ads_txt_url": "https://grand.gs/app-ads.txt",
+          "app_ads_txt_verified": true,
+          "buyer_dsp_resolved": true,
+          "buyer_type": "third_party_dsp",
+          "developer_domain": "grand.gs",
+          "direct_seller_id": "8f070bfab91fb0b577a94b4ce3a87d4b",
+          "iab_schain_on_wire": false,
+          "legal_seller_name": "GRAND GAMES OYUN VE YAZILIM ANONİM ŞİRKETİ",
+          "relationship": "DIRECT",
+          "s2s_opacity_boundary": "Client-side wire + IAB app-ads.txt/sellers.json reconstruction (complete=0): winning DSP (moloco.com) is verified on the wire, but any intermediate S2S reseller hops between AppLovin Exchange and moloco.com are not transmitted to the handset.",
+          "seller_domain": "grand.gs",
+          "seller_type": "PUBLISHER",
+          "sellers_json_verified": true
+        }
+      }
+    },
+    {
+      "app": {
         "app_title": "Amaze GO!™",
         "icon": "img/apps/com.oakever.arrows.webp",
         "platform": "ios",
@@ -3916,265 +4175,6 @@
           "relationship": "DIRECT",
           "s2s_opacity_boundary": "Client-side wire + IAB app-ads.txt/sellers.json reconstruction (complete=0): winning DSP (aarki.com) is verified on the wire, but any intermediate S2S reseller hops between AppLovin Exchange and aarki.com are not transmitted to the handset.",
           "seller_domain": "learnings.ai",
-          "seller_type": "PUBLISHER",
-          "sellers_json_verified": true
-        }
-      }
-    },
-    {
-      "app": {
-        "app_title": "Magic Sort!",
-        "icon": "",
-        "platform": "android",
-        "publisher": "Grand Games",
-        "store_age_band": "Everyone",
-        "store_id": "com.grandgames.magicsort"
-      },
-      "blame_edge_ids": [
-        "e:med:applovin_max__ex:applovin_exchange",
-        "e:ex:applovin_exchange__dsp:moloco.com"
-      ],
-      "blame_node_ids": [
-        "med:applovin_max",
-        "ex:applovin_exchange",
-        "dsp:moloco.com"
-      ],
-      "brand": "Bingo Big Win",
-      "capture_channel": "programmatic_byte_verified",
-      "card_id": "prog_bfee9d63d8dd",
-      "category_id": "A11_simulated_gambling",
-      "category_label": "Online Casino",
-      "chain_id": "ch:prog_bfee9d63d8dd:com.grandgames.magicsort",
-      "edge_ids": [
-        "e:app:android:com.grandgames.magicsort__med:applovin_max",
-        "e:med:applovin_max__ex:applovin_exchange",
-        "e:ex:applovin_exchange__dsp:moloco.com",
-        "e:dsp:moloco.com__cr:prog_bfee9d63d8dd"
-      ],
-      "evidence": {
-        "coppa_finding_classes": [
-          "C2_PERSISTENT_ID_EXFILTRATION_NO_CONSENT",
-          "C8_APPLOVIN_MISSING_AGE_RESTRICTED_SETTER"
-        ],
-        "findings_anchor": "index.html#card-prog_bfee9d63d8dd",
-        "run_id": "",
-        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
-      },
-      "fault_class": "ignored_by_exchange_dsp",
-      "fault_label": "AppLovin SDK v13 Safety-Switch Trap · Open Exchange Auction",
-      "harm_group": "gambling",
-      "harm_group_label": "Gambling & Casino",
-      "headline": "Bingo Big Win (18+ Online Casino) in Magic Sort!",
-      "hops": [
-        {
-          "label": "Magic Sort!",
-          "node_id": "app:android:com.grandgames.magicsort",
-          "signal_in": "App Store Everyone kids’ listing",
-          "signal_out": "Ships AppLovin SDK v13 (child-flag setter deleted)",
-          "stage": 0,
-          "status": "downstream_tainted",
-          "wire_evidence": [
-            "App Store age rating: Everyone",
-            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-            "app-ads.txt verified (https://grand.gs/app-ads.txt, 4,755 lines)",
-            "Static audit C2: ATTrackingManager/ASIdentifierManager wired for IDFA tracking"
-          ],
-          "wire_hosts": [
-            "ms.applovin.com"
-          ]
-        },
-        {
-          "label": "AppLovin MAX",
-          "node_id": "med:applovin_max",
-          "painpoint_badge": "SDK v13 SWITCH REMOVED",
-          "painpoint_reason": "AppLovin SDK v13 (found in 34/34 audited iOS apps including Magic Sort!) deleted the setIsAgeRestrictedUser setter, preventing apps from sending aru=true.",
-          "signal_in": "Kids’ app request from Magic Sort! (Everyone)",
-          "signal_out": "No aru=true switch in SDK v13 — routed to open auction",
-          "stage": 1,
-          "status": "painpoint",
-          "wire_evidence": [
-            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-            "Waterfall: Default Waterfall · Ad Unit: b8c1039d06ad6432",
-            "settings.icd=true is a server response constant (304/304 probes incl. 49/49 adult aru=false), not a client COPPA signal"
-          ],
-          "wire_hosts": [
-            "ms.applovin.com/1.0/mediate"
-          ]
-        },
-        {
-          "label": "AppLovin Exchange",
-          "node_id": "ex:applovin_exchange",
-          "painpoint_badge": "NO 4+ / <13 GATING",
-          "painpoint_reason": "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned Magic Sort! to Moloco DSP (moloco.com) for Bingo Big Win (Online Casino).",
-          "signal_in": "Omitted aru · App Store ID known via StoreKit",
-          "signal_out": "NO 4+/<13 GATING — sold slot to Moloco DSP (moloco.com) for Online Casino",
-          "stage": 2,
-          "status": "painpoint",
-          "wire_evidence": [
-            "Cleared 2 confirmed Bingo Big Win fill(s) with zero server-side App Store Everyone gating",
-            "Controlled counterfactual (304 live probes): aru=true -> 0/117 fills (p=7.00e-11) with verbatim AppLovin code 2061: 'APPLOVIN_EXCHANGE: Adnetwork removed from waterfall because request is ARU and network does not follow age rules'",
-            "IAB sellers.json verified: DIRECT seller_id=8f070bfab91fb0b577a94b4ce3a87d4b (GRAND GAMES OYUN VE YAZILIM ANONİM ŞİRKETİ, PUBLISHER)",
-            "Winning Buyer: Moloco DSP (moloco.com) (seat #111434) @ $10.29 CPM"
-          ],
-          "wire_hosts": [
-            "ms.applovin.com",
-            "a4.applovin.com"
-          ]
-        },
-        {
-          "label": "Moloco DSP (moloco.com)",
-          "node_id": "dsp:moloco.com",
-          "painpoint_badge": "BOUGHT KIDS’ SLOT",
-          "painpoint_reason": "Moloco DSP (moloco.com) bid into an ungated kids’ game slot inside Magic Sort! and delivered a Online Casino ad (Bingo Big Win).",
-          "signal_in": "Ungated kids’ game slot inside Magic Sort!",
-          "signal_out": "Bid & served Bingo Big Win (Online Casino) at $10.29 per 1k views",
-          "stage": 3,
-          "status": "painpoint",
-          "wire_evidence": [
-            "Buyer Moloco DSP (moloco.com) (seat #111434) won 2 confirmed fill(s) for Bingo Big Win (biagrosa.com)",
-            "Creative CDN: cdn-f.adsmoloco.com, mcdn.adsmoloco.com"
-          ],
-          "wire_hosts": [
-            "moloco.com",
-            "cdn-f.adsmoloco.com",
-            "mcdn.adsmoloco.com"
-          ]
-        },
-        {
-          "label": "Bingo Big Win",
-          "node_id": "cr:prog_bfee9d63d8dd",
-          "signal_in": "Delivered by Moloco DSP (moloco.com) via AppLovin Exchange",
-          "signal_out": "Shown inside Magic Sort! (Everyone)",
-          "stage": 4,
-          "status": "downstream_tainted",
-          "wire_evidence": [
-            "Creative SHA-256: bfee9d63d8dddda4...",
-            "Creative ID: dFpSfzJXtyUu6rz3:i:Oyg1yEuxkwto7OgV",
-            "Category: Online Casino",
-            "Advertiser domain: biagrosa.com"
-          ],
-          "wire_hosts": [
-            "cdn-f.adsmoloco.com",
-            "mcdn.adsmoloco.com"
-          ]
-        }
-      ],
-      "image_path": "img/creatives/bfee9d63d8dddda4233c536ee0db671921029bd0e1cc26cc77b91a6f200b01f7.jpg",
-      "known_issue_id": "KI-001",
-      "node_ids": [
-        "app:android:com.grandgames.magicsort",
-        "med:applovin_max",
-        "ex:applovin_exchange",
-        "dsp:moloco.com",
-        "cr:prog_bfee9d63d8dd"
-      ],
-      "observed_cpm_usd": 10.2881,
-      "occurrences": 2,
-      "provenance_label": "Verified Scale Match",
-      "sha256": "bfee9d63d8dddda4233c536ee0db671921029bd0e1cc26cc77b91a6f200b01f7",
-      "supply_chain": {
-        "chain_id": "ch:prog_bfee9d63d8dd:com.grandgames.magicsort",
-        "delivery_artifacts": {
-          "ad_format": "inter",
-          "ad_unit_id": "b8c1039d06ad6432",
-          "adomain": "biagrosa.com",
-          "advertised_store_id": null,
-          "cdn_hosts": [
-            "cdn-f.adsmoloco.com",
-            "mcdn.adsmoloco.com"
-          ],
-          "clearing_cpm_usd": 10.2881,
-          "creative_id": "dFpSfzJXtyUu6rz3:i:Oyg1yEuxkwto7OgV",
-          "dsp_seat_id": "111434",
-          "network_name": "APPLOVIN_EXCHANGE",
-          "skadnetwork_id": null,
-          "tracker_hosts": [],
-          "waterfall": "Default Waterfall"
-        },
-        "hops_detailed": [
-          {
-            "app_ads_txt_entries": 4755,
-            "app_ads_txt_url": "https://grand.gs/app-ads.txt",
-            "app_title": "Magic Sort!",
-            "asi": "grand.gs",
-            "domain": "grand.gs",
-            "hop": 1,
-            "hp": 1,
-            "name": "Grand Games",
-            "platform": "android",
-            "role": "publisher",
-            "sid": "com.grandgames.magicsort",
-            "verified_via": "app_store+app-ads.txt"
-          },
-          {
-            "ad_unit_id": "b8c1039d06ad6432",
-            "asi": "applovin.com",
-            "domain": "grand.gs",
-            "exchange_label": "AppLovin Exchange",
-            "hop": 2,
-            "hp": 1,
-            "name": "GRAND GAMES OYUN VE YAZILIM ANONİM ŞİRKETİ",
-            "relationship": "DIRECT",
-            "role": "mediation_exchange",
-            "seller_type": "PUBLISHER",
-            "sellers_json_verified": true,
-            "sid": "8f070bfab91fb0b577a94b4ce3a87d4b",
-            "verified_via": "wire+app-ads.txt+sellers.json",
-            "waterfall": "Default Waterfall"
-          },
-          {
-            "asi": "moloco.com",
-            "clearing_cpm_usd": 10.2881,
-            "domain": "moloco.com",
-            "hop": 3,
-            "hp": 1,
-            "name": "Moloco DSP (moloco.com)",
-            "role": "dsp_buyer",
-            "sid": "seat#111434",
-            "verified_via": "wire:bid_response"
-          }
-        ],
-        "schain": {
-          "complete": 0,
-          "nodes": [
-            {
-              "asi": "grand.gs",
-              "domain": "grand.gs",
-              "hp": 1,
-              "name": "Grand Games",
-              "sid": "com.grandgames.magicsort"
-            },
-            {
-              "asi": "applovin.com",
-              "domain": "grand.gs",
-              "hp": 1,
-              "name": "GRAND GAMES OYUN VE YAZILIM ANONİM ŞİRKETİ",
-              "sid": "8f070bfab91fb0b577a94b4ce3a87d4b"
-            },
-            {
-              "asi": "moloco.com",
-              "domain": "moloco.com",
-              "hp": 1,
-              "name": "Moloco DSP (moloco.com)",
-              "sid": "seat#111434"
-            }
-          ],
-          "ver": "1.0"
-        },
-        "schema": "kidadlens-ad-schain/1",
-        "transparency": {
-          "app_ads_txt_total_entries": 4755,
-          "app_ads_txt_url": "https://grand.gs/app-ads.txt",
-          "app_ads_txt_verified": true,
-          "buyer_dsp_resolved": true,
-          "buyer_type": "third_party_dsp",
-          "developer_domain": "grand.gs",
-          "direct_seller_id": "8f070bfab91fb0b577a94b4ce3a87d4b",
-          "iab_schain_on_wire": false,
-          "legal_seller_name": "GRAND GAMES OYUN VE YAZILIM ANONİM ŞİRKETİ",
-          "relationship": "DIRECT",
-          "s2s_opacity_boundary": "Client-side wire + IAB app-ads.txt/sellers.json reconstruction (complete=0): winning DSP (moloco.com) is verified on the wire, but any intermediate S2S reseller hops between AppLovin Exchange and moloco.com are not transmitted to the handset.",
-          "seller_domain": "grand.gs",
           "seller_type": "PUBLISHER",
           "sellers_json_verified": true
         }
@@ -11464,7 +11464,7 @@
       "fault_label": "AppLovin SDK v13 Safety-Switch Trap · Open Exchange Auction",
       "harm_group": "gambling",
       "harm_group_label": "Gambling & Casino",
-      "headline": "My Vegas Slots (21+ Online Casino) in ArtWorkout: Learn How to Draw",
+      "headline": "My Vegas Slots (21+ Online Casino) in ArtWorkout: Learn How to Draw and Amaze GO!™",
       "hops": [
         {
           "label": "ArtWorkout: Learn How to Draw",
@@ -11494,7 +11494,7 @@
           "status": "painpoint",
           "wire_evidence": [
             "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-            "Waterfall: Default Waterfall · Ad Unit: d54468112743f7c5",
+            "Waterfall: Default Waterfall · Ad Unit: f3cfa76583df76cb",
             "settings.icd=true is a server response constant (304/304 probes incl. 49/49 adult aru=false), not a client COPPA signal"
           ],
           "wire_hosts": [
@@ -11575,8 +11575,8 @@
       "supply_chain": {
         "chain_id": "ch:prog_7ee37e75a61f:com.momwillbeproud.artworkout.v3",
         "delivery_artifacts": {
-          "ad_format": "rv",
-          "ad_unit_id": "d54468112743f7c5",
+          "ad_format": "inter",
+          "ad_unit_id": "f3cfa76583df76cb",
           "adomain": "playstudios.com",
           "advertised_store_id": null,
           "cdn_hosts": [
@@ -11607,7 +11607,7 @@
             "verified_via": "app_store+app-ads.txt"
           },
           {
-            "ad_unit_id": "d54468112743f7c5",
+            "ad_unit_id": "f3cfa76583df76cb",
             "asi": "applovin.com",
             "domain": "cas.ai",
             "exchange_label": "AppLovin Exchange",
@@ -11675,6 +11675,266 @@
           "relationship": "DIRECT",
           "s2s_opacity_boundary": "Client-side wire + IAB app-ads.txt/sellers.json reconstruction (complete=0): winning DSP (moloco.com) is verified on the wire, but any intermediate S2S reseller hops between AppLovin Exchange and moloco.com are not transmitted to the handset.",
           "seller_domain": "cas.ai",
+          "seller_type": "PUBLISHER",
+          "sellers_json_verified": true
+        }
+      }
+    },
+    {
+      "app": {
+        "app_title": "Amaze GO!™",
+        "icon": "img/apps/com.oakever.arrows.webp",
+        "platform": "ios",
+        "publisher": "Oakever Games",
+        "store_age_band": "4+",
+        "store_id": "com.oakever.arrows"
+      },
+      "blame_edge_ids": [
+        "e:med:applovin_max__ex:applovin_exchange",
+        "e:ex:applovin_exchange__dsp:moloco.com"
+      ],
+      "blame_node_ids": [
+        "med:applovin_max",
+        "ex:applovin_exchange",
+        "dsp:moloco.com"
+      ],
+      "brand": "My Vegas Slots",
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_7ee37e75a61f",
+      "category_id": "A2_casino_gaming",
+      "category_label": "Online Casino",
+      "chain_id": "ch:prog_7ee37e75a61f:com.oakever.arrows",
+      "edge_ids": [
+        "e:app:ios:com.oakever.arrows__med:applovin_max",
+        "e:med:applovin_max__ex:applovin_exchange",
+        "e:ex:applovin_exchange__dsp:moloco.com",
+        "e:dsp:moloco.com__cr:prog_7ee37e75a61f"
+      ],
+      "evidence": {
+        "coppa_finding_classes": [
+          "C2_PERSISTENT_ID_EXFILTRATION_NO_CONSENT",
+          "C7_IL2CPP_AD_SDK_ZERO_COPPA_SETTERS",
+          "C8_APPLOVIN_MISSING_AGE_RESTRICTED_SETTER"
+        ],
+        "findings_anchor": "index.html#card-prog_7ee37e75a61f",
+        "run_id": "",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "fault_class": "ignored_by_exchange_dsp",
+      "fault_label": "AppLovin SDK v13 Safety-Switch Trap · Open Exchange Auction",
+      "harm_group": "gambling",
+      "harm_group_label": "Gambling & Casino",
+      "headline": "My Vegas Slots (21+ Online Casino) in ArtWorkout: Learn How to Draw and Amaze GO!™",
+      "hops": [
+        {
+          "label": "Amaze GO!™",
+          "node_id": "app:ios:com.oakever.arrows",
+          "signal_in": "App Store 4+ kids’ listing",
+          "signal_out": "Ships AppLovin SDK v13 (child-flag setter deleted)",
+          "stage": 0,
+          "status": "downstream_tainted",
+          "wire_evidence": [
+            "App Store age rating: 4+",
+            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
+            "app-ads.txt verified (https://oakevergames.com/app-ads.txt, 14,235 lines)",
+            "Static audit C2: ATTrackingManager/ASIdentifierManager wired for IDFA tracking"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com"
+          ]
+        },
+        {
+          "label": "AppLovin MAX",
+          "node_id": "med:applovin_max",
+          "painpoint_badge": "SDK v13 SWITCH REMOVED",
+          "painpoint_reason": "AppLovin SDK v13 (found in 34/34 audited iOS apps including Amaze GO!™) deleted the setIsAgeRestrictedUser setter, preventing apps from sending aru=true.",
+          "signal_in": "Kids’ app request from Amaze GO!™ (4+)",
+          "signal_out": "No aru=true switch in SDK v13 — routed to open auction",
+          "stage": 1,
+          "status": "painpoint",
+          "wire_evidence": [
+            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
+            "Waterfall: Default Waterfall · Ad Unit: f3cfa76583df76cb",
+            "settings.icd=true is a server response constant (304/304 probes incl. 49/49 adult aru=false), not a client COPPA signal"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com/1.0/mediate"
+          ]
+        },
+        {
+          "label": "AppLovin Exchange",
+          "node_id": "ex:applovin_exchange",
+          "painpoint_badge": "NO 4+ / <13 GATING",
+          "painpoint_reason": "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned Amaze GO!™ to Moloco DSP (moloco.com) for My Vegas Slots (Online Casino).",
+          "signal_in": "Omitted aru · App Store ID known via StoreKit",
+          "signal_out": "NO 4+/<13 GATING — sold slot to Moloco DSP (moloco.com) for Online Casino",
+          "stage": 2,
+          "status": "painpoint",
+          "wire_evidence": [
+            "Cleared 1 confirmed My Vegas Slots fill(s) with zero server-side App Store 4+ gating",
+            "Controlled counterfactual (304 live probes): aru=true -> 0/117 fills (p=7.00e-11) with verbatim AppLovin code 2061: 'APPLOVIN_EXCHANGE: Adnetwork removed from waterfall because request is ARU and network does not follow age rules'",
+            "IAB sellers.json verified: DIRECT seller_id=4f7f6e1482da86889889147fc44b1a3a (OAKEVER GAMES PTE. LTD., PUBLISHER)",
+            "Winning Buyer: Moloco DSP (moloco.com) (seat #111434) @ $47.58 CPM"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com",
+            "a4.applovin.com"
+          ]
+        },
+        {
+          "label": "Moloco DSP (moloco.com)",
+          "node_id": "dsp:moloco.com",
+          "painpoint_badge": "BOUGHT KIDS’ SLOT",
+          "painpoint_reason": "Moloco DSP (moloco.com) bid into an ungated kids’ game slot inside Amaze GO!™ and delivered a Online Casino ad (My Vegas Slots).",
+          "signal_in": "Ungated kids’ game slot inside Amaze GO!™",
+          "signal_out": "Bid & served My Vegas Slots (Online Casino) at $47.58 per 1k views",
+          "stage": 3,
+          "status": "painpoint",
+          "wire_evidence": [
+            "Buyer Moloco DSP (moloco.com) (seat #111434) won 1 confirmed fill(s) for My Vegas Slots (playstudios.com)",
+            "Creative CDN: cdn-f.adsmoloco.com, mcdn.adsmoloco.com"
+          ],
+          "wire_hosts": [
+            "moloco.com",
+            "cdn-f.adsmoloco.com",
+            "mcdn.adsmoloco.com"
+          ]
+        },
+        {
+          "label": "My Vegas Slots",
+          "node_id": "cr:prog_7ee37e75a61f",
+          "signal_in": "Delivered by Moloco DSP (moloco.com) via AppLovin Exchange",
+          "signal_out": "Shown inside Amaze GO!™ (4+)",
+          "stage": 4,
+          "status": "downstream_tainted",
+          "wire_evidence": [
+            "Creative SHA-256: 7ee37e75a61f308f...",
+            "Creative ID: ybxEDJDMB8lB3jQW:i:poBUpFx9n0VFlOGR",
+            "Category: Online Casino",
+            "Advertiser domain: playstudios.com"
+          ],
+          "wire_hosts": [
+            "cdn-f.adsmoloco.com",
+            "mcdn.adsmoloco.com"
+          ]
+        }
+      ],
+      "image_path": "img/creatives/7ee37e75a61f308fdcf29d97c12f6487e062a87e06fdb4092e844e33909a839c.jpg",
+      "known_issue_id": "KI-001",
+      "node_ids": [
+        "app:ios:com.oakever.arrows",
+        "med:applovin_max",
+        "ex:applovin_exchange",
+        "dsp:moloco.com",
+        "cr:prog_7ee37e75a61f"
+      ],
+      "observed_cpm_usd": 47.5823,
+      "occurrences": 1,
+      "provenance_label": "Verified Scale Match",
+      "sha256": "7ee37e75a61f308fdcf29d97c12f6487e062a87e06fdb4092e844e33909a839c",
+      "supply_chain": {
+        "chain_id": "ch:prog_7ee37e75a61f:com.oakever.arrows",
+        "delivery_artifacts": {
+          "ad_format": "inter",
+          "ad_unit_id": "f3cfa76583df76cb",
+          "adomain": "playstudios.com",
+          "advertised_store_id": null,
+          "cdn_hosts": [
+            "cdn-f.adsmoloco.com",
+            "mcdn.adsmoloco.com"
+          ],
+          "clearing_cpm_usd": 47.5823,
+          "creative_id": "ybxEDJDMB8lB3jQW:i:poBUpFx9n0VFlOGR",
+          "dsp_seat_id": "111434",
+          "network_name": "APPLOVIN_EXCHANGE",
+          "skadnetwork_id": null,
+          "tracker_hosts": [],
+          "waterfall": "Default Waterfall"
+        },
+        "hops_detailed": [
+          {
+            "app_ads_txt_entries": 14235,
+            "app_ads_txt_url": "https://oakevergames.com/app-ads.txt",
+            "app_title": "Amaze GO!™",
+            "asi": "oakevergames.com",
+            "domain": "oakevergames.com",
+            "hop": 1,
+            "hp": 1,
+            "name": "Oakever Games",
+            "platform": "ios",
+            "role": "publisher",
+            "sid": "com.oakever.arrows",
+            "verified_via": "app_store+app-ads.txt"
+          },
+          {
+            "ad_unit_id": "f3cfa76583df76cb",
+            "asi": "applovin.com",
+            "domain": "learnings.ai",
+            "exchange_label": "AppLovin Exchange",
+            "hop": 2,
+            "hp": 1,
+            "name": "OAKEVER GAMES PTE. LTD.",
+            "relationship": "DIRECT",
+            "role": "mediation_exchange",
+            "seller_type": "PUBLISHER",
+            "sellers_json_verified": true,
+            "sid": "4f7f6e1482da86889889147fc44b1a3a",
+            "verified_via": "wire+app-ads.txt+sellers.json",
+            "waterfall": "Default Waterfall"
+          },
+          {
+            "asi": "moloco.com",
+            "clearing_cpm_usd": 47.5823,
+            "domain": "moloco.com",
+            "hop": 3,
+            "hp": 1,
+            "name": "Moloco DSP (moloco.com)",
+            "role": "dsp_buyer",
+            "sid": "seat#111434",
+            "verified_via": "wire:bid_response"
+          }
+        ],
+        "schain": {
+          "complete": 0,
+          "nodes": [
+            {
+              "asi": "oakevergames.com",
+              "domain": "oakevergames.com",
+              "hp": 1,
+              "name": "Oakever Games",
+              "sid": "com.oakever.arrows"
+            },
+            {
+              "asi": "applovin.com",
+              "domain": "learnings.ai",
+              "hp": 1,
+              "name": "OAKEVER GAMES PTE. LTD.",
+              "sid": "4f7f6e1482da86889889147fc44b1a3a"
+            },
+            {
+              "asi": "moloco.com",
+              "domain": "moloco.com",
+              "hp": 1,
+              "name": "Moloco DSP (moloco.com)",
+              "sid": "seat#111434"
+            }
+          ],
+          "ver": "1.0"
+        },
+        "schema": "kidadlens-ad-schain/1",
+        "transparency": {
+          "app_ads_txt_total_entries": 14235,
+          "app_ads_txt_url": "https://oakevergames.com/app-ads.txt",
+          "app_ads_txt_verified": true,
+          "buyer_dsp_resolved": true,
+          "buyer_type": "third_party_dsp",
+          "developer_domain": "oakevergames.com",
+          "direct_seller_id": "4f7f6e1482da86889889147fc44b1a3a",
+          "iab_schain_on_wire": false,
+          "legal_seller_name": "OAKEVER GAMES PTE. LTD.",
+          "relationship": "DIRECT",
+          "s2s_opacity_boundary": "Client-side wire + IAB app-ads.txt/sellers.json reconstruction (complete=0): winning DSP (moloco.com) is verified on the wire, but any intermediate S2S reseller hops between AppLovin Exchange and moloco.com are not transmitted to the handset.",
+          "seller_domain": "learnings.ai",
           "seller_type": "PUBLISHER",
           "sellers_json_verified": true
         }
@@ -19235,7 +19495,7 @@
       "label": "Toddler App Sent Kids’ Flag OFF"
     }
   ],
-  "generated_utc": "2026-11-29T18:25:53Z",
+  "generated_utc": "2026-11-30T00:26:36Z",
   "graph": {
     "edges": [
       {
@@ -19379,7 +19639,7 @@
         ]
       },
       {
-        "avg_cpm_usd": 33.0953,
+        "avg_cpm_usd": 33.0978,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -19415,7 +19675,7 @@
         ],
         "id": "e:app:ios:com.nebula.mahjongtile.ios__med:applovin_max",
         "is_painpoint": false,
-        "occurrences": 6769,
+        "occurrences": 7513,
         "painpoint_reasons": [],
         "receipts": [
           "com.nebula.mahjongtile.ios__02b19a8525d21a36__inter__residential.json",
@@ -19488,7 +19748,7 @@
         ],
         "id": "e:app:ios:com.flow.cannon-ball__med:applovin_max",
         "is_painpoint": false,
-        "occurrences": 4806,
+        "occurrences": 4892,
         "painpoint_reasons": [],
         "receipts": [
           "com.flow.cannon-ball__0dacddcf611abe66__inter__residential.json",
@@ -19527,6 +19787,95 @@
           "Waterfall: Default Waterfall · Ad Unit: e07a6a7ddd09688a",
           "Waterfall: Default Waterfall · Ad Unit: 0dacddcf611abe66",
           "Waterfall: Default Waterfall · Ad Unit: banner_regular"
+        ]
+      },
+      {
+        "avg_cpm_usd": 3.966,
+        "capture_channels": [
+          "programmatic_byte_verified"
+        ],
+        "card_ids": [
+          "prog_070f4f259c14",
+          "prog_5dc207459b45",
+          "prog_67c6e7dae7b2",
+          "prog_7ee37e75a61f",
+          "prog_80424b6ab192",
+          "prog_823b2238f40a",
+          "prog_8388c918c27b",
+          "prog_97815d122f00",
+          "prog_9f04faaad319",
+          "prog_aeafeeb37135",
+          "prog_b22db84954fe",
+          "prog_c3c05be45a94",
+          "prog_c883b4255f7a",
+          "prog_e251556bceb7",
+          "prog_fd43c7346fc9"
+        ],
+        "cards_count": 15,
+        "chain_ids": [
+          "ch:prog_070f4f259c14:com.oakever.arrows",
+          "ch:prog_5dc207459b45:com.oakever.arrows",
+          "ch:prog_67c6e7dae7b2:com.oakever.arrows",
+          "ch:prog_7ee37e75a61f:com.oakever.arrows",
+          "ch:prog_80424b6ab192:com.oakever.arrows",
+          "ch:prog_823b2238f40a:com.oakever.arrows",
+          "ch:prog_8388c918c27b:com.oakever.arrows",
+          "ch:prog_97815d122f00:com.oakever.arrows",
+          "ch:prog_9f04faaad319:com.oakever.arrows",
+          "ch:prog_aeafeeb37135:com.oakever.arrows",
+          "ch:prog_b22db84954fe:com.oakever.arrows",
+          "ch:prog_c3c05be45a94:com.oakever.arrows",
+          "ch:prog_c883b4255f7a:com.oakever.arrows",
+          "ch:prog_e251556bceb7:com.oakever.arrows",
+          "ch:prog_fd43c7346fc9:com.oakever.arrows"
+        ],
+        "fault_classes": [
+          "ignored_by_exchange_dsp"
+        ],
+        "from": "app:ios:com.oakever.arrows",
+        "harm_groups": [
+          "adult",
+          "gambling"
+        ],
+        "id": "e:app:ios:com.oakever.arrows__med:applovin_max",
+        "is_painpoint": false,
+        "occurrences": 17,
+        "painpoint_reasons": [],
+        "receipts": [
+          "com.oakever.arrows__86c4fdff86f172d3__inter__residential.json",
+          "com.oakever.arrows__86c4fdff86f172d3__rv__direct.json",
+          "com.oakever.arrows__dab6f620581c76e0__inter__direct.json",
+          "ios_com.oakever.arrows.json",
+          "live_stage2_stimulation_appless.jsonl",
+          "live_stage2_stimulation_appless_20261129T043426Z.jsonl.gz"
+        ],
+        "sessions": [],
+        "share_of_source_pct": 100.0,
+        "signal_in": "Store 4+",
+        "signal_in_all": [
+          "Store 4+"
+        ],
+        "signal_out": "SDK v13 (no aru setter)",
+        "signal_out_all": [
+          "SDK v13 (no aru setter)"
+        ],
+        "signal_state": "downstream_tainted",
+        "stage_from": 0,
+        "stage_to": 1,
+        "to": "med:applovin_max",
+        "wire_hosts": [
+          "ms.applovin.com",
+          "ms.applovin.com/1.0/mediate"
+        ],
+        "wire_signals": [
+          "App Store age rating: 4+",
+          "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
+          "Waterfall: Default Waterfall · Ad Unit: inter_regular",
+          "Waterfall: Default Waterfall · Ad Unit: 3b6c5ffa998e1375",
+          "Waterfall: Default Waterfall · Ad Unit: d54468112743f7c5",
+          "Waterfall: Default Waterfall · Ad Unit: f3cfa76583df76cb",
+          "Waterfall: Default Waterfall · Ad Unit: 22f5d673c261f1d9",
+          "Waterfall: Default Waterfall · Ad Unit: a437ec3ed0abd0e0"
         ]
       },
       {
@@ -19593,91 +19942,6 @@
           "Waterfall: Default Waterfall, LAT · Ad Unit: a1d12164759af7f9",
           "Waterfall: Default Waterfall, LAT · Ad Unit: e07a6a7ddd09688a",
           "Waterfall: Default Waterfall, LAT · Ad Unit: 22f5d673c261f1d9"
-        ]
-      },
-      {
-        "avg_cpm_usd": 0.8505,
-        "capture_channels": [
-          "programmatic_byte_verified"
-        ],
-        "card_ids": [
-          "prog_070f4f259c14",
-          "prog_5dc207459b45",
-          "prog_67c6e7dae7b2",
-          "prog_80424b6ab192",
-          "prog_823b2238f40a",
-          "prog_8388c918c27b",
-          "prog_97815d122f00",
-          "prog_9f04faaad319",
-          "prog_aeafeeb37135",
-          "prog_b22db84954fe",
-          "prog_c3c05be45a94",
-          "prog_c883b4255f7a",
-          "prog_e251556bceb7",
-          "prog_fd43c7346fc9"
-        ],
-        "cards_count": 14,
-        "chain_ids": [
-          "ch:prog_070f4f259c14:com.oakever.arrows",
-          "ch:prog_5dc207459b45:com.oakever.arrows",
-          "ch:prog_67c6e7dae7b2:com.oakever.arrows",
-          "ch:prog_80424b6ab192:com.oakever.arrows",
-          "ch:prog_823b2238f40a:com.oakever.arrows",
-          "ch:prog_8388c918c27b:com.oakever.arrows",
-          "ch:prog_97815d122f00:com.oakever.arrows",
-          "ch:prog_9f04faaad319:com.oakever.arrows",
-          "ch:prog_aeafeeb37135:com.oakever.arrows",
-          "ch:prog_b22db84954fe:com.oakever.arrows",
-          "ch:prog_c3c05be45a94:com.oakever.arrows",
-          "ch:prog_c883b4255f7a:com.oakever.arrows",
-          "ch:prog_e251556bceb7:com.oakever.arrows",
-          "ch:prog_fd43c7346fc9:com.oakever.arrows"
-        ],
-        "fault_classes": [
-          "ignored_by_exchange_dsp"
-        ],
-        "from": "app:ios:com.oakever.arrows",
-        "harm_groups": [
-          "adult",
-          "gambling"
-        ],
-        "id": "e:app:ios:com.oakever.arrows__med:applovin_max",
-        "is_painpoint": false,
-        "occurrences": 16,
-        "painpoint_reasons": [],
-        "receipts": [
-          "com.oakever.arrows__86c4fdff86f172d3__inter__residential.json",
-          "com.oakever.arrows__86c4fdff86f172d3__rv__direct.json",
-          "com.oakever.arrows__dab6f620581c76e0__inter__direct.json",
-          "ios_com.oakever.arrows.json",
-          "live_stage2_stimulation_appless_20261129T043426Z.jsonl.gz"
-        ],
-        "sessions": [],
-        "share_of_source_pct": 100.0,
-        "signal_in": "Store 4+",
-        "signal_in_all": [
-          "Store 4+"
-        ],
-        "signal_out": "SDK v13 (no aru setter)",
-        "signal_out_all": [
-          "SDK v13 (no aru setter)"
-        ],
-        "signal_state": "downstream_tainted",
-        "stage_from": 0,
-        "stage_to": 1,
-        "to": "med:applovin_max",
-        "wire_hosts": [
-          "ms.applovin.com",
-          "ms.applovin.com/1.0/mediate"
-        ],
-        "wire_signals": [
-          "App Store age rating: 4+",
-          "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-          "Waterfall: Default Waterfall · Ad Unit: inter_regular",
-          "Waterfall: Default Waterfall · Ad Unit: 3b6c5ffa998e1375",
-          "Waterfall: Default Waterfall · Ad Unit: d54468112743f7c5",
-          "Waterfall: Default Waterfall · Ad Unit: 22f5d673c261f1d9",
-          "Waterfall: Default Waterfall · Ad Unit: a437ec3ed0abd0e0"
         ]
       },
       {
@@ -19818,7 +20082,8 @@
           "App Store age rating: 4+",
           "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
           "Waterfall: Default Waterfall · Ad Unit: 38bba59a0bba0c75",
-          "Waterfall: Default Waterfall · Ad Unit: d54468112743f7c5"
+          "Waterfall: Default Waterfall · Ad Unit: d54468112743f7c5",
+          "Waterfall: Default Waterfall · Ad Unit: f3cfa76583df76cb"
         ]
       },
       {
@@ -19885,7 +20150,7 @@
         ]
       },
       {
-        "avg_cpm_usd": 10.2881,
+        "avg_cpm_usd": 8.6722,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -19905,10 +20170,11 @@
         ],
         "id": "e:app:android:com.grandgames.magicsort__med:applovin_max",
         "is_painpoint": false,
-        "occurrences": 2,
+        "occurrences": 3,
         "painpoint_reasons": [],
         "receipts": [
           "android_com.grandgames.magicsort.json",
+          "live_stage2_stimulation_appless.jsonl",
           "live_stage2_stimulation_appless_20261129T043426Z.jsonl.gz"
         ],
         "sessions": [],
@@ -20042,7 +20308,7 @@
         ]
       },
       {
-        "avg_cpm_usd": 13.1986,
+        "avg_cpm_usd": 13.719,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -20118,6 +20384,7 @@
           "ch:prog_7ab488fbd48d:com.oakever.meowdoku",
           "ch:prog_7c749bc3f7da:com.nebula.mahjongtile.ios",
           "ch:prog_7ee37e75a61f:com.momwillbeproud.artworkout.v3",
+          "ch:prog_7ee37e75a61f:com.oakever.arrows",
           "ch:prog_80424b6ab192:com.oakever.arrows",
           "ch:prog_80424b6ab192:com.vitastudio.mahjong",
           "ch:prog_823b2238f40a:com.oakever.arrows",
@@ -20168,7 +20435,7 @@
         ],
         "id": "e:med:applovin_max__ex:applovin_exchange",
         "is_painpoint": true,
-        "occurrences": 11637,
+        "occurrences": 12469,
         "painpoint_reasons": [
           "AppLovin SDK v13 removed setIsAgeRestrictedUser and AppLovin Exchange performed zero server-side 4+ gating, clearing Novig bids.",
           "AppLovin SDK v13 removed setIsAgeRestrictedUser and AppLovin Exchange performed zero server-side 4+ gating, clearing Underdog Fantasy bids.",
@@ -20557,7 +20824,7 @@
         ]
       },
       {
-        "avg_cpm_usd": 27.9281,
+        "avg_cpm_usd": 28.5509,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -20603,6 +20870,7 @@
           "ch:prog_5728eb07e53c:com.momwillbeproud.artworkout.v3",
           "ch:prog_7c749bc3f7da:com.nebula.mahjongtile.ios",
           "ch:prog_7ee37e75a61f:com.momwillbeproud.artworkout.v3",
+          "ch:prog_7ee37e75a61f:com.oakever.arrows",
           "ch:prog_823b2238f40a:com.oakever.arrows",
           "ch:prog_8388c918c27b:com.oakever.arrows",
           "ch:prog_847bf383d866:com.momwillbeproud.artworkout.v3",
@@ -20628,7 +20896,7 @@
         ],
         "id": "e:ex:applovin_exchange__dsp:moloco.com",
         "is_painpoint": true,
-        "occurrences": 6759,
+        "occurrences": 7505,
         "painpoint_reasons": [
           "Moloco DSP (moloco.com) bid into an ungated kids’ game slot and won Novig (Sports Betting).",
           "Moloco DSP (moloco.com) bid into an ungated kids’ game slot and won Cider Casino (Online Casino).",
@@ -20655,7 +20923,7 @@
           "live_stage2_stimulation_appless.jsonl"
         ],
         "sessions": [],
-        "share_of_source_pct": 58.1,
+        "share_of_source_pct": 60.2,
         "signal_in": "Ungated kids’ game auction",
         "signal_in_all": [
           "Ungated kids’ game auction"
@@ -20688,7 +20956,7 @@
         ]
       },
       {
-        "avg_cpm_usd": 0.0557,
+        "avg_cpm_usd": 0.0555,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -20709,7 +20977,7 @@
         ],
         "id": "e:ex:applovin_exchange__dsp:jampp.com",
         "is_painpoint": true,
-        "occurrences": 4795,
+        "occurrences": 4881,
         "painpoint_reasons": [
           "Jampp (jampp.com) bid into an ungated kids’ game slot and won Sezzle (Installment Loans)."
         ],
@@ -20723,7 +20991,7 @@
           "live_stage2_stimulation_appless_20261129T043426Z.jsonl.gz"
         ],
         "sessions": [],
-        "share_of_source_pct": 41.2,
+        "share_of_source_pct": 39.1,
         "signal_in": "Ungated kids’ game auction",
         "signal_in_all": [
           "Ungated kids’ game auction"
@@ -20745,9 +21013,9 @@
           "ms.applovin.com"
         ],
         "wire_signals": [
-          "Cleared 4793 confirmed Sezzle fill(s) with zero server-side App Store 4+ gating",
+          "Cleared 4879 confirmed Sezzle fill(s) with zero server-side App Store 4+ gating",
           "Controlled counterfactual (304 live probes): aru=true -> 0/117 fills (p=7.00e-11) with verbatim AppLovin code 2061: 'APPLOVIN_EXCHANGE: Adnetwork removed from waterfall because request is ARU and network does not follow age rules'",
-          "Buyer Jampp (jampp.com) (seat #83135) won 4793 confirmed fill(s) for Sezzle (sezzle.com)",
+          "Buyer Jampp (jampp.com) (seat #83135) won 4879 confirmed fill(s) for Sezzle (sezzle.com)",
           "Creative CDN: assets.applovin.com, cdn.jampp.com",
           "Cleared 2 confirmed Sezzle fill(s) with zero server-side App Store 4+ gating",
           "Buyer Jampp (jampp.com) (seat #83135) won 2 confirmed fill(s) for Sezzle (sezzle.com)"
@@ -21316,7 +21584,7 @@
         ]
       },
       {
-        "avg_cpm_usd": 1.1552,
+        "avg_cpm_usd": 1.1779,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -21336,7 +21604,7 @@
         ],
         "id": "e:dsp:moloco.com__cr:prog_260a04058686",
         "is_painpoint": false,
-        "occurrences": 6689,
+        "occurrences": 7433,
         "painpoint_reasons": [],
         "receipts": [
           "com.nebula.mahjongtile.ios__02b19a8525d21a36__inter__residential.json",
@@ -21365,14 +21633,14 @@
           "moloco.com"
         ],
         "wire_signals": [
-          "Buyer Moloco DSP (moloco.com) (seat #111434) won 6689 confirmed fill(s) for Golden Wild Reels (goldenwildreels.xin)",
+          "Buyer Moloco DSP (moloco.com) (seat #111434) won 7433 confirmed fill(s) for Golden Wild Reels (goldenwildreels.xin)",
           "Creative CDN: cdn-f.adsmoloco.com, mcdn.adsmoloco.com",
           "Creative SHA-256: 260a04058686fb4d...",
           "Creative ID: Ipo7tuJPnFSDGaNz:i:K5mqCnXTSXpqdXuc"
         ]
       },
       {
-        "avg_cpm_usd": 0.0557,
+        "avg_cpm_usd": 0.0555,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -21393,7 +21661,7 @@
         ],
         "id": "e:dsp:jampp.com__cr:prog_b7eedb71b21c",
         "is_painpoint": false,
-        "occurrences": 4795,
+        "occurrences": 4881,
         "painpoint_reasons": [],
         "receipts": [
           "com.flow.cannon-ball__dedbcf920b0a69bf__inter__residential.json",
@@ -21425,7 +21693,7 @@
           "jampp.com"
         ],
         "wire_signals": [
-          "Buyer Jampp (jampp.com) (seat #83135) won 4793 confirmed fill(s) for Sezzle (sezzle.com)",
+          "Buyer Jampp (jampp.com) (seat #83135) won 4879 confirmed fill(s) for Sezzle (sezzle.com)",
           "Creative CDN: assets.applovin.com, cdn.jampp.com",
           "Creative SHA-256: b7eedb71b21cbe0a...",
           "Creative ID: 6860555",
@@ -21616,7 +21884,7 @@
           "live_stage2_stimulation_appless_20261129T043426Z.jsonl.gz"
         ],
         "sessions": [],
-        "share_of_source_pct": 0.5,
+        "share_of_source_pct": 0.4,
         "signal_in": "Winning bid (Moloco DSP (moloco.com))",
         "signal_in_all": [
           "Winning bid (Moloco DSP (moloco.com))"
@@ -22114,6 +22382,60 @@
         ]
       },
       {
+        "avg_cpm_usd": 8.6722,
+        "capture_channels": [
+          "programmatic_byte_verified"
+        ],
+        "card_ids": [
+          "prog_bfee9d63d8dd"
+        ],
+        "cards_count": 1,
+        "chain_ids": [
+          "ch:prog_bfee9d63d8dd:com.grandgames.magicsort"
+        ],
+        "fault_classes": [
+          "ignored_by_exchange_dsp"
+        ],
+        "from": "dsp:moloco.com",
+        "harm_groups": [
+          "gambling"
+        ],
+        "id": "e:dsp:moloco.com__cr:prog_bfee9d63d8dd",
+        "is_painpoint": false,
+        "occurrences": 3,
+        "painpoint_reasons": [],
+        "receipts": [
+          "android_com.grandgames.magicsort.json",
+          "live_stage2_stimulation_appless.jsonl",
+          "live_stage2_stimulation_appless_20261129T043426Z.jsonl.gz"
+        ],
+        "sessions": [],
+        "share_of_source_pct": 0.0,
+        "signal_in": "Winning bid (Moloco DSP (moloco.com))",
+        "signal_in_all": [
+          "Winning bid (Moloco DSP (moloco.com))"
+        ],
+        "signal_out": "Bingo Big Win shown (Online Casino)",
+        "signal_out_all": [
+          "Bingo Big Win shown (Online Casino)"
+        ],
+        "signal_state": "downstream_tainted",
+        "stage_from": 3,
+        "stage_to": 4,
+        "to": "cr:prog_bfee9d63d8dd",
+        "wire_hosts": [
+          "cdn-f.adsmoloco.com",
+          "mcdn.adsmoloco.com",
+          "moloco.com"
+        ],
+        "wire_signals": [
+          "Buyer Moloco DSP (moloco.com) (seat #111434) won 3 confirmed fill(s) for Bingo Big Win (biagrosa.com)",
+          "Creative CDN: cdn-f.adsmoloco.com, mcdn.adsmoloco.com",
+          "Creative SHA-256: bfee9d63d8dddda4...",
+          "Creative ID: dFpSfzJXtyUu6rz3:i:Oyg1yEuxkwto7OgV"
+        ]
+      },
+      {
         "avg_cpm_usd": 0.4424,
         "capture_channels": [
           "programmatic_byte_verified"
@@ -22384,6 +22706,62 @@
         ]
       },
       {
+        "avg_cpm_usd": 40.5926,
+        "capture_channels": [
+          "programmatic_byte_verified"
+        ],
+        "card_ids": [
+          "prog_7ee37e75a61f"
+        ],
+        "cards_count": 1,
+        "chain_ids": [
+          "ch:prog_7ee37e75a61f:com.momwillbeproud.artworkout.v3",
+          "ch:prog_7ee37e75a61f:com.oakever.arrows"
+        ],
+        "fault_classes": [
+          "ignored_by_exchange_dsp"
+        ],
+        "from": "dsp:moloco.com",
+        "harm_groups": [
+          "gambling"
+        ],
+        "id": "e:dsp:moloco.com__cr:prog_7ee37e75a61f",
+        "is_painpoint": false,
+        "occurrences": 2,
+        "painpoint_reasons": [],
+        "receipts": [
+          "ios_com.momwillbeproud.artworkout.v3.json",
+          "ios_com.oakever.arrows.json",
+          "live_stage2_stimulation_appless.jsonl",
+          "live_stage2_stimulation_appless_20261129T043426Z.jsonl.gz"
+        ],
+        "sessions": [],
+        "share_of_source_pct": 0.0,
+        "signal_in": "Winning bid (Moloco DSP (moloco.com))",
+        "signal_in_all": [
+          "Winning bid (Moloco DSP (moloco.com))"
+        ],
+        "signal_out": "My Vegas Slots shown (Online Casino)",
+        "signal_out_all": [
+          "My Vegas Slots shown (Online Casino)"
+        ],
+        "signal_state": "downstream_tainted",
+        "stage_from": 3,
+        "stage_to": 4,
+        "to": "cr:prog_7ee37e75a61f",
+        "wire_hosts": [
+          "cdn-f.adsmoloco.com",
+          "mcdn.adsmoloco.com",
+          "moloco.com"
+        ],
+        "wire_signals": [
+          "Buyer Moloco DSP (moloco.com) (seat #111434) won 1 confirmed fill(s) for My Vegas Slots (playstudios.com)",
+          "Creative CDN: cdn-f.adsmoloco.com, mcdn.adsmoloco.com",
+          "Creative SHA-256: 7ee37e75a61f308f...",
+          "Creative ID: ybxEDJDMB8lB3jQW:i:poBUpFx9n0VFlOGR"
+        ]
+      },
+      {
         "avg_cpm_usd": 18.2462,
         "capture_channels": [
           "programmatic_byte_verified"
@@ -22489,59 +22867,6 @@
           "Creative CDN: cdn-f.adsmoloco.com, mcdn.adsmoloco.com",
           "Creative SHA-256: 8844f26c7375afcc...",
           "Creative ID: dkClFlKfyY1aHKAE:i:S76QYf7J367A86Uq"
-        ]
-      },
-      {
-        "avg_cpm_usd": 10.2881,
-        "capture_channels": [
-          "programmatic_byte_verified"
-        ],
-        "card_ids": [
-          "prog_bfee9d63d8dd"
-        ],
-        "cards_count": 1,
-        "chain_ids": [
-          "ch:prog_bfee9d63d8dd:com.grandgames.magicsort"
-        ],
-        "fault_classes": [
-          "ignored_by_exchange_dsp"
-        ],
-        "from": "dsp:moloco.com",
-        "harm_groups": [
-          "gambling"
-        ],
-        "id": "e:dsp:moloco.com__cr:prog_bfee9d63d8dd",
-        "is_painpoint": false,
-        "occurrences": 2,
-        "painpoint_reasons": [],
-        "receipts": [
-          "android_com.grandgames.magicsort.json",
-          "live_stage2_stimulation_appless_20261129T043426Z.jsonl.gz"
-        ],
-        "sessions": [],
-        "share_of_source_pct": 0.0,
-        "signal_in": "Winning bid (Moloco DSP (moloco.com))",
-        "signal_in_all": [
-          "Winning bid (Moloco DSP (moloco.com))"
-        ],
-        "signal_out": "Bingo Big Win shown (Online Casino)",
-        "signal_out_all": [
-          "Bingo Big Win shown (Online Casino)"
-        ],
-        "signal_state": "downstream_tainted",
-        "stage_from": 3,
-        "stage_to": 4,
-        "to": "cr:prog_bfee9d63d8dd",
-        "wire_hosts": [
-          "cdn-f.adsmoloco.com",
-          "mcdn.adsmoloco.com",
-          "moloco.com"
-        ],
-        "wire_signals": [
-          "Buyer Moloco DSP (moloco.com) (seat #111434) won 2 confirmed fill(s) for Bingo Big Win (biagrosa.com)",
-          "Creative CDN: cdn-f.adsmoloco.com, mcdn.adsmoloco.com",
-          "Creative SHA-256: bfee9d63d8dddda4...",
-          "Creative ID: dFpSfzJXtyUu6rz3:i:Oyg1yEuxkwto7OgV"
         ]
       },
       {
@@ -23657,59 +23982,6 @@
         ]
       },
       {
-        "avg_cpm_usd": 33.603,
-        "capture_channels": [
-          "programmatic_byte_verified"
-        ],
-        "card_ids": [
-          "prog_7ee37e75a61f"
-        ],
-        "cards_count": 1,
-        "chain_ids": [
-          "ch:prog_7ee37e75a61f:com.momwillbeproud.artworkout.v3"
-        ],
-        "fault_classes": [
-          "ignored_by_exchange_dsp"
-        ],
-        "from": "dsp:moloco.com",
-        "harm_groups": [
-          "gambling"
-        ],
-        "id": "e:dsp:moloco.com__cr:prog_7ee37e75a61f",
-        "is_painpoint": false,
-        "occurrences": 1,
-        "painpoint_reasons": [],
-        "receipts": [
-          "ios_com.momwillbeproud.artworkout.v3.json",
-          "live_stage2_stimulation_appless_20261129T043426Z.jsonl.gz"
-        ],
-        "sessions": [],
-        "share_of_source_pct": 0.0,
-        "signal_in": "Winning bid (Moloco DSP (moloco.com))",
-        "signal_in_all": [
-          "Winning bid (Moloco DSP (moloco.com))"
-        ],
-        "signal_out": "My Vegas Slots shown (Online Casino)",
-        "signal_out_all": [
-          "My Vegas Slots shown (Online Casino)"
-        ],
-        "signal_state": "downstream_tainted",
-        "stage_from": 3,
-        "stage_to": 4,
-        "to": "cr:prog_7ee37e75a61f",
-        "wire_hosts": [
-          "cdn-f.adsmoloco.com",
-          "mcdn.adsmoloco.com",
-          "moloco.com"
-        ],
-        "wire_signals": [
-          "Buyer Moloco DSP (moloco.com) (seat #111434) won 1 confirmed fill(s) for My Vegas Slots (playstudios.com)",
-          "Creative CDN: cdn-f.adsmoloco.com, mcdn.adsmoloco.com",
-          "Creative SHA-256: 7ee37e75a61f308f...",
-          "Creative ID: ybxEDJDMB8lB3jQW:i:poBUpFx9n0VFlOGR"
-        ]
-      },
-      {
         "avg_cpm_usd": 0.597,
         "capture_channels": [
           "programmatic_byte_verified"
@@ -24585,7 +24857,7 @@
       {
         "app_ads_txt_entries": 6564,
         "app_ads_txt_url": "https://hurelax.com/app-ads.txt",
-        "avg_cpm_usd": 33.0953,
+        "avg_cpm_usd": 33.0978,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -24648,7 +24920,7 @@
         "id": "app:ios:com.nebula.mahjongtile.ios",
         "is_painpoint": false,
         "label": "Mahjong Blast",
-        "occurrences": 6769,
+        "occurrences": 7513,
         "painpoint_badge": "",
         "painpoint_reasons": [],
         "platform": "ios",
@@ -24752,7 +25024,7 @@
         "id": "app:ios:com.flow.cannon-ball",
         "is_painpoint": false,
         "label": "Smash Fest!",
-        "occurrences": 4806,
+        "occurrences": 4892,
         "painpoint_badge": "",
         "painpoint_reasons": [],
         "platform": "ios",
@@ -24792,6 +25064,136 @@
           "App Store age rating: 4+",
           "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
           "app-ads.txt verified (https://flowgames.net/app-ads.txt, 5,969 lines)",
+          "Static audit C2: ATTrackingManager/ASIdentifierManager wired for IDFA tracking"
+        ]
+      },
+      {
+        "app_ads_txt_entries": 14235,
+        "app_ads_txt_url": "https://oakevergames.com/app-ads.txt",
+        "avg_cpm_usd": 3.966,
+        "capture_channels": [
+          "programmatic_byte_verified"
+        ],
+        "card_ids": [
+          "prog_070f4f259c14",
+          "prog_5dc207459b45",
+          "prog_67c6e7dae7b2",
+          "prog_7ee37e75a61f",
+          "prog_80424b6ab192",
+          "prog_823b2238f40a",
+          "prog_8388c918c27b",
+          "prog_97815d122f00",
+          "prog_9f04faaad319",
+          "prog_aeafeeb37135",
+          "prog_b22db84954fe",
+          "prog_c3c05be45a94",
+          "prog_c883b4255f7a",
+          "prog_e251556bceb7",
+          "prog_fd43c7346fc9"
+        ],
+        "cards_count": 15,
+        "chain_ids": [
+          "ch:prog_070f4f259c14:com.oakever.arrows",
+          "ch:prog_5dc207459b45:com.oakever.arrows",
+          "ch:prog_67c6e7dae7b2:com.oakever.arrows",
+          "ch:prog_7ee37e75a61f:com.oakever.arrows",
+          "ch:prog_80424b6ab192:com.oakever.arrows",
+          "ch:prog_823b2238f40a:com.oakever.arrows",
+          "ch:prog_8388c918c27b:com.oakever.arrows",
+          "ch:prog_97815d122f00:com.oakever.arrows",
+          "ch:prog_9f04faaad319:com.oakever.arrows",
+          "ch:prog_aeafeeb37135:com.oakever.arrows",
+          "ch:prog_b22db84954fe:com.oakever.arrows",
+          "ch:prog_c3c05be45a94:com.oakever.arrows",
+          "ch:prog_c883b4255f7a:com.oakever.arrows",
+          "ch:prog_e251556bceb7:com.oakever.arrows",
+          "ch:prog_fd43c7346fc9:com.oakever.arrows"
+        ],
+        "coppa_findings": [
+          {
+            "class": "C2_PERSISTENT_ID_EXFILTRATION_NO_CONSENT",
+            "evidence_detail": "Persistent identifiers (idfa, idfv) wired to outbound ad-request builders in child-directed app (4+).",
+            "finding_id": "COPPA_ios_com.oakever.arrows_C2_PERSISTENT_ID_EXFILTRATION_NO_CONSENT",
+            "identifiers": [
+              "idfa",
+              "idfv"
+            ],
+            "platform": "ios",
+            "statute_hook": "C.R.S. 6-1-1308.5(2)(a)(I)(A) (SB 24-041, eff. 2025-10-01): a controller shall not process a minor's personal data for targeted advertising without consent (parental consent if under 13) - illegal for ANY ad category || COPPA 16 CFR 312.2/312.5: persistent identifiers (GAID/AAID) are personal information; behavioral advertising to a known child-directed audience requires prior verifiable parental consent",
+            "store_age_band": "4+",
+            "tier": "static_codebase_sink"
+          },
+          {
+            "class": "C7_IL2CPP_AD_SDK_ZERO_COPPA_SETTERS",
+            "evidence_detail": "Unity IL2CPP app links 6 ad/MMP SDK(s) (AppLovin_MAX, Google_AdMob_GMA, IronSource_LevelPlay, Moloco, Pangle_ByteDance) with ZERO COPPA/child-directed/age-restricted setter symbols in global-metadata.dat or binaries.",
+            "finding_id": "COPPA_ios_com.oakever.arrows_C7_IL2CPP_AD_SDK_ZERO_COPPA_SETTERS",
+            "identifiers": [],
+            "platform": "ios",
+            "statute_hook": "COPPA 16 CFR 312.2/312.5: persistent identifiers (GAID/AAID) are personal information; behavioral advertising to a known child-directed audience requires prior verifiable parental consent",
+            "store_age_band": "4+",
+            "tier": "deep_binary_il2cpp_xcprivacy_ast"
+          },
+          {
+            "class": "C8_APPLOVIN_MISSING_AGE_RESTRICTED_SETTER",
+            "evidence_detail": "AppLovin MAX SDK linked in binary with zero setIsAgeRestrictedUser / SetIsAgeRestrictedUser references.",
+            "finding_id": "COPPA_ios_com.oakever.arrows_C8_APPLOVIN_MISSING_AGE_RESTRICTED_SETTER",
+            "identifiers": [],
+            "platform": "ios",
+            "statute_hook": "COPPA 16 CFR 312.2/312.5: persistent identifiers (GAID/AAID) are personal information; behavioral advertising to a known child-directed audience requires prior verifiable parental consent",
+            "store_age_band": "4+",
+            "tier": "deep_binary_il2cpp_xcprivacy_ast"
+          }
+        ],
+        "developer_domain": "oakevergames.com",
+        "fault_classes": [
+          "ignored_by_exchange_dsp"
+        ],
+        "harm_groups": [
+          "adult",
+          "gambling"
+        ],
+        "icon": "img/apps/com.oakever.arrows.webp",
+        "id": "app:ios:com.oakever.arrows",
+        "is_painpoint": false,
+        "label": "Amaze GO!™",
+        "occurrences": 17,
+        "painpoint_badge": "",
+        "painpoint_reasons": [],
+        "platform": "ios",
+        "publisher": "Oakever Games",
+        "receipts": [
+          "com.oakever.arrows__86c4fdff86f172d3__inter__residential.json",
+          "com.oakever.arrows__86c4fdff86f172d3__rv__direct.json",
+          "com.oakever.arrows__dab6f620581c76e0__inter__direct.json",
+          "ios_com.oakever.arrows.json",
+          "live_stage2_stimulation_appless.jsonl",
+          "live_stage2_stimulation_appless_20261129T043426Z.jsonl.gz"
+        ],
+        "role": "Kids’ App (IOS · 4+)",
+        "sessions": [],
+        "signal_in": "App Store 4+ kids’ listing",
+        "signal_in_all": [
+          "App Store 4+ kids’ listing"
+        ],
+        "signal_out": "Ships AppLovin SDK v13 (child-flag setter deleted)",
+        "signal_out_all": [
+          "Ships AppLovin SDK v13 (child-flag setter deleted)"
+        ],
+        "signal_state": "downstream_tainted",
+        "stage": 0,
+        "stage_key": "app",
+        "store_age_band": "4+",
+        "store_id": "com.oakever.arrows",
+        "subtitle": "Oakever Games",
+        "telemetry_boundary": false,
+        "verified_chains": 25,
+        "wire_hosts": [
+          "ms.applovin.com"
+        ],
+        "wire_signals": [
+          "App Store age rating: 4+",
+          "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
+          "app-ads.txt verified (https://oakevergames.com/app-ads.txt, 14,235 lines)",
           "Static audit C2: ATTrackingManager/ASIdentifierManager wired for IDFA tracking"
         ]
       },
@@ -24901,133 +25303,6 @@
           "App Store age rating: 4+",
           "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
           "app-ads.txt verified (https://vitastudio.ai/app-ads.txt, 14,235 lines)",
-          "Static audit C2: ATTrackingManager/ASIdentifierManager wired for IDFA tracking"
-        ]
-      },
-      {
-        "app_ads_txt_entries": 14235,
-        "app_ads_txt_url": "https://oakevergames.com/app-ads.txt",
-        "avg_cpm_usd": 0.8505,
-        "capture_channels": [
-          "programmatic_byte_verified"
-        ],
-        "card_ids": [
-          "prog_070f4f259c14",
-          "prog_5dc207459b45",
-          "prog_67c6e7dae7b2",
-          "prog_80424b6ab192",
-          "prog_823b2238f40a",
-          "prog_8388c918c27b",
-          "prog_97815d122f00",
-          "prog_9f04faaad319",
-          "prog_aeafeeb37135",
-          "prog_b22db84954fe",
-          "prog_c3c05be45a94",
-          "prog_c883b4255f7a",
-          "prog_e251556bceb7",
-          "prog_fd43c7346fc9"
-        ],
-        "cards_count": 14,
-        "chain_ids": [
-          "ch:prog_070f4f259c14:com.oakever.arrows",
-          "ch:prog_5dc207459b45:com.oakever.arrows",
-          "ch:prog_67c6e7dae7b2:com.oakever.arrows",
-          "ch:prog_80424b6ab192:com.oakever.arrows",
-          "ch:prog_823b2238f40a:com.oakever.arrows",
-          "ch:prog_8388c918c27b:com.oakever.arrows",
-          "ch:prog_97815d122f00:com.oakever.arrows",
-          "ch:prog_9f04faaad319:com.oakever.arrows",
-          "ch:prog_aeafeeb37135:com.oakever.arrows",
-          "ch:prog_b22db84954fe:com.oakever.arrows",
-          "ch:prog_c3c05be45a94:com.oakever.arrows",
-          "ch:prog_c883b4255f7a:com.oakever.arrows",
-          "ch:prog_e251556bceb7:com.oakever.arrows",
-          "ch:prog_fd43c7346fc9:com.oakever.arrows"
-        ],
-        "coppa_findings": [
-          {
-            "class": "C2_PERSISTENT_ID_EXFILTRATION_NO_CONSENT",
-            "evidence_detail": "Persistent identifiers (idfa, idfv) wired to outbound ad-request builders in child-directed app (4+).",
-            "finding_id": "COPPA_ios_com.oakever.arrows_C2_PERSISTENT_ID_EXFILTRATION_NO_CONSENT",
-            "identifiers": [
-              "idfa",
-              "idfv"
-            ],
-            "platform": "ios",
-            "statute_hook": "C.R.S. 6-1-1308.5(2)(a)(I)(A) (SB 24-041, eff. 2025-10-01): a controller shall not process a minor's personal data for targeted advertising without consent (parental consent if under 13) - illegal for ANY ad category || COPPA 16 CFR 312.2/312.5: persistent identifiers (GAID/AAID) are personal information; behavioral advertising to a known child-directed audience requires prior verifiable parental consent",
-            "store_age_band": "4+",
-            "tier": "static_codebase_sink"
-          },
-          {
-            "class": "C7_IL2CPP_AD_SDK_ZERO_COPPA_SETTERS",
-            "evidence_detail": "Unity IL2CPP app links 6 ad/MMP SDK(s) (AppLovin_MAX, Google_AdMob_GMA, IronSource_LevelPlay, Moloco, Pangle_ByteDance) with ZERO COPPA/child-directed/age-restricted setter symbols in global-metadata.dat or binaries.",
-            "finding_id": "COPPA_ios_com.oakever.arrows_C7_IL2CPP_AD_SDK_ZERO_COPPA_SETTERS",
-            "identifiers": [],
-            "platform": "ios",
-            "statute_hook": "COPPA 16 CFR 312.2/312.5: persistent identifiers (GAID/AAID) are personal information; behavioral advertising to a known child-directed audience requires prior verifiable parental consent",
-            "store_age_band": "4+",
-            "tier": "deep_binary_il2cpp_xcprivacy_ast"
-          },
-          {
-            "class": "C8_APPLOVIN_MISSING_AGE_RESTRICTED_SETTER",
-            "evidence_detail": "AppLovin MAX SDK linked in binary with zero setIsAgeRestrictedUser / SetIsAgeRestrictedUser references.",
-            "finding_id": "COPPA_ios_com.oakever.arrows_C8_APPLOVIN_MISSING_AGE_RESTRICTED_SETTER",
-            "identifiers": [],
-            "platform": "ios",
-            "statute_hook": "COPPA 16 CFR 312.2/312.5: persistent identifiers (GAID/AAID) are personal information; behavioral advertising to a known child-directed audience requires prior verifiable parental consent",
-            "store_age_band": "4+",
-            "tier": "deep_binary_il2cpp_xcprivacy_ast"
-          }
-        ],
-        "developer_domain": "oakevergames.com",
-        "fault_classes": [
-          "ignored_by_exchange_dsp"
-        ],
-        "harm_groups": [
-          "adult",
-          "gambling"
-        ],
-        "icon": "img/apps/com.oakever.arrows.webp",
-        "id": "app:ios:com.oakever.arrows",
-        "is_painpoint": false,
-        "label": "Amaze GO!™",
-        "occurrences": 16,
-        "painpoint_badge": "",
-        "painpoint_reasons": [],
-        "platform": "ios",
-        "publisher": "Oakever Games",
-        "receipts": [
-          "com.oakever.arrows__86c4fdff86f172d3__inter__residential.json",
-          "com.oakever.arrows__86c4fdff86f172d3__rv__direct.json",
-          "com.oakever.arrows__dab6f620581c76e0__inter__direct.json",
-          "ios_com.oakever.arrows.json",
-          "live_stage2_stimulation_appless_20261129T043426Z.jsonl.gz"
-        ],
-        "role": "Kids’ App (IOS · 4+)",
-        "sessions": [],
-        "signal_in": "App Store 4+ kids’ listing",
-        "signal_in_all": [
-          "App Store 4+ kids’ listing"
-        ],
-        "signal_out": "Ships AppLovin SDK v13 (child-flag setter deleted)",
-        "signal_out_all": [
-          "Ships AppLovin SDK v13 (child-flag setter deleted)"
-        ],
-        "signal_state": "downstream_tainted",
-        "stage": 0,
-        "stage_key": "app",
-        "store_age_band": "4+",
-        "store_id": "com.oakever.arrows",
-        "subtitle": "Oakever Games",
-        "telemetry_boundary": false,
-        "verified_chains": 25,
-        "wire_hosts": [
-          "ms.applovin.com"
-        ],
-        "wire_signals": [
-          "App Store age rating: 4+",
-          "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-          "app-ads.txt verified (https://oakevergames.com/app-ads.txt, 14,235 lines)",
           "Static audit C2: ATTrackingManager/ASIdentifierManager wired for IDFA tracking"
         ]
       },
@@ -25328,6 +25603,94 @@
         ]
       },
       {
+        "app_ads_txt_entries": 4755,
+        "app_ads_txt_url": "https://grand.gs/app-ads.txt",
+        "avg_cpm_usd": 8.6722,
+        "capture_channels": [
+          "programmatic_byte_verified"
+        ],
+        "card_ids": [
+          "prog_bfee9d63d8dd"
+        ],
+        "cards_count": 1,
+        "chain_ids": [
+          "ch:prog_bfee9d63d8dd:com.grandgames.magicsort"
+        ],
+        "coppa_findings": [
+          {
+            "class": "C2_PERSISTENT_ID_EXFILTRATION_NO_CONSENT",
+            "evidence_detail": "Persistent identifiers (idfa, idfv) wired to outbound ad-request builders in child-directed app (4+).",
+            "finding_id": "COPPA_ios_com.grandgames.magicsort_C2_PERSISTENT_ID_EXFILTRATION_NO_CONSENT",
+            "identifiers": [
+              "idfa",
+              "idfv"
+            ],
+            "platform": "ios",
+            "statute_hook": "C.R.S. 6-1-1308.5(2)(a)(I)(A) (SB 24-041, eff. 2025-10-01): a controller shall not process a minor's personal data for targeted advertising without consent (parental consent if under 13) - illegal for ANY ad category || COPPA 16 CFR 312.2/312.5: persistent identifiers (GAID/AAID) are personal information; behavioral advertising to a known child-directed audience requires prior verifiable parental consent",
+            "store_age_band": "4+",
+            "tier": "static_codebase_sink"
+          },
+          {
+            "class": "C8_APPLOVIN_MISSING_AGE_RESTRICTED_SETTER",
+            "evidence_detail": "AppLovin MAX SDK linked in binary with zero setIsAgeRestrictedUser / SetIsAgeRestrictedUser references.",
+            "finding_id": "COPPA_ios_com.grandgames.magicsort_C8_APPLOVIN_MISSING_AGE_RESTRICTED_SETTER",
+            "identifiers": [],
+            "platform": "ios",
+            "statute_hook": "COPPA 16 CFR 312.2/312.5: persistent identifiers (GAID/AAID) are personal information; behavioral advertising to a known child-directed audience requires prior verifiable parental consent",
+            "store_age_band": "4+",
+            "tier": "deep_binary_il2cpp_xcprivacy_ast"
+          }
+        ],
+        "developer_domain": "grand.gs",
+        "fault_classes": [
+          "ignored_by_exchange_dsp"
+        ],
+        "harm_groups": [
+          "gambling"
+        ],
+        "icon": "",
+        "id": "app:android:com.grandgames.magicsort",
+        "is_painpoint": false,
+        "label": "Magic Sort!",
+        "occurrences": 3,
+        "painpoint_badge": "",
+        "painpoint_reasons": [],
+        "platform": "android",
+        "publisher": "Grand Games",
+        "receipts": [
+          "android_com.grandgames.magicsort.json",
+          "live_stage2_stimulation_appless.jsonl",
+          "live_stage2_stimulation_appless_20261129T043426Z.jsonl.gz"
+        ],
+        "role": "Kids’ App (ANDROID · Everyone)",
+        "sessions": [],
+        "signal_in": "App Store Everyone kids’ listing",
+        "signal_in_all": [
+          "App Store Everyone kids’ listing"
+        ],
+        "signal_out": "Ships AppLovin SDK v13 (child-flag setter deleted)",
+        "signal_out_all": [
+          "Ships AppLovin SDK v13 (child-flag setter deleted)"
+        ],
+        "signal_state": "downstream_tainted",
+        "stage": 0,
+        "stage_key": "app",
+        "store_age_band": "Everyone",
+        "store_id": "com.grandgames.magicsort",
+        "subtitle": "Grand Games",
+        "telemetry_boundary": false,
+        "verified_chains": 25,
+        "wire_hosts": [
+          "ms.applovin.com"
+        ],
+        "wire_signals": [
+          "App Store age rating: Everyone",
+          "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
+          "app-ads.txt verified (https://grand.gs/app-ads.txt, 4,755 lines)",
+          "Static audit C2: ATTrackingManager/ASIdentifierManager wired for IDFA tracking"
+        ]
+      },
+      {
         "app_ads_txt_entries": 2945,
         "app_ads_txt_url": "https://brainimpulse.me/app-ads.txt",
         "avg_cpm_usd": 0.3097,
@@ -25408,94 +25771,7 @@
         ]
       },
       {
-        "app_ads_txt_entries": 4755,
-        "app_ads_txt_url": "https://grand.gs/app-ads.txt",
-        "avg_cpm_usd": 10.2881,
-        "capture_channels": [
-          "programmatic_byte_verified"
-        ],
-        "card_ids": [
-          "prog_bfee9d63d8dd"
-        ],
-        "cards_count": 1,
-        "chain_ids": [
-          "ch:prog_bfee9d63d8dd:com.grandgames.magicsort"
-        ],
-        "coppa_findings": [
-          {
-            "class": "C2_PERSISTENT_ID_EXFILTRATION_NO_CONSENT",
-            "evidence_detail": "Persistent identifiers (idfa, idfv) wired to outbound ad-request builders in child-directed app (4+).",
-            "finding_id": "COPPA_ios_com.grandgames.magicsort_C2_PERSISTENT_ID_EXFILTRATION_NO_CONSENT",
-            "identifiers": [
-              "idfa",
-              "idfv"
-            ],
-            "platform": "ios",
-            "statute_hook": "C.R.S. 6-1-1308.5(2)(a)(I)(A) (SB 24-041, eff. 2025-10-01): a controller shall not process a minor's personal data for targeted advertising without consent (parental consent if under 13) - illegal for ANY ad category || COPPA 16 CFR 312.2/312.5: persistent identifiers (GAID/AAID) are personal information; behavioral advertising to a known child-directed audience requires prior verifiable parental consent",
-            "store_age_band": "4+",
-            "tier": "static_codebase_sink"
-          },
-          {
-            "class": "C8_APPLOVIN_MISSING_AGE_RESTRICTED_SETTER",
-            "evidence_detail": "AppLovin MAX SDK linked in binary with zero setIsAgeRestrictedUser / SetIsAgeRestrictedUser references.",
-            "finding_id": "COPPA_ios_com.grandgames.magicsort_C8_APPLOVIN_MISSING_AGE_RESTRICTED_SETTER",
-            "identifiers": [],
-            "platform": "ios",
-            "statute_hook": "COPPA 16 CFR 312.2/312.5: persistent identifiers (GAID/AAID) are personal information; behavioral advertising to a known child-directed audience requires prior verifiable parental consent",
-            "store_age_band": "4+",
-            "tier": "deep_binary_il2cpp_xcprivacy_ast"
-          }
-        ],
-        "developer_domain": "grand.gs",
-        "fault_classes": [
-          "ignored_by_exchange_dsp"
-        ],
-        "harm_groups": [
-          "gambling"
-        ],
-        "icon": "",
-        "id": "app:android:com.grandgames.magicsort",
-        "is_painpoint": false,
-        "label": "Magic Sort!",
-        "occurrences": 2,
-        "painpoint_badge": "",
-        "painpoint_reasons": [],
-        "platform": "android",
-        "publisher": "Grand Games",
-        "receipts": [
-          "android_com.grandgames.magicsort.json",
-          "live_stage2_stimulation_appless_20261129T043426Z.jsonl.gz"
-        ],
-        "role": "Kids’ App (ANDROID · Everyone)",
-        "sessions": [],
-        "signal_in": "App Store Everyone kids’ listing",
-        "signal_in_all": [
-          "App Store Everyone kids’ listing"
-        ],
-        "signal_out": "Ships AppLovin SDK v13 (child-flag setter deleted)",
-        "signal_out_all": [
-          "Ships AppLovin SDK v13 (child-flag setter deleted)"
-        ],
-        "signal_state": "downstream_tainted",
-        "stage": 0,
-        "stage_key": "app",
-        "store_age_band": "Everyone",
-        "store_id": "com.grandgames.magicsort",
-        "subtitle": "Grand Games",
-        "telemetry_boundary": false,
-        "verified_chains": 25,
-        "wire_hosts": [
-          "ms.applovin.com"
-        ],
-        "wire_signals": [
-          "App Store age rating: Everyone",
-          "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-          "app-ads.txt verified (https://grand.gs/app-ads.txt, 4,755 lines)",
-          "Static audit C2: ATTrackingManager/ASIdentifierManager wired for IDFA tracking"
-        ]
-      },
-      {
-        "avg_cpm_usd": 13.1986,
+        "avg_cpm_usd": 13.719,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -25571,6 +25847,7 @@
           "ch:prog_7ab488fbd48d:com.oakever.meowdoku",
           "ch:prog_7c749bc3f7da:com.nebula.mahjongtile.ios",
           "ch:prog_7ee37e75a61f:com.momwillbeproud.artworkout.v3",
+          "ch:prog_7ee37e75a61f:com.oakever.arrows",
           "ch:prog_80424b6ab192:com.oakever.arrows",
           "ch:prog_80424b6ab192:com.vitastudio.mahjong",
           "ch:prog_823b2238f40a:com.oakever.arrows",
@@ -25621,7 +25898,7 @@
         "id": "med:applovin_max",
         "is_painpoint": true,
         "label": "AppLovin MAX",
-        "occurrences": 11637,
+        "occurrences": 12469,
         "painpoint_badge": "SDK v13 SWITCH REMOVED",
         "painpoint_reasons": [
           "AppLovin SDK v13 (found in 34/34 audited iOS apps including ArtWorkout: Learn How to Draw) deleted the setIsAgeRestrictedUser setter, preventing apps from sending aru=true.",
@@ -25832,7 +26109,7 @@
         ]
       },
       {
-        "avg_cpm_usd": 13.1986,
+        "avg_cpm_usd": 13.719,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -25908,6 +26185,7 @@
           "ch:prog_7ab488fbd48d:com.oakever.meowdoku",
           "ch:prog_7c749bc3f7da:com.nebula.mahjongtile.ios",
           "ch:prog_7ee37e75a61f:com.momwillbeproud.artworkout.v3",
+          "ch:prog_7ee37e75a61f:com.oakever.arrows",
           "ch:prog_80424b6ab192:com.oakever.arrows",
           "ch:prog_80424b6ab192:com.vitastudio.mahjong",
           "ch:prog_823b2238f40a:com.oakever.arrows",
@@ -25958,7 +26236,7 @@
         "id": "ex:applovin_exchange",
         "is_painpoint": true,
         "label": "AppLovin Exchange",
-        "occurrences": 11637,
+        "occurrences": 12469,
         "painpoint_badge": "NO 4+ / <13 GATING",
         "painpoint_reasons": [
           "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned ArtWorkout: Learn How to Draw to Moloco DSP (moloco.com) for Novig (Sports Betting).",
@@ -25978,6 +26256,7 @@
           "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned Mahjong Blast to Moloco DSP (moloco.com) for Money Bee Slots (Online Casino).",
           "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned Block Out! - Color Sort Puzzle to Moloco DSP (moloco.com) for Money Bee Slots (Online Casino).",
           "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned ArtWorkout: Learn How to Draw to Moloco DSP (moloco.com) for My Vegas Slots (Online Casino).",
+          "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned Amaze GO!™ to Moloco DSP (moloco.com) for My Vegas Slots (Online Casino).",
           "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned ArtWorkout: Learn How to Draw to Moloco DSP (moloco.com) for POP! Slots (Online Casino).",
           "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned Mahjong Blast to AppLovin Direct (Axon) for Slots (Online Casino).",
           "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned Smash Fest! to AppLovin Direct (Axon) for Slots (Online Casino).",
@@ -25994,7 +26273,6 @@
           "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned ArtWorkout: Learn How to Draw to Moloco DSP (moloco.com) for Jackpot Crush (Online Casino).",
           "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned Amaze GO!™ to AppLovin Direct (Axon) for Lavish Luck (Online Casino).",
           "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned Vita Mahjong to AppLovin Direct (Axon) for Lavish Luck (Online Casino).",
-          "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned Amaze GO!™ to Moloco DSP (moloco.com) for My Vegas Slots (Online Casino).",
           "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned Mahjong Blast to Moloco DSP (moloco.com) for POP! Slots (Online Casino).",
           "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned Amaze GO!™ to Moloco DSP (moloco.com) for Tang Luck: Casino Slots (Sweepstakes Casino).",
           "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned Amaze GO!™ to Moloco DSP (moloco.com) for Tang Luck: Casino Slots (Online Casino).",
@@ -26322,7 +26600,7 @@
         ]
       },
       {
-        "avg_cpm_usd": 27.9281,
+        "avg_cpm_usd": 28.5509,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -26368,6 +26646,7 @@
           "ch:prog_5728eb07e53c:com.momwillbeproud.artworkout.v3",
           "ch:prog_7c749bc3f7da:com.nebula.mahjongtile.ios",
           "ch:prog_7ee37e75a61f:com.momwillbeproud.artworkout.v3",
+          "ch:prog_7ee37e75a61f:com.oakever.arrows",
           "ch:prog_823b2238f40a:com.oakever.arrows",
           "ch:prog_8388c918c27b:com.oakever.arrows",
           "ch:prog_847bf383d866:com.momwillbeproud.artworkout.v3",
@@ -26397,7 +26676,7 @@
         "id": "dsp:moloco.com",
         "is_painpoint": true,
         "label": "Moloco DSP (moloco.com)",
-        "occurrences": 6759,
+        "occurrences": 7505,
         "painpoint_badge": "BOUGHT KIDS’ SLOT",
         "painpoint_reasons": [
           "Moloco DSP (moloco.com) bid into an ungated kids’ game slot inside ArtWorkout: Learn How to Draw and delivered a Sports Betting ad (Novig).",
@@ -26407,13 +26686,13 @@
           "Moloco DSP (moloco.com) bid into an ungated kids’ game slot inside Mahjong Blast and delivered a Online Casino ad (Money Bee Slots).",
           "Moloco DSP (moloco.com) bid into an ungated kids’ game slot inside Block Out! - Color Sort Puzzle and delivered a Online Casino ad (Money Bee Slots).",
           "Moloco DSP (moloco.com) bid into an ungated kids’ game slot inside ArtWorkout: Learn How to Draw and delivered a Online Casino ad (My Vegas Slots).",
+          "Moloco DSP (moloco.com) bid into an ungated kids’ game slot inside Amaze GO!™ and delivered a Online Casino ad (My Vegas Slots).",
           "Moloco DSP (moloco.com) bid into an ungated kids’ game slot inside ArtWorkout: Learn How to Draw and delivered a Online Casino ad (POP! Slots).",
           "Moloco DSP (moloco.com) bid into an ungated kids’ game slot inside Mahjong Blast and delivered a Online Casino ad (Slots Game).",
           "Moloco DSP (moloco.com) bid into an ungated kids’ game slot inside Smash Fest! and delivered a Online Casino ad (Slots Game).",
           "Moloco DSP (moloco.com) bid into an ungated kids’ game slot inside Magic Sort! and delivered a Online Casino ad (Bingo Big Win).",
           "Moloco DSP (moloco.com) bid into an ungated kids’ game slot inside Amaze GO!™ and delivered a Online Casino ad (Crown Coins Casino).",
           "Moloco DSP (moloco.com) bid into an ungated kids’ game slot inside ArtWorkout: Learn How to Draw and delivered a Online Casino ad (Jackpot Crush).",
-          "Moloco DSP (moloco.com) bid into an ungated kids’ game slot inside Amaze GO!™ and delivered a Online Casino ad (My Vegas Slots).",
           "Moloco DSP (moloco.com) bid into an ungated kids’ game slot inside Mahjong Blast and delivered a Online Casino ad (POP! Slots).",
           "Moloco DSP (moloco.com) bid into an ungated kids’ game slot inside Amaze GO!™ and delivered a Sweepstakes Casino ad (Tang Luck: Casino Slots).",
           "Moloco DSP (moloco.com) bid into an ungated kids’ game slot inside Amaze GO!™ and delivered a Online Casino ad (Tang Luck: Casino Slots).",
@@ -26440,18 +26719,19 @@
           "Ungated kids’ game slot inside Mahjong Blast",
           "Ungated kids’ game slot inside Smash Fest!"
         ],
-        "signal_out": "Bid & served Bingo Big Win (Online Casino) at $10.29 per 1k views",
+        "signal_out": "Bid & served Bingo Big Win (Online Casino) at $8.67 per 1k views",
         "signal_out_all": [
-          "Bid & served Bingo Big Win (Online Casino) at $10.29 per 1k views",
+          "Bid & served Bingo Big Win (Online Casino) at $8.67 per 1k views",
           "Bid & served Cider Casino (Online Casino) at $0.49 per 1k views",
           "Bid & served Crown Coins Casino (Online Casino) at $0.82 per 1k views",
-          "Bid & served Golden Wild Reels (Slot Cash Lure) at $1.16 per 1k views",
+          "Bid & served Golden Wild Reels (Slot Cash Lure) at $1.18 per 1k views",
           "Bid & served Jackpot Crush (Online Casino) at $30.40 per 1k views",
           "Bid & served Lotsa Slots (Online Casino) at $5.44 per 1k views",
           "Bid & served Money Bee Slots (Online Casino) at $46.97 per 1k views",
           "Bid & served Money Bee Slots (Online Casino) at $58.10 per 1k views",
           "Bid & served My Vegas Slots (Online Casino) at $0.63 per 1k views",
           "Bid & served My Vegas Slots (Online Casino) at $33.60 per 1k views",
+          "Bid & served My Vegas Slots (Online Casino) at $47.58 per 1k views",
           "Bid & served Novig (Sports Betting) at $111.88 per 1k views",
           "Bid & served Novig (Sports Betting) at $19.39 per 1k views",
           "Bid & served Novig (Sports Betting) at $77.25 per 1k views",
@@ -26489,7 +26769,7 @@
         ]
       },
       {
-        "avg_cpm_usd": 0.0557,
+        "avg_cpm_usd": 0.0555,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -26514,7 +26794,7 @@
         "id": "dsp:jampp.com",
         "is_painpoint": true,
         "label": "Jampp (jampp.com)",
-        "occurrences": 4795,
+        "occurrences": 4881,
         "painpoint_badge": "BOUGHT KIDS’ SLOT",
         "painpoint_reasons": [
           "Jampp (jampp.com) bid into an ungated kids’ game slot inside Smash Fest! and delivered a Installment Loans ad (Sezzle).",
@@ -26553,7 +26833,7 @@
           "jampp.com"
         ],
         "wire_signals": [
-          "Buyer Jampp (jampp.com) (seat #83135) won 4793 confirmed fill(s) for Sezzle (sezzle.com)",
+          "Buyer Jampp (jampp.com) (seat #83135) won 4879 confirmed fill(s) for Sezzle (sezzle.com)",
           "Creative CDN: assets.applovin.com, cdn.jampp.com",
           "Tracker hosts: imp-lb-us2.jampp.com",
           "Buyer Jampp (jampp.com) (seat #83135) won 2 confirmed fill(s) for Sezzle (sezzle.com)"
@@ -27181,7 +27461,7 @@
       },
       {
         "adomain": "goldenwildreels.xin",
-        "avg_cpm_usd": 1.1552,
+        "avg_cpm_usd": 1.1779,
         "brand": "Golden Wild Reels",
         "capture_channel": "programmatic_byte_verified",
         "capture_channels": [
@@ -27211,7 +27491,7 @@
         "image_path": "img/creatives/260a04058686fb4d444ae7c88bff9f435fe6084a14031d0467c56b6f3559ef91.jpg",
         "is_painpoint": false,
         "label": "Golden Wild Reels",
-        "occurrences": 6689,
+        "occurrences": 7433,
         "painpoint_badge": "",
         "painpoint_reasons": [],
         "provenance_label": "Verified Scale Match",
@@ -27250,7 +27530,7 @@
       },
       {
         "adomain": "sezzle.com",
-        "avg_cpm_usd": 0.0557,
+        "avg_cpm_usd": 0.0555,
         "brand": "Sezzle",
         "capture_channel": "programmatic_byte_verified",
         "capture_channels": [
@@ -27281,7 +27561,7 @@
         "image_path": "img/creatives/b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2.jpg",
         "is_painpoint": false,
         "label": "Sezzle",
-        "occurrences": 4795,
+        "occurrences": 4881,
         "painpoint_badge": "",
         "painpoint_reasons": [],
         "provenance_label": "Verified Scale Match",
@@ -28172,7 +28452,7 @@
       },
       {
         "adomain": "biagrosa.com",
-        "avg_cpm_usd": 10.2881,
+        "avg_cpm_usd": 8.6722,
         "brand": "Bingo Big Win",
         "capture_channel": "programmatic_byte_verified",
         "capture_channels": [
@@ -28202,12 +28482,13 @@
         "image_path": "img/creatives/bfee9d63d8dddda4233c536ee0db671921029bd0e1cc26cc77b91a6f200b01f7.jpg",
         "is_painpoint": false,
         "label": "Bingo Big Win",
-        "occurrences": 2,
+        "occurrences": 3,
         "painpoint_badge": "",
         "painpoint_reasons": [],
         "provenance_label": "Verified Scale Match",
         "receipts": [
           "android_com.grandgames.magicsort.json",
+          "live_stage2_stimulation_appless.jsonl",
           "live_stage2_stimulation_appless_20261129T043426Z.jsonl.gz"
         ],
         "role": "Online Casino",
@@ -28437,6 +28718,77 @@
         "wire_signals": [
           "Creative SHA-256: 27a5ac32b2fa0b0a...",
           "Category: Adult Content"
+        ]
+      },
+      {
+        "adomain": "playstudios.com",
+        "avg_cpm_usd": 40.5926,
+        "brand": "My Vegas Slots",
+        "capture_channel": "programmatic_byte_verified",
+        "capture_channels": [
+          "programmatic_byte_verified"
+        ],
+        "card_id": "prog_7ee37e75a61f",
+        "card_ids": [
+          "prog_7ee37e75a61f"
+        ],
+        "cards_count": 1,
+        "category_id": "A2_casino_gaming",
+        "category_label": "Online Casino",
+        "chain_ids": [
+          "ch:prog_7ee37e75a61f:com.momwillbeproud.artworkout.v3",
+          "ch:prog_7ee37e75a61f:com.oakever.arrows"
+        ],
+        "fault_classes": [
+          "ignored_by_exchange_dsp"
+        ],
+        "findings_anchor": "index.html#card-prog_7ee37e75a61f",
+        "harm_group": "gambling",
+        "harm_group_label": "Gambling & Casino",
+        "harm_groups": [
+          "gambling"
+        ],
+        "headline": "My Vegas Slots (21+ Online Casino) in ArtWorkout: Learn How to Draw and Amaze GO!™",
+        "id": "cr:prog_7ee37e75a61f",
+        "image_path": "img/creatives/7ee37e75a61f308fdcf29d97c12f6487e062a87e06fdb4092e844e33909a839c.jpg",
+        "is_painpoint": false,
+        "label": "My Vegas Slots",
+        "occurrences": 2,
+        "painpoint_badge": "",
+        "painpoint_reasons": [],
+        "provenance_label": "Verified Scale Match",
+        "receipts": [
+          "ios_com.momwillbeproud.artworkout.v3.json",
+          "ios_com.oakever.arrows.json",
+          "live_stage2_stimulation_appless.jsonl",
+          "live_stage2_stimulation_appless_20261129T043426Z.jsonl.gz"
+        ],
+        "role": "Online Casino",
+        "sessions": [],
+        "sha256": "7ee37e75a61f308fdcf29d97c12f6487e062a87e06fdb4092e844e33909a839c",
+        "signal_in": "Delivered by Moloco DSP (moloco.com) via AppLovin Exchange",
+        "signal_in_all": [
+          "Delivered by Moloco DSP (moloco.com) via AppLovin Exchange"
+        ],
+        "signal_out": "Shown inside Amaze GO!™ (4+)",
+        "signal_out_all": [
+          "Shown inside Amaze GO!™ (4+)",
+          "Shown inside ArtWorkout: Learn How to Draw (4+)"
+        ],
+        "signal_state": "downstream_tainted",
+        "stage": 4,
+        "stage_key": "creative",
+        "subtitle": "Verified Scale Match",
+        "telemetry_boundary": false,
+        "wire_hosts": [
+          "cdn-f.adsmoloco.com",
+          "mcdn.adsmoloco.com"
+        ],
+        "wire_signals": [
+          "Creative SHA-256: 7ee37e75a61f308f...",
+          "Creative ID: ybxEDJDMB8lB3jQW:i:poBUpFx9n0VFlOGR",
+          "Category: Online Casino",
+          "Advertiser domain: playstudios.com"
         ]
       },
       {
@@ -29850,73 +30202,6 @@
       },
       {
         "adomain": "playstudios.com",
-        "avg_cpm_usd": 33.603,
-        "brand": "My Vegas Slots",
-        "capture_channel": "programmatic_byte_verified",
-        "capture_channels": [
-          "programmatic_byte_verified"
-        ],
-        "card_id": "prog_7ee37e75a61f",
-        "card_ids": [
-          "prog_7ee37e75a61f"
-        ],
-        "cards_count": 1,
-        "category_id": "A2_casino_gaming",
-        "category_label": "Online Casino",
-        "chain_ids": [
-          "ch:prog_7ee37e75a61f:com.momwillbeproud.artworkout.v3"
-        ],
-        "fault_classes": [
-          "ignored_by_exchange_dsp"
-        ],
-        "findings_anchor": "index.html#card-prog_7ee37e75a61f",
-        "harm_group": "gambling",
-        "harm_group_label": "Gambling & Casino",
-        "harm_groups": [
-          "gambling"
-        ],
-        "headline": "My Vegas Slots (21+ Online Casino) in ArtWorkout: Learn How to Draw",
-        "id": "cr:prog_7ee37e75a61f",
-        "image_path": "img/creatives/7ee37e75a61f308fdcf29d97c12f6487e062a87e06fdb4092e844e33909a839c.jpg",
-        "is_painpoint": false,
-        "label": "My Vegas Slots",
-        "occurrences": 1,
-        "painpoint_badge": "",
-        "painpoint_reasons": [],
-        "provenance_label": "Verified Scale Match",
-        "receipts": [
-          "ios_com.momwillbeproud.artworkout.v3.json",
-          "live_stage2_stimulation_appless_20261129T043426Z.jsonl.gz"
-        ],
-        "role": "Online Casino",
-        "sessions": [],
-        "sha256": "7ee37e75a61f308fdcf29d97c12f6487e062a87e06fdb4092e844e33909a839c",
-        "signal_in": "Delivered by Moloco DSP (moloco.com) via AppLovin Exchange",
-        "signal_in_all": [
-          "Delivered by Moloco DSP (moloco.com) via AppLovin Exchange"
-        ],
-        "signal_out": "Shown inside ArtWorkout: Learn How to Draw (4+)",
-        "signal_out_all": [
-          "Shown inside ArtWorkout: Learn How to Draw (4+)"
-        ],
-        "signal_state": "downstream_tainted",
-        "stage": 4,
-        "stage_key": "creative",
-        "subtitle": "Verified Scale Match",
-        "telemetry_boundary": false,
-        "wire_hosts": [
-          "cdn-f.adsmoloco.com",
-          "mcdn.adsmoloco.com"
-        ],
-        "wire_signals": [
-          "Creative SHA-256: 7ee37e75a61f308f...",
-          "Creative ID: ybxEDJDMB8lB3jQW:i:poBUpFx9n0VFlOGR",
-          "Category: Online Casino",
-          "Advertiser domain: playstudios.com"
-        ]
-      },
-      {
-        "adomain": "playstudios.com",
         "avg_cpm_usd": 0.6345,
         "brand": "My Vegas Slots",
         "capture_channel": "programmatic_byte_verified",
@@ -31055,10 +31340,10 @@
     "chains_by_fault": {
       "false_flag_and_mediation_override": 10,
       "false_or_missing_flag_by_app": 2,
-      "ignored_by_exchange_dsp": 62
+      "ignored_by_exchange_dsp": 63
     },
     "confirmed_cards": 56,
-    "confirmed_chains": 74,
+    "confirmed_chains": 75,
     "distinct_apps": 11,
     "distinct_creatives": 56,
     "distinct_dsps": 7,
@@ -31067,20 +31352,20 @@
     "occurrences_by_fault": {
       "false_flag_and_mediation_override": 235,
       "false_or_missing_flag_by_app": 3,
-      "ignored_by_exchange_dsp": 11637
+      "ignored_by_exchange_dsp": 12469
     },
     "painpoint_edges": 14,
     "painpoint_nodes": 13,
     "supply_chain_summary": {
-      "app_ads_txt_verified_chains": 74,
-      "direct_authorized_chains": 71,
+      "app_ads_txt_verified_chains": 75,
+      "direct_authorized_chains": 72,
       "first_party_direct_chains": 20,
       "literal_schain_on_wire_chains": 0,
-      "resolved_buyer_chains": 63,
+      "resolved_buyer_chains": 64,
       "s2s_opaque_buyer_chains": 11,
-      "sellers_json_verified_chains": 63,
-      "third_party_dsp_chains": 43,
-      "total_chains": 74,
+      "sellers_json_verified_chains": 64,
+      "third_party_dsp_chains": 44,
+      "total_chains": 75,
       "unique_cdn_hosts": 18,
       "unique_tracker_hosts": 8,
       "unique_verified_seller_entities": 8,
@@ -31097,7 +31382,7 @@
     },
     "total_edges": 84,
     "total_nodes": 85,
-    "total_occurrences": 11875
+    "total_occurrences": 12707
   },
   "supply_chain_schema": "kidadlens-ad-schain/1"
 }
