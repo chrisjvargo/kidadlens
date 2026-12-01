@@ -122,7 +122,7 @@
         },
         {
           "adtech_reqs_gpc_off": 41.0,
-          "adtech_reqs_gpc_on": 33.0,
+          "adtech_reqs_gpc_on": 36.5,
           "domain": "www.coolmathgames.com",
           "opt_out_recorded_gpc_on": false,
           "outcome": "opt_out_ignored",
@@ -158,7 +158,7 @@
         }
       ],
       "total_avg_adtech_reqs_gpc_off": 1545.0,
-      "total_avg_adtech_reqs_gpc_on": 789.0,
+      "total_avg_adtech_reqs_gpc_on": 792.5,
       "total_avg_persistent_id_cookies_gpc_off": 263.0,
       "total_avg_persistent_id_cookies_gpc_on": 133.0
     },
@@ -173,22 +173,22 @@
           "no_signal": 3697
         },
         "web_companion": {
-          "gdpr_0": 53,
-          "no_signal": 962
+          "gdpr_0": 79,
+          "no_signal": 1488
         }
       },
       "colorado_gpp_section10_observed": 40,
       "posture_counts": {
-        "gdpr_0": 801,
+        "gdpr_0": 827,
         "gdpr_1_no_tcstring": 58,
-        "no_signal": 51384
+        "no_signal": 51910
       },
       "posture_rates_pct": {
-        "gdpr_0": 1.53,
+        "gdpr_0": 1.57,
         "gdpr_1_no_tcstring": 0.11,
-        "no_signal": 98.36
+        "no_signal": 98.32
       },
-      "total_requests_observed": 52243,
+      "total_requests_observed": 52795,
       "unearned_tcf_consent_bits_on_blank_probe": 0
     }
   },
@@ -320,11 +320,11 @@
       "mean_cpm_usd": null,
       "plane": "web_companion",
       "priced_bids": 0,
-      "scans": 6,
+      "scans": 8,
       "vantage_geo": "US-CO"
     }
   ],
-  "generated_utc": "2026-12-01T18:20:42Z",
+  "generated_utc": "2026-12-01T23:29:22Z",
   "identity_assertions_expansion": {
     "by_plane_atype_mm": [
       {
@@ -357,14 +357,14 @@
       {
         "atype": "browser_device",
         "direction": "bid_request",
-        "distinct_ids": 4,
+        "distinct_ids": 6,
         "mm": "unknown",
-        "occurrences": 6,
+        "occurrences": 10,
         "plane": "web_companion",
         "plane_label": "Kids’ Web & App Companion Sites"
       }
     ],
-    "clean_visit_distinct_ids": 760,
+    "clean_visit_distinct_ids": 762,
     "clean_visit_recurring_2plus_scans": 2,
     "cross_geo_recurring_ids": 0,
     "cross_site_or_app_recurring_ids": 1,
@@ -377,18 +377,18 @@
     "verified_end_to_end_chains_count": 0
   },
   "lakehouse_totals": {
-    "consent_hops": 52243,
+    "consent_hops": 52795,
     "hashed_emails": 0,
-    "openrtb_eids": 1023,
+    "openrtb_eids": 1027,
     "priced_bids": 94,
     "provenance_chains": 0,
-    "scans": 547,
-    "storage_and_globals": 2356,
-    "transactions": 56157
+    "scans": 549,
+    "storage_and_globals": 2535,
+    "transactions": 56713
   },
   "privacy_boundary": "No individual impression records, raw session logs, device IDs, RampIDs, UID2 tokens, hashed emails, or salted identifier hashes are released. All figures are verified aggregate measurements computed at CU Boulder.",
   "schema": "kidadlens-frontier-public-aggregates/1",
   "scope_note": "Expansion telemetry complements KidAdLens's core in-app children's mobile audit. In-app mobile findings are always reported strictly separately from web companion and benchmark browser probes.",
-  "source_report_utc": "2026-11-30T09:16:20Z",
-  "validity_boundary": "Measurements come from automated, cookieless, never-authenticated probes (mobile in-app Android/iOS + headless Chromium/urlscan web panels) over disclosed vantages. Mobile in-app deliveries are reported strictly separately from web/companion/offerwall observations. Directed and submission-driven scans measure technical mechanisms under stated conditions, not population-weighted traffic prevalence."
+  "source_report_utc": "2026-12-01T23:27:11Z",
+  "validity_boundary": "Measurements come from first-party automated, cookieless, never-authenticated probes (mobile in-app Android/iOS + self-hosted headless Chromium web panels) over disclosed first-party Colorado vantages verified offline via local GeoLite2/IP2Location databases. Mobile in-app deliveries are reported strictly separately from web/companion/offerwall observations. Directed panel scans measure technical mechanisms under stated conditions, not population-weighted traffic prevalence."
 }
