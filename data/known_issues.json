@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-known-issues/1",
-  "generated_utc": "2026-11-30T18:24:55Z",
+  "generated_utc": "2026-12-01T00:24:25Z",
   "public_base_url": "https://chrisjvargo.com/kidadlens",
   "source_schemas": {
     "vendor_forensics": "kidadlens-vendor-forensics-public/1",
@@ -14,15 +14,15 @@
     "total_reconciled_cards": 56,
     "mapped_reconciled_cards": 56,
     "unmapped_reconciled_cards": 0,
-    "total_network_chains": 76,
-    "mapped_network_chains": 76,
+    "total_network_chains": 77,
+    "mapped_network_chains": 77,
     "cards_by_issue": {
       "KI-001": 44,
       "KI-002": 10,
       "KI-003": 2
     },
     "chains_by_issue": {
-      "KI-001": 64,
+      "KI-001": 65,
       "KI-002": 10,
       "KI-003": 2
     }
@@ -519,6 +519,7 @@
     "ch:prog_d0bbe5e32fbd:com.oakever.meowdoku": "KI-001",
     "ch:prog_c09ae7ceb0ca:com.vitastudio.mahjong": "KI-001",
     "ch:prog_5728eb07e53c:com.momwillbeproud.artworkout.v3": "KI-001",
+    "ch:prog_5728eb07e53c:com.oakever.arrows": "KI-001",
     "ch:prog_67c6e7dae7b2:com.oakever.arrows": "KI-001",
     "ch:prog_80424b6ab192:com.oakever.arrows": "KI-001",
     "ch:prog_80424b6ab192:com.vitastudio.mahjong": "KI-001",
@@ -820,7 +821,7 @@
         "android_dynamic_aru_sent": "0/2908"
       },
       "card_count": 44,
-      "chain_count": 64,
+      "chain_count": 65,
       "card_ids": [
         "prog_8844f26c7375",
         "prog_3351135cc103",
@@ -903,6 +904,7 @@
         "ch:prog_d0bbe5e32fbd:com.oakever.meowdoku",
         "ch:prog_c09ae7ceb0ca:com.vitastudio.mahjong",
         "ch:prog_5728eb07e53c:com.momwillbeproud.artworkout.v3",
+        "ch:prog_5728eb07e53c:com.oakever.arrows",
         "ch:prog_67c6e7dae7b2:com.oakever.arrows",
         "ch:prog_80424b6ab192:com.oakever.arrows",
         "ch:prog_80424b6ab192:com.vitastudio.mahjong",
@@ -1610,14 +1612,14 @@
           "brand": "Jackpot Crush",
           "category_id": "A11_simulated_gambling",
           "category_label": "Online Casino",
-          "headline": "Jackpot Crush (18+ Online Casino) in ArtWorkout: Learn How to Draw",
+          "headline": "Jackpot Crush (18+ Online Casino) in ArtWorkout: Learn How to Draw and Amaze GO!™",
           "ad_network": "AppLovin Exchange",
           "buyer_dsp": "moloco.com",
           "blame_owner": "AppLovin Exchange & moloco.com",
           "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
           "provenance_label": "Verified Scale Match",
           "capture_channel": "programmatic_byte_verified",
-          "observed_cpm_usd": 30.4012,
+          "observed_cpm_usd": 171.2925,
           "image_path": "img/creatives/5728eb07e53c24a55a55228392d762cb82f16e36bcbf9dea3673188d6b5792f5.jpg",
           "sha256": "5728eb07e53c24a55a55228392d762cb82f16e36bcbf9dea3673188d6b5792f5",
           "apps": [
@@ -1627,9 +1629,16 @@
               "publisher": "MomWillBeProud",
               "platform": "ios",
               "icon": "img/apps/store1k/ios__com.momwillbeproud.artworkout.v3.webp"
+            },
+            {
+              "app_title": "Amaze GO!™",
+              "store_id": "com.oakever.arrows",
+              "publisher": "Oakever Games",
+              "platform": "ios",
+              "icon": "img/apps/store1k/ios__com.oakever.arrows.webp"
             }
           ],
-          "verified_summary": "Delivered inside ArtWorkout: Learn How to Draw through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting Jackpot Crush (Online Casino) clear via buyer DSP moloco.com (~$30.40 per 1,000 views).",
+          "verified_summary": "Delivered inside ArtWorkout: Learn How to Draw, Amaze GO!™ through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting Jackpot Crush (Online Casino) clear via buyer DSP moloco.com (~$171.29 per 1,000 views).",
           "findings_link": "index.html#card-prog_5728eb07e53c",
           "network_trace_link": "network.html?card=prog_5728eb07e53c"
         },

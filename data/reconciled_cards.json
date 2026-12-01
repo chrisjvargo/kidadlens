@@ -1991,6 +1991,16 @@
           "store_age_rating": "4+",
           "store_id": "com.momwillbeproud.artworkout.v3",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Amaze GO!™",
+          "icon": "img/apps/store1k/ios__com.oakever.arrows.webp",
+          "platform": "ios",
+          "publisher": "Oakever Games",
+          "receipt_file": "ios_com.oakever.arrows.json",
+          "store_age_rating": "12+",
+          "store_id": "com.oakever.arrows",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
@@ -2005,7 +2015,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "moloco.com",
-        "cpm_usd": 30.4012,
+        "cpm_usd": 171.2925,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -2036,7 +2046,7 @@
         "type_id": "online_casino",
         "type_label": "Online Casino"
       },
-      "headline": "Jackpot Crush (18+ Online Casino) in ArtWorkout: Learn How to Draw",
+      "headline": "Jackpot Crush (18+ Online Casino) in ArtWorkout: Learn How to Draw and Amaze GO!™",
       "image_path": "img/creatives/5728eb07e53c24a55a55228392d762cb82f16e36bcbf9dea3673188d6b5792f5.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -2047,26 +2057,26 @@
         "width": 720
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 30.4012,
+      "observed_cpm_usd": 171.2925,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Jackpot Crush",
       "sha256": "5728eb07e53c24a55a55228392d762cb82f16e36bcbf9dea3673188d6b5792f5",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "rv",
-        "ad_unit_id": "d54468112743f7c5",
+        "ad_format": "inter",
+        "ad_unit_id": "f3cfa76583df76cb",
         "cdn_host": "cdn-f.adsmoloco.com",
-        "creative_id": "HBn6Tx3i7HrrlET9:i:MGi6daDfcYR8chk8",
+        "creative_id": "HBn6Tx3i7HrrlET9:i:hm6bHUYbl5gEAvgP",
         "creative_sha256": "5728eb07e53c24a55a55228392d762cb82f16e36bcbf9dea3673188d6b5792f5",
         "dsp_id": "111434",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-11-26T09:55:44Z",
-        "response_sha256": "ad2fbba59b3ad2192fd35fd8b94284aee273852e7ce6a9970b81cb7a65bee106",
+        "reproduced_utc": "2026-11-30T20:12:38Z",
+        "response_sha256": "fcb61afcc1ecb6f59a39dc4f0c98cff0ec3e050adac4d253b8e2755214bd2086",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "ArtWorkout: Learn How to Draw ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Jackpot Crush.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: ArtWorkout: Learn How to Draw (MomWillBeProud; AppLovin SDK v13) · Advertiser: Jackpot Crush",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Jackpot Crush (~$30.40 CPM)."
+      "whats_broken": "ArtWorkout: Learn How to Draw and Amaze GO!™ ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Jackpot Crush.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: ArtWorkout: Learn How to Draw and Amaze GO!™ (MomWillBeProud, Oakever Games; AppLovin SDK v13) · Advertiser: Jackpot Crush",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Jackpot Crush (~$171.29 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -5417,7 +5427,7 @@
       "why_it_happened": "Decrypted traffic shows Subway Surfers routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
     }
   ],
-  "generated_utc": "2026-11-30T18:24:48Z",
+  "generated_utc": "2026-12-01T00:24:18Z",
   "policy": "verify_it_or_out_byte_for_byte",
   "schema": "kidadlens-reconciled-public-cards/2",
   "summary": {
