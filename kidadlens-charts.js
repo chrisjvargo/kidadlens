@@ -437,19 +437,20 @@
     var ov = (prog && prog.overall) || {};
     var kp = (prog && prog.kpis) || {};
     var covPct = Number(kp.co_kid_app_coverage_pct != null ? kp.co_kid_app_coverage_pct : (ov.co_kid_app_coverage_pct || 93.94));
+    var dedupPct = Number(kp.memo_short_circuit_pct != null ? kp.memo_short_circuit_pct : (ov.memo_short_circuit_pct || 73.1));
     var percSkips = kp.perceptual_skips_live != null ? kp.perceptual_skips_live : (ov.perceptual_skips_live || 125160);
     var coppaDone = kp.coppa_code_investigations_done != null ? kp.coppa_code_investigations_done : (ov.coppa_code_investigations_done || 294);
     var items = [
       {
         label: "Colorado Kid App Exposure Covered",
-        sub: "Deduplicated across Android & iOS · Continuous 3-tier cycle",
+        sub: "Android & iOS · 3-tier cycle",
         value: covPct,
         color: "#065f46",
       },
       {
         label: "Exact + Visual Dedup Efficiency",
-        sub: fmtNum(percSkips) + " visual skips stretch fixed CU Boulder hardware",
-        value: Number(ov.memo_short_circuit_pct || 73.1),
+        sub: fmtNum(percSkips) + " skips on CU hardware",
+        value: dedupPct,
         color: "#0277bd",
       },
       {
@@ -471,7 +472,7 @@
     renderChartCard(el, {
       id: "chart-colorado-tiers",
       eyebrow: "Colorado 3-Tier Coverage · CU Boulder Lab",
-      title: "Deduplicated screening covers 93.9% of Colorado kids’ installs on university hardware",
+      title: "Deduplicated screening covers " + covPct.toFixed(1) + "% of Colorado kids’ installs on university hardware",
       subtitle: "Live audit milestones powered by open-weights multimodal review running strictly in Boulder.",
       innerSvg: built.svg,
       svgHeight: built.height,
@@ -480,6 +481,46 @@
         return [i.label, i.sub, i.value];
       }),
     });
+  }
+
+  function renderThresholdPendingCard(container, cfg) {
+    var cur = Math.max(0, Number(cfg.current || 0));
+    var target = Math.max(1, Number(cfg.target || 1));
+    var pct = Math.min(100, Math.round((cur / target) * 100));
+    container.className = "kl-threshold-card";
+    container.style.cssText =
+      "border:1px solid #d4d7dc;border-left:4px solid #8d7334;border-radius:6px;background:#ffffff;padding:16px 18px;margin-top:14px;";
+    container.innerHTML =
+      '<div style="font-size:11px;font-weight:700;letter-spacing:0.06em;text-transform:uppercase;color:#6b541b;margin-bottom:4px;">' +
+      esc(cfg.eyebrow || "Threshold-Gated Research Exhibit") +
+      "</div>" +
+      '<h3 style="margin:0 0 6px;font-size:16px;line-height:1.3;color:#111111;">' +
+      esc(cfg.title || "") +
+      "</h3>" +
+      '<p style="margin:0 0 10px;font-size:13.5px;line-height:1.45;color:#4a4f55;">' +
+      esc(cfg.note || "") +
+      "</p>" +
+      '<div style="display:flex;align-items:center;gap:12px;margin-bottom:8px;">' +
+      '<div style="flex:1;height:8px;background:#eceef1;border-radius:4px;overflow:hidden;" role="progressbar" aria-valuenow="' +
+      pct +
+      '" aria-valuemin="0" aria-valuemax="100" aria-label="' +
+      esc(cfg.progressLabel || "Evidence threshold progress") +
+      '">' +
+      '<div style="width:' +
+      pct +
+      '%;height:100%;background:#8d7334;"></div></div>' +
+      '<span style="font-size:12.5px;font-weight:700;color:#111111;white-space:nowrap;">' +
+      esc(cfg.progressText || fmtNum(cur) + " / " + fmtNum(target)) +
+      "</span></div>" +
+      '<p style="margin:0;font-size:11.5px;color:#565a5c;">' +
+      esc(PRIVACY_FOOT) +
+      "</p>";
+  }
+
+  function trimLabel(s, maxLen) {
+    var txt = String(s || "").trim();
+    if (txt.length <= maxLen) return txt;
+    return txt.slice(0, Math.max(4, maxLen - 1)).trim() + "…";
   }
 
   function renderFrontierCpmSignals(el, fr) {
@@ -592,6 +633,15 @@
       ? function (v) { return fmtNum(v) + " site" + (v === 1 ? "" : "s"); }
       : function (v) { return v.toFixed(1) + "%"; };
     var built = buildHorizontalBarsSvg(items, maxV * 1.2, unitFn);
+    var vAsns = gpc.vantage_asns || [];
+    var vantageLabels = [];
+    if (vAsns.indexOf("AS393552") >= 0) vantageLabels.push("Longmont CO residential fiber (AS393552)");
+    if (vAsns.indexOf("AS104") >= 0) vantageLabels.push("CU Boulder campus (AS104)");
+    if (vAsns.indexOf("AS30058") >= 0) vantageLabels.push("Denver CO self-hosted exit (AS30058)");
+    var vantageTxt = vantageLabels.length ? "Vantages: " + vantageLabels.join(" + ") + ". " : "";
+    var reqOff = Number(gpc.total_avg_adtech_reqs_gpc_off || 0);
+    var reqOn = Number(gpc.total_avg_adtech_reqs_gpc_on || 0);
+    var deltaTxt = reqOff > 0 ? ("Ad-tech requests: " + fmtNum(Math.round(reqOff)) + " -> " + fmtNum(Math.round(reqOn)) + ". ") : "";
     renderChartCard(el, {
       id: "chart-frontier-gpc-optout",
       eyebrow: "Colorado Universal Opt-Out (GPC) · Clean-Room Browser A/B",
@@ -599,12 +649,212 @@
         ? "How " + totalSites + " web sites responded when a Colorado browser sent Global Privacy Control (Sec-GPC: 1)"
         : "Privacy signal presence across observed ad-tech requests",
       subtitle: totalSites > 0
-        ? "Paired zero-cookie browser visits (GPC off vs. GPC on) from Colorado across kids’ companion sites and US ad-supported benchmarks. Separate from in-app mobile game audits."
+        ? vantageTxt + deltaTxt + "Paired zero-cookie browser visits (GPC off vs. GPC on), kept strictly separate from in-app mobile game audits."
         : "Aggregate privacy-signal presence across clean, banner-ignoring measurement sessions.",
       innerSvg: built.svg,
       svgHeight: built.height,
       csvHeaders: ["outcome", "detail", totalSites > 0 ? "sites_count" : "percent"],
       csvRows: items.map(function (i) { return [i.label, i.sub, i.value]; }),
+    });
+  }
+
+  function renderFrontierEidPremium(el, fr) {
+    if (!fr || !fr.bid_economics_expansion) return;
+    var th = (fr.visualization_thresholds || {}).fe_econometric_bid_lift || {};
+    var planes = fr.bid_economics_expansion.planes || [];
+    var fittedPlane = null;
+    for (var i = 0; i < planes.length; i++) {
+      if (planes[i] && planes[i].fe_model_fitted && planes[i].fe_coefficients && Object.keys(planes[i].fe_coefficients).length) {
+        fittedPlane = planes[i];
+        break;
+      }
+    }
+    if (!fittedPlane) {
+      var webBids = 0;
+      planes.forEach(function (pl) {
+        if (pl && pl.plane !== "in_app_mobile") webBids += Number(pl.bid_count || 0);
+      });
+      var minBids = Number(th.min_bids || 30);
+      renderThresholdPendingCard(el, {
+        eyebrow: "Econometric Fixed-Effects Bid Model · Auto-Activates at Threshold",
+        title: "Within-site fixed-effects identifier bid premium (collecting evidence)",
+        note: "This within-cell log-CPM regression activates automatically once at least " +
+          minBids + " priced bids across 3+ targets with identifier variation populate in a single measurement plane. Mobile in-app and clean-room web planes are never pooled.",
+        current: webBids,
+        target: minBids,
+        progressLabel: "Priced web bids collected toward econometric model threshold",
+        progressText: fmtNum(webBids) + " / " + fmtNum(minBids) + " web bids",
+      });
+      return;
+    }
+    var coefLabels = {
+      n_eid_sources: { label: "Each Additional EID Source", sub: "Within-site/format log-CPM lift" },
+      has_uid2: { label: "UID2 Token Present", sub: "Cluster-robust 95% CI vs. no UID2" },
+      has_rampid: { label: "RampID Present", sub: "Cluster-robust 95% CI vs. no RampID" },
+      has_atype3: { label: "Person-Level ID (atype=3)", sub: "Within-cell lift on blank probe" },
+      child_off: { label: "Child Flag Disabled", sub: "vs. explicit child-directed flag" },
+    };
+    var items = [];
+    Object.keys(fittedPlane.fe_coefficients).forEach(function (k) {
+      var c = fittedPlane.fe_coefficients[k];
+      if (!c || c.pct_lift == null) return;
+      var meta = coefLabels[k] || { label: trimLabel(k, 26), sub: "Within-cell FE log-CPM lift" };
+      items.push({
+        label: meta.label,
+        sub: meta.sub + " (p=" + Number(c.p_value || 0).toFixed(3) + ")",
+        value: Math.max(0, Number(c.pct_lift || 0)),
+        rawLift: Number(c.pct_lift || 0),
+        color: Number(c.pct_lift || 0) >= 0 ? "#8d7334" : "#067647",
+      });
+    });
+    if (!items.length) return;
+    var maxV = Math.max.apply(null, items.map(function (it) { return it.value; }).concat([10]));
+    var built = buildHorizontalBarsSvg(items, maxV * 1.25, function (v, it) {
+      var raw = it && it.rawLift != null ? it.rawLift : v;
+      return (raw >= 0 ? "+" : "") + raw.toFixed(1) + "%";
+    });
+    renderChartCard(el, {
+      id: "chart-frontier-eid-premium",
+      eyebrow: "Fixed-Effects Bid Model · " + (fittedPlane.plane_label || fittedPlane.plane),
+      title: "Estimated clearing-price lift associated with OpenRTB identifiers",
+      subtitle: "Within-target, exchange, format, and size fixed-effects log-CPM regression with target-clustered standard errors (n = " + fmtNum(fittedPlane.bid_count) + " bids).",
+      innerSvg: built.svg,
+      svgHeight: built.height,
+      csvHeaders: ["signal", "detail", "pct_cpm_lift"],
+      csvRows: items.map(function (it) { return [it.label, it.sub, it.rawLift]; }),
+    });
+  }
+
+  function renderFrontierRemoteAsns(el, fr) {
+    if (!fr || !fr.adtech_infrastructure_expansion) return;
+    var infra = fr.adtech_infrastructure_expansion;
+    var th = (fr.visualization_thresholds || {}).offline_adtech_asns || {};
+    var totTx = Number(infra.total_enriched_transactions || 0);
+    var minTx = Number(th.min_enriched_tx || 100);
+    var topAsns = infra.top_asns || [];
+    if (totTx < minTx || !topAsns.length) {
+      renderThresholdPendingCard(el, {
+        eyebrow: "Offline Ad-Tech Infrastructure Map · Local GeoIP/ASN Bundle",
+        title: "Remote ad-tech server networks (collecting enriched requests)",
+        note: "Activates automatically once at least " + fmtNum(minTx) + " clean-room ad-tech transactions are resolved offline via KidAdLens’s local GeoLite2 and IP2Location databases.",
+        current: totTx,
+        target: minTx,
+        progressLabel: "Offline-enriched ad-tech transactions collected",
+        progressText: fmtNum(totTx) + " / " + fmtNum(minTx) + " requests",
+      });
+      return;
+    }
+    var palette = ["#111111", "#8d7334", "#175cd3", "#067647", "#b42318", "#52565e"];
+    var items = topAsns.slice(0, 6).map(function (r, idx) {
+      var orgRaw = String(r.asn_org || r.asn).replace(/,?\s*(Inc\.?|LLC|Corp\.?|Ltd\.?|SAS)\.?$/i, "");
+      if (String(r.asn || "") === "AS396982") orgRaw = "Google Cloud";
+      var shortOrg = trimLabel(orgRaw, 22);
+      var ctry = r.country ? " (" + r.country + ")" : "";
+      var tgtN = Number(r.distinct_targets || 0);
+      return {
+        label: trimLabel(shortOrg + ctry, 28),
+        sub: String(r.asn || "") + " · " + fmtNum(tgtN) + " target" + (tgtN === 1 ? "" : "s") + " · " + Number(r.share_pct || 0).toFixed(1) + "%",
+        value: Number(r.transactions || 0),
+        color: palette[idx % palette.length],
+      };
+    });
+    var maxV = Math.max.apply(null, items.map(function (it) { return it.value; }).concat([1]));
+    var built = buildHorizontalBarsSvg(items, maxV * 1.2, function (v) { return fmtNum(v) + " reqs"; });
+    renderChartCard(el, {
+      id: "chart-frontier-remote-asns",
+      eyebrow: "Offline GeoIP & ASN Infrastructure · Zero 3rd-Party APIs",
+      title: "Top server networks receiving requests across mobile app and Colorado web telemetry",
+      subtitle: fmtNum(totTx) + " requests resolved offline across " + fmtNum(infra.distinct_asns || 0) + " ASNs and " + fmtNum(infra.distinct_countries || 0) + " countries (" + Number(infra.non_us_share_pct || 0).toFixed(1) + "% non-US hops). No raw IPs published.",
+      innerSvg: built.svg,
+      svgHeight: built.height,
+      csvHeaders: ["network", "detail", "requests_observed"],
+      csvRows: items.map(function (it) { return [it.label, it.sub, it.value]; }),
+    });
+  }
+
+  function renderFrontierIdentityAssertions(el, fr) {
+    if (!fr || !fr.identity_assertions_expansion) return;
+    var id = fr.identity_assertions_expansion;
+    var th = (fr.visualization_thresholds || {}).unauthenticated_identity_assertions || {};
+    var webEids = Number(th.current_web_eids || 0);
+    var minEids = Number(th.min_web_eids || 50);
+    if (!th.ready) {
+      renderThresholdPendingCard(el, {
+        eyebrow: "Unauthenticated Identity Assertions · Auto-Activates at Threshold",
+        title: "OpenRTB identity types (atype / mm) on zero-cookie probes",
+        note: "Activates automatically once at least " + fmtNum(minEids) + " clean-room web EID assertions (or 5+ person-level atype=3 assertions) populate.",
+        current: webEids,
+        target: minEids,
+        progressLabel: "Clean-room web EID assertions collected",
+        progressText: fmtNum(webEids) + " / " + fmtNum(minEids) + " EIDs",
+      });
+      return;
+    }
+    var mobileDevice = 0, webBrowser = 0, webDeterministic = 0, webPerson = Number(id.unauthenticated_person_level_atype3_hits || 0);
+    (id.by_plane_atype_mm || []).forEach(function (r) {
+      var occ = Number(r.occurrences || 0);
+      if (r.plane === "in_app_mobile") mobileDevice += occ;
+      else {
+        if (r.mm === "deterministic" || r.mm === "declared") webDeterministic += occ;
+        if (r.atype === "browser_device") webBrowser += occ;
+      }
+    });
+    var items = [
+      {
+        label: "In-App Mobile Device IDs",
+        sub: "Mobile game flows (separate plane)",
+        value: mobileDevice,
+        color: "#111111",
+      },
+      {
+        label: "Web Browser IDs (atype=1)",
+        sub: "Sent on zero-cookie web visits",
+        value: webBrowser,
+        color: "#175cd3",
+      },
+      {
+        label: "Web Deterministic Claims",
+        sub: "mm=deterministic on blank probe",
+        value: webDeterministic,
+        color: "#8d7334",
+      },
+      {
+        label: "Web Person-Level (atype=3)",
+        sub: "Unauthenticated person-ID assertions",
+        value: webPerson,
+        color: "#b42318",
+      },
+    ];
+    var maxV = Math.max.apply(null, items.map(function (it) { return it.value; }).concat([1]));
+    var built = buildHorizontalBarsSvg(items, maxV * 1.2, function (v) { return fmtNum(v); });
+    renderChartCard(el, {
+      id: "chart-frontier-identity-assertions",
+      eyebrow: "OpenRTB Identity Assertions · Never-Logged-In Probes",
+      title: "Identifier assertions observed across mobile games and zero-cookie web probes",
+      subtitle: fmtNum(id.clean_visit_distinct_ids || 0) + " distinct IDs hashed locally; " + fmtNum(id.clean_visit_recurring_2plus_scans || 0) + " recurred across 2+ clean visits (" + fmtNum(id.cross_site_or_app_recurring_ids || 0) + " cross-target). Zero raw or hashed IDs released.",
+      innerSvg: built.svg,
+      svgHeight: built.height,
+      csvHeaders: ["assertion_class", "detail", "occurrences"],
+      csvRows: items.map(function (it) { return [it.label, it.sub, it.value]; }),
+    });
+  }
+
+  function hydrateDatasetRowCounts() {
+    var badges = document.querySelectorAll("[data-kl-ds-count]");
+    if (!badges.length) return;
+    fetchJson("datasets/manifest.json").then(function (man) {
+      if (!man || !Array.isArray(man.datasets)) return;
+      var byId = {};
+      man.datasets.forEach(function (d) {
+        if (d && d.id) byId[d.id] = d;
+      });
+      badges.forEach(function (el) {
+        var did = el.getAttribute("data-kl-ds-count");
+        var rec = byId[did];
+        if (rec && rec.row_count != null) {
+          el.textContent = fmtNum(rec.row_count) + " rows";
+        }
+      });
     });
   }
 
@@ -619,6 +869,7 @@
   }
 
   function bootCharts() {
+    hydrateDatasetRowCounts();
     var targets = document.querySelectorAll("[data-kl-chart]");
     if (!targets.length) return;
     Promise.all([
@@ -640,7 +891,10 @@
         else if (kind === "store-comparison") renderStoreComparison(el, stores);
         else if (kind === "colorado-tiers") renderColoradoTiers(el, prog);
         else if (kind === "frontier-cpm-signals") renderFrontierCpmSignals(el, frontier);
+        else if (kind === "frontier-eid-premium") renderFrontierEidPremium(el, frontier);
         else if (kind === "frontier-gpc-optout") renderFrontierGpcOptout(el, frontier);
+        else if (kind === "frontier-remote-asns") renderFrontierRemoteAsns(el, frontier);
+        else if (kind === "frontier-identity-assertions") renderFrontierIdentityAssertions(el, frontier);
       });
     });
   }
