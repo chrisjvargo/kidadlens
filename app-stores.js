@@ -31,6 +31,20 @@
     return a.sc;
   }
 
+  var SCORE_BADGE_BG = {
+    verified_safe: "#065f46",
+    clean_so_far: "#115e59",
+    caution: "#92400e",
+    critical: "#b42318",
+    unscored: "#4b4f58"
+  };
+
+  function scoreBadgeBg(tId, tObj, isConfirmedBad) {
+    if (isConfirmedBad) return "#7a271a";
+    if (SCORE_BADGE_BG[tId]) return SCORE_BADGE_BG[tId];
+    return esc((tObj && tObj.text) || "#4b4f58");
+  }
+
   function activeTier(a) {
     if (STATE.metric === "creatives") return a.cr_tier;
     if (STATE.metric === "coppa") return a.cp_tier;
@@ -288,7 +302,7 @@
       var showIcon = a.ico && tw >= 24 && th >= 22;
       var isConfirmedBad = a.bad > 0 && STATE.metric !== "coppa";
 
-      var scoreBg = isConfirmedBad ? "#7a271a" : (tId === "caution" ? "#92400e" : (tId === "unscored" ? "#4b4f58" : esc(tObj.border)));
+      var scoreBg = scoreBadgeBg(tId, tObj, isConfirmedBad);
       if (tw >= 104 && th >= 68) {
         sizeCls = "is-lg";
         var icoHtml = showIcon
@@ -376,7 +390,7 @@
           '<div class="as-hc-title">' + esc(a.n) + '</div>' +
           '<div class="as-hc-sub">' + esc(a.dev || (a.p === "android" ? "Google Play" : "Apple App Store")) + ' · ' + esc(a.age) + ' · Rank #' + esc(a.rk) + '</div>' +
         '</div>' +
-        '<span class="as-hc-pill" style="background:' + esc(tObj.border) + ';">' + (sc != null ? esc(sc) : "—") + '</span>' +
+        '<span class="as-hc-pill" style="background:' + scoreBadgeBg(tId, tObj, a.bad > 0 && STATE.metric !== "coppa") + ';">' + (sc != null ? esc(sc) : "—") + '</span>' +
       '</div>' +
       '<div class="as-hc-metrics">' +
         '<div><span>Audience</span><strong>' + esc(a.aud_s) + '</strong></div>' +

@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-datasets-manifest/1",
-  "generated_utc": "2026-12-02T05:51:06Z",
+  "generated_utc": "2026-12-02T12:20:17Z",
   "privacy_boundary": "No individual impression data are released. Like Pew Research Center's public-use files, KidAdLens withholds raw impression logs, device traces, and personally identifiable records—publishing only verified aggregate app-, creative-, network-, and auction-level datasets ready for independent replication.",
   "codebook": "datasets/kidadlens_codebook.md",
   "citation_bib": "datasets/kidadlens_citation.bib",
@@ -14,10 +14,10 @@
       "row_count": 56,
       "csv": "datasets/kidadlens_verified_findings.csv",
       "json": "datasets/kidadlens_verified_findings.json",
-      "csv_bytes": 15241,
-      "json_bytes": 44381,
-      "csv_sha256": "4b85689a0bc948de",
-      "json_sha256": "6ce45a230d950949"
+      "csv_bytes": 15294,
+      "json_bytes": 44434,
+      "csv_sha256": "7c15076fdae551cf",
+      "json_sha256": "8187ccfa1c2e847a"
     },
     {
       "id": "kidadlens_app_store_scores",
@@ -27,10 +27,10 @@
       "row_count": 816,
       "csv": "datasets/kidadlens_app_store_scores.csv",
       "json": "datasets/kidadlens_app_store_scores.json",
-      "csv_bytes": 123287,
-      "json_bytes": 531292,
-      "csv_sha256": "28ec9dbf4a9c7567",
-      "json_sha256": "04022229bca88f1b"
+      "csv_bytes": 123303,
+      "json_bytes": 531308,
+      "csv_sha256": "433eecae3655cbfc",
+      "json_sha256": "5f72aaad1ff52c8c"
     },
     {
       "id": "kidadlens_ad_economy_summary",
@@ -43,33 +43,33 @@
       "csv_bytes": 880,
       "json_bytes": 4197,
       "csv_sha256": "f405ea69950ed186",
-      "json_sha256": "986fa587f6d5e2e2"
+      "json_sha256": "a08b99bc178dac6e"
     },
     {
       "id": "kidadlens_coppa_network_paths",
       "title": "COPPA Child-Safety Signal & Per-Ad Programmatic Supply Paths (IAB schain)",
       "description": "Verified app-to-mediation-to-exchange-to-DSP supply chains for every confirmed inappropriate ad, enriched with IAB app-ads.txt / sellers.json verification, buyer seat IDs, CDN/tracker hosts, and explicit S2S opacity flags (complete=0).",
       "unit_of_analysis": "Unique verified delivery path (aggregate occurrence count; no individual session logs)",
-      "row_count": 78,
+      "row_count": 81,
       "csv": "datasets/kidadlens_coppa_network_paths.csv",
       "json": "datasets/kidadlens_coppa_network_paths.json",
-      "csv_bytes": 70819,
-      "json_bytes": 128499,
-      "csv_sha256": "67510a003dad98ed",
-      "json_sha256": "885b9ba85cead6b3"
+      "csv_bytes": 73534,
+      "json_bytes": 133398,
+      "csv_sha256": "642b59d79794244e",
+      "json_sha256": "1e290443fc15b85f"
     },
     {
       "id": "kidadlens_frontier_cpm_signals",
       "title": "Deep Measurement Expansion — Auction CPM by Plane & Child-Flag Posture",
       "description": "Aggregate winning bid CPM statistics separated strictly by measurement plane (In-App Mobile vs Web Companion/Benchmark) and child-flag posture.",
       "unit_of_analysis": "Plane / signal-posture aggregate (no individual bid logs)",
-      "row_count": 8,
+      "row_count": 9,
       "csv": "datasets/kidadlens_frontier_cpm_signals.csv",
       "json": "datasets/kidadlens_frontier_cpm_signals.json",
-      "csv_bytes": 801,
-      "json_bytes": 3088,
-      "csv_sha256": "73db90b5854078f3",
-      "json_sha256": "cd0ec90f3cb4313f"
+      "csv_bytes": 892,
+      "json_bytes": 3375,
+      "csv_sha256": "24f7facff3a4bc6c",
+      "json_sha256": "cdc68c2fbfae2c7f"
     },
     {
       "id": "kidadlens_frontier_consent_rates",
@@ -79,10 +79,10 @@
       "row_count": 7,
       "csv": "datasets/kidadlens_frontier_consent_rates.csv",
       "json": "datasets/kidadlens_frontier_consent_rates.json",
-      "csv_bytes": 309,
-      "json_bytes": 1772,
-      "csv_sha256": "a750fbd1e20e87cc",
-      "json_sha256": "f036377707f5dde3"
+      "csv_bytes": 310,
+      "json_bytes": 1773,
+      "csv_sha256": "4bce74d321591fcd",
+      "json_sha256": "955f711288578618"
     },
     {
       "id": "kidadlens_frontier_colorado_gpc",
@@ -92,23 +92,23 @@
       "row_count": 16,
       "csv": "datasets/kidadlens_frontier_colorado_gpc.csv",
       "json": "datasets/kidadlens_frontier_colorado_gpc.json",
-      "csv_bytes": 2083,
-      "json_bytes": 7442,
-      "csv_sha256": "eff65ae28eb2ea36",
-      "json_sha256": "1a414612842185c7"
+      "csv_bytes": 2056,
+      "json_bytes": 7415,
+      "csv_sha256": "74b4d66f9478b7e5",
+      "json_sha256": "09a945baacc5acb3"
     },
     {
       "id": "kidadlens_frontier_identity_assertions",
       "title": "Deep Measurement Expansion — Unauthenticated Identity Assertions (AdCOM atype / mm)",
       "description": "Aggregate counts of identifier types (device vs. person-level atype=3) and match-method declarations (authenticated vs. inferred) sent for never-logged-in probes.",
       "unit_of_analysis": "Plane / AdCOM code aggregate (zero raw or hashed IDs released)",
-      "row_count": 15,
+      "row_count": 16,
       "csv": "datasets/kidadlens_frontier_identity_assertions.csv",
       "json": "datasets/kidadlens_frontier_identity_assertions.json",
-      "csv_bytes": 1389,
-      "json_bytes": 4765,
-      "csv_sha256": "2279ad5eacb77797",
-      "json_sha256": "3179eb85f18892fa"
+      "csv_bytes": 1472,
+      "json_bytes": 5025,
+      "csv_sha256": "24b3ff67ec774088",
+      "json_sha256": "3942a6424b04f58a"
     },
     {
       "id": "kidadlens_frontier_adtech_asns",
@@ -118,23 +118,23 @@
       "row_count": 75,
       "csv": "datasets/kidadlens_frontier_adtech_asns.csv",
       "json": "datasets/kidadlens_frontier_adtech_asns.json",
-      "csv_bytes": 6120,
-      "json_bytes": 21007,
-      "csv_sha256": "7f4a67053a9b66f3",
-      "json_sha256": "f859c81139ddc6d8"
+      "csv_bytes": 6125,
+      "json_bytes": 21014,
+      "csv_sha256": "6ce950538ed13055",
+      "json_sha256": "43f45f2320071ea5"
     },
     {
       "id": "kidadlens_frontier_deceptive_ux",
       "title": "Deep Measurement Expansion — Deceptive Ad UX, Pop-Under & Layering Telemetry",
       "description": "Aggregate counts of pop-unders, tab-unders, ad-frame stacking, invisible click shields, deceptive close controls, and background SDK ad-refresh timers, strictly separated by measurement plane and verification tier.",
       "unit_of_analysis": "Plane / evidence-tier / UX-pattern / SDK aggregate (zero individual impression logs)",
-      "row_count": 1,
+      "row_count": 5,
       "csv": "datasets/kidadlens_frontier_deceptive_ux.csv",
       "json": "datasets/kidadlens_frontier_deceptive_ux.json",
-      "csv_bytes": 311,
-      "json_bytes": 1266,
-      "csv_sha256": "a129f32bbcfec7c7",
-      "json_sha256": "201d55be6e43863f"
+      "csv_bytes": 1028,
+      "json_bytes": 2895,
+      "csv_sha256": "b3d95688cbc99b85",
+      "json_sha256": "2e60d1bf7153c810"
     }
   ]
 }

@@ -1,2 +1,6 @@
 plane,plane_label,evidence_tier,evidence_tier_label,event_type,event_label,ad_sdk,events_count,distinct_targets
 in_app_mobile,In-App Mobile (Kids’ Apps),static_indicator,Wire / SDK config indicator,background_or_store_refresh_timer,SDK ad-refresh ignores background/StoreKit pause or <15s timer,applovin,22,3
+in_app_mobile,In-App Mobile (Kids’ Apps),dom_geometry_verified,Rendered DOM / view-tree verified,ad_stacking_overlap,Stacked overlapping ad frames (occluded layer),google_admob,4,2
+in_app_mobile,In-App Mobile (Kids’ Apps),dom_geometry_verified,Rendered DOM / view-tree verified,ad_stacking_overlap,Stacked overlapping ad frames (occluded layer),unknown,2,2
+in_app_mobile,In-App Mobile (Kids’ Apps),dom_geometry_verified,Rendered DOM / view-tree verified,microscopic_or_hidden_close,Microscopic (<24dp) or off-screen close button,google_admob,2,1
+web_benchmark,US Ad-Supported Web Benchmark,dom_geometry_verified,Rendered DOM / view-tree verified,pixel_stuffing_ad_iframe,1x1 pixel-stuffed ad iframe,unknown,2,2
