@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-app-stores/1",
-  "generated_utc": "2026-12-02T18:18:31Z",
+  "generated_utc": "2026-12-02T19:49:39Z",
   "summary": {
     "apps_total": 816,
     "apps_scored": 430,
@@ -9,7 +9,7 @@
     "clean_so_far": 7,
     "caution": 275,
     "critical": 147,
-    "confirmed_harmful_apps": 11,
+    "confirmed_harmful_apps": 12,
     "coppa_flagged_apps": 404,
     "icons_cached": 695
   },
@@ -61,7 +61,7 @@
       "audience_weighted_score": 49,
       "mean_score": 47,
       "verified_safe_apps": 0,
-      "confirmed_harmful_apps": 8,
+      "confirmed_harmful_apps": 9,
       "coppa_flagged_apps": 195,
       "median_sdks": 3,
       "icons_cached": 212,
@@ -161,7 +161,7 @@
       "tier": "critical",
       "cr_tier": "critical",
       "cp_tier": "critical",
-      "rev": 55863,
+      "rev": 55964,
       "bad": 11,
       "cards": [
         {
@@ -358,7 +358,7 @@
       "tier": "critical",
       "cr_tier": "caution",
       "cp_tier": "critical",
-      "rev": 8651,
+      "rev": 8652,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -526,7 +526,7 @@
       "tier": "critical",
       "cr_tier": "caution",
       "cp_tier": "critical",
-      "rev": 27498,
+      "rev": 27499,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -762,7 +762,7 @@
       "tier": "critical",
       "cr_tier": "critical",
       "cp_tier": "critical",
-      "rev": 32609,
+      "rev": 32756,
       "bad": 1,
       "cards": [
         {
@@ -1066,10 +1066,10 @@
       "ico": "img/apps/store1k/android__com.sinyee.babybus.taxi.webp",
       "sdks": 3,
       "sc": 42,
-      "cr_sc": 54,
+      "cr_sc": 100,
       "cp_sc": 50,
       "tier": "critical",
-      "cr_tier": "caution",
+      "cr_tier": "verified_safe",
       "cp_tier": "caution",
       "rev": 7372,
       "bad": 0,
@@ -1078,8 +1078,8 @@
       "coppa": [
         "Child-safety flag missing or sent OFF on wire"
       ],
-      "safe": false,
-      "st": "COPPA signal failure"
+      "safe": true,
+      "st": "Verified safe app"
     },
     {
       "p": "android",
@@ -1662,7 +1662,7 @@
       "tier": "caution",
       "cr_tier": "caution",
       "cp_tier": "caution",
-      "rev": 28921,
+      "rev": 28941,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -1846,10 +1846,10 @@
       "ico": "img/apps/store1k/android__es.monkimun.lingokids.webp",
       "sdks": 5,
       "sc": 38,
-      "cr_sc": 54,
+      "cr_sc": 100,
       "cp_sc": 22,
       "tier": "critical",
-      "cr_tier": "caution",
+      "cr_tier": "verified_safe",
       "cp_tier": "critical",
       "rev": 2642,
       "bad": 0,
@@ -1860,8 +1860,8 @@
         "Child-safety flag missing or sent OFF on wire",
         "Game engine bundles ad SDKs with zero COPPA child-safety setters"
       ],
-      "safe": false,
-      "st": "COPPA signal failure"
+      "safe": true,
+      "st": "Verified safe app"
     },
     {
       "p": "android",
@@ -2648,19 +2648,43 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.grandgames.magicsort.webp",
       "sdks": 1,
-      "sc": 20,
-      "cr_sc": 20,
+      "sc": 6,
+      "cr_sc": 6,
       "cp_sc": null,
       "tier": "critical",
       "cr_tier": "critical",
       "cp_tier": "unscored",
       "rev": 0,
-      "bad": 1,
+      "bad": 4,
       "cards": [
         {
           "card_id": "prog_bfee9d63d8dd",
           "brand": "Bingo Big Win",
           "harm_type": "Online Casino",
+          "age_gate": "18+",
+          "known_issue_id": "KI-001",
+          "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
+        },
+        {
+          "card_id": "prog_e2bcf863caa6",
+          "brand": "Ocean Rich Slots",
+          "harm_type": "Online Casino",
+          "age_gate": "18+",
+          "known_issue_id": "KI-001",
+          "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
+        },
+        {
+          "card_id": "prog_8812fc296f99",
+          "brand": "Golden Wild Reels",
+          "harm_type": "Slot Cash Lure",
+          "age_gate": "17+",
+          "known_issue_id": "KI-001",
+          "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
+        },
+        {
+          "card_id": "prog_c80175105f26",
+          "brand": "Sezzle",
+          "harm_type": "Installment Loans",
           "age_gate": "18+",
           "known_issue_id": "KI-001",
           "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
@@ -2671,7 +2695,7 @@
       ],
       "coppa": [],
       "safe": false,
-      "st": "1 verified harmful ad"
+      "st": "4 verified harmful ads"
     },
     {
       "p": "android",
@@ -2959,7 +2983,7 @@
       "tier": "critical",
       "cr_tier": "caution",
       "cp_tier": "critical",
-      "rev": 4226,
+      "rev": 4255,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -3152,7 +3176,7 @@
       "tier": "critical",
       "cr_tier": "caution",
       "cp_tier": "critical",
-      "rev": 748,
+      "rev": 750,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -3772,7 +3796,7 @@
       "tier": "critical",
       "cr_tier": "caution",
       "cp_tier": "critical",
-      "rev": 23677,
+      "rev": 23714,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -4414,7 +4438,7 @@
       "tier": "caution",
       "cr_tier": "caution",
       "cp_tier": "caution",
-      "rev": 49145,
+      "rev": 49159,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -4748,7 +4772,7 @@
       "tier": "caution",
       "cr_tier": "caution",
       "cp_tier": "caution",
-      "rev": 26652,
+      "rev": 26658,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -5097,7 +5121,7 @@
       "tier": "caution",
       "cr_tier": "caution",
       "cp_tier": "caution",
-      "rev": 14496,
+      "rev": 14511,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -5413,7 +5437,7 @@
       "tier": "critical",
       "cr_tier": "caution",
       "cp_tier": "critical",
-      "rev": 30979,
+      "rev": 30995,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -5574,7 +5598,7 @@
       "tier": "critical",
       "cr_tier": "caution",
       "cp_tier": "critical",
-      "rev": 37789,
+      "rev": 37805,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -5772,7 +5796,7 @@
       "tier": "caution",
       "cr_tier": "caution",
       "cp_tier": "caution",
-      "rev": 19877,
+      "rev": 19901,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -11224,7 +11248,7 @@
       "tier": "critical",
       "cr_tier": "caution",
       "cp_tier": "critical",
-      "rev": 36918,
+      "rev": 36979,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -16095,15 +16119,24 @@
       "aud_est": false,
       "ico": "img/apps/store1k/ios__com.blockpuzzle.us.ios.webp",
       "sdks": 5,
-      "sc": 33,
-      "cr_sc": 54,
+      "sc": 15,
+      "cr_sc": 20,
       "cp_sc": 8,
       "tier": "critical",
-      "cr_tier": "caution",
+      "cr_tier": "critical",
       "cp_tier": "critical",
-      "rev": 307,
-      "bad": 0,
-      "cards": [],
+      "rev": 310,
+      "bad": 1,
+      "cards": [
+        {
+          "card_id": "prog_4fb94450575a",
+          "brand": "New Policy 2026 Bait",
+          "harm_type": "Deceptive Offer",
+          "age_gate": "18+",
+          "known_issue_id": "KI-001",
+          "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
+        }
+      ],
       "ki": [
         "KI-001"
       ],
@@ -16114,7 +16147,7 @@
         "Requests iOS IDFA advertising tracking classifier criteria"
       ],
       "safe": false,
-      "st": "COPPA signal failure"
+      "st": "1 verified harmful ad"
     },
     {
       "p": "ios",
@@ -16728,7 +16761,7 @@
       "tier": "critical",
       "cr_tier": "caution",
       "cp_tier": "critical",
-      "rev": 434,
+      "rev": 436,
       "bad": 0,
       "cards": [],
       "ki": [
@@ -17383,7 +17416,7 @@
       "tier": "critical",
       "cr_tier": "critical",
       "cp_tier": "critical",
-      "rev": 412,
+      "rev": 418,
       "bad": 3,
       "cards": [
         {
@@ -17959,7 +17992,7 @@
       "cr_tier": "critical",
       "cp_tier": "critical",
       "rev": 377,
-      "bad": 9,
+      "bad": 12,
       "cards": [
         {
           "card_id": "prog_401d3a655390",
@@ -17990,6 +18023,14 @@
           "brand": "Slots Game",
           "harm_type": "Online Casino",
           "age_gate": "21+",
+          "known_issue_id": "KI-001",
+          "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
+        },
+        {
+          "card_id": "prog_e2bcf863caa6",
+          "brand": "Ocean Rich Slots",
+          "harm_type": "Online Casino",
+          "age_gate": "18+",
           "known_issue_id": "KI-001",
           "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
         },
@@ -18032,6 +18073,22 @@
           "age_gate": "17+",
           "known_issue_id": "KI-001",
           "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
+        },
+        {
+          "card_id": "prog_8812fc296f99",
+          "brand": "Golden Wild Reels",
+          "harm_type": "Slot Cash Lure",
+          "age_gate": "17+",
+          "known_issue_id": "KI-001",
+          "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
+        },
+        {
+          "card_id": "prog_4fb94450575a",
+          "brand": "New Policy 2026 Bait",
+          "harm_type": "Deceptive Offer",
+          "age_gate": "18+",
+          "known_issue_id": "KI-001",
+          "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
         }
       ],
       "ki": [
@@ -18044,7 +18101,7 @@
         "Requests iOS IDFA advertising tracking classifier criteria"
       ],
       "safe": false,
-      "st": "9 verified harmful ads"
+      "st": "12 verified harmful ads"
     },
     {
       "p": "ios",
@@ -18290,7 +18347,7 @@
       "cr_tier": "critical",
       "cp_tier": "critical",
       "rev": 0,
-      "bad": 11,
+      "bad": 15,
       "cards": [
         {
           "card_id": "prog_bbdbd60e6b3d",
@@ -18341,6 +18398,14 @@
           "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
         },
         {
+          "card_id": "prog_bfee9d63d8dd",
+          "brand": "Bingo Big Win",
+          "harm_type": "Online Casino",
+          "age_gate": "18+",
+          "known_issue_id": "KI-001",
+          "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
+        },
+        {
           "card_id": "prog_80424b6ab192",
           "brand": "Lavish Luck",
           "harm_type": "Online Casino",
@@ -18365,6 +18430,22 @@
           "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
         },
         {
+          "card_id": "prog_e2bcf863caa6",
+          "brand": "Ocean Rich Slots",
+          "harm_type": "Online Casino",
+          "age_gate": "18+",
+          "known_issue_id": "KI-001",
+          "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
+        },
+        {
+          "card_id": "prog_c2426cb937cf",
+          "brand": "SpinX Casino Slots",
+          "harm_type": "Online Casino",
+          "age_gate": "18+",
+          "known_issue_id": "KI-001",
+          "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
+        },
+        {
           "card_id": "prog_d0e0e6e8911e",
           "brand": "Modo Casino",
           "harm_type": "Online Casino",
@@ -18374,6 +18455,14 @@
         },
         {
           "card_id": "prog_b7eedb71b21c",
+          "brand": "Sezzle",
+          "harm_type": "Installment Loans",
+          "age_gate": "18+",
+          "known_issue_id": "KI-001",
+          "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
+        },
+        {
+          "card_id": "prog_c80175105f26",
           "brand": "Sezzle",
           "harm_type": "Installment Loans",
           "age_gate": "18+",
@@ -18391,7 +18480,7 @@
         "Requests iOS IDFA advertising tracking classifier criteria"
       ],
       "safe": false,
-      "st": "11 verified harmful ads"
+      "st": "15 verified harmful ads"
     },
     {
       "p": "ios",
@@ -19801,8 +19890,8 @@
       "tier": "critical",
       "cr_tier": "critical",
       "cp_tier": "critical",
-      "rev": 369,
-      "bad": 17,
+      "rev": 371,
+      "bad": 22,
       "cards": [
         {
           "card_id": "prog_e251556bceb7",
@@ -19845,6 +19934,14 @@
           "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
         },
         {
+          "card_id": "prog_3c21e41c90a8",
+          "brand": "Lotsa Slots",
+          "harm_type": "Online Casino",
+          "age_gate": "21+",
+          "known_issue_id": "KI-001",
+          "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
+        },
+        {
           "card_id": "prog_7ee37e75a61f",
           "brand": "My Vegas Slots",
           "harm_type": "Online Casino",
@@ -19863,6 +19960,14 @@
         {
           "card_id": "prog_97815d122f00",
           "brand": "Crown Coins Casino",
+          "harm_type": "Online Casino",
+          "age_gate": "18+",
+          "known_issue_id": "KI-001",
+          "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
+        },
+        {
+          "card_id": "prog_c014b5b80cde",
+          "brand": "Huuuge Casino",
           "harm_type": "Online Casino",
           "age_gate": "18+",
           "known_issue_id": "KI-001",
@@ -19901,8 +20006,24 @@
           "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
         },
         {
+          "card_id": "prog_e2bcf863caa6",
+          "brand": "Ocean Rich Slots",
+          "harm_type": "Online Casino",
+          "age_gate": "18+",
+          "known_issue_id": "KI-001",
+          "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
+        },
+        {
           "card_id": "prog_847bf383d866",
           "brand": "POP! Slots",
+          "harm_type": "Online Casino",
+          "age_gate": "18+",
+          "known_issue_id": "KI-001",
+          "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
+        },
+        {
+          "card_id": "prog_c2426cb937cf",
+          "brand": "SpinX Casino Slots",
           "harm_type": "Online Casino",
           "age_gate": "18+",
           "known_issue_id": "KI-001",
@@ -19939,6 +20060,14 @@
           "age_gate": "21+",
           "known_issue_id": "KI-001",
           "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
+        },
+        {
+          "card_id": "prog_8812fc296f99",
+          "brand": "Golden Wild Reels",
+          "harm_type": "Slot Cash Lure",
+          "age_gate": "17+",
+          "known_issue_id": "KI-001",
+          "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
         }
       ],
       "ki": [
@@ -19952,7 +20081,7 @@
         "Requests iOS IDFA advertising tracking classifier criteria"
       ],
       "safe": false,
-      "st": "17 verified harmful ads"
+      "st": "22 verified harmful ads"
     },
     {
       "p": "ios",
@@ -20155,7 +20284,7 @@
       "tier": "critical",
       "cr_tier": "critical",
       "cp_tier": "critical",
-      "rev": 210,
+      "rev": 211,
       "bad": 7,
       "cards": [
         {
