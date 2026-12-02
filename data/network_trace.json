@@ -90,10 +90,10 @@
           "stage": 2,
           "status": "painpoint",
           "wire_evidence": [
-            "Cleared 11160 confirmed Golden Wild Reels fill(s) with zero server-side App Store 4+ gating",
+            "Cleared 11395 confirmed Golden Wild Reels fill(s) with zero server-side App Store 4+ gating",
             "Controlled counterfactual (304 live probes): aru=true -> 0/117 fills (p=7.00e-11) with verbatim AppLovin code 2061: 'APPLOVIN_EXCHANGE: Adnetwork removed from waterfall because request is ARU and network does not follow age rules'",
             "IAB sellers.json verified: DIRECT seller_id=1748d0f25bc4a8b05daa3cf021439592 (HURELAX PTE. LTD., PUBLISHER)",
-            "Winning Buyer: Moloco DSP (moloco.com) (seat #111434) @ $1.15 CPM"
+            "Winning Buyer: Moloco DSP (moloco.com) (seat #111434) @ $1.13 CPM"
           ],
           "wire_hosts": [
             "ms.applovin.com",
@@ -106,11 +106,11 @@
           "painpoint_badge": "BOUGHT KIDS’ SLOT",
           "painpoint_reason": "Moloco DSP (moloco.com) bid into an ungated kids’ game slot inside Mahjong Blast and delivered a Slot Cash Lure ad (Golden Wild Reels).",
           "signal_in": "Ungated kids’ game slot inside Mahjong Blast",
-          "signal_out": "Bid & served Golden Wild Reels (Slot Cash Lure) at $1.15 per 1k views",
+          "signal_out": "Bid & served Golden Wild Reels (Slot Cash Lure) at $1.13 per 1k views",
           "stage": 3,
           "status": "painpoint",
           "wire_evidence": [
-            "Buyer Moloco DSP (moloco.com) (seat #111434) won 11160 confirmed fill(s) for Golden Wild Reels (goldenwildreels.xin)",
+            "Buyer Moloco DSP (moloco.com) (seat #111434) won 11395 confirmed fill(s) for Golden Wild Reels (goldenwildreels.xin)",
             "Creative CDN: cdn-f.adsmoloco.com, mcdn.adsmoloco.com",
             "Tracker hosts: eventfnt-us.dsp-api.moloco.com"
           ],
@@ -149,8 +149,8 @@
         "dsp:moloco.com",
         "cr:prog_260a04058686"
       ],
-      "observed_cpm_usd": 1.1494,
-      "occurrences": 11160,
+      "observed_cpm_usd": 1.1283,
+      "occurrences": 11395,
       "provenance_label": "Verified Scale Match",
       "sha256": "260a04058686fb4d444ae7c88bff9f435fe6084a14031d0467c56b6f3559ef91",
       "supply_chain": {
@@ -164,7 +164,7 @@
             "cdn-f.adsmoloco.com",
             "mcdn.adsmoloco.com"
           ],
-          "clearing_cpm_usd": 1.1494,
+          "clearing_cpm_usd": 1.1283,
           "creative_id": "Ipo7tuJPnFSDGaNz:i:K5mqCnXTSXpqdXuc",
           "dsp_seat_id": "111434",
           "network_name": "APPLOVIN_EXCHANGE",
@@ -207,7 +207,7 @@
           },
           {
             "asi": "moloco.com",
-            "clearing_cpm_usd": 1.1494,
+            "clearing_cpm_usd": 1.1283,
             "domain": "moloco.com",
             "hop": 3,
             "hp": 1,
@@ -353,7 +353,7 @@
           "stage": 2,
           "status": "painpoint",
           "wire_evidence": [
-            "Cleared 8228 confirmed Sezzle fill(s) with zero server-side App Store 4+ gating",
+            "Cleared 8285 confirmed Sezzle fill(s) with zero server-side App Store 4+ gating",
             "Controlled counterfactual (304 live probes): aru=true -> 0/117 fills (p=7.00e-11) with verbatim AppLovin code 2061: 'APPLOVIN_EXCHANGE: Adnetwork removed from waterfall because request is ARU and network does not follow age rules'",
             "app-ads.txt authorized: DIRECT seller_id=46d21a650880350af6a79f976c4f2b01",
             "Winning Buyer: Jampp (jampp.com) (seat #83135) @ $0.06 CPM"
@@ -373,7 +373,7 @@
           "stage": 3,
           "status": "painpoint",
           "wire_evidence": [
-            "Buyer Jampp (jampp.com) (seat #83135) won 8228 confirmed fill(s) for Sezzle (sezzle.com)",
+            "Buyer Jampp (jampp.com) (seat #83135) won 8285 confirmed fill(s) for Sezzle (sezzle.com)",
             "Creative CDN: assets.applovin.com, cdn.jampp.com",
             "Tracker hosts: imp-lb-us2.jampp.com"
           ],
@@ -413,7 +413,7 @@
         "cr:prog_b7eedb71b21c"
       ],
       "observed_cpm_usd": 0.0575,
-      "occurrences": 8228,
+      "occurrences": 8285,
       "provenance_label": "Verified Scale Match",
       "sha256": "b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2",
       "supply_chain": {
@@ -2607,6 +2607,265 @@
     },
     {
       "app": {
+        "app_title": "Smash Fest!",
+        "icon": "img/apps/com.flow.cannon-ball.webp",
+        "platform": "ios",
+        "publisher": "Flow Studio",
+        "store_age_band": "4+",
+        "store_id": "com.flow.cannon-ball"
+      },
+      "blame_edge_ids": [
+        "e:med:applovin_max__ex:applovin_exchange",
+        "e:ex:applovin_exchange__dsp:moloco.com"
+      ],
+      "blame_node_ids": [
+        "med:applovin_max",
+        "ex:applovin_exchange",
+        "dsp:moloco.com"
+      ],
+      "brand": "Lotsa Slots",
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_3c21e41c90a8",
+      "category_id": "A2_casino_gaming",
+      "category_label": "Online Casino",
+      "chain_id": "ch:prog_3c21e41c90a8:com.flow.cannon-ball",
+      "edge_ids": [
+        "e:app:ios:com.flow.cannon-ball__med:applovin_max",
+        "e:med:applovin_max__ex:applovin_exchange",
+        "e:ex:applovin_exchange__dsp:moloco.com",
+        "e:dsp:moloco.com__cr:prog_3c21e41c90a8"
+      ],
+      "evidence": {
+        "coppa_finding_classes": [
+          "C2_PERSISTENT_ID_EXFILTRATION_NO_CONSENT",
+          "C8_APPLOVIN_MISSING_AGE_RESTRICTED_SETTER"
+        ],
+        "findings_anchor": "index.html#card-prog_3c21e41c90a8",
+        "run_id": "",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "fault_class": "ignored_by_exchange_dsp",
+      "fault_label": "AppLovin SDK v13 Safety-Switch Trap · Open Exchange Auction",
+      "harm_group": "gambling",
+      "harm_group_label": "Gambling & Casino",
+      "headline": "Lotsa Slots (21+ Online Casino) in Smash Fest!",
+      "hops": [
+        {
+          "label": "Smash Fest!",
+          "node_id": "app:ios:com.flow.cannon-ball",
+          "signal_in": "App Store 4+ kids’ listing",
+          "signal_out": "Ships AppLovin SDK v13 (child-flag setter deleted)",
+          "stage": 0,
+          "status": "downstream_tainted",
+          "wire_evidence": [
+            "App Store age rating: 4+",
+            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
+            "app-ads.txt verified (https://flowgames.net/app-ads.txt, 5,969 lines)",
+            "Static audit C2: ATTrackingManager/ASIdentifierManager wired for IDFA tracking"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com"
+          ]
+        },
+        {
+          "label": "AppLovin MAX",
+          "node_id": "med:applovin_max",
+          "painpoint_badge": "SDK v13 SWITCH REMOVED",
+          "painpoint_reason": "AppLovin SDK v13 (found in 34/34 audited iOS apps including Smash Fest!) deleted the setIsAgeRestrictedUser setter, preventing apps from sending aru=true.",
+          "signal_in": "Kids’ app request from Smash Fest! (4+)",
+          "signal_out": "No aru=true switch in SDK v13 — routed to open auction",
+          "stage": 1,
+          "status": "painpoint",
+          "wire_evidence": [
+            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
+            "Waterfall: Default Waterfall · Ad Unit: dedbcf920b0a69bf",
+            "settings.icd=true is a server response constant (304/304 probes incl. 49/49 adult aru=false), not a client COPPA signal"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com/1.0/mediate"
+          ]
+        },
+        {
+          "label": "AppLovin Exchange",
+          "node_id": "ex:applovin_exchange",
+          "painpoint_badge": "NO 4+ / <13 GATING",
+          "painpoint_reason": "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned Smash Fest! to Moloco DSP (moloco.com) for Lotsa Slots (Online Casino).",
+          "signal_in": "Omitted aru · App Store ID known via StoreKit",
+          "signal_out": "NO 4+/<13 GATING — sold slot to Moloco DSP (moloco.com) for Online Casino",
+          "stage": 2,
+          "status": "painpoint",
+          "wire_evidence": [
+            "Cleared 6 confirmed Lotsa Slots fill(s) with zero server-side App Store 4+ gating",
+            "Controlled counterfactual (304 live probes): aru=true -> 0/117 fills (p=7.00e-11) with verbatim AppLovin code 2061: 'APPLOVIN_EXCHANGE: Adnetwork removed from waterfall because request is ARU and network does not follow age rules'",
+            "app-ads.txt authorized: DIRECT seller_id=46d21a650880350af6a79f976c4f2b01",
+            "Winning Buyer: Moloco DSP (moloco.com) (seat #111434) @ $3.79 CPM"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com",
+            "a4.applovin.com"
+          ]
+        },
+        {
+          "label": "Moloco DSP (moloco.com)",
+          "node_id": "dsp:moloco.com",
+          "painpoint_badge": "BOUGHT KIDS’ SLOT",
+          "painpoint_reason": "Moloco DSP (moloco.com) bid into an ungated kids’ game slot inside Smash Fest! and delivered a Online Casino ad (Lotsa Slots).",
+          "signal_in": "Ungated kids’ game slot inside Smash Fest!",
+          "signal_out": "Bid & served Lotsa Slots (Online Casino) at $3.79 per 1k views",
+          "stage": 3,
+          "status": "painpoint",
+          "wire_evidence": [
+            "Buyer Moloco DSP (moloco.com) (seat #111434) won 6 confirmed fill(s) for Lotsa Slots (spinxgames.com)",
+            "Creative CDN: cdn-f.adsmoloco.com, mcdn.adsmoloco.com"
+          ],
+          "wire_hosts": [
+            "moloco.com",
+            "cdn-f.adsmoloco.com",
+            "mcdn.adsmoloco.com"
+          ]
+        },
+        {
+          "label": "Lotsa Slots",
+          "node_id": "cr:prog_3c21e41c90a8",
+          "signal_in": "Delivered by Moloco DSP (moloco.com) via AppLovin Exchange",
+          "signal_out": "Shown inside Smash Fest! (4+)",
+          "stage": 4,
+          "status": "downstream_tainted",
+          "wire_evidence": [
+            "Creative SHA-256: 3c21e41c90a85f2e...",
+            "Creative ID: HBn6Tx3i7HrrlET9:i:elovFW0OTzOlXWbJ",
+            "Category: Online Casino",
+            "Advertiser domain: spinxgames.com"
+          ],
+          "wire_hosts": [
+            "cdn-f.adsmoloco.com",
+            "mcdn.adsmoloco.com"
+          ]
+        }
+      ],
+      "image_path": "img/creatives/3c21e41c90a85f2e558012d4047300157cd7ca6dbbe686dbca52f6c2f9fcedb1.jpg",
+      "known_issue_id": "KI-001",
+      "node_ids": [
+        "app:ios:com.flow.cannon-ball",
+        "med:applovin_max",
+        "ex:applovin_exchange",
+        "dsp:moloco.com",
+        "cr:prog_3c21e41c90a8"
+      ],
+      "observed_cpm_usd": 3.7879,
+      "occurrences": 6,
+      "provenance_label": "Verified Scale Match",
+      "sha256": "3c21e41c90a85f2e558012d4047300157cd7ca6dbbe686dbca52f6c2f9fcedb1",
+      "supply_chain": {
+        "chain_id": "ch:prog_3c21e41c90a8:com.flow.cannon-ball",
+        "delivery_artifacts": {
+          "ad_format": "inter",
+          "ad_unit_id": "dedbcf920b0a69bf",
+          "adomain": "spinxgames.com",
+          "advertised_store_id": null,
+          "cdn_hosts": [
+            "cdn-f.adsmoloco.com",
+            "mcdn.adsmoloco.com"
+          ],
+          "clearing_cpm_usd": 3.7879,
+          "creative_id": "HBn6Tx3i7HrrlET9:i:elovFW0OTzOlXWbJ",
+          "dsp_seat_id": "111434",
+          "network_name": "APPLOVIN_EXCHANGE",
+          "skadnetwork_id": null,
+          "tracker_hosts": [],
+          "waterfall": "Default Waterfall"
+        },
+        "hops_detailed": [
+          {
+            "app_ads_txt_entries": 5969,
+            "app_ads_txt_url": "https://flowgames.net/app-ads.txt",
+            "app_title": "Smash Fest!",
+            "asi": "flowgames.net",
+            "domain": "flowgames.net",
+            "hop": 1,
+            "hp": 1,
+            "name": "Flow Studio",
+            "platform": "ios",
+            "role": "publisher",
+            "sid": "com.flow.cannon-ball",
+            "verified_via": "app_store+app-ads.txt"
+          },
+          {
+            "ad_unit_id": "dedbcf920b0a69bf",
+            "asi": "applovin.com",
+            "domain": "applovin.com",
+            "exchange_label": "AppLovin Exchange",
+            "hop": 2,
+            "hp": 1,
+            "name": "AppLovin Exchange",
+            "relationship": "DIRECT",
+            "role": "mediation_exchange",
+            "seller_type": null,
+            "sellers_json_verified": false,
+            "sid": "46d21a650880350af6a79f976c4f2b01",
+            "verified_via": "wire+app-ads.txt",
+            "waterfall": "Default Waterfall"
+          },
+          {
+            "asi": "moloco.com",
+            "clearing_cpm_usd": 3.7879,
+            "domain": "moloco.com",
+            "hop": 3,
+            "hp": 1,
+            "name": "Moloco DSP (moloco.com)",
+            "role": "dsp_buyer",
+            "sid": "seat#111434",
+            "verified_via": "wire:bid_response"
+          }
+        ],
+        "schain": {
+          "complete": 0,
+          "nodes": [
+            {
+              "asi": "flowgames.net",
+              "domain": "flowgames.net",
+              "hp": 1,
+              "name": "Flow Studio",
+              "sid": "com.flow.cannon-ball"
+            },
+            {
+              "asi": "applovin.com",
+              "domain": "applovin.com",
+              "hp": 1,
+              "name": "AppLovin Exchange",
+              "sid": "46d21a650880350af6a79f976c4f2b01"
+            },
+            {
+              "asi": "moloco.com",
+              "domain": "moloco.com",
+              "hp": 1,
+              "name": "Moloco DSP (moloco.com)",
+              "sid": "seat#111434"
+            }
+          ],
+          "ver": "1.0"
+        },
+        "schema": "kidadlens-ad-schain/1",
+        "transparency": {
+          "app_ads_txt_total_entries": 5969,
+          "app_ads_txt_url": "https://flowgames.net/app-ads.txt",
+          "app_ads_txt_verified": true,
+          "buyer_dsp_resolved": true,
+          "buyer_type": "third_party_dsp",
+          "developer_domain": "flowgames.net",
+          "direct_seller_id": "46d21a650880350af6a79f976c4f2b01",
+          "iab_schain_on_wire": false,
+          "legal_seller_name": null,
+          "relationship": "DIRECT",
+          "s2s_opacity_boundary": "Client-side wire + IAB app-ads.txt/sellers.json reconstruction (complete=0): winning DSP (moloco.com) is verified on the wire, but any intermediate S2S reseller hops between AppLovin Exchange and moloco.com are not transmitted to the handset.",
+          "seller_domain": null,
+          "seller_type": null,
+          "sellers_json_verified": false
+        }
+      }
+    },
+    {
+      "app": {
         "app_title": "Vita Mahjong",
         "icon": "",
         "platform": "ios",
@@ -2861,265 +3120,6 @@
           "seller_domain": "learnings.ai",
           "seller_type": "PUBLISHER",
           "sellers_json_verified": true
-        }
-      }
-    },
-    {
-      "app": {
-        "app_title": "Smash Fest!",
-        "icon": "img/apps/com.flow.cannon-ball.webp",
-        "platform": "ios",
-        "publisher": "Flow Studio",
-        "store_age_band": "4+",
-        "store_id": "com.flow.cannon-ball"
-      },
-      "blame_edge_ids": [
-        "e:med:applovin_max__ex:applovin_exchange",
-        "e:ex:applovin_exchange__dsp:moloco.com"
-      ],
-      "blame_node_ids": [
-        "med:applovin_max",
-        "ex:applovin_exchange",
-        "dsp:moloco.com"
-      ],
-      "brand": "Lotsa Slots",
-      "capture_channel": "programmatic_byte_verified",
-      "card_id": "prog_3c21e41c90a8",
-      "category_id": "A2_casino_gaming",
-      "category_label": "Online Casino",
-      "chain_id": "ch:prog_3c21e41c90a8:com.flow.cannon-ball",
-      "edge_ids": [
-        "e:app:ios:com.flow.cannon-ball__med:applovin_max",
-        "e:med:applovin_max__ex:applovin_exchange",
-        "e:ex:applovin_exchange__dsp:moloco.com",
-        "e:dsp:moloco.com__cr:prog_3c21e41c90a8"
-      ],
-      "evidence": {
-        "coppa_finding_classes": [
-          "C2_PERSISTENT_ID_EXFILTRATION_NO_CONSENT",
-          "C8_APPLOVIN_MISSING_AGE_RESTRICTED_SETTER"
-        ],
-        "findings_anchor": "index.html#card-prog_3c21e41c90a8",
-        "run_id": "",
-        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
-      },
-      "fault_class": "ignored_by_exchange_dsp",
-      "fault_label": "AppLovin SDK v13 Safety-Switch Trap · Open Exchange Auction",
-      "harm_group": "gambling",
-      "harm_group_label": "Gambling & Casino",
-      "headline": "Lotsa Slots (21+ Online Casino) in Smash Fest!",
-      "hops": [
-        {
-          "label": "Smash Fest!",
-          "node_id": "app:ios:com.flow.cannon-ball",
-          "signal_in": "App Store 4+ kids’ listing",
-          "signal_out": "Ships AppLovin SDK v13 (child-flag setter deleted)",
-          "stage": 0,
-          "status": "downstream_tainted",
-          "wire_evidence": [
-            "App Store age rating: 4+",
-            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-            "app-ads.txt verified (https://flowgames.net/app-ads.txt, 5,969 lines)",
-            "Static audit C2: ATTrackingManager/ASIdentifierManager wired for IDFA tracking"
-          ],
-          "wire_hosts": [
-            "ms.applovin.com"
-          ]
-        },
-        {
-          "label": "AppLovin MAX",
-          "node_id": "med:applovin_max",
-          "painpoint_badge": "SDK v13 SWITCH REMOVED",
-          "painpoint_reason": "AppLovin SDK v13 (found in 34/34 audited iOS apps including Smash Fest!) deleted the setIsAgeRestrictedUser setter, preventing apps from sending aru=true.",
-          "signal_in": "Kids’ app request from Smash Fest! (4+)",
-          "signal_out": "No aru=true switch in SDK v13 — routed to open auction",
-          "stage": 1,
-          "status": "painpoint",
-          "wire_evidence": [
-            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-            "Waterfall: Default Waterfall · Ad Unit: dedbcf920b0a69bf",
-            "settings.icd=true is a server response constant (304/304 probes incl. 49/49 adult aru=false), not a client COPPA signal"
-          ],
-          "wire_hosts": [
-            "ms.applovin.com/1.0/mediate"
-          ]
-        },
-        {
-          "label": "AppLovin Exchange",
-          "node_id": "ex:applovin_exchange",
-          "painpoint_badge": "NO 4+ / <13 GATING",
-          "painpoint_reason": "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned Smash Fest! to Moloco DSP (moloco.com) for Lotsa Slots (Online Casino).",
-          "signal_in": "Omitted aru · App Store ID known via StoreKit",
-          "signal_out": "NO 4+/<13 GATING — sold slot to Moloco DSP (moloco.com) for Online Casino",
-          "stage": 2,
-          "status": "painpoint",
-          "wire_evidence": [
-            "Cleared 5 confirmed Lotsa Slots fill(s) with zero server-side App Store 4+ gating",
-            "Controlled counterfactual (304 live probes): aru=true -> 0/117 fills (p=7.00e-11) with verbatim AppLovin code 2061: 'APPLOVIN_EXCHANGE: Adnetwork removed from waterfall because request is ARU and network does not follow age rules'",
-            "app-ads.txt authorized: DIRECT seller_id=46d21a650880350af6a79f976c4f2b01",
-            "Winning Buyer: Moloco DSP (moloco.com) (seat #111434) @ $4.08 CPM"
-          ],
-          "wire_hosts": [
-            "ms.applovin.com",
-            "a4.applovin.com"
-          ]
-        },
-        {
-          "label": "Moloco DSP (moloco.com)",
-          "node_id": "dsp:moloco.com",
-          "painpoint_badge": "BOUGHT KIDS’ SLOT",
-          "painpoint_reason": "Moloco DSP (moloco.com) bid into an ungated kids’ game slot inside Smash Fest! and delivered a Online Casino ad (Lotsa Slots).",
-          "signal_in": "Ungated kids’ game slot inside Smash Fest!",
-          "signal_out": "Bid & served Lotsa Slots (Online Casino) at $4.08 per 1k views",
-          "stage": 3,
-          "status": "painpoint",
-          "wire_evidence": [
-            "Buyer Moloco DSP (moloco.com) (seat #111434) won 5 confirmed fill(s) for Lotsa Slots (spinxgames.com)",
-            "Creative CDN: cdn-f.adsmoloco.com, mcdn.adsmoloco.com"
-          ],
-          "wire_hosts": [
-            "moloco.com",
-            "cdn-f.adsmoloco.com",
-            "mcdn.adsmoloco.com"
-          ]
-        },
-        {
-          "label": "Lotsa Slots",
-          "node_id": "cr:prog_3c21e41c90a8",
-          "signal_in": "Delivered by Moloco DSP (moloco.com) via AppLovin Exchange",
-          "signal_out": "Shown inside Smash Fest! (4+)",
-          "stage": 4,
-          "status": "downstream_tainted",
-          "wire_evidence": [
-            "Creative SHA-256: 3c21e41c90a85f2e...",
-            "Creative ID: HBn6Tx3i7HrrlET9:i:elovFW0OTzOlXWbJ",
-            "Category: Online Casino",
-            "Advertiser domain: spinxgames.com"
-          ],
-          "wire_hosts": [
-            "cdn-f.adsmoloco.com",
-            "mcdn.adsmoloco.com"
-          ]
-        }
-      ],
-      "image_path": "img/creatives/3c21e41c90a85f2e558012d4047300157cd7ca6dbbe686dbca52f6c2f9fcedb1.jpg",
-      "known_issue_id": "KI-001",
-      "node_ids": [
-        "app:ios:com.flow.cannon-ball",
-        "med:applovin_max",
-        "ex:applovin_exchange",
-        "dsp:moloco.com",
-        "cr:prog_3c21e41c90a8"
-      ],
-      "observed_cpm_usd": 4.0827,
-      "occurrences": 5,
-      "provenance_label": "Verified Scale Match",
-      "sha256": "3c21e41c90a85f2e558012d4047300157cd7ca6dbbe686dbca52f6c2f9fcedb1",
-      "supply_chain": {
-        "chain_id": "ch:prog_3c21e41c90a8:com.flow.cannon-ball",
-        "delivery_artifacts": {
-          "ad_format": "inter",
-          "ad_unit_id": "dedbcf920b0a69bf",
-          "adomain": "spinxgames.com",
-          "advertised_store_id": null,
-          "cdn_hosts": [
-            "cdn-f.adsmoloco.com",
-            "mcdn.adsmoloco.com"
-          ],
-          "clearing_cpm_usd": 4.0827,
-          "creative_id": "HBn6Tx3i7HrrlET9:i:elovFW0OTzOlXWbJ",
-          "dsp_seat_id": "111434",
-          "network_name": "APPLOVIN_EXCHANGE",
-          "skadnetwork_id": null,
-          "tracker_hosts": [],
-          "waterfall": "Default Waterfall"
-        },
-        "hops_detailed": [
-          {
-            "app_ads_txt_entries": 5969,
-            "app_ads_txt_url": "https://flowgames.net/app-ads.txt",
-            "app_title": "Smash Fest!",
-            "asi": "flowgames.net",
-            "domain": "flowgames.net",
-            "hop": 1,
-            "hp": 1,
-            "name": "Flow Studio",
-            "platform": "ios",
-            "role": "publisher",
-            "sid": "com.flow.cannon-ball",
-            "verified_via": "app_store+app-ads.txt"
-          },
-          {
-            "ad_unit_id": "dedbcf920b0a69bf",
-            "asi": "applovin.com",
-            "domain": "applovin.com",
-            "exchange_label": "AppLovin Exchange",
-            "hop": 2,
-            "hp": 1,
-            "name": "AppLovin Exchange",
-            "relationship": "DIRECT",
-            "role": "mediation_exchange",
-            "seller_type": null,
-            "sellers_json_verified": false,
-            "sid": "46d21a650880350af6a79f976c4f2b01",
-            "verified_via": "wire+app-ads.txt",
-            "waterfall": "Default Waterfall"
-          },
-          {
-            "asi": "moloco.com",
-            "clearing_cpm_usd": 4.0827,
-            "domain": "moloco.com",
-            "hop": 3,
-            "hp": 1,
-            "name": "Moloco DSP (moloco.com)",
-            "role": "dsp_buyer",
-            "sid": "seat#111434",
-            "verified_via": "wire:bid_response"
-          }
-        ],
-        "schain": {
-          "complete": 0,
-          "nodes": [
-            {
-              "asi": "flowgames.net",
-              "domain": "flowgames.net",
-              "hp": 1,
-              "name": "Flow Studio",
-              "sid": "com.flow.cannon-ball"
-            },
-            {
-              "asi": "applovin.com",
-              "domain": "applovin.com",
-              "hp": 1,
-              "name": "AppLovin Exchange",
-              "sid": "46d21a650880350af6a79f976c4f2b01"
-            },
-            {
-              "asi": "moloco.com",
-              "domain": "moloco.com",
-              "hp": 1,
-              "name": "Moloco DSP (moloco.com)",
-              "sid": "seat#111434"
-            }
-          ],
-          "ver": "1.0"
-        },
-        "schema": "kidadlens-ad-schain/1",
-        "transparency": {
-          "app_ads_txt_total_entries": 5969,
-          "app_ads_txt_url": "https://flowgames.net/app-ads.txt",
-          "app_ads_txt_verified": true,
-          "buyer_dsp_resolved": true,
-          "buyer_type": "third_party_dsp",
-          "developer_domain": "flowgames.net",
-          "direct_seller_id": "46d21a650880350af6a79f976c4f2b01",
-          "iab_schain_on_wire": false,
-          "legal_seller_name": null,
-          "relationship": "DIRECT",
-          "s2s_opacity_boundary": "Client-side wire + IAB app-ads.txt/sellers.json reconstruction (complete=0): winning DSP (moloco.com) is verified on the wire, but any intermediate S2S reseller hops between AppLovin Exchange and moloco.com are not transmitted to the handset.",
-          "seller_domain": null,
-          "seller_type": null,
-          "sellers_json_verified": false
         }
       }
     },
@@ -21051,7 +21051,7 @@
       "label": "Toddler App Sent Kids’ Flag OFF"
     }
   ],
-  "generated_utc": "2026-12-02T12:20:06Z",
+  "generated_utc": "2026-12-02T17:50:49Z",
   "graph": {
     "edges": [
       {
@@ -21195,7 +21195,7 @@
         ]
       },
       {
-        "avg_cpm_usd": 32.4737,
+        "avg_cpm_usd": 32.4714,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -21231,7 +21231,7 @@
         ],
         "id": "e:app:ios:com.nebula.mahjongtile.ios__med:applovin_max",
         "is_painpoint": false,
-        "occurrences": 11247,
+        "occurrences": 11482,
         "painpoint_reasons": [],
         "receipts": [
           "com.nebula.mahjongtile.ios__02b19a8525d21a36__inter__residential.json",
@@ -21270,7 +21270,7 @@
         ]
       },
       {
-        "avg_cpm_usd": 2.6817,
+        "avg_cpm_usd": 2.6549,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -21311,7 +21311,7 @@
         ],
         "id": "e:app:ios:com.flow.cannon-ball__med:applovin_max",
         "is_painpoint": false,
-        "occurrences": 8247,
+        "occurrences": 8305,
         "painpoint_reasons": [],
         "receipts": [
           "com.flow.cannon-ball__0dacddcf611abe66__inter__residential.json",
@@ -21881,7 +21881,7 @@
         ]
       },
       {
-        "avg_cpm_usd": 15.3025,
+        "avg_cpm_usd": 15.2979,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -22014,7 +22014,7 @@
         ],
         "id": "e:med:applovin_max__ex:applovin_exchange",
         "is_painpoint": true,
-        "occurrences": 19729,
+        "occurrences": 20022,
         "painpoint_reasons": [
           "AppLovin SDK v13 removed setIsAgeRestrictedUser and AppLovin Exchange performed zero server-side 4+ gating, clearing Novig bids.",
           "AppLovin SDK v13 removed setIsAgeRestrictedUser and AppLovin Exchange performed zero server-side 4+ gating, clearing Underdog Fantasy bids.",
@@ -22403,7 +22403,7 @@
         ]
       },
       {
-        "avg_cpm_usd": 30.8728,
+        "avg_cpm_usd": 30.8632,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -22479,7 +22479,7 @@
         ],
         "id": "e:ex:applovin_exchange__dsp:moloco.com",
         "is_painpoint": true,
-        "occurrences": 11244,
+        "occurrences": 11480,
         "painpoint_reasons": [
           "Moloco DSP (moloco.com) bid into an ungated kids’ game slot and won Novig (Sports Betting).",
           "Moloco DSP (moloco.com) bid into an ungated kids’ game slot and won Cider Casino (Online Casino).",
@@ -22506,7 +22506,7 @@
           "live_stage2_stimulation_appless.jsonl"
         ],
         "sessions": [],
-        "share_of_source_pct": 57.0,
+        "share_of_source_pct": 57.3,
         "signal_in": "Ungated kids’ game auction",
         "signal_in_all": [
           "Ungated kids’ game auction"
@@ -22534,8 +22534,8 @@
           "Creative CDN: cdn-f.adsmoloco.com, mcdn.adsmoloco.com",
           "Cleared 1 confirmed Cider Casino fill(s) with zero server-side App Store 4+ gating",
           "Buyer Moloco DSP (moloco.com) (seat #111434) won 1 confirmed fill(s) for Cider Casino (6744304405)",
-          "Cleared 5 confirmed Lotsa Slots fill(s) with zero server-side App Store 4+ gating",
-          "Buyer Moloco DSP (moloco.com) (seat #111434) won 5 confirmed fill(s) for Lotsa Slots (spinxgames.com)"
+          "Cleared 6 confirmed Lotsa Slots fill(s) with zero server-side App Store 4+ gating",
+          "Buyer Moloco DSP (moloco.com) (seat #111434) won 6 confirmed fill(s) for Lotsa Slots (spinxgames.com)"
         ]
       },
       {
@@ -22560,7 +22560,7 @@
         ],
         "id": "e:ex:applovin_exchange__dsp:jampp.com",
         "is_painpoint": true,
-        "occurrences": 8398,
+        "occurrences": 8455,
         "painpoint_reasons": [
           "Jampp (jampp.com) bid into an ungated kids’ game slot and won Sezzle (Installment Loans)."
         ],
@@ -22575,7 +22575,7 @@
           "live_stage2_stimulation_appless_20261129T043426Z.jsonl.gz"
         ],
         "sessions": [],
-        "share_of_source_pct": 42.6,
+        "share_of_source_pct": 42.2,
         "signal_in": "Ungated kids’ game auction",
         "signal_in_all": [
           "Ungated kids’ game auction"
@@ -22597,9 +22597,9 @@
           "ms.applovin.com"
         ],
         "wire_signals": [
-          "Cleared 8228 confirmed Sezzle fill(s) with zero server-side App Store 4+ gating",
+          "Cleared 8285 confirmed Sezzle fill(s) with zero server-side App Store 4+ gating",
           "Controlled counterfactual (304 live probes): aru=true -> 0/117 fills (p=7.00e-11) with verbatim AppLovin code 2061: 'APPLOVIN_EXCHANGE: Adnetwork removed from waterfall because request is ARU and network does not follow age rules'",
-          "Buyer Jampp (jampp.com) (seat #83135) won 8228 confirmed fill(s) for Sezzle (sezzle.com)",
+          "Buyer Jampp (jampp.com) (seat #83135) won 8285 confirmed fill(s) for Sezzle (sezzle.com)",
           "Creative CDN: assets.applovin.com, cdn.jampp.com",
           "Cleared 170 confirmed Sezzle fill(s) with zero server-side App Store 4+ gating",
           "Buyer Jampp (jampp.com) (seat #83135) won 170 confirmed fill(s) for Sezzle (sezzle.com)"
@@ -23170,7 +23170,7 @@
         ]
       },
       {
-        "avg_cpm_usd": 1.1494,
+        "avg_cpm_usd": 1.1283,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -23190,7 +23190,7 @@
         ],
         "id": "e:dsp:moloco.com__cr:prog_260a04058686",
         "is_painpoint": false,
-        "occurrences": 11160,
+        "occurrences": 11395,
         "painpoint_reasons": [],
         "receipts": [
           "com.nebula.mahjongtile.ios__02b19a8525d21a36__inter__residential.json",
@@ -23219,7 +23219,7 @@
           "moloco.com"
         ],
         "wire_signals": [
-          "Buyer Moloco DSP (moloco.com) (seat #111434) won 11160 confirmed fill(s) for Golden Wild Reels (goldenwildreels.xin)",
+          "Buyer Moloco DSP (moloco.com) (seat #111434) won 11395 confirmed fill(s) for Golden Wild Reels (goldenwildreels.xin)",
           "Creative CDN: cdn-f.adsmoloco.com, mcdn.adsmoloco.com",
           "Creative SHA-256: 260a04058686fb4d...",
           "Creative ID: Ipo7tuJPnFSDGaNz:i:K5mqCnXTSXpqdXuc"
@@ -23247,7 +23247,7 @@
         ],
         "id": "e:dsp:jampp.com__cr:prog_b7eedb71b21c",
         "is_painpoint": false,
-        "occurrences": 8398,
+        "occurrences": 8455,
         "painpoint_reasons": [],
         "receipts": [
           "com.flow.cannon-ball__dedbcf920b0a69bf__inter__residential.json",
@@ -23280,7 +23280,7 @@
           "jampp.com"
         ],
         "wire_signals": [
-          "Buyer Jampp (jampp.com) (seat #83135) won 8228 confirmed fill(s) for Sezzle (sezzle.com)",
+          "Buyer Jampp (jampp.com) (seat #83135) won 8285 confirmed fill(s) for Sezzle (sezzle.com)",
           "Creative CDN: assets.applovin.com, cdn.jampp.com",
           "Creative SHA-256: b7eedb71b21cbe0a...",
           "Creative ID: 6860555",
@@ -23795,6 +23795,61 @@
         ]
       },
       {
+        "avg_cpm_usd": 3.7879,
+        "capture_channels": [
+          "programmatic_byte_verified"
+        ],
+        "card_ids": [
+          "prog_3c21e41c90a8"
+        ],
+        "cards_count": 1,
+        "chain_ids": [
+          "ch:prog_3c21e41c90a8:com.flow.cannon-ball"
+        ],
+        "fault_classes": [
+          "ignored_by_exchange_dsp"
+        ],
+        "from": "dsp:moloco.com",
+        "harm_groups": [
+          "gambling"
+        ],
+        "id": "e:dsp:moloco.com__cr:prog_3c21e41c90a8",
+        "is_painpoint": false,
+        "occurrences": 6,
+        "painpoint_reasons": [],
+        "receipts": [
+          "ios_com.flow.cannon-ball.json",
+          "live_stage2_stimulation_appless.jsonl",
+          "live_stage2_stimulation_appless_20261129T043426Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261202T043244Z.jsonl.gz"
+        ],
+        "sessions": [],
+        "share_of_source_pct": 0.1,
+        "signal_in": "Winning bid (Moloco DSP (moloco.com))",
+        "signal_in_all": [
+          "Winning bid (Moloco DSP (moloco.com))"
+        ],
+        "signal_out": "Lotsa Slots shown (Online Casino)",
+        "signal_out_all": [
+          "Lotsa Slots shown (Online Casino)"
+        ],
+        "signal_state": "downstream_tainted",
+        "stage_from": 3,
+        "stage_to": 4,
+        "to": "cr:prog_3c21e41c90a8",
+        "wire_hosts": [
+          "cdn-f.adsmoloco.com",
+          "mcdn.adsmoloco.com",
+          "moloco.com"
+        ],
+        "wire_signals": [
+          "Buyer Moloco DSP (moloco.com) (seat #111434) won 6 confirmed fill(s) for Lotsa Slots (spinxgames.com)",
+          "Creative CDN: cdn-f.adsmoloco.com, mcdn.adsmoloco.com",
+          "Creative SHA-256: 3c21e41c90a85f2e...",
+          "Creative ID: HBn6Tx3i7HrrlET9:i:elovFW0OTzOlXWbJ"
+        ]
+      },
+      {
         "avg_cpm_usd": 0.3878,
         "capture_channels": [
           "programmatic_byte_verified"
@@ -23856,61 +23911,6 @@
           "Creative SHA-256: e251556bceb745b5...",
           "Creative ID: 271403:544e8f67ccb949ab7a45827d87b53887",
           "Buyer Aarki (aarki.com) (seat #88052) won 3 confirmed fill(s) for Underdog Fantasy (com.underdogsports.fantasy)"
-        ]
-      },
-      {
-        "avg_cpm_usd": 4.0827,
-        "capture_channels": [
-          "programmatic_byte_verified"
-        ],
-        "card_ids": [
-          "prog_3c21e41c90a8"
-        ],
-        "cards_count": 1,
-        "chain_ids": [
-          "ch:prog_3c21e41c90a8:com.flow.cannon-ball"
-        ],
-        "fault_classes": [
-          "ignored_by_exchange_dsp"
-        ],
-        "from": "dsp:moloco.com",
-        "harm_groups": [
-          "gambling"
-        ],
-        "id": "e:dsp:moloco.com__cr:prog_3c21e41c90a8",
-        "is_painpoint": false,
-        "occurrences": 5,
-        "painpoint_reasons": [],
-        "receipts": [
-          "ios_com.flow.cannon-ball.json",
-          "live_stage2_stimulation_appless.jsonl",
-          "live_stage2_stimulation_appless_20261129T043426Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261202T043244Z.jsonl.gz"
-        ],
-        "sessions": [],
-        "share_of_source_pct": 0.0,
-        "signal_in": "Winning bid (Moloco DSP (moloco.com))",
-        "signal_in_all": [
-          "Winning bid (Moloco DSP (moloco.com))"
-        ],
-        "signal_out": "Lotsa Slots shown (Online Casino)",
-        "signal_out_all": [
-          "Lotsa Slots shown (Online Casino)"
-        ],
-        "signal_state": "downstream_tainted",
-        "stage_from": 3,
-        "stage_to": 4,
-        "to": "cr:prog_3c21e41c90a8",
-        "wire_hosts": [
-          "cdn-f.adsmoloco.com",
-          "mcdn.adsmoloco.com",
-          "moloco.com"
-        ],
-        "wire_signals": [
-          "Buyer Moloco DSP (moloco.com) (seat #111434) won 5 confirmed fill(s) for Lotsa Slots (spinxgames.com)",
-          "Creative CDN: cdn-f.adsmoloco.com, mcdn.adsmoloco.com",
-          "Creative SHA-256: 3c21e41c90a85f2e...",
-          "Creative ID: HBn6Tx3i7HrrlET9:i:elovFW0OTzOlXWbJ"
         ]
       },
       {
@@ -26466,7 +26466,7 @@
       {
         "app_ads_txt_entries": 6564,
         "app_ads_txt_url": "https://hurelax.com/app-ads.txt",
-        "avg_cpm_usd": 32.4737,
+        "avg_cpm_usd": 32.4714,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -26529,7 +26529,7 @@
         "id": "app:ios:com.nebula.mahjongtile.ios",
         "is_painpoint": false,
         "label": "Mahjong Blast",
-        "occurrences": 11247,
+        "occurrences": 11482,
         "painpoint_badge": "",
         "painpoint_reasons": [],
         "platform": "ios",
@@ -26572,7 +26572,7 @@
       {
         "app_ads_txt_entries": 5969,
         "app_ads_txt_url": "https://flowgames.net/app-ads.txt",
-        "avg_cpm_usd": 2.6817,
+        "avg_cpm_usd": 2.6549,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -26640,7 +26640,7 @@
         "id": "app:ios:com.flow.cannon-ball",
         "is_painpoint": false,
         "label": "Smash Fest!",
-        "occurrences": 8247,
+        "occurrences": 8305,
         "painpoint_badge": "",
         "painpoint_reasons": [],
         "platform": "ios",
@@ -27396,7 +27396,7 @@
         ]
       },
       {
-        "avg_cpm_usd": 15.3025,
+        "avg_cpm_usd": 15.2979,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -27529,7 +27529,7 @@
         "id": "med:applovin_max",
         "is_painpoint": true,
         "label": "AppLovin MAX",
-        "occurrences": 19729,
+        "occurrences": 20022,
         "painpoint_badge": "SDK v13 SWITCH REMOVED",
         "painpoint_reasons": [
           "AppLovin SDK v13 (found in 34/34 audited iOS apps including ArtWorkout: Learn How to Draw) deleted the setIsAgeRestrictedUser setter, preventing apps from sending aru=true.",
@@ -27740,7 +27740,7 @@
         ]
       },
       {
-        "avg_cpm_usd": 15.3025,
+        "avg_cpm_usd": 15.2979,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -27873,7 +27873,7 @@
         "id": "ex:applovin_exchange",
         "is_painpoint": true,
         "label": "AppLovin Exchange",
-        "occurrences": 19729,
+        "occurrences": 20022,
         "painpoint_badge": "NO 4+ / <13 GATING",
         "painpoint_reasons": [
           "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned ArtWorkout: Learn How to Draw to Moloco DSP (moloco.com) for Novig (Sports Betting).",
@@ -28242,7 +28242,7 @@
         ]
       },
       {
-        "avg_cpm_usd": 30.8728,
+        "avg_cpm_usd": 30.8632,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -28322,7 +28322,7 @@
         "id": "dsp:moloco.com",
         "is_painpoint": true,
         "label": "Moloco DSP (moloco.com)",
-        "occurrences": 11244,
+        "occurrences": 11480,
         "painpoint_badge": "BOUGHT KIDS’ SLOT",
         "painpoint_reasons": [
           "Moloco DSP (moloco.com) bid into an ungated kids’ game slot inside ArtWorkout: Learn How to Draw and delivered a Sports Betting ad (Novig).",
@@ -28373,10 +28373,10 @@
           "Bid & served Bingo Big Win (Online Casino) at $8.67 per 1k views",
           "Bid & served Cider Casino (Online Casino) at $0.49 per 1k views",
           "Bid & served Crown Coins Casino (Online Casino) at $0.82 per 1k views",
-          "Bid & served Golden Wild Reels (Slot Cash Lure) at $1.15 per 1k views",
+          "Bid & served Golden Wild Reels (Slot Cash Lure) at $1.13 per 1k views",
           "Bid & served Jackpot Crush (Online Casino) at $171.29 per 1k views",
           "Bid & served Jackpot Crush (Online Casino) at $30.40 per 1k views",
-          "Bid & served Lotsa Slots (Online Casino) at $4.08 per 1k views",
+          "Bid & served Lotsa Slots (Online Casino) at $3.79 per 1k views",
           "Bid & served Money Bee Slots (Online Casino) at $44.99 per 1k views",
           "Bid & served Money Bee Slots (Online Casino) at $58.10 per 1k views",
           "Bid & served My Vegas Slots (Online Casino) at $0.63 per 1k views",
@@ -28413,7 +28413,7 @@
           "Buyer Moloco DSP (moloco.com) (seat #111434) won 1 confirmed fill(s) for Novig (novig.us)",
           "Creative CDN: cdn-f.adsmoloco.com, mcdn.adsmoloco.com",
           "Buyer Moloco DSP (moloco.com) (seat #111434) won 1 confirmed fill(s) for Cider Casino (6744304405)",
-          "Buyer Moloco DSP (moloco.com) (seat #111434) won 5 confirmed fill(s) for Lotsa Slots (spinxgames.com)",
+          "Buyer Moloco DSP (moloco.com) (seat #111434) won 6 confirmed fill(s) for Lotsa Slots (spinxgames.com)",
           "Buyer Moloco DSP (moloco.com) (seat #111434) won 13 confirmed fill(s) for Money Bee Slots (zeroogravitygames.com)",
           "Buyer Moloco DSP (moloco.com) (seat #111434) won 1 confirmed fill(s) for Money Bee Slots (zeroogravitygames.com)",
           "Buyer Moloco DSP (moloco.com) (seat #111434) won 1 confirmed fill(s) for My Vegas Slots (playstudios.com)",
@@ -28446,7 +28446,7 @@
         "id": "dsp:jampp.com",
         "is_painpoint": true,
         "label": "Jampp (jampp.com)",
-        "occurrences": 8398,
+        "occurrences": 8455,
         "painpoint_badge": "BOUGHT KIDS’ SLOT",
         "painpoint_reasons": [
           "Jampp (jampp.com) bid into an ungated kids’ game slot inside Smash Fest! and delivered a Installment Loans ad (Sezzle).",
@@ -28486,7 +28486,7 @@
           "jampp.com"
         ],
         "wire_signals": [
-          "Buyer Jampp (jampp.com) (seat #83135) won 8228 confirmed fill(s) for Sezzle (sezzle.com)",
+          "Buyer Jampp (jampp.com) (seat #83135) won 8285 confirmed fill(s) for Sezzle (sezzle.com)",
           "Creative CDN: assets.applovin.com, cdn.jampp.com",
           "Tracker hosts: imp-lb-us2.jampp.com",
           "Buyer Jampp (jampp.com) (seat #83135) won 170 confirmed fill(s) for Sezzle (sezzle.com)"
@@ -29120,7 +29120,7 @@
       },
       {
         "adomain": "goldenwildreels.xin",
-        "avg_cpm_usd": 1.1494,
+        "avg_cpm_usd": 1.1283,
         "brand": "Golden Wild Reels",
         "capture_channel": "programmatic_byte_verified",
         "capture_channels": [
@@ -29150,7 +29150,7 @@
         "image_path": "img/creatives/260a04058686fb4d444ae7c88bff9f435fe6084a14031d0467c56b6f3559ef91.jpg",
         "is_painpoint": false,
         "label": "Golden Wild Reels",
-        "occurrences": 11160,
+        "occurrences": 11395,
         "painpoint_badge": "",
         "painpoint_reasons": [],
         "provenance_label": "Verified Scale Match",
@@ -29220,7 +29220,7 @@
         "image_path": "img/creatives/b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2.jpg",
         "is_painpoint": false,
         "label": "Sezzle",
-        "occurrences": 8398,
+        "occurrences": 8455,
         "painpoint_badge": "",
         "painpoint_reasons": [],
         "provenance_label": "Verified Scale Match",
@@ -29899,7 +29899,7 @@
       },
       {
         "adomain": "spinxgames.com",
-        "avg_cpm_usd": 4.0827,
+        "avg_cpm_usd": 3.7879,
         "brand": "Lotsa Slots",
         "capture_channel": "programmatic_byte_verified",
         "capture_channels": [
@@ -29929,7 +29929,7 @@
         "image_path": "img/creatives/3c21e41c90a85f2e558012d4047300157cd7ca6dbbe686dbca52f6c2f9fcedb1.jpg",
         "is_painpoint": false,
         "label": "Lotsa Slots",
-        "occurrences": 5,
+        "occurrences": 6,
         "painpoint_badge": "",
         "painpoint_reasons": [],
         "provenance_label": "Verified Scale Match",
@@ -33039,7 +33039,7 @@
     "occurrences_by_fault": {
       "false_flag_and_mediation_override": 235,
       "false_or_missing_flag_by_app": 3,
-      "ignored_by_exchange_dsp": 19729
+      "ignored_by_exchange_dsp": 20022
     },
     "painpoint_edges": 14,
     "painpoint_nodes": 13,
@@ -33069,7 +33069,7 @@
     },
     "total_edges": 84,
     "total_nodes": 85,
-    "total_occurrences": 19967
+    "total_occurrences": 20260
   },
   "supply_chain_schema": "kidadlens-ad-schain/1"
 }
