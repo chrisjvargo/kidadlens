@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-public-dataset/kidadlens_frontier_colorado_gpc/1",
-  "generated_utc": "2026-12-02T04:43:56Z",
+  "generated_utc": "2026-12-02T05:47:38Z",
   "privacy_boundary": "No individual impression data are released. Like Pew Research Center's public-use files, KidAdLens withholds raw impression logs, device traces, and personally identifiable records—publishing only verified aggregate app-, creative-, network-, and auction-level datasets ready for independent replication.",
   "source": "KidAdLens — University of Colorado Boulder (CMDI / APRD)",
   "license": "CC BY 4.0 (attribution required; zero commercial ad-targeting resale)",
@@ -95,12 +95,12 @@
       "plane_label": "US Ad-Supported Web Benchmark",
       "domain": "www.usatoday.com",
       "vantage_geo": "US-CO",
-      "outcome": "opt_out_recorded_ids_persisted",
+      "outcome": "tracking_reduced_without_explicit_usp",
       "adtech_reqs_gpc_off": 143.5,
       "adtech_reqs_gpc_on": 117.5,
       "persistent_id_cookies_gpc_off": 58.0,
       "persistent_id_cookies_gpc_on": 33.67,
-      "opt_out_recorded_gpc_on": true
+      "opt_out_recorded_gpc_on": false
     },
     {
       "plane": "web_benchmark",
@@ -155,12 +155,12 @@
       "plane_label": "Kids’ Web & App Companion Sites",
       "domain": "www.crazygames.com",
       "vantage_geo": "US-CO",
-      "outcome": "opt_out_recorded_ids_persisted",
+      "outcome": "opt_out_ignored",
       "adtech_reqs_gpc_off": 3.0,
       "adtech_reqs_gpc_on": 5.0,
       "persistent_id_cookies_gpc_off": 4.0,
       "persistent_id_cookies_gpc_on": 3.0,
-      "opt_out_recorded_gpc_on": true
+      "opt_out_recorded_gpc_on": false
     },
     {
       "plane": "web_companion",
@@ -179,12 +179,12 @@
       "plane_label": "Kids’ Web & App Companion Sites",
       "domain": "www.mathplayground.com",
       "vantage_geo": "US-CO",
-      "outcome": "opt_out_recorded_ids_persisted",
+      "outcome": "opt_out_ignored",
       "adtech_reqs_gpc_off": 36.83,
       "adtech_reqs_gpc_on": 28.33,
       "persistent_id_cookies_gpc_off": 6.33,
       "persistent_id_cookies_gpc_on": 4.5,
-      "opt_out_recorded_gpc_on": true
+      "opt_out_recorded_gpc_on": false
     },
     {
       "plane": "web_companion",

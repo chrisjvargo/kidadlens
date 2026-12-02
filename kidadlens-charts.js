@@ -317,7 +317,8 @@
     var safe = Number(hm.child_safe_superawesome_avg_cpm_usd || 10.72);
     var overall = Number(hm.overall_avg_cpm_usd || 6.27);
     var median = Number(hm.overall_median_cpm_usd || 4.55);
-    var gamb = Number(hm.gambling_advertiser_avg_cpm_usd || 0.36);
+    var gamb = Number(hm.gambling_advertiser_avg_cpm_usd || 0.76);
+    var mult = gamb > 0 ? Math.max(1, Math.round(safe / gamb)) : 14;
     var items = [
       { label: "Kid-Safe Contextual (SuperAwesome)", sub: "COPPA-safe · zero behavioral tracking", value: safe, color: "#065f46" },
       { label: "All Measured Kids’ Game Bids (Avg)", sub: fmtNum(hm.total_real_bids_analyzed || 1030) + " real bids · waterfall floors excluded", value: overall, color: "#111111" },
@@ -330,7 +331,7 @@
     renderChartCard(el, {
       id: "chart-cpm-paradox",
       eyebrow: "The Kids’ Ad Economy · Real Auction Telemetry",
-      title: "Kid-safe ads pay 30× more than adult gambling and loan ads",
+      title: "Kid-safe ads pay " + mult + "× more than adult gambling and loan ads",
       subtitle: "Average winning auction bid per 1,000 views (USD CPM) across verified kids’ game auctions.",
       innerSvg: built.svg,
       svgHeight: built.height,
@@ -372,10 +373,11 @@
     var built = buildHorizontalBarsSvg(items, Math.max(ignored, override, appOff) * 1.15, function (v) {
       return v + " paths (" + Math.round((v / total) * 100) + "%)";
     });
+    var ignPct = Math.round((ignored / total) * 100);
     renderChartCard(el, {
       id: "chart-failure-modes",
       eyebrow: "COPPA Signal Forensics · Verified Fault Breakdown",
-      title: "AppLovin’s missing child-safety switch drives 83% of verified bad-ad paths",
+      title: "AppLovin’s missing child-safety switch drives " + ignPct + "% of verified bad-ad paths",
       subtitle: "Verified ad delivery paths (" + total + " total) grouped by where child protection broke.",
       innerSvg: built.svg,
       svgHeight: built.height,
@@ -804,13 +806,14 @@
       });
       return;
     }
-    var mobileDevice = 0, webBrowser = 0, webDeterministic = 0, webPerson = Number(id.unauthenticated_person_level_atype3_hits || 0);
+    var mobileDevice = 0, webBrowser = 0, webDeterministic = 0, webPerson = 0;
     (id.by_plane_atype_mm || []).forEach(function (r) {
       var occ = Number(r.occurrences || 0);
       if (r.plane === "in_app_mobile") mobileDevice += occ;
       else {
-        if (r.mm === "deterministic" || r.mm === "declared") webDeterministic += occ;
+        if (r.mm === "deterministic" || r.mm === "authenticated") webDeterministic += occ;
         if (r.atype === "browser_device") webBrowser += occ;
+        if (r.atype === "person_level") webPerson += occ;
       }
     });
     var items = [
@@ -898,7 +901,9 @@
       var stat = Number(r.static_events || 0);
       var cnt = ver > 0 ? ver : stat;
       if (cnt <= 0) return;
-      var tierTag = ver > 0 ? "Verified runtime/DOM" : "Wire / SDK indicator";
+      var tierTag = ver > 0
+        ? (stat > 0 ? "Verified runtime/DOM (+" + fmtNum(stat) + " static)" : "Verified runtime/DOM")
+        : "Wire / SDK indicator";
       var plStr = (r.plane_labels || []).slice(0, 2).join(" · ");
       items.push({
         label: String(r.event_label || r.event_type || "UX signal").slice(0, 34),

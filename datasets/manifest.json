@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-datasets-manifest/1",
-  "generated_utc": "2026-12-02T04:43:56Z",
+  "generated_utc": "2026-12-02T05:47:38Z",
   "privacy_boundary": "No individual impression data are released. Like Pew Research Center's public-use files, KidAdLens withholds raw impression logs, device traces, and personally identifiable records—publishing only verified aggregate app-, creative-, network-, and auction-level datasets ready for independent replication.",
   "codebook": "datasets/kidadlens_codebook.md",
   "citation_bib": "datasets/kidadlens_citation.bib",
@@ -14,23 +14,23 @@
       "row_count": 56,
       "csv": "datasets/kidadlens_verified_findings.csv",
       "json": "datasets/kidadlens_verified_findings.json",
-      "csv_bytes": 15223,
-      "json_bytes": 44363,
-      "csv_sha256": "8a1a623b2ff52512",
-      "json_sha256": "a056582dcb73fdc6"
+      "csv_bytes": 15224,
+      "json_bytes": 44364,
+      "csv_sha256": "d10ed43f07213990",
+      "json_sha256": "e1d5c9dc7908eda6"
     },
     {
       "id": "kidadlens_app_store_scores",
       "title": "Google Play & Apple App Store Kids' App Ecosystem Scorecard",
       "description": "App-level safety, COPPA privacy, SDK density, and creative audit status across our core Colorado-prioritized kids' apps (Google Play & Apple App Store).",
       "unit_of_analysis": "Mobile application (aggregate scores; unscored apps explicitly marked 'unscored')",
-      "row_count": 818,
+      "row_count": 816,
       "csv": "datasets/kidadlens_app_store_scores.csv",
       "json": "datasets/kidadlens_app_store_scores.json",
-      "csv_bytes": 123577,
-      "json_bytes": 532574,
-      "csv_sha256": "39a4ff124e4a6d34",
-      "json_sha256": "4a391d2aa46473f4"
+      "csv_bytes": 123287,
+      "json_bytes": 531292,
+      "csv_sha256": "426fa7db47168106",
+      "json_sha256": "a0af050c63ab86f2"
     },
     {
       "id": "kidadlens_ad_economy_summary",
@@ -43,7 +43,7 @@
       "csv_bytes": 880,
       "json_bytes": 4197,
       "csv_sha256": "f405ea69950ed186",
-      "json_sha256": "d1b8aaa8a0f1c87c"
+      "json_sha256": "c65cfb97b567cffc"
     },
     {
       "id": "kidadlens_coppa_network_paths",
@@ -55,8 +55,8 @@
       "json": "datasets/kidadlens_coppa_network_paths.json",
       "csv_bytes": 69949,
       "json_bytes": 126901,
-      "csv_sha256": "16f40e2b1959375a",
-      "json_sha256": "3d568e12932549b7"
+      "csv_sha256": "df2e0a0207db5f9f",
+      "json_sha256": "8e743b4bf3e5587d"
     },
     {
       "id": "kidadlens_frontier_cpm_signals",
@@ -66,10 +66,10 @@
       "row_count": 8,
       "csv": "datasets/kidadlens_frontier_cpm_signals.csv",
       "json": "datasets/kidadlens_frontier_cpm_signals.json",
-      "csv_bytes": 799,
-      "json_bytes": 3086,
-      "csv_sha256": "8a2eccc44b1dc0f8",
-      "json_sha256": "c041985b338087a3"
+      "csv_bytes": 801,
+      "json_bytes": 3088,
+      "csv_sha256": "73db90b5854078f3",
+      "json_sha256": "1f3e5cbec786a84c"
     },
     {
       "id": "kidadlens_frontier_consent_rates",
@@ -82,7 +82,7 @@
       "csv_bytes": 309,
       "json_bytes": 1772,
       "csv_sha256": "a750fbd1e20e87cc",
-      "json_sha256": "d6841e39c1af3d6c"
+      "json_sha256": "638a29659f7688a3"
     },
     {
       "id": "kidadlens_frontier_colorado_gpc",
@@ -92,10 +92,10 @@
       "row_count": 16,
       "csv": "datasets/kidadlens_frontier_colorado_gpc.csv",
       "json": "datasets/kidadlens_frontier_colorado_gpc.json",
-      "csv_bytes": 2103,
-      "json_bytes": 7462,
-      "csv_sha256": "e19e499aa3ca14e1",
-      "json_sha256": "e9b4f4129df05533"
+      "csv_bytes": 2083,
+      "json_bytes": 7442,
+      "csv_sha256": "eff65ae28eb2ea36",
+      "json_sha256": "bfcdfae6520a957d"
     },
     {
       "id": "kidadlens_frontier_identity_assertions",
@@ -108,20 +108,20 @@
       "csv_bytes": 1389,
       "json_bytes": 4765,
       "csv_sha256": "2279ad5eacb77797",
-      "json_sha256": "638809b6ca6b4cb3"
+      "json_sha256": "f224565e61583863"
     },
     {
       "id": "kidadlens_frontier_adtech_asns",
       "title": "Deep Measurement Expansion — Ad-Tech Server Infrastructure (ASN & Country)",
       "description": "Aggregate counts of remote ad-tech and CDN server networks (ASN and country) observed during clean-room Colorado web sweeps, resolved 100% offline via local GeoLite2 and IP2Location LITE databases (zero IPs released).",
       "unit_of_analysis": "Plane / ASN aggregate (zero raw IPs or session rows)",
-      "row_count": 60,
+      "row_count": 75,
       "csv": "datasets/kidadlens_frontier_adtech_asns.csv",
       "json": "datasets/kidadlens_frontier_adtech_asns.json",
-      "csv_bytes": 4792,
-      "json_bytes": 16849,
-      "csv_sha256": "0bd7d70a53c206d2",
-      "json_sha256": "61c968bf24241e88"
+      "csv_bytes": 6120,
+      "json_bytes": 21007,
+      "csv_sha256": "7f4a67053a9b66f3",
+      "json_sha256": "c154d50ea0e2fd1a"
     },
     {
       "id": "kidadlens_frontier_deceptive_ux",
@@ -134,7 +134,7 @@
       "csv_bytes": 311,
       "json_bytes": 1266,
       "csv_sha256": "a129f32bbcfec7c7",
-      "json_sha256": "15ee0eb6072d9d8c"
+      "json_sha256": "329ee16f37ffe930"
     }
   ]
 }
