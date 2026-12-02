@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-public-dataset/kidadlens_frontier_adtech_asns/1",
-  "generated_utc": "2026-12-02T04:12:08Z",
+  "generated_utc": "2026-12-02T04:43:56Z",
   "privacy_boundary": "No individual impression data are released. Like Pew Research Center's public-use files, KidAdLens withholds raw impression logs, device traces, and personally identifiable records—publishing only verified aggregate app-, creative-, network-, and auction-level datasets ready for independent replication.",
   "source": "KidAdLens — University of Colorado Boulder (CMDI / APRD)",
   "license": "CC BY 4.0 (attribution required; zero commercial ad-targeting resale)",
@@ -21,8 +21,8 @@
       "remote_country": "US",
       "remote_asn": "AS396982",
       "remote_asn_org": "Google LLC",
-      "transactions_observed": 59969,
-      "distinct_targets": 11
+      "transactions_observed": 90264,
+      "distinct_targets": 401
     },
     {
       "plane": "in_app_mobile",
@@ -30,8 +30,8 @@
       "remote_country": "US",
       "remote_asn": "AS15169",
       "remote_asn_org": "Google LLC",
-      "transactions_observed": 21363,
-      "distinct_targets": 11
+      "transactions_observed": 22684,
+      "distinct_targets": 12
     },
     {
       "plane": "in_app_mobile",
@@ -39,8 +39,8 @@
       "remote_country": "US",
       "remote_asn": "AS32934",
       "remote_asn_org": "Facebook, Inc.",
-      "transactions_observed": 11276,
-      "distinct_targets": 11
+      "transactions_observed": 11353,
+      "distinct_targets": 32
     },
     {
       "plane": "in_app_mobile",
@@ -48,17 +48,8 @@
       "remote_country": "US",
       "remote_asn": "AS16509",
       "remote_asn_org": "Amazon.com, Inc.",
-      "transactions_observed": 4958,
-      "distinct_targets": 11
-    },
-    {
-      "plane": "in_app_mobile",
-      "plane_label": "In-App Mobile (Kids’ Apps)",
-      "remote_country": "US",
-      "remote_asn": "AS20940",
-      "remote_asn_org": "Akamai International B.V.",
-      "transactions_observed": 1118,
-      "distinct_targets": 8
+      "transactions_observed": 5497,
+      "distinct_targets": 33
     },
     {
       "plane": "in_app_mobile",
@@ -66,7 +57,16 @@
       "remote_country": "US",
       "remote_asn": "AS54113",
       "remote_asn_org": "Fastly, Inc.",
-      "transactions_observed": 1019,
+      "transactions_observed": 1130,
+      "distinct_targets": 10
+    },
+    {
+      "plane": "in_app_mobile",
+      "plane_label": "In-App Mobile (Kids’ Apps)",
+      "remote_country": "US",
+      "remote_asn": "AS20940",
+      "remote_asn_org": "Akamai International B.V.",
+      "transactions_observed": 1120,
       "distinct_targets": 9
     },
     {
@@ -75,8 +75,8 @@
       "remote_country": "US",
       "remote_asn": "AS13335",
       "remote_asn_org": "Cloudflare, Inc.",
-      "transactions_observed": 765,
-      "distinct_targets": 11
+      "transactions_observed": 869,
+      "distinct_targets": 31
     },
     {
       "plane": "in_app_mobile",
@@ -84,7 +84,7 @@
       "remote_country": "US",
       "remote_asn": "AS31898",
       "remote_asn_org": "Oracle Corporation",
-      "transactions_observed": 623,
+      "transactions_observed": 694,
       "distinct_targets": 6
     },
     {
@@ -93,8 +93,8 @@
       "remote_country": "US",
       "remote_asn": "AS14618",
       "remote_asn_org": "Amazon.com, Inc.",
-      "transactions_observed": 527,
-      "distinct_targets": 10
+      "transactions_observed": 581,
+      "distinct_targets": 28
     },
     {
       "plane": "in_app_mobile",
@@ -102,8 +102,26 @@
       "remote_country": "CA",
       "remote_asn": "AS13335",
       "remote_asn_org": "Cloudflare, Inc.",
-      "transactions_observed": 379,
+      "transactions_observed": 399,
       "distinct_targets": 7
+    },
+    {
+      "plane": "in_app_mobile",
+      "plane_label": "In-App Mobile (Kids’ Apps)",
+      "remote_country": "US",
+      "remote_asn": "AS8069",
+      "remote_asn_org": "Microsoft Corporation",
+      "transactions_observed": 234,
+      "distinct_targets": 5
+    },
+    {
+      "plane": "in_app_mobile",
+      "plane_label": "In-App Mobile (Kids’ Apps)",
+      "remote_country": "US",
+      "remote_asn": "AS45102",
+      "remote_asn_org": "Alibaba (US) Technology Co., Ltd.",
+      "transactions_observed": 199,
+      "distinct_targets": 22
     },
     {
       "plane": "in_app_mobile",
@@ -113,24 +131,6 @@
       "remote_asn_org": "New Relic",
       "transactions_observed": 174,
       "distinct_targets": 3
-    },
-    {
-      "plane": "in_app_mobile",
-      "plane_label": "In-App Mobile (Kids’ Apps)",
-      "remote_country": "US",
-      "remote_asn": "AS8069",
-      "remote_asn_org": "Microsoft Corporation",
-      "transactions_observed": 173,
-      "distinct_targets": 4
-    },
-    {
-      "plane": "in_app_mobile",
-      "plane_label": "In-App Mobile (Kids’ Apps)",
-      "remote_country": "US",
-      "remote_asn": "AS45102",
-      "remote_asn_org": "Alibaba (US) Technology Co., Ltd.",
-      "transactions_observed": 140,
-      "distinct_targets": 1
     },
     {
       "plane": "in_app_mobile",
@@ -174,7 +174,7 @@
       "remote_country": "US",
       "remote_asn": "AS8075",
       "remote_asn_org": "Microsoft Corporation",
-      "transactions_observed": 29,
+      "transactions_observed": 30,
       "distinct_targets": 5
     },
     {
@@ -234,11 +234,11 @@
     {
       "plane": "in_app_mobile",
       "plane_label": "In-App Mobile (Kids’ Apps)",
-      "remote_country": "NL",
-      "remote_asn": "AS396982",
-      "remote_asn_org": "Google LLC",
+      "remote_country": "US",
+      "remote_asn": "AS203690",
+      "remote_asn_org": "RTB Marketing and Tech Services Ltd",
       "transactions_observed": 3,
-      "distinct_targets": 1
+      "distinct_targets": 2
     },
     {
       "plane": "in_app_mobile",
@@ -252,28 +252,10 @@
     {
       "plane": "in_app_mobile",
       "plane_label": "In-App Mobile (Kids’ Apps)",
-      "remote_country": "US",
-      "remote_asn": "AS53831",
-      "remote_asn_org": "Squarespace, Inc.",
-      "transactions_observed": 1,
-      "distinct_targets": 1
-    },
-    {
-      "plane": "in_app_mobile",
-      "plane_label": "In-App Mobile (Kids’ Apps)",
-      "remote_country": "US",
-      "remote_asn": "AS203690",
-      "remote_asn_org": "RTB Marketing and Tech Services Ltd",
-      "transactions_observed": 1,
-      "distinct_targets": 1
-    },
-    {
-      "plane": "in_app_mobile",
-      "plane_label": "In-App Mobile (Kids’ Apps)",
-      "remote_country": "FR",
-      "remote_asn": "AS16276",
-      "remote_asn_org": "OVH SAS",
-      "transactions_observed": 1,
+      "remote_country": "NL",
+      "remote_asn": "AS396982",
+      "remote_asn_org": "Google LLC",
+      "transactions_observed": 3,
       "distinct_targets": 1
     },
     {
@@ -297,18 +279,36 @@
     {
       "plane": "in_app_mobile",
       "plane_label": "In-App Mobile (Kids’ Apps)",
-      "remote_country": "SE",
-      "remote_asn": "AS16509",
-      "remote_asn_org": "Amazon.com, Inc.",
+      "remote_country": "SI",
+      "remote_asn": "AS44968",
+      "remote_asn_org": "IPROM d.o.o",
       "transactions_observed": 1,
       "distinct_targets": 1
     },
     {
       "plane": "in_app_mobile",
       "plane_label": "In-App Mobile (Kids’ Apps)",
-      "remote_country": "SI",
-      "remote_asn": "AS44968",
-      "remote_asn_org": "IPROM d.o.o",
+      "remote_country": "FR",
+      "remote_asn": "AS16276",
+      "remote_asn_org": "OVH SAS",
+      "transactions_observed": 1,
+      "distinct_targets": 1
+    },
+    {
+      "plane": "in_app_mobile",
+      "plane_label": "In-App Mobile (Kids’ Apps)",
+      "remote_country": "US",
+      "remote_asn": "AS53831",
+      "remote_asn_org": "Squarespace, Inc.",
+      "transactions_observed": 1,
+      "distinct_targets": 1
+    },
+    {
+      "plane": "in_app_mobile",
+      "plane_label": "In-App Mobile (Kids’ Apps)",
+      "remote_country": "SE",
+      "remote_asn": "AS16509",
+      "remote_asn_org": "Amazon.com, Inc.",
       "transactions_observed": 1,
       "distinct_targets": 1
     },
@@ -318,7 +318,7 @@
       "remote_country": "US",
       "remote_asn": "AS54113",
       "remote_asn_org": "Fastly, Inc.",
-      "transactions_observed": 10806,
+      "transactions_observed": 15980,
       "distinct_targets": 8
     },
     {
@@ -327,7 +327,7 @@
       "remote_country": "US",
       "remote_asn": "AS15169",
       "remote_asn_org": "Google LLC",
-      "transactions_observed": 6815,
+      "transactions_observed": 11307,
       "distinct_targets": 8
     },
     {
@@ -336,7 +336,7 @@
       "remote_country": "US",
       "remote_asn": "AS14618",
       "remote_asn_org": "Amazon.com, Inc.",
-      "transactions_observed": 4540,
+      "transactions_observed": 7257,
       "distinct_targets": 8
     },
     {
@@ -345,16 +345,7 @@
       "remote_country": "US",
       "remote_asn": "AS16509",
       "remote_asn_org": "Amazon.com, Inc.",
-      "transactions_observed": 4179,
-      "distinct_targets": 8
-    },
-    {
-      "plane": "web_benchmark",
-      "plane_label": "US Ad-Supported Web Benchmark",
-      "remote_country": "US",
-      "remote_asn": "AS13335",
-      "remote_asn_org": "Cloudflare, Inc.",
-      "transactions_observed": 3014,
+      "transactions_observed": 6748,
       "distinct_targets": 8
     },
     {
@@ -363,7 +354,16 @@
       "remote_country": "US",
       "remote_asn": "AS396982",
       "remote_asn_org": "Google LLC",
-      "transactions_observed": 2932,
+      "transactions_observed": 4960,
+      "distinct_targets": 8
+    },
+    {
+      "plane": "web_benchmark",
+      "plane_label": "US Ad-Supported Web Benchmark",
+      "remote_country": "US",
+      "remote_asn": "AS13335",
+      "remote_asn_org": "Cloudflare, Inc.",
+      "transactions_observed": 4857,
       "distinct_targets": 8
     },
     {
@@ -372,16 +372,7 @@
       "remote_country": "US",
       "remote_asn": "AS16625",
       "remote_asn_org": "Akamai Technologies, Inc.",
-      "transactions_observed": 2909,
-      "distinct_targets": 8
-    },
-    {
-      "plane": "web_benchmark",
-      "plane_label": "US Ad-Supported Web Benchmark",
-      "remote_country": "US",
-      "remote_asn": "AS20940",
-      "remote_asn_org": "Akamai International B.V.",
-      "transactions_observed": 1216,
+      "transactions_observed": 3987,
       "distinct_targets": 8
     },
     {
@@ -390,7 +381,7 @@
       "remote_country": "US",
       "remote_asn": "AS62713",
       "remote_asn_org": "PubMatic, Inc.",
-      "transactions_observed": 1098,
+      "transactions_observed": 1835,
       "distinct_targets": 5
     },
     {
@@ -399,7 +390,16 @@
       "remote_country": "US",
       "remote_asn": "AS26667",
       "remote_asn_org": "Magnite, Inc.",
-      "transactions_observed": 1073,
+      "transactions_observed": 1688,
+      "distinct_targets": 8
+    },
+    {
+      "plane": "web_benchmark",
+      "plane_label": "US Ad-Supported Web Benchmark",
+      "remote_country": "US",
+      "remote_asn": "AS20940",
+      "remote_asn_org": "Akamai International B.V.",
+      "transactions_observed": 1664,
       "distinct_targets": 8
     },
     {
@@ -408,8 +408,8 @@
       "remote_country": "CA",
       "remote_asn": "AS16276",
       "remote_asn_org": "OVH SAS",
-      "transactions_observed": 926,
-      "distinct_targets": 4
+      "transactions_observed": 1459,
+      "distinct_targets": 5
     },
     {
       "plane": "web_benchmark",
@@ -417,17 +417,8 @@
       "remote_country": "US",
       "remote_asn": "AS46636",
       "remote_asn_org": "NatCoWeb Corp.",
-      "transactions_observed": 618,
+      "transactions_observed": 1150,
       "distinct_targets": 6
-    },
-    {
-      "plane": "web_benchmark",
-      "plane_label": "US Ad-Supported Web Benchmark",
-      "remote_country": "US",
-      "remote_asn": "AS29990",
-      "remote_asn_org": "Xandr Inc.",
-      "transactions_observed": 546,
-      "distinct_targets": 8
     },
     {
       "plane": "web_benchmark",
@@ -435,16 +426,7 @@
       "remote_country": "US",
       "remote_asn": "AS26120",
       "remote_asn_org": "RhythmOne, LLC",
-      "transactions_observed": 473,
-      "distinct_targets": 7
-    },
-    {
-      "plane": "web_benchmark",
-      "plane_label": "US Ad-Supported Web Benchmark",
-      "remote_country": "US",
-      "remote_asn": "AS19750",
-      "remote_asn_org": "Criteo Corp.",
-      "transactions_observed": 445,
+      "transactions_observed": 832,
       "distinct_targets": 7
     },
     {
@@ -453,8 +435,17 @@
       "remote_country": "US",
       "remote_asn": "AS31898",
       "remote_asn_org": "Oracle Corporation",
-      "transactions_observed": 441,
-      "distinct_targets": 4
+      "transactions_observed": 827,
+      "distinct_targets": 5
+    },
+    {
+      "plane": "web_benchmark",
+      "plane_label": "US Ad-Supported Web Benchmark",
+      "remote_country": "US",
+      "remote_asn": "AS29990",
+      "remote_asn_org": "Xandr Inc.",
+      "transactions_observed": 818,
+      "distinct_targets": 8
     },
     {
       "plane": "web_benchmark",
@@ -462,8 +453,17 @@
       "remote_country": "FR",
       "remote_asn": "AS16276",
       "remote_asn_org": "OVH SAS",
-      "transactions_observed": 370,
-      "distinct_targets": 6
+      "transactions_observed": 732,
+      "distinct_targets": 7
+    },
+    {
+      "plane": "web_benchmark",
+      "plane_label": "US Ad-Supported Web Benchmark",
+      "remote_country": "US",
+      "remote_asn": "AS19750",
+      "remote_asn_org": "Criteo Corp.",
+      "transactions_observed": 700,
+      "distinct_targets": 7
     },
     {
       "plane": "web_benchmark",
@@ -471,17 +471,8 @@
       "remote_country": "US",
       "remote_asn": "AS25751",
       "remote_asn_org": "Conversant, Inc.",
-      "transactions_observed": 301,
+      "transactions_observed": 473,
       "distinct_targets": 6
-    },
-    {
-      "plane": "web_benchmark",
-      "plane_label": "US Ad-Supported Web Benchmark",
-      "remote_country": "US",
-      "remote_asn": "AS30633",
-      "remote_asn_org": "Leaseweb USA, Inc.",
-      "transactions_observed": 276,
-      "distinct_targets": 4
     },
     {
       "plane": "web_benchmark",
@@ -489,25 +480,16 @@
       "remote_country": "US",
       "remote_asn": "AS5779",
       "remote_asn_org": "Yahoo Holdings Inc.",
-      "transactions_observed": 262,
+      "transactions_observed": 398,
       "distinct_targets": 8
     },
     {
       "plane": "web_benchmark",
       "plane_label": "US Ad-Supported Web Benchmark",
       "remote_country": "US",
-      "remote_asn": "AS19437",
-      "remote_asn_org": "SECURED SERVERS LLC",
-      "transactions_observed": 246,
-      "distinct_targets": 5
-    },
-    {
-      "plane": "web_benchmark",
-      "plane_label": "US Ad-Supported Web Benchmark",
-      "remote_country": "US",
-      "remote_asn": "AS22075",
-      "remote_asn_org": "Outbrain, Inc.",
-      "transactions_observed": 245,
+      "remote_asn": "AS30633",
+      "remote_asn_org": "Leaseweb USA, Inc.",
+      "transactions_observed": 378,
       "distinct_targets": 4
     },
     {
@@ -516,8 +498,17 @@
       "remote_country": "US",
       "remote_asn": "AS7979",
       "remote_asn_org": "Servers.com, Inc.",
-      "transactions_observed": 223,
+      "transactions_observed": 366,
       "distinct_targets": 7
+    },
+    {
+      "plane": "web_benchmark",
+      "plane_label": "US Ad-Supported Web Benchmark",
+      "remote_country": "US",
+      "remote_asn": "AS19437",
+      "remote_asn_org": "SECURED SERVERS LLC",
+      "transactions_observed": 359,
+      "distinct_targets": 5
     },
     {
       "plane": "web_benchmark",
@@ -525,8 +516,17 @@
       "remote_country": "NL",
       "remote_asn": "AS39832",
       "remote_asn_org": "Opera Norway AS",
-      "transactions_observed": 185,
+      "transactions_observed": 293,
       "distinct_targets": 6
+    },
+    {
+      "plane": "web_benchmark",
+      "plane_label": "US Ad-Supported Web Benchmark",
+      "remote_country": "US",
+      "remote_asn": "AS22075",
+      "remote_asn_org": "Outbrain, Inc.",
+      "transactions_observed": 289,
+      "distinct_targets": 4
     },
     {
       "plane": "web_benchmark",
@@ -534,17 +534,17 @@
       "remote_country": "US",
       "remote_asn": "AS19189",
       "remote_asn_org": "Pulsepoint Inc",
-      "transactions_observed": 176,
+      "transactions_observed": 285,
       "distinct_targets": 6
     },
     {
       "plane": "web_benchmark",
       "plane_label": "US Ad-Supported Web Benchmark",
-      "remote_country": "US",
-      "remote_asn": "AS60068",
-      "remote_asn_org": "Datacamp Limited",
-      "transactions_observed": 145,
-      "distinct_targets": 4
+      "remote_country": "DK",
+      "remote_asn": "AS198622",
+      "remote_asn_org": "Adform A/S",
+      "transactions_observed": 262,
+      "distinct_targets": 6
     },
     {
       "plane": "web_benchmark",
@@ -552,7 +552,7 @@
       "remote_country": "US",
       "remote_asn": "AS36086",
       "remote_asn_org": "Telx",
-      "transactions_observed": 144,
+      "transactions_observed": 237,
       "distinct_targets": 4
     }
   ]
