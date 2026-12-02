@@ -1,10 +1,10 @@
 {
   "schema": "kidadlens-public-dataset/kidadlens_verified_findings/1",
-  "generated_utc": "2026-12-02T21:25:53Z",
+  "generated_utc": "2026-12-02T23:04:57Z",
   "privacy_boundary": "No individual impression data are released. Like Pew Research Center's public-use files, KidAdLens withholds raw impression logs, device traces, and personally identifiable records—publishing only verified aggregate app-, creative-, network-, and auction-level datasets ready for independent replication.",
   "source": "KidAdLens — University of Colorado Boulder (CMDI / APRD)",
   "license": "CC BY 4.0 (attribution required; zero commercial ad-targeting resale)",
-  "row_count": 63,
+  "row_count": 64,
   "fields": [
     "card_id",
     "known_issue_id",
@@ -721,6 +721,27 @@
       "creative_sha256_prefix": "70bb34105fdac42e"
     },
     {
+      "card_id": "prog_2ea345865fbb",
+      "known_issue_id": "KI-001",
+      "brand": "SpinX Casino Slots",
+      "advertiser_domain": "spinxgames.com",
+      "harm_domain": "Gambling & Casinos",
+      "category": "Online Casino",
+      "age_gate": "18+",
+      "severity": "critical",
+      "apps_observed": "Smash Fest!",
+      "platforms": "ios",
+      "store_age_ratings": "4+",
+      "ad_exchange": "AppLovin Exchange",
+      "buyer_dsp": "moloco.com",
+      "mediation_sdk": "AppLovin MAX v13",
+      "failure_mechanism": "SDK v13 removed child switch",
+      "responsible_party_short": "AppLovin + moloco.com",
+      "measured_cpm_usd": 1.9852,
+      "verification_channel": "Verified Scale Match",
+      "creative_sha256_prefix": "2ea345865fbbec70"
+    },
+    {
       "card_id": "prog_823b2238f40a",
       "known_issue_id": "KI-001",
       "brand": "Tang Luck: Casino Slots",
@@ -1115,7 +1136,7 @@
       "mediation_sdk": "AppLovin MAX v13",
       "failure_mechanism": "SDK v13 removed child switch",
       "responsible_party_short": "AppLovin + jampp.com",
-      "measured_cpm_usd": 0.0736,
+      "measured_cpm_usd": 0.068,
       "verification_channel": "Verified Scale Match",
       "creative_sha256_prefix": "b7eedb71b21cbe0a"
     },

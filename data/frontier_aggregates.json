@@ -1542,12 +1542,12 @@
     },
     {
       "arm": "ux_fleet_observe",
-      "distinct_targets": 21,
+      "distinct_targets": 28,
       "instrument": "mobile_ux_audit",
       "mean_cpm_usd": null,
       "plane": "in_app_mobile",
       "priced_bids": 0,
-      "scans": 649,
+      "scans": 827,
       "vantage_geo": "US-CO"
     },
     {
@@ -1624,10 +1624,11 @@
         ],
         "static_events": 0,
         "top_sdks": [
+          "unknown",
           "google_admob",
-          "unknown"
+          "applovin"
         ],
-        "verified_events": 19
+        "verified_events": 31
       },
       {
         "event_label": "Microscopic (<24dp) or off-screen close button",
@@ -1811,22 +1812,22 @@
         "plane_label": "In-App Mobile (Kids’ Apps)"
       },
       {
-        "ad_sdk": "google_admob",
-        "distinct_targets": 3,
+        "ad_sdk": "unknown",
+        "distinct_targets": 4,
         "event_label": "Stacked overlapping ad frames (occluded layer)",
         "event_type": "ad_stacking_overlap",
-        "events_count": 10,
+        "events_count": 15,
         "evidence_tier": "dom_geometry_verified",
         "evidence_tier_label": "Rendered DOM / view-tree verified",
         "plane": "in_app_mobile",
         "plane_label": "In-App Mobile (Kids’ Apps)"
       },
       {
-        "ad_sdk": "unknown",
-        "distinct_targets": 2,
+        "ad_sdk": "google_admob",
+        "distinct_targets": 3,
         "event_label": "Stacked overlapping ad frames (occluded layer)",
         "event_type": "ad_stacking_overlap",
-        "events_count": 9,
+        "events_count": 12,
         "evidence_tier": "dom_geometry_verified",
         "evidence_tier_label": "Rendered DOM / view-tree verified",
         "plane": "in_app_mobile",
@@ -1837,6 +1838,17 @@
         "distinct_targets": 2,
         "event_label": "Microscopic (<24dp) or off-screen close button",
         "event_type": "microscopic_or_hidden_close",
+        "events_count": 4,
+        "evidence_tier": "dom_geometry_verified",
+        "evidence_tier_label": "Rendered DOM / view-tree verified",
+        "plane": "in_app_mobile",
+        "plane_label": "In-App Mobile (Kids’ Apps)"
+      },
+      {
+        "ad_sdk": "applovin",
+        "distinct_targets": 1,
+        "event_label": "Stacked overlapping ad frames (occluded layer)",
+        "event_type": "ad_stacking_overlap",
         "events_count": 4,
         "evidence_tier": "dom_geometry_verified",
         "evidence_tier_label": "Rendered DOM / view-tree verified",
@@ -1880,8 +1892,8 @@
     "geometry_by_plane": {
       "in_app_mobile": {
         "click_shield_layers": 0,
-        "distinct_targets": 5,
-        "layers_inspected": 44,
+        "distinct_targets": 8,
+        "layers_inspected": 70,
         "median_overlap_iou": null,
         "pixel_stuffed_layers": 0,
         "plane_label": "In-App Mobile (Kids’ Apps)",
@@ -1913,28 +1925,12 @@
       "distinct_apps": 3,
       "hijack_rate_pct": 0.0,
       "hijacked_to_store_or_browser": 0,
-      "median_close_hitbox_dp": 26.0,
+      "median_close_hitbox_dp": 29.0,
       "median_dismissal_hops": null,
       "microscopic_close_under_24dp": 2,
-      "total_audits": 32
+      "total_audits": 44
     },
     "sdk_ux_configs": [
-      {
-        "ad_sdk": "applovin",
-        "config_key": "refresh_ad_view_timer_responds_to_store_kit",
-        "distinct_apps": 694,
-        "median_value": 1.0,
-        "observations": 2021,
-        "true_count": 2021
-      },
-      {
-        "ad_sdk": "applovin",
-        "config_key": "fullscreen_display_delay_ms",
-        "distinct_apps": 694,
-        "median_value": 0.0,
-        "observations": 2021,
-        "true_count": 0
-      },
       {
         "ad_sdk": "applovin",
         "config_key": "ad_refresh_ms",
@@ -1953,11 +1949,27 @@
       },
       {
         "ad_sdk": "applovin",
+        "config_key": "ad_view_block_publisher_load_if_refresh_scheduled",
+        "distinct_apps": 694,
+        "median_value": 1.0,
+        "observations": 2021,
+        "true_count": 2021
+      },
+      {
+        "ad_sdk": "applovin",
         "config_key": "ad_load_failure_refresh_ms",
         "distinct_apps": 694,
         "median_value": 30000.0,
         "observations": 2021,
         "true_count": 0
+      },
+      {
+        "ad_sdk": "applovin",
+        "config_key": "refresh_ad_view_timer_responds_to_store_kit",
+        "distinct_apps": 694,
+        "median_value": 1.0,
+        "observations": 2021,
+        "true_count": 2021
       },
       {
         "ad_sdk": "applovin",
@@ -1969,11 +1981,19 @@
       },
       {
         "ad_sdk": "applovin",
-        "config_key": "ad_view_block_publisher_load_if_refresh_scheduled",
+        "config_key": "fullscreen_display_delay_ms",
         "distinct_apps": 694,
-        "median_value": 1.0,
+        "median_value": 0.0,
         "observations": 2021,
-        "true_count": 2021
+        "true_count": 0
+      },
+      {
+        "ad_sdk": "applovin",
+        "config_key": "close_delay",
+        "distinct_apps": 13,
+        "median_value": 5.0,
+        "observations": 86,
+        "true_count": 0
       },
       {
         "ad_sdk": "applovin",
@@ -1993,11 +2013,11 @@
       },
       {
         "ad_sdk": "applovin",
-        "config_key": "close_delay",
+        "config_key": "recognize_interaction_as_click",
         "distinct_apps": 13,
-        "median_value": 5.0,
-        "observations": 86,
-        "true_count": 0
+        "median_value": 1.0,
+        "observations": 85,
+        "true_count": 85
       },
       {
         "ad_sdk": "applovin",
@@ -2017,11 +2037,11 @@
       },
       {
         "ad_sdk": "applovin",
-        "config_key": "recognize_interaction_as_click",
+        "config_key": "storekit_info",
         "distinct_apps": 13,
-        "median_value": 1.0,
-        "observations": 85,
-        "true_count": 85
+        "median_value": null,
+        "observations": 72,
+        "true_count": 0
       },
       {
         "ad_sdk": "applovin",
@@ -2033,10 +2053,10 @@
       },
       {
         "ad_sdk": "applovin",
-        "config_key": "storekit_info",
+        "config_key": "storekit_impression_parameters",
         "distinct_apps": 13,
         "median_value": null,
-        "observations": 72,
+        "observations": 55,
         "true_count": 0
       },
       {
@@ -2046,14 +2066,6 @@
         "median_value": 1.0,
         "observations": 55,
         "true_count": 55
-      },
-      {
-        "ad_sdk": "applovin",
-        "config_key": "storekit_impression_parameters",
-        "distinct_apps": 13,
-        "median_value": null,
-        "observations": 55,
-        "true_count": 0
       },
       {
         "ad_sdk": "applovin",
@@ -2081,7 +2093,7 @@
       },
       {
         "ad_sdk": "applovin",
-        "config_key": "preload_subsequent_storekit_sizes",
+        "config_key": "preload_storekit_sizes",
         "distinct_apps": 12,
         "median_value": null,
         "observations": 24,
@@ -2097,7 +2109,7 @@
       },
       {
         "ad_sdk": "applovin",
-        "config_key": "preload_storekit_sizes",
+        "config_key": "preload_subsequent_storekit_sizes",
         "distinct_apps": 12,
         "median_value": null,
         "observations": 24,
@@ -2113,7 +2125,7 @@
       },
       {
         "ad_sdk": "applovin",
-        "config_key": "forward_storekit_events_to_webview",
+        "config_key": "track_auto_redirects",
         "distinct_apps": 1,
         "median_value": null,
         "observations": 6,
@@ -2121,7 +2133,7 @@
       },
       {
         "ad_sdk": "applovin",
-        "config_key": "track_auto_redirects",
+        "config_key": "forward_storekit_events_to_webview",
         "distinct_apps": 1,
         "median_value": null,
         "observations": 6,
@@ -2137,8 +2149,8 @@
       }
     ],
     "static_indicator_events": 300,
-    "total_events": 327,
-    "verified_events": 27,
+    "total_events": 339,
+    "verified_events": 39,
     "web_active_click_probes": 59,
     "web_coverage_by_plane": {
       "web_benchmark": {
@@ -2156,7 +2168,7 @@
     },
     "web_sites_audited": 26
   },
-  "generated_utc": "2026-12-02T21:25:53Z",
+  "generated_utc": "2026-12-02T23:04:57Z",
   "identity_assertions_expansion": {
     "by_plane_atype_mm": [
       {
@@ -2401,7 +2413,7 @@
         "occurrences": 32,
         "plane": "web_companion",
         "plane_label": "Kids’ Web & App Companion Sites",
-        "source": "uidapi.com"
+        "source": "criteo-hemapi.com"
       },
       {
         "atype": "person_level",
@@ -2412,7 +2424,7 @@
         "occurrences": 32,
         "plane": "web_companion",
         "plane_label": "Kids’ Web & App Companion Sites",
-        "source": "criteo-hemapi.com"
+        "source": "uidapi.com"
       },
       {
         "atype": "person_level",
@@ -2454,15 +2466,15 @@
     "verified_end_to_end_chains_count": 277
   },
   "lakehouse_totals": {
-    "ad_layer_geometry": 1730,
-    "close_button_audits": 32,
+    "ad_layer_geometry": 1756,
+    "close_button_audits": 44,
     "consent_hops": 315107,
-    "deceptive_ux_events": 26861,
+    "deceptive_ux_events": 26875,
     "hashed_emails": 0,
     "openrtb_eids": 18912,
     "priced_bids": 2206,
     "provenance_chains": 277,
-    "scans": 3651,
+    "scans": 3829,
     "sdk_ux_configs": 95998,
     "storage_and_globals": 42393,
     "transactions": 397708
@@ -2470,7 +2482,7 @@
   "privacy_boundary": "No individual impression records, raw session logs, device IDs, RampIDs, UID2 tokens, hashed emails, or salted identifier hashes are released. All figures are verified aggregate measurements computed at CU Boulder.",
   "schema": "kidadlens-frontier-public-aggregates/1",
   "scope_note": "Expansion telemetry complements KidAdLens's core in-app children's mobile audit. In-app mobile findings are always reported strictly separately from web companion and benchmark browser probes.",
-  "source_report_utc": "2026-12-02T21:22:54Z",
+  "source_report_utc": "2026-12-02T22:51:28Z",
   "validity_boundary": "Measurements come from first-party automated, cookieless, never-authenticated probes (mobile in-app Android/iOS + self-hosted headless Chromium web panels) over disclosed first-party Colorado vantages verified offline via local GeoLite2/IP2Location databases. Mobile in-app deliveries are reported strictly separately from web/companion/offerwall observations. Directed panel scans measure technical mechanisms under stated conditions, not population-weighted traffic prevalence.",
   "visualization_thresholds": {
     "colorado_gpc_ab": {
@@ -2484,10 +2496,10 @@
       "ready": true
     },
     "deceptive_ux_and_popunders": {
-      "current_mobile_close_audits": 32,
+      "current_mobile_close_audits": 44,
       "current_sdk_config_keys": 27,
       "current_static_events": 300,
-      "current_verified_events": 27,
+      "current_verified_events": 39,
       "current_web_sites_audited": 26,
       "min_web_sites_or_events": 5,
       "ready": true

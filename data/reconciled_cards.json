@@ -3436,6 +3436,102 @@
     },
     {
       "ad_network": "AppLovin Exchange",
+      "adomain": "spinxgames.com",
+      "advertiser": {
+        "brand": "SpinX Casino Slots",
+        "domain": "spinxgames.com",
+        "raw_brand": "SpinX Casino Slots",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Smash Fest!",
+          "icon": "img/apps/store1k/ios__com.flow.cannon-ball.webp",
+          "platform": "ios",
+          "publisher": "Flow Studio",
+          "receipt_file": "ios_com.flow.cannon-ball.json",
+          "store_age_rating": "4+",
+          "store_id": "com.flow.cannon-ball",
+          "verified_chains": 16
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
+      "brand": "SpinX Casino Slots",
+      "buyer_dsp": "moloco.com",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_2ea345865fbb",
+      "category_id": "A11_simulated_gambling",
+      "category_label": "Online Casino",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "moloco.com",
+        "cpm_usd": 1.9852,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "moloco.com"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + moloco.com",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "18+",
+        "category_id": "A11_simulated_gambling",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "online_casino",
+        "type_label": "Online Casino"
+      },
+      "headline": "SpinX Casino Slots (18+ Online Casino) in Smash Fest!",
+      "image_path": "img/creatives/2ea345865fbbec70674b647b249c86744e3ced6b41af66ffc9667bbf56463a6d.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 6.4,
+        "height": 50,
+        "shape": "banner",
+        "width": 320
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 1.9852,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "SpinX Casino Slots",
+      "sha256": "2ea345865fbbec70674b647b249c86744e3ced6b41af66ffc9667bbf56463a6d",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "inter",
+        "ad_unit_id": "dedbcf920b0a69bf",
+        "cdn_host": "cdn-f.adsmoloco.com",
+        "creative_id": "HBn6Tx3i7HrrlET9:i:wJv6lXspKthV8PFK",
+        "creative_sha256": "2ea345865fbbec70674b647b249c86744e3ced6b41af66ffc9667bbf56463a6d",
+        "dsp_id": "111434",
+        "network_name": "APPLOVIN_EXCHANGE",
+        "reproduced_utc": "2026-12-01T23:00:12Z",
+        "response_sha256": "20e43c10b09d26b226fde7016aabcc0eeb4a80a2519078a757cb7ee7cc53b20d",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Smash Fest! ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for SpinX Casino Slots.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Smash Fest! (Flow Studio; AppLovin SDK v13) · Advertiser: SpinX Casino Slots",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won SpinX Casino Slots (~$1.99 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
       "adomain": "6746437378",
       "advertiser": {
         "brand": "Tang Luck: Casino Slots",
@@ -5247,7 +5343,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "jampp.com",
-        "cpm_usd": 0.0736,
+        "cpm_usd": 0.068,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -5289,7 +5385,7 @@
         "width": 640
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.0736,
+      "observed_cpm_usd": 0.068,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Sezzle",
       "sha256": "b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2",
@@ -5297,8 +5393,8 @@
       "technical_proof": {
         "creative_id": "6860555",
         "creative_sha256": "b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2",
-        "reproduced_utc": "2026-12-02T21:20:41Z",
-        "response_sha256": "78290a260738efa75f1bfff3cab6678f0ad7084e0edcaa7dede24e1ad92eff12",
+        "reproduced_utc": "2026-12-02T22:59:39Z",
+        "response_sha256": "78e3a064f1cc8702d43bcb965b39418d5876bf3d15467a0ba6caba7a99a0cfd5",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
       "whats_broken": "Smash Fest! and Meowdoku: Brain Puzzle Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let jampp.com buy the slot for Sezzle.",
@@ -6278,21 +6374,21 @@
       "why_it_happened": "Decrypted traffic shows Subway Surfers routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
     }
   ],
-  "generated_utc": "2026-12-02T21:20:49Z",
+  "generated_utc": "2026-12-02T22:59:42Z",
   "policy": "verify_it_or_out_byte_for_byte",
   "schema": "kidadlens-reconciled-public-cards/2",
   "summary": {
     "distinct_apps_affected": 12,
-    "newly_caught_stage2_cards": 48,
-    "programmatic_byte_verified_cards": 51,
+    "newly_caught_stage2_cards": 49,
+    "programmatic_byte_verified_cards": 52,
     "quarantined_unverified_cards": 27,
-    "total_published_cards": 63,
+    "total_published_cards": 64,
     "virtualized_in_game_cards": 12
   },
   "taxonomy": {
     "harm_domains": [
       {
-        "count": 40,
+        "count": 41,
         "id": "gambling",
         "label": "Gambling & Casinos",
         "short_label": "Gambling",
@@ -6329,7 +6425,7 @@
     ],
     "known_issues": [
       {
-        "count": 51,
+        "count": 52,
         "id": "KI-001",
         "label": "SDK v13 removed child switch",
         "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
