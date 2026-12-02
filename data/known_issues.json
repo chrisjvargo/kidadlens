@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-known-issues/1",
-  "generated_utc": "2026-12-02T05:24:51Z",
+  "generated_utc": "2026-12-02T05:48:43Z",
   "public_base_url": "https://chrisjvargo.com/kidadlens",
   "source_schemas": {
     "vendor_forensics": "kidadlens-vendor-forensics-public/1",
@@ -14,15 +14,15 @@
     "total_reconciled_cards": 56,
     "mapped_reconciled_cards": 56,
     "unmapped_reconciled_cards": 0,
-    "total_network_chains": 77,
-    "mapped_network_chains": 77,
+    "total_network_chains": 78,
+    "mapped_network_chains": 78,
     "cards_by_issue": {
       "KI-001": 44,
       "KI-002": 10,
       "KI-003": 2
     },
     "chains_by_issue": {
-      "KI-001": 65,
+      "KI-001": 66,
       "KI-002": 10,
       "KI-003": 2
     }
@@ -523,6 +523,7 @@
     "ch:prog_67c6e7dae7b2:com.oakever.arrows": "KI-001",
     "ch:prog_80424b6ab192:com.oakever.arrows": "KI-001",
     "ch:prog_80424b6ab192:com.vitastudio.mahjong": "KI-001",
+    "ch:prog_80424b6ab192:com.flow.cannon-ball": "KI-001",
     "ch:prog_401d3a655390:com.grandgames.catblockjam": "KI-001",
     "ch:prog_7ee37e75a61f:com.momwillbeproud.artworkout.v3": "KI-001",
     "ch:prog_7ee37e75a61f:com.oakever.arrows": "KI-001",
@@ -821,7 +822,7 @@
         "android_dynamic_aru_sent": "0/2908"
       },
       "card_count": 44,
-      "chain_count": 65,
+      "chain_count": 66,
       "card_ids": [
         "prog_8844f26c7375",
         "prog_3351135cc103",
@@ -908,6 +909,7 @@
         "ch:prog_67c6e7dae7b2:com.oakever.arrows",
         "ch:prog_80424b6ab192:com.oakever.arrows",
         "ch:prog_80424b6ab192:com.vitastudio.mahjong",
+        "ch:prog_80424b6ab192:com.flow.cannon-ball",
         "ch:prog_401d3a655390:com.grandgames.catblockjam",
         "ch:prog_7ee37e75a61f:com.momwillbeproud.artworkout.v3",
         "ch:prog_7ee37e75a61f:com.oakever.arrows",
@@ -1648,14 +1650,14 @@
           "brand": "Lavish Luck",
           "category_id": "A11_simulated_gambling",
           "category_label": "Online Casino",
-          "headline": "Lavish Luck (18+ Online Casino) in Amaze GO!™ and Vita Mahjong",
+          "headline": "Lavish Luck (18+ Online Casino) in Amaze GO!™, Vita Mahjong, and 1 more",
           "ad_network": "AppLovin Exchange",
           "buyer_dsp": "applovin_direct",
           "blame_owner": "AppLovin Exchange & applovin_direct",
           "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
           "provenance_label": "Verified Scale Match",
           "capture_channel": "programmatic_byte_verified",
-          "observed_cpm_usd": 0.0057,
+          "observed_cpm_usd": 0.7259,
           "image_path": "img/creatives/80424b6ab192d03625c8c14c1e6f2c6949c1c5dbf2d753984ab6c81ebf59195d.jpg",
           "sha256": "80424b6ab192d03625c8c14c1e6f2c6949c1c5dbf2d753984ab6c81ebf59195d",
           "apps": [
@@ -1672,9 +1674,16 @@
               "publisher": "Vita Studio",
               "platform": "ios",
               "icon": "img/apps/store1k/ios__com.vitastudio.mahjong.webp"
+            },
+            {
+              "app_title": "Smash Fest!",
+              "store_id": "com.flow.cannon-ball",
+              "publisher": "Flow Studio",
+              "platform": "ios",
+              "icon": "img/apps/store1k/ios__com.flow.cannon-ball.webp"
             }
           ],
-          "verified_summary": "Delivered inside Amaze GO!™, Vita Mahjong through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting Lavish Luck (Online Casino) clear via buyer DSP applovin_direct (~$0.01 per 1,000 views).",
+          "verified_summary": "Delivered inside Amaze GO!™, Vita Mahjong, Smash Fest! through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting Lavish Luck (Online Casino) clear via buyer DSP applovin_direct (~$0.73 per 1,000 views).",
           "findings_link": "index.html#card-prog_80424b6ab192",
           "network_trace_link": "network.html?card=prog_80424b6ab192"
         },
@@ -2336,7 +2345,7 @@
           "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
           "provenance_label": "Verified Scale Match",
           "capture_channel": "programmatic_byte_verified",
-          "observed_cpm_usd": 0.0413,
+          "observed_cpm_usd": 0.0471,
           "image_path": "img/creatives/b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2.jpg",
           "sha256": "b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2",
           "apps": [
@@ -2355,7 +2364,7 @@
               "icon": "img/apps/store1k/ios__com.oakever.meowdoku.webp"
             }
           ],
-          "verified_summary": "Delivered inside Smash Fest!, Meowdoku: Brain Puzzle Games through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting Sezzle (Installment Loans) clear via buyer DSP jampp.com (~$0.04 per 1,000 views).",
+          "verified_summary": "Delivered inside Smash Fest!, Meowdoku: Brain Puzzle Games through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting Sezzle (Installment Loans) clear via buyer DSP jampp.com (~$0.05 per 1,000 views).",
           "findings_link": "index.html#card-prog_b7eedb71b21c",
           "network_trace_link": "network.html?card=prog_b7eedb71b21c"
         }

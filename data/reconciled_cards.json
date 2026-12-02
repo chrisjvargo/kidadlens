@@ -2107,6 +2107,16 @@
           "store_age_rating": "12+",
           "store_id": "com.vitastudio.mahjong",
           "verified_chains": 20
+        },
+        {
+          "app_title": "Smash Fest!",
+          "icon": "img/apps/store1k/ios__com.flow.cannon-ball.webp",
+          "platform": "ios",
+          "publisher": "Flow Studio",
+          "receipt_file": "ios_com.flow.cannon-ball.json",
+          "store_age_rating": "4+",
+          "store_id": "com.flow.cannon-ball",
+          "verified_chains": 16
         }
       ],
       "blame_owner": "AppLovin Direct / MAX SDK v13 (shared with host app)",
@@ -2121,7 +2131,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "applovin_direct",
-        "cpm_usd": 0.0057,
+        "cpm_usd": 0.7259,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -2152,7 +2162,7 @@
         "type_id": "online_casino",
         "type_label": "Online Casino"
       },
-      "headline": "Lavish Luck (18+ Online Casino) in Amaze GO!™ and Vita Mahjong",
+      "headline": "Lavish Luck (18+ Online Casino) in Amaze GO!™, Vita Mahjong, and 1 more",
       "image_path": "img/creatives/80424b6ab192d03625c8c14c1e6f2c6949c1c5dbf2d753984ab6c81ebf59195d.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -2163,25 +2173,25 @@
         "width": 300
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.0057,
+      "observed_cpm_usd": 0.7259,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Lavish Luck",
       "sha256": "80424b6ab192d03625c8c14c1e6f2c6949c1c5dbf2d753984ab6c81ebf59195d",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "rv",
-        "ad_unit_id": "22f5d673c261f1d9",
+        "ad_format": "inter",
+        "ad_unit_id": "68ff2be164dfe438",
         "cdn_host": "img.applovin.com",
         "creative_id": "1044547371",
         "creative_sha256": "80424b6ab192d03625c8c14c1e6f2c6949c1c5dbf2d753984ab6c81ebf59195d",
         "network_name": "AppLovin",
-        "reproduced_utc": "2026-11-29T10:47:28Z",
-        "response_sha256": "2f46ec82f8ab4e4c784e01a0323527e02ffab6f7dfcd46f75126bfa9d18f9dff",
+        "reproduced_utc": "2026-12-02T05:44:16Z",
+        "response_sha256": "654932c16313a3bc5c4b211bab01e8840d494ae8e378bdf361a55d91145f1a6a",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Amaze GO!™ and Vita Mahjong ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let AppLovin Direct (Axon) buy the slot for Lavish Luck.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & AppLovin Direct (Axon) · Host App: Amaze GO!™ and Vita Mahjong (Oakever Games, Vita Studio; AppLovin SDK v13) · Advertiser: Lavish Luck",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, AppLovin Direct (Axon) won Lavish Luck (~$0.01 CPM)."
+      "whats_broken": "Amaze GO!™, Vita Mahjong, and 1 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let AppLovin Direct (Axon) buy the slot for Lavish Luck.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & AppLovin Direct (Axon) · Host App: Amaze GO!™, Vita Mahjong, and 1 more (Flow Studio, Oakever Games; AppLovin SDK v13) · Advertiser: Lavish Luck",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, AppLovin Direct (Axon) won Lavish Luck (~$0.73 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -4502,7 +4512,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "jampp.com",
-        "cpm_usd": 0.0413,
+        "cpm_usd": 0.0471,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -4544,7 +4554,7 @@
         "width": 640
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.0413,
+      "observed_cpm_usd": 0.0471,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Sezzle",
       "sha256": "b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2",
@@ -4552,13 +4562,13 @@
       "technical_proof": {
         "creative_id": "6860555",
         "creative_sha256": "b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2",
-        "reproduced_utc": "2026-12-02T05:24:41Z",
-        "response_sha256": "d5880f968458abce39c51f9cf5c9b661a63193b8a1aa332d6db2be448d38ccd1",
+        "reproduced_utc": "2026-12-02T05:48:14Z",
+        "response_sha256": "b37b97dbb2e00d5c81f4be541194751eeb96d14cecd441e27ddc5ce051727af4",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
       "whats_broken": "Smash Fest! and Meowdoku: Brain Puzzle Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let jampp.com buy the slot for Sezzle.",
       "who_is_responsible": "Primary Blame: AppLovin Exchange & jampp.com · Host App: Smash Fest! and Meowdoku: Brain Puzzle Games (Flow Studio, Oakever Games; AppLovin SDK v13) · Advertiser: Sezzle",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, jampp.com won Sezzle (~$0.04 CPM)."
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, jampp.com won Sezzle (~$0.05 CPM)."
     },
     {
       "ad_network": "Liftoff",
@@ -5427,7 +5437,7 @@
       "why_it_happened": "Decrypted traffic shows Subway Surfers routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
     }
   ],
-  "generated_utc": "2026-12-02T05:24:47Z",
+  "generated_utc": "2026-12-02T05:48:39Z",
   "policy": "verify_it_or_out_byte_for_byte",
   "schema": "kidadlens-reconciled-public-cards/2",
   "summary": {
