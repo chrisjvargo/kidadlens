@@ -184,6 +184,18 @@
           <p class="kl-muted kl-mb-0">We discard 3,555 static waterfall wish-list floors and report strictly real-time winning auction bids (<a href="economy.html">see Ad Economy →</a>).</p>
         </div>
       </div>
+      <div class="kl-panel kl-mt-1" id="deceptive-ux-protocol">
+        <h3>5. Four-Layer Deceptive Ad UX &amp; Pop-Under Verification</h3>
+        <p class="kl-muted kl-mb-0">
+          Deceptive ad layouts—pop-unders, tab-unders, stacked overlapping ad frames, invisible click shields,
+          microscopic (&lt;24dp) close controls, and fake close buttons that launch an app store—are audited across
+          four strictly separated layers: (1) static creative and SDK timer config inspection (excluding benign 1×1
+          cookie-sync pixels and CSS fade-in transitions), (2) rendered browser DOM ray-casting and isolated neutral-click
+          pop-under probes, (3) Android view-tree geometry, activity back-stack inspection, and causal touch-to-navigation
+          tracing, and (4) local multimodal close-control verification. Controlled active probes are tagged in isolated
+          experimental arms and never alter natural app safety graduations (<a href="index.html#gallery-deceptive-ux">view gallery telemetry →</a>).
+        </p>
+      </div>
     </div>
   </section>
 

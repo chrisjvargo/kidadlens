@@ -208,6 +208,35 @@
       <div class="kl-card-grid" id="reconciled-grid">
         <p class="kl-muted">Loading verified ads…</p>
       </div>
+
+      <div class="kl-mt-2" id="gallery-deceptive-ux">
+        <div class="kl-section-head kl-mb-1">
+          <span class="kl-eyebrow">Deceptive Ad Behavior &amp; Click Manipulation</span>
+          <h3>Beyond adult ad images: pop-unders, stacked ad frames, and hidden close buttons</h3>
+          <p>
+            Harmful ads are not only about what an image shows. We also audit hidden ad layers, pop-unders,
+            invisible click shields, tiny close buttons, and ad timers that keep running in the background—strictly
+            separating in-app mobile game checks from kids’ web companion and benchmark probes.
+          </p>
+        </div>
+        <div data-kl-chart="frontier-deceptive-ux"></div>
+        <details class="kl-scholar-drawer kl-mt-1">
+          <summary>How we verify pop-unders, ad stacking, and deceptive close buttons</summary>
+          <div class="kl-scholar-drawer-body">
+            <p class="kl-muted kl-small kl-mt-0">
+              Static code clues alone cause false alarms (such as standard 1×1 cookie-sync pixels or CSS fade-in animations).
+              KidAdLens separates <strong>wire and SDK config indicators</strong> from <strong>runtime-verified findings</strong>
+              backed by rendered DOM ray-casting (iframe overlap and opacity checks), isolated pop-under/tab-under probes,
+              Android view-tree geometry (&lt;24dp close targets and stacked WebViews), and controlled close-button tap checks.
+              Controlled active probes are tagged separately and never alter natural app safety seals.
+            </p>
+            <div class="kl-btn-row">
+              <a class="kl-btn-ghost" href="datasets.html#downloads">Download Deceptive UX CSV (CC BY 4.0)</a>
+              <a class="kl-btn-ghost" href="methods.html#deceptive-ux-protocol">Read Full Protocol →</a>
+            </div>
+          </div>
+        </details>
+      </div>
     </div>
   </section>
 

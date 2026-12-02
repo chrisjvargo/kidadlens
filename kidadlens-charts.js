@@ -869,6 +869,97 @@
     });
   }
 
+  function renderFrontierDeceptiveUx(el, frontier) {
+    if (!frontier || !frontier.deceptive_ux_expansion) return;
+    var ux = frontier.deceptive_ux_expansion;
+    var th = (frontier.visualization_thresholds || {}).deceptive_ux_and_popunders || {};
+    var minN = Number(th.min_web_sites_or_events || 5);
+    var curSites = Number(ux.web_sites_audited || 0);
+    var curVer = Number(ux.verified_events || 0);
+    var curTot = Number(ux.total_events || 0);
+    var cba = ux.mobile_close_button_audits || {};
+    if (!th.ready) {
+      renderThresholdPendingCard(el, {
+        eyebrow: "Deceptive Ad UX & Pop-Unders · Auto-Activates at Threshold",
+        title: "Pop-unders, ad stacking, click shields, and deceptive close controls",
+        note: "Activates automatically once at least " + fmtNum(minN) + " sites or verified mobile/web UX checks populate.",
+        current: Math.max(curSites, curVer, curTot),
+        target: minN,
+        progressLabel: "Sites and verified UX checks collected",
+        progressText: fmtNum(Math.max(curSites, curVer, curTot)) + " / " + fmtNum(minN) + " checks",
+      });
+      return;
+    }
+
+    var byType = (ux.by_event_type || []).slice(0, 7);
+    var items = [];
+    byType.forEach(function (r) {
+      var ver = Number(r.verified_events || 0);
+      var stat = Number(r.static_events || 0);
+      var cnt = ver > 0 ? ver : stat;
+      if (cnt <= 0) return;
+      var tierTag = ver > 0 ? "Verified runtime/DOM" : "Wire / SDK indicator";
+      var plStr = (r.plane_labels || []).slice(0, 2).join(" · ");
+      items.push({
+        label: String(r.event_label || r.event_type || "UX signal").slice(0, 34),
+        sub: tierTag + (plStr ? " · " + plStr : ""),
+        value: cnt,
+        color: ver > 0 ? "#b42318" : "#8d7334",
+      });
+    });
+
+    if (!items.length) {
+      var webCov = ux.web_coverage_by_plane || {};
+      Object.keys(webCov).forEach(function (pl) {
+        var c = webCov[pl] || {};
+        items.push({
+          label: String(c.plane_label || pl).slice(0, 34),
+          sub: fmtNum(c.active_click_probe_scans || 0) + " click probes · 0 pop-unders/stacking",
+          value: Number(c.distinct_sites || 0),
+          color: "#067647",
+        });
+      });
+    }
+    if (!items.length) return;
+
+    var maxV = Math.max.apply(null, items.map(function (it) { return it.value; }).concat([1]));
+    var built = buildHorizontalBarsSvg(items, maxV * 1.25, function (v) { return fmtNum(v); });
+    var subParts = [
+      fmtNum(curVer) + " runtime/DOM-verified UX findings",
+      fmtNum(ux.static_indicator_events || 0) + " wire/SDK config indicators",
+      fmtNum(curSites) + " web sites probed (" + fmtNum(ux.web_active_click_probes || 0) + " active pop-under/tab-under probes)",
+    ];
+    if (Number(cba.total_audits || 0) > 0) {
+      subParts.push(
+        fmtNum(cba.total_audits) + " mobile close-button audits (" +
+        fmtNum(cba.hijacked_to_store_or_browser || 0) + " store/web hijacks, " +
+        fmtNum(cba.microscopic_close_under_24dp || 0) + " under 24dp)"
+      );
+    }
+    var sdkCfgs = ux.sdk_ux_configs || [];
+    if (sdkCfgs.length) {
+      var refCfg = sdkCfgs.find(function (c) { return c.config_key === "ad_refresh_ms"; }) || sdkCfgs[0];
+      var refDesc = refCfg.config_key === "ad_refresh_ms" && refCfg.median_value != null
+        ? refCfg.ad_sdk + " median ad_refresh_ms=" + fmtNum(refCfg.median_value) + "ms across " + fmtNum(refCfg.observations) + " mobile responses"
+        : refCfg.ad_sdk + " " + refCfg.config_key.replace(/_/g, " ") + " observed across " + fmtNum(refCfg.observations) + " mobile responses";
+      subParts.push("SDK timer baseline: " + refDesc + ".");
+    }
+    var headline = curVer > 0
+      ? "Verified deceptive ad UX, layering, and pop-under signals detected across audited targets"
+      : "Deceptive ad UX, pop-under, and SDK background-timer signals tracked across mobile and web audits";
+
+    renderChartCard(el, {
+      id: "chart-frontier-deceptive-ux",
+      eyebrow: "Deceptive Ad UX, Pop-Unders & Click Manipulation · 4-Layer Audit",
+      title: headline,
+      subtitle: subParts.join(" · ") + " In-app mobile measurements are reported strictly separately from web probes; zero individual impression logs released.",
+      innerSvg: built.svg,
+      svgHeight: built.height,
+      csvHeaders: ["pattern_or_plane", "verification_tier_and_plane", "count"],
+      csvRows: items.map(function (it) { return [it.label, it.sub, it.value]; }),
+    });
+  }
+
   function hydrateDatasetRowCounts() {
     var badges = document.querySelectorAll("[data-kl-ds-count]");
     if (!badges.length) return;
@@ -925,6 +1016,7 @@
         else if (kind === "frontier-gpc-optout") renderFrontierGpcOptout(el, frontier);
         else if (kind === "frontier-remote-asns") renderFrontierRemoteAsns(el, frontier);
         else if (kind === "frontier-identity-assertions") renderFrontierIdentityAssertions(el, frontier);
+        else if (kind === "frontier-deceptive-ux") renderFrontierDeceptiveUx(el, frontier);
       });
     });
   }

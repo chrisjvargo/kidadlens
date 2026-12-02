@@ -1,0 +1,32 @@
+{
+  "schema": "kidadlens-public-dataset/kidadlens_frontier_deceptive_ux/1",
+  "generated_utc": "2026-12-02T04:12:08Z",
+  "privacy_boundary": "No individual impression data are released. Like Pew Research Center's public-use files, KidAdLens withholds raw impression logs, device traces, and personally identifiable records—publishing only verified aggregate app-, creative-, network-, and auction-level datasets ready for independent replication.",
+  "source": "KidAdLens — University of Colorado Boulder (CMDI / APRD)",
+  "license": "CC BY 4.0 (attribution required; zero commercial ad-targeting resale)",
+  "row_count": 1,
+  "fields": [
+    "plane",
+    "plane_label",
+    "evidence_tier",
+    "evidence_tier_label",
+    "event_type",
+    "event_label",
+    "ad_sdk",
+    "events_count",
+    "distinct_targets"
+  ],
+  "rows": [
+    {
+      "plane": "in_app_mobile",
+      "plane_label": "In-App Mobile (Kids’ Apps)",
+      "evidence_tier": "static_indicator",
+      "evidence_tier_label": "Wire / SDK config indicator",
+      "event_type": "background_or_store_refresh_timer",
+      "event_label": "SDK ad-refresh ignores background/StoreKit pause or <15s timer",
+      "ad_sdk": "applovin",
+      "events_count": 22,
+      "distinct_targets": 3
+    }
+  ]
+}
