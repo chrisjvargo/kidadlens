@@ -664,9 +664,17 @@
     var planes = fr.bid_economics_expansion.planes || [];
     var fittedPlane = null;
     for (var i = 0; i < planes.length; i++) {
-      if (planes[i] && planes[i].fe_model_fitted && planes[i].fe_coefficients && Object.keys(planes[i].fe_coefficients).length) {
+      if (planes[i] && planes[i].plane !== "in_app_mobile" && planes[i].fe_model_fitted && planes[i].fe_coefficients && Object.keys(planes[i].fe_coefficients).length) {
         fittedPlane = planes[i];
         break;
+      }
+    }
+    if (!fittedPlane) {
+      for (var j = 0; j < planes.length; j++) {
+        if (planes[j] && planes[j].fe_model_fitted && planes[j].fe_coefficients && Object.keys(planes[j].fe_coefficients).length) {
+          fittedPlane = planes[j];
+          break;
+        }
       }
     }
     if (!fittedPlane) {
@@ -688,27 +696,33 @@
       return;
     }
     var coefLabels = {
-      n_eid_sources: { label: "Each Additional EID Source", sub: "Within-site/format log-CPM lift" },
-      has_uid2: { label: "UID2 Token Present", sub: "Cluster-robust 95% CI vs. no UID2" },
-      has_rampid: { label: "RampID Present", sub: "Cluster-robust 95% CI vs. no RampID" },
-      has_atype3: { label: "Person-Level ID (atype=3)", sub: "Within-cell lift on blank probe" },
-      child_off: { label: "Child Flag Disabled", sub: "vs. explicit child-directed flag" },
+      n_eid_sources: { label: "Each Additional EID Source", sub: "Per-EID within-cell shift" },
+      has_uid2: { label: "UID2 Token Present", sub: "Within-cell vs. no UID2" },
+      has_rampid: { label: "RampID Present", sub: "Within-cell vs. no RampID" },
+      has_atype3: { label: "Person-Level ID (atype=3)", sub: "Within-cell on blank probe" },
+      child_flag_on: { label: "Child Flag Active", sub: "Within-app vs. omitted" },
+      child_flag_off: { label: "Child Flag Disabled", sub: "Within-app vs. omitted" },
+      gpc_sent: { label: "Sec-GPC: 1 Opt-Out Sent", sub: "Within-site bid shift" },
     };
     var items = [];
     Object.keys(fittedPlane.fe_coefficients).forEach(function (k) {
       var c = fittedPlane.fe_coefficients[k];
-      if (!c || c.pct_lift == null) return;
-      var meta = coefLabels[k] || { label: trimLabel(k, 26), sub: "Within-cell FE log-CPM lift" };
+      var eff = c && c.pct_effect != null ? c.pct_effect : (c && c.pct_lift != null ? c.pct_lift : null);
+      if (eff == null) return;
+      var meta = coefLabels[k] || { label: trimLabel(k, 26), sub: "Within-cell FE shift" };
+      var rawVal = Number(eff);
+      var pVal = Number(c.p_value != null ? c.p_value : 1);
+      var pTxt = pVal < 0.001 ? "p<0.001" : ("p=" + pVal.toFixed(3));
       items.push({
         label: meta.label,
-        sub: meta.sub + " (p=" + Number(c.p_value || 0).toFixed(3) + ")",
-        value: Math.max(0, Number(c.pct_lift || 0)),
-        rawLift: Number(c.pct_lift || 0),
-        color: Number(c.pct_lift || 0) >= 0 ? "#8d7334" : "#067647",
+        sub: trimLabel(meta.sub + " · " + pTxt, 38),
+        value: Math.min(250, Math.abs(rawVal)),
+        rawLift: rawVal,
+        color: rawVal >= 0 ? "#8d7334" : "#067647",
       });
     });
     if (!items.length) return;
-    var maxV = Math.max.apply(null, items.map(function (it) { return it.value; }).concat([10]));
+    var maxV = Math.max.apply(null, items.map(function (it) { return it.value; }).concat([15]));
     var built = buildHorizontalBarsSvg(items, maxV * 1.25, function (v, it) {
       var raw = it && it.rawLift != null ? it.rawLift : v;
       return (raw >= 0 ? "+" : "") + raw.toFixed(1) + "%";
@@ -716,11 +730,11 @@
     renderChartCard(el, {
       id: "chart-frontier-eid-premium",
       eyebrow: "Fixed-Effects Bid Model · " + (fittedPlane.plane_label || fittedPlane.plane),
-      title: "Estimated clearing-price lift associated with OpenRTB identifiers",
-      subtitle: "Within-target, exchange, format, and size fixed-effects log-CPM regression with target-clustered standard errors (n = " + fmtNum(fittedPlane.bid_count) + " bids).",
+      title: "Estimated clearing-price shift associated with privacy & identity signals",
+      subtitle: "Within-target, exchange, format, and size fixed-effects log-CPM regression with target-clustered standard errors (n = " + fmtNum(fittedPlane.bid_count) + " bids across " + fmtNum(fittedPlane.distinct_targets || 0) + " targets).",
       innerSvg: built.svg,
       svgHeight: built.height,
-      csvHeaders: ["signal", "detail", "pct_cpm_lift"],
+      csvHeaders: ["signal", "detail", "pct_cpm_effect"],
       csvRows: items.map(function (it) { return [it.label, it.sub, it.rawLift]; }),
     });
   }
@@ -827,11 +841,27 @@
     ];
     var maxV = Math.max.apply(null, items.map(function (it) { return it.value; }).concat([1]));
     var built = buildHorizontalBarsSvg(items, maxV * 1.2, function (v) { return fmtNum(v); });
+    var asserters = id.top_asserters || [];
+    var recurMap = id.cross_target_recurring_by_source || {};
+    var recurKeys = Object.keys(recurMap);
+    var detailParts = [];
+    if (asserters.length) {
+      var topA = asserters[0];
+      var chainLabel = topA.source + (topA.inserter || topA.matcher ? " via " + [topA.inserter, topA.matcher].filter(Boolean).join(" / ") : "");
+      detailParts.push("Top unauthenticated asserter: " + chainLabel + " (" + topA.atype + ", " + topA.mm + ").");
+    }
+    if (recurKeys.length) {
+      detailParts.push("Cross-site recurring sources: " + recurKeys.slice(0, 3).map(function (k) { return k + " (" + recurMap[k] + ")"; }).join(", ") + ".");
+    }
+    var chainsN = Number(id.verified_end_to_end_chains_count || 0);
+    if (chainsN > 0) {
+      detailParts.push(fmtNum(chainsN) + " verified identity-reply -> priced-bid provenance chains.");
+    }
     renderChartCard(el, {
       id: "chart-frontier-identity-assertions",
       eyebrow: "OpenRTB Identity Assertions · Never-Logged-In Probes",
       title: "Identifier assertions observed across mobile games and zero-cookie web probes",
-      subtitle: fmtNum(id.clean_visit_distinct_ids || 0) + " distinct IDs hashed locally; " + fmtNum(id.clean_visit_recurring_2plus_scans || 0) + " recurred across 2+ clean visits (" + fmtNum(id.cross_site_or_app_recurring_ids || 0) + " cross-target). Zero raw or hashed IDs released.",
+      subtitle: fmtNum(id.clean_visit_distinct_ids || 0) + " distinct IDs hashed locally; " + fmtNum(id.clean_visit_recurring_2plus_scans || 0) + " recurred across 2+ clean visits (" + fmtNum(id.cross_site_or_app_recurring_ids || 0) + " cross-target). " + detailParts.join(" ") + " Zero raw or hashed IDs released.",
       innerSvg: built.svg,
       svgHeight: built.height,
       csvHeaders: ["assertion_class", "detail", "occurrences"],

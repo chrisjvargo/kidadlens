@@ -1,10 +1,10 @@
 {
   "schema": "kidadlens-public-dataset/kidadlens_frontier_identity_assertions/1",
-  "generated_utc": "2026-12-02T00:08:47Z",
+  "generated_utc": "2026-12-02T00:42:10Z",
   "privacy_boundary": "No individual impression data are released. Like Pew Research Center's public-use files, KidAdLens withholds raw impression logs, device traces, and personally identifiable records—publishing only verified aggregate app-, creative-, network-, and auction-level datasets ready for independent replication.",
   "source": "KidAdLens — University of Colorado Boulder (CMDI / APRD)",
   "license": "CC BY 4.0 (attribution required; zero commercial ad-targeting resale)",
-  "row_count": 8,
+  "row_count": 13,
   "fields": [
     "plane",
     "plane_label",
@@ -21,8 +21,8 @@
       "direction": "bid_request",
       "atype": "in_app_device",
       "match_method_mm": "no_match",
-      "occurrences": 1324,
-      "distinct_ids_aggregate": 1324
+      "occurrences": 2222,
+      "distinct_ids_aggregate": 2222
     },
     {
       "plane": "web_benchmark",
@@ -30,8 +30,26 @@
       "direction": "bid_request",
       "atype": "browser_device",
       "match_method_mm": "unknown",
-      "occurrences": 476,
-      "distinct_ids_aggregate": 32
+      "occurrences": 1644,
+      "distinct_ids_aggregate": 82
+    },
+    {
+      "plane": "web_benchmark",
+      "plane_label": "US Ad-Supported Web Benchmark",
+      "direction": "bid_request",
+      "atype": "browser_device",
+      "match_method_mm": "deterministic",
+      "occurrences": 546,
+      "distinct_ids_aggregate": 14
+    },
+    {
+      "plane": "web_benchmark",
+      "plane_label": "US Ad-Supported Web Benchmark",
+      "direction": "bid_request",
+      "atype": "person_level",
+      "match_method_mm": "inference",
+      "occurrences": 329,
+      "distinct_ids_aggregate": 7
     },
     {
       "plane": "in_app_mobile",
@@ -40,6 +58,24 @@
       "atype": "browser_device",
       "match_method_mm": "unknown",
       "occurrences": 181,
+      "distinct_ids_aggregate": 3
+    },
+    {
+      "plane": "web_companion",
+      "plane_label": "Kids’ Web & App Companion Sites",
+      "direction": "bid_request",
+      "atype": "browser_device",
+      "match_method_mm": "unknown",
+      "occurrences": 174,
+      "distinct_ids_aggregate": 23
+    },
+    {
+      "plane": "web_benchmark",
+      "plane_label": "US Ad-Supported Web Benchmark",
+      "direction": "bid_request",
+      "atype": "person_level",
+      "match_method_mm": "unknown",
+      "occurrences": 92,
       "distinct_ids_aggregate": 3
     },
     {
@@ -54,37 +90,46 @@
     {
       "plane": "web_benchmark",
       "plane_label": "US Ad-Supported Web Benchmark",
-      "direction": "bid_request",
-      "atype": "browser_device",
-      "match_method_mm": "deterministic",
-      "occurrences": 58,
-      "distinct_ids_aggregate": 4
-    },
-    {
-      "plane": "web_companion",
-      "plane_label": "Kids’ Web & App Companion Sites",
-      "direction": "bid_request",
+      "direction": "win_notice",
       "atype": "browser_device",
       "match_method_mm": "unknown",
-      "occurrences": 13,
-      "distinct_ids_aggregate": 8
+      "occurrences": 42,
+      "distinct_ids_aggregate": 5
     },
     {
       "plane": "web_benchmark",
       "plane_label": "US Ad-Supported Web Benchmark",
       "direction": "bid_request",
-      "atype": "person_level",
+      "atype": "in_app_device",
       "match_method_mm": "unknown",
-      "occurrences": 10,
+      "occurrences": 22,
       "distinct_ids_aggregate": 1
     },
     {
       "plane": "web_benchmark",
       "plane_label": "US Ad-Supported Web Benchmark",
-      "direction": "bid_request",
+      "direction": "identity_reply",
       "atype": "person_level",
       "match_method_mm": "inference",
       "occurrences": 8,
+      "distinct_ids_aggregate": 7
+    },
+    {
+      "plane": "web_companion",
+      "plane_label": "Kids’ Web & App Companion Sites",
+      "direction": "identity_reply",
+      "atype": "person_level",
+      "match_method_mm": "inference",
+      "occurrences": 6,
+      "distinct_ids_aggregate": 6
+    },
+    {
+      "plane": "web_companion",
+      "plane_label": "Kids’ Web & App Companion Sites",
+      "direction": "win_notice",
+      "atype": "browser_device",
+      "match_method_mm": "unknown",
+      "occurrences": 2,
       "distinct_ids_aggregate": 1
     }
   ]
