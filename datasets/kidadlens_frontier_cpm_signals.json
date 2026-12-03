@@ -1,10 +1,10 @@
 {
   "schema": "kidadlens-public-dataset/kidadlens_frontier_cpm_signals/1",
-  "generated_utc": "2026-12-03T00:20:32Z",
+  "generated_utc": "2026-12-03T06:20:56Z",
   "privacy_boundary": "No individual impression data are released. Like Pew Research Center's public-use files, KidAdLens withholds raw impression logs, device traces, and personally identifiable records—publishing only verified aggregate app-, creative-, network-, and auction-level datasets ready for independent replication.",
   "source": "KidAdLens — University of Colorado Boulder (CMDI / APRD)",
   "license": "CC BY 4.0 (attribution required; zero commercial ad-targeting resale)",
-  "row_count": 9,
+  "row_count": 10,
   "fields": [
     "plane",
     "plane_label",
@@ -21,10 +21,10 @@
       "plane_label": "In-App Mobile (Kids’ Apps)",
       "slice_kind": "plane_overall",
       "slice_value": "all",
-      "bid_count": 95,
-      "distinct_targets": 14,
-      "median_cpm_usd": 0.4417,
-      "mean_cpm_usd": 2.1052
+      "bid_count": 101,
+      "distinct_targets": 15,
+      "median_cpm_usd": 0.459,
+      "mean_cpm_usd": 2.0558
     },
     {
       "plane": "in_app_mobile",
@@ -35,6 +35,16 @@
       "distinct_targets": 12,
       "median_cpm_usd": 0.4242,
       "mean_cpm_usd": 2.4049
+    },
+    {
+      "plane": "in_app_mobile",
+      "plane_label": "In-App Mobile (Kids’ Apps)",
+      "slice_kind": "child_flag_posture",
+      "slice_value": "child_on",
+      "bid_count": 6,
+      "distinct_targets": 1,
+      "median_cpm_usd": 1.7368,
+      "mean_cpm_usd": 1.2733
     },
     {
       "plane": "in_app_mobile",
@@ -51,60 +61,60 @@
       "plane_label": "US Ad-Supported Web Benchmark",
       "slice_kind": "plane_overall",
       "slice_value": "all",
-      "bid_count": 2045,
+      "bid_count": 3219,
       "distinct_targets": 8,
-      "median_cpm_usd": 0.2163,
-      "mean_cpm_usd": 0.64
+      "median_cpm_usd": 0.1856,
+      "mean_cpm_usd": 0.5701
     },
     {
       "plane": "web_benchmark",
       "plane_label": "US Ad-Supported Web Benchmark",
       "slice_kind": "child_flag_posture",
       "slice_value": "child_off",
-      "bid_count": 443,
+      "bid_count": 797,
       "distinct_targets": 7,
-      "median_cpm_usd": 0.36,
-      "mean_cpm_usd": 0.9127
+      "median_cpm_usd": 0.24,
+      "mean_cpm_usd": 0.7163
     },
     {
       "plane": "web_benchmark",
       "plane_label": "US Ad-Supported Web Benchmark",
       "slice_kind": "child_flag_posture",
       "slice_value": "omitted",
-      "bid_count": 1602,
+      "bid_count": 2422,
       "distinct_targets": 8,
-      "median_cpm_usd": 0.19,
-      "mean_cpm_usd": 0.5646
+      "median_cpm_usd": 0.1668,
+      "mean_cpm_usd": 0.522
     },
     {
       "plane": "web_companion",
       "plane_label": "Kids’ Web & App Companion Sites",
       "slice_kind": "plane_overall",
       "slice_value": "all",
-      "bid_count": 211,
+      "bid_count": 317,
       "distinct_targets": 4,
-      "median_cpm_usd": 0.028,
-      "mean_cpm_usd": 0.0792
+      "median_cpm_usd": 0.0296,
+      "mean_cpm_usd": 0.0863
     },
     {
       "plane": "web_companion",
       "plane_label": "Kids’ Web & App Companion Sites",
       "slice_kind": "child_flag_posture",
       "slice_value": "child_off",
-      "bid_count": 23,
-      "distinct_targets": 2,
-      "median_cpm_usd": 0.0858,
-      "mean_cpm_usd": 0.1014
+      "bid_count": 24,
+      "distinct_targets": 3,
+      "median_cpm_usd": 0.1079,
+      "mean_cpm_usd": 0.1043
     },
     {
       "plane": "web_companion",
       "plane_label": "Kids’ Web & App Companion Sites",
       "slice_kind": "child_flag_posture",
       "slice_value": "omitted",
-      "bid_count": 188,
+      "bid_count": 293,
       "distinct_targets": 4,
-      "median_cpm_usd": 0.028,
-      "mean_cpm_usd": 0.0764
+      "median_cpm_usd": 0.0294,
+      "mean_cpm_usd": 0.0849
     }
   ]
 }

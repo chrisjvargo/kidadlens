@@ -1,10 +1,10 @@
 {
   "schema": "kidadlens-public-dataset/kidadlens_verified_findings/1",
-  "generated_utc": "2026-12-03T00:20:32Z",
+  "generated_utc": "2026-12-03T06:20:56Z",
   "privacy_boundary": "No individual impression data are released. Like Pew Research Center's public-use files, KidAdLens withholds raw impression logs, device traces, and personally identifiable records—publishing only verified aggregate app-, creative-, network-, and auction-level datasets ready for independent replication.",
   "source": "KidAdLens — University of Colorado Boulder (CMDI / APRD)",
   "license": "CC BY 4.0 (attribution required; zero commercial ad-targeting resale)",
-  "row_count": 64,
+  "row_count": 65,
   "fields": [
     "card_id",
     "known_issue_id",
@@ -1099,6 +1099,27 @@
       "creative_sha256_prefix": "8812fc296f9981e2"
     },
     {
+      "card_id": "prog_b2e2939f0698",
+      "known_issue_id": "KI-001",
+      "brand": "Golden Wild Reels",
+      "advertiser_domain": "goldenwildreels.xin",
+      "harm_domain": "Gambling & Casinos",
+      "category": "Slot Cash Lure",
+      "age_gate": "17+",
+      "severity": "critical",
+      "apps_observed": "Amaze GO!™; Magic Sort!; Mahjong Blast",
+      "platforms": "android; ios",
+      "store_age_ratings": "12+; Everyone",
+      "ad_exchange": "AppLovin Exchange",
+      "buyer_dsp": "moloco.com",
+      "mediation_sdk": "AppLovin MAX v13",
+      "failure_mechanism": "SDK v13 removed child switch",
+      "responsible_party_short": "AppLovin + moloco.com",
+      "measured_cpm_usd": 1.365,
+      "verification_channel": "Verified Scale Match",
+      "creative_sha256_prefix": "b2e2939f0698eb02"
+    },
+    {
       "card_id": "prog_4fb94450575a",
       "known_issue_id": "KI-001",
       "brand": "New Policy 2026 Bait",
@@ -1136,7 +1157,7 @@
       "mediation_sdk": "AppLovin MAX v13",
       "failure_mechanism": "SDK v13 removed child switch",
       "responsible_party_short": "AppLovin + jampp.com",
-      "measured_cpm_usd": 0.0635,
+      "measured_cpm_usd": 0.0918,
       "verification_channel": "Verified Scale Match",
       "creative_sha256_prefix": "b7eedb71b21cbe0a"
     },

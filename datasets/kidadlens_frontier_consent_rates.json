@@ -1,10 +1,10 @@
 {
   "schema": "kidadlens-public-dataset/kidadlens_frontier_consent_rates/1",
-  "generated_utc": "2026-12-03T00:20:32Z",
+  "generated_utc": "2026-12-03T06:20:56Z",
   "privacy_boundary": "No individual impression data are released. Like Pew Research Center's public-use files, KidAdLens withholds raw impression logs, device traces, and personally identifiable records—publishing only verified aggregate app-, creative-, network-, and auction-level datasets ready for independent replication.",
   "source": "KidAdLens — University of Colorado Boulder (CMDI / APRD)",
   "license": "CC BY 4.0 (attribution required; zero commercial ad-targeting resale)",
-  "row_count": 7,
+  "row_count": 9,
   "fields": [
     "plane",
     "gdpr_signal_posture",
@@ -14,45 +14,57 @@
   "rows": [
     {
       "plane": "in_app_mobile",
+      "gdpr_signal_posture": "gdpr_0",
+      "requests_observed": 8,
+      "share_pct": 0.0
+    },
+    {
+      "plane": "in_app_mobile",
       "gdpr_signal_posture": "no_signal",
-      "requests_observed": 219335,
+      "requests_observed": 272999,
       "share_pct": 100.0
     },
     {
       "plane": "web_benchmark",
       "gdpr_signal_posture": "gdpr_0",
-      "requests_observed": 15939,
-      "share_pct": 20.76
+      "requests_observed": 27381,
+      "share_pct": 20.31
     },
     {
       "plane": "web_benchmark",
       "gdpr_signal_posture": "gdpr_1_no_tcstring",
-      "requests_observed": 863,
-      "share_pct": 1.12
+      "requests_observed": 1474,
+      "share_pct": 1.09
     },
     {
       "plane": "web_benchmark",
       "gdpr_signal_posture": "no_signal",
-      "requests_observed": 59962,
-      "share_pct": 78.11
+      "requests_observed": 105973,
+      "share_pct": 78.6
     },
     {
       "plane": "web_companion",
       "gdpr_signal_posture": "gdpr_0",
-      "requests_observed": 8736,
-      "share_pct": 18.81
+      "requests_observed": 10636,
+      "share_pct": 19.57
     },
     {
       "plane": "web_companion",
       "gdpr_signal_posture": "gdpr_1_no_tcstring",
-      "requests_observed": 442,
-      "share_pct": 0.95
+      "requests_observed": 476,
+      "share_pct": 0.88
     },
     {
       "plane": "web_companion",
       "gdpr_signal_posture": "no_signal",
-      "requests_observed": 37261,
-      "share_pct": 80.24
+      "requests_observed": 43228,
+      "share_pct": 79.55
+    },
+    {
+      "plane": "web_kids_developer",
+      "gdpr_signal_posture": "no_signal",
+      "requests_observed": 463,
+      "share_pct": 100.0
     }
   ]
 }
