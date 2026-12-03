@@ -2109,102 +2109,6 @@
     },
     {
       "ad_network": "AppLovin Exchange",
-      "adomain": "huuugegames.com",
-      "advertiser": {
-        "brand": "Huuuge Casino",
-        "domain": "huuugegames.com",
-        "raw_brand": "Huuuge Casino",
-        "subtitle": null
-      },
-      "apps": [
-        {
-          "app_title": "Amaze GO!™",
-          "icon": "img/apps/store1k/ios__com.oakever.arrows.webp",
-          "platform": "ios",
-          "publisher": "Oakever Games",
-          "receipt_file": "ios_com.oakever.arrows.json",
-          "store_age_rating": "12+",
-          "store_id": "com.oakever.arrows",
-          "verified_chains": 25
-        }
-      ],
-      "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
-      "brand": "Huuuge Casino",
-      "buyer_dsp": "moloco.com",
-      "byte_verified": true,
-      "capture_channel": "programmatic_byte_verified",
-      "card_id": "prog_c014b5b80cde",
-      "category_id": "A11_simulated_gambling",
-      "category_label": "Online Casino",
-      "coppa_fault_class": "ignored_by_exchange_dsp",
-      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
-      "delivery": {
-        "buyer_dsp": "moloco.com",
-        "cpm_usd": 18.5955,
-        "exchange": "AppLovin Exchange",
-        "exchange_short": "AppLovin",
-        "mediation": "AppLovin MAX v13",
-        "route_tokens": [
-          "MAX v13",
-          "AppLovin",
-          "moloco.com"
-        ]
-      },
-      "failure": {
-        "code": "SDK_SWITCH_REMOVED",
-        "fault_class": "ignored_by_exchange_dsp",
-        "known_issue_id": "KI-001",
-        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
-        "responsible_short": "AppLovin + moloco.com",
-        "short_label": "SDK v13 removed child switch",
-        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
-        "wire_fact": "aru omitted · code 2061 bypassed"
-      },
-      "harm": {
-        "age_gate": "18+",
-        "category_id": "A11_simulated_gambling",
-        "domain_id": "gambling",
-        "domain_label": "Gambling & Casinos",
-        "domain_short_label": "Gambling",
-        "severity": "critical",
-        "tone": "crimson",
-        "type_id": "online_casino",
-        "type_label": "Online Casino"
-      },
-      "headline": "Huuuge Casino (18+ Online Casino) in Amaze GO!™",
-      "image_path": "img/creatives/c014b5b80cde6f5b07fc98ed1b63527fd44a2f825285b09ce185a3fdc65868d4.jpg",
-      "known_issue_id": "KI-001",
-      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
-      "media": {
-        "aspect_ratio": 0.56,
-        "height": 1920,
-        "shape": "portrait",
-        "width": 1080
-      },
-      "newly_caught_stage2": true,
-      "observed_cpm_usd": 18.5955,
-      "provenance_label": "Verified Scale Match",
-      "raw_brand": "Huuuge Casino",
-      "sha256": "c014b5b80cde6f5b07fc98ed1b63527fd44a2f825285b09ce185a3fdc65868d4",
-      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
-      "technical_proof": {
-        "ad_format": "inter",
-        "ad_unit_id": "86c4fdff86f172d3",
-        "cdn_host": "cdn-f.adsmoloco.com",
-        "creative_id": "tWcZzhvoe4VgV5J9:i:Ij05MJvNo0EPnBRW",
-        "creative_sha256": "c014b5b80cde6f5b07fc98ed1b63527fd44a2f825285b09ce185a3fdc65868d4",
-        "dsp_id": "111434",
-        "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-02T11:07:14Z",
-        "response_sha256": "2882c9d2da2b3de7e4ac7a6424c0bc28f4a287d5b5a1a6c10dcf1c4b0d946a96",
-        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
-      },
-      "whats_broken": "Amaze GO!™ ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Huuuge Casino.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Amaze GO!™ (Oakever Games; AppLovin SDK v13) · Advertiser: Huuuge Casino",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Huuuge Casino (~$18.60 CPM)."
-    },
-    {
-      "ad_network": "AppLovin Exchange",
       "adomain": "spinxgames.com",
       "advertiser": {
         "brand": "Jackpot Crush",
@@ -2635,132 +2539,6 @@
       "whats_broken": "Amaze GO!™ and Smash Fest! ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for My Vegas Slots.",
       "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Amaze GO!™ and Smash Fest! (Flow Studio, Oakever Games; AppLovin SDK v13) · Advertiser: My Vegas Slots",
       "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won My Vegas Slots (~$1.52 CPM)."
-    },
-    {
-      "ad_network": "AppLovin Exchange",
-      "adomain": "oceanrichslotsgame.xin",
-      "advertiser": {
-        "brand": "Ocean Rich Slots",
-        "domain": "oceanrichslotsgame.xin",
-        "raw_brand": "Ocean Rich Slots",
-        "subtitle": null
-      },
-      "apps": [
-        {
-          "app_title": "Magic Sort!",
-          "icon": "img/apps/store1k/android__com.grandgames.magicsort.webp",
-          "platform": "android",
-          "publisher": "Grand Games",
-          "receipt_file": "android_com.grandgames.magicsort.json",
-          "store_age_rating": "Everyone",
-          "store_id": "com.grandgames.magicsort",
-          "verified_chains": 25
-        },
-        {
-          "app_title": "Amaze GO!™",
-          "icon": "img/apps/store1k/ios__com.oakever.arrows.webp",
-          "platform": "ios",
-          "publisher": "Oakever Games",
-          "receipt_file": "ios_com.oakever.arrows.json",
-          "store_age_rating": "12+",
-          "store_id": "com.oakever.arrows",
-          "verified_chains": 25
-        },
-        {
-          "app_title": "Mahjong Blast",
-          "icon": "img/apps/store1k/ios__com.nebula.mahjongtile.ios.webp",
-          "platform": "ios",
-          "publisher": "Nebula Games",
-          "receipt_file": "ios_com.nebula.mahjongtile.ios.json",
-          "store_age_rating": "12+",
-          "store_id": "com.nebula.mahjongtile.ios",
-          "verified_chains": 10
-        },
-        {
-          "app_title": "Smash Fest!",
-          "icon": "img/apps/store1k/ios__com.flow.cannon-ball.webp",
-          "platform": "ios",
-          "publisher": "Flow Studio",
-          "receipt_file": "ios_com.flow.cannon-ball.json",
-          "store_age_rating": "4+",
-          "store_id": "com.flow.cannon-ball",
-          "verified_chains": 16
-        }
-      ],
-      "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
-      "brand": "Ocean Rich Slots",
-      "buyer_dsp": "moloco.com",
-      "byte_verified": true,
-      "capture_channel": "programmatic_byte_verified",
-      "card_id": "prog_e2bcf863caa6",
-      "category_id": "A11_simulated_gambling",
-      "category_label": "Online Casino",
-      "coppa_fault_class": "ignored_by_exchange_dsp",
-      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
-      "delivery": {
-        "buyer_dsp": "moloco.com",
-        "cpm_usd": 0.7717,
-        "exchange": "AppLovin Exchange",
-        "exchange_short": "AppLovin",
-        "mediation": "AppLovin MAX v13",
-        "route_tokens": [
-          "MAX v13",
-          "AppLovin",
-          "moloco.com"
-        ]
-      },
-      "failure": {
-        "code": "SDK_SWITCH_REMOVED",
-        "fault_class": "ignored_by_exchange_dsp",
-        "known_issue_id": "KI-001",
-        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
-        "responsible_short": "AppLovin + moloco.com",
-        "short_label": "SDK v13 removed child switch",
-        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
-        "wire_fact": "aru omitted · code 2061 bypassed"
-      },
-      "harm": {
-        "age_gate": "18+",
-        "category_id": "A11_simulated_gambling",
-        "domain_id": "gambling",
-        "domain_label": "Gambling & Casinos",
-        "domain_short_label": "Gambling",
-        "severity": "critical",
-        "tone": "crimson",
-        "type_id": "online_casino",
-        "type_label": "Online Casino"
-      },
-      "headline": "Ocean Rich Slots (18+ Online Casino) in Magic Sort!, Amaze GO!™, and 2 more",
-      "image_path": "img/creatives/e2bcf863caa6976394cfe3a59e7bfd510472a095af0dc0d6ce208d27b3c8849c.jpg",
-      "known_issue_id": "KI-001",
-      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
-      "media": {
-        "aspect_ratio": 6.4,
-        "height": 50,
-        "shape": "banner",
-        "width": 320
-      },
-      "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.7717,
-      "provenance_label": "Verified Scale Match",
-      "raw_brand": "Ocean Rich Slots",
-      "sha256": "e2bcf863caa6976394cfe3a59e7bfd510472a095af0dc0d6ce208d27b3c8849c",
-      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
-      "technical_proof": {
-        "ad_format": "inter",
-        "ad_unit_id": "dedbcf920b0a69bf",
-        "cdn_host": "cdn-f.adsmoloco.com",
-        "creative_id": "EpzI2RbZf4qYG1Bm:i:aIq4SpQRretPa0vA",
-        "creative_sha256": "e2bcf863caa6976394cfe3a59e7bfd510472a095af0dc0d6ce208d27b3c8849c",
-        "dsp_id": "111434",
-        "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-01T13:23:56Z",
-        "response_sha256": "7bec56dc681cdbab231f8c42adf155ada691b8aa9fb04fb9aada133947bf14b5",
-        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
-      },
-      "whats_broken": "Magic Sort!, Amaze GO!™, and 2 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Ocean Rich Slots.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Magic Sort!, Amaze GO!™, and 2 more (Flow Studio, Grand Games; AppLovin SDK v13) · Advertiser: Ocean Rich Slots",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Ocean Rich Slots (~$0.77 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -3251,304 +3029,6 @@
       "whats_broken": "Mahjong Blast ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Slots Game.",
       "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Mahjong Blast (Nebula Games; AppLovin SDK v13) · Advertiser: Slots Game",
       "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Slots Game (~$66.21 CPM)."
-    },
-    {
-      "ad_network": "AppLovin Exchange",
-      "adomain": "spinxgames.com",
-      "advertiser": {
-        "brand": "SpinX Casino Slots",
-        "domain": "spinxgames.com",
-        "raw_brand": "SpinX Casino Slots",
-        "subtitle": null
-      },
-      "apps": [
-        {
-          "app_title": "Amaze GO!™",
-          "icon": "img/apps/store1k/ios__com.oakever.arrows.webp",
-          "platform": "ios",
-          "publisher": "Oakever Games",
-          "receipt_file": "ios_com.oakever.arrows.json",
-          "store_age_rating": "12+",
-          "store_id": "com.oakever.arrows",
-          "verified_chains": 25
-        },
-        {
-          "app_title": "Smash Fest!",
-          "icon": "img/apps/store1k/ios__com.flow.cannon-ball.webp",
-          "platform": "ios",
-          "publisher": "Flow Studio",
-          "receipt_file": "ios_com.flow.cannon-ball.json",
-          "store_age_rating": "4+",
-          "store_id": "com.flow.cannon-ball",
-          "verified_chains": 16
-        }
-      ],
-      "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
-      "brand": "SpinX Casino Slots",
-      "buyer_dsp": "moloco.com",
-      "byte_verified": true,
-      "capture_channel": "programmatic_byte_verified",
-      "card_id": "prog_c2426cb937cf",
-      "category_id": "A11_simulated_gambling",
-      "category_label": "Online Casino",
-      "coppa_fault_class": "ignored_by_exchange_dsp",
-      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
-      "delivery": {
-        "buyer_dsp": "moloco.com",
-        "cpm_usd": 0.6322,
-        "exchange": "AppLovin Exchange",
-        "exchange_short": "AppLovin",
-        "mediation": "AppLovin MAX v13",
-        "route_tokens": [
-          "MAX v13",
-          "AppLovin",
-          "moloco.com"
-        ]
-      },
-      "failure": {
-        "code": "SDK_SWITCH_REMOVED",
-        "fault_class": "ignored_by_exchange_dsp",
-        "known_issue_id": "KI-001",
-        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
-        "responsible_short": "AppLovin + moloco.com",
-        "short_label": "SDK v13 removed child switch",
-        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
-        "wire_fact": "aru omitted · code 2061 bypassed"
-      },
-      "harm": {
-        "age_gate": "18+",
-        "category_id": "A11_simulated_gambling",
-        "domain_id": "gambling",
-        "domain_label": "Gambling & Casinos",
-        "domain_short_label": "Gambling",
-        "severity": "critical",
-        "tone": "crimson",
-        "type_id": "online_casino",
-        "type_label": "Online Casino"
-      },
-      "headline": "SpinX Casino Slots (18+ Online Casino) in Amaze GO!™ and Smash Fest!",
-      "image_path": "img/creatives/c2426cb937cf23a45287374d670aa4fd07d5fdc4b32e39cc958805baae389c0a.jpg",
-      "known_issue_id": "KI-001",
-      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
-      "media": {
-        "aspect_ratio": 6.4,
-        "height": 50,
-        "shape": "banner",
-        "width": 320
-      },
-      "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.6322,
-      "provenance_label": "Verified Scale Match",
-      "raw_brand": "SpinX Casino Slots",
-      "sha256": "c2426cb937cf23a45287374d670aa4fd07d5fdc4b32e39cc958805baae389c0a",
-      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
-      "technical_proof": {
-        "ad_format": "inter",
-        "ad_unit_id": "dedbcf920b0a69bf",
-        "cdn_host": "cdn-f.adsmoloco.com",
-        "creative_id": "HBn6Tx3i7HrrlET9:i:uxMkZDAyiBjwhE30",
-        "creative_sha256": "c2426cb937cf23a45287374d670aa4fd07d5fdc4b32e39cc958805baae389c0a",
-        "dsp_id": "111434",
-        "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-02T07:11:35Z",
-        "response_sha256": "1f799b95dd7a47276b359b9ae4cfe49dacc3532f889b288e9b452d9f0d66e939",
-        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
-      },
-      "whats_broken": "Amaze GO!™ and Smash Fest! ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for SpinX Casino Slots.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Amaze GO!™ and Smash Fest! (Flow Studio, Oakever Games; AppLovin SDK v13) · Advertiser: SpinX Casino Slots",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won SpinX Casino Slots (~$0.63 CPM)."
-    },
-    {
-      "ad_network": "AppLovin Exchange",
-      "adomain": "spinxgames.com",
-      "advertiser": {
-        "brand": "SpinX Casino Slots",
-        "domain": "spinxgames.com",
-        "raw_brand": "SpinX Casino Slots",
-        "subtitle": null
-      },
-      "apps": [
-        {
-          "app_title": "Amaze GO!™",
-          "icon": "img/apps/store1k/ios__com.oakever.arrows.webp",
-          "platform": "ios",
-          "publisher": "Oakever Games",
-          "receipt_file": "ios_com.oakever.arrows.json",
-          "store_age_rating": "12+",
-          "store_id": "com.oakever.arrows",
-          "verified_chains": 25
-        }
-      ],
-      "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
-      "brand": "SpinX Casino Slots",
-      "buyer_dsp": "moloco.com",
-      "byte_verified": true,
-      "capture_channel": "programmatic_byte_verified",
-      "card_id": "prog_70bb34105fda",
-      "category_id": "A11_simulated_gambling",
-      "category_label": "Online Casino",
-      "coppa_fault_class": "ignored_by_exchange_dsp",
-      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
-      "delivery": {
-        "buyer_dsp": "moloco.com",
-        "cpm_usd": 1.9335,
-        "exchange": "AppLovin Exchange",
-        "exchange_short": "AppLovin",
-        "mediation": "AppLovin MAX v13",
-        "route_tokens": [
-          "MAX v13",
-          "AppLovin",
-          "moloco.com"
-        ]
-      },
-      "failure": {
-        "code": "SDK_SWITCH_REMOVED",
-        "fault_class": "ignored_by_exchange_dsp",
-        "known_issue_id": "KI-001",
-        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
-        "responsible_short": "AppLovin + moloco.com",
-        "short_label": "SDK v13 removed child switch",
-        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
-        "wire_fact": "aru omitted · code 2061 bypassed"
-      },
-      "harm": {
-        "age_gate": "18+",
-        "category_id": "A11_simulated_gambling",
-        "domain_id": "gambling",
-        "domain_label": "Gambling & Casinos",
-        "domain_short_label": "Gambling",
-        "severity": "critical",
-        "tone": "crimson",
-        "type_id": "online_casino",
-        "type_label": "Online Casino"
-      },
-      "headline": "SpinX Casino Slots (18+ Online Casino) in Amaze GO!™",
-      "image_path": "img/creatives/70bb34105fdac42e218783713cdf90c7fb19751a8d311935b81bde4546cb01f4.jpg",
-      "known_issue_id": "KI-001",
-      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
-      "media": {
-        "aspect_ratio": 6.4,
-        "height": 50,
-        "shape": "banner",
-        "width": 320
-      },
-      "newly_caught_stage2": true,
-      "observed_cpm_usd": 1.9335,
-      "provenance_label": "Verified Scale Match",
-      "raw_brand": "SpinX Casino Slots",
-      "sha256": "70bb34105fdac42e218783713cdf90c7fb19751a8d311935b81bde4546cb01f4",
-      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
-      "technical_proof": {
-        "ad_format": "inter",
-        "ad_unit_id": "3b6c5ffa998e1375",
-        "cdn_host": "cdn-f.adsmoloco.com",
-        "creative_id": "HBn6Tx3i7HrrlET9:i:L8SG75bN4zw1JfPc",
-        "creative_sha256": "70bb34105fdac42e218783713cdf90c7fb19751a8d311935b81bde4546cb01f4",
-        "dsp_id": "111434",
-        "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-11-29T21:59:27Z",
-        "response_sha256": "65c65ca0a5cfa8ebe4d1bf18aa545f19730b0f98a4f460677fb1a855086822cd",
-        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
-      },
-      "whats_broken": "Amaze GO!™ ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for SpinX Casino Slots.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Amaze GO!™ (Oakever Games; AppLovin SDK v13) · Advertiser: SpinX Casino Slots",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won SpinX Casino Slots (~$1.93 CPM)."
-    },
-    {
-      "ad_network": "AppLovin Exchange",
-      "adomain": "spinxgames.com",
-      "advertiser": {
-        "brand": "SpinX Casino Slots",
-        "domain": "spinxgames.com",
-        "raw_brand": "SpinX Casino Slots",
-        "subtitle": null
-      },
-      "apps": [
-        {
-          "app_title": "Smash Fest!",
-          "icon": "img/apps/store1k/ios__com.flow.cannon-ball.webp",
-          "platform": "ios",
-          "publisher": "Flow Studio",
-          "receipt_file": "ios_com.flow.cannon-ball.json",
-          "store_age_rating": "4+",
-          "store_id": "com.flow.cannon-ball",
-          "verified_chains": 16
-        }
-      ],
-      "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
-      "brand": "SpinX Casino Slots",
-      "buyer_dsp": "moloco.com",
-      "byte_verified": true,
-      "capture_channel": "programmatic_byte_verified",
-      "card_id": "prog_2ea345865fbb",
-      "category_id": "A11_simulated_gambling",
-      "category_label": "Online Casino",
-      "coppa_fault_class": "ignored_by_exchange_dsp",
-      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
-      "delivery": {
-        "buyer_dsp": "moloco.com",
-        "cpm_usd": 1.9852,
-        "exchange": "AppLovin Exchange",
-        "exchange_short": "AppLovin",
-        "mediation": "AppLovin MAX v13",
-        "route_tokens": [
-          "MAX v13",
-          "AppLovin",
-          "moloco.com"
-        ]
-      },
-      "failure": {
-        "code": "SDK_SWITCH_REMOVED",
-        "fault_class": "ignored_by_exchange_dsp",
-        "known_issue_id": "KI-001",
-        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
-        "responsible_short": "AppLovin + moloco.com",
-        "short_label": "SDK v13 removed child switch",
-        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
-        "wire_fact": "aru omitted · code 2061 bypassed"
-      },
-      "harm": {
-        "age_gate": "18+",
-        "category_id": "A11_simulated_gambling",
-        "domain_id": "gambling",
-        "domain_label": "Gambling & Casinos",
-        "domain_short_label": "Gambling",
-        "severity": "critical",
-        "tone": "crimson",
-        "type_id": "online_casino",
-        "type_label": "Online Casino"
-      },
-      "headline": "SpinX Casino Slots (18+ Online Casino) in Smash Fest!",
-      "image_path": "img/creatives/2ea345865fbbec70674b647b249c86744e3ced6b41af66ffc9667bbf56463a6d.jpg",
-      "known_issue_id": "KI-001",
-      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
-      "media": {
-        "aspect_ratio": 6.4,
-        "height": 50,
-        "shape": "banner",
-        "width": 320
-      },
-      "newly_caught_stage2": true,
-      "observed_cpm_usd": 1.9852,
-      "provenance_label": "Verified Scale Match",
-      "raw_brand": "SpinX Casino Slots",
-      "sha256": "2ea345865fbbec70674b647b249c86744e3ced6b41af66ffc9667bbf56463a6d",
-      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
-      "technical_proof": {
-        "ad_format": "inter",
-        "ad_unit_id": "dedbcf920b0a69bf",
-        "cdn_host": "cdn-f.adsmoloco.com",
-        "creative_id": "HBn6Tx3i7HrrlET9:i:wJv6lXspKthV8PFK",
-        "creative_sha256": "2ea345865fbbec70674b647b249c86744e3ced6b41af66ffc9667bbf56463a6d",
-        "dsp_id": "111434",
-        "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-01T23:00:12Z",
-        "response_sha256": "20e43c10b09d26b226fde7016aabcc0eeb4a80a2519078a757cb7ee7cc53b20d",
-        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
-      },
-      "whats_broken": "Smash Fest! ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for SpinX Casino Slots.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Smash Fest! (Flow Studio; AppLovin SDK v13) · Advertiser: SpinX Casino Slots",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won SpinX Casino Slots (~$1.99 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -5061,238 +4541,6 @@
     },
     {
       "ad_network": "AppLovin Exchange",
-      "adomain": "oceanrichslotsgame.xin",
-      "advertiser": {
-        "brand": "Golden Wild Reels",
-        "domain": "oceanrichslotsgame.xin",
-        "raw_brand": "Golden Wild Reels",
-        "subtitle": "“Tap Here to Get $50” lure"
-      },
-      "apps": [
-        {
-          "app_title": "Magic Sort!",
-          "icon": "img/apps/store1k/android__com.grandgames.magicsort.webp",
-          "platform": "android",
-          "publisher": "Grand Games",
-          "receipt_file": "android_com.grandgames.magicsort.json",
-          "store_age_rating": "Everyone",
-          "store_id": "com.grandgames.magicsort",
-          "verified_chains": 25
-        },
-        {
-          "app_title": "Mahjong Blast",
-          "icon": "img/apps/store1k/ios__com.nebula.mahjongtile.ios.webp",
-          "platform": "ios",
-          "publisher": "Nebula Games",
-          "receipt_file": "ios_com.nebula.mahjongtile.ios.json",
-          "store_age_rating": "12+",
-          "store_id": "com.nebula.mahjongtile.ios",
-          "verified_chains": 10
-        },
-        {
-          "app_title": "Amaze GO!™",
-          "icon": "img/apps/store1k/ios__com.oakever.arrows.webp",
-          "platform": "ios",
-          "publisher": "Oakever Games",
-          "receipt_file": "ios_com.oakever.arrows.json",
-          "store_age_rating": "12+",
-          "store_id": "com.oakever.arrows",
-          "verified_chains": 25
-        }
-      ],
-      "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
-      "brand": "Golden Wild Reels",
-      "buyer_dsp": "moloco.com",
-      "byte_verified": true,
-      "capture_channel": "programmatic_byte_verified",
-      "card_id": "prog_8812fc296f99",
-      "category_id": "A13_deceptive_scam",
-      "category_label": "Slot Cash Lure",
-      "coppa_fault_class": "ignored_by_exchange_dsp",
-      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
-      "delivery": {
-        "buyer_dsp": "moloco.com",
-        "cpm_usd": 0.5903,
-        "exchange": "AppLovin Exchange",
-        "exchange_short": "AppLovin",
-        "mediation": "AppLovin MAX v13",
-        "route_tokens": [
-          "MAX v13",
-          "AppLovin",
-          "moloco.com"
-        ]
-      },
-      "failure": {
-        "code": "SDK_SWITCH_REMOVED",
-        "fault_class": "ignored_by_exchange_dsp",
-        "known_issue_id": "KI-001",
-        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
-        "responsible_short": "AppLovin + moloco.com",
-        "short_label": "SDK v13 removed child switch",
-        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
-        "wire_fact": "aru omitted · code 2061 bypassed"
-      },
-      "harm": {
-        "age_gate": "17+",
-        "category_id": "A13_deceptive_scam",
-        "domain_id": "gambling",
-        "domain_label": "Gambling & Casinos",
-        "domain_short_label": "Gambling",
-        "severity": "critical",
-        "tone": "crimson",
-        "type_id": "slot_cash_lure",
-        "type_label": "Slot Cash Lure"
-      },
-      "headline": "Golden Wild Reels (17+ Slot Cash Lure) in Magic Sort!, Mahjong Blast, and 1 more",
-      "image_path": "img/creatives/8812fc296f9981e24731c85986bcf1801500b00d34fc0faa45524472ff1be675.jpg",
-      "known_issue_id": "KI-001",
-      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
-      "media": {
-        "aspect_ratio": 6.4,
-        "height": 50,
-        "shape": "banner",
-        "width": 320
-      },
-      "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.5903,
-      "provenance_label": "Verified Scale Match",
-      "raw_brand": "Golden Wild Reels",
-      "sha256": "8812fc296f9981e24731c85986bcf1801500b00d34fc0faa45524472ff1be675",
-      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
-      "technical_proof": {
-        "ad_format": "inter",
-        "ad_unit_id": "3b6c5ffa998e1375",
-        "cdn_host": "cdn-f.adsmoloco.com",
-        "creative_id": "EpzI2RbZf4qYG1Bm:i:D7fz9wt42A187o1t",
-        "creative_sha256": "8812fc296f9981e24731c85986bcf1801500b00d34fc0faa45524472ff1be675",
-        "dsp_id": "111434",
-        "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-11-29T10:45:30Z",
-        "response_sha256": "8e0ed2964c49e326e71aa86887b93914828e08d6fe145b92626fdcf56850bf6d",
-        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
-      },
-      "whats_broken": "Magic Sort!, Mahjong Blast, and 1 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Golden Wild Reels.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Magic Sort!, Mahjong Blast, and 1 more (Grand Games, Nebula Games; AppLovin SDK v13) · Advertiser: Golden Wild Reels",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Golden Wild Reels (~$0.59 CPM)."
-    },
-    {
-      "ad_network": "AppLovin Exchange",
-      "adomain": "goldenwildreels.xin",
-      "advertiser": {
-        "brand": "Golden Wild Reels",
-        "domain": "goldenwildreels.xin",
-        "raw_brand": "Golden Wild Reels",
-        "subtitle": "“Tap Here to Get $50” lure"
-      },
-      "apps": [
-        {
-          "app_title": "Amaze GO!™",
-          "icon": "img/apps/store1k/ios__com.oakever.arrows.webp",
-          "platform": "ios",
-          "publisher": "Oakever Games",
-          "receipt_file": "ios_com.oakever.arrows.json",
-          "store_age_rating": "12+",
-          "store_id": "com.oakever.arrows",
-          "verified_chains": 25
-        },
-        {
-          "app_title": "Magic Sort!",
-          "icon": "img/apps/store1k/android__com.grandgames.magicsort.webp",
-          "platform": "android",
-          "publisher": "Grand Games",
-          "receipt_file": "android_com.grandgames.magicsort.json",
-          "store_age_rating": "Everyone",
-          "store_id": "com.grandgames.magicsort",
-          "verified_chains": 25
-        },
-        {
-          "app_title": "Mahjong Blast",
-          "icon": "img/apps/store1k/ios__com.nebula.mahjongtile.ios.webp",
-          "platform": "ios",
-          "publisher": "Nebula Games",
-          "receipt_file": "ios_com.nebula.mahjongtile.ios.json",
-          "store_age_rating": "12+",
-          "store_id": "com.nebula.mahjongtile.ios",
-          "verified_chains": 10
-        }
-      ],
-      "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
-      "brand": "Golden Wild Reels",
-      "buyer_dsp": "moloco.com",
-      "byte_verified": true,
-      "capture_channel": "programmatic_byte_verified",
-      "card_id": "prog_b2e2939f0698",
-      "category_id": "A13_deceptive_scam",
-      "category_label": "Slot Cash Lure",
-      "coppa_fault_class": "ignored_by_exchange_dsp",
-      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
-      "delivery": {
-        "buyer_dsp": "moloco.com",
-        "cpm_usd": 1.365,
-        "exchange": "AppLovin Exchange",
-        "exchange_short": "AppLovin",
-        "mediation": "AppLovin MAX v13",
-        "route_tokens": [
-          "MAX v13",
-          "AppLovin",
-          "moloco.com"
-        ]
-      },
-      "failure": {
-        "code": "SDK_SWITCH_REMOVED",
-        "fault_class": "ignored_by_exchange_dsp",
-        "known_issue_id": "KI-001",
-        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
-        "responsible_short": "AppLovin + moloco.com",
-        "short_label": "SDK v13 removed child switch",
-        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
-        "wire_fact": "aru omitted · code 2061 bypassed"
-      },
-      "harm": {
-        "age_gate": "17+",
-        "category_id": "A13_deceptive_scam",
-        "domain_id": "gambling",
-        "domain_label": "Gambling & Casinos",
-        "domain_short_label": "Gambling",
-        "severity": "critical",
-        "tone": "crimson",
-        "type_id": "slot_cash_lure",
-        "type_label": "Slot Cash Lure"
-      },
-      "headline": "Golden Wild Reels (17+ Slot Cash Lure) in Amaze GO!™, Magic Sort!, and 1 more",
-      "image_path": "img/creatives/b2e2939f0698eb025b84b699d900601f03086dcba714a55fbe27358b0c539bea.jpg",
-      "known_issue_id": "KI-001",
-      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
-      "media": {
-        "aspect_ratio": 6.4,
-        "height": 50,
-        "shape": "banner",
-        "width": 320
-      },
-      "newly_caught_stage2": true,
-      "observed_cpm_usd": 1.365,
-      "provenance_label": "Verified Scale Match",
-      "raw_brand": "Golden Wild Reels",
-      "sha256": "b2e2939f0698eb025b84b699d900601f03086dcba714a55fbe27358b0c539bea",
-      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
-      "technical_proof": {
-        "ad_format": "inter",
-        "ad_unit_id": "02b19a8525d21a36",
-        "cdn_host": "cdn-f.adsmoloco.com",
-        "creative_id": "Ipo7tuJPnFSDGaNz:i:yuEvnU7AlytVdqrk",
-        "creative_sha256": "b2e2939f0698eb025b84b699d900601f03086dcba714a55fbe27358b0c539bea",
-        "dsp_id": "111434",
-        "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-11-30T02:13:16Z",
-        "response_sha256": "a225527e950143ec62e62a68ba9a1bab30ddb73566affa058260dc23f8645cd1",
-        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
-      },
-      "whats_broken": "Amaze GO!™, Magic Sort!, and 1 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Golden Wild Reels.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Amaze GO!™, Magic Sort!, and 1 more (Grand Games, Nebula Games; AppLovin SDK v13) · Advertiser: Golden Wild Reels",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Golden Wild Reels (~$1.36 CPM)."
-    },
-    {
-      "ad_network": "AppLovin Exchange",
       "adomain": "",
       "advertiser": {
         "brand": "New Policy 2026 Bait",
@@ -5479,7 +4727,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "jampp.com",
-        "cpm_usd": 0.0918,
+        "cpm_usd": 0.1023,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -5521,7 +4769,7 @@
         "width": 640
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.0918,
+      "observed_cpm_usd": 0.1023,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Sezzle",
       "sha256": "b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2",
@@ -5529,13 +4777,13 @@
       "technical_proof": {
         "creative_id": "6860555",
         "creative_sha256": "b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2",
-        "reproduced_utc": "2026-12-03T06:20:44Z",
-        "response_sha256": "c5d6a9dc06ac78fa3481e50f2fd396d8ca0660bce9e61ad9e0062b0930459019",
+        "reproduced_utc": "2026-12-03T12:22:13Z",
+        "response_sha256": "d110369ad8071b68bafd082f11cc44b51359c24e0007817355319b0ac402b414",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
       "whats_broken": "Smash Fest! and Meowdoku: Brain Puzzle Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let jampp.com buy the slot for Sezzle.",
       "who_is_responsible": "Primary Blame: AppLovin Exchange & jampp.com · Host App: Smash Fest! and Meowdoku: Brain Puzzle Games (Flow Studio, Oakever Games; AppLovin SDK v13) · Advertiser: Sezzle",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, jampp.com won Sezzle (~$0.09 CPM)."
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, jampp.com won Sezzle (~$0.10 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -6510,21 +5758,21 @@
       "why_it_happened": "Decrypted traffic shows Subway Surfers routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
     }
   ],
-  "generated_utc": "2026-12-03T06:20:45Z",
+  "generated_utc": "2026-12-03T12:22:15Z",
   "policy": "verify_it_or_out_byte_for_byte",
   "schema": "kidadlens-reconciled-public-cards/2",
   "summary": {
     "distinct_apps_affected": 12,
-    "newly_caught_stage2_cards": 50,
-    "programmatic_byte_verified_cards": 53,
+    "newly_caught_stage2_cards": 43,
+    "programmatic_byte_verified_cards": 46,
     "quarantined_unverified_cards": 27,
-    "total_published_cards": 65,
+    "total_published_cards": 58,
     "virtualized_in_game_cards": 12
   },
   "taxonomy": {
     "harm_domains": [
       {
-        "count": 42,
+        "count": 35,
         "id": "gambling",
         "label": "Gambling & Casinos",
         "short_label": "Gambling",
@@ -6561,7 +5809,7 @@
     ],
     "known_issues": [
       {
-        "count": 53,
+        "count": 46,
         "id": "KI-001",
         "label": "SDK v13 removed child switch",
         "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
