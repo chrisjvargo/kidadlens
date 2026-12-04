@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-known-issues/1",
-  "generated_utc": "2026-12-04T19:47:24Z",
+  "generated_utc": "2026-12-04T23:37:10Z",
   "public_base_url": "https://chrisjvargo.com/kidadlens",
   "source_schemas": {
     "vendor_forensics": "kidadlens-vendor-forensics-public/1",
@@ -11,20 +11,20 @@
     "total_known_issues": 3,
     "published_stories": 3,
     "active_investigations": 0,
-    "total_reconciled_cards": 105,
-    "mapped_reconciled_cards": 105,
+    "total_reconciled_cards": 107,
+    "mapped_reconciled_cards": 107,
     "unmapped_reconciled_cards": 0,
-    "total_network_chains": 174,
-    "mapped_network_chains": 174,
+    "total_network_chains": 177,
+    "mapped_network_chains": 177,
     "cards_by_issue": {
       "KI-001": 91,
       "KI-002": 10,
-      "KI-003": 4
+      "KI-003": 6
     },
     "chains_by_issue": {
-      "KI-001": 160,
+      "KI-001": 161,
       "KI-002": 10,
-      "KI-003": 4
+      "KI-003": 6
     }
   },
   "card_to_issue": {
@@ -804,6 +804,14 @@
       "issue_title": "Why Google’s Child-Safety Switch Still Leaks Trackers and Explicit Ads",
       "story_url": "stories.html#story-003-toddler-apps-google-admob-child-flags"
     },
+    "virt_846158faa386": {
+      "issue_id": "KI-003",
+      "story_slug": "story-003-toddler-apps-google-admob-child-flags",
+      "status": "published_story",
+      "fault_label": "Child Flag Dropped or Ignored · Persistent Firebase IDs & Explicit Leaks",
+      "issue_title": "Why Google’s Child-Safety Switch Still Leaks Trackers and Explicit Ads",
+      "story_url": "stories.html#story-003-toddler-apps-google-admob-child-flags"
+    },
     "virt_27a5ac32b2fa": {
       "issue_id": "KI-003",
       "story_slug": "story-003-toddler-apps-google-admob-child-flags",
@@ -867,6 +875,14 @@
       "fault_label": "SDK Defaults False · Gateway Ignores Child Flags · Open DSPs Bid Casino Ads",
       "issue_title": "How Unity’s Ad Gateway Routes Kids’ Games Into Adult Auctions",
       "story_url": "stories.html#story-002-unity-levelplay-non-coppa-routing"
+    },
+    "virt_734cf09a246f": {
+      "issue_id": "KI-003",
+      "story_slug": "story-003-toddler-apps-google-admob-child-flags",
+      "status": "published_story",
+      "fault_label": "Child Flag Dropped or Ignored · Persistent Firebase IDs & Explicit Leaks",
+      "issue_title": "Why Google’s Child-Safety Switch Still Leaks Trackers and Explicit Ads",
+      "story_url": "stories.html#story-003-toddler-apps-google-admob-child-flags"
     }
   },
   "chain_to_issue": {
@@ -896,12 +912,12 @@
     "ch:prog_aaacb0183b55:com.flow.cannon-ball": "KI-001",
     "ch:prog_823b2238f40a:com.oakever.arrows": "KI-001",
     "ch:prog_aeafeeb37135:com.oakever.arrows": "KI-001",
-    "ch:prog_4fb94450575a:com.oakever.meowdoku": "KI-001",
     "ch:prog_3c21e41c90a8:com.oakever.arrows": "KI-001",
+    "ch:prog_4fb94450575a:com.oakever.meowdoku": "KI-001",
     "ch:virt_af0da193b2ed:com.kiloo.subwaysurf": "KI-002",
+    "ch:prog_c4e8c895e2f2:com.momwillbeproud.artworkout.v3": "KI-001",
     "ch:prog_bfee9d63d8dd:com.flow.cannon-ball": "KI-001",
     "ch:prog_80424b6ab192:com.vitastudio.mahjong": "KI-001",
-    "ch:prog_c4e8c895e2f2:com.momwillbeproud.artworkout.v3": "KI-001",
     "ch:prog_4fb94450575a:com.blockpuzzle.us.ios": "KI-001",
     "ch:prog_aaacb0183b55:com.vitastudio.mahjong": "KI-001",
     "ch:prog_35c27f2aa57c:com.nebula.mahjongtile.ios": "KI-001",
@@ -915,17 +931,17 @@
     "ch:prog_9040ab564294:com.oakever.arrows": "KI-001",
     "ch:prog_401d3a655390:com.nebula.mahjongtile.ios": "KI-001",
     "ch:prog_4fb94450575a:com.momwillbeproud.artworkout.v3": "KI-001",
+    "ch:prog_e2bcf863caa6:com.nebula.mahjongtile.ios": "KI-001",
     "ch:prog_4fb94450575a:com.grandgames.catblockjam": "KI-001",
     "ch:prog_446047b4f599:com.flow.cannon-ball": "KI-001",
     "ch:prog_596362f7cb9d:com.easybrain.sudoku": "KI-001",
     "ch:prog_80424b6ab192:com.flow.cannon-ball": "KI-001",
-    "ch:prog_e2bcf863caa6:com.nebula.mahjongtile.ios": "KI-001",
     "ch:prog_bfee9d63d8dd:com.grandgames.magicsort": "KI-001",
     "ch:prog_4fb94450575a:com.oakever.arrows": "KI-001",
     "ch:prog_9f04faaad319:com.oakever.arrows": "KI-001",
     "ch:prog_67c6e7dae7b2:com.oakever.arrows": "KI-001",
-    "ch:prog_d0e0e6e8911e:com.flow.cannon-ball": "KI-001",
     "ch:prog_e2bcf863caa6:com.flow.cannon-ball": "KI-001",
+    "ch:prog_d0e0e6e8911e:com.flow.cannon-ball": "KI-001",
     "ch:prog_aaacb0183b55:com.oakever.arrows": "KI-001",
     "ch:virt_4554fb033329:com.kiloo.subwaysurf": "KI-002",
     "ch:prog_8812fc296f99:com.nebula.mahjongtile.ios": "KI-001",
@@ -934,10 +950,13 @@
     "ch:prog_e251556bceb7:com.oakever.arrows": "KI-001",
     "ch:prog_b22db84954fe:com.oakever.arrows": "KI-001",
     "ch:prog_67c6e7dae7b2:com.momwillbeproud.artworkout.v3": "KI-001",
+    "ch:prog_c883b4255f7a:com.oakever.arrows": "KI-001",
+    "ch:prog_fd43c7346fc9:com.oakever.arrows": "KI-001",
     "ch:prog_8812fc296f99:com.oakever.arrows": "KI-001",
     "ch:prog_e2bcf863caa6:com.grandgames.magicsort": "KI-001",
     "ch:prog_847bf383d866:com.momwillbeproud.artworkout.v3": "KI-001",
     "ch:prog_c2426cb937cf:com.oakever.arrows": "KI-001",
+    "ch:prog_2ea345865fbb:com.flow.cannon-ball": "KI-001",
     "ch:prog_823b2238f40a:com.flow.cannon-ball": "KI-001",
     "ch:prog_aeafeeb37135:com.flow.cannon-ball": "KI-001",
     "ch:virt_27a5ac32b2fa:com.kiloo.subwaysurf": "KI-003",
@@ -982,9 +1001,8 @@
     "ch:prog_401d3a655390:com.grandgames.catblockjam": "KI-001",
     "ch:prog_7ee37e75a61f:com.momwillbeproud.artworkout.v3": "KI-001",
     "ch:prog_7ee37e75a61f:com.oakever.arrows": "KI-001",
-    "ch:prog_c883b4255f7a:com.oakever.arrows": "KI-001",
+    "ch:prog_7ee37e75a61f:com.nebula.mahjongtile.ios": "KI-001",
     "ch:prog_c883b4255f7a:com.flow.cannon-ball": "KI-001",
-    "ch:prog_fd43c7346fc9:com.oakever.arrows": "KI-001",
     "ch:prog_fd43c7346fc9:com.flow.cannon-ball": "KI-001",
     "ch:prog_4fb94450575a:com.flow.cannon-ball": "KI-001",
     "ch:prog_8844f26c7375:com.momwillbeproud.artworkout.v3": "KI-001",
@@ -1029,7 +1047,6 @@
     "ch:prog_a49d53657e49:com.oakever.arrows": "KI-001",
     "ch:prog_a49d53657e49:com.flow.cannon-ball": "KI-001",
     "ch:prog_97612842c8e7:com.oakever.arrows": "KI-001",
-    "ch:prog_2ea345865fbb:com.flow.cannon-ball": "KI-001",
     "ch:prog_2ea345865fbb:com.oakever.arrows": "KI-001",
     "ch:prog_b8891a6c3dfd:com.oakever.arrows": "KI-001",
     "ch:prog_bbdbd60e6b3d:com.flow.cannon-ball": "KI-001",
@@ -1040,6 +1057,8 @@
     "ch:virt_91fd6e5f628f:com.orange.kidspiano.music.songs": "KI-003",
     "ch:virt_79fd94fce7b2:com.kiloo.subwaysurf": "KI-002",
     "ch:virt_430fd3896494:and.lihuhu.woober": "KI-003",
+    "ch:virt_734cf09a246f:air.com.lunime.gachalife2": "KI-003",
+    "ch:virt_846158faa386:cm.gsmarena.school.minigames.teacher.simulator": "KI-003",
     "ch:virt_209e83a0c84f:com.kiloo.subwaysurf": "KI-002",
     "ch:virt_6bf03c7fdd78:com.kiloo.subwaysurf": "KI-002",
     "ch:virt_0e45471d10ed:com.kiloo.subwaysurf": "KI-002",
@@ -1310,7 +1329,7 @@
         "android_dynamic_aru_sent": "0/2908"
       },
       "card_count": 91,
-      "chain_count": 160,
+      "chain_count": 161,
       "card_ids": [
         "prog_29d853c61e20",
         "prog_39741e4d9757",
@@ -1429,11 +1448,11 @@
         "ch:prog_aaacb0183b55:com.flow.cannon-ball",
         "ch:prog_823b2238f40a:com.oakever.arrows",
         "ch:prog_aeafeeb37135:com.oakever.arrows",
-        "ch:prog_4fb94450575a:com.oakever.meowdoku",
         "ch:prog_3c21e41c90a8:com.oakever.arrows",
+        "ch:prog_4fb94450575a:com.oakever.meowdoku",
+        "ch:prog_c4e8c895e2f2:com.momwillbeproud.artworkout.v3",
         "ch:prog_bfee9d63d8dd:com.flow.cannon-ball",
         "ch:prog_80424b6ab192:com.vitastudio.mahjong",
-        "ch:prog_c4e8c895e2f2:com.momwillbeproud.artworkout.v3",
         "ch:prog_4fb94450575a:com.blockpuzzle.us.ios",
         "ch:prog_aaacb0183b55:com.vitastudio.mahjong",
         "ch:prog_35c27f2aa57c:com.nebula.mahjongtile.ios",
@@ -1447,17 +1466,17 @@
         "ch:prog_9040ab564294:com.oakever.arrows",
         "ch:prog_401d3a655390:com.nebula.mahjongtile.ios",
         "ch:prog_4fb94450575a:com.momwillbeproud.artworkout.v3",
+        "ch:prog_e2bcf863caa6:com.nebula.mahjongtile.ios",
         "ch:prog_4fb94450575a:com.grandgames.catblockjam",
         "ch:prog_446047b4f599:com.flow.cannon-ball",
         "ch:prog_596362f7cb9d:com.easybrain.sudoku",
         "ch:prog_80424b6ab192:com.flow.cannon-ball",
-        "ch:prog_e2bcf863caa6:com.nebula.mahjongtile.ios",
         "ch:prog_bfee9d63d8dd:com.grandgames.magicsort",
         "ch:prog_4fb94450575a:com.oakever.arrows",
         "ch:prog_9f04faaad319:com.oakever.arrows",
         "ch:prog_67c6e7dae7b2:com.oakever.arrows",
-        "ch:prog_d0e0e6e8911e:com.flow.cannon-ball",
         "ch:prog_e2bcf863caa6:com.flow.cannon-ball",
+        "ch:prog_d0e0e6e8911e:com.flow.cannon-ball",
         "ch:prog_aaacb0183b55:com.oakever.arrows",
         "ch:prog_8812fc296f99:com.nebula.mahjongtile.ios",
         "ch:prog_e2bcf863caa6:com.oakever.arrows",
@@ -1465,10 +1484,13 @@
         "ch:prog_e251556bceb7:com.oakever.arrows",
         "ch:prog_b22db84954fe:com.oakever.arrows",
         "ch:prog_67c6e7dae7b2:com.momwillbeproud.artworkout.v3",
+        "ch:prog_c883b4255f7a:com.oakever.arrows",
+        "ch:prog_fd43c7346fc9:com.oakever.arrows",
         "ch:prog_8812fc296f99:com.oakever.arrows",
         "ch:prog_e2bcf863caa6:com.grandgames.magicsort",
         "ch:prog_847bf383d866:com.momwillbeproud.artworkout.v3",
         "ch:prog_c2426cb937cf:com.oakever.arrows",
+        "ch:prog_2ea345865fbb:com.flow.cannon-ball",
         "ch:prog_823b2238f40a:com.flow.cannon-ball",
         "ch:prog_aeafeeb37135:com.flow.cannon-ball",
         "ch:prog_82ab726fb521:com.oakever.meowdoku",
@@ -1511,9 +1533,8 @@
         "ch:prog_401d3a655390:com.grandgames.catblockjam",
         "ch:prog_7ee37e75a61f:com.momwillbeproud.artworkout.v3",
         "ch:prog_7ee37e75a61f:com.oakever.arrows",
-        "ch:prog_c883b4255f7a:com.oakever.arrows",
+        "ch:prog_7ee37e75a61f:com.nebula.mahjongtile.ios",
         "ch:prog_c883b4255f7a:com.flow.cannon-ball",
-        "ch:prog_fd43c7346fc9:com.oakever.arrows",
         "ch:prog_fd43c7346fc9:com.flow.cannon-ball",
         "ch:prog_4fb94450575a:com.flow.cannon-ball",
         "ch:prog_8844f26c7375:com.momwillbeproud.artworkout.v3",
@@ -1558,7 +1579,6 @@
         "ch:prog_a49d53657e49:com.oakever.arrows",
         "ch:prog_a49d53657e49:com.flow.cannon-ball",
         "ch:prog_97612842c8e7:com.oakever.arrows",
-        "ch:prog_2ea345865fbb:com.flow.cannon-ball",
         "ch:prog_2ea345865fbb:com.oakever.arrows",
         "ch:prog_b8891a6c3dfd:com.oakever.arrows",
         "ch:prog_bbdbd60e6b3d:com.flow.cannon-ball",
@@ -2049,14 +2069,14 @@
           "brand": "My Vegas Slots",
           "category_id": "A2_casino_gaming",
           "category_label": "Online Casino",
-          "headline": "My Vegas Slots (21+ Online Casino) in ArtWorkout: Learn How to Draw and Amaze GO!™",
+          "headline": "My Vegas Slots (21+ Online Casino) in ArtWorkout: Learn How to Draw, Amaze GO!™, and 1 more",
           "ad_network": "AppLovin Exchange",
           "buyer_dsp": "moloco.com",
           "blame_owner": "AppLovin Exchange & moloco.com",
           "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
           "provenance_label": "Verified Scale Match",
           "capture_channel": "programmatic_byte_verified",
-          "observed_cpm_usd": 47.5823,
+          "observed_cpm_usd": 18.5925,
           "image_path": "img/creatives/7ee37e75a61f308fdcf29d97c12f6487e062a87e06fdb4092e844e33909a839c.jpg",
           "sha256": "7ee37e75a61f308fdcf29d97c12f6487e062a87e06fdb4092e844e33909a839c",
           "apps": [
@@ -2073,9 +2093,16 @@
               "publisher": "Oakever Games",
               "platform": "ios",
               "icon": "img/apps/store1k/ios__com.oakever.arrows.webp"
+            },
+            {
+              "app_title": "Mahjong Blast",
+              "store_id": "com.nebula.mahjongtile.ios",
+              "publisher": "Nebula Games",
+              "platform": "ios",
+              "icon": "img/apps/store1k/ios__com.nebula.mahjongtile.ios.webp"
             }
           ],
-          "verified_summary": "Delivered inside ArtWorkout: Learn How to Draw, Amaze GO!™ through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting My Vegas Slots (Online Casino) clear via buyer DSP moloco.com (~$47.58 per 1,000 views).",
+          "verified_summary": "Delivered inside ArtWorkout: Learn How to Draw, Amaze GO!™, Mahjong Blast through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting My Vegas Slots (Online Casino) clear via buyer DSP moloco.com (~$18.59 per 1,000 views).",
           "findings_link": "index.html#card-prog_7ee37e75a61f",
           "network_trace_link": "network.html?card=prog_7ee37e75a61f"
         },
@@ -5482,18 +5509,22 @@
         "ki003_reconciled_cards": 2,
         "ki003_network_chains": 2
       },
-      "card_count": 4,
-      "chain_count": 4,
+      "card_count": 6,
+      "chain_count": 6,
       "card_ids": [
         "virt_b57fdf596047",
         "virt_430fd3896494",
+        "virt_846158faa386",
         "virt_27a5ac32b2fa",
-        "virt_91fd6e5f628f"
+        "virt_91fd6e5f628f",
+        "virt_734cf09a246f"
       ],
       "chain_ids": [
         "ch:virt_27a5ac32b2fa:com.kiloo.subwaysurf",
         "ch:virt_91fd6e5f628f:com.orange.kidspiano.music.songs",
         "ch:virt_430fd3896494:and.lihuhu.woober",
+        "ch:virt_734cf09a246f:air.com.lunime.gachalife2",
+        "ch:virt_846158faa386:cm.gsmarena.school.minigames.teacher.simulator",
         "ch:virt_b57fdf596047:br.com.rodrigokolb.classicdrum"
       ],
       "evidence_cards": [
@@ -5556,6 +5587,35 @@
           "network_trace_link": "network.html?card=virt_430fd3896494"
         },
         {
+          "card_id": "virt_846158faa386",
+          "issue_id": "KI-003",
+          "brand": "KashKick",
+          "category_id": "A12_crypto_financial",
+          "category_label": "High-Risk Finance",
+          "headline": "KashKick (18+ High-Risk Finance) in Cm Gsmarena School Minigames",
+          "ad_network": "Liftoff",
+          "buyer_dsp": null,
+          "blame_owner": "Cm Gsmarena School Minigames & Liftoff",
+          "fault_label": "Toddler App Sent Kids’ Flag OFF",
+          "provenance_label": "In-Game Capture",
+          "capture_channel": "virtualized_in_game",
+          "observed_cpm_usd": null,
+          "image_path": "img/creatives/846158faa386229037da609df0254a08c90cf3850ffce764e39ed4f0335792f9.jpg",
+          "sha256": "846158faa386229037da609df0254a08c90cf3850ffce764e39ed4f0335792f9",
+          "apps": [
+            {
+              "app_title": "Cm Gsmarena School Minigames",
+              "store_id": "cm.gsmarena.school.minigames.teacher.simulator",
+              "publisher": "App Developer",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__cm.gsmarena.school.minigames.teacher.simulator.webp"
+            }
+          ],
+          "verified_summary": "Captured inside Cm Gsmarena School Minigames. Toddler app (100M+, Google Play Teacher Approved) sent Google AdMob requests with tfcd=0 (1,247 of 1,247 tagged requests) alongside persistent Google/Firebase identifiers, letting KashKick (High-Risk Finance) appear on screen.",
+          "findings_link": "index.html#card-virt_846158faa386",
+          "network_trace_link": "network.html?card=virt_846158faa386"
+        },
+        {
           "card_id": "virt_27a5ac32b2fa",
           "issue_id": "KI-003",
           "brand": "Major Clout",
@@ -5612,6 +5672,35 @@
           "verified_summary": "Captured inside Piano Kids - Music & Songs. Toddler app (100M+, Google Play Teacher Approved) sent Google AdMob requests with tfcd=0 (1,247 of 1,247 tagged requests) alongside persistent Google/Firebase identifiers, letting CFP Board (True-Crime Theme) appear on screen.",
           "findings_link": "index.html#card-virt_91fd6e5f628f",
           "network_trace_link": "network.html?card=virt_91fd6e5f628f"
+        },
+        {
+          "card_id": "virt_734cf09a246f",
+          "issue_id": "KI-003",
+          "brand": "Gacha Life 2",
+          "category_id": "A10_lootbox_skins",
+          "category_label": "Loot Boxes",
+          "headline": "Gacha Life 2 (16+ Loot Boxes) in Air Lunime Gachalife2",
+          "ad_network": "Google",
+          "buyer_dsp": null,
+          "blame_owner": "Air Lunime Gachalife2 & Google",
+          "fault_label": "Toddler App Sent Kids’ Flag OFF",
+          "provenance_label": "In-Game Capture",
+          "capture_channel": "virtualized_in_game",
+          "observed_cpm_usd": null,
+          "image_path": "img/creatives/734cf09a246f3d26d0c71807e441bac51d260dce2b0a5f66ba732cedf31c8785.jpg",
+          "sha256": "734cf09a246f3d26d0c71807e441bac51d260dce2b0a5f66ba732cedf31c8785",
+          "apps": [
+            {
+              "app_title": "Air Lunime Gachalife2",
+              "store_id": "air.com.lunime.gachalife2",
+              "publisher": "App Developer",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__air.com.lunime.gachalife2.webp"
+            }
+          ],
+          "verified_summary": "Captured inside Air Lunime Gachalife2. Toddler app (100M+, Google Play Teacher Approved) sent Google AdMob requests with tfcd=0 (1,247 of 1,247 tagged requests) alongside persistent Google/Firebase identifiers, letting Gacha Life 2 (Loot Boxes) appear on screen.",
+          "findings_link": "index.html#card-virt_734cf09a246f",
+          "network_trace_link": "network.html?card=virt_734cf09a246f"
         }
       ],
       "action_links": {

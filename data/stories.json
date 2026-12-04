@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-stories/1",
-  "generated_utc": "2026-12-04T19:47:24Z",
+  "generated_utc": "2026-12-04T23:37:10Z",
   "public_base_url": "https://chrisjvargo.com/kidadlens",
   "lead_story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
   "stories": [
@@ -918,14 +918,14 @@
           "brand": "My Vegas Slots",
           "category_id": "A2_casino_gaming",
           "category_label": "Online Casino",
-          "headline": "My Vegas Slots (21+ Online Casino) in ArtWorkout: Learn How to Draw and Amaze GO!™",
+          "headline": "My Vegas Slots (21+ Online Casino) in ArtWorkout: Learn How to Draw, Amaze GO!™, and 1 more",
           "ad_network": "AppLovin Exchange",
           "buyer_dsp": "moloco.com",
           "blame_owner": "AppLovin Exchange & moloco.com",
           "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
           "provenance_label": "Verified Scale Match",
           "capture_channel": "programmatic_byte_verified",
-          "observed_cpm_usd": 47.5823,
+          "observed_cpm_usd": 18.5925,
           "image_path": "img/creatives/7ee37e75a61f308fdcf29d97c12f6487e062a87e06fdb4092e844e33909a839c.jpg",
           "sha256": "7ee37e75a61f308fdcf29d97c12f6487e062a87e06fdb4092e844e33909a839c",
           "apps": [
@@ -942,9 +942,16 @@
               "publisher": "Oakever Games",
               "platform": "ios",
               "icon": "img/apps/store1k/ios__com.oakever.arrows.webp"
+            },
+            {
+              "app_title": "Mahjong Blast",
+              "store_id": "com.nebula.mahjongtile.ios",
+              "publisher": "Nebula Games",
+              "platform": "ios",
+              "icon": "img/apps/store1k/ios__com.nebula.mahjongtile.ios.webp"
             }
           ],
-          "verified_summary": "Delivered inside ArtWorkout: Learn How to Draw, Amaze GO!™ through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting My Vegas Slots (Online Casino) clear via buyer DSP moloco.com (~$47.58 per 1,000 views).",
+          "verified_summary": "Delivered inside ArtWorkout: Learn How to Draw, Amaze GO!™, Mahjong Blast through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting My Vegas Slots (Online Casino) clear via buyer DSP moloco.com (~$18.59 per 1,000 views).",
           "findings_link": "index.html#card-prog_7ee37e75a61f",
           "network_trace_link": "network.html?card=prog_7ee37e75a61f"
         },
@@ -5206,6 +5213,35 @@
           "network_trace_link": "network.html?card=virt_430fd3896494"
         },
         {
+          "card_id": "virt_846158faa386",
+          "issue_id": "KI-003",
+          "brand": "KashKick",
+          "category_id": "A12_crypto_financial",
+          "category_label": "High-Risk Finance",
+          "headline": "KashKick (18+ High-Risk Finance) in Cm Gsmarena School Minigames",
+          "ad_network": "Liftoff",
+          "buyer_dsp": null,
+          "blame_owner": "Cm Gsmarena School Minigames & Liftoff",
+          "fault_label": "Toddler App Sent Kids’ Flag OFF",
+          "provenance_label": "In-Game Capture",
+          "capture_channel": "virtualized_in_game",
+          "observed_cpm_usd": null,
+          "image_path": "img/creatives/846158faa386229037da609df0254a08c90cf3850ffce764e39ed4f0335792f9.jpg",
+          "sha256": "846158faa386229037da609df0254a08c90cf3850ffce764e39ed4f0335792f9",
+          "apps": [
+            {
+              "app_title": "Cm Gsmarena School Minigames",
+              "store_id": "cm.gsmarena.school.minigames.teacher.simulator",
+              "publisher": "App Developer",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__cm.gsmarena.school.minigames.teacher.simulator.webp"
+            }
+          ],
+          "verified_summary": "Captured inside Cm Gsmarena School Minigames. Toddler app (100M+, Google Play Teacher Approved) sent Google AdMob requests with tfcd=0 (1,247 of 1,247 tagged requests) alongside persistent Google/Firebase identifiers, letting KashKick (High-Risk Finance) appear on screen.",
+          "findings_link": "index.html#card-virt_846158faa386",
+          "network_trace_link": "network.html?card=virt_846158faa386"
+        },
+        {
           "card_id": "virt_27a5ac32b2fa",
           "issue_id": "KI-003",
           "brand": "Major Clout",
@@ -5262,6 +5298,35 @@
           "verified_summary": "Captured inside Piano Kids - Music & Songs. Toddler app (100M+, Google Play Teacher Approved) sent Google AdMob requests with tfcd=0 (1,247 of 1,247 tagged requests) alongside persistent Google/Firebase identifiers, letting CFP Board (True-Crime Theme) appear on screen.",
           "findings_link": "index.html#card-virt_91fd6e5f628f",
           "network_trace_link": "network.html?card=virt_91fd6e5f628f"
+        },
+        {
+          "card_id": "virt_734cf09a246f",
+          "issue_id": "KI-003",
+          "brand": "Gacha Life 2",
+          "category_id": "A10_lootbox_skins",
+          "category_label": "Loot Boxes",
+          "headline": "Gacha Life 2 (16+ Loot Boxes) in Air Lunime Gachalife2",
+          "ad_network": "Google",
+          "buyer_dsp": null,
+          "blame_owner": "Air Lunime Gachalife2 & Google",
+          "fault_label": "Toddler App Sent Kids’ Flag OFF",
+          "provenance_label": "In-Game Capture",
+          "capture_channel": "virtualized_in_game",
+          "observed_cpm_usd": null,
+          "image_path": "img/creatives/734cf09a246f3d26d0c71807e441bac51d260dce2b0a5f66ba732cedf31c8785.jpg",
+          "sha256": "734cf09a246f3d26d0c71807e441bac51d260dce2b0a5f66ba732cedf31c8785",
+          "apps": [
+            {
+              "app_title": "Air Lunime Gachalife2",
+              "store_id": "air.com.lunime.gachalife2",
+              "publisher": "App Developer",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__air.com.lunime.gachalife2.webp"
+            }
+          ],
+          "verified_summary": "Captured inside Air Lunime Gachalife2. Toddler app (100M+, Google Play Teacher Approved) sent Google AdMob requests with tfcd=0 (1,247 of 1,247 tagged requests) alongside persistent Google/Firebase identifiers, letting Gacha Life 2 (Loot Boxes) appear on screen.",
+          "findings_link": "index.html#card-virt_734cf09a246f",
+          "network_trace_link": "network.html?card=virt_734cf09a246f"
         }
       ],
       "parent_action_toolkit": {

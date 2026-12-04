@@ -1,10 +1,10 @@
 {
   "schema": "kidadlens-public-dataset/kidadlens_verified_findings/1",
-  "generated_utc": "2026-12-04T20:11:23Z",
+  "generated_utc": "2026-12-04T23:38:48Z",
   "privacy_boundary": "No individual impression data are released. Like Pew Research Center's public-use files, KidAdLens withholds raw impression logs, device traces, and personally identifiable records—publishing only verified aggregate app-, creative-, network-, and auction-level datasets ready for independent replication.",
   "source": "KidAdLens — University of Colorado Boulder (CMDI / APRD)",
   "license": "CC BY 4.0 (attribution required; zero commercial ad-targeting resale)",
-  "row_count": 105,
+  "row_count": 107,
   "fields": [
     "card_id",
     "known_issue_id",
@@ -330,7 +330,7 @@
       "category": "Online Casino",
       "age_gate": "21+",
       "severity": "critical",
-      "apps_observed": "Amaze GO!™; ArtWorkout: Learn How to Draw",
+      "apps_observed": "Amaze GO!™; ArtWorkout: Learn How to Draw; Mahjong Blast",
       "platforms": "ios",
       "store_age_ratings": "12+; 4+",
       "ad_exchange": "AppLovin Exchange",
@@ -338,7 +338,7 @@
       "mediation_sdk": "AppLovin MAX v13",
       "failure_mechanism": "SDK v13 removed child switch",
       "responsible_party_short": "AppLovin + moloco.com",
-      "measured_cpm_usd": 47.5823,
+      "measured_cpm_usd": 18.5925,
       "verification_channel": "Verified Scale Match",
       "creative_sha256_prefix": "7ee37e75a61f308f"
     },
@@ -2065,6 +2065,27 @@
       "creative_sha256_prefix": "430fd3896494ec58"
     },
     {
+      "card_id": "virt_846158faa386",
+      "known_issue_id": "KI-003",
+      "brand": "KashKick",
+      "advertiser_domain": "",
+      "harm_domain": "Loans & Crypto",
+      "category": "High-Risk Finance",
+      "age_gate": "18+",
+      "severity": "high",
+      "apps_observed": "Cm Gsmarena School Minigames",
+      "platforms": "android",
+      "store_age_ratings": "Everyone",
+      "ad_exchange": "Liftoff",
+      "buyer_dsp": null,
+      "mediation_sdk": null,
+      "failure_mechanism": "Child-safety flag missing",
+      "responsible_party_short": "App Developer + Liftoff",
+      "measured_cpm_usd": null,
+      "verification_channel": "In-Game Capture",
+      "creative_sha256_prefix": "846158faa3862290"
+    },
+    {
       "card_id": "virt_27a5ac32b2fa",
       "known_issue_id": "KI-003",
       "brand": "Major Clout",
@@ -2231,6 +2252,27 @@
       "measured_cpm_usd": null,
       "verification_channel": "In-Game Capture",
       "creative_sha256_prefix": "4e9f77df6a85fee1"
+    },
+    {
+      "card_id": "virt_734cf09a246f",
+      "known_issue_id": "KI-003",
+      "brand": "Gacha Life 2",
+      "advertiser_domain": "",
+      "harm_domain": "Gambling & Casinos",
+      "category": "Loot Boxes",
+      "age_gate": "16+",
+      "severity": "high",
+      "apps_observed": "Air Lunime Gachalife2",
+      "platforms": "android",
+      "store_age_ratings": "Everyone",
+      "ad_exchange": "Google",
+      "buyer_dsp": null,
+      "mediation_sdk": null,
+      "failure_mechanism": "Child-safety flag missing",
+      "responsible_party_short": "App Developer + Google",
+      "measured_cpm_usd": null,
+      "verification_channel": "In-Game Capture",
+      "creative_sha256_prefix": "734cf09a246f3d26"
     }
   ]
 }
