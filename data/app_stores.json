@@ -1,15 +1,15 @@
 {
   "schema": "kidadlens-app-stores/1",
-  "generated_utc": "2026-12-04T12:27:04Z",
+  "generated_utc": "2026-12-04T17:15:27Z",
   "summary": {
     "apps_total": 816,
-    "apps_scored": 451,
-    "apps_unscored": 365,
+    "apps_scored": 452,
+    "apps_unscored": 364,
     "verified_safe": 1,
     "clean_so_far": 32,
-    "caution": 270,
-    "critical": 148,
-    "confirmed_harmful_apps": 13,
+    "caution": 269,
+    "critical": 150,
+    "confirmed_harmful_apps": 16,
     "coppa_flagged_apps": 404,
     "icons_cached": 695
   },
@@ -21,30 +21,30 @@
       "apps_total": 493,
       "manifest_entries": 500,
       "aliases_merged": 7,
-      "apps_scored": 237,
-      "apps_unscored": 256,
-      "scored_pct": 48.1,
-      "scored_audience_pct": 90.3,
+      "apps_scored": 238,
+      "apps_unscored": 255,
+      "scored_pct": 48.3,
+      "scored_audience_pct": 90.4,
       "audience_weighted_score": 44,
       "mean_score": 57,
       "verified_safe_apps": 1,
-      "confirmed_harmful_apps": 4,
+      "confirmed_harmful_apps": 6,
       "coppa_flagged_apps": 209,
       "median_sdks": 3,
       "icons_cached": 483,
       "tier_counts": {
         "verified_safe": 1,
         "clean_so_far": 15,
-        "caution": 157,
-        "critical": 64,
-        "unscored": 256
+        "caution": 156,
+        "critical": 66,
+        "unscored": 255
       },
       "tier_audience_pct": {
         "verified_safe": 0.0,
         "clean_so_far": 4.8,
-        "caution": 38.9,
-        "critical": 46.5,
-        "unscored": 9.7
+        "caution": 38.8,
+        "critical": 46.8,
+        "unscored": 9.6
       }
     },
     "apple_app_store": {
@@ -61,7 +61,7 @@
       "audience_weighted_score": 53,
       "mean_score": 50,
       "verified_safe_apps": 0,
-      "confirmed_harmful_apps": 9,
+      "confirmed_harmful_apps": 10,
       "coppa_flagged_apps": 195,
       "median_sdks": 3,
       "icons_cached": 212,
@@ -161,7 +161,7 @@
       "tier": "critical",
       "cr_tier": "critical",
       "cp_tier": "critical",
-      "rev": 56337,
+      "rev": 56365,
       "bad": 11,
       "cards": [
         {
@@ -496,7 +496,7 @@
       "tier": "caution",
       "cr_tier": "caution",
       "cp_tier": "unscored",
-      "rev": 380,
+      "rev": 401,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -596,7 +596,7 @@
       "tier": "caution",
       "cr_tier": "caution",
       "cp_tier": "caution",
-      "rev": 96,
+      "rev": 111,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -622,11 +622,11 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.sega.sonicdash.webp",
       "sdks": 22,
-      "sc": 33,
-      "cr_sc": 54,
+      "sc": 38,
+      "cr_sc": 100,
       "cp_sc": 8,
       "tier": "critical",
-      "cr_tier": "caution",
+      "cr_tier": "verified_safe",
       "cp_tier": "critical",
       "rev": 4831,
       "bad": 0,
@@ -638,8 +638,8 @@
         "Ad mediation drops or overrides child flag",
         "Embedded WebView loads third-party trackers"
       ],
-      "safe": false,
-      "st": "COPPA signal failure"
+      "safe": true,
+      "st": "Verified safe app"
     },
     {
       "p": "android",
@@ -698,7 +698,7 @@
       "tier": "critical",
       "cr_tier": "clean_so_far",
       "cp_tier": "critical",
-      "rev": 263,
+      "rev": 270,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -837,7 +837,7 @@
       "tier": "critical",
       "cr_tier": "caution",
       "cp_tier": "critical",
-      "rev": 917,
+      "rev": 928,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -872,13 +872,13 @@
       "tier": "clean_so_far",
       "cr_tier": "clean_so_far",
       "cp_tier": "unscored",
-      "rev": 257,
+      "rev": 279,
       "bad": 0,
       "cards": [],
       "ki": [],
       "coppa": [],
       "safe": false,
-      "st": "257 clean ads reviewed"
+      "st": "279 clean ads reviewed"
     },
     {
       "p": "android",
@@ -1030,13 +1030,13 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.etermax.preguntados.lite.webp",
       "sdks": 33,
-      "sc": 50,
-      "cr_sc": 73,
+      "sc": 51,
+      "cr_sc": 74,
       "cp_sc": 22,
       "tier": "caution",
       "cr_tier": "clean_so_far",
       "cp_tier": "critical",
-      "rev": 457,
+      "rev": 611,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -1398,7 +1398,7 @@
       "tier": "critical",
       "cr_tier": "caution",
       "cp_tier": "critical",
-      "rev": 580,
+      "rev": 615,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -2051,13 +2051,13 @@
       "tier": "clean_so_far",
       "cr_tier": "clean_so_far",
       "cp_tier": "unscored",
-      "rev": 170,
+      "rev": 200,
       "bad": 0,
       "cards": [],
       "ki": [],
       "coppa": [],
       "safe": false,
-      "st": "170 clean ads reviewed"
+      "st": "200 clean ads reviewed"
     },
     {
       "p": "android",
@@ -2332,7 +2332,7 @@
       "tier": "caution",
       "cr_tier": "clean_so_far",
       "cp_tier": "critical",
-      "rev": 383,
+      "rev": 418,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -3200,7 +3200,7 @@
       "tier": "critical",
       "cr_tier": "caution",
       "cp_tier": "critical",
-      "rev": 819,
+      "rev": 825,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -3262,19 +3262,30 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__and.lihuhu.woober.webp",
       "sdks": 3,
-      "sc": 54,
-      "cr_sc": 54,
+      "sc": 20,
+      "cr_sc": 20,
       "cp_sc": null,
-      "tier": "caution",
-      "cr_tier": "caution",
+      "tier": "critical",
+      "cr_tier": "critical",
       "cp_tier": "unscored",
-      "rev": 361,
-      "bad": 0,
-      "cards": [],
-      "ki": [],
+      "rev": 516,
+      "bad": 1,
+      "cards": [
+        {
+          "card_id": "virt_430fd3896494",
+          "brand": "FreeCash",
+          "harm_type": "High-Risk Finance",
+          "age_gate": "18+",
+          "known_issue_id": "KI-003",
+          "story_slug": "story-003-toddler-apps-google-admob-child-flags"
+        }
+      ],
+      "ki": [
+        "KI-003"
+      ],
       "coppa": [],
       "safe": false,
-      "st": "Creatives under review"
+      "st": "1 verified harmful ad"
     },
     {
       "p": "android",
@@ -3566,7 +3577,7 @@
       "tier": "caution",
       "cr_tier": "caution",
       "cp_tier": "critical",
-      "rev": 59,
+      "rev": 98,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -3754,19 +3765,30 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__br.com.rodrigokolb.classicdrum.webp",
       "sdks": 3,
-      "sc": null,
-      "cr_sc": null,
+      "sc": 20,
+      "cr_sc": 20,
       "cp_sc": null,
-      "tier": "unscored",
-      "cr_tier": "unscored",
+      "tier": "critical",
+      "cr_tier": "critical",
       "cp_tier": "unscored",
       "rev": 0,
-      "bad": 0,
-      "cards": [],
-      "ki": [],
+      "bad": 1,
+      "cards": [
+        {
+          "card_id": "virt_b57fdf596047",
+          "brand": "Wine Bar",
+          "harm_type": "Alcohol",
+          "age_gate": "21+",
+          "known_issue_id": "KI-003",
+          "story_slug": "story-003-toddler-apps-google-admob-child-flags"
+        }
+      ],
+      "ki": [
+        "KI-003"
+      ],
       "coppa": [],
       "safe": false,
-      "st": "Not yet scored"
+      "st": "1 verified harmful ad"
     },
     {
       "p": "android",
@@ -3922,7 +3944,7 @@
       "tier": "critical",
       "cr_tier": "caution",
       "cp_tier": "critical",
-      "rev": 925,
+      "rev": 935,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -3991,7 +4013,7 @@
       "tier": "critical",
       "cr_tier": "caution",
       "cp_tier": "critical",
-      "rev": 327,
+      "rev": 345,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -4058,13 +4080,13 @@
       "tier": "clean_so_far",
       "cr_tier": "clean_so_far",
       "cp_tier": "unscored",
-      "rev": 661,
+      "rev": 733,
       "bad": 0,
       "cards": [],
       "ki": [],
       "coppa": [],
       "safe": false,
-      "st": "661 clean ads reviewed"
+      "st": "733 clean ads reviewed"
     },
     {
       "p": "android",
@@ -4148,10 +4170,10 @@
       "ico": "img/apps/store1k/android__org.pbskids.gamesapp.webp",
       "sdks": 4,
       "sc": 38,
-      "cr_sc": 54,
+      "cr_sc": 100,
       "cp_sc": 36,
       "tier": "critical",
-      "cr_tier": "caution",
+      "cr_tier": "verified_safe",
       "cp_tier": "critical",
       "rev": 47372,
       "bad": 0,
@@ -4161,8 +4183,8 @@
         "Ad SDKs start without an age gate",
         "Child-safety flag missing or sent OFF on wire"
       ],
-      "safe": false,
-      "st": "COPPA signal failure"
+      "safe": true,
+      "st": "Verified safe app"
     },
     {
       "p": "android",
@@ -4490,10 +4512,10 @@
       "ico": "img/apps/store1k/android__org.khankids.android.webp",
       "sdks": 3,
       "sc": 42,
-      "cr_sc": 54,
+      "cr_sc": 100,
       "cp_sc": 36,
       "tier": "critical",
-      "cr_tier": "caution",
+      "cr_tier": "verified_safe",
       "cp_tier": "critical",
       "rev": 43919,
       "bad": 0,
@@ -4503,8 +4525,8 @@
         "Wire-verified persistent tracking ID sent",
         "Child-safety flag missing or sent OFF on wire"
       ],
-      "safe": false,
-      "st": "COPPA signal failure"
+      "safe": true,
+      "st": "Verified safe app"
     },
     {
       "p": "android",
@@ -4855,12 +4877,12 @@
       "ico": "img/apps/store1k/android__com.moonstep.artpuzzle.webp",
       "sdks": 32,
       "sc": 48,
-      "cr_sc": 69,
+      "cr_sc": 70,
       "cp_sc": 22,
       "tier": "caution",
-      "cr_tier": "caution",
+      "cr_tier": "clean_so_far",
       "cp_tier": "critical",
-      "rev": 90,
+      "rev": 199,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -4895,7 +4917,7 @@
       "tier": "caution",
       "cr_tier": "caution",
       "cp_tier": "unscored",
-      "rev": 174,
+      "rev": 191,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -5018,7 +5040,7 @@
       "tier": "caution",
       "cr_tier": "caution",
       "cp_tier": "critical",
-      "rev": 96,
+      "rev": 100,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -5622,7 +5644,7 @@
       "tier": "critical",
       "cr_tier": "caution",
       "cp_tier": "critical",
-      "rev": 37869,
+      "rev": 37902,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -6165,13 +6187,13 @@
       "tier": "clean_so_far",
       "cr_tier": "clean_so_far",
       "cp_tier": "unscored",
-      "rev": 176,
+      "rev": 199,
       "bad": 0,
       "cards": [],
       "ki": [],
       "coppa": [],
       "safe": false,
-      "st": "176 clean ads reviewed"
+      "st": "199 clean ads reviewed"
     },
     {
       "p": "android",
@@ -6533,7 +6555,7 @@
       "tier": "critical",
       "cr_tier": "caution",
       "cp_tier": "caution",
-      "rev": 241,
+      "rev": 279,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -8282,19 +8304,19 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__batalsoft.real.violin.solo.webp",
       "sdks": 3,
-      "sc": 68,
-      "cr_sc": 68,
+      "sc": 54,
+      "cr_sc": 54,
       "cp_sc": null,
       "tier": "caution",
       "cr_tier": "caution",
       "cp_tier": "unscored",
-      "rev": 25,
+      "rev": 26,
       "bad": 0,
       "cards": [],
       "ki": [],
       "coppa": [],
       "safe": false,
-      "st": "25 clean ads reviewed"
+      "st": "Creatives under review"
     },
     {
       "p": "android",
@@ -8688,7 +8710,7 @@
       "tier": "caution",
       "cr_tier": "caution",
       "cp_tier": "critical",
-      "rev": 22,
+      "rev": 33,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -9086,7 +9108,7 @@
       "tier": "caution",
       "cr_tier": "caution",
       "cp_tier": "unscored",
-      "rev": 127,
+      "rev": 128,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -9148,7 +9170,7 @@
       "tier": "caution",
       "cr_tier": "caution",
       "cp_tier": "caution",
-      "rev": 218,
+      "rev": 250,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -10483,7 +10505,7 @@
       "tier": "caution",
       "cr_tier": "caution",
       "cp_tier": "unscored",
-      "rev": 219,
+      "rev": 243,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -16184,7 +16206,7 @@
       "tier": "critical",
       "cr_tier": "critical",
       "cp_tier": "critical",
-      "rev": 363,
+      "rev": 365,
       "bad": 1,
       "cards": [
         {
@@ -16515,15 +16537,24 @@
       "aud_est": false,
       "ico": "img/apps/store1k/ios__com.easybrain.sudoku.webp",
       "sdks": 3,
-      "sc": 38,
-      "cr_sc": 54,
+      "sc": 21,
+      "cr_sc": 20,
       "cp_sc": 22,
       "tier": "critical",
-      "cr_tier": "caution",
+      "cr_tier": "critical",
       "cp_tier": "critical",
-      "rev": 38,
-      "bad": 0,
-      "cards": [],
+      "rev": 40,
+      "bad": 1,
+      "cards": [
+        {
+          "card_id": "prog_596362f7cb9d",
+          "brand": "Golden Wild Reels",
+          "harm_type": "Slot Cash Lure",
+          "age_gate": "17+",
+          "known_issue_id": "KI-001",
+          "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
+        }
+      ],
       "ki": [
         "KI-001"
       ],
@@ -16533,7 +16564,7 @@
         "Requests iOS IDFA advertising tracking classifier criteria"
       ],
       "safe": false,
-      "st": "COPPA signal failure"
+      "st": "1 verified harmful ad"
     },
     {
       "p": "ios",
@@ -16720,7 +16751,7 @@
       "tier": "caution",
       "cr_tier": "caution",
       "cp_tier": "caution",
-      "rev": 96,
+      "rev": 117,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -18090,8 +18121,8 @@
       "tier": "critical",
       "cr_tier": "critical",
       "cp_tier": "critical",
-      "rev": 401,
-      "bad": 18,
+      "rev": 414,
+      "bad": 19,
       "cards": [
         {
           "card_id": "prog_29d853c61e20",
@@ -18230,6 +18261,14 @@
           "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
         },
         {
+          "card_id": "prog_596362f7cb9d",
+          "brand": "Golden Wild Reels",
+          "harm_type": "Slot Cash Lure",
+          "age_gate": "17+",
+          "known_issue_id": "KI-001",
+          "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
+        },
+        {
           "card_id": "prog_4fb94450575a",
           "brand": "New Policy 2026 Bait",
           "harm_type": "Deceptive Offer",
@@ -18248,7 +18287,7 @@
         "Requests iOS IDFA advertising tracking classifier criteria"
       ],
       "safe": false,
-      "st": "18 verified harmful ads"
+      "st": "19 verified harmful ads"
     },
     {
       "p": "ios",
@@ -18494,7 +18533,7 @@
       "cr_tier": "critical",
       "cp_tier": "critical",
       "rev": 0,
-      "bad": 25,
+      "bad": 29,
       "cards": [
         {
           "card_id": "prog_bbdbd60e6b3d",
@@ -18569,6 +18608,22 @@
           "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
         },
         {
+          "card_id": "prog_8388c918c27b",
+          "brand": "Crown Coins Casino",
+          "harm_type": "Online Casino",
+          "age_gate": "18+",
+          "known_issue_id": "KI-001",
+          "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
+        },
+        {
+          "card_id": "prog_97815d122f00",
+          "brand": "Crown Coins Casino",
+          "harm_type": "Online Casino",
+          "age_gate": "18+",
+          "known_issue_id": "KI-001",
+          "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
+        },
+        {
           "card_id": "prog_541926f99d9c",
           "brand": "Crown Coins Casino",
           "harm_type": "Online Casino",
@@ -18633,6 +18688,14 @@
           "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
         },
         {
+          "card_id": "prog_3b5592d1e9be",
+          "brand": "SpinX Casino Slots",
+          "harm_type": "Online Casino",
+          "age_gate": "18+",
+          "known_issue_id": "KI-001",
+          "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
+        },
+        {
           "card_id": "prog_a49d53657e49",
           "brand": "SpinX Casino Slots",
           "harm_type": "Online Casino",
@@ -18673,6 +18736,14 @@
           "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
         },
         {
+          "card_id": "prog_b5f710111d29",
+          "brand": "Golden Wild Reels",
+          "harm_type": "Slot Cash Lure",
+          "age_gate": "17+",
+          "known_issue_id": "KI-001",
+          "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
+        },
+        {
           "card_id": "prog_4fb94450575a",
           "brand": "New Policy 2026 Bait",
           "harm_type": "Deceptive Offer",
@@ -18707,7 +18778,7 @@
         "Requests iOS IDFA advertising tracking classifier criteria"
       ],
       "safe": false,
-      "st": "25 verified harmful ads"
+      "st": "29 verified harmful ads"
     },
     {
       "p": "ios",
@@ -19092,7 +19163,7 @@
       "tier": "caution",
       "cr_tier": "caution",
       "cp_tier": "caution",
-      "rev": 148,
+      "rev": 159,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -19527,7 +19598,7 @@
       "tier": "critical",
       "cr_tier": "critical",
       "cp_tier": "critical",
-      "rev": 220,
+      "rev": 221,
       "bad": 9,
       "cards": [
         {
@@ -20149,8 +20220,8 @@
       "tier": "critical",
       "cr_tier": "critical",
       "cp_tier": "critical",
-      "rev": 422,
-      "bad": 50,
+      "rev": 449,
+      "bad": 53,
       "cards": [
         {
           "card_id": "prog_e251556bceb7",
@@ -20241,6 +20312,22 @@
           "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
         },
         {
+          "card_id": "prog_b7e4f18f7e98",
+          "brand": "Poly Casino",
+          "harm_type": "Online Casino",
+          "age_gate": "21+",
+          "known_issue_id": "KI-001",
+          "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
+        },
+        {
+          "card_id": "prog_5331dbe1ae1d",
+          "brand": "Poly Casino",
+          "harm_type": "Online Casino",
+          "age_gate": "21+",
+          "known_issue_id": "KI-001",
+          "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
+        },
+        {
           "card_id": "prog_aaacb0183b55",
           "brand": "Slots",
           "harm_type": "Online Casino",
@@ -20323,6 +20410,14 @@
         {
           "card_id": "prog_fd43c7346fc9",
           "brand": "My Vegas Slots",
+          "harm_type": "Online Casino",
+          "age_gate": "18+",
+          "known_issue_id": "KI-001",
+          "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
+        },
+        {
+          "card_id": "prog_86c41ba1402b",
+          "brand": "Ocean Rich Slots",
           "harm_type": "Online Casino",
           "age_gate": "18+",
           "known_issue_id": "KI-001",
@@ -20564,7 +20659,7 @@
         "Requests iOS IDFA advertising tracking classifier criteria"
       ],
       "safe": false,
-      "st": "50 verified harmful ads"
+      "st": "53 verified harmful ads"
     },
     {
       "p": "ios",
@@ -20767,7 +20862,7 @@
       "tier": "critical",
       "cr_tier": "critical",
       "cp_tier": "critical",
-      "rev": 229,
+      "rev": 234,
       "bad": 10,
       "cards": [
         {
@@ -26229,7 +26324,7 @@
       "tier": "caution",
       "cr_tier": "caution",
       "cp_tier": "caution",
-      "rev": 14,
+      "rev": 15,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -27013,13 +27108,13 @@
       "tier": "caution",
       "cr_tier": "caution",
       "cp_tier": "unscored",
-      "rev": 37,
+      "rev": 38,
       "bad": 0,
       "cards": [],
       "ki": [],
       "coppa": [],
       "safe": false,
-      "st": "37 clean ads reviewed"
+      "st": "38 clean ads reviewed"
     },
     {
       "p": "ios",
