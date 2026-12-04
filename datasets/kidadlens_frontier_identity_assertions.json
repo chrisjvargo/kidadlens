@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-public-dataset/kidadlens_frontier_identity_assertions/1",
-  "generated_utc": "2026-12-04T18:17:28Z",
+  "generated_utc": "2026-12-04T18:52:05Z",
   "privacy_boundary": "No individual impression data are released. Like Pew Research Center's public-use files, KidAdLens withholds raw impression logs, device traces, and personally identifiable records—publishing only verified aggregate app-, creative-, network-, and auction-level datasets ready for independent replication.",
   "source": "KidAdLens — University of Colorado Boulder (CMDI / APRD)",
   "license": "CC BY 4.0 (attribution required; zero commercial ad-targeting resale)",
@@ -142,15 +142,6 @@
       "distinct_ids_aggregate": 48
     },
     {
-      "plane": "in_app_mobile",
-      "plane_label": "In-App Mobile (Kids’ Apps)",
-      "direction": "bid_request",
-      "atype": "person_level",
-      "match_method_mm": "unknown",
-      "occurrences": 122,
-      "distinct_ids_aggregate": 7
-    },
-    {
       "plane": "web_companion",
       "plane_label": "Kids’ Web & App Companion Sites",
       "direction": "identity_reply",
@@ -158,6 +149,15 @@
       "match_method_mm": "inference",
       "occurrences": 122,
       "distinct_ids_aggregate": 116
+    },
+    {
+      "plane": "in_app_mobile",
+      "plane_label": "In-App Mobile (Kids’ Apps)",
+      "direction": "bid_request",
+      "atype": "person_level",
+      "match_method_mm": "unknown",
+      "occurrences": 122,
+      "distinct_ids_aggregate": 7
     },
     {
       "plane": "web_companion",
@@ -169,15 +169,6 @@
       "distinct_ids_aggregate": 28
     },
     {
-      "plane": "in_app_mobile",
-      "plane_label": "In-App Mobile (Kids’ Apps)",
-      "direction": "bid_request",
-      "atype": "person_level",
-      "match_method_mm": "inference",
-      "occurrences": 20,
-      "distinct_ids_aggregate": 2
-    },
-    {
       "plane": "web_benchmark",
       "plane_label": "US Ad-Supported Web Benchmark",
       "direction": "bid_request",
@@ -185,6 +176,15 @@
       "match_method_mm": "unknown",
       "occurrences": 20,
       "distinct_ids_aggregate": 7
+    },
+    {
+      "plane": "in_app_mobile",
+      "plane_label": "In-App Mobile (Kids’ Apps)",
+      "direction": "bid_request",
+      "atype": "person_level",
+      "match_method_mm": "inference",
+      "occurrences": 20,
+      "distinct_ids_aggregate": 2
     },
     {
       "plane": "web_benchmark",
