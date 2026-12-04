@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-public-dataset/kidadlens_frontier_deceptive_ux/1",
-  "generated_utc": "2026-12-04T18:58:04Z",
+  "generated_utc": "2026-12-04T20:11:23Z",
   "privacy_boundary": "No individual impression data are released. Like Pew Research Center's public-use files, KidAdLens withholds raw impression logs, device traces, and personally identifiable records—publishing only verified aggregate app-, creative-, network-, and auction-level datasets ready for independent replication.",
   "source": "KidAdLens — University of Colorado Boulder (CMDI / APRD)",
   "license": "CC BY 4.0 (attribution required; zero commercial ad-targeting resale)",
@@ -25,7 +25,7 @@
       "event_type": "ad_stacking_overlap",
       "event_label": "Stacked overlapping ad frames (occluded layer)",
       "ad_sdk": "unknown",
-      "events_count": 185,
+      "events_count": 187,
       "distinct_targets": 27
     },
     {
@@ -90,9 +90,9 @@
       "evidence_tier_label": "Rendered DOM / view-tree verified",
       "event_type": "ad_stacking_overlap",
       "event_label": "Stacked overlapping ad frames (occluded layer)",
-      "ad_sdk": "google_admob",
+      "ad_sdk": "applovin",
       "events_count": 41,
-      "distinct_targets": 13
+      "distinct_targets": 5
     },
     {
       "plane": "in_app_mobile",
@@ -101,9 +101,9 @@
       "evidence_tier_label": "Rendered DOM / view-tree verified",
       "event_type": "ad_stacking_overlap",
       "event_label": "Stacked overlapping ad frames (occluded layer)",
-      "ad_sdk": "applovin",
-      "events_count": 40,
-      "distinct_targets": 5
+      "ad_sdk": "google_admob",
+      "events_count": 41,
+      "distinct_targets": 13
     },
     {
       "plane": "in_app_mobile",
@@ -161,17 +161,6 @@
       "distinct_targets": 2
     },
     {
-      "plane": "web_kids_developer",
-      "plane_label": "web_kids_developer",
-      "evidence_tier": "dom_geometry_verified",
-      "evidence_tier_label": "Rendered DOM / view-tree verified",
-      "event_type": "invisible_click_shield",
-      "event_label": "Invisible full-viewport click shield",
-      "ad_sdk": "unknown",
-      "events_count": 6,
-      "distinct_targets": 3
-    },
-    {
       "plane": "web_companion",
       "plane_label": "Kids’ Web & App Companion Sites",
       "evidence_tier": "dom_geometry_verified",
@@ -181,6 +170,17 @@
       "ad_sdk": "google-ads",
       "events_count": 6,
       "distinct_targets": 2
+    },
+    {
+      "plane": "web_kids_developer",
+      "plane_label": "web_kids_developer",
+      "evidence_tier": "dom_geometry_verified",
+      "evidence_tier_label": "Rendered DOM / view-tree verified",
+      "event_type": "invisible_click_shield",
+      "event_label": "Invisible full-viewport click shield",
+      "ad_sdk": "unknown",
+      "events_count": 6,
+      "distinct_targets": 3
     },
     {
       "plane": "in_app_mobile",

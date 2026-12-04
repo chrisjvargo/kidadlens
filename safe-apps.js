@@ -21,6 +21,29 @@
       '<path fill-rule="evenodd" d="M10 18a8 8 0 100-16 8 8 0 000 16zm3.707-9.293a1 1 0 00-1.414-1.414L9 10.586 7.707 9.293a1 1 0 00-1.414 1.414l2 2a1 1 0 001.414 0l4-4z" clip-rule="evenodd" />' +
     "</svg>";
 
+  var COLORADO_SEAL_SVG =
+    '<svg class="kl-safe-co-emblem-svg" viewBox="0 0 52 52" width="46" height="46" aria-hidden="true" focusable="false">' +
+      '<circle cx="24" cy="24" r="22" fill="#111111" stroke="#CFB87C" stroke-width="2" />' +
+      '<circle cx="24" cy="24" r="20" fill="#FFFFFF" />' +
+      '<path d="M5.09 17.5A20 20 0 0 1 42.91 17.5Z" fill="#0A3758" />' +
+      '<path d="M42.91 30.5A20 20 0 0 1 5.09 30.5Z" fill="#0A3758" />' +
+      '<path d="M32.65 18.60A11.5 11.5 0 1 0 32.65 29.40L27.62 26.72A5.8 5.8 0 1 1 27.62 21.28Z" fill="#B71C1C" />' +
+      '<circle cx="22.5" cy="24" r="5.9" fill="#E6C25A" />' +
+      '<circle cx="40.5" cy="39.5" r="9.2" fill="#065F46" stroke="#CFB87C" stroke-width="1.8" />' +
+      '<path d="M36.3 39.6l2.8 2.8 5.6-6.0" fill="none" stroke="#FFFFFF" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" />' +
+    "</svg>";
+
+  var FLATIRONS_SVG =
+    '<svg class="kl-safe-co-flatirons" viewBox="0 0 360 64" preserveAspectRatio="none" aria-hidden="true" focusable="false">' +
+      '<polygon points="150,64 202,24 232,64" fill="rgba(207,184,124,0.14)" />' +
+      '<polygon points="196,64 252,14 288,64" fill="rgba(255,255,255,0.11)" />' +
+      '<polygon points="244,64 304,10 342,64" fill="rgba(207,184,124,0.22)" />' +
+      '<polygon points="286,64 336,22 360,46 360,64" fill="rgba(255,255,255,0.15)" />' +
+      '<polyline points="202,24 214,34 209,36 202,24" fill="rgba(255,255,255,0.18)" />' +
+      '<polyline points="252,14 265,27 258,29 252,14" fill="rgba(255,255,255,0.24)" />' +
+      '<polyline points="304,10 318,24 310,27 304,10" fill="rgba(255,255,255,0.28)" />' +
+    "</svg>";
+
   function esc(s) {
     return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
       return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
@@ -50,15 +73,16 @@
     var parsed = parseYearMonth(ym, fallbackAsOf);
     if (!parsed) {
       return {
-        aria: "Kid Ad Lens certified",
-        top: "★ Kid Ad Lens ★",
+        aria: "KidAdLens Colorado Certified Safe",
+        top: "Colorado · KidAdLens",
         bottom: "Certified Safe"
       };
     }
+    var monthYear = parsed.monthName + " " + parsed.year;
     return {
-      aria: "Kid Ad Lens certified " + parsed.monthName + " and " + parsed.year,
-      top: "★ Kid Ad Lens ★",
-      bottom: "Certified " + parsed.monthName + " and " + parsed.year
+      aria: "KidAdLens Colorado Certified " + monthYear,
+      top: "Colorado · KidAdLens",
+      bottom: "Certified " + monthYear
     };
   }
 
@@ -211,11 +235,15 @@
 
       return (
         '<article class="kl-safe-app-card">' +
-          '<div class="kl-safe-ribbon-corner" aria-label="' + esc(ribbon.aria) + '">' +
-            '<span class="kl-safe-ribbon-band">' +
-              '<span class="kl-safe-ribbon-top">' + esc(ribbon.top) + "</span>" +
-              '<span class="kl-safe-ribbon-date">' + esc(ribbon.bottom) + "</span>" +
-            "</span>" +
+          '<div class="kl-safe-co-seal" aria-label="' + esc(ribbon.aria) + '">' +
+            FLATIRONS_SVG +
+            '<div class="kl-safe-co-seal-inner">' +
+              '<span class="kl-safe-co-emblem">' + COLORADO_SEAL_SVG + "</span>" +
+              '<span class="kl-safe-co-copy">' +
+                '<span class="kl-safe-co-kicker">' + esc(ribbon.top) + "</span>" +
+                '<span class="kl-safe-co-title">' + esc(ribbon.bottom) + "</span>" +
+              "</span>" +
+            "</div>" +
           "</div>" +
           '<div class="kl-safe-app-top">' +
             renderIcon(entry, manifest) +
