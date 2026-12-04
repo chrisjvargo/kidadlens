@@ -3877,6 +3877,198 @@
     },
     {
       "ad_network": "AppLovin Exchange",
+      "adomain": "huuugegames.com",
+      "advertiser": {
+        "brand": "Huuuge Casino",
+        "domain": "huuugegames.com",
+        "raw_brand": "Huuuge Casino",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Brain Training Puzzle Iq",
+          "icon": "img/apps/store1k/android__brain.training.games.puzzle.iq.test.logic.memory.webp",
+          "platform": "android",
+          "publisher": "App Developer",
+          "receipt_file": "android_brain.training.games.puzzle.iq.test.logic.memory.json",
+          "store_age_rating": "Everyone",
+          "store_id": "brain.training.games.puzzle.iq.test.logic.memory",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
+      "brand": "Huuuge Casino",
+      "buyer_dsp": "moloco.com",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_0579b3e584a0",
+      "category_id": "A11_simulated_gambling",
+      "category_label": "Online Casino",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "moloco.com",
+        "cpm_usd": 0.024,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "moloco.com"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + moloco.com",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "18+",
+        "category_id": "A11_simulated_gambling",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "online_casino",
+        "type_label": "Online Casino"
+      },
+      "headline": "Huuuge Casino (18+ Online Casino) in Brain Training Puzzle Iq",
+      "image_path": "img/creatives/0579b3e584a04c86097bfb782301e963f826f9878058802f41eb1b71d6cd2463.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 6.4,
+        "height": 50,
+        "shape": "banner",
+        "width": 320
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 0.024,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Huuuge Casino",
+      "sha256": "0579b3e584a04c86097bfb782301e963f826f9878058802f41eb1b71d6cd2463",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "inter",
+        "ad_unit_id": "ff7cffc715375591",
+        "cdn_host": "cdn-f.adsmoloco.com",
+        "creative_id": "tWcZzhvoe4VgV5J9:a:Ne4Onwof8oFVNH0X",
+        "creative_sha256": "0579b3e584a04c86097bfb782301e963f826f9878058802f41eb1b71d6cd2463",
+        "dsp_id": "111434",
+        "network_name": "APPLOVIN_EXCHANGE",
+        "reproduced_utc": "2026-12-04T05:09:57Z",
+        "response_sha256": "d62bf726d154d15d2c2227017da36566ac6abe9686596c6c9b1d6175867e91b3",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Brain Training Puzzle Iq ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Huuuge Casino.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Brain Training Puzzle Iq (App Developer; AppLovin SDK v13) · Advertiser: Huuuge Casino",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Huuuge Casino (~$0.02 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "huuugegames.com",
+      "advertiser": {
+        "brand": "Huuuge Casino",
+        "domain": "huuugegames.com",
+        "raw_brand": "Huuuge Casino",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Brain Training Puzzle Iq",
+          "icon": "img/apps/store1k/android__brain.training.games.puzzle.iq.test.logic.memory.webp",
+          "platform": "android",
+          "publisher": "App Developer",
+          "receipt_file": "android_brain.training.games.puzzle.iq.test.logic.memory.json",
+          "store_age_rating": "Everyone",
+          "store_id": "brain.training.games.puzzle.iq.test.logic.memory",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
+      "brand": "Huuuge Casino",
+      "buyer_dsp": "moloco.com",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_e89f43725c23",
+      "category_id": "A11_simulated_gambling",
+      "category_label": "Online Casino",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "moloco.com",
+        "cpm_usd": 0.024,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "moloco.com"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + moloco.com",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "18+",
+        "category_id": "A11_simulated_gambling",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "online_casino",
+        "type_label": "Online Casino"
+      },
+      "headline": "Huuuge Casino (18+ Online Casino) in Brain Training Puzzle Iq",
+      "image_path": "img/creatives/e89f43725c23628b85fbd364651710722ab0d2b8e888f38da08b450a96389c2f.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 6.4,
+        "height": 100,
+        "shape": "banner",
+        "width": 640
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 0.024,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Huuuge Casino",
+      "sha256": "e89f43725c23628b85fbd364651710722ab0d2b8e888f38da08b450a96389c2f",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "inter",
+        "ad_unit_id": "ff7cffc715375591",
+        "cdn_host": "cdn-f.adsmoloco.com",
+        "creative_id": "tWcZzhvoe4VgV5J9:a:Ne4Onwof8oFVNH0X",
+        "creative_sha256": "e89f43725c23628b85fbd364651710722ab0d2b8e888f38da08b450a96389c2f",
+        "dsp_id": "111434",
+        "network_name": "APPLOVIN_EXCHANGE",
+        "reproduced_utc": "2026-12-04T05:09:57Z",
+        "response_sha256": "d62bf726d154d15d2c2227017da36566ac6abe9686596c6c9b1d6175867e91b3",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Brain Training Puzzle Iq ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Huuuge Casino.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Brain Training Puzzle Iq (App Developer; AppLovin SDK v13) · Advertiser: Huuuge Casino",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Huuuge Casino (~$0.02 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
       "adomain": "spinxgames.com",
       "advertiser": {
         "brand": "Jackpot Crush",
@@ -8366,6 +8558,16 @@
           "store_age_rating": "12+",
           "store_id": "com.oakever.arrows",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Mahjong Blast",
+          "icon": "img/apps/store1k/ios__com.nebula.mahjongtile.ios.webp",
+          "platform": "ios",
+          "publisher": "Nebula Games",
+          "receipt_file": "ios_com.nebula.mahjongtile.ios.json",
+          "store_age_rating": "12+",
+          "store_id": "com.nebula.mahjongtile.ios",
+          "verified_chains": 10
         }
       ],
       "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
@@ -8380,7 +8582,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "moloco.com",
-        "cpm_usd": 1.4445,
+        "cpm_usd": 1.416,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -8411,7 +8613,7 @@
         "type_id": "slot_cash_lure",
         "type_label": "Slot Cash Lure"
       },
-      "headline": "Golden Wild Reels (17+ Slot Cash Lure) in Amaze GO!™",
+      "headline": "Golden Wild Reels (17+ Slot Cash Lure) in Amaze GO!™ and Mahjong Blast",
       "image_path": "img/creatives/b5f710111d29c755d37c43826d7b7f70756af837a50c0133d7866684060b12f6.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -8422,26 +8624,26 @@
         "width": 320
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 1.4445,
+      "observed_cpm_usd": 1.416,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Golden Wild Reels",
       "sha256": "b5f710111d29c755d37c43826d7b7f70756af837a50c0133d7866684060b12f6",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
         "ad_format": "inter",
-        "ad_unit_id": "3b6c5ffa998e1375",
+        "ad_unit_id": "02b19a8525d21a36",
         "cdn_host": "cdn-f.adsmoloco.com",
-        "creative_id": "Ipo7tuJPnFSDGaNz:i:WYGdnkIRqvJDktly",
+        "creative_id": "Ipo7tuJPnFSDGaNz:i:pHyclxSzcWwRnLYB",
         "creative_sha256": "b5f710111d29c755d37c43826d7b7f70756af837a50c0133d7866684060b12f6",
         "dsp_id": "111434",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-11-27T06:10:56Z",
-        "response_sha256": "e7b667ae589b3be4e8bfcf332558134d2920108230ce1f0fd351f0fa74b60369",
+        "reproduced_utc": "2026-12-04T00:26:10Z",
+        "response_sha256": "8f8b6e639a2f7d0b6b683955f71e555f1f38ff4c2732e28d2fe67d0b0eeeb2b0",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Amaze GO!™ ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Golden Wild Reels.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Amaze GO!™ (Oakever Games; AppLovin SDK v13) · Advertiser: Golden Wild Reels",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Golden Wild Reels (~$1.44 CPM)."
+      "whats_broken": "Amaze GO!™ and Mahjong Blast ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Golden Wild Reels.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Amaze GO!™ and Mahjong Blast (Nebula Games, Oakever Games; AppLovin SDK v13) · Advertiser: Golden Wild Reels",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Golden Wild Reels (~$1.42 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -9884,21 +10086,21 @@
       "why_it_happened": "Decrypted traffic shows Subway Surfers routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
     }
   ],
-  "generated_utc": "2026-12-04T00:19:30Z",
+  "generated_utc": "2026-12-04T06:26:09Z",
   "policy": "verify_it_or_out_byte_for_byte",
   "schema": "kidadlens-reconciled-public-cards/2",
   "summary": {
     "distinct_apps_affected": 13,
-    "newly_caught_stage2_cards": 84,
-    "programmatic_byte_verified_cards": 87,
-    "quarantined_unverified_cards": 27,
-    "total_published_cards": 99,
+    "newly_caught_stage2_cards": 86,
+    "programmatic_byte_verified_cards": 89,
+    "quarantined_unverified_cards": 26,
+    "total_published_cards": 101,
     "virtualized_in_game_cards": 12
   },
   "taxonomy": {
     "harm_domains": [
       {
-        "count": 76,
+        "count": 78,
         "id": "gambling",
         "label": "Gambling & Casinos",
         "short_label": "Gambling",
@@ -9935,7 +10137,7 @@
     ],
     "known_issues": [
       {
-        "count": 87,
+        "count": 89,
         "id": "KI-001",
         "label": "SDK v13 removed child switch",
         "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
