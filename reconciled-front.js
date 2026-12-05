@@ -426,8 +426,11 @@
     var s = rec.summary || {};
 
     var elTotal = document.getElementById("stat-cards");
+    var elHeroCards = document.getElementById("hero-cards-count");
     var elSub = document.getElementById("stat-cards-sub");
-    if (elTotal) elTotal.textContent = String(s.total_published_cards || ALL_CARDS.length);
+    var cardTotalNum = Number(s.total_published_cards || ALL_CARDS.length);
+    if (elTotal) elTotal.textContent = cardTotalNum.toLocaleString("en-US");
+    if (elHeroCards) elHeroCards.textContent = cardTotalNum.toLocaleString("en-US");
     if (elSub) {
       elSub.textContent = (s.virtualized_in_game_cards || 0) + " in-game captures \u00b7 " +
         (s.programmatic_byte_verified_cards || 0) + " verified scale matches";

@@ -3789,6 +3789,16 @@ div.kl-spec-grid {
   color: var(--ink-subtle);
   margin-top: 0.1rem;
 }
+.as-kpi-link {
+  display: block;
+  color: inherit;
+  text-decoration: none;
+}
+.as-kpi-link:hover .as-kpi-lbl,
+.as-kpi-link:focus-visible .as-kpi-lbl {
+  text-decoration: underline;
+  color: var(--cu-blue);
+}
 
 
 .as-controls {
@@ -4006,7 +4016,7 @@ div.kl-spec-grid {
 .as-tile-meta {
   font-size: 0.66rem;
   font-weight: 600;
-  opacity: 0.82;
+  opacity: 0.94;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;

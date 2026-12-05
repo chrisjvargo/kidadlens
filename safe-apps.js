@@ -344,8 +344,8 @@
 
       if (elCeleb) elCeleb.textContent = String(celebrated.length);
       if (elHero && celebrated.length > 0) {
-        var nWord = celebrated.length === 1 ? "One free kids’ game passes" : (celebrated.length + " free kids’ games pass");
-        elHero.textContent = nWord + " our 2,000-ad safety test.";
+        var nWord = celebrated.length === 1 ? "1 free kids’ game passes" : (celebrated.length + " free kids’ games pass");
+        elHero.textContent = nWord + " our 2,000-ad and COPPA safety test.";
       }
       if (elCreatives) elCreatives.textContent = totalCleanCreatives.toLocaleString("en-US");
       if (elAudited) {

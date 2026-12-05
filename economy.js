@@ -54,6 +54,13 @@
       document.getElementById("ec-safe-cpm").textContent = usd(hm.child_safe_superawesome_avg_cpm_usd);
       document.getElementById("ec-gamb-cpm").textContent = usd(hm.gambling_advertiser_avg_cpm_usd);
       document.getElementById("ec-ratio").textContent = Number(hm.rewarded_vs_banner_ratio || 0).toFixed(0) + "\u00d7";
+      var safeCpm = Number(hm.child_safe_superawesome_avg_cpm_usd || 0);
+      var gambCpm = Number(hm.gambling_advertiser_avg_cpm_usd || 0);
+      var heroTitle = document.getElementById("ec-hero-title");
+      if (heroTitle && safeCpm > 0 && gambCpm > 0) {
+        var mult = Math.max(1, Math.round(safeCpm / gambCpm));
+        heroTitle.textContent = "Kid-safe ads pay " + mult + "\u00d7 more than casino and loan ads. Tracking kids isn\u2019t even profitable.";
+      }
 
       document.getElementById("ec-paradox-copy").innerHTML =
         "Across <strong>" + Number(hm.total_real_bids_analyzed || 0).toLocaleString("en-US") + "</strong> real auction bids, " +

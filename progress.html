@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Live Colorado Coverage — 93.9% Kids’ Installs Monitored | KidAdLens</title>
-<meta name="description" content="CU Boulder's KidAdLens monitors 93.9% of Colorado kids' game installs across 1,000 core games using deduplicated three-tier sampling." />
+<title>Live Colorado Coverage — 94.4% Kids’ Installs Monitored | KidAdLens</title>
+<meta name="description" content="CU Boulder's KidAdLens monitors 94.4% of Colorado kids' game installs across 1,000 core games using deduplicated three-tier sampling." />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="KidAdLens — University of Colorado Boulder" />
-<meta property="og:title" content="Live Colorado Coverage — 93.9% Kids’ Installs Monitored" />
+<meta property="og:title" content="Live Colorado Coverage — 94.4% Kids’ Installs Monitored" />
 <meta property="og:description" content="Live deduplicated Colorado kids' app coverage, byte-parity verification, and 3-tier sampling status from CU Boulder." />
 <meta property="og:url" content="https://chrisjvargo.com/kidadlens/progress.html" />
 <meta property="og:image" content="https://chrisjvargo.com/kidadlens/img/og/og-default.png" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Live Colorado Coverage — 93.9% Kids’ Installs Monitored" />
+<meta name="twitter:title" content="Live Colorado Coverage — 94.4% Kids’ Installs Monitored" />
 <meta name="twitter:description" content="Live deduplicated Colorado kids' app coverage, byte-parity verification, and 3-tier sampling status from CU Boulder." />
 <meta name="twitter:image" content="https://chrisjvargo.com/kidadlens/img/og/og-default.png" />
 <link rel="preload" href="fonts/roboto-condensed-700.woff2" as="font" type="font/woff2" crossorigin />
@@ -116,7 +116,7 @@
     <div class="kl-container">
       <div class="kl-hero kl-mb-2">
         <span class="kl-eyebrow">Live Colorado Audit Reach</span>
-        <h1>We track 93.9% of Colorado kids’ game installs—live.</h1>
+        <h1>We track 94.4% of Colorado kids’ game installs—live.</h1>
         <p class="kl-lead">
           One clean count across Android and iPhone, ranked by Colorado child reach (<a href="methods.html#colorado-coverage">see our method →</a>).
         </p>
@@ -135,12 +135,12 @@
           <span class="kl-stat-sub" id="pr-co-cov-sub">Weighted by Colorado child installs</span>
         </div>
         <div class="kl-stat-card kl-stat-card--safe">
-          <span class="kl-stat-num kl-text-safe" id="pr-grad-cnt">2</span>
-          <span class="kl-stat-label">Graduated Safe Apps</span>
-          <span class="kl-stat-sub" id="pr-grad-sub">2,000+ clean ads · <a href="safe-apps.html">view safe apps →</a></span>
+          <span class="kl-stat-num kl-text-safe" id="pr-grad-cnt">8</span>
+          <span class="kl-stat-label">Safe Apps (Verified)</span>
+          <span class="kl-stat-sub" id="pr-grad-sub">2,000+ clean ads &amp; COPPA clean · <a href="safe-apps.html">view safe apps →</a></span>
         </div>
         <div class="kl-stat-card kl-stat-card--harm">
-          <span class="kl-stat-num kl-text-harm" id="pr-pos-cnt">56</span>
+          <span class="kl-stat-num kl-text-harm" id="pr-pos-cnt">108</span>
           <span class="kl-stat-label">Verified Adult Ads Caught</span>
           <span class="kl-stat-sub" id="pr-pos-sub">Inside kids’ games · <a href="index.html#gallery">evidence →</a></span>
         </div>
@@ -201,7 +201,7 @@
               <span class="kl-ops-sub" id="pr-done-cnt">Updating live rate…</span>
             </div>
             <div class="kl-ops-card">
-              <span class="kl-ops-val" id="pr-parity-num">563</span>
+              <span class="kl-ops-val" id="pr-parity-num">564</span>
               <span class="kl-ops-label">Byte-Verified Apps</span>
               <span class="kl-ops-sub" id="pr-parity-cnt">100% request &amp; response parity</span>
             </div>
@@ -290,10 +290,13 @@
         document.getElementById("pr-co-cov-sub").textContent =
           Number(k.co_apps_audited || 0).toLocaleString("en-US") + " CO-eligible apps (" +
           Number(cc.co_exposure_creative_depth_pct || 0).toFixed(1) + "% at 1,000-ad depth)";
-        document.getElementById("pr-grad-cnt").textContent = Number(k.graduated_apps != null ? k.graduated_apps : (o.apps_graduated_2000 || 0)).toLocaleString("en-US");
-        if (k.celebrated_safe_apps != null) {
-          document.getElementById("pr-grad-sub").innerHTML = Number(k.celebrated_safe_apps).toLocaleString("en-US") + ' celebrated safe · <a href="safe-apps.html">view safe apps →</a>';
-        }
+        var safeCnt = Number(k.verified_safe_apps != null ? k.verified_safe_apps : (k.celebrated_safe_apps != null ? k.celebrated_safe_apps : 0));
+        var gradTot = Number(k.graduated_apps != null ? k.graduated_apps : (o.apps_graduated_2000 || 0));
+        document.getElementById("pr-grad-cnt").textContent = safeCnt.toLocaleString("en-US");
+        var heldCnt = Math.max(0, gradTot - safeCnt);
+        document.getElementById("pr-grad-sub").innerHTML =
+          (heldCnt > 0 ? "2,000+ ads &amp; COPPA clean (" + heldCnt.toLocaleString("en-US") + " held on COPPA) · " : "2,000+ clean ads &amp; COPPA clean · ") +
+          '<a href="safe-apps.html">view safe apps →</a>';
         document.getElementById("pr-pos-cnt").textContent = Number(k.positive_inappropriate_creatives || 0).toLocaleString("en-US");
         if (k.positive_apps_affected) {
           document.getElementById("pr-pos-sub").innerHTML = "Across " + Number(k.positive_apps_affected).toLocaleString("en-US") + ' kids’ apps · <a href="index.html#gallery">evidence →</a>';

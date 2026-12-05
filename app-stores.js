@@ -206,7 +206,7 @@
       '</div>' +
       '<div class="as-health-bar" role="img" aria-label="' + esc(st.label) + ' audience-weighted score breakdown">' + segsHtml + '</div>' +
       '<div class="as-sc-kpis">' +
-        '<div><span class="as-kpi-val is-green">' + esc(tierCounts.verified_safe || 0) + '</span><span class="as-kpi-lbl">Verified Safe</span></div>' +
+        '<div><a href="safe-apps.html" class="as-kpi-link" title="View all Safe Apps"><span class="as-kpi-val is-green">' + esc(tierCounts.verified_safe || 0) + '</span><span class="as-kpi-lbl">Safe Apps ↗</span></a></div>' +
         '<div><span class="as-kpi-val is-red">' + esc(tierCounts.critical || 0) + '</span><span class="as-kpi-lbl">Critical</span></div>' +
         '<div><span class="as-kpi-val is-amber">' + esc(tierCounts.caution || 0) + '</span><span class="as-kpi-lbl">Caution</span></div>' +
         '<div><span class="as-kpi-val">' + esc(st.median_sdks) + '</span><span class="as-kpi-lbl">Median SDKs</span></div>' +
@@ -539,7 +539,7 @@
         : '') +
       '<div class="kl-btn-row kl-mt-1">' +
         '<a class="kl-btn-gold" href="report.html?app=' + encodeURIComponent(a.n || a.id) + '&platform=' + encodeURIComponent(a.p || "") + '">Report an Ad in This App →</a>' +
-        '<a class="kl-btn-ghost" href="report.html?app=' + encodeURIComponent(a.n || a.id) + '&platform=' + encodeURIComponent(a.p || "ios") + '">Report an Ad</a>' +
+        '<a class="kl-btn-ghost" href="safe-apps.html">See Safe Apps →</a>' +
       '</div>';
 
     drawer.classList.add("is-open");
@@ -771,6 +771,14 @@
       DATA = doc;
       (doc.tiers || []).forEach(function (t) { TIER_MAP[t.id] = t; });
       (doc.apps || []).forEach(function (a) { APP_BY_UID[appUid(a)] = a; });
+      var pAndBtn = document.getElementById("as-pill-android");
+      var pIosBtn = document.getElementById("as-pill-ios");
+      if (pAndBtn && doc.stores && doc.stores.google_play) {
+        pAndBtn.textContent = "Google Play (" + Number(doc.stores.google_play.apps_total || 0) + ")";
+      }
+      if (pIosBtn && doc.stores && doc.stores.apple_app_store) {
+        pIosBtn.textContent = "Apple App Store (" + Number(doc.stores.apple_app_store.apps_total || 0) + ")";
+      }
       bindControls();
       try {
         var qs = new URLSearchParams(window.location.search);
