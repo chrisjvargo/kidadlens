@@ -1500,6 +1500,101 @@
     },
     {
       "ad_network": "AppLovin Exchange",
+      "adomain": "",
+      "advertiser": {
+        "brand": "Cashman Casino",
+        "domain": null,
+        "raw_brand": "Cashman Casino",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Offline Games - No Wifi Games",
+          "icon": "img/apps/store1k/android__com.JindoBlu.OfflineGames.webp",
+          "platform": "android",
+          "publisher": "JindoBlu",
+          "receipt_file": "android_com.JindoBlu.OfflineGames.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.JindoBlu.OfflineGames",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & Verve (verve.com) (shared with SDK v13 app)",
+      "brand": "Cashman Casino",
+      "buyer_dsp": "verve.com",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_ebacc0b7733e",
+      "category_id": "A2_casino_gaming",
+      "category_label": "Online Casino",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "verve.com",
+        "cpm_usd": 1.187,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "Verve"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + Verve",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "21+",
+        "category_id": "A2_casino_gaming",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "online_casino",
+        "type_label": "Online Casino"
+      },
+      "headline": "Cashman Casino (21+ Online Casino) in Offline Games - No Wifi Games",
+      "image_path": "img/creatives/ebacc0b7733e229fbd96d4101e6aae442e0983759d74d5eb365ba15eeb2244dd.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 1920,
+        "shape": "portrait",
+        "width": 1080
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 1.187,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Cashman Casino",
+      "sha256": "ebacc0b7733e229fbd96d4101e6aae442e0983759d74d5eb365ba15eeb2244dd",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "inter",
+        "ad_unit_id": "3746ee5ed2a9c1e8",
+        "cdn_host": "cdn.liftoff-creatives.io",
+        "creative_id": "2160314",
+        "creative_sha256": "ebacc0b7733e229fbd96d4101e6aae442e0983759d74d5eb365ba15eeb2244dd",
+        "network_name": "Verve",
+        "reproduced_utc": "2026-12-06T10:21:44Z",
+        "response_sha256": "43c7aa565159e5e16089f4d5c77f151976829f3427c6b71763b70e1a3b5f3ad4",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Offline Games - No Wifi Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Verve (verve.com) buy the slot for Cashman Casino.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Verve (verve.com) · Host App: Offline Games - No Wifi Games (JindoBlu; AppLovin SDK v13) · Advertiser: Cashman Casino",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Verve (verve.com) won Cashman Casino (~$1.19 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
       "adomain": "6744304405",
       "advertiser": {
         "brand": "Cider Casino",
@@ -1891,6 +1986,101 @@
       "whats_broken": "Mahjong Blast and BrainGain - Brain Training ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Club Vegas.",
       "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Mahjong Blast and BrainGain - Brain Training (AIBY Inc., Nebula Games; AppLovin SDK v13) · Advertiser: Club Vegas",
       "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Club Vegas (~$1.11 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "",
+      "advertiser": {
+        "brand": "Coin Trio Royal",
+        "domain": null,
+        "raw_brand": "Coin Trio Royal",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Offline Games - No Wifi Games",
+          "icon": "img/apps/store1k/android__com.JindoBlu.OfflineGames.webp",
+          "platform": "android",
+          "publisher": "JindoBlu",
+          "receipt_file": "android_com.JindoBlu.OfflineGames.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.JindoBlu.OfflineGames",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & Verve (verve.com) (shared with SDK v13 app)",
+      "brand": "Coin Trio Royal",
+      "buyer_dsp": "verve.com",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_d6e79eb21abc",
+      "category_id": "A2_casino_gaming",
+      "category_label": "Online Casino",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "verve.com",
+        "cpm_usd": 1.489,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "Verve"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + Verve",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "21+",
+        "category_id": "A2_casino_gaming",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "online_casino",
+        "type_label": "Online Casino"
+      },
+      "headline": "Coin Trio Royal (21+ Online Casino) in Offline Games - No Wifi Games",
+      "image_path": "img/creatives/d6e79eb21abc397406035c70b6ab46b69bc15b7f6936f00078607ed9a733ae20.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 1920,
+        "shape": "portrait",
+        "width": 1080
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 1.489,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Coin Trio Royal",
+      "sha256": "d6e79eb21abc397406035c70b6ab46b69bc15b7f6936f00078607ed9a733ae20",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "inter",
+        "ad_unit_id": "3746ee5ed2a9c1e8",
+        "cdn_host": "cdn.liftoff-creatives.io",
+        "creative_id": "2160343",
+        "creative_sha256": "d6e79eb21abc397406035c70b6ab46b69bc15b7f6936f00078607ed9a733ae20",
+        "network_name": "Verve",
+        "reproduced_utc": "2026-12-06T10:17:51Z",
+        "response_sha256": "a6f04c9d456618a4e4f0c2c4f044c1012c7db5db0eb64db3eca43ce38f2fb9de",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Offline Games - No Wifi Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Verve (verve.com) buy the slot for Coin Trio Royal.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Verve (verve.com) · Host App: Offline Games - No Wifi Games (JindoBlu; AppLovin SDK v13) · Advertiser: Coin Trio Royal",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Verve (verve.com) won Coin Trio Royal (~$1.49 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -2640,101 +2830,6 @@
       "whats_broken": "BrainGain - Brain Training ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for MONOPOLY SLOTS.",
       "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: BrainGain - Brain Training (AIBY Inc.; AppLovin SDK v13) · Advertiser: MONOPOLY SLOTS",
       "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won MONOPOLY SLOTS (~$0.92 CPM)."
-    },
-    {
-      "ad_network": "AppLovin Exchange",
-      "adomain": "",
-      "advertiser": {
-        "brand": "McLuck",
-        "domain": null,
-        "raw_brand": "McLuck",
-        "subtitle": null
-      },
-      "apps": [
-        {
-          "app_title": "Mahjong Blast",
-          "icon": "img/apps/store1k/ios__com.nebula.mahjongtile.ios.webp",
-          "platform": "ios",
-          "publisher": "Nebula Games",
-          "receipt_file": "ios_com.nebula.mahjongtile.ios.json",
-          "store_age_rating": "12+",
-          "store_id": "com.nebula.mahjongtile.ios",
-          "verified_chains": 10
-        }
-      ],
-      "blame_owner": "AppLovin Direct / MAX SDK v13 (shared with host app)",
-      "brand": "McLuck",
-      "buyer_dsp": "applovin_direct",
-      "byte_verified": true,
-      "capture_channel": "programmatic_byte_verified",
-      "card_id": "prog_c9ef35b47f52",
-      "category_id": "A2_casino_gaming",
-      "category_label": "Online Casino",
-      "coppa_fault_class": "ignored_by_exchange_dsp",
-      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
-      "delivery": {
-        "buyer_dsp": "applovin_direct",
-        "cpm_usd": 9.133,
-        "exchange": "AppLovin Exchange",
-        "exchange_short": "AppLovin",
-        "mediation": "AppLovin MAX v13",
-        "route_tokens": [
-          "MAX v13",
-          "AppLovin",
-          "AppLovin Direct"
-        ]
-      },
-      "failure": {
-        "code": "SDK_SWITCH_REMOVED",
-        "fault_class": "ignored_by_exchange_dsp",
-        "known_issue_id": "KI-001",
-        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
-        "responsible_short": "AppLovin Direct (Axon)",
-        "short_label": "SDK v13 removed child switch",
-        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
-        "wire_fact": "aru omitted · code 2061 bypassed"
-      },
-      "harm": {
-        "age_gate": "21+",
-        "category_id": "A2_casino_gaming",
-        "domain_id": "gambling",
-        "domain_label": "Gambling & Casinos",
-        "domain_short_label": "Gambling",
-        "severity": "critical",
-        "tone": "crimson",
-        "type_id": "online_casino",
-        "type_label": "Online Casino"
-      },
-      "headline": "McLuck (21+ Online Casino) in Mahjong Blast",
-      "image_path": "img/creatives/c9ef35b47f5276f3029d0a2ecfe4b6d280f0c953f416a352354a5253196139fc.jpg",
-      "known_issue_id": "KI-001",
-      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
-      "media": {
-        "aspect_ratio": 1.0,
-        "height": 300,
-        "shape": "square",
-        "width": 300
-      },
-      "newly_caught_stage2": true,
-      "observed_cpm_usd": 9.133,
-      "provenance_label": "Verified Scale Match",
-      "raw_brand": "McLuck",
-      "sha256": "c9ef35b47f5276f3029d0a2ecfe4b6d280f0c953f416a352354a5253196139fc",
-      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
-      "technical_proof": {
-        "ad_format": "inter",
-        "ad_unit_id": "7aa8b8d7f0264157",
-        "cdn_host": "img.applovin.com",
-        "creative_id": "1058436823",
-        "creative_sha256": "c9ef35b47f5276f3029d0a2ecfe4b6d280f0c953f416a352354a5253196139fc",
-        "network_name": "AppLovin",
-        "reproduced_utc": "2026-12-01T17:31:55Z",
-        "response_sha256": "16707896bc28917cf390395a4cc8d5bcf87aa7b37bc990c690f60dc94ccca9c6",
-        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
-      },
-      "whats_broken": "Mahjong Blast ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let AppLovin Direct (Axon) buy the slot for McLuck.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & AppLovin Direct (Axon) · Host App: Mahjong Blast (Nebula Games; AppLovin SDK v13) · Advertiser: McLuck",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, AppLovin Direct (Axon) won McLuck (~$9.13 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -4956,6 +5051,16 @@
           "store_age_rating": "4+",
           "store_id": "com.flow.cannon-ball",
           "verified_chains": 16
+        },
+        {
+          "app_title": "Amaze GO!™",
+          "icon": "img/apps/store1k/ios__com.oakever.arrows.webp",
+          "platform": "ios",
+          "publisher": "Oakever Games",
+          "receipt_file": "ios_com.oakever.arrows.json",
+          "store_age_rating": "12+",
+          "store_id": "com.oakever.arrows",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
@@ -4970,7 +5075,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "moloco.com",
-        "cpm_usd": 52.5,
+        "cpm_usd": 25.128,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -5001,7 +5106,7 @@
         "type_id": "online_casino",
         "type_label": "Online Casino"
       },
-      "headline": "POP! Slots (21+ Online Casino) in Mahjong Blast and Smash Fest!",
+      "headline": "POP! Slots (21+ Online Casino) in Mahjong Blast, Smash Fest!, and 1 more",
       "image_path": "img/creatives/109b13b42ddcea9b64461d9bff750a72358859000b62a6bc60dee487872575eb.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -5012,26 +5117,26 @@
         "width": 640
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 52.5,
+      "observed_cpm_usd": 25.128,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "POP! SLOTS",
       "sha256": "109b13b42ddcea9b64461d9bff750a72358859000b62a6bc60dee487872575eb",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
         "ad_format": "inter",
-        "ad_unit_id": "0f0f904790dd043b",
+        "ad_unit_id": "dab6f620581c76e0",
         "cdn_host": "cdn-f.adsmoloco.com",
         "creative_id": "ybxEDJDMB8lB3jQW:i:tf1Sgs5zgc0Knp25",
         "creative_sha256": "109b13b42ddcea9b64461d9bff750a72358859000b62a6bc60dee487872575eb",
         "dsp_id": "111434",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-05T21:34:28Z",
-        "response_sha256": "66a6d6b9872d52660689532532e7628fef10e31052c945ed16a5e6058dc4aa10",
+        "reproduced_utc": "2026-12-06T10:03:31Z",
+        "response_sha256": "98a498ebc923505bde1c3ad02570482a8d49c9141557e35cca492fbed7d4863b",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Mahjong Blast and Smash Fest! ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for POP! Slots.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Mahjong Blast and Smash Fest! (Flow Studio, Nebula Games; AppLovin SDK v13) · Advertiser: POP! Slots",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won POP! Slots (~$52.50 CPM)."
+      "whats_broken": "Mahjong Blast, Smash Fest!, and 1 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for POP! Slots.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Mahjong Blast, Smash Fest!, and 1 more (Flow Studio, Nebula Games; AppLovin SDK v13) · Advertiser: POP! Slots",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won POP! Slots (~$25.13 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -5178,6 +5283,16 @@
           "store_age_rating": "4+",
           "store_id": "com.flow.cannon-ball",
           "verified_chains": 16
+        },
+        {
+          "app_title": "Amaze GO!™",
+          "icon": "img/apps/store1k/ios__com.oakever.arrows.webp",
+          "platform": "ios",
+          "publisher": "Oakever Games",
+          "receipt_file": "ios_com.oakever.arrows.json",
+          "store_age_rating": "12+",
+          "store_id": "com.oakever.arrows",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
@@ -5192,7 +5307,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "moloco.com",
-        "cpm_usd": 52.5,
+        "cpm_usd": 25.128,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -5223,7 +5338,7 @@
         "type_id": "online_casino",
         "type_label": "Online Casino"
       },
-      "headline": "POP! Slots (21+ Online Casino) in Mahjong Blast and Smash Fest!",
+      "headline": "POP! Slots (21+ Online Casino) in Mahjong Blast, Smash Fest!, and 1 more",
       "image_path": "img/creatives/27d02782cc4e13e50051c3c42a8168ff45470106130143a149d98f4f4f0cc3bf.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -5234,26 +5349,26 @@
         "width": 320
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 52.5,
+      "observed_cpm_usd": 25.128,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "POP! Slots",
       "sha256": "27d02782cc4e13e50051c3c42a8168ff45470106130143a149d98f4f4f0cc3bf",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
         "ad_format": "inter",
-        "ad_unit_id": "0f0f904790dd043b",
+        "ad_unit_id": "dab6f620581c76e0",
         "cdn_host": "cdn-f.adsmoloco.com",
         "creative_id": "ybxEDJDMB8lB3jQW:i:tf1Sgs5zgc0Knp25",
         "creative_sha256": "27d02782cc4e13e50051c3c42a8168ff45470106130143a149d98f4f4f0cc3bf",
         "dsp_id": "111434",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-05T21:34:28Z",
-        "response_sha256": "66a6d6b9872d52660689532532e7628fef10e31052c945ed16a5e6058dc4aa10",
+        "reproduced_utc": "2026-12-06T10:03:31Z",
+        "response_sha256": "98a498ebc923505bde1c3ad02570482a8d49c9141557e35cca492fbed7d4863b",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Mahjong Blast and Smash Fest! ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for POP! Slots.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Mahjong Blast and Smash Fest! (Flow Studio, Nebula Games; AppLovin SDK v13) · Advertiser: POP! Slots",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won POP! Slots (~$52.50 CPM)."
+      "whats_broken": "Mahjong Blast, Smash Fest!, and 1 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for POP! Slots.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Mahjong Blast, Smash Fest!, and 1 more (Flow Studio, Nebula Games; AppLovin SDK v13) · Advertiser: POP! Slots",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won POP! Slots (~$25.13 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -5496,6 +5611,16 @@
           "store_age_rating": "4+",
           "store_id": "com.flow.cannon-ball",
           "verified_chains": 16
+        },
+        {
+          "app_title": "Amaze GO!™",
+          "icon": "img/apps/store1k/ios__com.oakever.arrows.webp",
+          "platform": "ios",
+          "publisher": "Oakever Games",
+          "receipt_file": "ios_com.oakever.arrows.json",
+          "store_age_rating": "12+",
+          "store_id": "com.oakever.arrows",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
@@ -5510,7 +5635,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "moloco.com",
-        "cpm_usd": 28.011,
+        "cpm_usd": 20.6617,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -5541,7 +5666,7 @@
         "type_id": "online_casino",
         "type_label": "Online Casino"
       },
-      "headline": "POP! Slots (21+ Online Casino) in Vita Mahjong and Smash Fest!",
+      "headline": "POP! Slots (21+ Online Casino) in Vita Mahjong, Smash Fest!, and 1 more",
       "image_path": "img/creatives/b920e43215fa26f5e7ded7d86c5e0714112d5c9631e3964883feb29127d834a4.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -5552,26 +5677,26 @@
         "width": 640
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 28.011,
+      "observed_cpm_usd": 20.6617,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Pop! Slots",
       "sha256": "b920e43215fa26f5e7ded7d86c5e0714112d5c9631e3964883feb29127d834a4",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
         "ad_format": "inter",
-        "ad_unit_id": "0f0f904790dd043b",
+        "ad_unit_id": "dab6f620581c76e0",
         "cdn_host": "cdn-f.adsmoloco.com",
         "creative_id": "ybxEDJDMB8lB3jQW:i:Vl3Ofx0Kj2YawPAj",
         "creative_sha256": "b920e43215fa26f5e7ded7d86c5e0714112d5c9631e3964883feb29127d834a4",
         "dsp_id": "111434",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-05T01:48:07Z",
-        "response_sha256": "baf9f6da540f7a12e7f8903d50bb8dbe40c4bbe546fc3907dfaf741281a4bf3d",
+        "reproduced_utc": "2026-12-06T11:22:06Z",
+        "response_sha256": "4494505ad323eae4c66b036959e9c99296bd016d6e4620b96d7290afa1973cde",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Vita Mahjong and Smash Fest! ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for POP! Slots.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Vita Mahjong and Smash Fest! (Flow Studio, Vita Studio; AppLovin SDK v13) · Advertiser: POP! Slots",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won POP! Slots (~$28.01 CPM)."
+      "whats_broken": "Vita Mahjong, Smash Fest!, and 1 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for POP! Slots.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Vita Mahjong, Smash Fest!, and 1 more (Flow Studio, Oakever Games; AppLovin SDK v13) · Advertiser: POP! Slots",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won POP! Slots (~$20.66 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -7667,6 +7792,16 @@
           "store_age_rating": "4+",
           "store_id": "com.flow.cannon-ball",
           "verified_chains": 16
+        },
+        {
+          "app_title": "Amaze GO!™",
+          "icon": "img/apps/store1k/ios__com.oakever.arrows.webp",
+          "platform": "ios",
+          "publisher": "Oakever Games",
+          "receipt_file": "ios_com.oakever.arrows.json",
+          "store_age_rating": "12+",
+          "store_id": "com.oakever.arrows",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
@@ -7681,7 +7816,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "moloco.com",
-        "cpm_usd": 28.011,
+        "cpm_usd": 20.6617,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -7712,7 +7847,7 @@
         "type_id": "online_casino",
         "type_label": "Online Casino"
       },
-      "headline": "Popi Slots (21+ Online Casino) in Vita Mahjong and Smash Fest!",
+      "headline": "Popi Slots (21+ Online Casino) in Vita Mahjong, Smash Fest!, and 1 more",
       "image_path": "img/creatives/ef29a644f1e87431fd1dacf1fed0b27e3a58e9f31022168328992b4d872f1630.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -7723,26 +7858,26 @@
         "width": 320
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 28.011,
+      "observed_cpm_usd": 20.6617,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Popi Slots",
       "sha256": "ef29a644f1e87431fd1dacf1fed0b27e3a58e9f31022168328992b4d872f1630",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
         "ad_format": "inter",
-        "ad_unit_id": "0f0f904790dd043b",
+        "ad_unit_id": "dab6f620581c76e0",
         "cdn_host": "cdn-f.adsmoloco.com",
         "creative_id": "ybxEDJDMB8lB3jQW:i:Vl3Ofx0Kj2YawPAj",
         "creative_sha256": "ef29a644f1e87431fd1dacf1fed0b27e3a58e9f31022168328992b4d872f1630",
         "dsp_id": "111434",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-05T01:48:07Z",
-        "response_sha256": "baf9f6da540f7a12e7f8903d50bb8dbe40c4bbe546fc3907dfaf741281a4bf3d",
+        "reproduced_utc": "2026-12-06T11:22:06Z",
+        "response_sha256": "4494505ad323eae4c66b036959e9c99296bd016d6e4620b96d7290afa1973cde",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Vita Mahjong and Smash Fest! ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Popi Slots.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Vita Mahjong and Smash Fest! (Flow Studio, Vita Studio; AppLovin SDK v13) · Advertiser: Popi Slots",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Popi Slots (~$28.01 CPM)."
+      "whats_broken": "Vita Mahjong, Smash Fest!, and 1 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Popi Slots.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Vita Mahjong, Smash Fest!, and 1 more (Flow Studio, Oakever Games; AppLovin SDK v13) · Advertiser: Popi Slots",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Popi Slots (~$20.66 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -9572,6 +9707,16 @@
           "store_age_rating": "Everyone",
           "store_id": "com.JindoBlu.OfflineGames",
           "verified_chains": 25
+        },
+        {
+          "app_title": "BrainGain - Brain Training",
+          "icon": "img/apps/store1k/android__brain.training.games.puzzle.iq.test.logic.memory.webp",
+          "platform": "android",
+          "publisher": "AIBY Inc.",
+          "receipt_file": "android_brain.training.games.puzzle.iq.test.logic.memory.json",
+          "store_age_rating": "Everyone",
+          "store_id": "brain.training.games.puzzle.iq.test.logic.memory",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & liftoff.io (shared with SDK v13 app)",
@@ -9586,7 +9731,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "liftoff.io",
-        "cpm_usd": 1.0102,
+        "cpm_usd": 6.4152,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -9617,7 +9762,7 @@
         "type_id": "online_casino",
         "type_label": "Online Casino"
       },
-      "headline": "Cashman / Lightning Link Casi… (18+ Online Casino) in Offline Games - No Wifi Games",
+      "headline": "Cashman / Lightning Link Casi… (18+ Online Casino) in Offline Games - No Wifi Games and BrainGain - Brain Training",
       "image_path": "img/creatives/b16605d4ace4f91303433667287674b6b3f87cac0a63506b3ba1dd4718b61bd9.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -9628,26 +9773,26 @@
         "width": 1080
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 1.0102,
+      "observed_cpm_usd": 6.4152,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Cashman / Lightning Link Casino",
       "sha256": "b16605d4ace4f91303433667287674b6b3f87cac0a63506b3ba1dd4718b61bd9",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "inter",
-        "ad_unit_id": "3746ee5ed2a9c1e8",
+        "ad_format": "rv",
+        "ad_unit_id": "a3c0bf57639446f6",
         "cdn_host": "cdn.liftoff-creatives.io",
         "creative_id": "2110026",
         "creative_sha256": "b16605d4ace4f91303433667287674b6b3f87cac0a63506b3ba1dd4718b61bd9",
         "dsp_id": "81665",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-06T07:49:14Z",
-        "response_sha256": "241aa0ac65e23022b59ac3959765e7289ccbb6ea961941a7cdcf386b11189e91",
+        "reproduced_utc": "2026-12-06T10:13:42Z",
+        "response_sha256": "e4746cc004a6e6cb32ffad8068b9a03d195c3f2d1fd1747986b7ec9b2c4da859",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Offline Games - No Wifi Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for Cashman / Lightning Link Casi….",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Offline Games - No Wifi Games (JindoBlu; AppLovin SDK v13) · Advertiser: Cashman / Lightning Link Casi…",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won Cashman / Lightning Link Casi… (~$1.01 CPM)."
+      "whats_broken": "Offline Games - No Wifi Games and BrainGain - Brain Training ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for Cashman / Lightning Link Casi….",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Offline Games - No Wifi Games and BrainGain - Brain Training (AIBY Inc., JindoBlu; AppLovin SDK v13) · Advertiser: Cashman / Lightning Link Casi…",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won Cashman / Lightning Link Casi… (~$6.42 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -9880,6 +10025,16 @@
           "store_age_rating": "Everyone",
           "store_id": "com.JindoBlu.OfflineGames",
           "verified_chains": 25
+        },
+        {
+          "app_title": "BrainGain - Brain Training",
+          "icon": "img/apps/store1k/android__brain.training.games.puzzle.iq.test.logic.memory.webp",
+          "platform": "android",
+          "publisher": "AIBY Inc.",
+          "receipt_file": "android_brain.training.games.puzzle.iq.test.logic.memory.json",
+          "store_age_rating": "Everyone",
+          "store_id": "brain.training.games.puzzle.iq.test.logic.memory",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & liftoff.io (shared with SDK v13 app)",
@@ -9894,7 +10049,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "liftoff.io",
-        "cpm_usd": 1.097,
+        "cpm_usd": 6.2549,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -9925,7 +10080,7 @@
         "type_id": "online_casino",
         "type_label": "Online Casino"
       },
-      "headline": "Cashman / Lightning Link Casi… (18+ Online Casino) in Offline Games - No Wifi Games",
+      "headline": "Cashman / Lightning Link Casi… (18+ Online Casino) in Offline Games - No Wifi Games and BrainGain - Brain Training",
       "image_path": "img/creatives/8c9fb22783523f141ce2a22459bf9beb755efc7e29d265e4318b0b294848777a.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -9936,26 +10091,26 @@
         "width": 1080
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 1.097,
+      "observed_cpm_usd": 6.2549,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Cashman / Lightning Link Casino",
       "sha256": "8c9fb22783523f141ce2a22459bf9beb755efc7e29d265e4318b0b294848777a",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "inter",
-        "ad_unit_id": "3746ee5ed2a9c1e8",
+        "ad_format": "banner",
+        "ad_unit_id": "a3c0bf57639446f6",
         "cdn_host": "cdn.liftoff-creatives.io",
         "creative_id": "2059108",
         "creative_sha256": "8c9fb22783523f141ce2a22459bf9beb755efc7e29d265e4318b0b294848777a",
         "dsp_id": "81665",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-06T08:08:44Z",
-        "response_sha256": "14f701c7000f597ceb46f29ceb4e23a8da9af7bcc670f9a8679eceab3c8d87dc",
+        "reproduced_utc": "2026-12-06T10:26:48Z",
+        "response_sha256": "b6f010c6313c010ed3d21df0bd51e20c5e331b53d3926a67a9ac0a1cb7a34d31",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Offline Games - No Wifi Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for Cashman / Lightning Link Casi….",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Offline Games - No Wifi Games (JindoBlu; AppLovin SDK v13) · Advertiser: Cashman / Lightning Link Casi…",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won Cashman / Lightning Link Casi… (~$1.10 CPM)."
+      "whats_broken": "Offline Games - No Wifi Games and BrainGain - Brain Training ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for Cashman / Lightning Link Casi….",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Offline Games - No Wifi Games and BrainGain - Brain Training (AIBY Inc., JindoBlu; AppLovin SDK v13) · Advertiser: Cashman / Lightning Link Casi…",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won Cashman / Lightning Link Casi… (~$6.25 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -9975,6 +10130,16 @@
           "receipt_file": "android_com.JindoBlu.OfflineGames.json",
           "store_age_rating": "Everyone",
           "store_id": "com.JindoBlu.OfflineGames",
+          "verified_chains": 25
+        },
+        {
+          "app_title": "BrainGain - Brain Training",
+          "icon": "img/apps/store1k/android__brain.training.games.puzzle.iq.test.logic.memory.webp",
+          "platform": "android",
+          "publisher": "AIBY Inc.",
+          "receipt_file": "android_brain.training.games.puzzle.iq.test.logic.memory.json",
+          "store_age_rating": "Everyone",
+          "store_id": "brain.training.games.puzzle.iq.test.logic.memory",
           "verified_chains": 25
         }
       ],
@@ -9990,7 +10155,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "liftoff.io",
-        "cpm_usd": 1.2176,
+        "cpm_usd": 6.0309,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -10021,7 +10186,7 @@
         "type_id": "online_casino",
         "type_label": "Online Casino"
       },
-      "headline": "Cashman / Lightning Link Casi… (18+ Online Casino) in Offline Games - No Wifi Games",
+      "headline": "Cashman / Lightning Link Casi… (18+ Online Casino) in Offline Games - No Wifi Games and BrainGain - Brain Training",
       "image_path": "img/creatives/8872504fb75fd74ed1222320ef9c393024fa25887377b1e785b634b62017278b.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -10032,26 +10197,26 @@
         "width": 1080
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 1.2176,
+      "observed_cpm_usd": 6.0309,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Cashman / Lightning Link Casino",
       "sha256": "8872504fb75fd74ed1222320ef9c393024fa25887377b1e785b634b62017278b",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "rv",
-        "ad_unit_id": "3746ee5ed2a9c1e8",
+        "ad_format": "inter",
+        "ad_unit_id": "a3c0bf57639446f6",
         "cdn_host": "cdn.liftoff-creatives.io",
         "creative_id": "2059115",
         "creative_sha256": "8872504fb75fd74ed1222320ef9c393024fa25887377b1e785b634b62017278b",
         "dsp_id": "81665",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-06T08:32:43Z",
-        "response_sha256": "ad9bd5c621007ad712843957e03c7e9cf36c863d5ab22a2c226d0ac8a3e6ca94",
+        "reproduced_utc": "2026-12-06T10:34:47Z",
+        "response_sha256": "541596016f8d5ef54412c84e76a3446a6f52bf9b910dd9aa7587fac62e706509",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Offline Games - No Wifi Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for Cashman / Lightning Link Casi….",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Offline Games - No Wifi Games (JindoBlu; AppLovin SDK v13) · Advertiser: Cashman / Lightning Link Casi…",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won Cashman / Lightning Link Casi… (~$1.22 CPM)."
+      "whats_broken": "Offline Games - No Wifi Games and BrainGain - Brain Training ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for Cashman / Lightning Link Casi….",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Offline Games - No Wifi Games and BrainGain - Brain Training (AIBY Inc., JindoBlu; AppLovin SDK v13) · Advertiser: Cashman / Lightning Link Casi…",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won Cashman / Lightning Link Casi… (~$6.03 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -10071,6 +10236,16 @@
           "receipt_file": "android_com.JindoBlu.OfflineGames.json",
           "store_age_rating": "Everyone",
           "store_id": "com.JindoBlu.OfflineGames",
+          "verified_chains": 25
+        },
+        {
+          "app_title": "BrainGain - Brain Training",
+          "icon": "img/apps/store1k/android__brain.training.games.puzzle.iq.test.logic.memory.webp",
+          "platform": "android",
+          "publisher": "AIBY Inc.",
+          "receipt_file": "android_brain.training.games.puzzle.iq.test.logic.memory.json",
+          "store_age_rating": "Everyone",
+          "store_id": "brain.training.games.puzzle.iq.test.logic.memory",
           "verified_chains": 25
         }
       ],
@@ -10086,7 +10261,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "liftoff.io",
-        "cpm_usd": 1.2714,
+        "cpm_usd": 6.3786,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -10117,7 +10292,7 @@
         "type_id": "online_casino",
         "type_label": "Online Casino"
       },
-      "headline": "Cashman / Lightning Link Casi… (18+ Online Casino) in Offline Games - No Wifi Games",
+      "headline": "Cashman / Lightning Link Casi… (18+ Online Casino) in Offline Games - No Wifi Games and BrainGain - Brain Training",
       "image_path": "img/creatives/1eea6a380fbc910a488e6da3f20ce06d4c2786ca3c999fe58ab9031d50474c5e.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -10128,26 +10303,26 @@
         "width": 1080
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 1.2714,
+      "observed_cpm_usd": 6.3786,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Cashman / Lightning Link Casino",
       "sha256": "1eea6a380fbc910a488e6da3f20ce06d4c2786ca3c999fe58ab9031d50474c5e",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "banner",
-        "ad_unit_id": "3746ee5ed2a9c1e8",
+        "ad_format": "inter",
+        "ad_unit_id": "a3c0bf57639446f6",
         "cdn_host": "cdn.liftoff-creatives.io",
         "creative_id": "2079078",
         "creative_sha256": "1eea6a380fbc910a488e6da3f20ce06d4c2786ca3c999fe58ab9031d50474c5e",
         "dsp_id": "81665",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-06T08:35:06Z",
-        "response_sha256": "43d0af295d37a44387bf38d23095f6c5fd177ca06a88b1ae0a5056883fe584ec",
+        "reproduced_utc": "2026-12-06T10:11:38Z",
+        "response_sha256": "bcec2fece7db9906acd4946018b0d565a212eb05e345a08597d6cf94aa9fd795",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Offline Games - No Wifi Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for Cashman / Lightning Link Casi….",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Offline Games - No Wifi Games (JindoBlu; AppLovin SDK v13) · Advertiser: Cashman / Lightning Link Casi…",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won Cashman / Lightning Link Casi… (~$1.27 CPM)."
+      "whats_broken": "Offline Games - No Wifi Games and BrainGain - Brain Training ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for Cashman / Lightning Link Casi….",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Offline Games - No Wifi Games and BrainGain - Brain Training (AIBY Inc., JindoBlu; AppLovin SDK v13) · Advertiser: Cashman / Lightning Link Casi…",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won Cashman / Lightning Link Casi… (~$6.38 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -10168,6 +10343,16 @@
           "store_age_rating": "Everyone",
           "store_id": "com.JindoBlu.OfflineGames",
           "verified_chains": 25
+        },
+        {
+          "app_title": "BrainGain - Brain Training",
+          "icon": "img/apps/store1k/android__brain.training.games.puzzle.iq.test.logic.memory.webp",
+          "platform": "android",
+          "publisher": "AIBY Inc.",
+          "receipt_file": "android_brain.training.games.puzzle.iq.test.logic.memory.json",
+          "store_age_rating": "Everyone",
+          "store_id": "brain.training.games.puzzle.iq.test.logic.memory",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & liftoff.io (shared with SDK v13 app)",
@@ -10182,7 +10367,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "liftoff.io",
-        "cpm_usd": 1.3456,
+        "cpm_usd": 6.2979,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -10213,7 +10398,7 @@
         "type_id": "online_casino",
         "type_label": "Online Casino"
       },
-      "headline": "Cashman / Lightning Link Casi… (18+ Online Casino) in Offline Games - No Wifi Games",
+      "headline": "Cashman / Lightning Link Casi… (18+ Online Casino) in Offline Games - No Wifi Games and BrainGain - Brain Training",
       "image_path": "img/creatives/a15415739140a64c63ac456196870e8f981246b342e7998a6bb88d48b1e4b0ac.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -10224,26 +10409,26 @@
         "width": 1080
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 1.3456,
+      "observed_cpm_usd": 6.2979,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Cashman / Lightning Link Casino",
       "sha256": "a15415739140a64c63ac456196870e8f981246b342e7998a6bb88d48b1e4b0ac",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "banner",
-        "ad_unit_id": "3746ee5ed2a9c1e8",
+        "ad_format": "rv",
+        "ad_unit_id": "a3c0bf57639446f6",
         "cdn_host": "cdn.liftoff-creatives.io",
         "creative_id": "2144838",
         "creative_sha256": "a15415739140a64c63ac456196870e8f981246b342e7998a6bb88d48b1e4b0ac",
         "dsp_id": "81665",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-06T08:50:36Z",
-        "response_sha256": "d7625cc6092d8f0f106f890946871982c7019cca7ac5b0eb142c592c23a8dde9",
+        "reproduced_utc": "2026-12-06T10:19:20Z",
+        "response_sha256": "49f16ebf21c3148cb86052c8d5f334e35479eafde3f25979240c7724f309cff1",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Offline Games - No Wifi Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for Cashman / Lightning Link Casi….",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Offline Games - No Wifi Games (JindoBlu; AppLovin SDK v13) · Advertiser: Cashman / Lightning Link Casi…",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won Cashman / Lightning Link Casi… (~$1.35 CPM)."
+      "whats_broken": "Offline Games - No Wifi Games and BrainGain - Brain Training ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for Cashman / Lightning Link Casi….",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Offline Games - No Wifi Games and BrainGain - Brain Training (AIBY Inc., JindoBlu; AppLovin SDK v13) · Advertiser: Cashman / Lightning Link Casi…",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won Cashman / Lightning Link Casi… (~$6.30 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -10819,6 +11004,1632 @@
       "whats_broken": "Offline Games - No Wifi Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for Cashman / Lightning Link Casi….",
       "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Offline Games - No Wifi Games (JindoBlu; AppLovin SDK v13) · Advertiser: Cashman / Lightning Link Casi…",
       "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won Cashman / Lightning Link Casi… (~$1.32 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "productmadness.com",
+      "advertiser": {
+        "brand": "Cashman / Lightning Link Casi…",
+        "domain": "productmadness.com",
+        "raw_brand": "Cashman / Lightning Link Casino",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Offline Games - No Wifi Games",
+          "icon": "img/apps/store1k/android__com.JindoBlu.OfflineGames.webp",
+          "platform": "android",
+          "publisher": "JindoBlu",
+          "receipt_file": "android_com.JindoBlu.OfflineGames.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.JindoBlu.OfflineGames",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & liftoff.io (shared with SDK v13 app)",
+      "brand": "Cashman / Lightning Link Casi…",
+      "buyer_dsp": "liftoff.io",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_75957e4347fe",
+      "category_id": "A11_simulated_gambling",
+      "category_label": "Online Casino",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "liftoff.io",
+        "cpm_usd": 0.6065,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "liftoff.io"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + liftoff.io",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "18+",
+        "category_id": "A11_simulated_gambling",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "online_casino",
+        "type_label": "Online Casino"
+      },
+      "headline": "Cashman / Lightning Link Casi… (18+ Online Casino) in Offline Games - No Wifi Games",
+      "image_path": "img/creatives/75957e4347febf92dfeb84149906a59e2e2c0af1c3d21406cb05d51dd6d7710d.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 1.0,
+        "height": 250,
+        "shape": "square",
+        "width": 250
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 0.6065,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Cashman / Lightning Link Casino",
+      "sha256": "75957e4347febf92dfeb84149906a59e2e2c0af1c3d21406cb05d51dd6d7710d",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "rv",
+        "ad_unit_id": "61b9186a078516e5",
+        "cdn_host": "cdn.liftoff-creatives.io",
+        "creative_id": "1854161",
+        "creative_sha256": "75957e4347febf92dfeb84149906a59e2e2c0af1c3d21406cb05d51dd6d7710d",
+        "dsp_id": "81665",
+        "network_name": "APPLOVIN_EXCHANGE",
+        "reproduced_utc": "2026-12-06T09:55:24Z",
+        "response_sha256": "94ff16b3cd5552004ecee21e526dd6079a03f4e836e6ec9053f27d14d2629559",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Offline Games - No Wifi Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for Cashman / Lightning Link Casi….",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Offline Games - No Wifi Games (JindoBlu; AppLovin SDK v13) · Advertiser: Cashman / Lightning Link Casi…",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won Cashman / Lightning Link Casi… (~$0.61 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "productmadness.com",
+      "advertiser": {
+        "brand": "Cashman / Lightning Link Casi…",
+        "domain": "productmadness.com",
+        "raw_brand": "Cashman / Lightning Link Casino",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Offline Games - No Wifi Games",
+          "icon": "img/apps/store1k/android__com.JindoBlu.OfflineGames.webp",
+          "platform": "android",
+          "publisher": "JindoBlu",
+          "receipt_file": "android_com.JindoBlu.OfflineGames.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.JindoBlu.OfflineGames",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & liftoff.io (shared with SDK v13 app)",
+      "brand": "Cashman / Lightning Link Casi…",
+      "buyer_dsp": "liftoff.io",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_7d4b9075e944",
+      "category_id": "A11_simulated_gambling",
+      "category_label": "Online Casino",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "liftoff.io",
+        "cpm_usd": 0.6065,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "liftoff.io"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + liftoff.io",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "18+",
+        "category_id": "A11_simulated_gambling",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "online_casino",
+        "type_label": "Online Casino"
+      },
+      "headline": "Cashman / Lightning Link Casi… (18+ Online Casino) in Offline Games - No Wifi Games",
+      "image_path": "img/creatives/7d4b9075e944cd9692b83397e3f38a48328d75f0a7ecc37af212018c40a86d01.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 0.75,
+        "height": 1024,
+        "shape": "portrait",
+        "width": 768
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 0.6065,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Cashman / Lightning Link Casino",
+      "sha256": "7d4b9075e944cd9692b83397e3f38a48328d75f0a7ecc37af212018c40a86d01",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "rv",
+        "ad_unit_id": "61b9186a078516e5",
+        "cdn_host": "cdn.liftoff-creatives.io",
+        "creative_id": "1854161",
+        "creative_sha256": "7d4b9075e944cd9692b83397e3f38a48328d75f0a7ecc37af212018c40a86d01",
+        "dsp_id": "81665",
+        "network_name": "APPLOVIN_EXCHANGE",
+        "reproduced_utc": "2026-12-06T09:55:24Z",
+        "response_sha256": "94ff16b3cd5552004ecee21e526dd6079a03f4e836e6ec9053f27d14d2629559",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Offline Games - No Wifi Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for Cashman / Lightning Link Casi….",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Offline Games - No Wifi Games (JindoBlu; AppLovin SDK v13) · Advertiser: Cashman / Lightning Link Casi…",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won Cashman / Lightning Link Casi… (~$0.61 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "productmadness.com",
+      "advertiser": {
+        "brand": "Cashman / Lightning Link Casi…",
+        "domain": "productmadness.com",
+        "raw_brand": "Cashman / Lightning Link Casino",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Offline Games - No Wifi Games",
+          "icon": "img/apps/store1k/android__com.JindoBlu.OfflineGames.webp",
+          "platform": "android",
+          "publisher": "JindoBlu",
+          "receipt_file": "android_com.JindoBlu.OfflineGames.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.JindoBlu.OfflineGames",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & liftoff.io (shared with SDK v13 app)",
+      "brand": "Cashman / Lightning Link Casi…",
+      "buyer_dsp": "liftoff.io",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_91ecc64230f2",
+      "category_id": "A11_simulated_gambling",
+      "category_label": "Online Casino",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "liftoff.io",
+        "cpm_usd": 0.6347,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "liftoff.io"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + liftoff.io",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "18+",
+        "category_id": "A11_simulated_gambling",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "online_casino",
+        "type_label": "Online Casino"
+      },
+      "headline": "Cashman / Lightning Link Casi… (18+ Online Casino) in Offline Games - No Wifi Games",
+      "image_path": "img/creatives/91ecc64230f2c0301e669792e47bf00421d3d1e352f6adc137fd69b499d9feb4.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 1920,
+        "shape": "portrait",
+        "width": 1080
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 0.6347,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Cashman / Lightning Link Casino",
+      "sha256": "91ecc64230f2c0301e669792e47bf00421d3d1e352f6adc137fd69b499d9feb4",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "rv",
+        "ad_unit_id": "61b9186a078516e5",
+        "cdn_host": "cdn.liftoff-creatives.io",
+        "creative_id": "2079072",
+        "creative_sha256": "91ecc64230f2c0301e669792e47bf00421d3d1e352f6adc137fd69b499d9feb4",
+        "dsp_id": "81665",
+        "network_name": "APPLOVIN_EXCHANGE",
+        "reproduced_utc": "2026-12-06T10:00:02Z",
+        "response_sha256": "1eef1437777cd3dc3a980fefe253fae205025d545ea5d88a486f6369cef834d1",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Offline Games - No Wifi Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for Cashman / Lightning Link Casi….",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Offline Games - No Wifi Games (JindoBlu; AppLovin SDK v13) · Advertiser: Cashman / Lightning Link Casi…",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won Cashman / Lightning Link Casi… (~$0.63 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "productmadness.com",
+      "advertiser": {
+        "brand": "Cashman / Lightning Link Casi…",
+        "domain": "productmadness.com",
+        "raw_brand": "Cashman / Lightning Link Casino",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Offline Games - No Wifi Games",
+          "icon": "img/apps/store1k/android__com.JindoBlu.OfflineGames.webp",
+          "platform": "android",
+          "publisher": "JindoBlu",
+          "receipt_file": "android_com.JindoBlu.OfflineGames.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.JindoBlu.OfflineGames",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & liftoff.io (shared with SDK v13 app)",
+      "brand": "Cashman / Lightning Link Casi…",
+      "buyer_dsp": "liftoff.io",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_173d08ca4d86",
+      "category_id": "A11_simulated_gambling",
+      "category_label": "Online Casino",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "liftoff.io",
+        "cpm_usd": 0.6362,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "liftoff.io"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + liftoff.io",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "18+",
+        "category_id": "A11_simulated_gambling",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "online_casino",
+        "type_label": "Online Casino"
+      },
+      "headline": "Cashman / Lightning Link Casi… (18+ Online Casino) in Offline Games - No Wifi Games",
+      "image_path": "img/creatives/173d08ca4d868ca2cf1fc8f9047db45b8d84f7a3621b55dc62dba885bd089469.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 1920,
+        "shape": "portrait",
+        "width": 1080
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 0.6362,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Cashman / Lightning Link Casino",
+      "sha256": "173d08ca4d868ca2cf1fc8f9047db45b8d84f7a3621b55dc62dba885bd089469",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "banner",
+        "ad_unit_id": "814fc1255b704160",
+        "cdn_host": "cdn.liftoff-creatives.io",
+        "creative_id": "2144817",
+        "creative_sha256": "173d08ca4d868ca2cf1fc8f9047db45b8d84f7a3621b55dc62dba885bd089469",
+        "dsp_id": "81665",
+        "network_name": "APPLOVIN_EXCHANGE",
+        "reproduced_utc": "2026-12-06T10:01:45Z",
+        "response_sha256": "be500be3b19c687eca7afd7feaec8e130569a07a63953aa1e81b65fbb11f436c",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Offline Games - No Wifi Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for Cashman / Lightning Link Casi….",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Offline Games - No Wifi Games (JindoBlu; AppLovin SDK v13) · Advertiser: Cashman / Lightning Link Casi…",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won Cashman / Lightning Link Casi… (~$0.64 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "productmadness.com",
+      "advertiser": {
+        "brand": "Cashman / Lightning Link Casi…",
+        "domain": "productmadness.com",
+        "raw_brand": "Cashman / Lightning Link Casino",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Offline Games - No Wifi Games",
+          "icon": "img/apps/store1k/android__com.JindoBlu.OfflineGames.webp",
+          "platform": "android",
+          "publisher": "JindoBlu",
+          "receipt_file": "android_com.JindoBlu.OfflineGames.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.JindoBlu.OfflineGames",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & liftoff.io (shared with SDK v13 app)",
+      "brand": "Cashman / Lightning Link Casi…",
+      "buyer_dsp": "liftoff.io",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_148e1930eb52",
+      "category_id": "A11_simulated_gambling",
+      "category_label": "Online Casino",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "liftoff.io",
+        "cpm_usd": 0.6356,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "liftoff.io"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + liftoff.io",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "18+",
+        "category_id": "A11_simulated_gambling",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "online_casino",
+        "type_label": "Online Casino"
+      },
+      "headline": "Cashman / Lightning Link Casi… (18+ Online Casino) in Offline Games - No Wifi Games",
+      "image_path": "img/creatives/148e1930eb52df48a2c1f13c5d872deee5de033f4c9988777ca2d09986ab0643.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 1920,
+        "shape": "portrait",
+        "width": 1080
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 0.6356,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Cashman / Lightning Link Casino",
+      "sha256": "148e1930eb52df48a2c1f13c5d872deee5de033f4c9988777ca2d09986ab0643",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "rv",
+        "ad_unit_id": "61b9186a078516e5",
+        "cdn_host": "cdn.liftoff-creatives.io",
+        "creative_id": "2144831",
+        "creative_sha256": "148e1930eb52df48a2c1f13c5d872deee5de033f4c9988777ca2d09986ab0643",
+        "dsp_id": "81665",
+        "network_name": "APPLOVIN_EXCHANGE",
+        "reproduced_utc": "2026-12-06T10:08:49Z",
+        "response_sha256": "dd4af6fd8ed923f4a367ca9dc6682ffc3ca9b27b2fd847f6ca2dbf4b57bca58f",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Offline Games - No Wifi Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for Cashman / Lightning Link Casi….",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Offline Games - No Wifi Games (JindoBlu; AppLovin SDK v13) · Advertiser: Cashman / Lightning Link Casi…",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won Cashman / Lightning Link Casi… (~$0.64 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "productmadness.com",
+      "advertiser": {
+        "brand": "Cashman / Lightning Link Casi…",
+        "domain": "productmadness.com",
+        "raw_brand": "Cashman / Lightning Link Casino",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Offline Games - No Wifi Games",
+          "icon": "img/apps/store1k/android__com.JindoBlu.OfflineGames.webp",
+          "platform": "android",
+          "publisher": "JindoBlu",
+          "receipt_file": "android_com.JindoBlu.OfflineGames.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.JindoBlu.OfflineGames",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & liftoff.io (shared with SDK v13 app)",
+      "brand": "Cashman / Lightning Link Casi…",
+      "buyer_dsp": "liftoff.io",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_89d1f968d1dc",
+      "category_id": "A11_simulated_gambling",
+      "category_label": "Online Casino",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "liftoff.io",
+        "cpm_usd": 1.2624,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "liftoff.io"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + liftoff.io",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "18+",
+        "category_id": "A11_simulated_gambling",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "online_casino",
+        "type_label": "Online Casino"
+      },
+      "headline": "Cashman / Lightning Link Casi… (18+ Online Casino) in Offline Games - No Wifi Games",
+      "image_path": "img/creatives/89d1f968d1dcf65032b07b080ebe567970ffd31229c79b8e06833d098a4bd14f.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 1920,
+        "shape": "portrait",
+        "width": 1080
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 1.2624,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Cashman / Lightning Link Casino",
+      "sha256": "89d1f968d1dcf65032b07b080ebe567970ffd31229c79b8e06833d098a4bd14f",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "rv",
+        "ad_unit_id": "3746ee5ed2a9c1e8",
+        "cdn_host": "cdn.liftoff-creatives.io",
+        "creative_id": "2144834",
+        "creative_sha256": "89d1f968d1dcf65032b07b080ebe567970ffd31229c79b8e06833d098a4bd14f",
+        "dsp_id": "81665",
+        "network_name": "APPLOVIN_EXCHANGE",
+        "reproduced_utc": "2026-12-06T10:12:45Z",
+        "response_sha256": "d6c18f67d5b18897ecb497a6389b8ceb22efa29b72e59971a908cad5f6f3c65a",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Offline Games - No Wifi Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for Cashman / Lightning Link Casi….",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Offline Games - No Wifi Games (JindoBlu; AppLovin SDK v13) · Advertiser: Cashman / Lightning Link Casi…",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won Cashman / Lightning Link Casi… (~$1.26 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "",
+      "advertiser": {
+        "brand": "Cashman / Lightning Link Casi…",
+        "domain": null,
+        "raw_brand": "Cashman / Lightning Link Casino",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Offline Games - No Wifi Games",
+          "icon": "img/apps/store1k/android__com.JindoBlu.OfflineGames.webp",
+          "platform": "android",
+          "publisher": "JindoBlu",
+          "receipt_file": "android_com.JindoBlu.OfflineGames.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.JindoBlu.OfflineGames",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & Verve (verve.com) (shared with SDK v13 app)",
+      "brand": "Cashman / Lightning Link Casi…",
+      "buyer_dsp": "verve.com",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_7a4356fc904f",
+      "category_id": "A11_simulated_gambling",
+      "category_label": "Online Casino",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "verve.com",
+        "cpm_usd": 1.531,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "Verve"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + Verve",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "18+",
+        "category_id": "A11_simulated_gambling",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "online_casino",
+        "type_label": "Online Casino"
+      },
+      "headline": "Cashman / Lightning Link Casi… (18+ Online Casino) in Offline Games - No Wifi Games",
+      "image_path": "img/creatives/7a4356fc904f90c54efbfce11c2f57d780fcb5618004c3ba87ba94a0d2d9335e.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 1920,
+        "shape": "portrait",
+        "width": 1080
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 1.531,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Cashman / Lightning Link Casino",
+      "sha256": "7a4356fc904f90c54efbfce11c2f57d780fcb5618004c3ba87ba94a0d2d9335e",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "inter",
+        "ad_unit_id": "3746ee5ed2a9c1e8",
+        "cdn_host": "cdn.liftoff-creatives.io",
+        "creative_id": "2209872",
+        "creative_sha256": "7a4356fc904f90c54efbfce11c2f57d780fcb5618004c3ba87ba94a0d2d9335e",
+        "network_name": "Verve",
+        "reproduced_utc": "2026-12-06T10:09:28Z",
+        "response_sha256": "9f8a7210e085e23328b79ed61a3f532b852fefe63f182fcf9bcd23fac9cfd418",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Offline Games - No Wifi Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Verve (verve.com) buy the slot for Cashman / Lightning Link Casi….",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Verve (verve.com) · Host App: Offline Games - No Wifi Games (JindoBlu; AppLovin SDK v13) · Advertiser: Cashman / Lightning Link Casi…",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Verve (verve.com) won Cashman / Lightning Link Casi… (~$1.53 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "productmadness.com",
+      "advertiser": {
+        "brand": "Cashman / Lightning Link Casi…",
+        "domain": "productmadness.com",
+        "raw_brand": "Cashman / Lightning Link Casino",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Offline Games - No Wifi Games",
+          "icon": "img/apps/store1k/android__com.JindoBlu.OfflineGames.webp",
+          "platform": "android",
+          "publisher": "JindoBlu",
+          "receipt_file": "android_com.JindoBlu.OfflineGames.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.JindoBlu.OfflineGames",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & liftoff.io (shared with SDK v13 app)",
+      "brand": "Cashman / Lightning Link Casi…",
+      "buyer_dsp": "liftoff.io",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_385c94a9543a",
+      "category_id": "A11_simulated_gambling",
+      "category_label": "Online Casino",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "liftoff.io",
+        "cpm_usd": 1.3095,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "liftoff.io"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + liftoff.io",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "18+",
+        "category_id": "A11_simulated_gambling",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "online_casino",
+        "type_label": "Online Casino"
+      },
+      "headline": "Cashman / Lightning Link Casi… (18+ Online Casino) in Offline Games - No Wifi Games",
+      "image_path": "img/creatives/385c94a9543a4564bb2b2945dff7d7495bb566948182aa5f1001908089e2e96a.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 1920,
+        "shape": "portrait",
+        "width": 1080
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 1.3095,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Cashman / Lightning Link Casino",
+      "sha256": "385c94a9543a4564bb2b2945dff7d7495bb566948182aa5f1001908089e2e96a",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "inter",
+        "ad_unit_id": "3746ee5ed2a9c1e8",
+        "cdn_host": "cdn.liftoff-creatives.io",
+        "creative_id": "2144809",
+        "creative_sha256": "385c94a9543a4564bb2b2945dff7d7495bb566948182aa5f1001908089e2e96a",
+        "dsp_id": "81665",
+        "network_name": "APPLOVIN_EXCHANGE",
+        "reproduced_utc": "2026-12-06T10:13:25Z",
+        "response_sha256": "ea54b2276d444e1803308d7fd01b5563c1230e27f4cade7cea34e76943d2dd9e",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Offline Games - No Wifi Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for Cashman / Lightning Link Casi….",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Offline Games - No Wifi Games (JindoBlu; AppLovin SDK v13) · Advertiser: Cashman / Lightning Link Casi…",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won Cashman / Lightning Link Casi… (~$1.31 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "",
+      "advertiser": {
+        "brand": "Cashman / Lightning Link Casi…",
+        "domain": null,
+        "raw_brand": "Cashman / Lightning Link Casino",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Offline Games - No Wifi Games",
+          "icon": "img/apps/store1k/android__com.JindoBlu.OfflineGames.webp",
+          "platform": "android",
+          "publisher": "JindoBlu",
+          "receipt_file": "android_com.JindoBlu.OfflineGames.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.JindoBlu.OfflineGames",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & Verve (verve.com) (shared with SDK v13 app)",
+      "brand": "Cashman / Lightning Link Casi…",
+      "buyer_dsp": "verve.com",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_07dc6db4c8b8",
+      "category_id": "A11_simulated_gambling",
+      "category_label": "Online Casino",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "verve.com",
+        "cpm_usd": 1.355,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "Verve"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + Verve",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "18+",
+        "category_id": "A11_simulated_gambling",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "online_casino",
+        "type_label": "Online Casino"
+      },
+      "headline": "Cashman / Lightning Link Casi… (18+ Online Casino) in Offline Games - No Wifi Games",
+      "image_path": "img/creatives/07dc6db4c8b8395acfc2fc448fa12b6c2bffde6ad6d326d7fdf781c07054fd79.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 1920,
+        "shape": "portrait",
+        "width": 1080
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 1.355,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Cashman / Lightning Link Casino",
+      "sha256": "07dc6db4c8b8395acfc2fc448fa12b6c2bffde6ad6d326d7fdf781c07054fd79",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "rv",
+        "ad_unit_id": "3746ee5ed2a9c1e8",
+        "cdn_host": "cdn.liftoff-creatives.io",
+        "creative_id": "2160338",
+        "creative_sha256": "07dc6db4c8b8395acfc2fc448fa12b6c2bffde6ad6d326d7fdf781c07054fd79",
+        "network_name": "Verve",
+        "reproduced_utc": "2026-12-06T10:05:41Z",
+        "response_sha256": "fdaee7bfde06536b60a2c53ebfa252e26f06d697b7b1e4dbb84114a6343861dd",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Offline Games - No Wifi Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Verve (verve.com) buy the slot for Cashman / Lightning Link Casi….",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Verve (verve.com) · Host App: Offline Games - No Wifi Games (JindoBlu; AppLovin SDK v13) · Advertiser: Cashman / Lightning Link Casi…",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Verve (verve.com) won Cashman / Lightning Link Casi… (~$1.35 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "productmadness.com",
+      "advertiser": {
+        "brand": "Cashman / Lightning Link Casi…",
+        "domain": "productmadness.com",
+        "raw_brand": "Cashman / Lightning Link Casino",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Offline Games - No Wifi Games",
+          "icon": "img/apps/store1k/android__com.JindoBlu.OfflineGames.webp",
+          "platform": "android",
+          "publisher": "JindoBlu",
+          "receipt_file": "android_com.JindoBlu.OfflineGames.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.JindoBlu.OfflineGames",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & liftoff.io (shared with SDK v13 app)",
+      "brand": "Cashman / Lightning Link Casi…",
+      "buyer_dsp": "liftoff.io",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_bb9cc5a2d44e",
+      "category_id": "A11_simulated_gambling",
+      "category_label": "Online Casino",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "liftoff.io",
+        "cpm_usd": 1.1495,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "liftoff.io"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + liftoff.io",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "18+",
+        "category_id": "A11_simulated_gambling",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "online_casino",
+        "type_label": "Online Casino"
+      },
+      "headline": "Cashman / Lightning Link Casi… (18+ Online Casino) in Offline Games - No Wifi Games",
+      "image_path": "img/creatives/bb9cc5a2d44e85d10b3ab74ceb500ba701fc187322441ad94af5ec969ae826e3.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 1920,
+        "shape": "portrait",
+        "width": 1080
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 1.1495,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Cashman / Lightning Link Casino",
+      "sha256": "bb9cc5a2d44e85d10b3ab74ceb500ba701fc187322441ad94af5ec969ae826e3",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "banner",
+        "ad_unit_id": "3746ee5ed2a9c1e8",
+        "cdn_host": "cdn.liftoff-creatives.io",
+        "creative_id": "2037529",
+        "creative_sha256": "bb9cc5a2d44e85d10b3ab74ceb500ba701fc187322441ad94af5ec969ae826e3",
+        "dsp_id": "81665",
+        "network_name": "APPLOVIN_EXCHANGE",
+        "reproduced_utc": "2026-12-06T10:16:55Z",
+        "response_sha256": "de597aba23dcc4d6d6700a41159980a377fda974e640ee44b9cccfeeb88924fc",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Offline Games - No Wifi Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for Cashman / Lightning Link Casi….",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Offline Games - No Wifi Games (JindoBlu; AppLovin SDK v13) · Advertiser: Cashman / Lightning Link Casi…",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won Cashman / Lightning Link Casi… (~$1.15 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "productmadness.com",
+      "advertiser": {
+        "brand": "Cashman / Lightning Link Casi…",
+        "domain": "productmadness.com",
+        "raw_brand": "Cashman / Lightning Link Casino",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Offline Games - No Wifi Games",
+          "icon": "img/apps/store1k/android__com.JindoBlu.OfflineGames.webp",
+          "platform": "android",
+          "publisher": "JindoBlu",
+          "receipt_file": "android_com.JindoBlu.OfflineGames.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.JindoBlu.OfflineGames",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & liftoff.io (shared with SDK v13 app)",
+      "brand": "Cashman / Lightning Link Casi…",
+      "buyer_dsp": "liftoff.io",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_1d3800f867cf",
+      "category_id": "A11_simulated_gambling",
+      "category_label": "Online Casino",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "liftoff.io",
+        "cpm_usd": 1.3116,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "liftoff.io"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + liftoff.io",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "18+",
+        "category_id": "A11_simulated_gambling",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "online_casino",
+        "type_label": "Online Casino"
+      },
+      "headline": "Cashman / Lightning Link Casi… (18+ Online Casino) in Offline Games - No Wifi Games",
+      "image_path": "img/creatives/1d3800f867cff31247c3599fea661e72bb49c94570b9fdb7e3779a5e9a53980e.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 1920,
+        "shape": "portrait",
+        "width": 1080
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 1.3116,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Cashman / Lightning Link Casino",
+      "sha256": "1d3800f867cff31247c3599fea661e72bb49c94570b9fdb7e3779a5e9a53980e",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "rv",
+        "ad_unit_id": "3746ee5ed2a9c1e8",
+        "cdn_host": "cdn.liftoff-creatives.io",
+        "creative_id": "2079068",
+        "creative_sha256": "1d3800f867cff31247c3599fea661e72bb49c94570b9fdb7e3779a5e9a53980e",
+        "dsp_id": "81665",
+        "network_name": "APPLOVIN_EXCHANGE",
+        "reproduced_utc": "2026-12-06T10:18:07Z",
+        "response_sha256": "41730c1d6f5405a7b37284cb72bc732bb1dc63370d85705735f5b5fc286067ad",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Offline Games - No Wifi Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for Cashman / Lightning Link Casi….",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Offline Games - No Wifi Games (JindoBlu; AppLovin SDK v13) · Advertiser: Cashman / Lightning Link Casi…",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won Cashman / Lightning Link Casi… (~$1.31 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "",
+      "advertiser": {
+        "brand": "Cashman / Lightning Link Casi…",
+        "domain": null,
+        "raw_brand": "Cashman / Lightning Link Casino",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Offline Games - No Wifi Games",
+          "icon": "img/apps/store1k/android__com.JindoBlu.OfflineGames.webp",
+          "platform": "android",
+          "publisher": "JindoBlu",
+          "receipt_file": "android_com.JindoBlu.OfflineGames.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.JindoBlu.OfflineGames",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & Verve (verve.com) (shared with SDK v13 app)",
+      "brand": "Cashman / Lightning Link Casi…",
+      "buyer_dsp": "verve.com",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_3312594a96e2",
+      "category_id": "A11_simulated_gambling",
+      "category_label": "Online Casino",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "verve.com",
+        "cpm_usd": 1.77,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "Verve"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + Verve",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "18+",
+        "category_id": "A11_simulated_gambling",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "online_casino",
+        "type_label": "Online Casino"
+      },
+      "headline": "Cashman / Lightning Link Casi… (18+ Online Casino) in Offline Games - No Wifi Games",
+      "image_path": "img/creatives/3312594a96e2debef804ab2087b9198e43c08a6193656b528ba0ddf57f320c49.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 1920,
+        "shape": "portrait",
+        "width": 1080
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 1.77,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Cashman / Lightning Link Casino",
+      "sha256": "3312594a96e2debef804ab2087b9198e43c08a6193656b528ba0ddf57f320c49",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "rv",
+        "ad_unit_id": "3746ee5ed2a9c1e8",
+        "cdn_host": "cdn.liftoff-creatives.io",
+        "creative_id": "2160192",
+        "creative_sha256": "3312594a96e2debef804ab2087b9198e43c08a6193656b528ba0ddf57f320c49",
+        "network_name": "Verve",
+        "reproduced_utc": "2026-12-06T10:17:39Z",
+        "response_sha256": "b21e0d96c9173e3fa770adea869aa3af7538d3fb44e26e847026ca7cb2a69b43",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Offline Games - No Wifi Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Verve (verve.com) buy the slot for Cashman / Lightning Link Casi….",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Verve (verve.com) · Host App: Offline Games - No Wifi Games (JindoBlu; AppLovin SDK v13) · Advertiser: Cashman / Lightning Link Casi…",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Verve (verve.com) won Cashman / Lightning Link Casi… (~$1.77 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "",
+      "advertiser": {
+        "brand": "Cashman / Lightning Link Casi…",
+        "domain": null,
+        "raw_brand": "Cashman / Lightning Link Casino",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Offline Games - No Wifi Games",
+          "icon": "img/apps/store1k/android__com.JindoBlu.OfflineGames.webp",
+          "platform": "android",
+          "publisher": "JindoBlu",
+          "receipt_file": "android_com.JindoBlu.OfflineGames.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.JindoBlu.OfflineGames",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & Verve (verve.com) (shared with SDK v13 app)",
+      "brand": "Cashman / Lightning Link Casi…",
+      "buyer_dsp": "verve.com",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_33735b94b1a7",
+      "category_id": "A11_simulated_gambling",
+      "category_label": "Online Casino",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "verve.com",
+        "cpm_usd": 1.673,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "Verve"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + Verve",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "18+",
+        "category_id": "A11_simulated_gambling",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "online_casino",
+        "type_label": "Online Casino"
+      },
+      "headline": "Cashman / Lightning Link Casi… (18+ Online Casino) in Offline Games - No Wifi Games",
+      "image_path": "img/creatives/33735b94b1a7aa7e459a475342a504761b4aa81ddbaf78e40cc2267cff35f6d3.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 1920,
+        "shape": "portrait",
+        "width": 1080
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 1.673,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Cashman / Lightning Link Casino",
+      "sha256": "33735b94b1a7aa7e459a475342a504761b4aa81ddbaf78e40cc2267cff35f6d3",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "rv",
+        "ad_unit_id": "3746ee5ed2a9c1e8",
+        "cdn_host": "cdn.liftoff-creatives.io",
+        "creative_id": "2209872",
+        "creative_sha256": "33735b94b1a7aa7e459a475342a504761b4aa81ddbaf78e40cc2267cff35f6d3",
+        "network_name": "Verve",
+        "reproduced_utc": "2026-12-06T10:13:28Z",
+        "response_sha256": "b83344bdb8a5e63e95484cf24e4ee1702ad95fc3fb11baa17c14c9af41ed8a2f",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Offline Games - No Wifi Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Verve (verve.com) buy the slot for Cashman / Lightning Link Casi….",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Verve (verve.com) · Host App: Offline Games - No Wifi Games (JindoBlu; AppLovin SDK v13) · Advertiser: Cashman / Lightning Link Casi…",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Verve (verve.com) won Cashman / Lightning Link Casi… (~$1.67 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "",
+      "advertiser": {
+        "brand": "Cashman / Lightning Link Casi…",
+        "domain": null,
+        "raw_brand": "Cashman / Lightning Link Casino",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Offline Games - No Wifi Games",
+          "icon": "img/apps/store1k/android__com.JindoBlu.OfflineGames.webp",
+          "platform": "android",
+          "publisher": "JindoBlu",
+          "receipt_file": "android_com.JindoBlu.OfflineGames.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.JindoBlu.OfflineGames",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & Verve (verve.com) (shared with SDK v13 app)",
+      "brand": "Cashman / Lightning Link Casi…",
+      "buyer_dsp": "verve.com",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_4bbec59aa55c",
+      "category_id": "A11_simulated_gambling",
+      "category_label": "Online Casino",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "verve.com",
+        "cpm_usd": 1.182,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "Verve"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + Verve",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "18+",
+        "category_id": "A11_simulated_gambling",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "online_casino",
+        "type_label": "Online Casino"
+      },
+      "headline": "Cashman / Lightning Link Casi… (18+ Online Casino) in Offline Games - No Wifi Games",
+      "image_path": "img/creatives/4bbec59aa55c8249373165475954972358f9f4943e324d94002ee37707c0d74d.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 1920,
+        "shape": "portrait",
+        "width": 1080
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 1.182,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Cashman / Lightning Link Casino",
+      "sha256": "4bbec59aa55c8249373165475954972358f9f4943e324d94002ee37707c0d74d",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "banner",
+        "ad_unit_id": "814fc1255b704160",
+        "cdn_host": "cdn.liftoff-creatives.io",
+        "creative_id": "2209865",
+        "creative_sha256": "4bbec59aa55c8249373165475954972358f9f4943e324d94002ee37707c0d74d",
+        "network_name": "Verve",
+        "reproduced_utc": "2026-12-06T10:17:03Z",
+        "response_sha256": "babceed928875d6ed84602389f2176bc9cd67241588dc07f2d3223e55535d1b0",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Offline Games - No Wifi Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Verve (verve.com) buy the slot for Cashman / Lightning Link Casi….",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Verve (verve.com) · Host App: Offline Games - No Wifi Games (JindoBlu; AppLovin SDK v13) · Advertiser: Cashman / Lightning Link Casi…",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Verve (verve.com) won Cashman / Lightning Link Casi… (~$1.18 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "",
+      "advertiser": {
+        "brand": "Cashman / Lightning Link Casi…",
+        "domain": null,
+        "raw_brand": "Cashman / Lightning Link Casino",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Offline Games - No Wifi Games",
+          "icon": "img/apps/store1k/android__com.JindoBlu.OfflineGames.webp",
+          "platform": "android",
+          "publisher": "JindoBlu",
+          "receipt_file": "android_com.JindoBlu.OfflineGames.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.JindoBlu.OfflineGames",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & Verve (verve.com) (shared with SDK v13 app)",
+      "brand": "Cashman / Lightning Link Casi…",
+      "buyer_dsp": "verve.com",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_5d49eeebae85",
+      "category_id": "A11_simulated_gambling",
+      "category_label": "Online Casino",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "verve.com",
+        "cpm_usd": 1.606,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "Verve"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + Verve",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "18+",
+        "category_id": "A11_simulated_gambling",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "online_casino",
+        "type_label": "Online Casino"
+      },
+      "headline": "Cashman / Lightning Link Casi… (18+ Online Casino) in Offline Games - No Wifi Games",
+      "image_path": "img/creatives/5d49eeebae8580b6a346711bf3f881a4079152349a98c951e5201bfba6eab18e.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 1920,
+        "shape": "portrait",
+        "width": 1080
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 1.606,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Cashman / Lightning Link Casino",
+      "sha256": "5d49eeebae8580b6a346711bf3f881a4079152349a98c951e5201bfba6eab18e",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "banner",
+        "ad_unit_id": "3746ee5ed2a9c1e8",
+        "cdn_host": "cdn.liftoff-creatives.io",
+        "creative_id": "2209881",
+        "creative_sha256": "5d49eeebae8580b6a346711bf3f881a4079152349a98c951e5201bfba6eab18e",
+        "network_name": "Verve",
+        "reproduced_utc": "2026-12-06T10:13:41Z",
+        "response_sha256": "e91e7c237f3c015bf4e907ffc6db11289318f189f3e28a66c0b26dcde3fd94e3",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Offline Games - No Wifi Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Verve (verve.com) buy the slot for Cashman / Lightning Link Casi….",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Verve (verve.com) · Host App: Offline Games - No Wifi Games (JindoBlu; AppLovin SDK v13) · Advertiser: Cashman / Lightning Link Casi…",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Verve (verve.com) won Cashman / Lightning Link Casi… (~$1.61 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "productmadness.com",
+      "advertiser": {
+        "brand": "Cashman / Lightning Link Casi…",
+        "domain": "productmadness.com",
+        "raw_brand": "Cashman / Lightning Link Casino",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Offline Games - No Wifi Games",
+          "icon": "img/apps/store1k/android__com.JindoBlu.OfflineGames.webp",
+          "platform": "android",
+          "publisher": "JindoBlu",
+          "receipt_file": "android_com.JindoBlu.OfflineGames.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.JindoBlu.OfflineGames",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & liftoff.io (shared with SDK v13 app)",
+      "brand": "Cashman / Lightning Link Casi…",
+      "buyer_dsp": "liftoff.io",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_0e21466e488c",
+      "category_id": "A11_simulated_gambling",
+      "category_label": "Online Casino",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "liftoff.io",
+        "cpm_usd": 1.1565,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "liftoff.io"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + liftoff.io",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "18+",
+        "category_id": "A11_simulated_gambling",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "online_casino",
+        "type_label": "Online Casino"
+      },
+      "headline": "Cashman / Lightning Link Casi… (18+ Online Casino) in Offline Games - No Wifi Games",
+      "image_path": "img/creatives/0e21466e488c884caa6f07e186848d46a3157116036a8f95da25c1ee88ee1f29.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 1920,
+        "shape": "portrait",
+        "width": 1080
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 1.1565,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Cashman / Lightning Link Casino",
+      "sha256": "0e21466e488c884caa6f07e186848d46a3157116036a8f95da25c1ee88ee1f29",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "banner",
+        "ad_unit_id": "3746ee5ed2a9c1e8",
+        "cdn_host": "cdn.liftoff-creatives.io",
+        "creative_id": "2037528",
+        "creative_sha256": "0e21466e488c884caa6f07e186848d46a3157116036a8f95da25c1ee88ee1f29",
+        "dsp_id": "81665",
+        "network_name": "APPLOVIN_EXCHANGE",
+        "reproduced_utc": "2026-12-06T10:21:32Z",
+        "response_sha256": "b43813c1b7de8244fc767b5522dc5931eb59702254467d236c307ff4edc6f16e",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Offline Games - No Wifi Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for Cashman / Lightning Link Casi….",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Offline Games - No Wifi Games (JindoBlu; AppLovin SDK v13) · Advertiser: Cashman / Lightning Link Casi…",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won Cashman / Lightning Link Casi… (~$1.16 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "productmadness.com",
+      "advertiser": {
+        "brand": "Cashman / Lightning Link Casi…",
+        "domain": "productmadness.com",
+        "raw_brand": "Cashman / Lightning Link Casino",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Offline Games - No Wifi Games",
+          "icon": "img/apps/store1k/android__com.JindoBlu.OfflineGames.webp",
+          "platform": "android",
+          "publisher": "JindoBlu",
+          "receipt_file": "android_com.JindoBlu.OfflineGames.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.JindoBlu.OfflineGames",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & liftoff.io (shared with SDK v13 app)",
+      "brand": "Cashman / Lightning Link Casi…",
+      "buyer_dsp": "liftoff.io",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_5e4cb78239b0",
+      "category_id": "A11_simulated_gambling",
+      "category_label": "Online Casino",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "liftoff.io",
+        "cpm_usd": 0.6168,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "liftoff.io"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + liftoff.io",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "18+",
+        "category_id": "A11_simulated_gambling",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "online_casino",
+        "type_label": "Online Casino"
+      },
+      "headline": "Cashman / Lightning Link Casi… (18+ Online Casino) in Offline Games - No Wifi Games",
+      "image_path": "img/creatives/5e4cb78239b00dc5f39d47c3e3caf3c240ae1be8a79298428c3b66895bd458ce.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 1920,
+        "shape": "portrait",
+        "width": 1080
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 0.6168,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Cashman / Lightning Link Casino",
+      "sha256": "5e4cb78239b00dc5f39d47c3e3caf3c240ae1be8a79298428c3b66895bd458ce",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "banner",
+        "ad_unit_id": "7e14f7c3e93d1865",
+        "cdn_host": "cdn.liftoff-creatives.io",
+        "creative_id": "2144826",
+        "creative_sha256": "5e4cb78239b00dc5f39d47c3e3caf3c240ae1be8a79298428c3b66895bd458ce",
+        "dsp_id": "81665",
+        "network_name": "APPLOVIN_EXCHANGE",
+        "reproduced_utc": "2026-12-06T10:29:47Z",
+        "response_sha256": "8057ada104860a9695d7aa5b6dafd0836f9328a273e56a721219c11cacced6db",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Offline Games - No Wifi Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for Cashman / Lightning Link Casi….",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Offline Games - No Wifi Games (JindoBlu; AppLovin SDK v13) · Advertiser: Cashman / Lightning Link Casi…",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won Cashman / Lightning Link Casi… (~$0.62 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -13207,6 +15018,102 @@
       "whats_broken": "BrainGain - Brain Training ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Huuuge Casino.",
       "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: BrainGain - Brain Training (AIBY Inc.; AppLovin SDK v13) · Advertiser: Huuuge Casino",
       "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Huuuge Casino (~$0.02 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "jackpota.com",
+      "advertiser": {
+        "brand": "Jackpota",
+        "domain": "jackpota.com",
+        "raw_brand": "Jackpota",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Mahjong Blast",
+          "icon": "img/apps/store1k/ios__com.nebula.mahjongtile.ios.webp",
+          "platform": "ios",
+          "publisher": "Nebula Games",
+          "receipt_file": "ios_com.nebula.mahjongtile.ios.json",
+          "store_age_rating": "12+",
+          "store_id": "com.nebula.mahjongtile.ios",
+          "verified_chains": 10
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
+      "brand": "Jackpota",
+      "buyer_dsp": "moloco.com",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_a9dcba830acc",
+      "category_id": "A11_simulated_gambling",
+      "category_label": "Online Casino",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "moloco.com",
+        "cpm_usd": 0.2715,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "moloco.com"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + moloco.com",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "18+",
+        "category_id": "A11_simulated_gambling",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "online_casino",
+        "type_label": "Online Casino"
+      },
+      "headline": "Jackpota (18+ Online Casino) in Mahjong Blast",
+      "image_path": "img/creatives/a9dcba830accae3afd57b2e4a76b4ebb0d68b3a31931b85ecc73140f36d51f57.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 6.4,
+        "height": 100,
+        "shape": "banner",
+        "width": 640
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 0.2715,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Jackpota",
+      "sha256": "a9dcba830accae3afd57b2e4a76b4ebb0d68b3a31931b85ecc73140f36d51f57",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "inter",
+        "ad_unit_id": "02b19a8525d21a36",
+        "cdn_host": "cdn-f.adsmoloco.com",
+        "creative_id": "EhydcHyLv0Yci911:i:OD8BlmTaykA2afiC",
+        "creative_sha256": "a9dcba830accae3afd57b2e4a76b4ebb0d68b3a31931b85ecc73140f36d51f57",
+        "dsp_id": "111434",
+        "network_name": "APPLOVIN_EXCHANGE",
+        "reproduced_utc": "2026-12-06T08:55:46Z",
+        "response_sha256": "fc7c2f4f7d616a7316e543211c1246fe29601c99c529e608ae27c26f96b12eb6",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Mahjong Blast ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Jackpota.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Mahjong Blast (Nebula Games; AppLovin SDK v13) · Advertiser: Jackpota",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Jackpota (~$0.27 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -25697,197 +27604,6 @@
       "ad_network": "AppLovin Exchange",
       "adomain": "",
       "advertiser": {
-        "brand": "TikTok",
-        "domain": null,
-        "raw_brand": "TikTok",
-        "subtitle": null
-      },
-      "apps": [
-        {
-          "app_title": "Real Drum electronic drums set",
-          "icon": "img/apps/store1k/android__br.com.rodrigokolb.realdrum.webp",
-          "platform": "android",
-          "publisher": "Kolb Apps",
-          "receipt_file": "android_br.com.rodrigokolb.realdrum.json",
-          "store_age_rating": "Everyone",
-          "store_id": "br.com.rodrigokolb.realdrum",
-          "verified_chains": 25
-        }
-      ],
-      "blame_owner": "AppLovin Exchange & google_admob_gma (shared with SDK v13 app)",
-      "brand": "TikTok",
-      "buyer_dsp": "google_admob_gma",
-      "byte_verified": true,
-      "capture_channel": "programmatic_byte_verified",
-      "card_id": "prog_7b50ee237402",
-      "category_id": "A9_inappropriate_media",
-      "category_label": "Social & Shopping",
-      "coppa_fault_class": "ignored_by_exchange_dsp",
-      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
-      "delivery": {
-        "buyer_dsp": "google_admob_gma",
-        "cpm_usd": null,
-        "exchange": "AppLovin Exchange",
-        "exchange_short": "AppLovin",
-        "mediation": "AppLovin MAX v13",
-        "route_tokens": [
-          "MAX v13",
-          "AppLovin",
-          "google_admob_gma"
-        ]
-      },
-      "failure": {
-        "code": "SDK_SWITCH_REMOVED",
-        "fault_class": "ignored_by_exchange_dsp",
-        "known_issue_id": "KI-001",
-        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
-        "responsible_short": "AppLovin + google_admob_gma",
-        "short_label": "SDK v13 removed child switch",
-        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
-        "wire_fact": "aru omitted · code 2061 bypassed"
-      },
-      "harm": {
-        "age_gate": "13+",
-        "category_id": "A9_inappropriate_media",
-        "domain_id": "social",
-        "domain_label": "13+ Social & Media",
-        "domain_short_label": "13+ Social",
-        "severity": "elevated",
-        "tone": "blue",
-        "type_id": "social_shopping",
-        "type_label": "Social & Shopping"
-      },
-      "headline": "TikTok (13+ Social & Shopping) in Real Drum electronic drums set",
-      "image_path": "img/creatives/7b50ee2374020396bf8250921238f08af66090dbd112d44a1f7461166ead1342.jpg",
-      "known_issue_id": "KI-001",
-      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
-      "media": {
-        "aspect_ratio": 1.0,
-        "height": 1267,
-        "shape": "square",
-        "width": 1267
-      },
-      "newly_caught_stage2": true,
-      "observed_cpm_usd": null,
-      "provenance_label": "Verified Scale Match",
-      "raw_brand": "TikTok",
-      "sha256": "7b50ee2374020396bf8250921238f08af66090dbd112d44a1f7461166ead1342",
-      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
-      "technical_proof": {
-        "ad_format": "interstitial_mb",
-        "ad_unit_id": "ca-app-pub-6268675248191294/1917366700",
-        "cdn_host": "tpc.googlesyndication.com",
-        "creative_id": "x",
-        "creative_sha256": "7b50ee2374020396bf8250921238f08af66090dbd112d44a1f7461166ead1342",
-        "network_name": "GOOGLE_ADMOB_GMA",
-        "reproduced_utc": "2026-12-02T23:01:21Z",
-        "response_sha256": "10d77af55471816b3692dfc27e1145312a5dfd0f0ff892b1d4a9a2ff33a2aaaf",
-        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
-      },
-      "whats_broken": "Real Drum electronic drums set ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Real Drum electronic drums set (Kolb Apps; AppLovin SDK v13) · Advertiser: TikTok",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won TikTok."
-    },
-    {
-      "ad_network": "AppLovin Exchange",
-      "adomain": "tiktok.com",
-      "advertiser": {
-        "brand": "TikTok",
-        "domain": "tiktok.com",
-        "raw_brand": "TikTok",
-        "subtitle": null
-      },
-      "apps": [
-        {
-          "app_title": "Line Race: Police Pursuit",
-          "icon": "img/apps/store1k/android__car.line.race.webp",
-          "platform": "android",
-          "publisher": "CASUAL AZUR GAMES",
-          "receipt_file": "android_car.line.race.json",
-          "store_age_rating": "Everyone",
-          "store_id": "car.line.race",
-          "verified_chains": 25
-        }
-      ],
-      "blame_owner": "AppLovin Exchange & bidease.com (shared with SDK v13 app)",
-      "brand": "TikTok",
-      "buyer_dsp": "bidease.com",
-      "byte_verified": true,
-      "capture_channel": "programmatic_byte_verified",
-      "card_id": "prog_f6a76f6281f0",
-      "category_id": "A9_inappropriate_media",
-      "category_label": "Social & Shopping",
-      "coppa_fault_class": "ignored_by_exchange_dsp",
-      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
-      "delivery": {
-        "buyer_dsp": "bidease.com",
-        "cpm_usd": 0.4611,
-        "exchange": "AppLovin Exchange",
-        "exchange_short": "AppLovin",
-        "mediation": "AppLovin MAX v13",
-        "route_tokens": [
-          "MAX v13",
-          "AppLovin",
-          "bidease.com"
-        ]
-      },
-      "failure": {
-        "code": "SDK_SWITCH_REMOVED",
-        "fault_class": "ignored_by_exchange_dsp",
-        "known_issue_id": "KI-001",
-        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
-        "responsible_short": "AppLovin + bidease.com",
-        "short_label": "SDK v13 removed child switch",
-        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
-        "wire_fact": "aru omitted · code 2061 bypassed"
-      },
-      "harm": {
-        "age_gate": "13+",
-        "category_id": "A9_inappropriate_media",
-        "domain_id": "social",
-        "domain_label": "13+ Social & Media",
-        "domain_short_label": "13+ Social",
-        "severity": "elevated",
-        "tone": "blue",
-        "type_id": "social_shopping",
-        "type_label": "Social & Shopping"
-      },
-      "headline": "TikTok (13+ Social & Shopping) in Line Race: Police Pursuit",
-      "image_path": "img/creatives/f6a76f6281f04f009bb8d82f5a06484c8505c0b282d7a9e24a276b068bd4ecaa.jpg",
-      "known_issue_id": "KI-001",
-      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
-      "media": {
-        "aspect_ratio": 0.56,
-        "height": 1920,
-        "shape": "portrait",
-        "width": 1080
-      },
-      "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.4611,
-      "provenance_label": "Verified Scale Match",
-      "raw_brand": "TikTok",
-      "sha256": "f6a76f6281f04f009bb8d82f5a06484c8505c0b282d7a9e24a276b068bd4ecaa",
-      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
-      "technical_proof": {
-        "ad_format": "inter",
-        "ad_unit_id": "9dcdd15e0cf838e5",
-        "cdn_host": "cdn.liftoff-creatives.io",
-        "creative_id": "1890760",
-        "creative_sha256": "f6a76f6281f04f009bb8d82f5a06484c8505c0b282d7a9e24a276b068bd4ecaa",
-        "dsp_id": "374682",
-        "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-06T06:24:08Z",
-        "response_sha256": "d6f29863592fb81cdd2f218a3fa8d114165986a248815969e96850abfdbaa329",
-        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
-      },
-      "whats_broken": "Line Race: Police Pursuit ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let bidease.com buy the slot for TikTok.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & bidease.com · Host App: Line Race: Police Pursuit (CASUAL AZUR GAMES; AppLovin SDK v13) · Advertiser: TikTok",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, bidease.com won TikTok (~$0.46 CPM)."
-    },
-    {
-      "ad_network": "AppLovin Exchange",
-      "adomain": "",
-      "advertiser": {
         "brand": "TikTok Shop",
         "domain": null,
         "raw_brand": "TikTok Shop",
@@ -26120,101 +27836,6 @@
       "buyer_dsp": "google_admob_gma",
       "byte_verified": true,
       "capture_channel": "programmatic_byte_verified",
-      "card_id": "prog_955b11b64b26",
-      "category_id": "A9_inappropriate_media",
-      "category_label": "Social & Shopping",
-      "coppa_fault_class": "ignored_by_exchange_dsp",
-      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
-      "delivery": {
-        "buyer_dsp": "google_admob_gma",
-        "cpm_usd": null,
-        "exchange": "AppLovin Exchange",
-        "exchange_short": "AppLovin",
-        "mediation": "AppLovin MAX v13",
-        "route_tokens": [
-          "MAX v13",
-          "AppLovin",
-          "google_admob_gma"
-        ]
-      },
-      "failure": {
-        "code": "SDK_SWITCH_REMOVED",
-        "fault_class": "ignored_by_exchange_dsp",
-        "known_issue_id": "KI-001",
-        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
-        "responsible_short": "AppLovin + google_admob_gma",
-        "short_label": "SDK v13 removed child switch",
-        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
-        "wire_fact": "aru omitted · code 2061 bypassed"
-      },
-      "harm": {
-        "age_gate": "13+",
-        "category_id": "A9_inappropriate_media",
-        "domain_id": "social",
-        "domain_label": "13+ Social & Media",
-        "domain_short_label": "13+ Social",
-        "severity": "elevated",
-        "tone": "blue",
-        "type_id": "social_shopping",
-        "type_label": "Social & Shopping"
-      },
-      "headline": "TikTok Shop (13+ Social & Shopping) in Real Drum electronic drums set",
-      "image_path": "img/creatives/955b11b64b261bb5d14faa82ed8e487c8d3b6214461e1855bbbc4e7fd3ab33ee.jpg",
-      "known_issue_id": "KI-001",
-      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
-      "media": {
-        "aspect_ratio": 0.8,
-        "height": 2250,
-        "shape": "portrait",
-        "width": 1800
-      },
-      "newly_caught_stage2": true,
-      "observed_cpm_usd": null,
-      "provenance_label": "Verified Scale Match",
-      "raw_brand": "TikTok Shop",
-      "sha256": "955b11b64b261bb5d14faa82ed8e487c8d3b6214461e1855bbbc4e7fd3ab33ee",
-      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
-      "technical_proof": {
-        "ad_format": "interstitial_mb",
-        "ad_unit_id": "ca-app-pub-6268675248191294/1917366700",
-        "cdn_host": "tpc.googlesyndication.com",
-        "creative_id": "x",
-        "creative_sha256": "955b11b64b261bb5d14faa82ed8e487c8d3b6214461e1855bbbc4e7fd3ab33ee",
-        "network_name": "GOOGLE_ADMOB_GMA",
-        "reproduced_utc": "2026-12-03T20:08:01Z",
-        "response_sha256": "adf401dd7e28400ef0ae132e839d895a7d924109979cd23446c9cc77c587045e",
-        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
-      },
-      "whats_broken": "Real Drum electronic drums set ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Real Drum electronic drums set (Kolb Apps; AppLovin SDK v13) · Advertiser: TikTok Shop",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won TikTok Shop."
-    },
-    {
-      "ad_network": "AppLovin Exchange",
-      "adomain": "",
-      "advertiser": {
-        "brand": "TikTok Shop",
-        "domain": null,
-        "raw_brand": "TikTok Shop",
-        "subtitle": null
-      },
-      "apps": [
-        {
-          "app_title": "Real Drum electronic drums set",
-          "icon": "img/apps/store1k/android__br.com.rodrigokolb.realdrum.webp",
-          "platform": "android",
-          "publisher": "Kolb Apps",
-          "receipt_file": "android_br.com.rodrigokolb.realdrum.json",
-          "store_age_rating": "Everyone",
-          "store_id": "br.com.rodrigokolb.realdrum",
-          "verified_chains": 25
-        }
-      ],
-      "blame_owner": "AppLovin Exchange & google_admob_gma (shared with SDK v13 app)",
-      "brand": "TikTok Shop",
-      "buyer_dsp": "google_admob_gma",
-      "byte_verified": true,
-      "capture_channel": "programmatic_byte_verified",
       "card_id": "prog_a95611f9d2fb",
       "category_id": "A9_inappropriate_media",
       "category_label": "Social & Shopping",
@@ -26400,236 +28021,6 @@
           "verified_chains": 25
         },
         {
-          "app_title": "Classic Drum: play drums",
-          "icon": "img/apps/store1k/android__br.com.rodrigokolb.classicdrum.webp",
-          "platform": "android",
-          "publisher": "Kolb Apps",
-          "receipt_file": "android_br.com.rodrigokolb.classicdrum.json",
-          "store_age_rating": "Everyone",
-          "store_id": "br.com.rodrigokolb.classicdrum",
-          "verified_chains": 25
-        },
-        {
-          "app_title": "Sensory Fidget Games",
-          "icon": "img/apps/store1k/android__com.OddlySatisfyingGames.sensory.fidget.toys.webp",
-          "platform": "android",
-          "publisher": "Oddly Satisfying Games",
-          "receipt_file": "android_com.OddlySatisfyingGames.sensory.fidget.toys.json",
-          "store_age_rating": "Everyone",
-          "store_id": "com.OddlySatisfyingGames.sensory.fidget.toys",
-          "verified_chains": 25
-        },
-        {
-          "app_title": "Word Search Explorer®",
-          "icon": "img/apps/store1k/ios__in.playsimple.wordsearch.webp",
-          "platform": "ios",
-          "publisher": "PlaySimple Games Pte Ltd",
-          "receipt_file": "ios_in.playsimple.wordsearch.json",
-          "store_age_rating": "4+",
-          "store_id": "in.playsimple.wordsearch",
-          "verified_chains": 2
-        }
-      ],
-      "blame_owner": "AppLovin Exchange & google_admob_gma (shared with SDK v13 app)",
-      "brand": "TikTok Shop",
-      "buyer_dsp": "google_admob_gma",
-      "byte_verified": true,
-      "capture_channel": "programmatic_byte_verified",
-      "card_id": "prog_d5f0bc548e78",
-      "category_id": "A9_inappropriate_media",
-      "category_label": "Social & Shopping",
-      "coppa_fault_class": "ignored_by_exchange_dsp",
-      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
-      "delivery": {
-        "buyer_dsp": "google_admob_gma",
-        "cpm_usd": null,
-        "exchange": "AppLovin Exchange",
-        "exchange_short": "AppLovin",
-        "mediation": "AppLovin MAX v13",
-        "route_tokens": [
-          "MAX v13",
-          "AppLovin",
-          "google_admob_gma"
-        ]
-      },
-      "failure": {
-        "code": "SDK_SWITCH_REMOVED",
-        "fault_class": "ignored_by_exchange_dsp",
-        "known_issue_id": "KI-001",
-        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
-        "responsible_short": "AppLovin + google_admob_gma",
-        "short_label": "SDK v13 removed child switch",
-        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
-        "wire_fact": "aru omitted · code 2061 bypassed"
-      },
-      "harm": {
-        "age_gate": "13+",
-        "category_id": "A9_inappropriate_media",
-        "domain_id": "social",
-        "domain_label": "13+ Social & Media",
-        "domain_short_label": "13+ Social",
-        "severity": "elevated",
-        "tone": "blue",
-        "type_id": "social_shopping",
-        "type_label": "Social & Shopping"
-      },
-      "headline": "TikTok Shop (13+ Social & Shopping) in Real Drum electronic drums set, Classic Drum: play drums, and 2 more",
-      "image_path": "img/creatives/d5f0bc548e78e829a436dcbe9c566e7011cf9b642bb74cf5891de266c18cc190.jpg",
-      "known_issue_id": "KI-001",
-      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
-      "media": {
-        "aspect_ratio": 1.0,
-        "height": 2160,
-        "shape": "square",
-        "width": 2160
-      },
-      "newly_caught_stage2": true,
-      "observed_cpm_usd": null,
-      "provenance_label": "Verified Scale Match",
-      "raw_brand": "TikTok Shop",
-      "sha256": "d5f0bc548e78e829a436dcbe9c566e7011cf9b642bb74cf5891de266c18cc190",
-      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
-      "technical_proof": {
-        "ad_format": "interstitial_mb",
-        "ad_unit_id": "ca-app-pub-1028832266258400/8040145267",
-        "cdn_host": "tpc.googlesyndication.com",
-        "creative_id": "x",
-        "creative_sha256": "d5f0bc548e78e829a436dcbe9c566e7011cf9b642bb74cf5891de266c18cc190",
-        "network_name": "GOOGLE_ADMOB_GMA",
-        "reproduced_utc": "2026-12-04T22:32:39Z",
-        "response_sha256": "944ccf0ae0a5e01bc999b5791d73e3b6764a6ce742e1deaaa3cae90bbc6c9230",
-        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
-      },
-      "whats_broken": "Real Drum electronic drums set, Classic Drum: play drums, and 2 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Real Drum electronic drums set, Classic Drum: play drums, and 2 more (Kolb Apps, Oddly Satisfying Games; AppLovin SDK v13) · Advertiser: TikTok Shop",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won TikTok Shop."
-    },
-    {
-      "ad_network": "AppLovin Exchange",
-      "adomain": "",
-      "advertiser": {
-        "brand": "TikTok Shop",
-        "domain": null,
-        "raw_brand": "TikTok Shop",
-        "subtitle": null
-      },
-      "apps": [
-        {
-          "app_title": "Real Drum electronic drums set",
-          "icon": "img/apps/store1k/android__br.com.rodrigokolb.realdrum.webp",
-          "platform": "android",
-          "publisher": "Kolb Apps",
-          "receipt_file": "android_br.com.rodrigokolb.realdrum.json",
-          "store_age_rating": "Everyone",
-          "store_id": "br.com.rodrigokolb.realdrum",
-          "verified_chains": 25
-        },
-        {
-          "app_title": "Word Search Explorer®",
-          "icon": "img/apps/store1k/ios__in.playsimple.wordsearch.webp",
-          "platform": "ios",
-          "publisher": "PlaySimple Games Pte Ltd",
-          "receipt_file": "ios_in.playsimple.wordsearch.json",
-          "store_age_rating": "4+",
-          "store_id": "in.playsimple.wordsearch",
-          "verified_chains": 2
-        }
-      ],
-      "blame_owner": "AppLovin Exchange & google_admob_gma (shared with SDK v13 app)",
-      "brand": "TikTok Shop",
-      "buyer_dsp": "google_admob_gma",
-      "byte_verified": true,
-      "capture_channel": "programmatic_byte_verified",
-      "card_id": "prog_332bbf3382e8",
-      "category_id": "A9_inappropriate_media",
-      "category_label": "Social & Shopping",
-      "coppa_fault_class": "ignored_by_exchange_dsp",
-      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
-      "delivery": {
-        "buyer_dsp": "google_admob_gma",
-        "cpm_usd": null,
-        "exchange": "AppLovin Exchange",
-        "exchange_short": "AppLovin",
-        "mediation": "AppLovin MAX v13",
-        "route_tokens": [
-          "MAX v13",
-          "AppLovin",
-          "google_admob_gma"
-        ]
-      },
-      "failure": {
-        "code": "SDK_SWITCH_REMOVED",
-        "fault_class": "ignored_by_exchange_dsp",
-        "known_issue_id": "KI-001",
-        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
-        "responsible_short": "AppLovin + google_admob_gma",
-        "short_label": "SDK v13 removed child switch",
-        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
-        "wire_fact": "aru omitted · code 2061 bypassed"
-      },
-      "harm": {
-        "age_gate": "13+",
-        "category_id": "A9_inappropriate_media",
-        "domain_id": "social",
-        "domain_label": "13+ Social & Media",
-        "domain_short_label": "13+ Social",
-        "severity": "elevated",
-        "tone": "blue",
-        "type_id": "social_shopping",
-        "type_label": "Social & Shopping"
-      },
-      "headline": "TikTok Shop (13+ Social & Shopping) in Real Drum electronic drums set and Word Search Explorer®",
-      "image_path": "img/creatives/332bbf3382e8a014028199493d92540b897351648d9f3339ccac7e3eb88275f3.jpg",
-      "known_issue_id": "KI-001",
-      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
-      "media": {
-        "aspect_ratio": 0.8,
-        "height": 1969,
-        "shape": "portrait",
-        "width": 1575
-      },
-      "newly_caught_stage2": true,
-      "observed_cpm_usd": null,
-      "provenance_label": "Verified Scale Match",
-      "raw_brand": "TikTok Shop",
-      "sha256": "332bbf3382e8a014028199493d92540b897351648d9f3339ccac7e3eb88275f3",
-      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
-      "technical_proof": {
-        "ad_format": "interstitial_mb",
-        "ad_unit_id": "ca-app-pub-1028832266258400/3369010420",
-        "cdn_host": "tpc.googlesyndication.com",
-        "creative_id": "x",
-        "creative_sha256": "332bbf3382e8a014028199493d92540b897351648d9f3339ccac7e3eb88275f3",
-        "network_name": "GOOGLE_ADMOB_GMA",
-        "reproduced_utc": "2026-12-06T03:47:15Z",
-        "response_sha256": "de499cfab6df04b6a5de9f83ec8758a0d0fa9be7f6915c6712259125a20117fc",
-        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
-      },
-      "whats_broken": "Real Drum electronic drums set and Word Search Explorer® ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Real Drum electronic drums set and Word Search Explorer® (Kolb Apps, PlaySimple Games Pte Ltd; AppLovin SDK v13) · Advertiser: TikTok Shop",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won TikTok Shop."
-    },
-    {
-      "ad_network": "AppLovin Exchange",
-      "adomain": "",
-      "advertiser": {
-        "brand": "TikTok Shop",
-        "domain": null,
-        "raw_brand": "TikTok Shop",
-        "subtitle": null
-      },
-      "apps": [
-        {
-          "app_title": "Real Drum electronic drums set",
-          "icon": "img/apps/store1k/android__br.com.rodrigokolb.realdrum.webp",
-          "platform": "android",
-          "publisher": "Kolb Apps",
-          "receipt_file": "android_br.com.rodrigokolb.realdrum.json",
-          "store_age_rating": "Everyone",
-          "store_id": "br.com.rodrigokolb.realdrum",
-          "verified_chains": 25
-        },
-        {
           "app_title": "Sensory Fidget Games",
           "icon": "img/apps/store1k/android__com.OddlySatisfyingGames.sensory.fidget.toys.webp",
           "platform": "android",
@@ -26722,131 +28113,6 @@
       },
       "whats_broken": "Real Drum electronic drums set, Sensory Fidget Games, and 1 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
       "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Real Drum electronic drums set, Sensory Fidget Games, and 1 more (Kolb Apps, Oddly Satisfying Games; AppLovin SDK v13) · Advertiser: TikTok Shop",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won TikTok Shop."
-    },
-    {
-      "ad_network": "AppLovin Exchange",
-      "adomain": "",
-      "advertiser": {
-        "brand": "TikTok Shop",
-        "domain": null,
-        "raw_brand": "TikTok Shop",
-        "subtitle": null
-      },
-      "apps": [
-        {
-          "app_title": "Real Drum electronic drums set",
-          "icon": "img/apps/store1k/android__br.com.rodrigokolb.realdrum.webp",
-          "platform": "android",
-          "publisher": "Kolb Apps",
-          "receipt_file": "android_br.com.rodrigokolb.realdrum.json",
-          "store_age_rating": "Everyone",
-          "store_id": "br.com.rodrigokolb.realdrum",
-          "verified_chains": 25
-        },
-        {
-          "app_title": "Sensory Fidget Games",
-          "icon": "img/apps/store1k/android__com.OddlySatisfyingGames.sensory.fidget.toys.webp",
-          "platform": "android",
-          "publisher": "Oddly Satisfying Games",
-          "receipt_file": "android_com.OddlySatisfyingGames.sensory.fidget.toys.json",
-          "store_age_rating": "Everyone",
-          "store_id": "com.OddlySatisfyingGames.sensory.fidget.toys",
-          "verified_chains": 25
-        },
-        {
-          "app_title": "Word Search Explorer®",
-          "icon": "img/apps/store1k/ios__in.playsimple.wordsearch.webp",
-          "platform": "ios",
-          "publisher": "PlaySimple Games Pte Ltd",
-          "receipt_file": "ios_in.playsimple.wordsearch.json",
-          "store_age_rating": "4+",
-          "store_id": "in.playsimple.wordsearch",
-          "verified_chains": 2
-        },
-        {
-          "app_title": "Classic Drum: play drums",
-          "icon": "img/apps/store1k/android__br.com.rodrigokolb.classicdrum.webp",
-          "platform": "android",
-          "publisher": "Kolb Apps",
-          "receipt_file": "android_br.com.rodrigokolb.classicdrum.json",
-          "store_age_rating": "Everyone",
-          "store_id": "br.com.rodrigokolb.classicdrum",
-          "verified_chains": 25
-        }
-      ],
-      "blame_owner": "AppLovin Exchange & google_admob_gma (shared with SDK v13 app)",
-      "brand": "TikTok Shop",
-      "buyer_dsp": "google_admob_gma",
-      "byte_verified": true,
-      "capture_channel": "programmatic_byte_verified",
-      "card_id": "prog_c60156b7e6f3",
-      "category_id": "A9_inappropriate_media",
-      "category_label": "Social & Shopping",
-      "coppa_fault_class": "ignored_by_exchange_dsp",
-      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
-      "delivery": {
-        "buyer_dsp": "google_admob_gma",
-        "cpm_usd": null,
-        "exchange": "AppLovin Exchange",
-        "exchange_short": "AppLovin",
-        "mediation": "AppLovin MAX v13",
-        "route_tokens": [
-          "MAX v13",
-          "AppLovin",
-          "google_admob_gma"
-        ]
-      },
-      "failure": {
-        "code": "SDK_SWITCH_REMOVED",
-        "fault_class": "ignored_by_exchange_dsp",
-        "known_issue_id": "KI-001",
-        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
-        "responsible_short": "AppLovin + google_admob_gma",
-        "short_label": "SDK v13 removed child switch",
-        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
-        "wire_fact": "aru omitted · code 2061 bypassed"
-      },
-      "harm": {
-        "age_gate": "13+",
-        "category_id": "A9_inappropriate_media",
-        "domain_id": "social",
-        "domain_label": "13+ Social & Media",
-        "domain_short_label": "13+ Social",
-        "severity": "elevated",
-        "tone": "blue",
-        "type_id": "social_shopping",
-        "type_label": "Social & Shopping"
-      },
-      "headline": "TikTok Shop (13+ Social & Shopping) in Real Drum electronic drums set, Sensory Fidget Games, and 2 more",
-      "image_path": "img/creatives/c60156b7e6f3a3d39818dceb87b083175db45e4a83a67c449aa0bef39ad21b2a.jpg",
-      "known_issue_id": "KI-001",
-      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
-      "media": {
-        "aspect_ratio": 1.0,
-        "height": 1800,
-        "shape": "square",
-        "width": 1800
-      },
-      "newly_caught_stage2": true,
-      "observed_cpm_usd": null,
-      "provenance_label": "Verified Scale Match",
-      "raw_brand": "TikTok Shop",
-      "sha256": "c60156b7e6f3a3d39818dceb87b083175db45e4a83a67c449aa0bef39ad21b2a",
-      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
-      "technical_proof": {
-        "ad_format": "interstitial_mb",
-        "ad_unit_id": "ca-app-pub-6268675248191294/5360051357",
-        "cdn_host": "tpc.googlesyndication.com",
-        "creative_id": "x",
-        "creative_sha256": "c60156b7e6f3a3d39818dceb87b083175db45e4a83a67c449aa0bef39ad21b2a",
-        "network_name": "GOOGLE_ADMOB_GMA",
-        "reproduced_utc": "2026-12-05T12:17:39Z",
-        "response_sha256": "7b7155f154b95bf038af6ccaa0382658e779528f73d75d02b284218fc37c65bb",
-        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
-      },
-      "whats_broken": "Real Drum electronic drums set, Sensory Fidget Games, and 2 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Real Drum electronic drums set, Sensory Fidget Games, and 2 more (Kolb Apps, Oddly Satisfying Games; AppLovin SDK v13) · Advertiser: TikTok Shop",
       "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won TikTok Shop."
     },
     {
@@ -27173,102 +28439,6 @@
       "whats_broken": "Word Search Explorer® ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
       "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Word Search Explorer® (PlaySimple Games Pte Ltd; AppLovin SDK v13) · Advertiser: TikTok Shop",
       "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won TikTok Shop."
-    },
-    {
-      "ad_network": "AppLovin Exchange",
-      "adomain": "tiktok.com",
-      "advertiser": {
-        "brand": "TikTok Shop",
-        "domain": "tiktok.com",
-        "raw_brand": "TikTok Shop",
-        "subtitle": null
-      },
-      "apps": [
-        {
-          "app_title": "Line Race: Police Pursuit",
-          "icon": "img/apps/store1k/android__car.line.race.webp",
-          "platform": "android",
-          "publisher": "CASUAL AZUR GAMES",
-          "receipt_file": "android_car.line.race.json",
-          "store_age_rating": "Everyone",
-          "store_id": "car.line.race",
-          "verified_chains": 25
-        }
-      ],
-      "blame_owner": "AppLovin Exchange & bidease.com (shared with SDK v13 app)",
-      "brand": "TikTok Shop",
-      "buyer_dsp": "bidease.com",
-      "byte_verified": true,
-      "capture_channel": "programmatic_byte_verified",
-      "card_id": "prog_b0fc19e9ade7",
-      "category_id": "A9_inappropriate_media",
-      "category_label": "Social & Shopping",
-      "coppa_fault_class": "ignored_by_exchange_dsp",
-      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
-      "delivery": {
-        "buyer_dsp": "bidease.com",
-        "cpm_usd": 0.5195,
-        "exchange": "AppLovin Exchange",
-        "exchange_short": "AppLovin",
-        "mediation": "AppLovin MAX v13",
-        "route_tokens": [
-          "MAX v13",
-          "AppLovin",
-          "bidease.com"
-        ]
-      },
-      "failure": {
-        "code": "SDK_SWITCH_REMOVED",
-        "fault_class": "ignored_by_exchange_dsp",
-        "known_issue_id": "KI-001",
-        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
-        "responsible_short": "AppLovin + bidease.com",
-        "short_label": "SDK v13 removed child switch",
-        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
-        "wire_fact": "aru omitted · code 2061 bypassed"
-      },
-      "harm": {
-        "age_gate": "13+",
-        "category_id": "A9_inappropriate_media",
-        "domain_id": "social",
-        "domain_label": "13+ Social & Media",
-        "domain_short_label": "13+ Social",
-        "severity": "elevated",
-        "tone": "blue",
-        "type_id": "social_shopping",
-        "type_label": "Social & Shopping"
-      },
-      "headline": "TikTok Shop (13+ Social & Shopping) in Line Race: Police Pursuit",
-      "image_path": "img/creatives/b0fc19e9ade707de0c7dfa085144e49b639bb17244d503a2034e7d1b848c6565.jpg",
-      "known_issue_id": "KI-001",
-      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
-      "media": {
-        "aspect_ratio": 0.56,
-        "height": 1920,
-        "shape": "portrait",
-        "width": 1080
-      },
-      "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.5195,
-      "provenance_label": "Verified Scale Match",
-      "raw_brand": "TikTok Shop",
-      "sha256": "b0fc19e9ade707de0c7dfa085144e49b639bb17244d503a2034e7d1b848c6565",
-      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
-      "technical_proof": {
-        "ad_format": "rv",
-        "ad_unit_id": "9dcdd15e0cf838e5",
-        "cdn_host": "cdn.liftoff-creatives.io",
-        "creative_id": "2220123",
-        "creative_sha256": "b0fc19e9ade707de0c7dfa085144e49b639bb17244d503a2034e7d1b848c6565",
-        "dsp_id": "374682",
-        "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-06T06:21:25Z",
-        "response_sha256": "9e9da7f67e845ec625c9cf147829569ee7e8278cd074fa84b7fc0e0fe7798d70",
-        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
-      },
-      "whats_broken": "Line Race: Police Pursuit ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let bidease.com buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & bidease.com · Host App: Line Race: Police Pursuit (CASUAL AZUR GAMES; AppLovin SDK v13) · Advertiser: TikTok Shop",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, bidease.com won TikTok Shop (~$0.52 CPM)."
     },
     {
       "ad_network": "Google",
@@ -27775,21 +28945,21 @@
       "why_it_happened": "Decrypted traffic shows Subway Surfers, City Firefighter Heroes 3D, and 2 more routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
     }
   ],
-  "generated_utc": "2026-12-06T09:47:20Z",
+  "generated_utc": "2026-12-06T11:22:28Z",
   "policy": "verify_it_or_out_byte_for_byte",
   "schema": "kidadlens-reconciled-public-cards/2",
   "summary": {
-    "distinct_apps_affected": 28,
-    "newly_caught_stage2_cards": 254,
-    "programmatic_byte_verified_cards": 257,
+    "distinct_apps_affected": 27,
+    "newly_caught_stage2_cards": 266,
+    "programmatic_byte_verified_cards": 269,
     "quarantined_unverified_cards": 27,
-    "total_published_cards": 271,
+    "total_published_cards": 283,
     "virtualized_in_game_cards": 14
   },
   "taxonomy": {
     "harm_domains": [
       {
-        "count": 200,
+        "count": 219,
         "id": "gambling",
         "label": "Gambling & Casinos",
         "short_label": "Gambling",
@@ -27817,7 +28987,7 @@
         "tone": "plum"
       },
       {
-        "count": 20,
+        "count": 13,
         "id": "social",
         "label": "13+ Social & Media",
         "short_label": "13+ Social",
@@ -27826,7 +28996,7 @@
     ],
     "known_issues": [
       {
-        "count": 257,
+        "count": 269,
         "id": "KI-001",
         "label": "SDK v13 removed child switch",
         "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
