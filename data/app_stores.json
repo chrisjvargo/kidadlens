@@ -1,15 +1,15 @@
 {
   "schema": "kidadlens-app-stores/1",
-  "generated_utc": "2026-12-06T09:10:40Z",
+  "generated_utc": "2026-12-06T09:54:50Z",
   "summary": {
     "apps_total": 812,
     "apps_scored": 581,
     "apps_unscored": 231,
     "verified_safe": 8,
     "clean_so_far": 148,
-    "caution": 367,
-    "critical": 58,
-    "confirmed_harmful_apps": 27,
+    "caution": 366,
+    "critical": 59,
+    "confirmed_harmful_apps": 28,
     "coppa_flagged_apps": 343,
     "icons_cached": 693
   },
@@ -28,22 +28,22 @@
       "audience_weighted_score": 53,
       "mean_score": 65,
       "verified_safe_apps": 8,
-      "confirmed_harmful_apps": 16,
+      "confirmed_harmful_apps": 17,
       "coppa_flagged_apps": 235,
       "median_sdks": 3,
       "icons_cached": 481,
       "tier_counts": {
         "verified_safe": 8,
         "clean_so_far": 106,
-        "caution": 291,
-        "critical": 23,
+        "caution": 290,
+        "critical": 24,
         "unscored": 63
       },
       "tier_audience_pct": {
         "verified_safe": 2.1,
         "clean_so_far": 13.1,
-        "caution": 63.4,
-        "critical": 20.6,
+        "caution": 63.3,
+        "critical": 20.7,
         "unscored": 0.8
       }
     },
@@ -451,7 +451,7 @@
       "tier": "caution",
       "cr_tier": "caution",
       "cp_tier": "critical",
-      "rev": 22,
+      "rev": 24,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -548,7 +548,7 @@
       "tier": "caution",
       "cr_tier": "caution",
       "cp_tier": "caution",
-      "rev": 51,
+      "rev": 53,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -814,19 +814,35 @@
       "ico": "img/apps/store1k/android__com.JindoBlu.Antistress.webp",
       "sdks": 26,
       "sc": 26,
-      "cr_sc": 20,
+      "cr_sc": 8,
       "cp_sc": 54,
       "tier": "critical",
       "cr_tier": "critical",
       "cp_tier": "caution",
       "rev": 1067,
-      "bad": 1,
+      "bad": 3,
       "cards": [
         {
           "card_id": "prog_f33f7983081f",
           "brand": "My Vegas Slots",
           "harm_type": "Online Casino",
           "age_gate": "21+",
+          "known_issue_id": "KI-001",
+          "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
+        },
+        {
+          "card_id": "prog_b8a591a81354",
+          "brand": "Cashman / Lightning Link Casi…",
+          "harm_type": "Online Casino",
+          "age_gate": "18+",
+          "known_issue_id": "KI-001",
+          "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
+        },
+        {
+          "card_id": "prog_5b7b1724d9d1",
+          "brand": "Cashman / Lightning Link Casi…",
+          "harm_type": "Online Casino",
+          "age_gate": "18+",
           "known_issue_id": "KI-001",
           "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
         }
@@ -839,7 +855,7 @@
         "Embedded WebView loads third-party trackers"
       ],
       "safe": false,
-      "st": "1 verified harmful ad"
+      "st": "3 verified harmful ads"
     },
     {
       "p": "android",
@@ -1124,29 +1140,29 @@
       "cr_tier": "critical",
       "cp_tier": "caution",
       "rev": 1314,
-      "bad": 8,
+      "bad": 17,
       "cards": [
-        {
-          "card_id": "prog_1eea6a380fbc",
-          "brand": "Cashman Casino",
-          "harm_type": "Online Casino",
-          "age_gate": "21+",
-          "known_issue_id": "KI-001",
-          "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
-        },
-        {
-          "card_id": "prog_8872504fb75f",
-          "brand": "Cashman Casino",
-          "harm_type": "Online Casino",
-          "age_gate": "21+",
-          "known_issue_id": "KI-001",
-          "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
-        },
         {
           "card_id": "prog_1615a9bd03aa",
           "brand": "Vegas Slots",
           "harm_type": "Online Casino",
           "age_gate": "21+",
+          "known_issue_id": "KI-001",
+          "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
+        },
+        {
+          "card_id": "prog_b8a591a81354",
+          "brand": "Cashman / Lightning Link Casi…",
+          "harm_type": "Online Casino",
+          "age_gate": "18+",
+          "known_issue_id": "KI-001",
+          "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
+        },
+        {
+          "card_id": "prog_10ab6b0369cd",
+          "brand": "Cashman / Lightning Link Casi…",
+          "harm_type": "Online Casino",
+          "age_gate": "18+",
           "known_issue_id": "KI-001",
           "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
         },
@@ -1183,6 +1199,78 @@
           "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
         },
         {
+          "card_id": "prog_8872504fb75f",
+          "brand": "Cashman / Lightning Link Casi…",
+          "harm_type": "Online Casino",
+          "age_gate": "18+",
+          "known_issue_id": "KI-001",
+          "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
+        },
+        {
+          "card_id": "prog_1eea6a380fbc",
+          "brand": "Cashman / Lightning Link Casi…",
+          "harm_type": "Online Casino",
+          "age_gate": "18+",
+          "known_issue_id": "KI-001",
+          "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
+        },
+        {
+          "card_id": "prog_a15415739140",
+          "brand": "Cashman / Lightning Link Casi…",
+          "harm_type": "Online Casino",
+          "age_gate": "18+",
+          "known_issue_id": "KI-001",
+          "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
+        },
+        {
+          "card_id": "prog_d4ea8229c775",
+          "brand": "Cashman / Lightning Link Casi…",
+          "harm_type": "Online Casino",
+          "age_gate": "18+",
+          "known_issue_id": "KI-001",
+          "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
+        },
+        {
+          "card_id": "prog_856ef79b069b",
+          "brand": "Cashman / Lightning Link Casi…",
+          "harm_type": "Online Casino",
+          "age_gate": "18+",
+          "known_issue_id": "KI-001",
+          "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
+        },
+        {
+          "card_id": "prog_194d39775c08",
+          "brand": "Cashman / Lightning Link Casi…",
+          "harm_type": "Online Casino",
+          "age_gate": "18+",
+          "known_issue_id": "KI-001",
+          "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
+        },
+        {
+          "card_id": "prog_1a05e3d8ec3a",
+          "brand": "Cashman / Lightning Link Casi…",
+          "harm_type": "Online Casino",
+          "age_gate": "18+",
+          "known_issue_id": "KI-001",
+          "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
+        },
+        {
+          "card_id": "prog_27f3fd8a2e24",
+          "brand": "Cashman / Lightning Link Casi…",
+          "harm_type": "Online Casino",
+          "age_gate": "18+",
+          "known_issue_id": "KI-001",
+          "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
+        },
+        {
+          "card_id": "prog_46b3c305b126",
+          "brand": "Cashman / Lightning Link Casi…",
+          "harm_type": "Online Casino",
+          "age_gate": "18+",
+          "known_issue_id": "KI-001",
+          "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
+        },
+        {
           "card_id": "prog_73115b955da1",
           "brand": "Phantom",
           "harm_type": "Crypto Trading",
@@ -1199,7 +1287,7 @@
         "Embedded WebView loads third-party trackers"
       ],
       "safe": false,
-      "st": "8 verified harmful ads"
+      "st": "17 verified harmful ads"
     },
     {
       "p": "android",
@@ -1223,7 +1311,7 @@
       "tier": "critical",
       "cr_tier": "critical",
       "cp_tier": "clean_so_far",
-      "rev": 708,
+      "rev": 719,
       "bad": 12,
       "cards": [
         {
@@ -1901,19 +1989,19 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__cat.game.liftapp.webp",
       "sdks": 3,
-      "sc": 73,
-      "cr_sc": 68,
+      "sc": 74,
+      "cr_sc": 69,
       "cp_sc": 80,
       "tier": "clean_so_far",
       "cr_tier": "caution",
       "cp_tier": "clean_so_far",
-      "rev": 49,
+      "rev": 62,
       "bad": 0,
       "cards": [],
       "ki": [],
       "coppa": [],
       "safe": false,
-      "st": "49 clean ads reviewed"
+      "st": "62 clean ads reviewed"
     },
     {
       "p": "android",
@@ -2258,7 +2346,7 @@
       "tier": "caution",
       "cr_tier": "caution",
       "cp_tier": "clean_so_far",
-      "rev": 275,
+      "rev": 279,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -2288,7 +2376,7 @@
       "tier": "caution",
       "cr_tier": "caution",
       "cp_tier": "clean_so_far",
-      "rev": 216,
+      "rev": 217,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -3475,7 +3563,7 @@
       "tier": "caution",
       "cr_tier": "caution",
       "cp_tier": "caution",
-      "rev": 893,
+      "rev": 894,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -3947,22 +4035,41 @@
       "aud_est": false,
       "ico": "img/apps/store1k/android__com.cookie.match3.casual.webp",
       "sdks": 29,
-      "sc": 54,
-      "cr_sc": 54,
+      "sc": 26,
+      "cr_sc": 14,
       "cp_sc": 54,
-      "tier": "caution",
-      "cr_tier": "caution",
+      "tier": "critical",
+      "cr_tier": "critical",
       "cp_tier": "caution",
-      "rev": 320,
-      "bad": 0,
-      "cards": [],
-      "ki": [],
+      "rev": 321,
+      "bad": 2,
+      "cards": [
+        {
+          "card_id": "prog_b8a591a81354",
+          "brand": "Cashman / Lightning Link Casi…",
+          "harm_type": "Online Casino",
+          "age_gate": "18+",
+          "known_issue_id": "KI-001",
+          "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
+        },
+        {
+          "card_id": "prog_10ab6b0369cd",
+          "brand": "Cashman / Lightning Link Casi…",
+          "harm_type": "Online Casino",
+          "age_gate": "18+",
+          "known_issue_id": "KI-001",
+          "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
+        }
+      ],
+      "ki": [
+        "KI-001"
+      ],
       "coppa": [
         "Ad SDKs start without an age gate",
         "Embedded WebView loads third-party trackers"
       ],
       "safe": false,
-      "st": "Creatives under review"
+      "st": "2 verified harmful ads"
     },
     {
       "p": "android",
@@ -4048,7 +4155,7 @@
       "tier": "critical",
       "cr_tier": "critical",
       "cp_tier": "clean_so_far",
-      "rev": 650,
+      "rev": 652,
       "bad": 5,
       "cards": [
         {
@@ -4318,7 +4425,7 @@
       "tier": "caution",
       "cr_tier": "caution",
       "cp_tier": "caution",
-      "rev": 424,
+      "rev": 426,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -5202,7 +5309,7 @@
       "tier": "caution",
       "cr_tier": "caution",
       "cp_tier": "clean_so_far",
-      "rev": 304,
+      "rev": 308,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -5232,7 +5339,7 @@
       "tier": "caution",
       "cr_tier": "caution",
       "cp_tier": "clean_so_far",
-      "rev": 234,
+      "rev": 236,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -6396,7 +6503,7 @@
       "tier": "caution",
       "cr_tier": "caution",
       "cp_tier": "caution",
-      "rev": 357,
+      "rev": 358,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -7174,7 +7281,7 @@
       "tier": "caution",
       "cr_tier": "caution",
       "cp_tier": "clean_so_far",
-      "rev": 82,
+      "rev": 83,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -7482,7 +7589,7 @@
       "tier": "caution",
       "cr_tier": "caution",
       "cp_tier": "caution",
-      "rev": 253,
+      "rev": 254,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -7985,7 +8092,7 @@
       "tier": "caution",
       "cr_tier": "caution",
       "cp_tier": "clean_so_far",
-      "rev": 317,
+      "rev": 352,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -8657,7 +8764,7 @@
       "tier": "caution",
       "cr_tier": "caution",
       "cp_tier": "clean_so_far",
-      "rev": 134,
+      "rev": 136,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -8962,7 +9069,7 @@
       "tier": "caution",
       "cr_tier": "caution",
       "cp_tier": "clean_so_far",
-      "rev": 163,
+      "rev": 164,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -9025,7 +9132,7 @@
       "tier": "caution",
       "cr_tier": "caution",
       "cp_tier": "clean_so_far",
-      "rev": 114,
+      "rev": 118,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -9208,7 +9315,7 @@
       "tier": "caution",
       "cr_tier": "caution",
       "cp_tier": "clean_so_far",
-      "rev": 731,
+      "rev": 756,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -9394,7 +9501,7 @@
       "tier": "caution",
       "cr_tier": "caution",
       "cp_tier": "clean_so_far",
-      "rev": 438,
+      "rev": 443,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -9611,8 +9718,8 @@
       "tier": "critical",
       "cr_tier": "critical",
       "cp_tier": "clean_so_far",
-      "rev": 1048,
-      "bad": 57,
+      "rev": 1054,
+      "bad": 59,
       "cards": [
         {
           "card_id": "prog_3f8777433262",
@@ -9840,6 +9947,22 @@
         },
         {
           "card_id": "prog_10ab6b0369cd",
+          "brand": "Cashman / Lightning Link Casi…",
+          "harm_type": "Online Casino",
+          "age_gate": "18+",
+          "known_issue_id": "KI-001",
+          "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
+        },
+        {
+          "card_id": "prog_4eb85de7b931",
+          "brand": "Cashman / Lightning Link Casi…",
+          "harm_type": "Online Casino",
+          "age_gate": "18+",
+          "known_issue_id": "KI-001",
+          "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
+        },
+        {
+          "card_id": "prog_7210ad506185",
           "brand": "Cashman / Lightning Link Casi…",
           "harm_type": "Online Casino",
           "age_gate": "18+",
@@ -10076,7 +10199,7 @@
       ],
       "coppa": [],
       "safe": false,
-      "st": "57 verified harmful ads"
+      "st": "59 verified harmful ads"
     },
     {
       "p": "android",
@@ -10554,7 +10677,7 @@
       "tier": "caution",
       "cr_tier": "caution",
       "cp_tier": "clean_so_far",
-      "rev": 388,
+      "rev": 408,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -10802,7 +10925,7 @@
       "tier": "caution",
       "cr_tier": "clean_so_far",
       "cp_tier": "caution",
-      "rev": 204,
+      "rev": 207,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -11525,7 +11648,7 @@
       "tier": "caution",
       "cr_tier": "caution",
       "cp_tier": "clean_so_far",
-      "rev": 353,
+      "rev": 396,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -11741,7 +11864,7 @@
       "tier": "critical",
       "cr_tier": "critical",
       "cp_tier": "caution",
-      "rev": 382,
+      "rev": 383,
       "bad": 1,
       "cards": [
         {
@@ -11848,7 +11971,7 @@
       "tier": "caution",
       "cr_tier": "caution",
       "cp_tier": "caution",
-      "rev": 76,
+      "rev": 78,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -11912,7 +12035,7 @@
       "tier": "caution",
       "cr_tier": "caution",
       "cp_tier": "clean_so_far",
-      "rev": 238,
+      "rev": 239,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -12156,7 +12279,7 @@
       "tier": "caution",
       "cr_tier": "caution",
       "cp_tier": "caution",
-      "rev": 156,
+      "rev": 164,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -13022,7 +13145,7 @@
       "tier": "caution",
       "cr_tier": "caution",
       "cp_tier": "clean_so_far",
-      "rev": 391,
+      "rev": 400,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -14412,7 +14535,7 @@
       "tier": "caution",
       "cr_tier": "caution",
       "cp_tier": "clean_so_far",
-      "rev": 406,
+      "rev": 407,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -16188,7 +16311,7 @@
       "tier": "caution",
       "cr_tier": "caution",
       "cp_tier": "clean_so_far",
-      "rev": 47,
+      "rev": 52,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -17003,7 +17126,7 @@
       "tier": "critical",
       "cr_tier": "critical",
       "cp_tier": "critical",
-      "rev": 373,
+      "rev": 374,
       "bad": 1,
       "cards": [
         {
@@ -17407,7 +17530,7 @@
       "tier": "critical",
       "cr_tier": "critical",
       "cp_tier": "critical",
-      "rev": 182,
+      "rev": 200,
       "bad": 18,
       "cards": [
         {
@@ -17662,7 +17785,7 @@
       "tier": "caution",
       "cr_tier": "caution",
       "cp_tier": "caution",
-      "rev": 164,
+      "rev": 167,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -18820,7 +18943,7 @@
       "tier": "critical",
       "cr_tier": "caution",
       "cp_tier": "critical",
-      "rev": 817,
+      "rev": 837,
       "bad": 0,
       "cards": [],
       "ki": [
@@ -19064,8 +19187,8 @@
       "tier": "critical",
       "cr_tier": "critical",
       "cp_tier": "critical",
-      "rev": 568,
-      "bad": 67,
+      "rev": 572,
+      "bad": 69,
       "cards": [
         {
           "card_id": "prog_29d853c61e20",
@@ -19460,6 +19583,22 @@
           "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
         },
         {
+          "card_id": "prog_823b2238f40a",
+          "brand": "Tang Luck: Casino Slots",
+          "harm_type": "Sweepstakes Casino",
+          "age_gate": "18+",
+          "known_issue_id": "KI-001",
+          "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
+        },
+        {
+          "card_id": "prog_aeafeeb37135",
+          "brand": "Tang Luck: Casino Slots",
+          "harm_type": "Sweepstakes Casino",
+          "age_gate": "18+",
+          "known_issue_id": "KI-001",
+          "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
+        },
+        {
           "card_id": "prog_260a04058686",
           "brand": "Golden Wild Reels",
           "harm_type": "Slot Cash Lure",
@@ -19613,7 +19752,7 @@
         "Requests iOS IDFA advertising tracking classifier criteria"
       ],
       "safe": false,
-      "st": "67 verified harmful ads"
+      "st": "69 verified harmful ads"
     },
     {
       "p": "ios",
@@ -20835,7 +20974,7 @@
       "tier": "caution",
       "cr_tier": "caution",
       "cp_tier": "caution",
-      "rev": 258,
+      "rev": 260,
       "bad": 0,
       "cards": [],
       "ki": [],
@@ -21893,7 +22032,7 @@
       "tier": "critical",
       "cr_tier": "critical",
       "cp_tier": "critical",
-      "rev": 512,
+      "rev": 516,
       "bad": 95,
       "cards": [
         {
@@ -22864,7 +23003,7 @@
       "tier": "critical",
       "cr_tier": "critical",
       "cp_tier": "critical",
-      "rev": 266,
+      "rev": 275,
       "bad": 14,
       "cards": [
         {
