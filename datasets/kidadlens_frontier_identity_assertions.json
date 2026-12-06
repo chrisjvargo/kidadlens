@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-public-dataset/kidadlens_frontier_identity_assertions/1",
-  "generated_utc": "2026-12-06T12:21:46Z",
+  "generated_utc": "2026-12-06T14:22:56Z",
   "privacy_boundary": "No individual impression data are released. Like Pew Research Center's public-use files, KidAdLens withholds raw impression logs, device traces, and personally identifiable records—publishing only verified aggregate app-, creative-, network-, and auction-level datasets ready for independent replication.",
   "source": "KidAdLens — University of Colorado Boulder (CMDI / APRD)",
   "license": "CC BY 4.0 (attribution required; zero commercial ad-targeting resale)",
@@ -21,8 +21,8 @@
       "direction": "bid_request",
       "atype": "browser_device",
       "match_method_mm": "unknown",
-      "occurrences": 29177,
-      "distinct_ids_aggregate": 1157
+      "occurrences": 29465,
+      "distinct_ids_aggregate": 1171
     },
     {
       "plane": "in_app_mobile",
@@ -39,8 +39,8 @@
       "direction": "bid_request",
       "atype": "browser_device",
       "match_method_mm": "deterministic",
-      "occurrences": 11787,
-      "distinct_ids_aggregate": 283
+      "occurrences": 11894,
+      "distinct_ids_aggregate": 287
     },
     {
       "plane": "web_benchmark",
@@ -48,8 +48,8 @@
       "direction": "bid_request",
       "atype": "person_level",
       "match_method_mm": "inference",
-      "occurrences": 11015,
-      "distinct_ids_aggregate": 138
+      "occurrences": 11300,
+      "distinct_ids_aggregate": 143
     },
     {
       "plane": "web_companion",
@@ -57,8 +57,8 @@
       "direction": "bid_request",
       "atype": "browser_device",
       "match_method_mm": "unknown",
-      "occurrences": 7170,
-      "distinct_ids_aggregate": 753
+      "occurrences": 7213,
+      "distinct_ids_aggregate": 759
     },
     {
       "plane": "web_benchmark",
@@ -66,8 +66,8 @@
       "direction": "bid_request",
       "atype": "person_level",
       "match_method_mm": "unknown",
-      "occurrences": 3771,
-      "distinct_ids_aggregate": 81
+      "occurrences": 3837,
+      "distinct_ids_aggregate": 82
     },
     {
       "plane": "web_benchmark",
@@ -75,7 +75,7 @@
       "direction": "win_notice",
       "atype": "browser_device",
       "match_method_mm": "unknown",
-      "occurrences": 1884,
+      "occurrences": 1890,
       "distinct_ids_aggregate": 77
     },
     {
@@ -84,7 +84,7 @@
       "direction": "bid_request",
       "atype": "in_app_device",
       "match_method_mm": "unknown",
-      "occurrences": 1003,
+      "occurrences": 1004,
       "distinct_ids_aggregate": 2
     },
     {
@@ -120,8 +120,8 @@
       "direction": "identity_reply",
       "atype": "person_level",
       "match_method_mm": "inference",
-      "occurrences": 319,
-      "distinct_ids_aggregate": 130
+      "occurrences": 329,
+      "distinct_ids_aggregate": 134
     },
     {
       "plane": "web_companion",
@@ -147,8 +147,8 @@
       "direction": "identity_reply",
       "atype": "person_level",
       "match_method_mm": "inference",
-      "occurrences": 198,
-      "distinct_ids_aggregate": 181
+      "occurrences": 202,
+      "distinct_ids_aggregate": 185
     },
     {
       "plane": "in_app_mobile",
@@ -169,15 +169,6 @@
       "distinct_ids_aggregate": 38
     },
     {
-      "plane": "in_app_mobile",
-      "plane_label": "In-App Mobile (Kids’ Apps)",
-      "direction": "bid_request",
-      "atype": "person_level",
-      "match_method_mm": "inference",
-      "occurrences": 58,
-      "distinct_ids_aggregate": 4
-    },
-    {
       "plane": "web_companion",
       "plane_label": "Kids’ Web & App Companion Sites",
       "direction": "bid_request",
@@ -185,6 +176,15 @@
       "match_method_mm": "inference",
       "occurrences": 58,
       "distinct_ids_aggregate": 1
+    },
+    {
+      "plane": "in_app_mobile",
+      "plane_label": "In-App Mobile (Kids’ Apps)",
+      "direction": "bid_request",
+      "atype": "person_level",
+      "match_method_mm": "inference",
+      "occurrences": 58,
+      "distinct_ids_aggregate": 4
     },
     {
       "plane": "in_app_mobile",
