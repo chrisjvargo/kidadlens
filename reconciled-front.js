@@ -218,7 +218,7 @@
           '<div class="kl-card-share-slot" id="share-slot-' + esc(c.card_id) + '" hidden></div>' +
 
           '<details class="kl-proof">' +
-            '<summary>Why it happened &amp; technical proof</summary>' +
+            '<summary>Evidence &amp; proof</summary>' +
             '<div class="kl-proof-grid">' +
               '<div><strong>What’s broken:</strong> ' + esc(c.whats_broken) + '</div>' +
               '<div><strong>Who is responsible:</strong> ' + esc(c.who_is_responsible) + '</div>' +
