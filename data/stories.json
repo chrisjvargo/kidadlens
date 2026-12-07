@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-stories/1",
-  "generated_utc": "2026-12-07T17:49:36Z",
+  "generated_utc": "2026-12-07T19:49:59Z",
   "public_base_url": "https://chrisjvargo.com/kidadlens",
   "lead_story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
   "stories": [
@@ -2503,6 +2503,35 @@
           "network_trace_link": "network.html?card=prog_f536a5c3d343"
         },
         {
+          "card_id": "prog_ba35cc704c8d",
+          "issue_id": "KI-001",
+          "brand": "Novig",
+          "category_id": "A1_sports_betting",
+          "category_label": "Sports Betting",
+          "headline": "Novig (21+ Sports Betting) in Dream Family - Match 3 Games",
+          "ad_network": "AppLovin Exchange",
+          "buyer_dsp": "liftoff.io",
+          "blame_owner": "AppLovin Exchange & liftoff.io",
+          "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
+          "provenance_label": "Verified Scale Match",
+          "capture_channel": "programmatic_byte_verified",
+          "observed_cpm_usd": 3.3844,
+          "image_path": "img/creatives/ba35cc704c8de5983729a74c0a762ca7e43761ef2eb4f4ed36823a927af63cb8.jpg",
+          "sha256": "ba35cc704c8de5983729a74c0a762ca7e43761ef2eb4f4ed36823a927af63cb8",
+          "apps": [
+            {
+              "app_title": "Dream Family - Match 3 Games",
+              "store_id": "com.cookie.match3.casual",
+              "publisher": "Playflux",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__com.cookie.match3.casual.webp"
+            }
+          ],
+          "verified_summary": "Delivered inside Dream Family - Match 3 Games through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting Novig (Sports Betting) clear via buyer DSP liftoff.io (~$3.38 per 1,000 views).",
+          "findings_link": "index.html#card-prog_ba35cc704c8d",
+          "network_trace_link": "network.html?card=prog_ba35cc704c8d"
+        },
+        {
           "card_id": "prog_bbdbd60e6b3d",
           "issue_id": "KI-001",
           "brand": "Underdog Fantasy",
@@ -2856,6 +2885,35 @@
           "network_trace_link": "network.html?card=prog_b496f76611c6"
         },
         {
+          "card_id": "prog_3b202cec35e6",
+          "issue_id": "KI-001",
+          "brand": "Cash Kingdom",
+          "category_id": "A2_casino_gaming",
+          "category_label": "Online Casino",
+          "headline": "Cash Kingdom (21+ Online Casino) in Mahjong Blast",
+          "ad_network": "AppLovin Exchange",
+          "buyer_dsp": "moloco.com",
+          "blame_owner": "AppLovin Exchange & moloco.com",
+          "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
+          "provenance_label": "Verified Scale Match",
+          "capture_channel": "programmatic_byte_verified",
+          "observed_cpm_usd": 0.141,
+          "image_path": "img/creatives/3b202cec35e694f1de9f539b18c57206515f0d19026fd28f9f5acf840ad1f8ce.jpg",
+          "sha256": "3b202cec35e694f1de9f539b18c57206515f0d19026fd28f9f5acf840ad1f8ce",
+          "apps": [
+            {
+              "app_title": "Mahjong Blast",
+              "store_id": "com.nebula.mahjongtile.ios",
+              "publisher": "Nebula Games",
+              "platform": "ios",
+              "icon": "img/apps/store1k/ios__com.nebula.mahjongtile.ios.webp"
+            }
+          ],
+          "verified_summary": "Delivered inside Mahjong Blast through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting Cash Kingdom (Online Casino) clear via buyer DSP moloco.com (~$0.14 per 1,000 views).",
+          "findings_link": "index.html#card-prog_3b202cec35e6",
+          "network_trace_link": "network.html?card=prog_3b202cec35e6"
+        },
+        {
           "card_id": "prog_ebacc0b7733e",
           "issue_id": "KI-001",
           "brand": "Cashman Casino",
@@ -3207,14 +3265,14 @@
           "brand": "Jackpot Crazy-Veg...",
           "category_id": "A2_casino_gaming",
           "category_label": "Online Casino",
-          "headline": "Jackpot Crazy-Veg... (21+ Online Casino) in Magic Sort!, Amaze GO!™, and 1 more",
+          "headline": "Jackpot Crazy-Veg... (21+ Online Casino) in Magic Sort!, Amaze GO!™, and 2 more",
           "ad_network": "AppLovin Exchange",
           "buyer_dsp": "moloco.com",
           "blame_owner": "AppLovin Exchange & moloco.com",
           "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
           "provenance_label": "Verified Scale Match",
           "capture_channel": "programmatic_byte_verified",
-          "observed_cpm_usd": 0.5385,
+          "observed_cpm_usd": 0.4567,
           "image_path": "img/creatives/8fe1125aa3ef52f4931ab5dc63f0e76f3850b1ce01fff8d060ca80d2b76605b0.jpg",
           "sha256": "8fe1125aa3ef52f4931ab5dc63f0e76f3850b1ce01fff8d060ca80d2b76605b0",
           "apps": [
@@ -3238,9 +3296,16 @@
               "publisher": "Nebula Games",
               "platform": "ios",
               "icon": "img/apps/store1k/ios__com.nebula.mahjongtile.ios.webp"
+            },
+            {
+              "app_title": "Smash Fest!",
+              "store_id": "com.flow.cannon-ball",
+              "publisher": "Flow Studio",
+              "platform": "ios",
+              "icon": "img/apps/store1k/ios__com.flow.cannon-ball.webp"
             }
           ],
-          "verified_summary": "Delivered inside Magic Sort!, Amaze GO!™, Mahjong Blast through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting Jackpot Crazy-Veg... (Online Casino) clear via buyer DSP moloco.com (~$0.54 per 1,000 views).",
+          "verified_summary": "Delivered inside Magic Sort!, Amaze GO!™, Mahjong Blast, Smash Fest! through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting Jackpot Crazy-Veg... (Online Casino) clear via buyer DSP moloco.com (~$0.46 per 1,000 views).",
           "findings_link": "index.html#card-prog_8fe1125aa3ef",
           "network_trace_link": "network.html?card=prog_8fe1125aa3ef"
         },
@@ -3250,14 +3315,14 @@
           "brand": "Jackpot Crazy-Vegas Slots",
           "category_id": "A2_casino_gaming",
           "category_label": "Online Casino",
-          "headline": "Jackpot Crazy-Vegas Slots (21+ Online Casino) in Magic Sort!, Amaze GO!™, and 1 more",
+          "headline": "Jackpot Crazy-Vegas Slots (21+ Online Casino) in Magic Sort!, Amaze GO!™, and 2 more",
           "ad_network": "AppLovin Exchange",
           "buyer_dsp": "moloco.com",
           "blame_owner": "AppLovin Exchange & moloco.com",
           "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
           "provenance_label": "Verified Scale Match",
           "capture_channel": "programmatic_byte_verified",
-          "observed_cpm_usd": 0.5385,
+          "observed_cpm_usd": 0.4567,
           "image_path": "img/creatives/a1b7fc969b6a29859f9951886d58da6f33e538da077df3ab86d0199a78960199.jpg",
           "sha256": "a1b7fc969b6a29859f9951886d58da6f33e538da077df3ab86d0199a78960199",
           "apps": [
@@ -3281,9 +3346,16 @@
               "publisher": "Nebula Games",
               "platform": "ios",
               "icon": "img/apps/store1k/ios__com.nebula.mahjongtile.ios.webp"
+            },
+            {
+              "app_title": "Smash Fest!",
+              "store_id": "com.flow.cannon-ball",
+              "publisher": "Flow Studio",
+              "platform": "ios",
+              "icon": "img/apps/store1k/ios__com.flow.cannon-ball.webp"
             }
           ],
-          "verified_summary": "Delivered inside Magic Sort!, Amaze GO!™, Mahjong Blast through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting Jackpot Crazy-Vegas Slots (Online Casino) clear via buyer DSP moloco.com (~$0.54 per 1,000 views).",
+          "verified_summary": "Delivered inside Magic Sort!, Amaze GO!™, Mahjong Blast, Smash Fest! through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting Jackpot Crazy-Vegas Slots (Online Casino) clear via buyer DSP moloco.com (~$0.46 per 1,000 views).",
           "findings_link": "index.html#card-prog_a1b7fc969b6a",
           "network_trace_link": "network.html?card=prog_a1b7fc969b6a"
         },
@@ -4274,6 +4346,35 @@
           "verified_summary": "Delivered inside Mahjong Blast, Smash Fest!, Amaze GO!™ through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting POP! Slots (Online Casino) clear via buyer DSP moloco.com (~$25.13 per 1,000 views).",
           "findings_link": "index.html#card-prog_27d02782cc4e",
           "network_trace_link": "network.html?card=prog_27d02782cc4e"
+        },
+        {
+          "card_id": "prog_2e01d7e261f2",
+          "issue_id": "KI-001",
+          "brand": "POP! Slots",
+          "category_id": "A2_casino_gaming",
+          "category_label": "Online Casino",
+          "headline": "POP! Slots (21+ Online Casino) in Smash Fest!",
+          "ad_network": "AppLovin Exchange",
+          "buyer_dsp": "moloco.com",
+          "blame_owner": "AppLovin Exchange & moloco.com",
+          "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
+          "provenance_label": "Verified Scale Match",
+          "capture_channel": "programmatic_byte_verified",
+          "observed_cpm_usd": 92.9093,
+          "image_path": "img/creatives/2e01d7e261f29d6ecb5defd13fe07247f0df02574534f401d29f520c56456337.jpg",
+          "sha256": "2e01d7e261f29d6ecb5defd13fe07247f0df02574534f401d29f520c56456337",
+          "apps": [
+            {
+              "app_title": "Smash Fest!",
+              "store_id": "com.flow.cannon-ball",
+              "publisher": "Flow Studio",
+              "platform": "ios",
+              "icon": "img/apps/store1k/ios__com.flow.cannon-ball.webp"
+            }
+          ],
+          "verified_summary": "Delivered inside Smash Fest! through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting POP! Slots (Online Casino) clear via buyer DSP moloco.com (~$92.91 per 1,000 views).",
+          "findings_link": "index.html#card-prog_2e01d7e261f2",
+          "network_trace_link": "network.html?card=prog_2e01d7e261f2"
         },
         {
           "card_id": "prog_3863fd7067a7",
@@ -12776,98 +12877,6 @@
           "network_trace_link": "network.html?card=prog_7b50ee237402"
         },
         {
-          "card_id": "prog_f6a76f6281f0",
-          "issue_id": "KI-001",
-          "brand": "TikTok",
-          "category_id": "A9_inappropriate_media",
-          "category_label": "Social & Shopping",
-          "headline": "TikTok (13+ Social & Shopping) in Line Race: Police Pursuit, DOP 2: Delete One Part, and 8 more",
-          "ad_network": "AppLovin Exchange",
-          "buyer_dsp": "liftoff.io",
-          "blame_owner": "AppLovin Exchange & liftoff.io",
-          "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
-          "provenance_label": "Verified Scale Match",
-          "capture_channel": "programmatic_byte_verified",
-          "observed_cpm_usd": 2.4127,
-          "image_path": "img/creatives/f6a76f6281f04f009bb8d82f5a06484c8505c0b282d7a9e24a276b068bd4ecaa.jpg",
-          "sha256": "f6a76f6281f04f009bb8d82f5a06484c8505c0b282d7a9e24a276b068bd4ecaa",
-          "apps": [
-            {
-              "app_title": "Line Race: Police Pursuit",
-              "store_id": "car.line.race",
-              "publisher": "CASUAL AZUR GAMES",
-              "platform": "android",
-              "icon": "img/apps/store1k/android__car.line.race.webp"
-            },
-            {
-              "app_title": "DOP 2: Delete One Part",
-              "store_id": "com.playstrom.dop2",
-              "publisher": "SayGames Ltd",
-              "platform": "android",
-              "icon": "img/apps/store1k/android__com.playstrom.dop2.webp"
-            },
-            {
-              "app_title": "Zoo - Happy Animals",
-              "store_id": "su.canoe.zoo.elephant",
-              "publisher": "SayGames Ltd",
-              "platform": "android",
-              "icon": "img/apps/store1k/android__su.canoe.zoo.elephant.webp"
-            },
-            {
-              "app_title": "Acrylic Nails!",
-              "store_id": "com.crazylabs.acrylic.nails",
-              "publisher": "CrazyLabs LTD",
-              "platform": "android",
-              "icon": "img/apps/store1k/android__com.crazylabs.acrylic.nails.webp"
-            },
-            {
-              "app_title": "Meowdoku: Brain Puzzle Games",
-              "store_id": "com.oakever.meowdoku",
-              "publisher": "Oakever Games",
-              "platform": "ios",
-              "icon": "img/apps/store1k/ios__com.oakever.meowdoku.webp"
-            },
-            {
-              "app_title": "BrainGain - Brain Training",
-              "store_id": "brain.training.games.puzzle.iq.test.logic.memory",
-              "publisher": "AIBY Inc.",
-              "platform": "android",
-              "icon": "img/apps/store1k/android__brain.training.games.puzzle.iq.test.logic.memory.webp"
-            },
-            {
-              "app_title": "Sculpt People",
-              "store_id": "com.sdpgames.sculptpeople",
-              "publisher": "CrazyLabs LTD",
-              "platform": "android",
-              "icon": "img/apps/store1k/android__com.sdpgames.sculptpeople.webp"
-            },
-            {
-              "app_title": "Sudoku - Classic Sudoku Puzzle",
-              "store_id": "easy.sudoku.puzzle.solver.free",
-              "publisher": "Oakever Games",
-              "platform": "android",
-              "icon": "img/apps/store1k/android__easy.sudoku.puzzle.solver.free.webp"
-            },
-            {
-              "app_title": "Antistress - relaxation toys",
-              "store_id": "com.JindoBlu.Antistress",
-              "publisher": "JindoBlu",
-              "platform": "android",
-              "icon": "img/apps/store1k/android__com.JindoBlu.Antistress.webp"
-            },
-            {
-              "app_title": "Geometry Dash World",
-              "store_id": "com.robtopx.geometrydashworld",
-              "publisher": "RobTop Games",
-              "platform": "android",
-              "icon": "img/apps/store1k/android__com.robtopx.geometrydashworld.webp"
-            }
-          ],
-          "verified_summary": "Delivered inside Line Race: Police Pursuit, DOP 2: Delete One Part, Zoo - Happy Animals, Acrylic Nails!, Meowdoku: Brain Puzzle Games, BrainGain - Brain Training, Sculpt People, Sudoku - Classic Sudoku Puzzle, Antistress - relaxation toys, Geometry Dash World through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$2.41 per 1,000 views).",
-          "findings_link": "index.html#card-prog_f6a76f6281f0",
-          "network_trace_link": "network.html?card=prog_f6a76f6281f0"
-        },
-        {
           "card_id": "prog_4bfb20e47bec",
           "issue_id": "KI-001",
           "brand": "TikTok",
@@ -13240,12 +13249,41 @@
           "network_trace_link": "network.html?card=prog_c47ff947ee8a"
         },
         {
+          "card_id": "prog_f64259d8a41b",
+          "issue_id": "KI-001",
+          "brand": "TikTok",
+          "category_id": "A9_inappropriate_media",
+          "category_label": "Social & Shopping",
+          "headline": "TikTok (13+ Social & Shopping) in Zoo - Happy Animals",
+          "ad_network": "AppLovin Exchange",
+          "buyer_dsp": "bidease.com",
+          "blame_owner": "AppLovin Exchange & bidease.com",
+          "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
+          "provenance_label": "Verified Scale Match",
+          "capture_channel": "programmatic_byte_verified",
+          "observed_cpm_usd": 0.6715,
+          "image_path": "img/creatives/f64259d8a41be939079d645417ac1e6cc84ef0fb454e75c546540021b02cbff4.jpg",
+          "sha256": "f64259d8a41be939079d645417ac1e6cc84ef0fb454e75c546540021b02cbff4",
+          "apps": [
+            {
+              "app_title": "Zoo - Happy Animals",
+              "store_id": "su.canoe.zoo.elephant",
+              "publisher": "SayGames Ltd",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__su.canoe.zoo.elephant.webp"
+            }
+          ],
+          "verified_summary": "Delivered inside Zoo - Happy Animals through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP bidease.com (~$0.67 per 1,000 views).",
+          "findings_link": "index.html#card-prog_f64259d8a41b",
+          "network_trace_link": "network.html?card=prog_f64259d8a41b"
+        },
+        {
           "card_id": "prog_c844dc1ae63c",
           "issue_id": "KI-001",
           "brand": "TikTok Shop",
           "category_id": "A9_inappropriate_media",
           "category_label": "Social & Shopping",
-          "headline": "TikTok Shop (13+ Social & Shopping) in Real Drum electronic drums set, Word Search Explorer®, and 3 more",
+          "headline": "TikTok Shop (13+ Social & Shopping) in Real Drum electronic drums set, Word Search Explorer®, and 4 more",
           "ad_network": "AppLovin Exchange",
           "buyer_dsp": "google_admob_gma",
           "blame_owner": "AppLovin Exchange & google_admob_gma",
@@ -13290,9 +13328,16 @@
               "publisher": "CrazyLabs LTD",
               "platform": "android",
               "icon": "img/apps/store1k/android__com.Nokobot.FrozenHoneyASMR.webp"
+            },
+            {
+              "app_title": "Dessert DIY",
+              "store_id": "com.weloadin.dessertdiy",
+              "publisher": "CrazyLabs LTD",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__com.weloadin.dessertdiy.webp"
             }
           ],
-          "verified_summary": "Delivered inside Real Drum electronic drums set, Word Search Explorer®, Classic Drum: play drums, Tie Dye, Frozen Honey ASMR through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok Shop (Social & Shopping) clear via buyer DSP google_admob_gma.",
+          "verified_summary": "Delivered inside Real Drum electronic drums set, Word Search Explorer®, Classic Drum: play drums, Tie Dye, Frozen Honey ASMR, Dessert DIY through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok Shop (Social & Shopping) clear via buyer DSP google_admob_gma.",
           "findings_link": "index.html#card-prog_c844dc1ae63c",
           "network_trace_link": "network.html?card=prog_c844dc1ae63c"
         },
@@ -14018,6 +14063,35 @@
           "verified_summary": "Delivered inside Real Drum electronic drums set through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok Shop (Social & Shopping) clear via buyer DSP google_admob_gma.",
           "findings_link": "index.html#card-prog_f722fcf8322b",
           "network_trace_link": "network.html?card=prog_f722fcf8322b"
+        },
+        {
+          "card_id": "prog_9356dc7401d7",
+          "issue_id": "KI-001",
+          "brand": "TikTok Shop",
+          "category_id": "A9_inappropriate_media",
+          "category_label": "Social & Shopping",
+          "headline": "TikTok Shop (13+ Social & Shopping) in Real Drum electronic drums set",
+          "ad_network": "AppLovin Exchange",
+          "buyer_dsp": "google_admob_gma",
+          "blame_owner": "AppLovin Exchange & google_admob_gma",
+          "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
+          "provenance_label": "Verified Scale Match",
+          "capture_channel": "programmatic_byte_verified",
+          "observed_cpm_usd": null,
+          "image_path": "img/creatives/9356dc7401d7c83a5f8c7cba706652ff83e65271591873394c3b69bd16326afe.jpg",
+          "sha256": "9356dc7401d7c83a5f8c7cba706652ff83e65271591873394c3b69bd16326afe",
+          "apps": [
+            {
+              "app_title": "Real Drum electronic drums set",
+              "store_id": "br.com.rodrigokolb.realdrum",
+              "publisher": "Kolb Apps",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__br.com.rodrigokolb.realdrum.webp"
+            }
+          ],
+          "verified_summary": "Delivered inside Real Drum electronic drums set through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok Shop (Social & Shopping) clear via buyer DSP google_admob_gma.",
+          "findings_link": "index.html#card-prog_9356dc7401d7",
+          "network_trace_link": "network.html?card=prog_9356dc7401d7"
         }
       ],
       "parent_action_toolkit": {
