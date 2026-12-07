@@ -8672,6 +8672,102 @@
     },
     {
       "ad_network": "AppLovin Exchange",
+      "adomain": "gamehaus.com",
+      "advertiser": {
+        "brand": "Grand Cash Slots",
+        "domain": "gamehaus.com",
+        "raw_brand": "Grand Cash Slots",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "ArtWorkout: Learn How to Draw",
+          "icon": "img/apps/store1k/ios__com.momwillbeproud.artworkout.v3.webp",
+          "platform": "ios",
+          "publisher": "MomWillBeProud",
+          "receipt_file": "ios_com.momwillbeproud.artworkout.v3.json",
+          "store_age_rating": "4+",
+          "store_id": "com.momwillbeproud.artworkout.v3",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
+      "brand": "Grand Cash Slots",
+      "buyer_dsp": "moloco.com",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_3feff4042842",
+      "category_id": "A2_casino_gaming",
+      "category_label": "Online Casino",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "moloco.com",
+        "cpm_usd": 14.2297,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "moloco.com"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + moloco.com",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "21+",
+        "category_id": "A2_casino_gaming",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "online_casino",
+        "type_label": "Online Casino"
+      },
+      "headline": "Grand Cash Slots (21+ Online Casino) in ArtWorkout: Learn How to Draw",
+      "image_path": "img/creatives/3feff4042842e69abf3334258c22b1a2ea00c82b15c1a5d7fb6900505e14efa4.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 1280,
+        "shape": "portrait",
+        "width": 720
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 14.2297,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Grand Cash Slots",
+      "sha256": "3feff4042842e69abf3334258c22b1a2ea00c82b15c1a5d7fb6900505e14efa4",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "inter",
+        "ad_unit_id": "d54468112743f7c5",
+        "cdn_host": "cdn-f.adsmoloco.com",
+        "creative_id": "iuBH7Dwh02tPviES:i:HHSmSG1m6zVjt0Q5",
+        "creative_sha256": "3feff4042842e69abf3334258c22b1a2ea00c82b15c1a5d7fb6900505e14efa4",
+        "dsp_id": "111434",
+        "network_name": "APPLOVIN_EXCHANGE",
+        "reproduced_utc": "2026-12-07T12:07:13Z",
+        "response_sha256": "6be1f789dde84163c24da1fdec76a33adb91ba16c4c39074548db3a323f49182",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "ArtWorkout: Learn How to Draw ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Grand Cash Slots.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: ArtWorkout: Learn How to Draw (MomWillBeProud; AppLovin SDK v13) · Advertiser: Grand Cash Slots",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Grand Cash Slots (~$14.23 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
       "adomain": "i.jeulover.com",
       "advertiser": {
         "brand": "Jackpot Crazy-Veg...",
@@ -14570,7 +14666,7 @@
       "apps": [
         {
           "app_title": "Acrylic Nails!",
-          "icon": "",
+          "icon": "img/apps/store1k/android__com.crazylabs.acrylic.nails.webp",
           "platform": "android",
           "publisher": "CrazyLabs LTD",
           "receipt_file": "android_com.crazylabs.acrylic.nails.json",
@@ -16028,6 +16124,261 @@
       "whats_broken": "BrainGain - Brain Training ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Vegas Slots.",
       "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: BrainGain - Brain Training (AIBY Inc.; AppLovin SDK v13) · Advertiser: Vegas Slots",
       "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Vegas Slots (~$0.99 CPM)."
+    },
+    {
+      "ad_network": "Google",
+      "advertiser": {
+        "brand": "Casino App",
+        "domain": null,
+        "raw_brand": "Casino App",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "School Teacher Simulator Game",
+          "icon": "img/apps/store1k/android__cm.gsmarena.school.minigames.teacher.simulator.webp",
+          "platform": "android",
+          "publisher": "GSM ARENA GAMES",
+          "receipt_file": "android_cm.gsmarena.school.minigames.teacher.simulator.json",
+          "store_age_rating": "Everyone",
+          "store_id": "cm.gsmarena.school.minigames.teacher.simulator",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "School Teacher Simulator Game & Google",
+      "brand": "Casino App",
+      "buyer_dsp": null,
+      "byte_verified": true,
+      "capture_channel": "virtualized_in_game",
+      "card_id": "virt_18e2f75551e5",
+      "category_id": "A2_casino_gaming",
+      "category_label": "Online Casino",
+      "coppa_fault_class": "false_or_missing_flag_by_app",
+      "coppa_signal_badge": "Safety Guardrail Broken",
+      "delivery": {
+        "buyer_dsp": null,
+        "cpm_usd": null,
+        "exchange": "Google",
+        "exchange_short": "Google",
+        "mediation": null,
+        "route_tokens": [
+          "Google"
+        ]
+      },
+      "failure": {
+        "code": "GUARDRAIL_BROKEN",
+        "fault_class": "false_or_missing_flag_by_app",
+        "known_issue_id": "KI-003",
+        "known_issue_label": "Known Issue #3 · Google AdMob Child Flags & Tracker Leaks",
+        "responsible_short": "GSM ARENA GAMES + Google",
+        "short_label": "Child-safety flag missing",
+        "story_slug": "story-003-toddler-apps-google-admob-child-flags",
+        "wire_fact": "No child-directed flag on wire"
+      },
+      "harm": {
+        "age_gate": "21+",
+        "category_id": "A2_casino_gaming",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "online_casino",
+        "type_label": "Online Casino"
+      },
+      "headline": "Casino App (21+ Online Casino) in School Teacher Simulator Game",
+      "image_path": "img/creatives/18e2f75551e58f8ab38e6884e3047c8df4fe44ea74deaac79b495bd1a7494f3e.jpg",
+      "known_issue_id": "KI-003",
+      "known_issue_label": "Known Issue #3 · Google AdMob Child Flags & Tracker Leaks",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 1920,
+        "shape": "portrait",
+        "width": 1080
+      },
+      "observed_cpm_usd": null,
+      "provenance_label": "In-Game Capture",
+      "raw_brand": "Casino App",
+      "sha256": "18e2f75551e58f8ab38e6884e3047c8df4fe44ea74deaac79b495bd1a7494f3e",
+      "story_slug": "story-003-toddler-apps-google-admob-child-flags",
+      "technical_proof": {
+        "creative_sha256": "18e2f75551e58f8ab38e6884e3047c8df4fe44ea74deaac79b495bd1a7494f3e",
+        "verification_method": "Virtualized device screen capture + Stage 1/2 byte-identical pipe receipt",
+        "verified_chains_count": 25
+      },
+      "whats_broken": "School Teacher Simulator Game did not enforce a working kids’ safety flag on its Google ad slot.",
+      "who_is_responsible": "App: School Teacher Simulator Game (GSM ARENA GAMES) · Ad Broker: Google · Advertiser: Casino App",
+      "why_it_happened": "An automated ad auction delivered Casino App (online casino) inside School Teacher Simulator Game."
+    },
+    {
+      "ad_network": "Liftoff",
+      "advertiser": {
+        "brand": "Slot Machine",
+        "domain": null,
+        "raw_brand": "Slot Machine",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "School Teacher Simulator Game",
+          "icon": "img/apps/store1k/android__cm.gsmarena.school.minigames.teacher.simulator.webp",
+          "platform": "android",
+          "publisher": "GSM ARENA GAMES",
+          "receipt_file": "android_cm.gsmarena.school.minigames.teacher.simulator.json",
+          "store_age_rating": "Everyone",
+          "store_id": "cm.gsmarena.school.minigames.teacher.simulator",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "School Teacher Simulator Game & Liftoff",
+      "brand": "Slot Machine",
+      "buyer_dsp": null,
+      "byte_verified": true,
+      "capture_channel": "virtualized_in_game",
+      "card_id": "virt_991210687066",
+      "category_id": "A2_casino_gaming",
+      "category_label": "Online Casino",
+      "coppa_fault_class": "false_or_missing_flag_by_app",
+      "coppa_signal_badge": "Safety Guardrail Broken",
+      "delivery": {
+        "buyer_dsp": null,
+        "cpm_usd": null,
+        "exchange": "Liftoff",
+        "exchange_short": "Liftoff",
+        "mediation": null,
+        "route_tokens": [
+          "Liftoff"
+        ]
+      },
+      "failure": {
+        "code": "GUARDRAIL_BROKEN",
+        "fault_class": "false_or_missing_flag_by_app",
+        "known_issue_id": "KI-003",
+        "known_issue_label": "Known Issue #3 · Google AdMob Child Flags & Tracker Leaks",
+        "responsible_short": "GSM ARENA GAMES + Liftoff",
+        "short_label": "Child-safety flag missing",
+        "story_slug": "story-003-toddler-apps-google-admob-child-flags",
+        "wire_fact": "No child-directed flag on wire"
+      },
+      "harm": {
+        "age_gate": "21+",
+        "category_id": "A2_casino_gaming",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "online_casino",
+        "type_label": "Online Casino"
+      },
+      "headline": "Slot Machine (21+ Online Casino) in School Teacher Simulator Game",
+      "image_path": "img/creatives/991210687066280cb6c6fc5cd73280852b84491deffcbd0c2abb50ba37e91bf6.jpg",
+      "known_issue_id": "KI-003",
+      "known_issue_label": "Known Issue #3 · Google AdMob Child Flags & Tracker Leaks",
+      "media": {
+        "aspect_ratio": 6.4,
+        "height": 100,
+        "shape": "banner",
+        "width": 640
+      },
+      "observed_cpm_usd": null,
+      "provenance_label": "In-Game Capture",
+      "raw_brand": "Slot Machine",
+      "sha256": "991210687066280cb6c6fc5cd73280852b84491deffcbd0c2abb50ba37e91bf6",
+      "story_slug": "story-003-toddler-apps-google-admob-child-flags",
+      "technical_proof": {
+        "creative_sha256": "991210687066280cb6c6fc5cd73280852b84491deffcbd0c2abb50ba37e91bf6",
+        "verification_method": "Virtualized device screen capture + Stage 1/2 byte-identical pipe receipt",
+        "verified_chains_count": 25
+      },
+      "whats_broken": "School Teacher Simulator Game did not enforce a working kids’ safety flag on its Liftoff ad slot.",
+      "who_is_responsible": "App: School Teacher Simulator Game (GSM ARENA GAMES) · Ad Broker: Liftoff · Advertiser: Slot Machine",
+      "why_it_happened": "An automated ad auction delivered Slot Machine (online casino) inside School Teacher Simulator Game."
+    },
+    {
+      "ad_network": "Google",
+      "advertiser": {
+        "brand": "Zynga Poker",
+        "domain": null,
+        "raw_brand": "Zynga Poker",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "School Teacher Simulator Game",
+          "icon": "img/apps/store1k/android__cm.gsmarena.school.minigames.teacher.simulator.webp",
+          "platform": "android",
+          "publisher": "GSM ARENA GAMES",
+          "receipt_file": "android_cm.gsmarena.school.minigames.teacher.simulator.json",
+          "store_age_rating": "Everyone",
+          "store_id": "cm.gsmarena.school.minigames.teacher.simulator",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "School Teacher Simulator Game & Google",
+      "brand": "Zynga Poker",
+      "buyer_dsp": null,
+      "byte_verified": true,
+      "capture_channel": "virtualized_in_game",
+      "card_id": "virt_f523a0b90f99",
+      "category_id": "A2_casino_gaming",
+      "category_label": "Online Casino",
+      "coppa_fault_class": "false_or_missing_flag_by_app",
+      "coppa_signal_badge": "Safety Guardrail Broken",
+      "delivery": {
+        "buyer_dsp": null,
+        "cpm_usd": null,
+        "exchange": "Google",
+        "exchange_short": "Google",
+        "mediation": null,
+        "route_tokens": [
+          "Google"
+        ]
+      },
+      "failure": {
+        "code": "GUARDRAIL_BROKEN",
+        "fault_class": "false_or_missing_flag_by_app",
+        "known_issue_id": "KI-003",
+        "known_issue_label": "Known Issue #3 · Google AdMob Child Flags & Tracker Leaks",
+        "responsible_short": "GSM ARENA GAMES + Google",
+        "short_label": "Child-safety flag missing",
+        "story_slug": "story-003-toddler-apps-google-admob-child-flags",
+        "wire_fact": "No child-directed flag on wire"
+      },
+      "harm": {
+        "age_gate": "21+",
+        "category_id": "A2_casino_gaming",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "online_casino",
+        "type_label": "Online Casino"
+      },
+      "headline": "Zynga Poker (21+ Online Casino) in School Teacher Simulator Game",
+      "image_path": "img/creatives/f523a0b90f9988c9c97f7402d1e7fde89ec6401103f9f9ae0202e636b0dbad45.jpg",
+      "known_issue_id": "KI-003",
+      "known_issue_label": "Known Issue #3 · Google AdMob Child Flags & Tracker Leaks",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 1920,
+        "shape": "portrait",
+        "width": 1080
+      },
+      "observed_cpm_usd": null,
+      "provenance_label": "In-Game Capture",
+      "raw_brand": "Zynga Poker",
+      "sha256": "f523a0b90f9988c9c97f7402d1e7fde89ec6401103f9f9ae0202e636b0dbad45",
+      "story_slug": "story-003-toddler-apps-google-admob-child-flags",
+      "technical_proof": {
+        "creative_sha256": "f523a0b90f9988c9c97f7402d1e7fde89ec6401103f9f9ae0202e636b0dbad45",
+        "verification_method": "Virtualized device screen capture + Stage 1/2 byte-identical pipe receipt",
+        "verified_chains_count": 25
+      },
+      "whats_broken": "School Teacher Simulator Game did not enforce a working kids’ safety flag on its Google ad slot.",
+      "who_is_responsible": "App: School Teacher Simulator Game (GSM ARENA GAMES) · Ad Broker: Google · Advertiser: Zynga Poker",
+      "why_it_happened": "An automated ad auction delivered Zynga Poker (online casino) inside School Teacher Simulator Game."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -20323,6 +20674,16 @@
           "store_age_rating": "12+",
           "store_id": "com.nebula.mahjongtile.ios",
           "verified_chains": 10
+        },
+        {
+          "app_title": "Amaze GO!™",
+          "icon": "img/apps/store1k/ios__com.oakever.arrows.webp",
+          "platform": "ios",
+          "publisher": "Oakever Games",
+          "receipt_file": "ios_com.oakever.arrows.json",
+          "store_age_rating": "12+",
+          "store_id": "com.oakever.arrows",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
@@ -20337,7 +20698,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "moloco.com",
-        "cpm_usd": 0.3832,
+        "cpm_usd": 0.0975,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -20368,7 +20729,7 @@
         "type_id": "online_casino",
         "type_label": "Online Casino"
       },
-      "headline": "Crown Coins Casino (18+ Online Casino) in Smash Fest! and Mahjong Blast",
+      "headline": "Crown Coins Casino (18+ Online Casino) in Smash Fest!, Mahjong Blast, and 1 more",
       "image_path": "img/creatives/bbe119aa04ae616f8635365e2fe91ffb481a6af3034f068468b9980fe51a9b5b.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -20379,26 +20740,26 @@
         "width": 320
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.3832,
+      "observed_cpm_usd": 0.0975,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Crown Coins Casino",
       "sha256": "bbe119aa04ae616f8635365e2fe91ffb481a6af3034f068468b9980fe51a9b5b",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
         "ad_format": "inter",
-        "ad_unit_id": "02b19a8525d21a36",
+        "ad_unit_id": "3b6c5ffa998e1375",
         "cdn_host": "cdn-f.adsmoloco.com",
         "creative_id": "hLzm4ph24U7QJqk1:i:lzOfQozxaAlt3h4n",
         "creative_sha256": "bbe119aa04ae616f8635365e2fe91ffb481a6af3034f068468b9980fe51a9b5b",
         "dsp_id": "111434",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-05T01:07:13Z",
-        "response_sha256": "04c3a725984ab439e98fcc346999da5f2548927f7ed24b9302dc5a4aa5d16f05",
+        "reproduced_utc": "2026-12-07T11:34:51Z",
+        "response_sha256": "5daa9216ede3dde5d2fbd9de167bf6a6563136572857ec32c3a46b2555e28dd4",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Smash Fest! and Mahjong Blast ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Crown Coins Casino.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Smash Fest! and Mahjong Blast (Flow Studio, Nebula Games; AppLovin SDK v13) · Advertiser: Crown Coins Casino",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Crown Coins Casino (~$0.38 CPM)."
+      "whats_broken": "Smash Fest!, Mahjong Blast, and 1 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Crown Coins Casino.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Smash Fest!, Mahjong Blast, and 1 more (Flow Studio, Nebula Games; AppLovin SDK v13) · Advertiser: Crown Coins Casino",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Crown Coins Casino (~$0.10 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -20429,6 +20790,16 @@
           "store_age_rating": "12+",
           "store_id": "com.nebula.mahjongtile.ios",
           "verified_chains": 10
+        },
+        {
+          "app_title": "Amaze GO!™",
+          "icon": "img/apps/store1k/ios__com.oakever.arrows.webp",
+          "platform": "ios",
+          "publisher": "Oakever Games",
+          "receipt_file": "ios_com.oakever.arrows.json",
+          "store_age_rating": "12+",
+          "store_id": "com.oakever.arrows",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
@@ -20443,7 +20814,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "moloco.com",
-        "cpm_usd": 0.3832,
+        "cpm_usd": 0.0975,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -20474,7 +20845,7 @@
         "type_id": "online_casino",
         "type_label": "Online Casino"
       },
-      "headline": "Crown Coins Casino (18+ Online Casino) in Smash Fest! and Mahjong Blast",
+      "headline": "Crown Coins Casino (18+ Online Casino) in Smash Fest!, Mahjong Blast, and 1 more",
       "image_path": "img/creatives/f7aa242c471762ecb6d756f1711dca35c75d22371d646eda9b556c65371c9ce1.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -20485,26 +20856,26 @@
         "width": 640
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.3832,
+      "observed_cpm_usd": 0.0975,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Crown Coins Casino",
       "sha256": "f7aa242c471762ecb6d756f1711dca35c75d22371d646eda9b556c65371c9ce1",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
         "ad_format": "inter",
-        "ad_unit_id": "02b19a8525d21a36",
+        "ad_unit_id": "3b6c5ffa998e1375",
         "cdn_host": "cdn-f.adsmoloco.com",
         "creative_id": "hLzm4ph24U7QJqk1:i:lzOfQozxaAlt3h4n",
         "creative_sha256": "f7aa242c471762ecb6d756f1711dca35c75d22371d646eda9b556c65371c9ce1",
         "dsp_id": "111434",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-05T01:07:13Z",
-        "response_sha256": "04c3a725984ab439e98fcc346999da5f2548927f7ed24b9302dc5a4aa5d16f05",
+        "reproduced_utc": "2026-12-07T11:34:52Z",
+        "response_sha256": "5daa9216ede3dde5d2fbd9de167bf6a6563136572857ec32c3a46b2555e28dd4",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Smash Fest! and Mahjong Blast ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Crown Coins Casino.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Smash Fest! and Mahjong Blast (Flow Studio, Nebula Games; AppLovin SDK v13) · Advertiser: Crown Coins Casino",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Crown Coins Casino (~$0.38 CPM)."
+      "whats_broken": "Smash Fest!, Mahjong Blast, and 1 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Crown Coins Casino.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Smash Fest!, Mahjong Blast, and 1 more (Flow Studio, Nebula Games; AppLovin SDK v13) · Advertiser: Crown Coins Casino",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Crown Coins Casino (~$0.10 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -27373,6 +27744,16 @@
           "store_age_rating": "12+",
           "store_id": "com.oakever.arrows",
           "verified_chains": 25
+        },
+        {
+          "app_title": "ArtWorkout: Learn How to Draw",
+          "icon": "img/apps/store1k/ios__com.momwillbeproud.artworkout.v3.webp",
+          "platform": "ios",
+          "publisher": "MomWillBeProud",
+          "receipt_file": "ios_com.momwillbeproud.artworkout.v3.json",
+          "store_age_rating": "4+",
+          "store_id": "com.momwillbeproud.artworkout.v3",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
@@ -27387,7 +27768,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "moloco.com",
-        "cpm_usd": 32.7975,
+        "cpm_usd": 13.4303,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -27418,7 +27799,7 @@
         "type_id": "online_casino",
         "type_label": "Online Casino"
       },
-      "headline": "SpinX Casino Slots (18+ Online Casino) in Amaze GO!™",
+      "headline": "SpinX Casino Slots (18+ Online Casino) in Amaze GO!™ and ArtWorkout: Learn How to Draw",
       "image_path": "img/creatives/2edce926ea0bca17dd93008d930f5f0cdcd9ae469d0e2650a948b14d793ddaa2.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -27429,26 +27810,26 @@
         "width": 480
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 32.7975,
+      "observed_cpm_usd": 13.4303,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "SpinX Casino Slots",
       "sha256": "2edce926ea0bca17dd93008d930f5f0cdcd9ae469d0e2650a948b14d793ddaa2",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "rv",
-        "ad_unit_id": "a437ec3ed0abd0e0",
+        "ad_format": "inter",
+        "ad_unit_id": "d54468112743f7c5",
         "cdn_host": "cdn-f.adsmoloco.com",
         "creative_id": "HBn6Tx3i7HrrlET9:i:Dq7H1Xq2Nu2s60e6",
         "creative_sha256": "2edce926ea0bca17dd93008d930f5f0cdcd9ae469d0e2650a948b14d793ddaa2",
         "dsp_id": "111434",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-05T14:22:40Z",
-        "response_sha256": "44fe3174d2145a07d8a10522ef967e4fd1a7bcc710ba06c212bcc9df3f36a9e3",
+        "reproduced_utc": "2026-12-07T11:57:36Z",
+        "response_sha256": "4073e66002e8906736b95dbe4ee45c88dbff6d52850410dbcc287f1eccdaf11b",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Amaze GO!™ ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for SpinX Casino Slots.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Amaze GO!™ (Oakever Games; AppLovin SDK v13) · Advertiser: SpinX Casino Slots",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won SpinX Casino Slots (~$32.80 CPM)."
+      "whats_broken": "Amaze GO!™ and ArtWorkout: Learn How to Draw ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for SpinX Casino Slots.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Amaze GO!™ and ArtWorkout: Learn How to Draw (MomWillBeProud, Oakever Games; AppLovin SDK v13) · Advertiser: SpinX Casino Slots",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won SpinX Casino Slots (~$13.43 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -34903,7 +35284,7 @@
         },
         {
           "app_title": "Acrylic Nails!",
-          "icon": "",
+          "icon": "img/apps/store1k/android__com.crazylabs.acrylic.nails.webp",
           "platform": "android",
           "publisher": "CrazyLabs LTD",
           "receipt_file": "android_com.crazylabs.acrylic.nails.json",
@@ -34933,7 +35314,7 @@
         },
         {
           "app_title": "DOP 2: Delete One Part",
-          "icon": "",
+          "icon": "img/apps/store1k/android__com.playstrom.dop2.webp",
           "platform": "android",
           "publisher": "SayGames Ltd",
           "receipt_file": "android_com.playstrom.dop2.json",
@@ -34943,7 +35324,7 @@
         },
         {
           "app_title": "Geometry Dash World",
-          "icon": "",
+          "icon": "img/apps/store1k/android__com.robtopx.geometrydashworld.webp",
           "platform": "android",
           "publisher": "RobTop Games",
           "receipt_file": "android_com.robtopx.geometrydashworld.json",
@@ -34953,7 +35334,7 @@
         },
         {
           "app_title": "Geometry Dash SubZero",
-          "icon": "",
+          "icon": "img/apps/store1k/android__com.robtopx.geometrydashsubzero.webp",
           "platform": "android",
           "publisher": "RobTop Games",
           "receipt_file": "android_com.robtopx.geometrydashsubzero.json",
@@ -34963,7 +35344,7 @@
         },
         {
           "app_title": "Sculpt People",
-          "icon": "",
+          "icon": "img/apps/store1k/android__com.sdpgames.sculptpeople.webp",
           "platform": "android",
           "publisher": "CrazyLabs LTD",
           "receipt_file": "android_com.sdpgames.sculptpeople.json",
@@ -34973,7 +35354,7 @@
         },
         {
           "app_title": "Sudoku - Classic Sudoku Puzzle",
-          "icon": "",
+          "icon": "img/apps/store1k/android__easy.sudoku.puzzle.solver.free.webp",
           "platform": "android",
           "publisher": "Oakever Games",
           "receipt_file": "android_easy.sudoku.puzzle.solver.free.json",
@@ -35110,7 +35491,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "jampp.com",
-        "cpm_usd": 0.0712,
+        "cpm_usd": 0.0771,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -35152,7 +35533,7 @@
         "width": 640
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.0712,
+      "observed_cpm_usd": 0.0771,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Sezzle",
       "sha256": "b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2",
@@ -35160,13 +35541,13 @@
       "technical_proof": {
         "creative_id": "6860555",
         "creative_sha256": "b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2",
-        "reproduced_utc": "2026-12-07T10:21:56Z",
-        "response_sha256": "a7f29883607440f6f750bb9f4d110f9c8b5272f985ed506da6cd17519bf8e060",
+        "reproduced_utc": "2026-12-07T12:20:24Z",
+        "response_sha256": "abfe85734c5835f5378affc6d3c3d68f93e7515fc456139b25c93bba0d032f53",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
       "whats_broken": "Smash Fest! and Meowdoku: Brain Puzzle Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let jampp.com buy the slot for Sezzle.",
       "who_is_responsible": "Primary Blame: AppLovin Exchange & jampp.com · Host App: Smash Fest! and Meowdoku: Brain Puzzle Games (Flow Studio, Oakever Games; AppLovin SDK v13) · Advertiser: Sezzle",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, jampp.com won Sezzle (~$0.07 CPM)."
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, jampp.com won Sezzle (~$0.08 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -36022,7 +36403,7 @@
         },
         {
           "app_title": "Geometry Dash World",
-          "icon": "",
+          "icon": "img/apps/store1k/android__com.robtopx.geometrydashworld.webp",
           "platform": "android",
           "publisher": "RobTop Games",
           "receipt_file": "android_com.robtopx.geometrydashworld.json",
@@ -36128,7 +36509,7 @@
         },
         {
           "app_title": "Geometry Dash World",
-          "icon": "",
+          "icon": "img/apps/store1k/android__com.robtopx.geometrydashworld.webp",
           "platform": "android",
           "publisher": "RobTop Games",
           "receipt_file": "android_com.robtopx.geometrydashworld.json",
@@ -36615,6 +36996,16 @@
           "store_age_rating": "Everyone",
           "store_id": "brain.training.games.puzzle.iq.test.logic.memory",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Geometry Dash World",
+          "icon": "img/apps/store1k/android__com.robtopx.geometrydashworld.webp",
+          "platform": "android",
+          "publisher": "RobTop Games",
+          "receipt_file": "android_com.robtopx.geometrydashworld.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.robtopx.geometrydashworld",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
@@ -36629,7 +37020,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "moloco.com",
-        "cpm_usd": 0.0368,
+        "cpm_usd": 0.258,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -36660,7 +37051,7 @@
         "type_id": "adult_ai_chat",
         "type_label": "Adult AI Chat"
       },
-      "headline": "Zeta (17+ Adult AI Chat) in BrainGain - Brain Training",
+      "headline": "Zeta (17+ Adult AI Chat) in BrainGain - Brain Training and Geometry Dash World",
       "image_path": "img/creatives/15dda4c84900075fe120d6973ac0bcb22550add84d9975dd11a74b586ebe579d.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -36671,26 +37062,26 @@
         "width": 320
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.0368,
+      "observed_cpm_usd": 0.258,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Zeta",
       "sha256": "15dda4c84900075fe120d6973ac0bcb22550add84d9975dd11a74b586ebe579d",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "inter",
-        "ad_unit_id": "ff7cffc715375591",
+        "ad_format": "rv",
+        "ad_unit_id": "5335991e86207c67",
         "cdn_host": "cdn-f.adsmoloco.com",
         "creative_id": "Pf8FREuVXApyalCB:a:BysFcOpHBJpdqAXT",
         "creative_sha256": "15dda4c84900075fe120d6973ac0bcb22550add84d9975dd11a74b586ebe579d",
         "dsp_id": "111434",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-02T23:09:54Z",
-        "response_sha256": "28ae9a0cc4ed9543a4e87a94457c3088dc9c25c8356dc226448e691e518c962f",
+        "reproduced_utc": "2026-12-07T10:35:18Z",
+        "response_sha256": "035d32bf8e110bb2403c92e3abc5e5b43b2b89615bc03b227482074653d1cad3",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "BrainGain - Brain Training ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Zeta.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: BrainGain - Brain Training (AIBY Inc.; AppLovin SDK v13) · Advertiser: Zeta",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Zeta (~$0.04 CPM)."
+      "whats_broken": "BrainGain - Brain Training and Geometry Dash World ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Zeta.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: BrainGain - Brain Training and Geometry Dash World (AIBY Inc., RobTop Games; AppLovin SDK v13) · Advertiser: Zeta",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Zeta (~$0.26 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -36711,6 +37102,16 @@
           "store_age_rating": "Everyone",
           "store_id": "brain.training.games.puzzle.iq.test.logic.memory",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Geometry Dash World",
+          "icon": "img/apps/store1k/android__com.robtopx.geometrydashworld.webp",
+          "platform": "android",
+          "publisher": "RobTop Games",
+          "receipt_file": "android_com.robtopx.geometrydashworld.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.robtopx.geometrydashworld",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
@@ -36725,7 +37126,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "moloco.com",
-        "cpm_usd": 0.0368,
+        "cpm_usd": 0.258,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -36756,7 +37157,7 @@
         "type_id": "adult_ai_chat",
         "type_label": "Adult AI Chat"
       },
-      "headline": "Zeta (17+ Adult AI Chat) in BrainGain - Brain Training",
+      "headline": "Zeta (17+ Adult AI Chat) in BrainGain - Brain Training and Geometry Dash World",
       "image_path": "img/creatives/06e12b6462366a99e0864ce537c5decf29581e561b6911ca70ed655d7b3a9c19.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -36767,26 +37168,26 @@
         "width": 640
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.0368,
+      "observed_cpm_usd": 0.258,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Zeta",
       "sha256": "06e12b6462366a99e0864ce537c5decf29581e561b6911ca70ed655d7b3a9c19",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "inter",
-        "ad_unit_id": "ff7cffc715375591",
+        "ad_format": "rv",
+        "ad_unit_id": "5335991e86207c67",
         "cdn_host": "cdn-f.adsmoloco.com",
         "creative_id": "Pf8FREuVXApyalCB:a:BysFcOpHBJpdqAXT",
         "creative_sha256": "06e12b6462366a99e0864ce537c5decf29581e561b6911ca70ed655d7b3a9c19",
         "dsp_id": "111434",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-02T23:09:54Z",
-        "response_sha256": "28ae9a0cc4ed9543a4e87a94457c3088dc9c25c8356dc226448e691e518c962f",
+        "reproduced_utc": "2026-12-07T10:35:19Z",
+        "response_sha256": "035d32bf8e110bb2403c92e3abc5e5b43b2b89615bc03b227482074653d1cad3",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "BrainGain - Brain Training ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Zeta.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: BrainGain - Brain Training (AIBY Inc.; AppLovin SDK v13) · Advertiser: Zeta",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Zeta (~$0.04 CPM)."
+      "whats_broken": "BrainGain - Brain Training and Geometry Dash World ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Zeta.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: BrainGain - Brain Training and Geometry Dash World (AIBY Inc., RobTop Games; AppLovin SDK v13) · Advertiser: Zeta",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Zeta (~$0.26 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -37012,7 +37413,7 @@
         },
         {
           "app_title": "Geometry Dash World",
-          "icon": "",
+          "icon": "img/apps/store1k/android__com.robtopx.geometrydashworld.webp",
           "platform": "android",
           "publisher": "RobTop Games",
           "receipt_file": "android_com.robtopx.geometrydashworld.json",
@@ -37128,7 +37529,7 @@
         },
         {
           "app_title": "Geometry Dash World",
-          "icon": "",
+          "icon": "img/apps/store1k/android__com.robtopx.geometrydashworld.webp",
           "platform": "android",
           "publisher": "RobTop Games",
           "receipt_file": "android_com.robtopx.geometrydashworld.json",
@@ -37403,6 +37804,198 @@
       "whats_broken": "BrainGain - Brain Training ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Zeta.",
       "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: BrainGain - Brain Training (AIBY Inc.; AppLovin SDK v13) · Advertiser: Zeta",
       "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Zeta (~$0.03 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "zeta-ai.io",
+      "advertiser": {
+        "brand": "Zeta",
+        "domain": "zeta-ai.io",
+        "raw_brand": "Zeta",
+        "subtitle": "Sexualized AI-character chat"
+      },
+      "apps": [
+        {
+          "app_title": "Geometry Dash World",
+          "icon": "img/apps/store1k/android__com.robtopx.geometrydashworld.webp",
+          "platform": "android",
+          "publisher": "RobTop Games",
+          "receipt_file": "android_com.robtopx.geometrydashworld.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.robtopx.geometrydashworld",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
+      "brand": "Zeta",
+      "buyer_dsp": "moloco.com",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_aafb89dbb1eb",
+      "category_id": "A6_adult_obscene",
+      "category_label": "Adult AI Chat",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "moloco.com",
+        "cpm_usd": 0.2535,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "moloco.com"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + moloco.com",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "17+",
+        "category_id": "A6_adult_obscene",
+        "domain_id": "mature",
+        "domain_label": "Adult & Mature",
+        "domain_short_label": "Adult & Mature",
+        "severity": "critical",
+        "tone": "plum",
+        "type_id": "adult_ai_chat",
+        "type_label": "Adult AI Chat"
+      },
+      "headline": "Zeta (17+ Adult AI Chat) in Geometry Dash World",
+      "image_path": "img/creatives/aafb89dbb1eb82474625e706b9f9b38e85d115ae92d4cdcee1fa0cf7ec1b0fad.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 6.4,
+        "height": 50,
+        "shape": "banner",
+        "width": 320
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 0.2535,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Zeta",
+      "sha256": "aafb89dbb1eb82474625e706b9f9b38e85d115ae92d4cdcee1fa0cf7ec1b0fad",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "inter",
+        "ad_unit_id": "5335991e86207c67",
+        "cdn_host": "cdn-f.adsmoloco.com",
+        "creative_id": "Pf8FREuVXApyalCB:a:gzTenYMF4KdE1V7T",
+        "creative_sha256": "aafb89dbb1eb82474625e706b9f9b38e85d115ae92d4cdcee1fa0cf7ec1b0fad",
+        "dsp_id": "111434",
+        "network_name": "APPLOVIN_EXCHANGE",
+        "reproduced_utc": "2026-12-07T10:34:42Z",
+        "response_sha256": "741c15951ab2769b62e8bcaf5b3003efc53a48192c9cf17e3a88594cbe1d9496",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Geometry Dash World ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Zeta.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Geometry Dash World (RobTop Games; AppLovin SDK v13) · Advertiser: Zeta",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Zeta (~$0.25 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "zeta-ai.io",
+      "advertiser": {
+        "brand": "Zeta",
+        "domain": "zeta-ai.io",
+        "raw_brand": "Zeta",
+        "subtitle": "Sexualized AI-character chat"
+      },
+      "apps": [
+        {
+          "app_title": "Geometry Dash World",
+          "icon": "img/apps/store1k/android__com.robtopx.geometrydashworld.webp",
+          "platform": "android",
+          "publisher": "RobTop Games",
+          "receipt_file": "android_com.robtopx.geometrydashworld.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.robtopx.geometrydashworld",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
+      "brand": "Zeta",
+      "buyer_dsp": "moloco.com",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_f5ab064e5cb6",
+      "category_id": "A6_adult_obscene",
+      "category_label": "Adult AI Chat",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "moloco.com",
+        "cpm_usd": 0.2535,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "moloco.com"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + moloco.com",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "17+",
+        "category_id": "A6_adult_obscene",
+        "domain_id": "mature",
+        "domain_label": "Adult & Mature",
+        "domain_short_label": "Adult & Mature",
+        "severity": "critical",
+        "tone": "plum",
+        "type_id": "adult_ai_chat",
+        "type_label": "Adult AI Chat"
+      },
+      "headline": "Zeta (17+ Adult AI Chat) in Geometry Dash World",
+      "image_path": "img/creatives/f5ab064e5cb6138e5822b049e3b0cbae10855c9b5a120b6ef5d30f839603d5a0.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 6.4,
+        "height": 100,
+        "shape": "banner",
+        "width": 640
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 0.2535,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Zeta",
+      "sha256": "f5ab064e5cb6138e5822b049e3b0cbae10855c9b5a120b6ef5d30f839603d5a0",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "inter",
+        "ad_unit_id": "5335991e86207c67",
+        "cdn_host": "cdn-f.adsmoloco.com",
+        "creative_id": "Pf8FREuVXApyalCB:a:gzTenYMF4KdE1V7T",
+        "creative_sha256": "f5ab064e5cb6138e5822b049e3b0cbae10855c9b5a120b6ef5d30f839603d5a0",
+        "dsp_id": "111434",
+        "network_name": "APPLOVIN_EXCHANGE",
+        "reproduced_utc": "2026-12-07T10:34:42Z",
+        "response_sha256": "741c15951ab2769b62e8bcaf5b3003efc53a48192c9cf17e3a88594cbe1d9496",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Geometry Dash World ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Zeta.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Geometry Dash World (RobTop Games; AppLovin SDK v13) · Advertiser: Zeta",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Zeta (~$0.25 CPM)."
     },
     {
       "ad_network": "Google",
@@ -37781,7 +38374,7 @@
         },
         {
           "app_title": "DOP 2: Delete One Part",
-          "icon": "",
+          "icon": "img/apps/store1k/android__com.playstrom.dop2.webp",
           "platform": "android",
           "publisher": "SayGames Ltd",
           "receipt_file": "android_com.playstrom.dop2.json",
@@ -37791,7 +38384,7 @@
         },
         {
           "app_title": "Zoo - Happy Animals",
-          "icon": "",
+          "icon": "img/apps/store1k/android__su.canoe.zoo.elephant.webp",
           "platform": "android",
           "publisher": "SayGames Ltd",
           "receipt_file": "android_su.canoe.zoo.elephant.json",
@@ -37801,7 +38394,7 @@
         },
         {
           "app_title": "Acrylic Nails!",
-          "icon": "",
+          "icon": "img/apps/store1k/android__com.crazylabs.acrylic.nails.webp",
           "platform": "android",
           "publisher": "CrazyLabs LTD",
           "receipt_file": "android_com.crazylabs.acrylic.nails.json",
@@ -37831,7 +38424,7 @@
         },
         {
           "app_title": "Sculpt People",
-          "icon": "",
+          "icon": "img/apps/store1k/android__com.sdpgames.sculptpeople.webp",
           "platform": "android",
           "publisher": "CrazyLabs LTD",
           "receipt_file": "android_com.sdpgames.sculptpeople.json",
@@ -37841,7 +38434,7 @@
         },
         {
           "app_title": "Sudoku - Classic Sudoku Puzzle",
-          "icon": "",
+          "icon": "img/apps/store1k/android__easy.sudoku.puzzle.solver.free.webp",
           "platform": "android",
           "publisher": "Oakever Games",
           "receipt_file": "android_easy.sudoku.puzzle.solver.free.json",
@@ -37861,7 +38454,7 @@
         },
         {
           "app_title": "Geometry Dash World",
-          "icon": "",
+          "icon": "img/apps/store1k/android__com.robtopx.geometrydashworld.webp",
           "platform": "android",
           "publisher": "RobTop Games",
           "receipt_file": "android_com.robtopx.geometrydashworld.json",
@@ -38159,7 +38752,7 @@
         },
         {
           "app_title": "Sudoku - Classic Sudoku Puzzle",
-          "icon": "",
+          "icon": "img/apps/store1k/android__easy.sudoku.puzzle.solver.free.webp",
           "platform": "android",
           "publisher": "Oakever Games",
           "receipt_file": "android_easy.sudoku.puzzle.solver.free.json",
@@ -38255,7 +38848,7 @@
       "apps": [
         {
           "app_title": "DOP 2: Delete One Part",
-          "icon": "",
+          "icon": "img/apps/store1k/android__com.playstrom.dop2.webp",
           "platform": "android",
           "publisher": "SayGames Ltd",
           "receipt_file": "android_com.playstrom.dop2.json",
@@ -38265,7 +38858,7 @@
         },
         {
           "app_title": "Sudoku - Classic Sudoku Puzzle",
-          "icon": "",
+          "icon": "img/apps/store1k/android__easy.sudoku.puzzle.solver.free.webp",
           "platform": "android",
           "publisher": "Oakever Games",
           "receipt_file": "android_easy.sudoku.puzzle.solver.free.json",
@@ -38381,7 +38974,7 @@
       "apps": [
         {
           "app_title": "DOP 2: Delete One Part",
-          "icon": "",
+          "icon": "img/apps/store1k/android__com.playstrom.dop2.webp",
           "platform": "android",
           "publisher": "SayGames Ltd",
           "receipt_file": "android_com.playstrom.dop2.json",
@@ -38497,7 +39090,7 @@
         },
         {
           "app_title": "Sudoku - Classic Sudoku Puzzle",
-          "icon": "",
+          "icon": "img/apps/store1k/android__easy.sudoku.puzzle.solver.free.webp",
           "platform": "android",
           "publisher": "Oakever Games",
           "receipt_file": "android_easy.sudoku.puzzle.solver.free.json",
@@ -38517,7 +39110,7 @@
         },
         {
           "app_title": "DOP 2: Delete One Part",
-          "icon": "",
+          "icon": "img/apps/store1k/android__com.playstrom.dop2.webp",
           "platform": "android",
           "publisher": "SayGames Ltd",
           "receipt_file": "android_com.playstrom.dop2.json",
@@ -38537,7 +39130,7 @@
         },
         {
           "app_title": "Sculpt People",
-          "icon": "",
+          "icon": "img/apps/store1k/android__com.sdpgames.sculptpeople.webp",
           "platform": "android",
           "publisher": "CrazyLabs LTD",
           "receipt_file": "android_com.sdpgames.sculptpeople.json",
@@ -38577,7 +39170,7 @@
         },
         {
           "app_title": "Geometry Dash World",
-          "icon": "",
+          "icon": "img/apps/store1k/android__com.robtopx.geometrydashworld.webp",
           "platform": "android",
           "publisher": "RobTop Games",
           "receipt_file": "android_com.robtopx.geometrydashworld.json",
@@ -38683,7 +39276,7 @@
       "apps": [
         {
           "app_title": "Sudoku - Classic Sudoku Puzzle",
-          "icon": "",
+          "icon": "img/apps/store1k/android__easy.sudoku.puzzle.solver.free.webp",
           "platform": "android",
           "publisher": "Oakever Games",
           "receipt_file": "android_easy.sudoku.puzzle.solver.free.json",
@@ -38819,7 +39412,7 @@
         },
         {
           "app_title": "Tie Dye",
-          "icon": "",
+          "icon": "img/apps/store1k/android__com.crazylabs.tie.dye.art.webp",
           "platform": "android",
           "publisher": "CrazyLabs LTD",
           "receipt_file": "android_com.crazylabs.tie.dye.art.json",
@@ -39019,7 +39612,7 @@
         },
         {
           "app_title": "Tie Dye",
-          "icon": "",
+          "icon": "img/apps/store1k/android__com.crazylabs.tie.dye.art.webp",
           "platform": "android",
           "publisher": "CrazyLabs LTD",
           "receipt_file": "android_com.crazylabs.tie.dye.art.json",
@@ -39035,6 +39628,16 @@
           "receipt_file": "android_br.com.rodrigokolb.classicdrum.json",
           "store_age_rating": "Everyone",
           "store_id": "br.com.rodrigokolb.classicdrum",
+          "verified_chains": 25
+        },
+        {
+          "app_title": "Frozen Honey ASMR",
+          "icon": "img/apps/store1k/android__com.Nokobot.FrozenHoneyASMR.webp",
+          "platform": "android",
+          "publisher": "CrazyLabs LTD",
+          "receipt_file": "android_com.Nokobot.FrozenHoneyASMR.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.Nokobot.FrozenHoneyASMR",
           "verified_chains": 25
         }
       ],
@@ -39081,7 +39684,7 @@
         "type_id": "social_shopping",
         "type_label": "Social & Shopping"
       },
-      "headline": "TikTok Shop (13+ Social & Shopping) in Real Drum electronic drums set, Tie Dye, and 1 more",
+      "headline": "TikTok Shop (13+ Social & Shopping) in Real Drum electronic drums set, Tie Dye, and 2 more",
       "image_path": "img/creatives/955b11b64b261bb5d14faa82ed8e487c8d3b6214461e1855bbbc4e7fd3ab33ee.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -39099,17 +39702,17 @@
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
         "ad_format": "interstitial_mb",
-        "ad_unit_id": "ca-app-pub-6268675248191294/7905856935",
+        "ad_unit_id": "ca-app-pub-7137699734922870/1043774383",
         "cdn_host": "tpc.googlesyndication.com",
         "creative_id": "x",
         "creative_sha256": "955b11b64b261bb5d14faa82ed8e487c8d3b6214461e1855bbbc4e7fd3ab33ee",
         "network_name": "GOOGLE_ADMOB_GMA",
-        "reproduced_utc": "2026-12-07T04:54:44Z",
-        "response_sha256": "90b3be9ea1f0b3826b088e4136a5d48443bd0973ac74d31049f5702c6c963f9e",
+        "reproduced_utc": "2026-12-07T10:55:26Z",
+        "response_sha256": "42a0b7b0fd64cbbd4f4f87384b9f6000c037738dd6ae9167ad2ef4670a30530e",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Real Drum electronic drums set, Tie Dye, and 1 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Real Drum electronic drums set, Tie Dye, and 1 more (CrazyLabs LTD, Kolb Apps; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "whats_broken": "Real Drum electronic drums set, Tie Dye, and 2 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Real Drum electronic drums set, Tie Dye, and 2 more (CrazyLabs LTD, Kolb Apps; AppLovin SDK v13) · Advertiser: TikTok Shop",
       "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won TikTok Shop."
     },
     {
@@ -39354,12 +39957,32 @@
         },
         {
           "app_title": "Tie Dye",
-          "icon": "",
+          "icon": "img/apps/store1k/android__com.crazylabs.tie.dye.art.webp",
           "platform": "android",
           "publisher": "CrazyLabs LTD",
           "receipt_file": "android_com.crazylabs.tie.dye.art.json",
           "store_age_rating": "Everyone",
           "store_id": "com.crazylabs.tie.dye.art",
+          "verified_chains": 25
+        },
+        {
+          "app_title": "Frozen Honey ASMR",
+          "icon": "img/apps/store1k/android__com.Nokobot.FrozenHoneyASMR.webp",
+          "platform": "android",
+          "publisher": "CrazyLabs LTD",
+          "receipt_file": "android_com.Nokobot.FrozenHoneyASMR.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.Nokobot.FrozenHoneyASMR",
+          "verified_chains": 25
+        },
+        {
+          "app_title": "Dessert DIY",
+          "icon": "img/apps/store1k/android__com.weloadin.dessertdiy.webp",
+          "platform": "android",
+          "publisher": "CrazyLabs LTD",
+          "receipt_file": "android_com.weloadin.dessertdiy.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.weloadin.dessertdiy",
           "verified_chains": 25
         }
       ],
@@ -39406,7 +40029,7 @@
         "type_id": "social_shopping",
         "type_label": "Social & Shopping"
       },
-      "headline": "TikTok Shop (13+ Social & Shopping) in Real Drum electronic drums set, Classic Drum: play drums, and 3 more",
+      "headline": "TikTok Shop (13+ Social & Shopping) in Real Drum electronic drums set, Classic Drum: play drums, and 5 more",
       "image_path": "img/creatives/d5f0bc548e78e829a436dcbe9c566e7011cf9b642bb74cf5891de266c18cc190.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -39424,17 +40047,17 @@
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
         "ad_format": "interstitial_mb",
-        "ad_unit_id": "ca-app-pub-6381704506941825/8650416910",
+        "ad_unit_id": "ca-app-pub-7137699734922870/5487273621",
         "cdn_host": "tpc.googlesyndication.com",
         "creative_id": "x",
         "creative_sha256": "d5f0bc548e78e829a436dcbe9c566e7011cf9b642bb74cf5891de266c18cc190",
         "network_name": "GOOGLE_ADMOB_GMA",
-        "reproduced_utc": "2026-12-06T13:07:19Z",
-        "response_sha256": "90622cc0c5346197f0ccdeeca45866da7aa5c312be98afd2d3b8905d7965289c",
+        "reproduced_utc": "2026-12-07T11:59:07Z",
+        "response_sha256": "418fa8b4fadb739b3dbdc5c5fb6e47a5910208301a3b0d4729f8de055f69184d",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Real Drum electronic drums set, Classic Drum: play drums, and 3 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Real Drum electronic drums set, Classic Drum: play drums, and 3 more (CrazyLabs LTD, Kolb Apps; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "whats_broken": "Real Drum electronic drums set, Classic Drum: play drums, and 5 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Real Drum electronic drums set, Classic Drum: play drums, and 5 more (CrazyLabs LTD, Kolb Apps; AppLovin SDK v13) · Advertiser: TikTok Shop",
       "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won TikTok Shop."
     },
     {
@@ -39719,7 +40342,7 @@
         },
         {
           "app_title": "Tie Dye",
-          "icon": "",
+          "icon": "img/apps/store1k/android__com.crazylabs.tie.dye.art.webp",
           "platform": "android",
           "publisher": "CrazyLabs LTD",
           "receipt_file": "android_com.crazylabs.tie.dye.art.json",
@@ -39739,7 +40362,7 @@
         },
         {
           "app_title": "Frozen Honey ASMR",
-          "icon": "",
+          "icon": "img/apps/store1k/android__com.Nokobot.FrozenHoneyASMR.webp",
           "platform": "android",
           "publisher": "CrazyLabs LTD",
           "receipt_file": "android_com.Nokobot.FrozenHoneyASMR.json",
@@ -40074,7 +40697,7 @@
         },
         {
           "app_title": "DIY Makeup",
-          "icon": "",
+          "icon": "img/apps/store1k/android__com.crazylabs.diy.make.up.webp",
           "platform": "android",
           "publisher": "TabTale",
           "receipt_file": "android_com.crazylabs.diy.make.up.json",
@@ -40179,7 +40802,7 @@
         },
         {
           "app_title": "DOP 2: Delete One Part",
-          "icon": "",
+          "icon": "img/apps/store1k/android__com.playstrom.dop2.webp",
           "platform": "android",
           "publisher": "SayGames Ltd",
           "receipt_file": "android_com.playstrom.dop2.json",
@@ -40189,7 +40812,7 @@
         },
         {
           "app_title": "Acrylic Nails!",
-          "icon": "",
+          "icon": "img/apps/store1k/android__com.crazylabs.acrylic.nails.webp",
           "platform": "android",
           "publisher": "CrazyLabs LTD",
           "receipt_file": "android_com.crazylabs.acrylic.nails.json",
@@ -40199,7 +40822,7 @@
         },
         {
           "app_title": "Sculpt People",
-          "icon": "",
+          "icon": "img/apps/store1k/android__com.sdpgames.sculptpeople.webp",
           "platform": "android",
           "publisher": "CrazyLabs LTD",
           "receipt_file": "android_com.sdpgames.sculptpeople.json",
@@ -40893,21 +41516,21 @@
       "why_it_happened": "Decrypted traffic shows Subway Surfers, City Firefighter Heroes 3D, and 2 more routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
     }
   ],
-  "generated_utc": "2026-12-07T10:23:12Z",
+  "generated_utc": "2026-12-07T12:22:01Z",
   "policy": "verify_it_or_out_byte_for_byte",
   "schema": "kidadlens-reconciled-public-cards/2",
   "summary": {
-    "distinct_apps_affected": 38,
-    "newly_caught_stage2_cards": 382,
-    "programmatic_byte_verified_cards": 385,
-    "quarantined_unverified_cards": 28,
-    "total_published_cards": 399,
-    "virtualized_in_game_cards": 14
+    "distinct_apps_affected": 39,
+    "newly_caught_stage2_cards": 385,
+    "programmatic_byte_verified_cards": 388,
+    "quarantined_unverified_cards": 27,
+    "total_published_cards": 405,
+    "virtualized_in_game_cards": 17
   },
   "taxonomy": {
     "harm_domains": [
       {
-        "count": 292,
+        "count": 296,
         "id": "gambling",
         "label": "Gambling & Casinos",
         "short_label": "Gambling",
@@ -40928,7 +41551,7 @@
         "tone": "amber"
       },
       {
-        "count": 21,
+        "count": 23,
         "id": "mature",
         "label": "Adult & Mature",
         "short_label": "Adult & Mature",
@@ -40944,7 +41567,7 @@
     ],
     "known_issues": [
       {
-        "count": 385,
+        "count": 388,
         "id": "KI-001",
         "label": "SDK v13 removed child switch",
         "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
@@ -40956,7 +41579,7 @@
         "story_slug": "story-002-unity-levelplay-non-coppa-routing"
       },
       {
-        "count": 4,
+        "count": 7,
         "id": "KI-003",
         "label": "Child-safety flag missing",
         "story_slug": "story-003-toddler-apps-google-admob-child-flags"
