@@ -5853,6 +5853,388 @@
     },
     {
       "ad_network": "AppLovin Exchange",
+      "adomain": "",
+      "advertiser": {
+        "brand": "Novig",
+        "domain": null,
+        "raw_brand": "NOVIG",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Dream Family - Match 3 Games",
+          "icon": "img/apps/store1k/android__com.cookie.match3.casual.webp",
+          "platform": "android",
+          "publisher": "Playflux",
+          "receipt_file": "android_com.cookie.match3.casual.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.cookie.match3.casual",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & Verve (verve.com) (shared with SDK v13 app)",
+      "brand": "Novig",
+      "buyer_dsp": "verve.com",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_d6a911790cad",
+      "category_id": "A1_sports_betting",
+      "category_label": "Sports Betting",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "verve.com",
+        "cpm_usd": 1.401,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "Verve"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + Verve",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "21+",
+        "category_id": "A1_sports_betting",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "sports_betting",
+        "type_label": "Sports Betting"
+      },
+      "headline": "Novig (21+ Sports Betting) in Dream Family - Match 3 Games",
+      "image_path": "img/creatives/d6a911790cad1f9fb7becd847b2309d6494611f3f52cf47074290a23d11b56d0.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 1920,
+        "shape": "portrait",
+        "width": 1080
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 1.401,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "NOVIG",
+      "sha256": "d6a911790cad1f9fb7becd847b2309d6494611f3f52cf47074290a23d11b56d0",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "inter",
+        "ad_unit_id": "7d90e92d58df4282",
+        "cdn_host": "cdn.liftoff-creatives.io",
+        "creative_id": "2209883",
+        "creative_sha256": "d6a911790cad1f9fb7becd847b2309d6494611f3f52cf47074290a23d11b56d0",
+        "network_name": "Verve",
+        "reproduced_utc": "2026-12-06T12:07:32Z",
+        "response_sha256": "9d518f6ce780004fcc666cd7127a0bcf99883df4a1b904729f220b0bc13b0a44",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Dream Family - Match 3 Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Verve (verve.com) buy the slot for Novig.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Verve (verve.com) · Host App: Dream Family - Match 3 Games (Playflux; AppLovin SDK v13) · Advertiser: Novig",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Verve (verve.com) won Novig (~$1.40 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "novig.com",
+      "advertiser": {
+        "brand": "Novig",
+        "domain": "novig.com",
+        "raw_brand": "NOVIG",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Dream Family - Match 3 Games",
+          "icon": "img/apps/store1k/android__com.cookie.match3.casual.webp",
+          "platform": "android",
+          "publisher": "Playflux",
+          "receipt_file": "android_com.cookie.match3.casual.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.cookie.match3.casual",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & liftoff.io (shared with SDK v13 app)",
+      "brand": "Novig",
+      "buyer_dsp": "liftoff.io",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_d9ce93582469",
+      "category_id": "A1_sports_betting",
+      "category_label": "Sports Betting",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "liftoff.io",
+        "cpm_usd": 1.1846,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "liftoff.io"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + liftoff.io",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "21+",
+        "category_id": "A1_sports_betting",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "sports_betting",
+        "type_label": "Sports Betting"
+      },
+      "headline": "Novig (21+ Sports Betting) in Dream Family - Match 3 Games",
+      "image_path": "img/creatives/d9ce93582469839ab54dee50d8ebe0180845a6ef73f88053c87e17c5ecc77028.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 1920,
+        "shape": "portrait",
+        "width": 1080
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 1.1846,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "NOVIG",
+      "sha256": "d9ce93582469839ab54dee50d8ebe0180845a6ef73f88053c87e17c5ecc77028",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "rv",
+        "ad_unit_id": "cd508fac7ad7714a",
+        "cdn_host": "cdn.liftoff-creatives.io",
+        "creative_id": "2049518",
+        "creative_sha256": "d9ce93582469839ab54dee50d8ebe0180845a6ef73f88053c87e17c5ecc77028",
+        "dsp_id": "81665",
+        "network_name": "APPLOVIN_EXCHANGE",
+        "reproduced_utc": "2026-12-06T12:03:58Z",
+        "response_sha256": "5e01ae7a406facd8a590438b2ad28dcaa838a4afef8cd50af90380c65f0ce6a5",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Dream Family - Match 3 Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for Novig.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Dream Family - Match 3 Games (Playflux; AppLovin SDK v13) · Advertiser: Novig",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won Novig (~$1.18 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "novig.com",
+      "advertiser": {
+        "brand": "Novig",
+        "domain": "novig.com",
+        "raw_brand": "NOVIG",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Dream Family - Match 3 Games",
+          "icon": "img/apps/store1k/android__com.cookie.match3.casual.webp",
+          "platform": "android",
+          "publisher": "Playflux",
+          "receipt_file": "android_com.cookie.match3.casual.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.cookie.match3.casual",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & liftoff.io (shared with SDK v13 app)",
+      "brand": "Novig",
+      "buyer_dsp": "liftoff.io",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_dc2f6221e1d0",
+      "category_id": "A1_sports_betting",
+      "category_label": "Sports Betting",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "liftoff.io",
+        "cpm_usd": 1.2413,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "liftoff.io"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + liftoff.io",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "21+",
+        "category_id": "A1_sports_betting",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "sports_betting",
+        "type_label": "Sports Betting"
+      },
+      "headline": "Novig (21+ Sports Betting) in Dream Family - Match 3 Games",
+      "image_path": "img/creatives/dc2f6221e1d0de1c9b08b8222f386203f0ad8933cb2af729814a051ff2aa81c5.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 1920,
+        "shape": "portrait",
+        "width": 1080
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 1.2413,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "NOVIG",
+      "sha256": "dc2f6221e1d0de1c9b08b8222f386203f0ad8933cb2af729814a051ff2aa81c5",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "inter",
+        "ad_unit_id": "38c12f533ed8757e",
+        "cdn_host": "cdn.liftoff-creatives.io",
+        "creative_id": "2049569",
+        "creative_sha256": "dc2f6221e1d0de1c9b08b8222f386203f0ad8933cb2af729814a051ff2aa81c5",
+        "dsp_id": "81665",
+        "network_name": "APPLOVIN_EXCHANGE",
+        "reproduced_utc": "2026-12-06T11:52:27Z",
+        "response_sha256": "69672f8f6525c3311e89bc06878d7eced731234b6b2836eb9aff605578a115f8",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Dream Family - Match 3 Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for Novig.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Dream Family - Match 3 Games (Playflux; AppLovin SDK v13) · Advertiser: Novig",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won Novig (~$1.24 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "",
+      "advertiser": {
+        "brand": "Novig",
+        "domain": null,
+        "raw_brand": "NOVIG",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Dream Family - Match 3 Games",
+          "icon": "img/apps/store1k/android__com.cookie.match3.casual.webp",
+          "platform": "android",
+          "publisher": "Playflux",
+          "receipt_file": "android_com.cookie.match3.casual.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.cookie.match3.casual",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & Verve (verve.com) (shared with SDK v13 app)",
+      "brand": "Novig",
+      "buyer_dsp": "verve.com",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_de5137fafd93",
+      "category_id": "A1_sports_betting",
+      "category_label": "Sports Betting",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "verve.com",
+        "cpm_usd": 1.398,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "Verve"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + Verve",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "21+",
+        "category_id": "A1_sports_betting",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "sports_betting",
+        "type_label": "Sports Betting"
+      },
+      "headline": "Novig (21+ Sports Betting) in Dream Family - Match 3 Games",
+      "image_path": "img/creatives/de5137fafd93dd3a0984e6e6e84a87386e5214475311bfe31d3a3c8bb1ba61da.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 1920,
+        "shape": "portrait",
+        "width": 1080
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 1.398,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "NOVIG",
+      "sha256": "de5137fafd93dd3a0984e6e6e84a87386e5214475311bfe31d3a3c8bb1ba61da",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "inter",
+        "ad_unit_id": "7d90e92d58df4282",
+        "cdn_host": "cdn.liftoff-creatives.io",
+        "creative_id": "2209873",
+        "creative_sha256": "de5137fafd93dd3a0984e6e6e84a87386e5214475311bfe31d3a3c8bb1ba61da",
+        "network_name": "Verve",
+        "reproduced_utc": "2026-12-06T12:03:45Z",
+        "response_sha256": "8c60b232f520c44ea6b514530642ab29b48d080585ef2abb1a0b945dfb063977",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Dream Family - Match 3 Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Verve (verve.com) buy the slot for Novig.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Verve (verve.com) · Host App: Dream Family - Match 3 Games (Playflux; AppLovin SDK v13) · Advertiser: Novig",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Verve (verve.com) won Novig (~$1.40 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
       "advertiser": {
         "brand": "Underdog Fantasy",
         "domain": null,
@@ -29023,6 +29405,16 @@
           "store_age_rating": "12+",
           "store_id": "com.nebula.mahjongtile.ios",
           "verified_chains": 10
+        },
+        {
+          "app_title": "Sudoku.com - Number Games",
+          "icon": "img/apps/store1k/ios__com.easybrain.sudoku.webp",
+          "platform": "ios",
+          "publisher": "Easybrain Ltd",
+          "receipt_file": "ios_com.easybrain.sudoku.json",
+          "store_age_rating": "12+",
+          "store_id": "com.easybrain.sudoku",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
@@ -29037,7 +29429,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "moloco.com",
-        "cpm_usd": 2.1967,
+        "cpm_usd": 0.0683,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -29068,7 +29460,7 @@
         "type_id": "slot_cash_lure",
         "type_label": "Slot Cash Lure"
       },
-      "headline": "Golden Wild Reels (17+ Slot Cash Lure) in Magic Sort!, Amaze GO!™, and 1 more",
+      "headline": "Golden Wild Reels (17+ Slot Cash Lure) in Magic Sort!, Amaze GO!™, and 2 more",
       "image_path": "img/creatives/16ff7b44cd72ba0e54673c58244a433da7b93e2962beb8dc9d96056eb866775b.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -29079,26 +29471,26 @@
         "width": 320
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 2.1967,
+      "observed_cpm_usd": 0.0683,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Golden Wild Reels",
       "sha256": "16ff7b44cd72ba0e54673c58244a433da7b93e2962beb8dc9d96056eb866775b",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
         "ad_format": "inter",
-        "ad_unit_id": "02b19a8525d21a36",
+        "ad_unit_id": "0afe716cf5db632e",
         "cdn_host": "cdn-f.adsmoloco.com",
         "creative_id": "Ipo7tuJPnFSDGaNz:i:nMWNaFw1Gnz2oSZD",
         "creative_sha256": "16ff7b44cd72ba0e54673c58244a433da7b93e2962beb8dc9d96056eb866775b",
         "dsp_id": "111434",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-03T20:15:09Z",
-        "response_sha256": "4febd6d233cb3e6a10c93f60342cc1f80cde164ff4ec1f1a5112457bc83e05b8",
+        "reproduced_utc": "2026-12-07T04:57:17Z",
+        "response_sha256": "8347d27b546be515aced160f08689d1330528b3ef968ab554f4ffd89868aece3",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Magic Sort!, Amaze GO!™, and 1 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Golden Wild Reels.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Magic Sort!, Amaze GO!™, and 1 more (Grand Games, Nebula Games; AppLovin SDK v13) · Advertiser: Golden Wild Reels",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Golden Wild Reels (~$2.20 CPM)."
+      "whats_broken": "Magic Sort!, Amaze GO!™, and 2 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Golden Wild Reels.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Magic Sort!, Amaze GO!™, and 2 more (Easybrain Ltd, Grand Games; AppLovin SDK v13) · Advertiser: Golden Wild Reels",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Golden Wild Reels (~$0.07 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -34093,7 +34485,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "jampp.com",
-        "cpm_usd": 0.0473,
+        "cpm_usd": 0.0556,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -34135,7 +34527,7 @@
         "width": 640
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.0473,
+      "observed_cpm_usd": 0.0556,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Sezzle",
       "sha256": "b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2",
@@ -34143,13 +34535,13 @@
       "technical_proof": {
         "creative_id": "6860555",
         "creative_sha256": "b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2",
-        "reproduced_utc": "2026-12-07T04:23:25Z",
-        "response_sha256": "4d0dfb6fcd0446c2e20e97a80b2d7d4d6a6093ac68fdb15d57240b5dac398f29",
+        "reproduced_utc": "2026-12-07T06:23:37Z",
+        "response_sha256": "5beab2c70eaf3d03dfbd486cfdea49fa813b5068702f3ede4190bf5e34e30633",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
       "whats_broken": "Smash Fest! and Meowdoku: Brain Puzzle Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let jampp.com buy the slot for Sezzle.",
       "who_is_responsible": "Primary Blame: AppLovin Exchange & jampp.com · Host App: Smash Fest! and Meowdoku: Brain Puzzle Games (Flow Studio, Oakever Games; AppLovin SDK v13) · Advertiser: Sezzle",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, jampp.com won Sezzle (~$0.05 CPM)."
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, jampp.com won Sezzle (~$0.06 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -37249,6 +37641,16 @@
           "store_age_rating": "Everyone",
           "store_id": "com.crazylabs.tie.dye.art",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Classic Drum: play drums",
+          "icon": "img/apps/store1k/android__br.com.rodrigokolb.classicdrum.webp",
+          "platform": "android",
+          "publisher": "Kolb Apps",
+          "receipt_file": "android_br.com.rodrigokolb.classicdrum.json",
+          "store_age_rating": "Everyone",
+          "store_id": "br.com.rodrigokolb.classicdrum",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & google_admob_gma (shared with SDK v13 app)",
@@ -37294,7 +37696,7 @@
         "type_id": "social_shopping",
         "type_label": "Social & Shopping"
       },
-      "headline": "TikTok Shop (13+ Social & Shopping) in Real Drum electronic drums set and Tie Dye",
+      "headline": "TikTok Shop (13+ Social & Shopping) in Real Drum electronic drums set, Tie Dye, and 1 more",
       "image_path": "img/creatives/955b11b64b261bb5d14faa82ed8e487c8d3b6214461e1855bbbc4e7fd3ab33ee.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -37312,17 +37714,17 @@
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
         "ad_format": "interstitial_mb",
-        "ad_unit_id": "ca-app-pub-6381704506941825/8650416910",
+        "ad_unit_id": "ca-app-pub-6268675248191294/7905856935",
         "cdn_host": "tpc.googlesyndication.com",
         "creative_id": "x",
         "creative_sha256": "955b11b64b261bb5d14faa82ed8e487c8d3b6214461e1855bbbc4e7fd3ab33ee",
         "network_name": "GOOGLE_ADMOB_GMA",
-        "reproduced_utc": "2026-12-07T03:59:38Z",
-        "response_sha256": "ef0cc7e79df2adc0f221df8ac0b4c4424199e073b20dbbee7add3c087670aa7d",
+        "reproduced_utc": "2026-12-07T04:54:44Z",
+        "response_sha256": "90b3be9ea1f0b3826b088e4136a5d48443bd0973ac74d31049f5702c6c963f9e",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Real Drum electronic drums set and Tie Dye ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Real Drum electronic drums set and Tie Dye (CrazyLabs LTD, Kolb Apps; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "whats_broken": "Real Drum electronic drums set, Tie Dye, and 1 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Real Drum electronic drums set, Tie Dye, and 1 more (CrazyLabs LTD, Kolb Apps; AppLovin SDK v13) · Advertiser: TikTok Shop",
       "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won TikTok Shop."
     },
     {
@@ -38497,6 +38899,101 @@
       "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won TikTok Shop (~$4.20 CPM)."
     },
     {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "",
+      "advertiser": {
+        "brand": "TikTok Shop",
+        "domain": null,
+        "raw_brand": "TikTok Shop",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Real Drum electronic drums set",
+          "icon": "img/apps/store1k/android__br.com.rodrigokolb.realdrum.webp",
+          "platform": "android",
+          "publisher": "Kolb Apps",
+          "receipt_file": "android_br.com.rodrigokolb.realdrum.json",
+          "store_age_rating": "Everyone",
+          "store_id": "br.com.rodrigokolb.realdrum",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & google_admob_gma (shared with SDK v13 app)",
+      "brand": "TikTok Shop",
+      "buyer_dsp": "google_admob_gma",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_f722fcf8322b",
+      "category_id": "A9_inappropriate_media",
+      "category_label": "Social & Shopping",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "google_admob_gma",
+        "cpm_usd": null,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "google_admob_gma"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + google_admob_gma",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "13+",
+        "category_id": "A9_inappropriate_media",
+        "domain_id": "social",
+        "domain_label": "13+ Social & Media",
+        "domain_short_label": "13+ Social",
+        "severity": "elevated",
+        "tone": "blue",
+        "type_id": "social_shopping",
+        "type_label": "Social & Shopping"
+      },
+      "headline": "TikTok Shop (13+ Social & Shopping) in Real Drum electronic drums set",
+      "image_path": "img/creatives/f722fcf8322b0b7ff1de939318e9f54003d844277a97cca29ec059b08e5ef4bc.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 0.8,
+        "height": 1969,
+        "shape": "portrait",
+        "width": 1575
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": null,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "TikTok Shop",
+      "sha256": "f722fcf8322b0b7ff1de939318e9f54003d844277a97cca29ec059b08e5ef4bc",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "interstitial_mb",
+        "ad_unit_id": "ca-app-pub-6268675248191294/7771391039",
+        "cdn_host": "tpc.googlesyndication.com",
+        "creative_id": "x",
+        "creative_sha256": "f722fcf8322b0b7ff1de939318e9f54003d844277a97cca29ec059b08e5ef4bc",
+        "network_name": "GOOGLE_ADMOB_GMA",
+        "reproduced_utc": "2026-12-06T08:49:35Z",
+        "response_sha256": "06147d28259f67cff3268c5d93001fea9f919fdfc68c1ba68198a813e1e07364",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Real Drum electronic drums set ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Real Drum electronic drums set (Kolb Apps; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won TikTok Shop."
+    },
+    {
       "ad_network": "Google",
       "advertiser": {
         "brand": "Facebook",
@@ -39001,21 +39498,21 @@
       "why_it_happened": "Decrypted traffic shows Subway Surfers, City Firefighter Heroes 3D, and 2 more routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
     }
   ],
-  "generated_utc": "2026-12-07T04:24:02Z",
+  "generated_utc": "2026-12-07T06:24:04Z",
   "policy": "verify_it_or_out_byte_for_byte",
   "schema": "kidadlens-reconciled-public-cards/2",
   "summary": {
     "distinct_apps_affected": 36,
-    "newly_caught_stage2_cards": 366,
-    "programmatic_byte_verified_cards": 369,
+    "newly_caught_stage2_cards": 371,
+    "programmatic_byte_verified_cards": 374,
     "quarantined_unverified_cards": 27,
-    "total_published_cards": 383,
+    "total_published_cards": 388,
     "virtualized_in_game_cards": 14
   },
   "taxonomy": {
     "harm_domains": [
       {
-        "count": 282,
+        "count": 286,
         "id": "gambling",
         "label": "Gambling & Casinos",
         "short_label": "Gambling",
@@ -39043,7 +39540,7 @@
         "tone": "plum"
       },
       {
-        "count": 22,
+        "count": 23,
         "id": "social",
         "label": "13+ Social & Media",
         "short_label": "13+ Social",
@@ -39052,7 +39549,7 @@
     ],
     "known_issues": [
       {
-        "count": 369,
+        "count": 374,
         "id": "KI-001",
         "label": "SDK v13 removed child switch",
         "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
