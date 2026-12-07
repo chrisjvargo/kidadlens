@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-datasets-manifest/1",
-  "generated_utc": "2026-12-07T08:35:52Z",
+  "generated_utc": "2026-12-07T10:36:24Z",
   "privacy_boundary": "No individual impression data are released. Like Pew Research Center's public-use files, KidAdLens withholds raw impression logs, device traces, and personally identifiable records—publishing only verified aggregate app-, creative-, network-, and auction-level datasets ready for independent replication.",
   "codebook": "datasets/kidadlens_codebook.md",
   "citation_bib": "datasets/kidadlens_citation.bib",
@@ -11,13 +11,13 @@
       "title": "Verified Inappropriate Ads in Kids' Games",
       "description": "Every byte-verified gambling, alcohol, cannabis, crypto, loan, and explicit creative caught in child-rated apps, with ad-network chain and measured CPM where disclosed.",
       "unit_of_analysis": "Unique verified creative card (aggregate across apps; no raw impression logs)",
-      "row_count": 398,
+      "row_count": 399,
       "csv": "datasets/kidadlens_verified_findings.csv",
       "json": "datasets/kidadlens_verified_findings.json",
-      "csv_bytes": 114661,
-      "json_bytes": 316582,
-      "csv_sha256": "63165b40514164ff",
-      "json_sha256": "6f9107f876c2711e"
+      "csv_bytes": 115037,
+      "json_bytes": 317463,
+      "csv_sha256": "209360a16ba21b86",
+      "json_sha256": "28cbf6720af9ecec"
     },
     {
       "id": "kidadlens_app_store_scores",
@@ -27,10 +27,10 @@
       "row_count": 812,
       "csv": "datasets/kidadlens_app_store_scores.csv",
       "json": "datasets/kidadlens_app_store_scores.json",
-      "csv_bytes": 126609,
-      "json_bytes": 530134,
-      "csv_sha256": "736b6da14ac8c466",
-      "json_sha256": "330e43b58dab708d"
+      "csv_bytes": 126611,
+      "json_bytes": 530136,
+      "csv_sha256": "8128fbc36356d06e",
+      "json_sha256": "d90b54990b71969f"
     },
     {
       "id": "kidadlens_ad_economy_summary",
@@ -43,20 +43,20 @@
       "csv_bytes": 880,
       "json_bytes": 4197,
       "csv_sha256": "f405ea69950ed186",
-      "json_sha256": "7ba9c934f3165493"
+      "json_sha256": "f2ad331b4dbe90c8"
     },
     {
       "id": "kidadlens_coppa_network_paths",
       "title": "COPPA Child-Safety Signal & Per-Ad Programmatic Supply Paths (IAB schain)",
       "description": "Verified app-to-mediation-to-exchange-to-DSP supply chains for every confirmed inappropriate ad, enriched with IAB app-ads.txt / sellers.json verification, buyer seat IDs, CDN/tracker hosts, and explicit S2S opacity flags (complete=0).",
       "unit_of_analysis": "Unique verified delivery path (aggregate occurrence count; no individual session logs)",
-      "row_count": 678,
+      "row_count": 683,
       "csv": "datasets/kidadlens_coppa_network_paths.csv",
       "json": "datasets/kidadlens_coppa_network_paths.json",
-      "csv_bytes": 617862,
-      "json_bytes": 1112527,
-      "csv_sha256": "a65bc4b5808ed5b8",
-      "json_sha256": "255ed1443c17b919"
+      "csv_bytes": 622556,
+      "json_bytes": 1120861,
+      "csv_sha256": "05f348fb12a0327f",
+      "json_sha256": "e1de9bff7c0db108"
     },
     {
       "id": "kidadlens_frontier_cpm_signals",
@@ -66,10 +66,10 @@
       "row_count": 10,
       "csv": "datasets/kidadlens_frontier_cpm_signals.csv",
       "json": "datasets/kidadlens_frontier_cpm_signals.json",
-      "csv_bytes": 990,
-      "json_bytes": 3670,
-      "csv_sha256": "bbfcd3c107515ab3",
-      "json_sha256": "c7183a6a8bd7066e"
+      "csv_bytes": 992,
+      "json_bytes": 3672,
+      "csv_sha256": "f6ff6fb8f4ab677b",
+      "json_sha256": "2925bfb05c0638f6"
     },
     {
       "id": "kidadlens_frontier_consent_rates",
@@ -81,8 +81,8 @@
       "json": "datasets/kidadlens_frontier_consent_rates.json",
       "csv_bytes": 466,
       "json_bytes": 2370,
-      "csv_sha256": "51921ad9edc96a63",
-      "json_sha256": "5d80442473433093"
+      "csv_sha256": "35cb6d8ea546a739",
+      "json_sha256": "07d7efb66d57436d"
     },
     {
       "id": "kidadlens_frontier_colorado_gpc",
@@ -92,10 +92,10 @@
       "row_count": 435,
       "csv": "datasets/kidadlens_frontier_colorado_gpc.csv",
       "json": "datasets/kidadlens_frontier_colorado_gpc.json",
-      "csv_bytes": 44390,
-      "json_bytes": 170841,
-      "csv_sha256": "50e2dd2eabb29175",
-      "json_sha256": "812aefee3750308e"
+      "csv_bytes": 44379,
+      "json_bytes": 170830,
+      "csv_sha256": "99c49901c0ddced5",
+      "json_sha256": "b97a2adc302570f6"
     },
     {
       "id": "kidadlens_frontier_identity_assertions",
@@ -107,8 +107,8 @@
       "json": "datasets/kidadlens_frontier_identity_assertions.json",
       "csv_bytes": 2348,
       "json_bytes": 7671,
-      "csv_sha256": "6a388b09ab2ba857",
-      "json_sha256": "394c6c406e3aaede"
+      "csv_sha256": "3b1dddd15c91ff4c",
+      "json_sha256": "94f70506e5fc9d44"
     },
     {
       "id": "kidadlens_frontier_adtech_asns",
@@ -118,10 +118,10 @@
       "row_count": 100,
       "csv": "datasets/kidadlens_frontier_adtech_asns.csv",
       "json": "datasets/kidadlens_frontier_adtech_asns.json",
-      "csv_bytes": 8065,
-      "json_bytes": 27683,
-      "csv_sha256": "7d22a2aa31baee44",
-      "json_sha256": "f8f17814c7a2ea74"
+      "csv_bytes": 8057,
+      "json_bytes": 27675,
+      "csv_sha256": "5f9928b306f68d4a",
+      "json_sha256": "03c68e683c203306"
     },
     {
       "id": "kidadlens_frontier_deceptive_ux",
@@ -133,8 +133,8 @@
       "json": "datasets/kidadlens_frontier_deceptive_ux.json",
       "csv_bytes": 4285,
       "json_bytes": 10485,
-      "csv_sha256": "180f2051257cd707",
-      "json_sha256": "ad9ffac564a0647e"
+      "csv_sha256": "cfb062461bbc43d6",
+      "json_sha256": "98358c45e596be5a"
     }
   ]
 }
