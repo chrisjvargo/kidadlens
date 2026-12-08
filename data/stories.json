@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-stories/1",
-  "generated_utc": "2026-12-08T16:28:01Z",
+  "generated_utc": "2026-12-08T17:48:16Z",
   "public_base_url": "https://chrisjvargo.com/kidadlens",
   "lead_story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
   "stories": [
@@ -5794,6 +5794,35 @@
           "verified_summary": "Delivered inside ArtWorkout: Learn How to Draw through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting Stake.us (Online Casino) clear via buyer DSP mintegral.com (~$5.80 per 1,000 views).",
           "findings_link": "index.html#card-prog_41212593898e",
           "network_trace_link": "network.html?card=prog_41212593898e"
+        },
+        {
+          "card_id": "prog_889e1656b642",
+          "issue_id": "KI-001",
+          "brand": "Stake.us",
+          "category_id": "A2_casino_gaming",
+          "category_label": "Online Casino",
+          "headline": "Stake.us (21+ Online Casino) in Mahjong Blast",
+          "ad_network": "AppLovin Exchange",
+          "buyer_dsp": "mintegral.com",
+          "blame_owner": "AppLovin Exchange & mintegral.com",
+          "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
+          "provenance_label": "Verified Scale Match",
+          "capture_channel": "programmatic_byte_verified",
+          "observed_cpm_usd": 0.8875,
+          "image_path": "img/creatives/889e1656b6420264d14dc9d9edcf4cb484d6817e38c969241d752ffecd4c0ebd.jpg",
+          "sha256": "889e1656b6420264d14dc9d9edcf4cb484d6817e38c969241d752ffecd4c0ebd",
+          "apps": [
+            {
+              "app_title": "Mahjong Blast",
+              "store_id": "com.nebula.mahjongtile.ios",
+              "publisher": "Nebula Games",
+              "platform": "ios",
+              "icon": "img/apps/store1k/ios__com.nebula.mahjongtile.ios.webp"
+            }
+          ],
+          "verified_summary": "Delivered inside Mahjong Blast through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting Stake.us (Online Casino) clear via buyer DSP mintegral.com (~$0.89 per 1,000 views).",
+          "findings_link": "index.html#card-prog_889e1656b642",
+          "network_trace_link": "network.html?card=prog_889e1656b642"
         },
         {
           "card_id": "prog_b0196f553a75",
@@ -12985,7 +13014,7 @@
           "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
           "provenance_label": "Verified Scale Match",
           "capture_channel": "programmatic_byte_verified",
-          "observed_cpm_usd": 0.077,
+          "observed_cpm_usd": 0.0701,
           "image_path": "img/creatives/b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2.jpg",
           "sha256": "b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2",
           "apps": [
@@ -13004,7 +13033,7 @@
               "icon": "img/apps/store1k/ios__com.oakever.meowdoku.webp"
             }
           ],
-          "verified_summary": "Delivered inside Smash Fest!, Meowdoku: Brain Puzzle Games through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting Sezzle (Installment Loans) clear via buyer DSP jampp.com (~$0.08 per 1,000 views).",
+          "verified_summary": "Delivered inside Smash Fest!, Meowdoku: Brain Puzzle Games through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting Sezzle (Installment Loans) clear via buyer DSP jampp.com (~$0.07 per 1,000 views).",
           "findings_link": "index.html#card-prog_b7eedb71b21c",
           "network_trace_link": "network.html?card=prog_b7eedb71b21c"
         },
@@ -14247,14 +14276,14 @@
           "brand": "TikTok",
           "category_id": "A9_inappropriate_media",
           "category_label": "Social & Shopping",
-          "headline": "TikTok (13+ Social & Shopping) in Sudoku - Classic Sudoku Puzzle, Magic Sort!, and 3 more",
+          "headline": "TikTok (13+ Social & Shopping) in Sudoku - Classic Sudoku Puzzle, Magic Sort!, and 8 more",
           "ad_network": "AppLovin Exchange",
           "buyer_dsp": "liftoff.io",
           "blame_owner": "AppLovin Exchange & liftoff.io",
           "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
           "provenance_label": "Verified Scale Match",
           "capture_channel": "programmatic_byte_verified",
-          "observed_cpm_usd": 1.5962,
+          "observed_cpm_usd": 1.2957,
           "image_path": "img/creatives/c7ed46966d577d76aefec91aead0cdaa83428bbc61f86dad3cb64685277051a5.jpg",
           "sha256": "c7ed46966d577d76aefec91aead0cdaa83428bbc61f86dad3cb64685277051a5",
           "apps": [
@@ -14292,9 +14321,44 @@
               "publisher": "Playflux",
               "platform": "android",
               "icon": "img/apps/store1k/android__com.cookie.match3.casual.webp"
+            },
+            {
+              "app_title": "DOP 2: Delete One Part",
+              "store_id": "com.playstrom.dop2",
+              "publisher": "SayGames Ltd",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__com.playstrom.dop2.webp"
+            },
+            {
+              "app_title": "Acrylic Nails!",
+              "store_id": "com.crazylabs.acrylic.nails",
+              "publisher": "CrazyLabs LTD",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__com.crazylabs.acrylic.nails.webp"
+            },
+            {
+              "app_title": "Sculpt People",
+              "store_id": "com.sdpgames.sculptpeople",
+              "publisher": "CrazyLabs LTD",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__com.sdpgames.sculptpeople.webp"
+            },
+            {
+              "app_title": "Antistress - relaxation toys",
+              "store_id": "com.JindoBlu.Antistress",
+              "publisher": "JindoBlu",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__com.JindoBlu.Antistress.webp"
+            },
+            {
+              "app_title": "Meowdoku: Brain Puzzle Games",
+              "store_id": "com.oakever.meowdoku",
+              "publisher": "Oakever Games",
+              "platform": "ios",
+              "icon": "img/apps/store1k/ios__com.oakever.meowdoku.webp"
             }
           ],
-          "verified_summary": "Delivered inside Sudoku - Classic Sudoku Puzzle, Magic Sort!, Zoo - Happy Animals, Offline Games - No Wifi Games, Dream Family - Match 3 Games through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$1.60 per 1,000 views).",
+          "verified_summary": "Delivered inside Sudoku - Classic Sudoku Puzzle, Magic Sort!, Zoo - Happy Animals, Offline Games - No Wifi Games, Dream Family - Match 3 Games, DOP 2: Delete One Part, Acrylic Nails!, Sculpt People, Antistress - relaxation toys, Meowdoku: Brain Puzzle Games through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$1.30 per 1,000 views).",
           "findings_link": "index.html#card-prog_c7ed46966d57",
           "network_trace_link": "network.html?card=prog_c7ed46966d57"
         },
@@ -14489,14 +14553,14 @@
           "brand": "TikTok",
           "category_id": "A9_inappropriate_media",
           "category_label": "Social & Shopping",
-          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!",
+          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails! and Magic Sort!",
           "ad_network": "AppLovin Exchange",
           "buyer_dsp": "liftoff.io",
           "blame_owner": "AppLovin Exchange & liftoff.io",
           "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
           "provenance_label": "Verified Scale Match",
           "capture_channel": "programmatic_byte_verified",
-          "observed_cpm_usd": 1.103,
+          "observed_cpm_usd": 1.0474,
           "image_path": "img/creatives/59417ae4b41e191d9c1b96d02645cc0851b2ea46ede1c84b1c3fb746efd8ffb2.jpg",
           "sha256": "59417ae4b41e191d9c1b96d02645cc0851b2ea46ede1c84b1c3fb746efd8ffb2",
           "apps": [
@@ -14506,9 +14570,16 @@
               "publisher": "CrazyLabs LTD",
               "platform": "android",
               "icon": "img/apps/store1k/android__com.crazylabs.acrylic.nails.webp"
+            },
+            {
+              "app_title": "Magic Sort!",
+              "store_id": "com.grandgames.magicsort",
+              "publisher": "Grand Games",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__com.grandgames.magicsort.webp"
             }
           ],
-          "verified_summary": "Delivered inside Acrylic Nails! through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$1.10 per 1,000 views).",
+          "verified_summary": "Delivered inside Acrylic Nails!, Magic Sort! through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$1.05 per 1,000 views).",
           "findings_link": "index.html#card-prog_59417ae4b41e",
           "network_trace_link": "network.html?card=prog_59417ae4b41e"
         },
@@ -14518,14 +14589,14 @@
           "brand": "TikTok",
           "category_id": "A9_inappropriate_media",
           "category_label": "Social & Shopping",
-          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails! and DOP 2: Delete One Part",
+          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, DOP 2: Delete One Part, and 1 more",
           "ad_network": "AppLovin Exchange",
           "buyer_dsp": "liftoff.io",
           "blame_owner": "AppLovin Exchange & liftoff.io",
           "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
           "provenance_label": "Verified Scale Match",
           "capture_channel": "programmatic_byte_verified",
-          "observed_cpm_usd": 1.4792,
+          "observed_cpm_usd": 1.055,
           "image_path": "img/creatives/00b798b352d5921405924592942fa3ba39d1455027165de9b71490225b880c04.jpg",
           "sha256": "00b798b352d5921405924592942fa3ba39d1455027165de9b71490225b880c04",
           "apps": [
@@ -14542,9 +14613,16 @@
               "publisher": "SayGames Ltd",
               "platform": "android",
               "icon": "img/apps/store1k/android__com.playstrom.dop2.webp"
+            },
+            {
+              "app_title": "Magic Sort!",
+              "store_id": "com.grandgames.magicsort",
+              "publisher": "Grand Games",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__com.grandgames.magicsort.webp"
             }
           ],
-          "verified_summary": "Delivered inside Acrylic Nails!, DOP 2: Delete One Part through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$1.48 per 1,000 views).",
+          "verified_summary": "Delivered inside Acrylic Nails!, DOP 2: Delete One Part, Magic Sort! through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$1.05 per 1,000 views).",
           "findings_link": "index.html#card-prog_00b798b352d5",
           "network_trace_link": "network.html?card=prog_00b798b352d5"
         },
@@ -14720,14 +14798,14 @@
           "brand": "TikTok",
           "category_id": "A9_inappropriate_media",
           "category_label": "Social & Shopping",
-          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails! and Offline Games - No Wifi Games",
+          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Offline Games - No Wifi Games, and 1 more",
           "ad_network": "AppLovin Exchange",
           "buyer_dsp": "liftoff.io",
           "blame_owner": "AppLovin Exchange & liftoff.io",
           "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
           "provenance_label": "Verified Scale Match",
           "capture_channel": "programmatic_byte_verified",
-          "observed_cpm_usd": 1.1437,
+          "observed_cpm_usd": 1.0208,
           "image_path": "img/creatives/dc3befc56f829c85afde6355e3d8b7cc8dee5e2ec0332459359c4629ae5290b3.jpg",
           "sha256": "dc3befc56f829c85afde6355e3d8b7cc8dee5e2ec0332459359c4629ae5290b3",
           "apps": [
@@ -14744,9 +14822,16 @@
               "publisher": "JindoBlu",
               "platform": "android",
               "icon": "img/apps/store1k/android__com.JindoBlu.OfflineGames.webp"
+            },
+            {
+              "app_title": "Magic Sort!",
+              "store_id": "com.grandgames.magicsort",
+              "publisher": "Grand Games",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__com.grandgames.magicsort.webp"
             }
           ],
-          "verified_summary": "Delivered inside Acrylic Nails!, Offline Games - No Wifi Games through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$1.14 per 1,000 views).",
+          "verified_summary": "Delivered inside Acrylic Nails!, Offline Games - No Wifi Games, Magic Sort! through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$1.02 per 1,000 views).",
           "findings_link": "index.html#card-prog_dc3befc56f82",
           "network_trace_link": "network.html?card=prog_dc3befc56f82"
         },
@@ -14756,14 +14841,14 @@
           "brand": "TikTok",
           "category_id": "A9_inappropriate_media",
           "category_label": "Social & Shopping",
-          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails! and Antistress - relaxation toys",
+          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Antistress - relaxation toys, and 1 more",
           "ad_network": "AppLovin Exchange",
-          "buyer_dsp": "verve.com",
-          "blame_owner": "AppLovin Exchange & verve.com",
+          "buyer_dsp": "liftoff.io",
+          "blame_owner": "AppLovin Exchange & liftoff.io",
           "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
           "provenance_label": "Verified Scale Match",
           "capture_channel": "programmatic_byte_verified",
-          "observed_cpm_usd": 2.874,
+          "observed_cpm_usd": 1.032,
           "image_path": "img/creatives/424ee6f0ca99c2f8454c1ce246e9ed99943c970e9cdf38dbaf07fb9cb2f89e8f.jpg",
           "sha256": "424ee6f0ca99c2f8454c1ce246e9ed99943c970e9cdf38dbaf07fb9cb2f89e8f",
           "apps": [
@@ -14780,9 +14865,16 @@
               "publisher": "JindoBlu",
               "platform": "android",
               "icon": "img/apps/store1k/android__com.JindoBlu.Antistress.webp"
+            },
+            {
+              "app_title": "Magic Sort!",
+              "store_id": "com.grandgames.magicsort",
+              "publisher": "Grand Games",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__com.grandgames.magicsort.webp"
             }
           ],
-          "verified_summary": "Delivered inside Acrylic Nails!, Antistress - relaxation toys through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP verve.com (~$2.87 per 1,000 views).",
+          "verified_summary": "Delivered inside Acrylic Nails!, Antistress - relaxation toys, Magic Sort! through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$1.03 per 1,000 views).",
           "findings_link": "index.html#card-prog_424ee6f0ca99",
           "network_trace_link": "network.html?card=prog_424ee6f0ca99"
         },
@@ -14857,14 +14949,14 @@
           "brand": "TikTok",
           "category_id": "A9_inappropriate_media",
           "category_label": "Social & Shopping",
-          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails! and DOP 2: Delete One Part",
+          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, DOP 2: Delete One Part, and 1 more",
           "ad_network": "AppLovin Exchange",
           "buyer_dsp": "liftoff.io",
           "blame_owner": "AppLovin Exchange & liftoff.io",
           "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
           "provenance_label": "Verified Scale Match",
           "capture_channel": "programmatic_byte_verified",
-          "observed_cpm_usd": 1.4878,
+          "observed_cpm_usd": 1.0711,
           "image_path": "img/creatives/3886d192374ad0a5aa7e4cc3808e888bee11bd85c566215112e90365458baa10.jpg",
           "sha256": "3886d192374ad0a5aa7e4cc3808e888bee11bd85c566215112e90365458baa10",
           "apps": [
@@ -14881,9 +14973,16 @@
               "publisher": "SayGames Ltd",
               "platform": "android",
               "icon": "img/apps/store1k/android__com.playstrom.dop2.webp"
+            },
+            {
+              "app_title": "Magic Sort!",
+              "store_id": "com.grandgames.magicsort",
+              "publisher": "Grand Games",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__com.grandgames.magicsort.webp"
             }
           ],
-          "verified_summary": "Delivered inside Acrylic Nails!, DOP 2: Delete One Part through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$1.49 per 1,000 views).",
+          "verified_summary": "Delivered inside Acrylic Nails!, DOP 2: Delete One Part, Magic Sort! through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$1.07 per 1,000 views).",
           "findings_link": "index.html#card-prog_3886d192374a",
           "network_trace_link": "network.html?card=prog_3886d192374a"
         },
@@ -14922,14 +15021,14 @@
           "brand": "TikTok",
           "category_id": "A9_inappropriate_media",
           "category_label": "Social & Shopping",
-          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails! and Offline Games - No Wifi Games",
+          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Offline Games - No Wifi Games, and 1 more",
           "ad_network": "AppLovin Exchange",
           "buyer_dsp": "liftoff.io",
           "blame_owner": "AppLovin Exchange & liftoff.io",
           "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
           "provenance_label": "Verified Scale Match",
           "capture_channel": "programmatic_byte_verified",
-          "observed_cpm_usd": 1.1472,
+          "observed_cpm_usd": 1.0314,
           "image_path": "img/creatives/99b190de9a6875e1f27e1c9b963ed9e6a33ca7f0410cf0ea46f478ec32f5fea7.jpg",
           "sha256": "99b190de9a6875e1f27e1c9b963ed9e6a33ca7f0410cf0ea46f478ec32f5fea7",
           "apps": [
@@ -14946,9 +15045,16 @@
               "publisher": "JindoBlu",
               "platform": "android",
               "icon": "img/apps/store1k/android__com.JindoBlu.OfflineGames.webp"
+            },
+            {
+              "app_title": "Magic Sort!",
+              "store_id": "com.grandgames.magicsort",
+              "publisher": "Grand Games",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__com.grandgames.magicsort.webp"
             }
           ],
-          "verified_summary": "Delivered inside Acrylic Nails!, Offline Games - No Wifi Games through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$1.15 per 1,000 views).",
+          "verified_summary": "Delivered inside Acrylic Nails!, Offline Games - No Wifi Games, Magic Sort! through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$1.03 per 1,000 views).",
           "findings_link": "index.html#card-prog_99b190de9a68",
           "network_trace_link": "network.html?card=prog_99b190de9a68"
         },
@@ -14958,14 +15064,14 @@
           "brand": "TikTok",
           "category_id": "A9_inappropriate_media",
           "category_label": "Social & Shopping",
-          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!",
+          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails! and Magic Sort!",
           "ad_network": "AppLovin Exchange",
           "buyer_dsp": "liftoff.io",
           "blame_owner": "AppLovin Exchange & liftoff.io",
           "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
           "provenance_label": "Verified Scale Match",
           "capture_channel": "programmatic_byte_verified",
-          "observed_cpm_usd": 1.1179,
+          "observed_cpm_usd": 1.015,
           "image_path": "img/creatives/6a699d8e8076437ff63e990bb24d4498835718eb2352998c51410030f1f5acc6.jpg",
           "sha256": "6a699d8e8076437ff63e990bb24d4498835718eb2352998c51410030f1f5acc6",
           "apps": [
@@ -14975,9 +15081,16 @@
               "publisher": "CrazyLabs LTD",
               "platform": "android",
               "icon": "img/apps/store1k/android__com.crazylabs.acrylic.nails.webp"
+            },
+            {
+              "app_title": "Magic Sort!",
+              "store_id": "com.grandgames.magicsort",
+              "publisher": "Grand Games",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__com.grandgames.magicsort.webp"
             }
           ],
-          "verified_summary": "Delivered inside Acrylic Nails! through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$1.12 per 1,000 views).",
+          "verified_summary": "Delivered inside Acrylic Nails!, Magic Sort! through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$1.01 per 1,000 views).",
           "findings_link": "index.html#card-prog_6a699d8e8076",
           "network_trace_link": "network.html?card=prog_6a699d8e8076"
         },
@@ -15016,14 +15129,14 @@
           "brand": "TikTok",
           "category_id": "A9_inappropriate_media",
           "category_label": "Social & Shopping",
-          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!",
+          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails! and Magic Sort!",
           "ad_network": "AppLovin Exchange",
           "buyer_dsp": "liftoff.io",
           "blame_owner": "AppLovin Exchange & liftoff.io",
           "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
           "provenance_label": "Verified Scale Match",
           "capture_channel": "programmatic_byte_verified",
-          "observed_cpm_usd": 1.0603,
+          "observed_cpm_usd": 1.0294,
           "image_path": "img/creatives/a8f204faae2efc2402ae8ae3140d4ed5cce25b5a848ba55ee99a98219d72ca59.jpg",
           "sha256": "a8f204faae2efc2402ae8ae3140d4ed5cce25b5a848ba55ee99a98219d72ca59",
           "apps": [
@@ -15033,9 +15146,16 @@
               "publisher": "CrazyLabs LTD",
               "platform": "android",
               "icon": "img/apps/store1k/android__com.crazylabs.acrylic.nails.webp"
+            },
+            {
+              "app_title": "Magic Sort!",
+              "store_id": "com.grandgames.magicsort",
+              "publisher": "Grand Games",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__com.grandgames.magicsort.webp"
             }
           ],
-          "verified_summary": "Delivered inside Acrylic Nails! through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$1.06 per 1,000 views).",
+          "verified_summary": "Delivered inside Acrylic Nails!, Magic Sort! through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$1.03 per 1,000 views).",
           "findings_link": "index.html#card-prog_a8f204faae2e",
           "network_trace_link": "network.html?card=prog_a8f204faae2e"
         },
@@ -15067,6 +15187,136 @@
           "verified_summary": "Delivered inside Acrylic Nails! through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$1.09 per 1,000 views).",
           "findings_link": "index.html#card-prog_8140df8f98ca",
           "network_trace_link": "network.html?card=prog_8140df8f98ca"
+        },
+        {
+          "card_id": "prog_b472c65a6338",
+          "issue_id": "KI-001",
+          "brand": "TikTok",
+          "category_id": "A9_inappropriate_media",
+          "category_label": "Social & Shopping",
+          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!",
+          "ad_network": "AppLovin Exchange",
+          "buyer_dsp": "liftoff.io",
+          "blame_owner": "AppLovin Exchange & liftoff.io",
+          "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
+          "provenance_label": "Verified Scale Match",
+          "capture_channel": "programmatic_byte_verified",
+          "observed_cpm_usd": 1.1003,
+          "image_path": "img/creatives/b472c65a6338cad34c016618a110f1dcd6ba60a949b0420ca8aaeb83f458fd77.jpg",
+          "sha256": "b472c65a6338cad34c016618a110f1dcd6ba60a949b0420ca8aaeb83f458fd77",
+          "apps": [
+            {
+              "app_title": "Acrylic Nails!",
+              "store_id": "com.crazylabs.acrylic.nails",
+              "publisher": "CrazyLabs LTD",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__com.crazylabs.acrylic.nails.webp"
+            }
+          ],
+          "verified_summary": "Delivered inside Acrylic Nails! through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$1.10 per 1,000 views).",
+          "findings_link": "index.html#card-prog_b472c65a6338",
+          "network_trace_link": "network.html?card=prog_b472c65a6338"
+        },
+        {
+          "card_id": "prog_f098e5b91c72",
+          "issue_id": "KI-001",
+          "brand": "TikTok",
+          "category_id": "A9_inappropriate_media",
+          "category_label": "Social & Shopping",
+          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!",
+          "ad_network": "AppLovin Exchange",
+          "buyer_dsp": "liftoff.io",
+          "blame_owner": "AppLovin Exchange & liftoff.io",
+          "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
+          "provenance_label": "Verified Scale Match",
+          "capture_channel": "programmatic_byte_verified",
+          "observed_cpm_usd": 1.1016,
+          "image_path": "img/creatives/f098e5b91c72a52be62e1b1dca07d06823af9c485ff5afbfea0d4cd501d05ea8.jpg",
+          "sha256": "f098e5b91c72a52be62e1b1dca07d06823af9c485ff5afbfea0d4cd501d05ea8",
+          "apps": [
+            {
+              "app_title": "Acrylic Nails!",
+              "store_id": "com.crazylabs.acrylic.nails",
+              "publisher": "CrazyLabs LTD",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__com.crazylabs.acrylic.nails.webp"
+            }
+          ],
+          "verified_summary": "Delivered inside Acrylic Nails! through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$1.10 per 1,000 views).",
+          "findings_link": "index.html#card-prog_f098e5b91c72",
+          "network_trace_link": "network.html?card=prog_f098e5b91c72"
+        },
+        {
+          "card_id": "prog_b5b8dd557936",
+          "issue_id": "KI-001",
+          "brand": "TikTok",
+          "category_id": "A9_inappropriate_media",
+          "category_label": "Social & Shopping",
+          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!",
+          "ad_network": "AppLovin Exchange",
+          "buyer_dsp": "liftoff.io",
+          "blame_owner": "AppLovin Exchange & liftoff.io",
+          "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
+          "provenance_label": "Verified Scale Match",
+          "capture_channel": "programmatic_byte_verified",
+          "observed_cpm_usd": 1.1016,
+          "image_path": "img/creatives/b5b8dd55793689b669811d362840323e63c24ccb24250ade708ddc27a6101f16.jpg",
+          "sha256": "b5b8dd55793689b669811d362840323e63c24ccb24250ade708ddc27a6101f16",
+          "apps": [
+            {
+              "app_title": "Acrylic Nails!",
+              "store_id": "com.crazylabs.acrylic.nails",
+              "publisher": "CrazyLabs LTD",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__com.crazylabs.acrylic.nails.webp"
+            }
+          ],
+          "verified_summary": "Delivered inside Acrylic Nails! through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$1.10 per 1,000 views).",
+          "findings_link": "index.html#card-prog_b5b8dd557936",
+          "network_trace_link": "network.html?card=prog_b5b8dd557936"
+        },
+        {
+          "card_id": "prog_fea3f4c6afe8",
+          "issue_id": "KI-001",
+          "brand": "TikTok",
+          "category_id": "A9_inappropriate_media",
+          "category_label": "Social & Shopping",
+          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Magic Sort!, and 1 more",
+          "ad_network": "AppLovin Exchange",
+          "buyer_dsp": "liftoff.io",
+          "blame_owner": "AppLovin Exchange & liftoff.io",
+          "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
+          "provenance_label": "Verified Scale Match",
+          "capture_channel": "programmatic_byte_verified",
+          "observed_cpm_usd": 1.7371,
+          "image_path": "img/creatives/fea3f4c6afe865b459774de0c373c431b4bf1e6dc7955b49c429469a79d31b17.jpg",
+          "sha256": "fea3f4c6afe865b459774de0c373c431b4bf1e6dc7955b49c429469a79d31b17",
+          "apps": [
+            {
+              "app_title": "Acrylic Nails!",
+              "store_id": "com.crazylabs.acrylic.nails",
+              "publisher": "CrazyLabs LTD",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__com.crazylabs.acrylic.nails.webp"
+            },
+            {
+              "app_title": "Magic Sort!",
+              "store_id": "com.grandgames.magicsort",
+              "publisher": "Grand Games",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__com.grandgames.magicsort.webp"
+            },
+            {
+              "app_title": "DOP 2: Delete One Part",
+              "store_id": "com.playstrom.dop2",
+              "publisher": "SayGames Ltd",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__com.playstrom.dop2.webp"
+            }
+          ],
+          "verified_summary": "Delivered inside Acrylic Nails!, Magic Sort!, DOP 2: Delete One Part through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$1.74 per 1,000 views).",
+          "findings_link": "index.html#card-prog_fea3f4c6afe8",
+          "network_trace_link": "network.html?card=prog_fea3f4c6afe8"
         },
         {
           "card_id": "prog_c844dc1ae63c",
