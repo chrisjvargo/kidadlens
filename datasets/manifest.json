@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-datasets-manifest/1",
-  "generated_utc": "2026-12-08T02:25:12Z",
+  "generated_utc": "2026-12-08T04:26:51Z",
   "privacy_boundary": "No individual impression data are released. Like Pew Research Center's public-use files, KidAdLens withholds raw impression logs, device traces, and personally identifiable records—publishing only verified aggregate app-, creative-, network-, and auction-level datasets ready for independent replication.",
   "codebook": "datasets/kidadlens_codebook.md",
   "citation_bib": "datasets/kidadlens_citation.bib",
@@ -11,13 +11,13 @@
       "title": "Verified Inappropriate Ads in Kids' Games",
       "description": "Every byte-verified gambling, alcohol, cannabis, crypto, loan, and explicit creative caught in child-rated apps, with ad-network chain and measured CPM where disclosed.",
       "unit_of_analysis": "Unique verified creative card (aggregate across apps; no raw impression logs)",
-      "row_count": 426,
+      "row_count": 430,
       "csv": "datasets/kidadlens_verified_findings.csv",
       "json": "datasets/kidadlens_verified_findings.json",
-      "csv_bytes": 124088,
-      "json_bytes": 340189,
-      "csv_sha256": "28c81eb2cb9911f7",
-      "json_sha256": "1d0b542dfa23afe0"
+      "csv_bytes": 125264,
+      "json_bytes": 343385,
+      "csv_sha256": "3150d048f43f8652",
+      "json_sha256": "371ab81555253b5c"
     },
     {
       "id": "kidadlens_app_store_scores",
@@ -29,8 +29,8 @@
       "json": "datasets/kidadlens_app_store_scores.json",
       "csv_bytes": 126630,
       "json_bytes": 530155,
-      "csv_sha256": "0c93eee799d3b868",
-      "json_sha256": "6f623318665e539f"
+      "csv_sha256": "9daafb18bd7cefca",
+      "json_sha256": "8dee2c1f0ad51a7d"
     },
     {
       "id": "kidadlens_ad_economy_summary",
@@ -43,20 +43,20 @@
       "csv_bytes": 880,
       "json_bytes": 4197,
       "csv_sha256": "f405ea69950ed186",
-      "json_sha256": "cb5fd6befa2bdab4"
+      "json_sha256": "b02f028bc21d42f9"
     },
     {
       "id": "kidadlens_coppa_network_paths",
       "title": "COPPA Child-Safety Signal & Per-Ad Programmatic Supply Paths (IAB schain)",
       "description": "Verified app-to-mediation-to-exchange-to-DSP supply chains for every confirmed inappropriate ad, enriched with IAB app-ads.txt / sellers.json verification, buyer seat IDs, CDN/tracker hosts, and explicit S2S opacity flags (complete=0).",
       "unit_of_analysis": "Unique verified delivery path (aggregate occurrence count; no individual session logs)",
-      "row_count": 782,
+      "row_count": 795,
       "csv": "datasets/kidadlens_coppa_network_paths.csv",
       "json": "datasets/kidadlens_coppa_network_paths.json",
-      "csv_bytes": 710052,
-      "json_bytes": 1280513,
-      "csv_sha256": "247483dc55131f92",
-      "json_sha256": "29a026d5c103bda6"
+      "csv_bytes": 722174,
+      "json_bytes": 1302107,
+      "csv_sha256": "e2e81ceddaa33f51",
+      "json_sha256": "75b9aeb9b0d33fc7"
     },
     {
       "id": "kidadlens_frontier_cpm_signals",
@@ -66,10 +66,10 @@
       "row_count": 10,
       "csv": "datasets/kidadlens_frontier_cpm_signals.csv",
       "json": "datasets/kidadlens_frontier_cpm_signals.json",
-      "csv_bytes": 995,
-      "json_bytes": 3675,
-      "csv_sha256": "4a9e81acd167c475",
-      "json_sha256": "e12a1e49c72ff23e"
+      "csv_bytes": 996,
+      "json_bytes": 3676,
+      "csv_sha256": "db1cc09c73e4ac05",
+      "json_sha256": "0a69b9f4f3c69d32"
     },
     {
       "id": "kidadlens_frontier_consent_rates",
@@ -81,8 +81,8 @@
       "json": "datasets/kidadlens_frontier_consent_rates.json",
       "csv_bytes": 467,
       "json_bytes": 2371,
-      "csv_sha256": "d5cfc9cc95201fb3",
-      "json_sha256": "3165db214c061656"
+      "csv_sha256": "4fc781a7684fcd50",
+      "json_sha256": "c34005d30cb3c839"
     },
     {
       "id": "kidadlens_frontier_colorado_gpc",
@@ -92,10 +92,10 @@
       "row_count": 443,
       "csv": "datasets/kidadlens_frontier_colorado_gpc.csv",
       "json": "datasets/kidadlens_frontier_colorado_gpc.json",
-      "csv_bytes": 45213,
-      "json_bytes": 173976,
-      "csv_sha256": "5a90c6ad91657c1d",
-      "json_sha256": "4be899ba3f12ff01"
+      "csv_bytes": 45212,
+      "json_bytes": 173975,
+      "csv_sha256": "eab428cb5a7cbf32",
+      "json_sha256": "f1e2e6bde4965b49"
     },
     {
       "id": "kidadlens_frontier_identity_assertions",
@@ -107,8 +107,8 @@
       "json": "datasets/kidadlens_frontier_identity_assertions.json",
       "csv_bytes": 2348,
       "json_bytes": 7671,
-      "csv_sha256": "2ea51881ba675b05",
-      "json_sha256": "4d738bf291d386de"
+      "csv_sha256": "cadb21a767f8a565",
+      "json_sha256": "1c5f128f3e628d23"
     },
     {
       "id": "kidadlens_frontier_adtech_asns",
@@ -118,23 +118,23 @@
       "row_count": 100,
       "csv": "datasets/kidadlens_frontier_adtech_asns.csv",
       "json": "datasets/kidadlens_frontier_adtech_asns.json",
-      "csv_bytes": 8079,
-      "json_bytes": 27695,
-      "csv_sha256": "9a5069c7131925ac",
-      "json_sha256": "c13ca5cf23302924"
+      "csv_bytes": 8080,
+      "json_bytes": 27696,
+      "csv_sha256": "d0c4202487eb27a4",
+      "json_sha256": "ad33a6660561d944"
     },
     {
       "id": "kidadlens_frontier_deceptive_ux",
       "title": "Deep Measurement Expansion — Deceptive Ad UX, Pop-Under & Layering Telemetry",
       "description": "Aggregate counts of pop-unders, tab-unders, ad-frame stacking, invisible click shields, deceptive close controls, and background SDK ad-refresh timers, strictly separated by measurement plane and verification tier.",
       "unit_of_analysis": "Plane / evidence-tier / UX-pattern / SDK aggregate (zero individual impression logs)",
-      "row_count": 26,
+      "row_count": 27,
       "csv": "datasets/kidadlens_frontier_deceptive_ux.csv",
       "json": "datasets/kidadlens_frontier_deceptive_ux.json",
-      "csv_bytes": 4645,
-      "json_bytes": 11301,
-      "csv_sha256": "d8c9e88a8845f4d5",
-      "json_sha256": "b13c215fefb9f5ae"
+      "csv_bytes": 4815,
+      "json_bytes": 11699,
+      "csv_sha256": "f8a66725498d8b98",
+      "json_sha256": "484e312d05a4ebaf"
     }
   ]
 }

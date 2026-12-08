@@ -6906,6 +6906,102 @@
     },
     {
       "ad_network": "AppLovin Exchange",
+      "adomain": "novig.com",
+      "advertiser": {
+        "brand": "Novig",
+        "domain": "novig.com",
+        "raw_brand": "Novig",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "DOP 2: Delete One Part",
+          "icon": "img/apps/store1k/android__com.playstrom.dop2.webp",
+          "platform": "android",
+          "publisher": "SayGames Ltd",
+          "receipt_file": "android_com.playstrom.dop2.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.playstrom.dop2",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & liftoff.io (shared with SDK v13 app)",
+      "brand": "Novig",
+      "buyer_dsp": "liftoff.io",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_1683287a47ad",
+      "category_id": "A1_sports_betting",
+      "category_label": "Sports Betting",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "liftoff.io",
+        "cpm_usd": 0.0129,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "liftoff.io"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + liftoff.io",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "21+",
+        "category_id": "A1_sports_betting",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "sports_betting",
+        "type_label": "Sports Betting"
+      },
+      "headline": "Novig (21+ Sports Betting) in DOP 2: Delete One Part",
+      "image_path": "img/creatives/1683287a47ad741779f7c782d6c1eacbf65dcbe5023a5ff6ef6dda44792ed8d6.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 6.4,
+        "height": 50,
+        "shape": "banner",
+        "width": 320
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 0.0129,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Novig",
+      "sha256": "1683287a47ad741779f7c782d6c1eacbf65dcbe5023a5ff6ef6dda44792ed8d6",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "inter",
+        "ad_unit_id": "49fa185d7b5d63ea",
+        "cdn_host": "cdn.liftoff-creatives.io",
+        "creative_id": "2119762",
+        "creative_sha256": "1683287a47ad741779f7c782d6c1eacbf65dcbe5023a5ff6ef6dda44792ed8d6",
+        "dsp_id": "81665",
+        "network_name": "APPLOVIN_EXCHANGE",
+        "reproduced_utc": "2026-12-08T02:36:07Z",
+        "response_sha256": "224076859acc30ab943cfd367681c9f1f9405c3178f5af442780dcbe68858d6c",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "DOP 2: Delete One Part ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for Novig.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: DOP 2: Delete One Part (SayGames Ltd; AppLovin SDK v13) · Advertiser: Novig",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won Novig (~$0.01 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
       "advertiser": {
         "brand": "Underdog Fantasy",
         "domain": null,
@@ -7242,6 +7338,16 @@
           "store_age_rating": "12+",
           "store_id": "com.oakever.arrows",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Meowdoku: Brain Puzzle Games",
+          "icon": "img/apps/store1k/ios__com.oakever.meowdoku.webp",
+          "platform": "ios",
+          "publisher": "Oakever Games",
+          "receipt_file": "ios_com.oakever.meowdoku.json",
+          "store_age_rating": "12+",
+          "store_id": "com.oakever.meowdoku",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Direct / MAX SDK v13 (shared with host app)",
@@ -7256,7 +7362,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "applovin_direct",
-        "cpm_usd": 6.7598,
+        "cpm_usd": 0.3385,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -7287,7 +7393,7 @@
         "type_id": "online_casino",
         "type_label": "Online Casino"
       },
-      "headline": "Betr (21+ Online Casino) in Mahjong Blast, ArtWorkout: Learn How to Draw, and 1 more",
+      "headline": "Betr (21+ Online Casino) in Mahjong Blast, ArtWorkout: Learn How to Draw, and 2 more",
       "image_path": "img/creatives/4e030b407ad587823a72b16dcda0a6abc49a5e4c62d2f4bf1088d9600aead872.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -7298,25 +7404,25 @@
         "width": 1080
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 6.7598,
+      "observed_cpm_usd": 0.3385,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Betr",
       "sha256": "4e030b407ad587823a72b16dcda0a6abc49a5e4c62d2f4bf1088d9600aead872",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "inter",
-        "ad_unit_id": "f3cfa76583df76cb",
+        "ad_format": "rv",
+        "ad_unit_id": "e07a6a7ddd09688a",
         "cdn_host": "res1.applovin.com",
         "creative_id": "1040653011",
         "creative_sha256": "4e030b407ad587823a72b16dcda0a6abc49a5e4c62d2f4bf1088d9600aead872",
         "network_name": "AppLovin",
-        "reproduced_utc": "2026-12-07T14:19:18Z",
-        "response_sha256": "5220f33a610ca69a2ab9c1242ded8ab96429f087bf1b4671708d60a6c2023858",
+        "reproduced_utc": "2026-12-08T02:43:47Z",
+        "response_sha256": "5b91cc5e73e881dca814f225834ff1b987539522a3800e0d95e95f7f6a0fc59a",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Mahjong Blast, ArtWorkout: Learn How to Draw, and 1 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let AppLovin Direct (Axon) buy the slot for Betr.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & AppLovin Direct (Axon) · Host App: Mahjong Blast, ArtWorkout: Learn How to Draw, and 1 more (MomWillBeProud, Nebula Games; AppLovin SDK v13) · Advertiser: Betr",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, AppLovin Direct (Axon) won Betr (~$6.76 CPM)."
+      "whats_broken": "Mahjong Blast, ArtWorkout: Learn How to Draw, and 2 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let AppLovin Direct (Axon) buy the slot for Betr.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & AppLovin Direct (Axon) · Host App: Mahjong Blast, ArtWorkout: Learn How to Draw, and 2 more (MomWillBeProud, Nebula Games; AppLovin SDK v13) · Advertiser: Betr",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, AppLovin Direct (Axon) won Betr (~$0.34 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -7557,6 +7663,16 @@
           "store_age_rating": "12+",
           "store_id": "com.nebula.mahjongtile.ios",
           "verified_chains": 10
+        },
+        {
+          "app_title": "ArtWorkout: Learn How to Draw",
+          "icon": "img/apps/store1k/ios__com.momwillbeproud.artworkout.v3.webp",
+          "platform": "ios",
+          "publisher": "MomWillBeProud",
+          "receipt_file": "ios_com.momwillbeproud.artworkout.v3.json",
+          "store_age_rating": "4+",
+          "store_id": "com.momwillbeproud.artworkout.v3",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Direct / MAX SDK v13 (shared with host app)",
@@ -7571,7 +7687,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "applovin_direct",
-        "cpm_usd": 7.1369,
+        "cpm_usd": 4.856,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -7602,7 +7718,7 @@
         "type_id": "online_casino",
         "type_label": "Online Casino"
       },
-      "headline": "Betr Social Casino (21+ Online Casino) in Vita Mahjong, Amaze GO!™, and 1 more",
+      "headline": "Betr Social Casino (21+ Online Casino) in Vita Mahjong, Amaze GO!™, and 2 more",
       "image_path": "img/creatives/a40b40fa549751dbb48c39b88efb0b1f5edb9addba0424f557dd3714ab9c69fd.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -7613,25 +7729,25 @@
         "width": 1080
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 7.1369,
+      "observed_cpm_usd": 4.856,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Betr Social Casino",
       "sha256": "a40b40fa549751dbb48c39b88efb0b1f5edb9addba0424f557dd3714ab9c69fd",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
         "ad_format": "inter",
-        "ad_unit_id": "a0e75dff4719e8ad",
+        "ad_unit_id": "d54468112743f7c5",
         "cdn_host": "res1.applovin.com",
-        "creative_id": "1040801958",
+        "creative_id": "1040801982",
         "creative_sha256": "a40b40fa549751dbb48c39b88efb0b1f5edb9addba0424f557dd3714ab9c69fd",
         "network_name": "AppLovin",
-        "reproduced_utc": "2026-12-04T12:54:42Z",
-        "response_sha256": "65ecbe53e447b2a43da975c0b8d5aa44174e5a58e86a6571a88fe2518ec14217",
+        "reproduced_utc": "2026-12-08T04:19:59Z",
+        "response_sha256": "04eb707908690c8112054eedaf44c7f46e29a2a7a63da4823c7b3683f7363da7",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Vita Mahjong, Amaze GO!™, and 1 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let AppLovin Direct (Axon) buy the slot for Betr Social Casino.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & AppLovin Direct (Axon) · Host App: Vita Mahjong, Amaze GO!™, and 1 more (Nebula Games, Oakever Games; AppLovin SDK v13) · Advertiser: Betr Social Casino",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, AppLovin Direct (Axon) won Betr Social Casino (~$7.14 CPM)."
+      "whats_broken": "Vita Mahjong, Amaze GO!™, and 2 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let AppLovin Direct (Axon) buy the slot for Betr Social Casino.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & AppLovin Direct (Axon) · Host App: Vita Mahjong, Amaze GO!™, and 2 more (MomWillBeProud, Nebula Games; AppLovin SDK v13) · Advertiser: Betr Social Casino",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, AppLovin Direct (Axon) won Betr Social Casino (~$4.86 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -23602,6 +23718,16 @@
           "store_age_rating": "4+",
           "store_id": "com.flow.cannon-ball",
           "verified_chains": 16
+        },
+        {
+          "app_title": "Meowdoku: Brain Puzzle Games",
+          "icon": "img/apps/store1k/ios__com.oakever.meowdoku.webp",
+          "platform": "ios",
+          "publisher": "Oakever Games",
+          "receipt_file": "ios_com.oakever.meowdoku.json",
+          "store_age_rating": "12+",
+          "store_id": "com.oakever.meowdoku",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Direct / MAX SDK v13 (shared with host app)",
@@ -23616,7 +23742,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "applovin_direct",
-        "cpm_usd": 0.7259,
+        "cpm_usd": 0.5027,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -23647,7 +23773,7 @@
         "type_id": "online_casino",
         "type_label": "Online Casino"
       },
-      "headline": "Lavish Luck (18+ Online Casino) in Amaze GO!™, Vita Mahjong, and 1 more",
+      "headline": "Lavish Luck (18+ Online Casino) in Amaze GO!™, Vita Mahjong, and 2 more",
       "image_path": "img/creatives/80424b6ab192d03625c8c14c1e6f2c6949c1c5dbf2d753984ab6c81ebf59195d.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -23658,25 +23784,25 @@
         "width": 300
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.7259,
+      "observed_cpm_usd": 0.5027,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Lavish Luck",
       "sha256": "80424b6ab192d03625c8c14c1e6f2c6949c1c5dbf2d753984ab6c81ebf59195d",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "inter",
-        "ad_unit_id": "68ff2be164dfe438",
+        "ad_format": "rv",
+        "ad_unit_id": "e07a6a7ddd09688a",
         "cdn_host": "img.applovin.com",
-        "creative_id": "1044547371",
+        "creative_id": "1039596888",
         "creative_sha256": "80424b6ab192d03625c8c14c1e6f2c6949c1c5dbf2d753984ab6c81ebf59195d",
         "network_name": "AppLovin",
-        "reproduced_utc": "2026-12-02T05:44:16Z",
-        "response_sha256": "654932c16313a3bc5c4b211bab01e8840d494ae8e378bdf361a55d91145f1a6a",
+        "reproduced_utc": "2026-12-08T03:46:43Z",
+        "response_sha256": "ec5f60381706bd89ae04fb93154d3baf237b59855cae2977a2c313c8ee8292e6",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Amaze GO!™, Vita Mahjong, and 1 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let AppLovin Direct (Axon) buy the slot for Lavish Luck.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & AppLovin Direct (Axon) · Host App: Amaze GO!™, Vita Mahjong, and 1 more (Flow Studio, Oakever Games; AppLovin SDK v13) · Advertiser: Lavish Luck",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, AppLovin Direct (Axon) won Lavish Luck (~$0.73 CPM)."
+      "whats_broken": "Amaze GO!™, Vita Mahjong, and 2 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let AppLovin Direct (Axon) buy the slot for Lavish Luck.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & AppLovin Direct (Axon) · Host App: Amaze GO!™, Vita Mahjong, and 2 more (Flow Studio, Oakever Games; AppLovin SDK v13) · Advertiser: Lavish Luck",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, AppLovin Direct (Axon) won Lavish Luck (~$0.50 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -33277,6 +33403,198 @@
     },
     {
       "ad_network": "AppLovin Exchange",
+      "adomain": "crypto.com",
+      "advertiser": {
+        "brand": "Crypto.com",
+        "domain": "crypto.com",
+        "raw_brand": "Crypto.com",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "BrainGain - Brain Training",
+          "icon": "img/apps/store1k/android__brain.training.games.puzzle.iq.test.logic.memory.webp",
+          "platform": "android",
+          "publisher": "AIBY Inc.",
+          "receipt_file": "android_brain.training.games.puzzle.iq.test.logic.memory.json",
+          "store_age_rating": "Everyone",
+          "store_id": "brain.training.games.puzzle.iq.test.logic.memory",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
+      "brand": "Crypto.com",
+      "buyer_dsp": "moloco.com",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_49d78ae2836c",
+      "category_id": "A12_crypto_financial",
+      "category_label": "Crypto Trading",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "moloco.com",
+        "cpm_usd": 0.0285,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "moloco.com"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + moloco.com",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "18+",
+        "category_id": "A12_crypto_financial",
+        "domain_id": "financial",
+        "domain_label": "Loans & Crypto",
+        "domain_short_label": "Loans & Crypto",
+        "severity": "high",
+        "tone": "amber",
+        "type_id": "crypto_trading",
+        "type_label": "Crypto Trading"
+      },
+      "headline": "Crypto.com (18+ Crypto Trading) in BrainGain - Brain Training",
+      "image_path": "img/creatives/49d78ae2836c26086c87d3724f28e47dffdb795825bffd57e78bc320a08bd695.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 6.4,
+        "height": 50,
+        "shape": "banner",
+        "width": 320
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 0.0285,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Crypto.com",
+      "sha256": "49d78ae2836c26086c87d3724f28e47dffdb795825bffd57e78bc320a08bd695",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "inter",
+        "ad_unit_id": "ff7cffc715375591",
+        "cdn_host": "cdn-f.adsmoloco.com",
+        "creative_id": "SyJA8tbbAxBULAH3:a:o6lU4J7flpvZzEuM",
+        "creative_sha256": "49d78ae2836c26086c87d3724f28e47dffdb795825bffd57e78bc320a08bd695",
+        "dsp_id": "111434",
+        "network_name": "APPLOVIN_EXCHANGE",
+        "reproduced_utc": "2026-12-08T03:40:18Z",
+        "response_sha256": "e77d846d20855d09dc3b7244c1e7625c88bdf74a78d3e21debc86a145ebb7f2a",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "BrainGain - Brain Training ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Crypto.com.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: BrainGain - Brain Training (AIBY Inc.; AppLovin SDK v13) · Advertiser: Crypto.com",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Crypto.com (~$0.03 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "crypto.com",
+      "advertiser": {
+        "brand": "Crypto.com",
+        "domain": "crypto.com",
+        "raw_brand": "Crypto.com",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "BrainGain - Brain Training",
+          "icon": "img/apps/store1k/android__brain.training.games.puzzle.iq.test.logic.memory.webp",
+          "platform": "android",
+          "publisher": "AIBY Inc.",
+          "receipt_file": "android_brain.training.games.puzzle.iq.test.logic.memory.json",
+          "store_age_rating": "Everyone",
+          "store_id": "brain.training.games.puzzle.iq.test.logic.memory",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
+      "brand": "Crypto.com",
+      "buyer_dsp": "moloco.com",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_0be975846b9b",
+      "category_id": "A12_crypto_financial",
+      "category_label": "Crypto Trading",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "moloco.com",
+        "cpm_usd": 0.0285,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "moloco.com"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + moloco.com",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "18+",
+        "category_id": "A12_crypto_financial",
+        "domain_id": "financial",
+        "domain_label": "Loans & Crypto",
+        "domain_short_label": "Loans & Crypto",
+        "severity": "high",
+        "tone": "amber",
+        "type_id": "crypto_trading",
+        "type_label": "Crypto Trading"
+      },
+      "headline": "Crypto.com (18+ Crypto Trading) in BrainGain - Brain Training",
+      "image_path": "img/creatives/0be975846b9b0f59ec770d3759a2b2de465a9eed00a39229fd1e0cd1fd110f65.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 6.4,
+        "height": 100,
+        "shape": "banner",
+        "width": 640
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 0.0285,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Crypto.com",
+      "sha256": "0be975846b9b0f59ec770d3759a2b2de465a9eed00a39229fd1e0cd1fd110f65",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "inter",
+        "ad_unit_id": "ff7cffc715375591",
+        "cdn_host": "cdn-f.adsmoloco.com",
+        "creative_id": "SyJA8tbbAxBULAH3:a:o6lU4J7flpvZzEuM",
+        "creative_sha256": "0be975846b9b0f59ec770d3759a2b2de465a9eed00a39229fd1e0cd1fd110f65",
+        "dsp_id": "111434",
+        "network_name": "APPLOVIN_EXCHANGE",
+        "reproduced_utc": "2026-12-08T03:40:18Z",
+        "response_sha256": "e77d846d20855d09dc3b7244c1e7625c88bdf74a78d3e21debc86a145ebb7f2a",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "BrainGain - Brain Training ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Crypto.com.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: BrainGain - Brain Training (AIBY Inc.; AppLovin SDK v13) · Advertiser: Crypto.com",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Crypto.com (~$0.03 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
       "adomain": "freecash.com",
       "advertiser": {
         "brand": "FreeCash",
@@ -37080,7 +37398,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "jampp.com",
-        "cpm_usd": 0.0486,
+        "cpm_usd": 0.0553,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -37122,7 +37440,7 @@
         "width": 640
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.0486,
+      "observed_cpm_usd": 0.0553,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Sezzle",
       "sha256": "b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2",
@@ -37130,13 +37448,13 @@
       "technical_proof": {
         "creative_id": "6860555",
         "creative_sha256": "b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2",
-        "reproduced_utc": "2026-12-08T02:17:20Z",
-        "response_sha256": "28740209c9b909c2a11870fcf2bc3bbe9992f35d71797fe84fe9a9d412377aea",
+        "reproduced_utc": "2026-12-08T04:23:31Z",
+        "response_sha256": "b1c3c10eadeb1337387d1f382c0cce5341b72e035d01e7b77cf651eefb806f07",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
       "whats_broken": "Smash Fest! and Meowdoku: Brain Puzzle Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let jampp.com buy the slot for Sezzle.",
       "who_is_responsible": "Primary Blame: AppLovin Exchange & jampp.com · Host App: Smash Fest! and Meowdoku: Brain Puzzle Games (Flow Studio, Oakever Games; AppLovin SDK v13) · Advertiser: Sezzle",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, jampp.com won Sezzle (~$0.05 CPM)."
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, jampp.com won Sezzle (~$0.06 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -41505,6 +41823,101 @@
       "ad_network": "AppLovin Exchange",
       "adomain": "",
       "advertiser": {
+        "brand": "TikTok",
+        "domain": null,
+        "raw_brand": "TikTok",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Color by Number：Coloring Games",
+          "icon": "img/apps/store1k/android__com.tfgco.apps.coloring.free.color.by.number.webp",
+          "platform": "android",
+          "publisher": "Wildlife Studios",
+          "receipt_file": "android_com.tfgco.apps.coloring.free.color.by.number.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.tfgco.apps.coloring.free.color.by.number",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & Verve (verve.com) (shared with SDK v13 app)",
+      "brand": "TikTok",
+      "buyer_dsp": "verve.com",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_102e474867b3",
+      "category_id": "A9_inappropriate_media",
+      "category_label": "Social & Shopping",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "verve.com",
+        "cpm_usd": 4.277,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "Verve"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + Verve",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "13+",
+        "category_id": "A9_inappropriate_media",
+        "domain_id": "social",
+        "domain_label": "13+ Social & Media",
+        "domain_short_label": "13+ Social",
+        "severity": "elevated",
+        "tone": "blue",
+        "type_id": "social_shopping",
+        "type_label": "Social & Shopping"
+      },
+      "headline": "TikTok (13+ Social & Shopping) in Color by Number：Coloring Games",
+      "image_path": "img/creatives/102e474867b3bc150272b0443bc25bb0da0910e213524180d05c50e3401f1c92.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 1920,
+        "shape": "portrait",
+        "width": 1080
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 4.277,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "TikTok",
+      "sha256": "102e474867b3bc150272b0443bc25bb0da0910e213524180d05c50e3401f1c92",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "inter",
+        "ad_unit_id": "d4e903808665ecbc",
+        "cdn_host": "static-content-1.smadex.com",
+        "creative_id": "adlook/kidoz/OMRZSSI2lbqJJcno238n",
+        "creative_sha256": "102e474867b3bc150272b0443bc25bb0da0910e213524180d05c50e3401f1c92",
+        "network_name": "Verve",
+        "reproduced_utc": "2026-12-08T02:40:33Z",
+        "response_sha256": "766423699f4721d01d1e8a450c5918a9275fab74273527de20847d52e23d7442",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Color by Number：Coloring Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Verve (verve.com) buy the slot for TikTok.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Verve (verve.com) · Host App: Color by Number：Coloring Games (Wildlife Studios; AppLovin SDK v13) · Advertiser: TikTok",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Verve (verve.com) won TikTok (~$4.28 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "",
+      "advertiser": {
         "brand": "TikTok Shop",
         "domain": null,
         "raw_brand": "TikTok Shop",
@@ -44227,21 +44640,21 @@
       "why_it_happened": "Decrypted traffic shows Subway Surfers, City Firefighter Heroes 3D, and 2 more routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
     }
   ],
-  "generated_utc": "2026-12-08T02:24:29Z",
+  "generated_utc": "2026-12-08T04:23:42Z",
   "policy": "verify_it_or_out_byte_for_byte",
   "schema": "kidadlens-reconciled-public-cards/2",
   "summary": {
     "distinct_apps_affected": 40,
-    "newly_caught_stage2_cards": 406,
-    "programmatic_byte_verified_cards": 409,
+    "newly_caught_stage2_cards": 410,
+    "programmatic_byte_verified_cards": 413,
     "quarantined_unverified_cards": 27,
-    "total_published_cards": 426,
+    "total_published_cards": 430,
     "virtualized_in_game_cards": 17
   },
   "taxonomy": {
     "harm_domains": [
       {
-        "count": 307,
+        "count": 308,
         "id": "gambling",
         "label": "Gambling & Casinos",
         "short_label": "Gambling",
@@ -44255,7 +44668,7 @@
         "tone": "crimson"
       },
       {
-        "count": 50,
+        "count": 52,
         "id": "financial",
         "label": "Loans & Crypto",
         "short_label": "Loans & Crypto",
@@ -44269,7 +44682,7 @@
         "tone": "plum"
       },
       {
-        "count": 34,
+        "count": 35,
         "id": "social",
         "label": "13+ Social & Media",
         "short_label": "13+ Social",
@@ -44278,7 +44691,7 @@
     ],
     "known_issues": [
       {
-        "count": 409,
+        "count": 413,
         "id": "KI-001",
         "label": "SDK v13 removed child switch",
         "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"

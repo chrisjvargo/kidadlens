@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-stories/1",
-  "generated_utc": "2026-12-08T01:48:17Z",
+  "generated_utc": "2026-12-08T04:25:05Z",
   "public_base_url": "https://chrisjvargo.com/kidadlens",
   "lead_story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
   "stories": [
@@ -2532,6 +2532,35 @@
           "network_trace_link": "network.html?card=prog_ba35cc704c8d"
         },
         {
+          "card_id": "prog_1683287a47ad",
+          "issue_id": "KI-001",
+          "brand": "Novig",
+          "category_id": "A1_sports_betting",
+          "category_label": "Sports Betting",
+          "headline": "Novig (21+ Sports Betting) in DOP 2: Delete One Part",
+          "ad_network": "AppLovin Exchange",
+          "buyer_dsp": "liftoff.io",
+          "blame_owner": "AppLovin Exchange & liftoff.io",
+          "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
+          "provenance_label": "Verified Scale Match",
+          "capture_channel": "programmatic_byte_verified",
+          "observed_cpm_usd": 0.0129,
+          "image_path": "img/creatives/1683287a47ad741779f7c782d6c1eacbf65dcbe5023a5ff6ef6dda44792ed8d6.jpg",
+          "sha256": "1683287a47ad741779f7c782d6c1eacbf65dcbe5023a5ff6ef6dda44792ed8d6",
+          "apps": [
+            {
+              "app_title": "DOP 2: Delete One Part",
+              "store_id": "com.playstrom.dop2",
+              "publisher": "SayGames Ltd",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__com.playstrom.dop2.webp"
+            }
+          ],
+          "verified_summary": "Delivered inside DOP 2: Delete One Part through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting Novig (Sports Betting) clear via buyer DSP liftoff.io (~$0.01 per 1,000 views).",
+          "findings_link": "index.html#card-prog_1683287a47ad",
+          "network_trace_link": "network.html?card=prog_1683287a47ad"
+        },
+        {
           "card_id": "prog_bbdbd60e6b3d",
           "issue_id": "KI-001",
           "brand": "Underdog Fantasy",
@@ -2645,14 +2674,14 @@
           "brand": "Betr",
           "category_id": "A2_casino_gaming",
           "category_label": "Online Casino",
-          "headline": "Betr (21+ Online Casino) in Mahjong Blast, ArtWorkout: Learn How to Draw, and 1 more",
+          "headline": "Betr (21+ Online Casino) in Mahjong Blast, ArtWorkout: Learn How to Draw, and 2 more",
           "ad_network": "AppLovin Exchange",
           "buyer_dsp": "applovin_direct",
           "blame_owner": "AppLovin Exchange & applovin_direct",
           "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
           "provenance_label": "Verified Scale Match",
           "capture_channel": "programmatic_byte_verified",
-          "observed_cpm_usd": 6.7598,
+          "observed_cpm_usd": 0.3385,
           "image_path": "img/creatives/4e030b407ad587823a72b16dcda0a6abc49a5e4c62d2f4bf1088d9600aead872.jpg",
           "sha256": "4e030b407ad587823a72b16dcda0a6abc49a5e4c62d2f4bf1088d9600aead872",
           "apps": [
@@ -2676,9 +2705,16 @@
               "publisher": "Oakever Games",
               "platform": "ios",
               "icon": "img/apps/store1k/ios__com.oakever.arrows.webp"
+            },
+            {
+              "app_title": "Meowdoku: Brain Puzzle Games",
+              "store_id": "com.oakever.meowdoku",
+              "publisher": "Oakever Games",
+              "platform": "ios",
+              "icon": "img/apps/store1k/ios__com.oakever.meowdoku.webp"
             }
           ],
-          "verified_summary": "Delivered inside Mahjong Blast, ArtWorkout: Learn How to Draw, Amaze GO!™ through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting Betr (Online Casino) clear via buyer DSP applovin_direct (~$6.76 per 1,000 views).",
+          "verified_summary": "Delivered inside Mahjong Blast, ArtWorkout: Learn How to Draw, Amaze GO!™, Meowdoku: Brain Puzzle Games through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting Betr (Online Casino) clear via buyer DSP applovin_direct (~$0.34 per 1,000 views).",
           "findings_link": "index.html#card-prog_4e030b407ad5",
           "network_trace_link": "network.html?card=prog_4e030b407ad5"
         },
@@ -2753,14 +2789,14 @@
           "brand": "Betr Social Casino",
           "category_id": "A2_casino_gaming",
           "category_label": "Online Casino",
-          "headline": "Betr Social Casino (21+ Online Casino) in Vita Mahjong, Amaze GO!™, and 1 more",
+          "headline": "Betr Social Casino (21+ Online Casino) in Vita Mahjong, Amaze GO!™, and 2 more",
           "ad_network": "AppLovin Exchange",
           "buyer_dsp": "applovin_direct",
           "blame_owner": "AppLovin Exchange & applovin_direct",
           "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
           "provenance_label": "Verified Scale Match",
           "capture_channel": "programmatic_byte_verified",
-          "observed_cpm_usd": 7.1369,
+          "observed_cpm_usd": 4.856,
           "image_path": "img/creatives/a40b40fa549751dbb48c39b88efb0b1f5edb9addba0424f557dd3714ab9c69fd.jpg",
           "sha256": "a40b40fa549751dbb48c39b88efb0b1f5edb9addba0424f557dd3714ab9c69fd",
           "apps": [
@@ -2784,9 +2820,16 @@
               "publisher": "Nebula Games",
               "platform": "ios",
               "icon": "img/apps/store1k/ios__com.nebula.mahjongtile.ios.webp"
+            },
+            {
+              "app_title": "ArtWorkout: Learn How to Draw",
+              "store_id": "com.momwillbeproud.artworkout.v3",
+              "publisher": "MomWillBeProud",
+              "platform": "ios",
+              "icon": "img/apps/store1k/ios__com.momwillbeproud.artworkout.v3.webp"
             }
           ],
-          "verified_summary": "Delivered inside Vita Mahjong, Amaze GO!™, Mahjong Blast through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting Betr Social Casino (Online Casino) clear via buyer DSP applovin_direct (~$7.14 per 1,000 views).",
+          "verified_summary": "Delivered inside Vita Mahjong, Amaze GO!™, Mahjong Blast, ArtWorkout: Learn How to Draw through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting Betr Social Casino (Online Casino) clear via buyer DSP applovin_direct (~$4.86 per 1,000 views).",
           "findings_link": "index.html#card-prog_a40b40fa5497",
           "network_trace_link": "network.html?card=prog_a40b40fa5497"
         },
@@ -7974,14 +8017,14 @@
           "brand": "Lavish Luck",
           "category_id": "A11_simulated_gambling",
           "category_label": "Online Casino",
-          "headline": "Lavish Luck (18+ Online Casino) in Amaze GO!™, Vita Mahjong, and 1 more",
+          "headline": "Lavish Luck (18+ Online Casino) in Amaze GO!™, Vita Mahjong, and 2 more",
           "ad_network": "AppLovin Exchange",
           "buyer_dsp": "applovin_direct",
           "blame_owner": "AppLovin Exchange & applovin_direct",
           "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
           "provenance_label": "Verified Scale Match",
           "capture_channel": "programmatic_byte_verified",
-          "observed_cpm_usd": 0.7259,
+          "observed_cpm_usd": 0.5027,
           "image_path": "img/creatives/80424b6ab192d03625c8c14c1e6f2c6949c1c5dbf2d753984ab6c81ebf59195d.jpg",
           "sha256": "80424b6ab192d03625c8c14c1e6f2c6949c1c5dbf2d753984ab6c81ebf59195d",
           "apps": [
@@ -8005,9 +8048,16 @@
               "publisher": "Flow Studio",
               "platform": "ios",
               "icon": "img/apps/store1k/ios__com.flow.cannon-ball.webp"
+            },
+            {
+              "app_title": "Meowdoku: Brain Puzzle Games",
+              "store_id": "com.oakever.meowdoku",
+              "publisher": "Oakever Games",
+              "platform": "ios",
+              "icon": "img/apps/store1k/ios__com.oakever.meowdoku.webp"
             }
           ],
-          "verified_summary": "Delivered inside Amaze GO!™, Vita Mahjong, Smash Fest! through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting Lavish Luck (Online Casino) clear via buyer DSP applovin_direct (~$0.73 per 1,000 views).",
+          "verified_summary": "Delivered inside Amaze GO!™, Vita Mahjong, Smash Fest!, Meowdoku: Brain Puzzle Games through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting Lavish Luck (Online Casino) clear via buyer DSP applovin_direct (~$0.50 per 1,000 views).",
           "findings_link": "index.html#card-prog_80424b6ab192",
           "network_trace_link": "network.html?card=prog_80424b6ab192"
         },
@@ -11139,14 +11189,14 @@
           "brand": "Crypto.com",
           "category_id": "A12_crypto_financial",
           "category_label": "Crypto Trading",
-          "headline": "Crypto.com (18+ Crypto Trading) in BrainGain - Brain Training",
+          "headline": "Crypto.com (18+ Crypto Trading) in BrainGain - Brain Training and Magic Sort!",
           "ad_network": "AppLovin Exchange",
           "buyer_dsp": "moloco.com",
           "blame_owner": "AppLovin Exchange & moloco.com",
           "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
           "provenance_label": "Verified Scale Match",
           "capture_channel": "programmatic_byte_verified",
-          "observed_cpm_usd": 0.036,
+          "observed_cpm_usd": 0.0473,
           "image_path": "img/creatives/b183023ec179745cbeb0cb7b03a273e1ce36c1546fd41c2cf5c0ac03281f3676.jpg",
           "sha256": "b183023ec179745cbeb0cb7b03a273e1ce36c1546fd41c2cf5c0ac03281f3676",
           "apps": [
@@ -11156,14 +11206,115 @@
               "publisher": "AIBY Inc.",
               "platform": "android",
               "icon": "img/apps/store1k/android__brain.training.games.puzzle.iq.test.logic.memory.webp"
+            },
+            {
+              "app_title": "Magic Sort!",
+              "store_id": "com.grandgames.magicsort",
+              "publisher": "Grand Games",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__com.grandgames.magicsort.webp"
             }
           ],
-          "verified_summary": "Delivered inside BrainGain - Brain Training through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting Crypto.com (Crypto Trading) clear via buyer DSP moloco.com (~$0.04 per 1,000 views).",
+          "verified_summary": "Delivered inside BrainGain - Brain Training, Magic Sort! through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting Crypto.com (Crypto Trading) clear via buyer DSP moloco.com (~$0.05 per 1,000 views).",
           "findings_link": "index.html#card-prog_b183023ec179",
           "network_trace_link": "network.html?card=prog_b183023ec179"
         },
         {
           "card_id": "prog_c16d70dbf1a6",
+          "issue_id": "KI-001",
+          "brand": "Crypto.com",
+          "category_id": "A12_crypto_financial",
+          "category_label": "Crypto Trading",
+          "headline": "Crypto.com (18+ Crypto Trading) in BrainGain - Brain Training and Magic Sort!",
+          "ad_network": "AppLovin Exchange",
+          "buyer_dsp": "moloco.com",
+          "blame_owner": "AppLovin Exchange & moloco.com",
+          "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
+          "provenance_label": "Verified Scale Match",
+          "capture_channel": "programmatic_byte_verified",
+          "observed_cpm_usd": 0.0473,
+          "image_path": "img/creatives/c16d70dbf1a676c23bb053a5cea3ab91deca28245cb6517cbece23c4f531da6a.jpg",
+          "sha256": "c16d70dbf1a676c23bb053a5cea3ab91deca28245cb6517cbece23c4f531da6a",
+          "apps": [
+            {
+              "app_title": "BrainGain - Brain Training",
+              "store_id": "brain.training.games.puzzle.iq.test.logic.memory",
+              "publisher": "AIBY Inc.",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__brain.training.games.puzzle.iq.test.logic.memory.webp"
+            },
+            {
+              "app_title": "Magic Sort!",
+              "store_id": "com.grandgames.magicsort",
+              "publisher": "Grand Games",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__com.grandgames.magicsort.webp"
+            }
+          ],
+          "verified_summary": "Delivered inside BrainGain - Brain Training, Magic Sort! through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting Crypto.com (Crypto Trading) clear via buyer DSP moloco.com (~$0.05 per 1,000 views).",
+          "findings_link": "index.html#card-prog_c16d70dbf1a6",
+          "network_trace_link": "network.html?card=prog_c16d70dbf1a6"
+        },
+        {
+          "card_id": "prog_c77d9472aea2",
+          "issue_id": "KI-001",
+          "brand": "Crypto.com",
+          "category_id": "A12_crypto_financial",
+          "category_label": "Crypto Trading",
+          "headline": "Crypto.com (18+ Crypto Trading) in Magic Sort!",
+          "ad_network": "AppLovin Exchange",
+          "buyer_dsp": "moloco.com",
+          "blame_owner": "AppLovin Exchange & moloco.com",
+          "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
+          "provenance_label": "Verified Scale Match",
+          "capture_channel": "programmatic_byte_verified",
+          "observed_cpm_usd": 0.051,
+          "image_path": "img/creatives/c77d9472aea27c168ae491654debe5fc288eb665d41836bbb4858a8fdc3cf700.jpg",
+          "sha256": "c77d9472aea27c168ae491654debe5fc288eb665d41836bbb4858a8fdc3cf700",
+          "apps": [
+            {
+              "app_title": "Magic Sort!",
+              "store_id": "com.grandgames.magicsort",
+              "publisher": "Grand Games",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__com.grandgames.magicsort.webp"
+            }
+          ],
+          "verified_summary": "Delivered inside Magic Sort! through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting Crypto.com (Crypto Trading) clear via buyer DSP moloco.com (~$0.05 per 1,000 views).",
+          "findings_link": "index.html#card-prog_c77d9472aea2",
+          "network_trace_link": "network.html?card=prog_c77d9472aea2"
+        },
+        {
+          "card_id": "prog_c5da2da33193",
+          "issue_id": "KI-001",
+          "brand": "Crypto.com",
+          "category_id": "A12_crypto_financial",
+          "category_label": "Crypto Trading",
+          "headline": "Crypto.com (18+ Crypto Trading) in Magic Sort!",
+          "ad_network": "AppLovin Exchange",
+          "buyer_dsp": "moloco.com",
+          "blame_owner": "AppLovin Exchange & moloco.com",
+          "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
+          "provenance_label": "Verified Scale Match",
+          "capture_channel": "programmatic_byte_verified",
+          "observed_cpm_usd": 0.051,
+          "image_path": "img/creatives/c5da2da33193706247a592cbe2ea21cbee1338ccec9d3686b17593574a85e4d4.jpg",
+          "sha256": "c5da2da33193706247a592cbe2ea21cbee1338ccec9d3686b17593574a85e4d4",
+          "apps": [
+            {
+              "app_title": "Magic Sort!",
+              "store_id": "com.grandgames.magicsort",
+              "publisher": "Grand Games",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__com.grandgames.magicsort.webp"
+            }
+          ],
+          "verified_summary": "Delivered inside Magic Sort! through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting Crypto.com (Crypto Trading) clear via buyer DSP moloco.com (~$0.05 per 1,000 views).",
+          "findings_link": "index.html#card-prog_c5da2da33193",
+          "network_trace_link": "network.html?card=prog_c5da2da33193"
+        },
+        {
+          "card_id": "prog_49d78ae2836c",
           "issue_id": "KI-001",
           "brand": "Crypto.com",
           "category_id": "A12_crypto_financial",
@@ -11175,9 +11326,9 @@
           "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
           "provenance_label": "Verified Scale Match",
           "capture_channel": "programmatic_byte_verified",
-          "observed_cpm_usd": 0.036,
-          "image_path": "img/creatives/c16d70dbf1a676c23bb053a5cea3ab91deca28245cb6517cbece23c4f531da6a.jpg",
-          "sha256": "c16d70dbf1a676c23bb053a5cea3ab91deca28245cb6517cbece23c4f531da6a",
+          "observed_cpm_usd": 0.0285,
+          "image_path": "img/creatives/49d78ae2836c26086c87d3724f28e47dffdb795825bffd57e78bc320a08bd695.jpg",
+          "sha256": "49d78ae2836c26086c87d3724f28e47dffdb795825bffd57e78bc320a08bd695",
           "apps": [
             {
               "app_title": "BrainGain - Brain Training",
@@ -11187,9 +11338,38 @@
               "icon": "img/apps/store1k/android__brain.training.games.puzzle.iq.test.logic.memory.webp"
             }
           ],
-          "verified_summary": "Delivered inside BrainGain - Brain Training through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting Crypto.com (Crypto Trading) clear via buyer DSP moloco.com (~$0.04 per 1,000 views).",
-          "findings_link": "index.html#card-prog_c16d70dbf1a6",
-          "network_trace_link": "network.html?card=prog_c16d70dbf1a6"
+          "verified_summary": "Delivered inside BrainGain - Brain Training through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting Crypto.com (Crypto Trading) clear via buyer DSP moloco.com (~$0.03 per 1,000 views).",
+          "findings_link": "index.html#card-prog_49d78ae2836c",
+          "network_trace_link": "network.html?card=prog_49d78ae2836c"
+        },
+        {
+          "card_id": "prog_0be975846b9b",
+          "issue_id": "KI-001",
+          "brand": "Crypto.com",
+          "category_id": "A12_crypto_financial",
+          "category_label": "Crypto Trading",
+          "headline": "Crypto.com (18+ Crypto Trading) in BrainGain - Brain Training",
+          "ad_network": "AppLovin Exchange",
+          "buyer_dsp": "moloco.com",
+          "blame_owner": "AppLovin Exchange & moloco.com",
+          "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
+          "provenance_label": "Verified Scale Match",
+          "capture_channel": "programmatic_byte_verified",
+          "observed_cpm_usd": 0.0285,
+          "image_path": "img/creatives/0be975846b9b0f59ec770d3759a2b2de465a9eed00a39229fd1e0cd1fd110f65.jpg",
+          "sha256": "0be975846b9b0f59ec770d3759a2b2de465a9eed00a39229fd1e0cd1fd110f65",
+          "apps": [
+            {
+              "app_title": "BrainGain - Brain Training",
+              "store_id": "brain.training.games.puzzle.iq.test.logic.memory",
+              "publisher": "AIBY Inc.",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__brain.training.games.puzzle.iq.test.logic.memory.webp"
+            }
+          ],
+          "verified_summary": "Delivered inside BrainGain - Brain Training through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting Crypto.com (Crypto Trading) clear via buyer DSP moloco.com (~$0.03 per 1,000 views).",
+          "findings_link": "index.html#card-prog_0be975846b9b",
+          "network_trace_link": "network.html?card=prog_0be975846b9b"
         },
         {
           "card_id": "prog_87112266ab41",
@@ -12397,7 +12577,7 @@
           "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
           "provenance_label": "Verified Scale Match",
           "capture_channel": "programmatic_byte_verified",
-          "observed_cpm_usd": 0.0539,
+          "observed_cpm_usd": 0.0553,
           "image_path": "img/creatives/b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2.jpg",
           "sha256": "b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2",
           "apps": [
@@ -12416,7 +12596,7 @@
               "icon": "img/apps/store1k/ios__com.oakever.meowdoku.webp"
             }
           ],
-          "verified_summary": "Delivered inside Smash Fest!, Meowdoku: Brain Puzzle Games through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting Sezzle (Installment Loans) clear via buyer DSP jampp.com (~$0.05 per 1,000 views).",
+          "verified_summary": "Delivered inside Smash Fest!, Meowdoku: Brain Puzzle Games through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting Sezzle (Installment Loans) clear via buyer DSP jampp.com (~$0.06 per 1,000 views).",
           "findings_link": "index.html#card-prog_b7eedb71b21c",
           "network_trace_link": "network.html?card=prog_b7eedb71b21c"
         },
@@ -13832,6 +14012,35 @@
           "network_trace_link": "network.html?card=prog_f64259d8a41b"
         },
         {
+          "card_id": "prog_102e474867b3",
+          "issue_id": "KI-001",
+          "brand": "TikTok",
+          "category_id": "A9_inappropriate_media",
+          "category_label": "Social & Shopping",
+          "headline": "TikTok (13+ Social & Shopping) in Color by Number：Coloring Games",
+          "ad_network": "AppLovin Exchange",
+          "buyer_dsp": "verve.com",
+          "blame_owner": "AppLovin Exchange & verve.com",
+          "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
+          "provenance_label": "Verified Scale Match",
+          "capture_channel": "programmatic_byte_verified",
+          "observed_cpm_usd": 4.277,
+          "image_path": "img/creatives/102e474867b3bc150272b0443bc25bb0da0910e213524180d05c50e3401f1c92.jpg",
+          "sha256": "102e474867b3bc150272b0443bc25bb0da0910e213524180d05c50e3401f1c92",
+          "apps": [
+            {
+              "app_title": "Color by Number：Coloring Games",
+              "store_id": "com.tfgco.apps.coloring.free.color.by.number",
+              "publisher": "Wildlife Studios",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__com.tfgco.apps.coloring.free.color.by.number.webp"
+            }
+          ],
+          "verified_summary": "Delivered inside Color by Number：Coloring Games through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP verve.com (~$4.28 per 1,000 views).",
+          "findings_link": "index.html#card-prog_102e474867b3",
+          "network_trace_link": "network.html?card=prog_102e474867b3"
+        },
+        {
           "card_id": "prog_c844dc1ae63c",
           "issue_id": "KI-001",
           "brand": "TikTok Shop",
@@ -14023,7 +14232,7 @@
           "brand": "TikTok Shop",
           "category_id": "A9_inappropriate_media",
           "category_label": "Social & Shopping",
-          "headline": "TikTok Shop (13+ Social & Shopping) in Real Drum electronic drums set",
+          "headline": "TikTok Shop (13+ Social & Shopping) in Real Drum electronic drums set and Tie Dye",
           "ad_network": "AppLovin Exchange",
           "buyer_dsp": "google_admob_gma",
           "blame_owner": "AppLovin Exchange & google_admob_gma",
@@ -14040,9 +14249,16 @@
               "publisher": "Kolb Apps",
               "platform": "android",
               "icon": "img/apps/store1k/android__br.com.rodrigokolb.realdrum.webp"
+            },
+            {
+              "app_title": "Tie Dye",
+              "store_id": "com.crazylabs.tie.dye.art",
+              "publisher": "CrazyLabs LTD",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__com.crazylabs.tie.dye.art.webp"
             }
           ],
-          "verified_summary": "Delivered inside Real Drum electronic drums set through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok Shop (Social & Shopping) clear via buyer DSP google_admob_gma.",
+          "verified_summary": "Delivered inside Real Drum electronic drums set, Tie Dye through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok Shop (Social & Shopping) clear via buyer DSP google_admob_gma.",
           "findings_link": "index.html#card-prog_fcceadbe80f5",
           "network_trace_link": "network.html?card=prog_fcceadbe80f5"
         },
@@ -14651,7 +14867,7 @@
           "brand": "TikTok Shop",
           "category_id": "A9_inappropriate_media",
           "category_label": "Social & Shopping",
-          "headline": "TikTok Shop (13+ Social & Shopping) in Real Drum electronic drums set",
+          "headline": "TikTok Shop (13+ Social & Shopping) in Real Drum electronic drums set and Classic Drum: play drums",
           "ad_network": "AppLovin Exchange",
           "buyer_dsp": "google_admob_gma",
           "blame_owner": "AppLovin Exchange & google_admob_gma",
@@ -14668,9 +14884,16 @@
               "publisher": "Kolb Apps",
               "platform": "android",
               "icon": "img/apps/store1k/android__br.com.rodrigokolb.realdrum.webp"
+            },
+            {
+              "app_title": "Classic Drum: play drums",
+              "store_id": "br.com.rodrigokolb.classicdrum",
+              "publisher": "Kolb Apps",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__br.com.rodrigokolb.classicdrum.webp"
             }
           ],
-          "verified_summary": "Delivered inside Real Drum electronic drums set through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok Shop (Social & Shopping) clear via buyer DSP google_admob_gma.",
+          "verified_summary": "Delivered inside Real Drum electronic drums set, Classic Drum: play drums through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok Shop (Social & Shopping) clear via buyer DSP google_admob_gma.",
           "findings_link": "index.html#card-prog_f722fcf8322b",
           "network_trace_link": "network.html?card=prog_f722fcf8322b"
         },
