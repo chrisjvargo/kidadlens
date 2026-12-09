@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-public-dataset/kidadlens_frontier_identity_assertions/1",
-  "generated_utc": "2026-12-08T22:21:41Z",
+  "generated_utc": "2026-12-09T00:23:52Z",
   "privacy_boundary": "No individual impression data are released. Like Pew Research Center's public-use files, KidAdLens withholds raw impression logs, device traces, and personally identifiable records—publishing only verified aggregate app-, creative-, network-, and auction-level datasets ready for independent replication.",
   "source": "KidAdLens — University of Colorado Boulder (CMDI / APRD)",
   "license": "CC BY 4.0 (attribution required; zero commercial ad-targeting resale)",
@@ -57,8 +57,8 @@
       "direction": "bid_request",
       "atype": "browser_device",
       "match_method_mm": "unknown",
-      "occurrences": 9689,
-      "distinct_ids_aggregate": 1065
+      "occurrences": 9705,
+      "distinct_ids_aggregate": 1069
     },
     {
       "plane": "web_benchmark",
@@ -93,8 +93,17 @@
       "direction": "bid_request",
       "atype": "in_app_device",
       "match_method_mm": "unknown",
-      "occurrences": 1167,
+      "occurrences": 1169,
       "distinct_ids_aggregate": 2
+    },
+    {
+      "plane": "web_companion",
+      "plane_label": "Kids’ Web & App Companion Sites",
+      "direction": "bid_request",
+      "atype": "browser_device",
+      "match_method_mm": "deterministic",
+      "occurrences": 488,
+      "distinct_ids_aggregate": 143
     },
     {
       "plane": "web_benchmark",
@@ -104,15 +113,6 @@
       "match_method_mm": "inference",
       "occurrences": 483,
       "distinct_ids_aggregate": 209
-    },
-    {
-      "plane": "web_companion",
-      "plane_label": "Kids’ Web & App Companion Sites",
-      "direction": "bid_request",
-      "atype": "browser_device",
-      "match_method_mm": "deterministic",
-      "occurrences": 474,
-      "distinct_ids_aggregate": 141
     },
     {
       "plane": "web_companion",
@@ -156,8 +156,8 @@
       "direction": "identity_reply",
       "atype": "person_level",
       "match_method_mm": "inference",
-      "occurrences": 294,
-      "distinct_ids_aggregate": 270
+      "occurrences": 296,
+      "distinct_ids_aggregate": 272
     },
     {
       "plane": "web_companion",
