@@ -9028,6 +9028,16 @@
           "store_age_rating": "Everyone",
           "store_id": "com.robtopx.geometrydashsubzero",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Antistress - relaxation toys",
+          "icon": "img/apps/store1k/android__com.JindoBlu.Antistress.webp",
+          "platform": "android",
+          "publisher": "JindoBlu",
+          "receipt_file": "android_com.JindoBlu.Antistress.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.JindoBlu.Antistress",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
@@ -9042,7 +9052,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "moloco.com",
-        "cpm_usd": 12.3577,
+        "cpm_usd": 6.33,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -9073,7 +9083,7 @@
         "type_id": "online_casino",
         "type_label": "Online Casino"
       },
-      "headline": "Dizzy Devil (21+ Online Casino) in ArtWorkout: Learn How to Draw, Smash Fest!, and 5 more",
+      "headline": "Dizzy Devil (21+ Online Casino) in ArtWorkout: Learn How to Draw, Smash Fest!, and 6 more",
       "image_path": "img/creatives/75f0e7a9ab667573fd4060ba7eb475b85f579fb27abb2d47b3e209a1919e8bc3.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -9084,26 +9094,26 @@
         "width": 720
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 12.3577,
+      "observed_cpm_usd": 6.33,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Dizzy Devil",
       "sha256": "75f0e7a9ab667573fd4060ba7eb475b85f579fb27abb2d47b3e209a1919e8bc3",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "rv",
-        "ad_unit_id": "d247885556493138",
+        "ad_format": "banner",
+        "ad_unit_id": "a9bb180c361ab0c9",
         "cdn_host": "cdn-f.adsmoloco.com",
         "creative_id": "ybxEDJDMB8lB3jQW:a:gj3hX612cPV62SOW",
         "creative_sha256": "75f0e7a9ab667573fd4060ba7eb475b85f579fb27abb2d47b3e209a1919e8bc3",
         "dsp_id": "111434",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-09T08:42:28Z",
-        "response_sha256": "33a22ee4d0a6654e19662f0274ee276b61fe7cf257cf459213190c6d14acf5d4",
+        "reproduced_utc": "2026-12-09T10:57:28Z",
+        "response_sha256": "5d8540cc84042c581bb5ab3b65c1c29cac846efb042a5482d418876088dfa5fe",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "ArtWorkout: Learn How to Draw, Smash Fest!, and 5 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Dizzy Devil.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: ArtWorkout: Learn How to Draw, Smash Fest!, and 5 more (Flow Studio, GamoVation; AppLovin SDK v13) · Advertiser: Dizzy Devil",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Dizzy Devil (~$12.36 CPM)."
+      "whats_broken": "ArtWorkout: Learn How to Draw, Smash Fest!, and 6 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Dizzy Devil.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: ArtWorkout: Learn How to Draw, Smash Fest!, and 6 more (Flow Studio, GamoVation; AppLovin SDK v13) · Advertiser: Dizzy Devil",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Dizzy Devil (~$6.33 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -9999,6 +10009,102 @@
       "whats_broken": "Vita Mahjong ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let AppLovin Direct (Axon) buy the slot for Jackpot Party Casino.",
       "who_is_responsible": "Primary Blame: AppLovin Exchange & AppLovin Direct (Axon) · Host App: Vita Mahjong (Vita Studio; AppLovin SDK v13) · Advertiser: Jackpot Party Casino",
       "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, AppLovin Direct (Axon) won Jackpot Party Casino (~$2.44 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "luckypandaslot.com",
+      "advertiser": {
+        "brand": "Lucky Panda Slot",
+        "domain": "luckypandaslot.com",
+        "raw_brand": "Lucky Panda Slot",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "ArtWorkout: Learn How to Draw",
+          "icon": "img/apps/store1k/ios__com.momwillbeproud.artworkout.v3.webp",
+          "platform": "ios",
+          "publisher": "MomWillBeProud",
+          "receipt_file": "ios_com.momwillbeproud.artworkout.v3.json",
+          "store_age_rating": "4+",
+          "store_id": "com.momwillbeproud.artworkout.v3",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & mintegral.com (shared with SDK v13 app)",
+      "brand": "Lucky Panda Slot",
+      "buyer_dsp": "mintegral.com",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_57003e3f4075",
+      "category_id": "A2_casino_gaming",
+      "category_label": "Online Casino",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "mintegral.com",
+        "cpm_usd": 0.8375,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "mintegral.com"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + mintegral.com",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "21+",
+        "category_id": "A2_casino_gaming",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "online_casino",
+        "type_label": "Online Casino"
+      },
+      "headline": "Lucky Panda Slot (21+ Online Casino) in ArtWorkout: Learn How to Draw",
+      "image_path": "img/creatives/57003e3f4075811915faf17c9b1e40a9b081d3d86e797b617ab0cbff2ab6f387.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 1.91,
+        "height": 627,
+        "shape": "landscape",
+        "width": 1200
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 0.8375,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Lucky Panda Slot",
+      "sha256": "57003e3f4075811915faf17c9b1e40a9b081d3d86e797b617ab0cbff2ab6f387",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "inter",
+        "ad_unit_id": "d332f3387cd69e2b",
+        "cdn_host": "assets.mintegral.com",
+        "creative_id": "2907381234",
+        "creative_sha256": "57003e3f4075811915faf17c9b1e40a9b081d3d86e797b617ab0cbff2ab6f387",
+        "dsp_id": "202570",
+        "network_name": "APPLOVIN_EXCHANGE",
+        "reproduced_utc": "2026-12-09T10:03:40Z",
+        "response_sha256": "11959ee62017abfad95e3232f57087a1e89104a7cf6cd274bd29a26da2a1707a",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "ArtWorkout: Learn How to Draw ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let mintegral.com buy the slot for Lucky Panda Slot.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & mintegral.com · Host App: ArtWorkout: Learn How to Draw (MomWillBeProud; AppLovin SDK v13) · Advertiser: Lucky Panda Slot",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, mintegral.com won Lucky Panda Slot (~$0.84 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -16812,6 +16918,16 @@
           "store_age_rating": "4+",
           "store_id": "com.grandgames.catblockjam",
           "verified_chains": 11
+        },
+        {
+          "app_title": "ArtWorkout: Learn How to Draw",
+          "icon": "img/apps/store1k/ios__com.momwillbeproud.artworkout.v3.webp",
+          "platform": "ios",
+          "publisher": "MomWillBeProud",
+          "receipt_file": "ios_com.momwillbeproud.artworkout.v3.json",
+          "store_age_rating": "4+",
+          "store_id": "com.momwillbeproud.artworkout.v3",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & mintegral.com (shared with SDK v13 app)",
@@ -16826,7 +16942,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "mintegral.com",
-        "cpm_usd": 1.1875,
+        "cpm_usd": 0.6125,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -16857,7 +16973,7 @@
         "type_id": "online_casino",
         "type_label": "Online Casino"
       },
-      "headline": "Stake.us (21+ Online Casino) in Block Out! - Color Sort Puzzle",
+      "headline": "Stake.us (21+ Online Casino) in Block Out! - Color Sort Puzzle and ArtWorkout: Learn How to Draw",
       "image_path": "img/creatives/7ffd563ffe905a50a2e809b4cc5cf18a1e14c5beb6104d01d85efcfafa466891.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -16868,26 +16984,26 @@
         "width": 320
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 1.1875,
+      "observed_cpm_usd": 0.6125,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Stake.us",
       "sha256": "7ffd563ffe905a50a2e809b4cc5cf18a1e14c5beb6104d01d85efcfafa466891",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "inter",
-        "ad_unit_id": "66636978247751eb",
+        "ad_format": "rv",
+        "ad_unit_id": "d54468112743f7c5",
         "cdn_host": "assets.mintegral.com",
-        "creative_id": "2917652386",
+        "creative_id": "2917867126",
         "creative_sha256": "7ffd563ffe905a50a2e809b4cc5cf18a1e14c5beb6104d01d85efcfafa466891",
         "dsp_id": "202570",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-06T21:11:27Z",
-        "response_sha256": "4ff6f1a0fe2a9e10ddc263fc4331d40d3785270e0714eb96b01170f02f1f5ea5",
+        "reproduced_utc": "2026-12-09T12:19:07Z",
+        "response_sha256": "478be75af5d61bc3426c00daff5ddb4ef6ba7cabdaa9f050ec790f096b602658",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Block Out! - Color Sort Puzzle ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let mintegral.com buy the slot for Stake.us.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & mintegral.com · Host App: Block Out! - Color Sort Puzzle (Grand Games; AppLovin SDK v13) · Advertiser: Stake.us",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, mintegral.com won Stake.us (~$1.19 CPM)."
+      "whats_broken": "Block Out! - Color Sort Puzzle and ArtWorkout: Learn How to Draw ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let mintegral.com buy the slot for Stake.us.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & mintegral.com · Host App: Block Out! - Color Sort Puzzle and ArtWorkout: Learn How to Draw (Grand Games, MomWillBeProud; AppLovin SDK v13) · Advertiser: Stake.us",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, mintegral.com won Stake.us (~$0.61 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -24663,6 +24779,16 @@
           "store_age_rating": "12+",
           "store_id": "com.nebula.mahjongtile.ios",
           "verified_chains": 10
+        },
+        {
+          "app_title": "ArtWorkout: Learn How to Draw",
+          "icon": "img/apps/store1k/ios__com.momwillbeproud.artworkout.v3.webp",
+          "platform": "ios",
+          "publisher": "MomWillBeProud",
+          "receipt_file": "ios_com.momwillbeproud.artworkout.v3.json",
+          "store_age_rating": "4+",
+          "store_id": "com.momwillbeproud.artworkout.v3",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & mintegral.com (shared with SDK v13 app)",
@@ -24677,7 +24803,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "mintegral.com",
-        "cpm_usd": 0.4375,
+        "cpm_usd": 0.6125,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -24708,7 +24834,7 @@
         "type_id": "online_casino",
         "type_label": "Online Casino"
       },
-      "headline": "Medusa's Gaze Slots (18+ Online Casino) in Smash Fest! and Mahjong Blast",
+      "headline": "Medusa's Gaze Slots (18+ Online Casino) in Smash Fest!, Mahjong Blast, and 1 more",
       "image_path": "img/creatives/d5b5657d242bd85c9ce6a394050cae2527bcf33d8839a109778c031a11dcf6c2.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -24719,26 +24845,26 @@
         "width": 720
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.4375,
+      "observed_cpm_usd": 0.6125,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Medusa's Gaze Slots",
       "sha256": "d5b5657d242bd85c9ce6a394050cae2527bcf33d8839a109778c031a11dcf6c2",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "rv",
-        "ad_unit_id": "7aa8b8d7f0264157",
+        "ad_format": "inter",
+        "ad_unit_id": "d54468112743f7c5",
         "cdn_host": "assets.mintegral.com",
         "creative_id": "2904819776",
         "creative_sha256": "d5b5657d242bd85c9ce6a394050cae2527bcf33d8839a109778c031a11dcf6c2",
         "dsp_id": "202570",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-08T18:10:11Z",
-        "response_sha256": "712cef3391b30f9322522b439e1687637168e21bdea78a2398ba2754cca18865",
+        "reproduced_utc": "2026-12-09T11:55:06Z",
+        "response_sha256": "35a1f3d51c92ec527100df6139f016c5692380e4d667171441fc2c805d2d722a",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Smash Fest! and Mahjong Blast ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let mintegral.com buy the slot for Medusa's Gaze Slots.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & mintegral.com · Host App: Smash Fest! and Mahjong Blast (Flow Studio, Nebula Games; AppLovin SDK v13) · Advertiser: Medusa's Gaze Slots",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, mintegral.com won Medusa's Gaze Slots (~$0.44 CPM)."
+      "whats_broken": "Smash Fest!, Mahjong Blast, and 1 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let mintegral.com buy the slot for Medusa's Gaze Slots.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & mintegral.com · Host App: Smash Fest!, Mahjong Blast, and 1 more (Flow Studio, MomWillBeProud; AppLovin SDK v13) · Advertiser: Medusa's Gaze Slots",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, mintegral.com won Medusa's Gaze Slots (~$0.61 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -33823,10 +33949,10 @@
     },
     {
       "ad_network": "AppLovin Exchange",
-      "adomain": "goldenwildreels.xin",
+      "adomain": "6757729230",
       "advertiser": {
         "brand": "Golden Wild Reels",
-        "domain": "goldenwildreels.xin",
+        "domain": "6757729230",
         "raw_brand": "Golden Wild Reels",
         "subtitle": "“Tap Here to Get $50” lure"
       },
@@ -33860,6 +33986,16 @@
           "store_age_rating": "4+",
           "store_id": "com.flow.cannon-ball",
           "verified_chains": 16
+        },
+        {
+          "app_title": "Magic Sort!",
+          "icon": "img/apps/store1k/android__com.grandgames.magicsort.webp",
+          "platform": "android",
+          "publisher": "Grand Games",
+          "receipt_file": "android_com.grandgames.magicsort.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.grandgames.magicsort",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
@@ -33874,7 +34010,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "moloco.com",
-        "cpm_usd": 3.4793,
+        "cpm_usd": 0.6112,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -33905,7 +34041,7 @@
         "type_id": "slot_cash_lure",
         "type_label": "Slot Cash Lure"
       },
-      "headline": "Golden Wild Reels (17+ Slot Cash Lure) in Amaze GO!™, Mahjong Blast, and 1 more",
+      "headline": "Golden Wild Reels (17+ Slot Cash Lure) in Amaze GO!™, Mahjong Blast, and 2 more",
       "image_path": "img/creatives/5d1fd1f4f7322ae5fc6aa680f1e3eab0f9bb0709a684bf84221149426562eaac.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -33916,26 +34052,26 @@
         "width": 320
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 3.4793,
+      "observed_cpm_usd": 0.6112,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Golden Wild Reels",
       "sha256": "5d1fd1f4f7322ae5fc6aa680f1e3eab0f9bb0709a684bf84221149426562eaac",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
         "ad_format": "inter",
-        "ad_unit_id": "dedbcf920b0a69bf",
+        "ad_unit_id": "b8c1039d06ad6432",
         "cdn_host": "cdn-f.adsmoloco.com",
-        "creative_id": "Ipo7tuJPnFSDGaNz:i:aboiT7UiipCh59jW",
+        "creative_id": "fq2Vi22s5ci0tHur:i:tiRqVKxzDI6pCKBx",
         "creative_sha256": "5d1fd1f4f7322ae5fc6aa680f1e3eab0f9bb0709a684bf84221149426562eaac",
         "dsp_id": "111434",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-03T20:32:38Z",
-        "response_sha256": "87313cc6ba3239b54ace36e981be533da6c76f6dcff75ad5b858363558988a42",
+        "reproduced_utc": "2026-12-09T11:22:05Z",
+        "response_sha256": "2357866343eaa2d4f02dee52b6f275d1265fa2fdd44eb9dcfc5af9ccbf648878",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Amaze GO!™, Mahjong Blast, and 1 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Golden Wild Reels.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Amaze GO!™, Mahjong Blast, and 1 more (Flow Studio, Nebula Games; AppLovin SDK v13) · Advertiser: Golden Wild Reels",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Golden Wild Reels (~$3.48 CPM)."
+      "whats_broken": "Amaze GO!™, Mahjong Blast, and 2 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Golden Wild Reels.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Amaze GO!™, Mahjong Blast, and 2 more (Flow Studio, Grand Games; AppLovin SDK v13) · Advertiser: Golden Wild Reels",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Golden Wild Reels (~$0.61 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -40831,7 +40967,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "jampp.com",
-        "cpm_usd": 0.0565,
+        "cpm_usd": 0.0534,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -40873,7 +41009,7 @@
         "width": 640
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.0565,
+      "observed_cpm_usd": 0.0534,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Sezzle",
       "sha256": "b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2",
@@ -40881,13 +41017,13 @@
       "technical_proof": {
         "creative_id": "6860555",
         "creative_sha256": "b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2",
-        "reproduced_utc": "2026-12-09T03:14:42Z",
-        "response_sha256": "6ff6bd308cce01e0a1347f35a5571a507895e0a6075af06b098db3cf1d8cfd36",
+        "reproduced_utc": "2026-12-09T12:16:25Z",
+        "response_sha256": "6ab20516e42a7c8c59ff36047198643c24d4b299f39d7d4550ba0cd81b7d6829",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
       "whats_broken": "Smash Fest! and Meowdoku: Brain Puzzle Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let jampp.com buy the slot for Sezzle.",
       "who_is_responsible": "Primary Blame: AppLovin Exchange & jampp.com · Host App: Smash Fest! and Meowdoku: Brain Puzzle Games (Flow Studio, Oakever Games; AppLovin SDK v13) · Advertiser: Sezzle",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, jampp.com won Sezzle (~$0.06 CPM)."
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, jampp.com won Sezzle (~$0.05 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -52164,21 +52300,21 @@
       "why_it_happened": "Decrypted traffic shows Subway Surfers, City Firefighter Heroes 3D, and 2 more routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
     }
   ],
-  "generated_utc": "2026-12-09T10:23:38Z",
+  "generated_utc": "2026-12-09T12:20:51Z",
   "policy": "verify_it_or_out_byte_for_byte",
   "schema": "kidadlens-reconciled-public-cards/2",
   "summary": {
     "distinct_apps_affected": 43,
-    "newly_caught_stage2_cards": 470,
-    "programmatic_byte_verified_cards": 473,
+    "newly_caught_stage2_cards": 471,
+    "programmatic_byte_verified_cards": 474,
     "quarantined_unverified_cards": 27,
-    "total_published_cards": 494,
+    "total_published_cards": 495,
     "virtualized_in_game_cards": 21
   },
   "taxonomy": {
     "harm_domains": [
       {
-        "count": 321,
+        "count": 322,
         "id": "gambling",
         "label": "Gambling & Casinos",
         "short_label": "Gambling",
@@ -52215,7 +52351,7 @@
     ],
     "known_issues": [
       {
-        "count": 473,
+        "count": 474,
         "id": "KI-001",
         "label": "SDK v13 removed child switch",
         "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
