@@ -41362,7 +41362,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "jampp.com",
-        "cpm_usd": 0.0534,
+        "cpm_usd": 0.0339,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -41404,7 +41404,7 @@
         "width": 640
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.0534,
+      "observed_cpm_usd": 0.0339,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Sezzle",
       "sha256": "b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2",
@@ -41412,13 +41412,13 @@
       "technical_proof": {
         "creative_id": "6860555",
         "creative_sha256": "b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2",
-        "reproduced_utc": "2026-12-09T12:16:25Z",
-        "response_sha256": "6ab20516e42a7c8c59ff36047198643c24d4b299f39d7d4550ba0cd81b7d6829",
+        "reproduced_utc": "2026-12-10T03:54:22Z",
+        "response_sha256": "7ff9a3bee784b927c4a12433213e42186a836464144fa61412585ea688f3907f",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
       "whats_broken": "Smash Fest! and Meowdoku: Brain Puzzle Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let jampp.com buy the slot for Sezzle.",
       "who_is_responsible": "Primary Blame: AppLovin Exchange & jampp.com · Host App: Smash Fest! and Meowdoku: Brain Puzzle Games (Flow Studio, Oakever Games; AppLovin SDK v13) · Advertiser: Sezzle",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, jampp.com won Sezzle (~$0.05 CPM)."
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, jampp.com won Sezzle (~$0.03 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -52228,6 +52228,16 @@
           "store_age_rating": "Everyone",
           "store_id": "com.weloadin.dessertdiy",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Word Search Explorer®",
+          "icon": "img/apps/store1k/ios__in.playsimple.wordsearch.webp",
+          "platform": "ios",
+          "publisher": "PlaySimple Games Pte Ltd",
+          "receipt_file": "ios_in.playsimple.wordsearch.json",
+          "store_age_rating": "4+",
+          "store_id": "in.playsimple.wordsearch",
+          "verified_chains": 2
         }
       ],
       "blame_owner": "AppLovin Exchange & google_admob_gma (shared with SDK v13 app)",
@@ -52273,7 +52283,7 @@
         "type_id": "social_shopping",
         "type_label": "Social & Shopping"
       },
-      "headline": "TikTok Shop (13+ Social & Shopping) in AMAZE! and Dessert DIY",
+      "headline": "TikTok Shop (13+ Social & Shopping) in AMAZE!, Dessert DIY, and 1 more",
       "image_path": "img/creatives/76d18c7d84a76f62b7f1ca3cb2dc2b1fefc2b6400dbee1f8ac7029dccc00fd00.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -52291,17 +52301,17 @@
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
         "ad_format": "interstitial_mb",
-        "ad_unit_id": "ca-app-pub-7137699734922870/5487273621",
+        "ad_unit_id": "ca-app-pub-1028832266258400/8040145267",
         "cdn_host": "tpc.googlesyndication.com",
         "creative_id": "x",
         "creative_sha256": "76d18c7d84a76f62b7f1ca3cb2dc2b1fefc2b6400dbee1f8ac7029dccc00fd00",
         "network_name": "GOOGLE_ADMOB_GMA",
-        "reproduced_utc": "2026-12-09T18:59:51Z",
-        "response_sha256": "7cfb889f7825936376916f0a66d227f7a994ace52977a4b2f317d28d1187582a",
+        "reproduced_utc": "2026-12-10T03:39:17Z",
+        "response_sha256": "52da5534ba308ea4ec900c2451304831411c7e100b7432662a3cb797ded28bce",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "AMAZE! and Dessert DIY ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: AMAZE! and Dessert DIY (CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "whats_broken": "AMAZE!, Dessert DIY, and 1 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: AMAZE!, Dessert DIY, and 1 more (CrazyLabs LTD, PlaySimple Games Pte Ltd; AppLovin SDK v13) · Advertiser: TikTok Shop",
       "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won TikTok Shop."
     },
     {
@@ -53835,7 +53845,7 @@
       "why_it_happened": "Decrypted traffic shows Subway Surfers, City Firefighter Heroes 3D, and 2 more routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
     }
   ],
-  "generated_utc": "2026-12-10T02:26:44Z",
+  "generated_utc": "2026-12-10T04:24:12Z",
   "policy": "verify_it_or_out_byte_for_byte",
   "schema": "kidadlens-reconciled-public-cards/2",
   "summary": {
