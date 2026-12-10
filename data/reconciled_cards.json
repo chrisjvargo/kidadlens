@@ -31441,6 +31441,16 @@
           "store_age_rating": "12+",
           "store_id": "com.oakever.arrows",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Magic Sort!",
+          "icon": "img/apps/store1k/android__com.grandgames.magicsort.webp",
+          "platform": "android",
+          "publisher": "Grand Games",
+          "receipt_file": "android_com.grandgames.magicsort.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.grandgames.magicsort",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
@@ -31455,7 +31465,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "moloco.com",
-        "cpm_usd": 0.465,
+        "cpm_usd": 0.1898,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -31486,7 +31496,7 @@
         "type_id": "online_casino",
         "type_label": "Online Casino"
       },
-      "headline": "Tang Luck: Casino Slots (18+ Online Casino) in Amaze GO!™",
+      "headline": "Tang Luck: Casino Slots (18+ Online Casino) in Amaze GO!™ and Magic Sort!",
       "image_path": "img/creatives/9f04faaad319f4ab452e00b66061300854660d108b36d49f831a54ac223a470e.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -31497,26 +31507,26 @@
         "width": 320
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.465,
+      "observed_cpm_usd": 0.1898,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Unknown fish-game casino",
       "sha256": "9f04faaad319f4ab452e00b66061300854660d108b36d49f831a54ac223a470e",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
         "ad_format": "inter",
-        "ad_unit_id": "3b6c5ffa998e1375",
+        "ad_unit_id": "b8c1039d06ad6432",
         "cdn_host": "cdn-f.adsmoloco.com",
         "creative_id": "BzXc5TlRKsPoBnEM:i:pk74mkgLTRzyW1Y2",
         "creative_sha256": "9f04faaad319f4ab452e00b66061300854660d108b36d49f831a54ac223a470e",
         "dsp_id": "111434",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-11-27T23:46:13Z",
-        "response_sha256": "6be35cba76b34736922ada1254f69ce92148da82df5e31cd4630885095c7d5a1",
+        "reproduced_utc": "2026-12-10T05:32:44Z",
+        "response_sha256": "12c0fb84b03a054027605458505b7e9723f6fd14f3e9d5b91fff3ef3b72d0afe",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Amaze GO!™ ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Tang Luck: Casino Slots.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Amaze GO!™ (Oakever Games; AppLovin SDK v13) · Advertiser: Tang Luck: Casino Slots",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Tang Luck: Casino Slots (~$0.47 CPM)."
+      "whats_broken": "Amaze GO!™ and Magic Sort! ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Tang Luck: Casino Slots.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Amaze GO!™ and Magic Sort! (Grand Games, Oakever Games; AppLovin SDK v13) · Advertiser: Tang Luck: Casino Slots",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Tang Luck: Casino Slots (~$0.19 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -53845,7 +53855,7 @@
       "why_it_happened": "Decrypted traffic shows Subway Surfers, City Firefighter Heroes 3D, and 2 more routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
     }
   ],
-  "generated_utc": "2026-12-10T04:24:12Z",
+  "generated_utc": "2026-12-10T06:25:55Z",
   "policy": "verify_it_or_out_byte_for_byte",
   "schema": "kidadlens-reconciled-public-cards/2",
   "summary": {
