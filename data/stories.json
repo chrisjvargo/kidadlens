@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-stories/1",
-  "generated_utc": "2026-12-10T06:26:10Z",
+  "generated_utc": "2026-12-12T12:21:40Z",
   "public_base_url": "https://chrisjvargo.com/kidadlens",
   "lead_story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
   "stories": [
@@ -3459,6 +3459,35 @@
           "verified_summary": "Delivered inside DOP 2: Delete One Part through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting House of Fun Slots (Online Casino) clear via buyer DSP liftoff.io (~$2.00 per 1,000 views).",
           "findings_link": "index.html#card-prog_4ba817206bf3",
           "network_trace_link": "network.html?card=prog_4ba817206bf3"
+        },
+        {
+          "card_id": "prog_72600a54ce51",
+          "issue_id": "KI-001",
+          "brand": "House of Fun Slots",
+          "category_id": "A2_casino_gaming",
+          "category_label": "Online Casino",
+          "headline": "House of Fun Slots (21+ Online Casino) in DOP 2: Delete One Part",
+          "ad_network": "AppLovin Exchange",
+          "buyer_dsp": "liftoff.io",
+          "blame_owner": "AppLovin Exchange & liftoff.io",
+          "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
+          "provenance_label": "Verified Scale Match",
+          "capture_channel": "programmatic_byte_verified",
+          "observed_cpm_usd": 0.6726,
+          "image_path": "img/creatives/72600a54ce5130ecd7c82fd0ede5e7bd0dc2df6d9c4dc2eba50663984c80c88e.jpg",
+          "sha256": "72600a54ce5130ecd7c82fd0ede5e7bd0dc2df6d9c4dc2eba50663984c80c88e",
+          "apps": [
+            {
+              "app_title": "DOP 2: Delete One Part",
+              "store_id": "com.playstrom.dop2",
+              "publisher": "SayGames Ltd",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__com.playstrom.dop2.webp"
+            }
+          ],
+          "verified_summary": "Delivered inside DOP 2: Delete One Part through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting House of Fun Slots (Online Casino) clear via buyer DSP liftoff.io (~$0.67 per 1,000 views).",
+          "findings_link": "index.html#card-prog_72600a54ce51",
+          "network_trace_link": "network.html?card=prog_72600a54ce51"
         },
         {
           "card_id": "prog_8fe1125aa3ef",
@@ -20383,6 +20412,35 @@
           "verified_summary": "Captured inside Preschool Learning Games Kids. Toddler app (100M+, Google Play Teacher Approved) sent Google AdMob requests with tfcd=0 (1,247 of 1,247 tagged requests) alongside persistent Google/Firebase identifiers, letting weedmaps (Cannabis) appear on screen.",
           "findings_link": "index.html#card-virt_d1c064b6829e",
           "network_trace_link": "network.html?card=virt_d1c064b6829e"
+        },
+        {
+          "card_id": "virt_934b42896036",
+          "issue_id": "KI-003",
+          "brand": "Binance",
+          "category_id": "A12_crypto_financial",
+          "category_label": "Crypto Trading",
+          "headline": "Binance (18+ Crypto Trading) in School Teacher Simulator Game",
+          "ad_network": "Liftoff",
+          "buyer_dsp": null,
+          "blame_owner": "School Teacher Simulator Game & Liftoff",
+          "fault_label": "Toddler App Sent Kids’ Flag OFF",
+          "provenance_label": "In-Game Capture",
+          "capture_channel": "virtualized_in_game",
+          "observed_cpm_usd": null,
+          "image_path": "img/creatives/934b4289603612f856299d36fa1b0af76535e1c91097de5cedf89183ef5f9cf4.jpg",
+          "sha256": "934b4289603612f856299d36fa1b0af76535e1c91097de5cedf89183ef5f9cf4",
+          "apps": [
+            {
+              "app_title": "School Teacher Simulator Game",
+              "store_id": "cm.gsmarena.school.minigames.teacher.simulator",
+              "publisher": "GSM ARENA GAMES",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__cm.gsmarena.school.minigames.teacher.simulator.webp"
+            }
+          ],
+          "verified_summary": "Captured inside School Teacher Simulator Game. Toddler app (100M+, Google Play Teacher Approved) sent Google AdMob requests with tfcd=0 (1,247 of 1,247 tagged requests) alongside persistent Google/Firebase identifiers, letting Binance (Crypto Trading) appear on screen.",
+          "findings_link": "index.html#card-virt_934b42896036",
+          "network_trace_link": "network.html?card=virt_934b42896036"
         },
         {
           "card_id": "virt_430fd3896494",

@@ -1,10 +1,10 @@
 {
   "schema": "kidadlens-public-dataset/kidadlens_frontier_consent_rates/1",
-  "generated_utc": "2026-12-10T06:46:29Z",
+  "generated_utc": "2026-12-12T12:23:15Z",
   "privacy_boundary": "No individual impression data are released. Like Pew Research Center's public-use files, KidAdLens withholds raw impression logs, device traces, and personally identifiable records—publishing only verified aggregate app-, creative-, network-, and auction-level datasets ready for independent replication.",
   "source": "KidAdLens — University of Colorado Boulder (CMDI / APRD)",
   "license": "CC BY 4.0 (attribution required; zero commercial ad-targeting resale)",
-  "row_count": 11,
+  "row_count": 12,
   "fields": [
     "plane",
     "gdpr_signal_posture",
@@ -15,50 +15,56 @@
     {
       "plane": "in_app_mobile",
       "gdpr_signal_posture": "gdpr_0",
-      "requests_observed": 1466,
-      "share_pct": 0.16
+      "requests_observed": 2207,
+      "share_pct": 0.21
+    },
+    {
+      "plane": "in_app_mobile",
+      "gdpr_signal_posture": "gdpr_1_no_tcstring",
+      "requests_observed": 2,
+      "share_pct": 0.0
     },
     {
       "plane": "in_app_mobile",
       "gdpr_signal_posture": "no_signal",
-      "requests_observed": 903767,
-      "share_pct": 99.84
+      "requests_observed": 1068068,
+      "share_pct": 99.79
     },
     {
       "plane": "web_benchmark",
       "gdpr_signal_posture": "gdpr_0",
-      "requests_observed": 114400,
-      "share_pct": 22.84
+      "requests_observed": 150058,
+      "share_pct": 22.9
     },
     {
       "plane": "web_benchmark",
       "gdpr_signal_posture": "gdpr_1_no_tcstring",
-      "requests_observed": 4796,
+      "requests_observed": 6282,
       "share_pct": 0.96
     },
     {
       "plane": "web_benchmark",
       "gdpr_signal_posture": "no_signal",
-      "requests_observed": 381608,
-      "share_pct": 76.2
+      "requests_observed": 499041,
+      "share_pct": 76.15
     },
     {
       "plane": "web_companion",
       "gdpr_signal_posture": "gdpr_0",
-      "requests_observed": 77635,
-      "share_pct": 20.78
+      "requests_observed": 105619,
+      "share_pct": 21.12
     },
     {
       "plane": "web_companion",
       "gdpr_signal_posture": "gdpr_1_no_tcstring",
-      "requests_observed": 3578,
-      "share_pct": 0.96
+      "requests_observed": 5133,
+      "share_pct": 1.03
     },
     {
       "plane": "web_companion",
       "gdpr_signal_posture": "no_signal",
-      "requests_observed": 292392,
-      "share_pct": 78.26
+      "requests_observed": 389375,
+      "share_pct": 77.86
     },
     {
       "plane": "web_kids_developer",
@@ -75,7 +81,7 @@
     {
       "plane": "web_kids_developer",
       "gdpr_signal_posture": "no_signal",
-      "requests_observed": 131152,
+      "requests_observed": 174611,
       "share_pct": 99.99
     }
   ]

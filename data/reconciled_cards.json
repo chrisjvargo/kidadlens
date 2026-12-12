@@ -9625,6 +9625,102 @@
     },
     {
       "ad_network": "AppLovin Exchange",
+      "adomain": "houseoffun.com",
+      "advertiser": {
+        "brand": "House of Fun Slots",
+        "domain": "houseoffun.com",
+        "raw_brand": "House of Fun Slots",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "DOP 2: Delete One Part",
+          "icon": "img/apps/store1k/android__com.playstrom.dop2.webp",
+          "platform": "android",
+          "publisher": "SayGames Ltd",
+          "receipt_file": "android_com.playstrom.dop2.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.playstrom.dop2",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & liftoff.io (shared with SDK v13 app)",
+      "brand": "House of Fun Slots",
+      "buyer_dsp": "liftoff.io",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_72600a54ce51",
+      "category_id": "A2_casino_gaming",
+      "category_label": "Online Casino",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "liftoff.io",
+        "cpm_usd": 0.6726,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "liftoff.io"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + liftoff.io",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "21+",
+        "category_id": "A2_casino_gaming",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "online_casino",
+        "type_label": "Online Casino"
+      },
+      "headline": "House of Fun Slots (21+ Online Casino) in DOP 2: Delete One Part",
+      "image_path": "img/creatives/72600a54ce5130ecd7c82fd0ede5e7bd0dc2df6d9c4dc2eba50663984c80c88e.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 1920,
+        "shape": "portrait",
+        "width": 1080
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 0.6726,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "House of Fun Slots",
+      "sha256": "72600a54ce5130ecd7c82fd0ede5e7bd0dc2df6d9c4dc2eba50663984c80c88e",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "banner",
+        "ad_unit_id": "aa32fc7886f9707e",
+        "cdn_host": "cdn.liftoff-creatives.io",
+        "creative_id": "2236477",
+        "creative_sha256": "72600a54ce5130ecd7c82fd0ede5e7bd0dc2df6d9c4dc2eba50663984c80c88e",
+        "dsp_id": "81665",
+        "network_name": "APPLOVIN_EXCHANGE",
+        "reproduced_utc": "2026-12-10T06:10:50Z",
+        "response_sha256": "63fb6c910c103308e6ac40d2b9a6062e1f176ef55481db8b0fe2f993eb9bfe54",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "DOP 2: Delete One Part ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for House of Fun Slots.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: DOP 2: Delete One Part (SayGames Ltd; AppLovin SDK v13) · Advertiser: House of Fun Slots",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won House of Fun Slots (~$0.67 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
       "adomain": "i.jeulover.com",
       "advertiser": {
         "brand": "Jackpot Crazy-Veg...",
@@ -41718,6 +41814,91 @@
       "why_it_happened": "Decrypted traffic shows Subway Surfers routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
     },
     {
+      "ad_network": "Liftoff",
+      "advertiser": {
+        "brand": "Binance",
+        "domain": null,
+        "raw_brand": "Binance",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "School Teacher Simulator Game",
+          "icon": "img/apps/store1k/android__cm.gsmarena.school.minigames.teacher.simulator.webp",
+          "platform": "android",
+          "publisher": "GSM ARENA GAMES",
+          "receipt_file": "android_cm.gsmarena.school.minigames.teacher.simulator.json",
+          "store_age_rating": "Everyone",
+          "store_id": "cm.gsmarena.school.minigames.teacher.simulator",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "School Teacher Simulator Game & Liftoff",
+      "brand": "Binance",
+      "buyer_dsp": null,
+      "byte_verified": true,
+      "capture_channel": "virtualized_in_game",
+      "card_id": "virt_934b42896036",
+      "category_id": "A12_crypto_financial",
+      "category_label": "Crypto Trading",
+      "coppa_fault_class": "false_or_missing_flag_by_app",
+      "coppa_signal_badge": "Safety Guardrail Broken",
+      "delivery": {
+        "buyer_dsp": null,
+        "cpm_usd": null,
+        "exchange": "Liftoff",
+        "exchange_short": "Liftoff",
+        "mediation": null,
+        "route_tokens": [
+          "Liftoff"
+        ]
+      },
+      "failure": {
+        "code": "GUARDRAIL_BROKEN",
+        "fault_class": "false_or_missing_flag_by_app",
+        "known_issue_id": "KI-003",
+        "known_issue_label": "Known Issue #3 · Google AdMob Child Flags & Tracker Leaks",
+        "responsible_short": "GSM ARENA GAMES + Liftoff",
+        "short_label": "Child-safety flag missing",
+        "story_slug": "story-003-toddler-apps-google-admob-child-flags",
+        "wire_fact": "No child-directed flag on wire"
+      },
+      "harm": {
+        "age_gate": "18+",
+        "category_id": "A12_crypto_financial",
+        "domain_id": "financial",
+        "domain_label": "Loans & Crypto",
+        "domain_short_label": "Loans & Crypto",
+        "severity": "high",
+        "tone": "amber",
+        "type_id": "crypto_trading",
+        "type_label": "Crypto Trading"
+      },
+      "headline": "Binance (18+ Crypto Trading) in School Teacher Simulator Game",
+      "image_path": "img/creatives/934b4289603612f856299d36fa1b0af76535e1c91097de5cedf89183ef5f9cf4.jpg",
+      "known_issue_id": "KI-003",
+      "known_issue_label": "Known Issue #3 · Google AdMob Child Flags & Tracker Leaks",
+      "media": {
+        "aspect_ratio": 1.91,
+        "height": 627,
+        "shape": "landscape",
+        "width": 1200
+      },
+      "observed_cpm_usd": null,
+      "provenance_label": "In-Game Capture",
+      "raw_brand": "Binance",
+      "sha256": "934b4289603612f856299d36fa1b0af76535e1c91097de5cedf89183ef5f9cf4",
+      "story_slug": "story-003-toddler-apps-google-admob-child-flags",
+      "technical_proof": {
+        "creative_sha256": "934b4289603612f856299d36fa1b0af76535e1c91097de5cedf89183ef5f9cf4",
+        "verification_method": "Virtualized device screen capture + Stage 1/2 byte-identical pipe receipt",
+        "verified_chains_count": 25
+      },
+      "whats_broken": "School Teacher Simulator Game did not enforce a working kids’ safety flag on its Liftoff ad slot.",
+      "who_is_responsible": "App: School Teacher Simulator Game (GSM ARENA GAMES) · Ad Broker: Liftoff · Advertiser: Binance",
+      "why_it_happened": "An automated ad auction delivered Binance (crypto trading) inside School Teacher Simulator Game."
+    },
+    {
       "ad_network": "Google",
       "advertiser": {
         "brand": "Chase Slate",
@@ -53855,21 +54036,21 @@
       "why_it_happened": "Decrypted traffic shows Subway Surfers, City Firefighter Heroes 3D, and 2 more routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
     }
   ],
-  "generated_utc": "2026-12-10T06:25:55Z",
+  "generated_utc": "2026-12-12T12:19:28Z",
   "policy": "verify_it_or_out_byte_for_byte",
   "schema": "kidadlens-reconciled-public-cards/2",
   "summary": {
     "distinct_apps_affected": 44,
-    "newly_caught_stage2_cards": 478,
-    "programmatic_byte_verified_cards": 481,
+    "newly_caught_stage2_cards": 479,
+    "programmatic_byte_verified_cards": 482,
     "quarantined_unverified_cards": 27,
-    "total_published_cards": 502,
-    "virtualized_in_game_cards": 21
+    "total_published_cards": 504,
+    "virtualized_in_game_cards": 22
   },
   "taxonomy": {
     "harm_domains": [
       {
-        "count": 324,
+        "count": 325,
         "id": "gambling",
         "label": "Gambling & Casinos",
         "short_label": "Gambling",
@@ -53883,7 +54064,7 @@
         "tone": "crimson"
       },
       {
-        "count": 67,
+        "count": 68,
         "id": "financial",
         "label": "Loans & Crypto",
         "short_label": "Loans & Crypto",
@@ -53906,7 +54087,7 @@
     ],
     "known_issues": [
       {
-        "count": 481,
+        "count": 482,
         "id": "KI-001",
         "label": "SDK v13 removed child switch",
         "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
@@ -53918,7 +54099,7 @@
         "story_slug": "story-002-unity-levelplay-non-coppa-routing"
       },
       {
-        "count": 11,
+        "count": 12,
         "id": "KI-003",
         "label": "Child-safety flag missing",
         "story_slug": "story-003-toddler-apps-google-admob-child-flags"

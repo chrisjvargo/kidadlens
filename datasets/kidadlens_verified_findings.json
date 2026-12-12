@@ -1,10 +1,10 @@
 {
   "schema": "kidadlens-public-dataset/kidadlens_verified_findings/1",
-  "generated_utc": "2026-12-10T06:46:29Z",
+  "generated_utc": "2026-12-12T12:23:15Z",
   "privacy_boundary": "No individual impression data are released. Like Pew Research Center's public-use files, KidAdLens withholds raw impression logs, device traces, and personally identifiable records—publishing only verified aggregate app-, creative-, network-, and auction-level datasets ready for independent replication.",
   "source": "KidAdLens — University of Colorado Boulder (CMDI / APRD)",
   "license": "CC BY 4.0 (attribution required; zero commercial ad-targeting resale)",
-  "row_count": 502,
+  "row_count": 504,
   "fields": [
     "card_id",
     "known_issue_id",
@@ -2084,6 +2084,27 @@
       "measured_cpm_usd": 1.9973,
       "verification_channel": "Verified Scale Match",
       "creative_sha256_prefix": "4ba817206bf39a24"
+    },
+    {
+      "card_id": "prog_72600a54ce51",
+      "known_issue_id": "KI-001",
+      "brand": "House of Fun Slots",
+      "advertiser_domain": "houseoffun.com",
+      "harm_domain": "Gambling & Casinos",
+      "category": "Online Casino",
+      "age_gate": "21+",
+      "severity": "critical",
+      "apps_observed": "DOP 2: Delete One Part",
+      "platforms": "android",
+      "store_age_ratings": "Everyone",
+      "ad_exchange": "AppLovin Exchange",
+      "buyer_dsp": "liftoff.io",
+      "mediation_sdk": "AppLovin MAX v13",
+      "failure_mechanism": "SDK v13 removed child switch",
+      "responsible_party_short": "AppLovin + liftoff.io",
+      "measured_cpm_usd": 0.6726,
+      "verification_channel": "Verified Scale Match",
+      "creative_sha256_prefix": "72600a54ce5130ec"
     },
     {
       "card_id": "prog_8fe1125aa3ef",
@@ -8510,6 +8531,27 @@
       "measured_cpm_usd": null,
       "verification_channel": "In-Game Capture",
       "creative_sha256_prefix": "5a9d1b52053d0333"
+    },
+    {
+      "card_id": "virt_934b42896036",
+      "known_issue_id": "KI-003",
+      "brand": "Binance",
+      "advertiser_domain": "",
+      "harm_domain": "Loans & Crypto",
+      "category": "Crypto Trading",
+      "age_gate": "18+",
+      "severity": "high",
+      "apps_observed": "School Teacher Simulator Game",
+      "platforms": "android",
+      "store_age_ratings": "Everyone",
+      "ad_exchange": "Liftoff",
+      "buyer_dsp": null,
+      "mediation_sdk": null,
+      "failure_mechanism": "Child-safety flag missing",
+      "responsible_party_short": "GSM ARENA GAMES + Liftoff",
+      "measured_cpm_usd": null,
+      "verification_channel": "In-Game Capture",
+      "creative_sha256_prefix": "934b4289603612f8"
     },
     {
       "card_id": "virt_79fd94fce7b2",
