@@ -421,6 +421,69 @@
       return;
     }
 
+    if (story.apps_table_kind === "buyer_dsps" || story.apps_table_kind === "loophole_categories" || story.apps_table_kind === "frontier_lakehouse") {
+      var kindMeta = {
+        buyer_dsps: {
+          heading: "Top Kids’ Games Targeted by Big-3 Buyer DSPs",
+          intro: "Highest-volume audited kids’ apps receiving byte-verified adult ads from Moloco, Liftoff, Verve, AdMob-on-MAX, and Mintegral.",
+          col3: "Verified Volume",
+          col4: "Buyer DSP Mix",
+          col5: "Sample Byte-Verified Captures"
+        },
+        loophole_categories: {
+          heading: "Top Kids’ Games Hit by Sweepstakes, Crypto & THC Creatives",
+          intro: "Audited children’s and family apps receiving regulated gambling/sweepstakes, crypto, and cannabis/THC ads.",
+          col3: "Verified Volume",
+          col4: "Delivery Rail Mix",
+          col5: "Sample Regulated Captures"
+        },
+        frontier_lakehouse: {
+          heading: "In-App Mobile Kids’ Games Audited in Deep Frontier Planes",
+          intro: "Representative in-app mobile targets (reported strictly separately from web-companion &amp; benchmark probes).",
+          col3: "Verified Volume",
+          col4: "Measured Telemetry Context",
+          col5: "Linked Findings"
+        }
+      }[story.apps_table_kind];
+      if (heading) heading.textContent = kindMeta.heading;
+      if (intro) intro.innerHTML = kindMeta.intro;
+      if (thead) {
+        thead.innerHTML =
+          "<tr>" +
+            "<th>App &amp; Publisher</th>" +
+            "<th>Store Age Rating</th>" +
+            "<th>" + kindMeta.col3 + "</th>" +
+            "<th>" + kindMeta.col4 + "</th>" +
+            "<th>" + kindMeta.col5 + "</th>" +
+          "</tr>";
+      }
+      tbody.innerHTML = apps.map(function (app) {
+        var ratingClass = app.age_pill_tone === "4plus" ? "kl-age-4plus" : "kl-age-12plus";
+        var iconHtml = app.icon
+          ? '<img class="kl-app-icon" src="' + esc(app.icon) + '" alt="" width="34" height="34" />'
+          : '<span class="kl-app-icon kl-app-icon-fallback" aria-hidden="true">' + esc((app.title || "?").charAt(0).toUpperCase()) + "</span>";
+        var adsHtml = (app.verified_high_risk_ads || []).slice(0, 3).map(function (ad) {
+          return "<li>" + esc(ad) + "</li>";
+        }).join("");
+        return (
+          "<tr>" +
+            '<td><div class="kl-app-chip">' +
+              iconHtml +
+              '<div class="kl-app-chip-text">' +
+                '<span class="kl-app-chip-name">' + esc(app.title) + "</span>" +
+                '<span class="kl-app-chip-pub">' + esc(app.publisher) + " · <code>" + esc(app.bundle_id) + "</code></span>" +
+              "</div>" +
+            "</div></td>" +
+            '<td><span class="kl-age-pill ' + ratingClass + '">' + esc(app.age_rating_display || app.apple_age_rating || "") + "</span></td>" +
+            '<td><span class="kl-num">' + esc(app.sdk_display || "—") + "</span></td>" +
+            '<td style="font-size:0.81rem;color:var(--ink-muted);">' + esc(app.wire_posture || "—") + "</td>" +
+            '<td><ul style="margin:0;padding-left:1.05rem;font-size:0.82rem;color:var(--ink-muted);display:grid;gap:0.22rem;">' + adsHtml + "</ul></td>" +
+          "</tr>"
+        );
+      }).join("");
+      return;
+    }
+
     if (heading) heading.textContent = "Audited Games & Verified App Store Age Ratings";
     if (intro) {
       intro.innerHTML =
@@ -488,6 +551,15 @@
       } else if (story.issue_id === "KI-003") {
         intro.innerHTML =
           "Byte-verified in-app captures delivered via Google AdMob inside Piano Kids (flag set OFF) and Subway Surfers child mode (child flags set ON).";
+      } else if (story.issue_id === "KI-004") {
+        intro.innerHTML =
+          "Byte-verified adult ad captures purchased by Moloco, Liftoff, Verve, Google AdMob-on-MAX, and Mintegral inside audited kids’ games.";
+      } else if (story.issue_id === "KI-005") {
+        intro.innerHTML =
+          "Byte-verified sweepstakes sportsbook, social-casino, crypto, and hemp-THC ad captures slipping past kids’ app category blocks.";
+      } else if (story.issue_id === "KI-006") {
+        intro.innerHTML =
+          "Representative in-app mobile captures from audited kids’ games (strictly separated from Deep Frontier companion-web telemetry).";
       } else {
         intro.innerHTML =
           "Byte-verified ad captures linked to AppLovin Exchange and DSP buyers (<code>aarki.com</code>, <code>smadex.com</code>, <code>moloco.com</code>, <code>jampp.com</code>).";
@@ -602,7 +674,7 @@
 
     if (devHead && dev.title) devHead.textContent = dev.title;
     if (devDesc && dev.description) devDesc.textContent = dev.description;
-    if (devLbl) devLbl.textContent = story.story_number === 2 ? "Select Recipient" : "Select Audited Game";
+    if (devLbl) devLbl.textContent = (story.story_number === 2 || story.story_number >= 4) ? "Select Recipient" : "Select Audited Game";
 
     function updateDevTemplate() {
       if (!devSelect || !devTa || !devApps.length) return;
@@ -675,7 +747,7 @@
     if (!host) return;
     var add = story.researcher_addendum || {};
     var isUnity = add.kind === "unity_levelplay";
-    var isAdMob = add.kind === "google_admob";
+    var isAdMob = add.kind === "google_admob" || add.kind === "buyer_dsps" || add.kind === "loophole_categories" || add.kind === "frontier_lakehouse";
 
     var armsRows = (add.arms_table || []).map(function (r) {
       if (isUnity || isAdMob) {
@@ -774,7 +846,7 @@
       var isPublished = iss.status === "published_story";
       var pillClass = isPublished ? "kl-issue-pill" : "kl-issue-pill is-upcoming";
       var cardClass = iss.severity === "critical" ? "kl-issue-card is-critical" : "kl-issue-card";
-      var storyLabel = iss.issue_id === "KI-003" ? "Read Story #3 ↑" : (iss.issue_id === "KI-002" ? "Read Story #2 ↑" : "Read Story #1 ↑");
+      var _nMatch = String(iss.issue_id || "").match(/KI-0*(\d+)/); var storyLabel = "Read Story #" + (_nMatch ? _nMatch[1] : "1") + " ↑";
       var cta = isPublished
         ? '<a class="kl-btn-primary kl-switch-story-link" data-story-slug="' + esc(iss.story_slug) + '" href="#' + esc(iss.story_slug) + '">' + storyLabel + "</a>"
         : '<a class="kl-btn-secondary" href="alerts.html">Get Alerted When Story Publishes →</a>';
