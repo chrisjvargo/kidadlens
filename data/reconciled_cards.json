@@ -11848,6 +11848,111 @@
     },
     {
       "ad_network": "AppLovin Exchange",
+      "adomain": "",
+      "advertiser": {
+        "brand": "Monopoly Slots",
+        "domain": null,
+        "raw_brand": "Monopoly Slots",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Hello Kitty Friends",
+          "icon": "img/apps/store1k/android__com.SuperAwesome.HelloKittyFriends.webp",
+          "platform": "android",
+          "publisher": "Super Awesome Inc.",
+          "receipt_file": "android_com.SuperAwesome.HelloKittyFriends.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.SuperAwesome.HelloKittyFriends",
+          "verified_chains": 25
+        },
+        {
+          "app_title": "Tile Club - Match Puzzle Games",
+          "icon": "img/apps/store1k/android__com.gamovation.tileclub.webp",
+          "platform": "android",
+          "publisher": "GamoVation",
+          "receipt_file": "android_com.gamovation.tileclub.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.gamovation.tileclub",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & Verve (verve.com) (shared with SDK v13 app)",
+      "brand": "Monopoly Slots",
+      "buyer_dsp": "verve.com",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_f36a5affc6c3",
+      "category_id": "A2_casino_gaming",
+      "category_label": "Online Casino",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "verve.com",
+        "cpm_usd": 8.138,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "Verve"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + Verve",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "21+",
+        "category_id": "A2_casino_gaming",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "online_casino",
+        "type_label": "Online Casino"
+      },
+      "headline": "Monopoly Slots (21+ Online Casino) in Hello Kitty Friends and Tile Club - Match Puzzle Games",
+      "image_path": "img/creatives/f36a5affc6c350bab4ecfe102e6103c906015c37c5d4ed13d3c5e587866f99b4.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 1920,
+        "shape": "portrait",
+        "width": 1080
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 8.138,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Monopoly Slots",
+      "sha256": "f36a5affc6c350bab4ecfe102e6103c906015c37c5d4ed13d3c5e587866f99b4",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "banner",
+        "ad_unit_id": "35e1ebb9bf5b3df5",
+        "cdn_host": "cdn-f.adsmoloco.com",
+        "creative_id": "2228447",
+        "creative_sha256": "f36a5affc6c350bab4ecfe102e6103c906015c37c5d4ed13d3c5e587866f99b4",
+        "network_name": "Verve",
+        "reproduced_utc": "2026-12-13T12:20:09Z",
+        "response_sha256": "3a89ac0c00eebd3b5943d4bc8ca722aecde85d6aa3a1f845697f452224ecc73a",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Hello Kitty Friends and Tile Club - Match Puzzle Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Verve (verve.com) buy the slot for Monopoly Slots.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Verve (verve.com) · Host App: Hello Kitty Friends and Tile Club - Match Puzzle Games (GamoVation, Super Awesome Inc.; AppLovin SDK v13) · Advertiser: Monopoly Slots",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Verve (verve.com) won Monopoly Slots (~$8.14 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
       "adomain": "playstudios.com",
       "advertiser": {
         "brand": "My Vegas Slots",
@@ -11885,6 +11990,16 @@
           "store_age_rating": "Everyone",
           "store_id": "com.alexp.eyemix",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Zoo - Happy Animals",
+          "icon": "img/apps/store1k/android__su.canoe.zoo.elephant.webp",
+          "platform": "android",
+          "publisher": "SayGames Ltd",
+          "receipt_file": "android_su.canoe.zoo.elephant.json",
+          "store_age_rating": "Everyone",
+          "store_id": "su.canoe.zoo.elephant",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
@@ -11899,7 +12014,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "moloco.com",
-        "cpm_usd": 5.994,
+        "cpm_usd": 2.175,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -11930,7 +12045,7 @@
         "type_id": "online_casino",
         "type_label": "Online Casino"
       },
-      "headline": "My Vegas Slots (21+ Online Casino) in Tile Club - Match Puzzle Games, Cooking Rage - Restaurant Game, and 1 more",
+      "headline": "My Vegas Slots (21+ Online Casino) in Tile Club - Match Puzzle Games, Cooking Rage - Restaurant Game, and 2 more",
       "image_path": "img/creatives/0c11322ee0f3c8714bf92bd4b251ece3b460d8270987ff7d3e182faafabf34de.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -11941,26 +12056,26 @@
         "width": 1080
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 5.994,
+      "observed_cpm_usd": 2.175,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "My Vegas Slots",
       "sha256": "0c11322ee0f3c8714bf92bd4b251ece3b460d8270987ff7d3e182faafabf34de",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "banner",
-        "ad_unit_id": "b0acf5d5ca43efe2",
+        "ad_format": "rv",
+        "ad_unit_id": "669abbb06446a57e",
         "cdn_host": "cdn-f.adsmoloco.com",
         "creative_id": "ybxEDJDMB8lB3jQW:a:InZ0WmfQPm5NCduv",
         "creative_sha256": "0c11322ee0f3c8714bf92bd4b251ece3b460d8270987ff7d3e182faafabf34de",
         "dsp_id": "111434",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-13T08:51:13Z",
-        "response_sha256": "247da5f8902c126dd01b34856c76186837dc387448b4f1a03b2d7591f87108aa",
+        "reproduced_utc": "2026-12-13T12:24:41Z",
+        "response_sha256": "f0a1b782bf10cfc4bcba06c44d9ccb2ad108f4f65f85efe9f370ff2e1325a17e",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Tile Club - Match Puzzle Games, Cooking Rage - Restaurant Game, and 1 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for My Vegas Slots.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Tile Club - Match Puzzle Games, Cooking Rage - Restaurant Game, and 1 more (CrazyLabs LTD, Famobi Plus; AppLovin SDK v13) · Advertiser: My Vegas Slots",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won My Vegas Slots (~$5.99 CPM)."
+      "whats_broken": "Tile Club - Match Puzzle Games, Cooking Rage - Restaurant Game, and 2 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for My Vegas Slots.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Tile Club - Match Puzzle Games, Cooking Rage - Restaurant Game, and 2 more (CrazyLabs LTD, Famobi Plus; AppLovin SDK v13) · Advertiser: My Vegas Slots",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won My Vegas Slots (~$2.17 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -12077,6 +12192,16 @@
           "store_age_rating": "Everyone",
           "store_id": "brain.training.games.puzzle.iq.test.logic.memory",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Eye Color Mix",
+          "icon": "img/apps/store1k/android__com.alexp.eyemix.webp",
+          "platform": "android",
+          "publisher": "CrazyLabs LTD",
+          "receipt_file": "android_com.alexp.eyemix.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.alexp.eyemix",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
@@ -12091,7 +12216,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "moloco.com",
-        "cpm_usd": 0.7597,
+        "cpm_usd": 5.3483,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -12122,7 +12247,7 @@
         "type_id": "online_casino",
         "type_label": "Online Casino"
       },
-      "headline": "My Vegas Slots (21+ Online Casino) in BrainGain - Brain Training",
+      "headline": "My Vegas Slots (21+ Online Casino) in BrainGain - Brain Training and Eye Color Mix",
       "image_path": "img/creatives/52b9a86351d014aba5d891eb9069025249f23bc81fee476e786691a9943e033b.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -12133,26 +12258,26 @@
         "width": 320
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.7597,
+      "observed_cpm_usd": 5.3483,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "My Vegas Slots",
       "sha256": "52b9a86351d014aba5d891eb9069025249f23bc81fee476e786691a9943e033b",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "inter",
-        "ad_unit_id": "760e8da2c52dd60f",
+        "ad_format": "banner",
+        "ad_unit_id": "513c71027e684ccd",
         "cdn_host": "cdn-f.adsmoloco.com",
         "creative_id": "ybxEDJDMB8lB3jQW:a:mGTMXtpeMPMHWsp0",
         "creative_sha256": "52b9a86351d014aba5d891eb9069025249f23bc81fee476e786691a9943e033b",
         "dsp_id": "111434",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-05T11:47:38Z",
-        "response_sha256": "21903aaa5646abebcec83b23cd096dc889b7dd9b26e186bed17a28113b718351",
+        "reproduced_utc": "2026-12-13T11:49:38Z",
+        "response_sha256": "a250516cdf5a2fc64c1ee574705998f719af946af7153dce0a72c645c9479497",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "BrainGain - Brain Training ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for My Vegas Slots.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: BrainGain - Brain Training (AIBY Inc.; AppLovin SDK v13) · Advertiser: My Vegas Slots",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won My Vegas Slots (~$0.76 CPM)."
+      "whats_broken": "BrainGain - Brain Training and Eye Color Mix ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for My Vegas Slots.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: BrainGain - Brain Training and Eye Color Mix (AIBY Inc., CrazyLabs LTD; AppLovin SDK v13) · Advertiser: My Vegas Slots",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won My Vegas Slots (~$5.35 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -12743,6 +12868,16 @@
           "store_age_rating": "Everyone",
           "store_id": "com.alexp.eyemix",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Geometry Dash SubZero",
+          "icon": "img/apps/store1k/android__com.robtopx.geometrydashsubzero.webp",
+          "platform": "android",
+          "publisher": "RobTop Games",
+          "receipt_file": "android_com.robtopx.geometrydashsubzero.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.robtopx.geometrydashsubzero",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
@@ -12757,7 +12892,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "moloco.com",
-        "cpm_usd": 4.6905,
+        "cpm_usd": 3.3607,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -12788,7 +12923,7 @@
         "type_id": "online_casino",
         "type_label": "Online Casino"
       },
-      "headline": "My Vegas Slots (21+ Online Casino) in Tile Club - Match Puzzle Games, BrainGain - Brain Training, and 2 more",
+      "headline": "My Vegas Slots (21+ Online Casino) in Tile Club - Match Puzzle Games, BrainGain - Brain Training, and 3 more",
       "image_path": "img/creatives/a91224bab40de75f2fe6e502cd2c96240d206cf8f8821615748b4cde85b31ae3.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -12799,26 +12934,26 @@
         "width": 1080
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 4.6905,
+      "observed_cpm_usd": 3.3607,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "My Vegas Slots",
       "sha256": "a91224bab40de75f2fe6e502cd2c96240d206cf8f8821615748b4cde85b31ae3",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
         "ad_format": "inter",
-        "ad_unit_id": "b0acf5d5ca43efe2",
+        "ad_unit_id": "d247885556493138",
         "cdn_host": "cdn-f.adsmoloco.com",
         "creative_id": "ybxEDJDMB8lB3jQW:a:D5k4cvUxIZj7gnon",
         "creative_sha256": "a91224bab40de75f2fe6e502cd2c96240d206cf8f8821615748b4cde85b31ae3",
         "dsp_id": "111434",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-13T08:56:12Z",
-        "response_sha256": "955e4a54f2daa3544ac4f798430893c1ded28dce526011c340482b5541e7906f",
+        "reproduced_utc": "2026-12-13T11:57:25Z",
+        "response_sha256": "47a6201a72b83d547e55295aa62ad3d53b91a630db2fe03c768dfb0a031ab1d5",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Tile Club - Match Puzzle Games, BrainGain - Brain Training, and 2 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for My Vegas Slots.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Tile Club - Match Puzzle Games, BrainGain - Brain Training, and 2 more (AIBY Inc., CrazyLabs LTD; AppLovin SDK v13) · Advertiser: My Vegas Slots",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won My Vegas Slots (~$4.69 CPM)."
+      "whats_broken": "Tile Club - Match Puzzle Games, BrainGain - Brain Training, and 3 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for My Vegas Slots.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Tile Club - Match Puzzle Games, BrainGain - Brain Training, and 3 more (AIBY Inc., CrazyLabs LTD; AppLovin SDK v13) · Advertiser: My Vegas Slots",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won My Vegas Slots (~$3.36 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -13031,6 +13166,16 @@
           "store_age_rating": "Everyone",
           "store_id": "brain.training.games.puzzle.iq.test.logic.memory",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Eye Color Mix",
+          "icon": "img/apps/store1k/android__com.alexp.eyemix.webp",
+          "platform": "android",
+          "publisher": "CrazyLabs LTD",
+          "receipt_file": "android_com.alexp.eyemix.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.alexp.eyemix",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
@@ -13045,7 +13190,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "moloco.com",
-        "cpm_usd": 0.7597,
+        "cpm_usd": 5.3483,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -13076,7 +13221,7 @@
         "type_id": "online_casino",
         "type_label": "Online Casino"
       },
-      "headline": "My Vegas Slots (21+ Online Casino) in BrainGain - Brain Training",
+      "headline": "My Vegas Slots (21+ Online Casino) in BrainGain - Brain Training and Eye Color Mix",
       "image_path": "img/creatives/cc1d88ab72efcdacaee96c14f8f84cc92b2e24eefa571f5e952e53a7d84f0046.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -13087,26 +13232,26 @@
         "width": 640
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.7597,
+      "observed_cpm_usd": 5.3483,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "My Vegas Slots",
       "sha256": "cc1d88ab72efcdacaee96c14f8f84cc92b2e24eefa571f5e952e53a7d84f0046",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "inter",
-        "ad_unit_id": "760e8da2c52dd60f",
+        "ad_format": "banner",
+        "ad_unit_id": "513c71027e684ccd",
         "cdn_host": "cdn-f.adsmoloco.com",
         "creative_id": "ybxEDJDMB8lB3jQW:a:mGTMXtpeMPMHWsp0",
         "creative_sha256": "cc1d88ab72efcdacaee96c14f8f84cc92b2e24eefa571f5e952e53a7d84f0046",
         "dsp_id": "111434",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-05T11:47:39Z",
-        "response_sha256": "21903aaa5646abebcec83b23cd096dc889b7dd9b26e186bed17a28113b718351",
+        "reproduced_utc": "2026-12-13T11:49:38Z",
+        "response_sha256": "a250516cdf5a2fc64c1ee574705998f719af946af7153dce0a72c645c9479497",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "BrainGain - Brain Training ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for My Vegas Slots.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: BrainGain - Brain Training (AIBY Inc.; AppLovin SDK v13) · Advertiser: My Vegas Slots",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won My Vegas Slots (~$0.76 CPM)."
+      "whats_broken": "BrainGain - Brain Training and Eye Color Mix ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for My Vegas Slots.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: BrainGain - Brain Training and Eye Color Mix (AIBY Inc., CrazyLabs LTD; AppLovin SDK v13) · Advertiser: My Vegas Slots",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won My Vegas Slots (~$5.35 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -13283,6 +13428,16 @@
           "store_age_rating": "Everyone",
           "store_id": "com.trmx.cookingragerestaurant",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Eye Color Mix",
+          "icon": "img/apps/store1k/android__com.alexp.eyemix.webp",
+          "platform": "android",
+          "publisher": "CrazyLabs LTD",
+          "receipt_file": "android_com.alexp.eyemix.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.alexp.eyemix",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
@@ -13297,7 +13452,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "moloco.com",
-        "cpm_usd": 8.277,
+        "cpm_usd": 5.8658,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -13328,7 +13483,7 @@
         "type_id": "online_casino",
         "type_label": "Online Casino"
       },
-      "headline": "My Vegas Slots (21+ Online Casino) in BrainGain - Brain Training, Tile Club - Match Puzzle Games, and 1 more",
+      "headline": "My Vegas Slots (21+ Online Casino) in BrainGain - Brain Training, Tile Club - Match Puzzle Games, and 2 more",
       "image_path": "img/creatives/f699179378d309a74211912f5ff217c945afd71f9626ca8889fd039638ae63bd.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -13339,26 +13494,26 @@
         "width": 1080
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 8.277,
+      "observed_cpm_usd": 5.8658,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "My Vegas Slots",
       "sha256": "f699179378d309a74211912f5ff217c945afd71f9626ca8889fd039638ae63bd",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "inter",
-        "ad_unit_id": "bdb0ec350af7b466",
+        "ad_format": "rv",
+        "ad_unit_id": "b0acf5d5ca43efe2",
         "cdn_host": "cdn-f.adsmoloco.com",
         "creative_id": "ybxEDJDMB8lB3jQW:a:hPS1QytPiYMzRtL8",
         "creative_sha256": "f699179378d309a74211912f5ff217c945afd71f9626ca8889fd039638ae63bd",
         "dsp_id": "111434",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-12T23:45:56Z",
-        "response_sha256": "980b9e9a1b7d0140e7c8dfed2f4380c956a2c5cebef890b2eb34931ea4e2fbdc",
+        "reproduced_utc": "2026-12-13T11:19:29Z",
+        "response_sha256": "91d1e221282cca8fa26572a00aebac9e3ed57fb18358f952940a1f0c0b5750a9",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "BrainGain - Brain Training, Tile Club - Match Puzzle Games, and 1 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for My Vegas Slots.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: BrainGain - Brain Training, Tile Club - Match Puzzle Games, and 1 more (AIBY Inc., Famobi Plus; AppLovin SDK v13) · Advertiser: My Vegas Slots",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won My Vegas Slots (~$8.28 CPM)."
+      "whats_broken": "BrainGain - Brain Training, Tile Club - Match Puzzle Games, and 2 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for My Vegas Slots.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: BrainGain - Brain Training, Tile Club - Match Puzzle Games, and 2 more (AIBY Inc., CrazyLabs LTD; AppLovin SDK v13) · Advertiser: My Vegas Slots",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won My Vegas Slots (~$5.87 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -43447,7 +43602,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "jampp.com",
-        "cpm_usd": 0.0604,
+        "cpm_usd": 0.075,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -43489,7 +43644,7 @@
         "width": 640
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.0604,
+      "observed_cpm_usd": 0.075,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Sezzle",
       "sha256": "b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2",
@@ -43497,13 +43652,13 @@
       "technical_proof": {
         "creative_id": "6860555",
         "creative_sha256": "b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2",
-        "reproduced_utc": "2026-12-13T10:23:55Z",
-        "response_sha256": "5c107b991fabafe5a1f437cb40b862168f972c12738bad0989b5c563b84d239a",
+        "reproduced_utc": "2026-12-13T12:23:38Z",
+        "response_sha256": "77ee99187146b40122e0df1ad03ee1a2db8ef3fbd6467fb7ebd05b5f4e48d5ee",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
       "whats_broken": "Smash Fest! and Meowdoku: Brain Puzzle Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let jampp.com buy the slot for Sezzle.",
       "who_is_responsible": "Primary Blame: AppLovin Exchange & jampp.com · Host App: Smash Fest! and Meowdoku: Brain Puzzle Games (Flow Studio, Oakever Games; AppLovin SDK v13) · Advertiser: Sezzle",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, jampp.com won Sezzle (~$0.06 CPM)."
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, jampp.com won Sezzle (~$0.07 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -48933,11 +49088,21 @@
           "store_age_rating": "Everyone",
           "store_id": "com.sdpgames.sculptpeople",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Zoo - Happy Animals",
+          "icon": "img/apps/store1k/android__su.canoe.zoo.elephant.webp",
+          "platform": "android",
+          "publisher": "SayGames Ltd",
+          "receipt_file": "android_su.canoe.zoo.elephant.json",
+          "store_age_rating": "Everyone",
+          "store_id": "su.canoe.zoo.elephant",
+          "verified_chains": 25
         }
       ],
-      "blame_owner": "AppLovin Exchange & liftoff.io (shared with SDK v13 app)",
+      "blame_owner": "AppLovin Exchange & bidease.com (shared with SDK v13 app)",
       "brand": "TikTok",
-      "buyer_dsp": "liftoff.io",
+      "buyer_dsp": "bidease.com",
       "byte_verified": true,
       "capture_channel": "programmatic_byte_verified",
       "card_id": "prog_00b798b352d5",
@@ -48946,15 +49111,15 @@
       "coppa_fault_class": "ignored_by_exchange_dsp",
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
-        "buyer_dsp": "liftoff.io",
-        "cpm_usd": 1.3745,
+        "buyer_dsp": "bidease.com",
+        "cpm_usd": 0.5862,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
         "route_tokens": [
           "MAX v13",
           "AppLovin",
-          "liftoff.io"
+          "bidease.com"
         ]
       },
       "failure": {
@@ -48962,7 +49127,7 @@
         "fault_class": "ignored_by_exchange_dsp",
         "known_issue_id": "KI-001",
         "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
-        "responsible_short": "AppLovin + liftoff.io",
+        "responsible_short": "AppLovin + bidease.com",
         "short_label": "SDK v13 removed child switch",
         "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
         "wire_fact": "aru omitted · code 2061 bypassed"
@@ -48978,7 +49143,7 @@
         "type_id": "social_shopping",
         "type_label": "Social & Shopping"
       },
-      "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, DOP 2: Delete One Part, and 7 more",
+      "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, DOP 2: Delete One Part, and 8 more",
       "image_path": "img/creatives/00b798b352d5921405924592942fa3ba39d1455027165de9b71490225b880c04.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -48989,26 +49154,26 @@
         "width": 720
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 1.3745,
+      "observed_cpm_usd": 0.5862,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "TikTok",
       "sha256": "00b798b352d5921405924592942fa3ba39d1455027165de9b71490225b880c04",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "inter",
-        "ad_unit_id": "d240f5b18650b69b",
+        "ad_format": "banner",
+        "ad_unit_id": "3f2211d35aa91f7e",
         "cdn_host": "cdn.liftoff-creatives.io",
         "creative_id": "2234416",
         "creative_sha256": "00b798b352d5921405924592942fa3ba39d1455027165de9b71490225b880c04",
-        "dsp_id": "81665",
+        "dsp_id": "374682",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-13T02:21:37Z",
-        "response_sha256": "6ffff1798c3a94d29580a47a27326db6e7385ec01e6ef475ea4c313e2c1c0f28",
+        "reproduced_utc": "2026-12-13T11:36:42Z",
+        "response_sha256": "cc3c16c6b605931a37682890d8ec6c047249b60b7b4e1bf444657c1f0417ff6b",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Acrylic Nails!, DOP 2: Delete One Part, and 7 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for TikTok.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Acrylic Nails!, DOP 2: Delete One Part, and 7 more (CrazyLabs LTD, Grand Games; AppLovin SDK v13) · Advertiser: TikTok",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won TikTok (~$1.37 CPM)."
+      "whats_broken": "Acrylic Nails!, DOP 2: Delete One Part, and 8 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let bidease.com buy the slot for TikTok.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & bidease.com · Host App: Acrylic Nails!, DOP 2: Delete One Part, and 8 more (CrazyLabs LTD, Grand Games; AppLovin SDK v13) · Advertiser: TikTok",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, bidease.com won TikTok (~$0.59 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -52453,11 +52618,21 @@
           "store_age_rating": "Everyone",
           "store_id": "com.robtopx.geometrydashsubzero",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Zoo - Happy Animals",
+          "icon": "img/apps/store1k/android__su.canoe.zoo.elephant.webp",
+          "platform": "android",
+          "publisher": "SayGames Ltd",
+          "receipt_file": "android_su.canoe.zoo.elephant.json",
+          "store_age_rating": "Everyone",
+          "store_id": "su.canoe.zoo.elephant",
+          "verified_chains": 25
         }
       ],
-      "blame_owner": "AppLovin Exchange & liftoff.io (shared with SDK v13 app)",
+      "blame_owner": "AppLovin Exchange & bidease.com (shared with SDK v13 app)",
       "brand": "TikTok",
-      "buyer_dsp": "liftoff.io",
+      "buyer_dsp": "bidease.com",
       "byte_verified": true,
       "capture_channel": "programmatic_byte_verified",
       "card_id": "prog_fea3f4c6afe8",
@@ -52466,15 +52641,15 @@
       "coppa_fault_class": "ignored_by_exchange_dsp",
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
-        "buyer_dsp": "liftoff.io",
-        "cpm_usd": 1.8863,
+        "buyer_dsp": "bidease.com",
+        "cpm_usd": 0.4924,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
         "route_tokens": [
           "MAX v13",
           "AppLovin",
-          "liftoff.io"
+          "bidease.com"
         ]
       },
       "failure": {
@@ -52482,7 +52657,7 @@
         "fault_class": "ignored_by_exchange_dsp",
         "known_issue_id": "KI-001",
         "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
-        "responsible_short": "AppLovin + liftoff.io",
+        "responsible_short": "AppLovin + bidease.com",
         "short_label": "SDK v13 removed child switch",
         "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
         "wire_fact": "aru omitted · code 2061 bypassed"
@@ -52498,7 +52673,7 @@
         "type_id": "social_shopping",
         "type_label": "Social & Shopping"
       },
-      "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Magic Sort!, and 6 more",
+      "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Magic Sort!, and 7 more",
       "image_path": "img/creatives/fea3f4c6afe865b459774de0c373c431b4bf1e6dc7955b49c429469a79d31b17.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -52509,26 +52684,26 @@
         "width": 1080
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 1.8863,
+      "observed_cpm_usd": 0.4924,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "TikTok",
       "sha256": "fea3f4c6afe865b459774de0c373c431b4bf1e6dc7955b49c429469a79d31b17",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "inter",
-        "ad_unit_id": "656fef0db45d7a99",
+        "ad_format": "rv",
+        "ad_unit_id": "669abbb06446a57e",
         "cdn_host": "cdn.liftoff-creatives.io",
         "creative_id": "2234436",
         "creative_sha256": "fea3f4c6afe865b459774de0c373c431b4bf1e6dc7955b49c429469a79d31b17",
-        "dsp_id": "81665",
+        "dsp_id": "374682",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-13T06:11:52Z",
-        "response_sha256": "4161675c0fb4c026df51665f83c8f7f5837de39be2d5933b160e7f3b25cb63b8",
+        "reproduced_utc": "2026-12-13T11:41:21Z",
+        "response_sha256": "442634776e7a16c2b1dfcead821a2920335caf1019059177e1ebf7b040b21ab1",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Acrylic Nails!, Magic Sort!, and 6 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for TikTok.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Acrylic Nails!, Magic Sort!, and 6 more (CrazyLabs LTD, Grand Games; AppLovin SDK v13) · Advertiser: TikTok",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won TikTok (~$1.89 CPM)."
+      "whats_broken": "Acrylic Nails!, Magic Sort!, and 7 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let bidease.com buy the slot for TikTok.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & bidease.com · Host App: Acrylic Nails!, Magic Sort!, and 7 more (CrazyLabs LTD, Grand Games; AppLovin SDK v13) · Advertiser: TikTok",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, bidease.com won TikTok (~$0.49 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -52991,11 +53166,21 @@
           "store_age_rating": "Everyone",
           "store_id": "com.sdpgames.sculptpeople",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Zoo - Happy Animals",
+          "icon": "img/apps/store1k/android__su.canoe.zoo.elephant.webp",
+          "platform": "android",
+          "publisher": "SayGames Ltd",
+          "receipt_file": "android_su.canoe.zoo.elephant.json",
+          "store_age_rating": "Everyone",
+          "store_id": "su.canoe.zoo.elephant",
+          "verified_chains": 25
         }
       ],
-      "blame_owner": "AppLovin Exchange & liftoff.io (shared with SDK v13 app)",
+      "blame_owner": "AppLovin Exchange & bidease.com (shared with SDK v13 app)",
       "brand": "TikTok",
-      "buyer_dsp": "liftoff.io",
+      "buyer_dsp": "bidease.com",
       "byte_verified": true,
       "capture_channel": "programmatic_byte_verified",
       "card_id": "prog_e541f2038bcc",
@@ -53004,15 +53189,15 @@
       "coppa_fault_class": "ignored_by_exchange_dsp",
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
-        "buyer_dsp": "liftoff.io",
-        "cpm_usd": 1.3098,
+        "buyer_dsp": "bidease.com",
+        "cpm_usd": 0.6237,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
         "route_tokens": [
           "MAX v13",
           "AppLovin",
-          "liftoff.io"
+          "bidease.com"
         ]
       },
       "failure": {
@@ -53020,7 +53205,7 @@
         "fault_class": "ignored_by_exchange_dsp",
         "known_issue_id": "KI-001",
         "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
-        "responsible_short": "AppLovin + liftoff.io",
+        "responsible_short": "AppLovin + bidease.com",
         "short_label": "SDK v13 removed child switch",
         "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
         "wire_fact": "aru omitted · code 2061 bypassed"
@@ -53036,7 +53221,7 @@
         "type_id": "social_shopping",
         "type_label": "Social & Shopping"
       },
-      "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Magic Sort!, and 7 more",
+      "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Magic Sort!, and 8 more",
       "image_path": "img/creatives/e541f2038bcc1841ad00feab9d10e66c8d0bb1da585a8ed58dd61784934d8f23.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -53047,26 +53232,26 @@
         "width": 1080
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 1.3098,
+      "observed_cpm_usd": 0.6237,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "TikTok",
       "sha256": "e541f2038bcc1841ad00feab9d10e66c8d0bb1da585a8ed58dd61784934d8f23",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "banner",
-        "ad_unit_id": "d240f5b18650b69b",
+        "ad_format": "rv",
+        "ad_unit_id": "3f2211d35aa91f7e",
         "cdn_host": "cdn.liftoff-creatives.io",
         "creative_id": "2234011",
         "creative_sha256": "e541f2038bcc1841ad00feab9d10e66c8d0bb1da585a8ed58dd61784934d8f23",
-        "dsp_id": "81665",
+        "dsp_id": "374682",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-13T08:25:39Z",
-        "response_sha256": "ca88aa407c1b97fe3b9c5953f2a4bd40524ad2bc362c1e7044323f186c8951b0",
+        "reproduced_utc": "2026-12-13T11:41:19Z",
+        "response_sha256": "0dd20bd19d8ed05a1ab4db0da06cfb1eba5589c07038470b2fef58efe1a57a4a",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Acrylic Nails!, Magic Sort!, and 7 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for TikTok.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Acrylic Nails!, Magic Sort!, and 7 more (CASUAL AZUR GAMES, CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won TikTok (~$1.31 CPM)."
+      "whats_broken": "Acrylic Nails!, Magic Sort!, and 8 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let bidease.com buy the slot for TikTok.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & bidease.com · Host App: Acrylic Nails!, Magic Sort!, and 8 more (CASUAL AZUR GAMES, CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, bidease.com won TikTok (~$0.62 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -53893,6 +54078,101 @@
       "whats_broken": "Acrylic Nails!, Line Race: Police Pursuit, and 1 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let bidease.com buy the slot for TikTok.",
       "who_is_responsible": "Primary Blame: AppLovin Exchange & bidease.com · Host App: Acrylic Nails!, Line Race: Police Pursuit, and 1 more (CASUAL AZUR GAMES, CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok",
       "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, bidease.com won TikTok (~$0.92 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "",
+      "advertiser": {
+        "brand": "TikTok",
+        "domain": null,
+        "raw_brand": "TikTok",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Color by Number：Coloring Games",
+          "icon": "img/apps/store1k/android__com.tfgco.apps.coloring.free.color.by.number.webp",
+          "platform": "android",
+          "publisher": "Wildlife Studios",
+          "receipt_file": "android_com.tfgco.apps.coloring.free.color.by.number.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.tfgco.apps.coloring.free.color.by.number",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & pubmatic (shared with SDK v13 app)",
+      "brand": "TikTok",
+      "buyer_dsp": "pubmatic",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_b7af5c23d65a",
+      "category_id": "A9_inappropriate_media",
+      "category_label": "Social & Shopping",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "pubmatic",
+        "cpm_usd": 0.056,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "pubmatic"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + pubmatic",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "13+",
+        "category_id": "A9_inappropriate_media",
+        "domain_id": "social",
+        "domain_label": "13+ Social & Media",
+        "domain_short_label": "13+ Social",
+        "severity": "elevated",
+        "tone": "blue",
+        "type_id": "social_shopping",
+        "type_label": "Social & Shopping"
+      },
+      "headline": "TikTok (13+ Social & Shopping) in Color by Number：Coloring Games",
+      "image_path": "img/creatives/b7af5c23d65a2e822d5e457ed7c9b4b75c9ce97e5867ab109dafc139ff93f3bd.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 1920,
+        "shape": "portrait",
+        "width": 1080
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 0.056,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "TikTok",
+      "sha256": "b7af5c23d65a2e822d5e457ed7c9b4b75c9ce97e5867ab109dafc139ff93f3bd",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "rv",
+        "ad_unit_id": "d4e903808665ecbc",
+        "cdn_host": "static-content-1.smadex.com",
+        "creative_id": "10729922",
+        "creative_sha256": "b7af5c23d65a2e822d5e457ed7c9b4b75c9ce97e5867ab109dafc139ff93f3bd",
+        "network_name": "PubMatic",
+        "reproduced_utc": "2026-12-13T09:53:35Z",
+        "response_sha256": "21204333f66948c0a77076c700154b50720c0caaa253d8bd8356c5e46d4c397a",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Color by Number：Coloring Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let pubmatic buy the slot for TikTok.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & pubmatic · Host App: Color by Number：Coloring Games (Wildlife Studios; AppLovin SDK v13) · Advertiser: TikTok",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, pubmatic won TikTok (~$0.06 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -57490,21 +57770,21 @@
       "why_it_happened": "Decrypted traffic shows Subway Surfers, City Firefighter Heroes 3D, and 2 more routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
     }
   ],
-  "generated_utc": "2026-12-13T10:26:15Z",
+  "generated_utc": "2026-12-13T12:24:55Z",
   "policy": "verify_it_or_out_byte_for_byte",
   "schema": "kidadlens-reconciled-public-cards/2",
   "summary": {
     "distinct_apps_affected": 47,
-    "newly_caught_stage2_cards": 495,
-    "programmatic_byte_verified_cards": 498,
+    "newly_caught_stage2_cards": 497,
+    "programmatic_byte_verified_cards": 500,
     "quarantined_unverified_cards": 27,
-    "total_published_cards": 520,
+    "total_published_cards": 522,
     "virtualized_in_game_cards": 22
   },
   "taxonomy": {
     "harm_domains": [
       {
-        "count": 338,
+        "count": 339,
         "id": "gambling",
         "label": "Gambling & Casinos",
         "short_label": "Gambling",
@@ -57532,7 +57812,7 @@
         "tone": "plum"
       },
       {
-        "count": 73,
+        "count": 74,
         "id": "social",
         "label": "13+ Social & Media",
         "short_label": "13+ Social",
@@ -57541,7 +57821,7 @@
     ],
     "known_issues": [
       {
-        "count": 498,
+        "count": 500,
         "id": "KI-001",
         "label": "SDK v13 removed child switch",
         "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
