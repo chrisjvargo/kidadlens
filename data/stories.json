@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-stories/1",
-  "generated_utc": "2026-12-13T01:49:25Z",
+  "generated_utc": "2026-12-13T04:28:31Z",
   "public_base_url": "https://chrisjvargo.com/kidadlens",
   "lead_story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
   "stories": [
@@ -4941,6 +4941,42 @@
           "verified_summary": "Delivered inside ArtWorkout: Learn How to Draw, Vita Mahjong, Mahjong Blast through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting POP! Slots (Online Casino) clear via buyer DSP moloco.com (~$14.20 per 1,000 views).",
           "findings_link": "index.html#card-prog_12ba24f0bab1",
           "network_trace_link": "network.html?card=prog_12ba24f0bab1"
+        },
+        {
+          "card_id": "prog_2530ed354548",
+          "issue_id": "KI-001",
+          "brand": "POP! Slots",
+          "category_id": "A2_casino_gaming",
+          "category_label": "Online Casino",
+          "headline": "POP! Slots (21+ Online Casino) in Eye Color Mix and BrainGain - Brain Training",
+          "ad_network": "AppLovin Exchange",
+          "buyer_dsp": "moloco.com",
+          "blame_owner": "AppLovin Exchange & moloco.com",
+          "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
+          "provenance_label": "Verified Scale Match",
+          "capture_channel": "programmatic_byte_verified",
+          "observed_cpm_usd": 4.005,
+          "image_path": "img/creatives/2530ed3545487bc1d61ea474ed89dec9b273a0a48ab34deeb166d3c590933a3b.jpg",
+          "sha256": "2530ed3545487bc1d61ea474ed89dec9b273a0a48ab34deeb166d3c590933a3b",
+          "apps": [
+            {
+              "app_title": "Eye Color Mix",
+              "store_id": "com.alexp.eyemix",
+              "publisher": "CrazyLabs LTD",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__com.alexp.eyemix.webp"
+            },
+            {
+              "app_title": "BrainGain - Brain Training",
+              "store_id": "brain.training.games.puzzle.iq.test.logic.memory",
+              "publisher": "AIBY Inc.",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__brain.training.games.puzzle.iq.test.logic.memory.webp"
+            }
+          ],
+          "verified_summary": "Delivered inside Eye Color Mix, BrainGain - Brain Training through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting POP! Slots (Online Casino) clear via buyer DSP moloco.com (~$4.00 per 1,000 views).",
+          "findings_link": "index.html#card-prog_2530ed354548",
+          "network_trace_link": "network.html?card=prog_2530ed354548"
         },
         {
           "card_id": "prog_27d02782cc4e",
@@ -14656,7 +14692,7 @@
           "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
           "provenance_label": "Verified Scale Match",
           "capture_channel": "programmatic_byte_verified",
-          "observed_cpm_usd": 0.0586,
+          "observed_cpm_usd": 0.0513,
           "image_path": "img/creatives/b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2.jpg",
           "sha256": "b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2",
           "apps": [
@@ -14675,7 +14711,7 @@
               "icon": "img/apps/store1k/ios__com.oakever.meowdoku.webp"
             }
           ],
-          "verified_summary": "Delivered inside Smash Fest!, Meowdoku: Brain Puzzle Games through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting Sezzle (Installment Loans) clear via buyer DSP jampp.com (~$0.06 per 1,000 views).",
+          "verified_summary": "Delivered inside Smash Fest!, Meowdoku: Brain Puzzle Games through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting Sezzle (Installment Loans) clear via buyer DSP jampp.com (~$0.05 per 1,000 views).",
           "findings_link": "index.html#card-prog_b7eedb71b21c",
           "network_trace_link": "network.html?card=prog_b7eedb71b21c"
         },
@@ -15458,14 +15494,14 @@
           "brand": "TikTok",
           "category_id": "A9_inappropriate_media",
           "category_label": "Social & Shopping",
-          "headline": "TikTok (13+ Social & Shopping) in Line Race: Police Pursuit, DOP 2: Delete One Part, and 15 more",
+          "headline": "TikTok (13+ Social & Shopping) in Line Race: Police Pursuit, DOP 2: Delete One Part, and 16 more",
           "ad_network": "AppLovin Exchange",
           "buyer_dsp": "liftoff.io",
           "blame_owner": "AppLovin Exchange & liftoff.io",
           "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
           "provenance_label": "Verified Scale Match",
           "capture_channel": "programmatic_byte_verified",
-          "observed_cpm_usd": 1.6643,
+          "observed_cpm_usd": 2.1981,
           "image_path": "img/creatives/f6a76f6281f04f009bb8d82f5a06484c8505c0b282d7a9e24a276b068bd4ecaa.jpg",
           "sha256": "f6a76f6281f04f009bb8d82f5a06484c8505c0b282d7a9e24a276b068bd4ecaa",
           "apps": [
@@ -15587,9 +15623,16 @@
               "publisher": "CrazyLabs LTD",
               "platform": "android",
               "icon": "img/apps/store1k/android__com.alexp.eyemix.webp"
+            },
+            {
+              "app_title": "Hello Kitty Friends",
+              "store_id": "com.SuperAwesome.HelloKittyFriends",
+              "publisher": "Super Awesome Inc.",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__com.SuperAwesome.HelloKittyFriends.webp"
             }
           ],
-          "verified_summary": "Delivered inside Line Race: Police Pursuit, DOP 2: Delete One Part, Zoo - Happy Animals, Acrylic Nails!, Meowdoku: Brain Puzzle Games, BrainGain - Brain Training, Sculpt People, Sudoku - Classic Sudoku Puzzle, Antistress - relaxation toys, Geometry Dash World, Offline Games - No Wifi Games, Dream Family - Match 3 Games, Color by Number：Coloring Games, Geometry Dash SubZero, Magic Sort!, Cooking Rage - Restaurant Game, Eye Color Mix through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$1.66 per 1,000 views).",
+          "verified_summary": "Delivered inside Line Race: Police Pursuit, DOP 2: Delete One Part, Zoo - Happy Animals, Acrylic Nails!, Meowdoku: Brain Puzzle Games, BrainGain - Brain Training, Sculpt People, Sudoku - Classic Sudoku Puzzle, Antistress - relaxation toys, Geometry Dash World, Offline Games - No Wifi Games, Dream Family - Match 3 Games, Color by Number：Coloring Games, Geometry Dash SubZero, Magic Sort!, Cooking Rage - Restaurant Game, Eye Color Mix, Hello Kitty Friends through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$2.20 per 1,000 views).",
           "findings_link": "index.html#card-prog_f6a76f6281f0",
           "network_trace_link": "network.html?card=prog_f6a76f6281f0"
         },
@@ -16541,14 +16584,14 @@
           "brand": "TikTok",
           "category_id": "A9_inappropriate_media",
           "category_label": "Social & Shopping",
-          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, DOP 2: Delete One Part, and 6 more",
+          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, DOP 2: Delete One Part, and 7 more",
           "ad_network": "AppLovin Exchange",
           "buyer_dsp": "liftoff.io",
           "blame_owner": "AppLovin Exchange & liftoff.io",
           "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
           "provenance_label": "Verified Scale Match",
           "capture_channel": "programmatic_byte_verified",
-          "observed_cpm_usd": 2.0889,
+          "observed_cpm_usd": 1.3745,
           "image_path": "img/creatives/00b798b352d5921405924592942fa3ba39d1455027165de9b71490225b880c04.jpg",
           "sha256": "00b798b352d5921405924592942fa3ba39d1455027165de9b71490225b880c04",
           "apps": [
@@ -16607,9 +16650,16 @@
               "publisher": "RobTop Games",
               "platform": "android",
               "icon": "img/apps/store1k/android__com.robtopx.geometrydashsubzero.webp"
+            },
+            {
+              "app_title": "Sculpt People",
+              "store_id": "com.sdpgames.sculptpeople",
+              "publisher": "CrazyLabs LTD",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__com.sdpgames.sculptpeople.webp"
             }
           ],
-          "verified_summary": "Delivered inside Acrylic Nails!, DOP 2: Delete One Part, Magic Sort!, Dream Family - Match 3 Games, Geometry Dash World, Hello Kitty Friends, Offline Games - No Wifi Games, Geometry Dash SubZero through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$2.09 per 1,000 views).",
+          "verified_summary": "Delivered inside Acrylic Nails!, DOP 2: Delete One Part, Magic Sort!, Dream Family - Match 3 Games, Geometry Dash World, Hello Kitty Friends, Offline Games - No Wifi Games, Geometry Dash SubZero, Sculpt People through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$1.37 per 1,000 views).",
           "findings_link": "index.html#card-prog_00b798b352d5",
           "network_trace_link": "network.html?card=prog_00b798b352d5"
         },
@@ -16619,14 +16669,14 @@
           "brand": "TikTok",
           "category_id": "A9_inappropriate_media",
           "category_label": "Social & Shopping",
-          "headline": "TikTok (13+ Social & Shopping) in Offline Games - No Wifi Games, Acrylic Nails!, and 5 more",
+          "headline": "TikTok (13+ Social & Shopping) in Offline Games - No Wifi Games, Acrylic Nails!, and 6 more",
           "ad_network": "AppLovin Exchange",
           "buyer_dsp": "liftoff.io",
           "blame_owner": "AppLovin Exchange & liftoff.io",
           "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
           "provenance_label": "Verified Scale Match",
           "capture_channel": "programmatic_byte_verified",
-          "observed_cpm_usd": 2.0546,
+          "observed_cpm_usd": 1.2691,
           "image_path": "img/creatives/dfd211b0910a5f83f0f9c146a7b66947e064511ddcf94e8ab06d2c8a179aa36c.jpg",
           "sha256": "dfd211b0910a5f83f0f9c146a7b66947e064511ddcf94e8ab06d2c8a179aa36c",
           "apps": [
@@ -16678,9 +16728,16 @@
               "publisher": "RobTop Games",
               "platform": "android",
               "icon": "img/apps/store1k/android__com.robtopx.geometrydashsubzero.webp"
+            },
+            {
+              "app_title": "Sculpt People",
+              "store_id": "com.sdpgames.sculptpeople",
+              "publisher": "CrazyLabs LTD",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__com.sdpgames.sculptpeople.webp"
             }
           ],
-          "verified_summary": "Delivered inside Offline Games - No Wifi Games, Acrylic Nails!, Magic Sort!, DOP 2: Delete One Part, Dream Family - Match 3 Games, Geometry Dash World, Geometry Dash SubZero through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$2.05 per 1,000 views).",
+          "verified_summary": "Delivered inside Offline Games - No Wifi Games, Acrylic Nails!, Magic Sort!, DOP 2: Delete One Part, Dream Family - Match 3 Games, Geometry Dash World, Geometry Dash SubZero, Sculpt People through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$1.27 per 1,000 views).",
           "findings_link": "index.html#card-prog_dfd211b0910a",
           "network_trace_link": "network.html?card=prog_dfd211b0910a"
         },
@@ -16690,14 +16747,14 @@
           "brand": "TikTok",
           "category_id": "A9_inappropriate_media",
           "category_label": "Social & Shopping",
-          "headline": "TikTok (13+ Social & Shopping) in DOP 2: Delete One Part, Acrylic Nails!, and 4 more",
+          "headline": "TikTok (13+ Social & Shopping) in DOP 2: Delete One Part, Acrylic Nails!, and 5 more",
           "ad_network": "AppLovin Exchange",
           "buyer_dsp": "liftoff.io",
           "blame_owner": "AppLovin Exchange & liftoff.io",
           "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
           "provenance_label": "Verified Scale Match",
           "capture_channel": "programmatic_byte_verified",
-          "observed_cpm_usd": 1.1731,
+          "observed_cpm_usd": 3.16,
           "image_path": "img/creatives/582038c8d162d54584707610685900d25561abb7051cd54b80c9158b1a107959.jpg",
           "sha256": "582038c8d162d54584707610685900d25561abb7051cd54b80c9158b1a107959",
           "apps": [
@@ -16742,9 +16799,16 @@
               "publisher": "RobTop Games",
               "platform": "android",
               "icon": "img/apps/store1k/android__com.robtopx.geometrydashworld.webp"
+            },
+            {
+              "app_title": "Line Race: Police Pursuit",
+              "store_id": "car.line.race",
+              "publisher": "CASUAL AZUR GAMES",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__car.line.race.webp"
             }
           ],
-          "verified_summary": "Delivered inside DOP 2: Delete One Part, Acrylic Nails!, Magic Sort!, Dream Family - Match 3 Games, Meowdoku: Brain Puzzle Games, Geometry Dash World through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$1.17 per 1,000 views).",
+          "verified_summary": "Delivered inside DOP 2: Delete One Part, Acrylic Nails!, Magic Sort!, Dream Family - Match 3 Games, Meowdoku: Brain Puzzle Games, Geometry Dash World, Line Race: Police Pursuit through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$3.16 per 1,000 views).",
           "findings_link": "index.html#card-prog_582038c8d162",
           "network_trace_link": "network.html?card=prog_582038c8d162"
         },
@@ -16754,14 +16818,14 @@
           "brand": "TikTok",
           "category_id": "A9_inappropriate_media",
           "category_label": "Social & Shopping",
-          "headline": "TikTok (13+ Social & Shopping) in DOP 2: Delete One Part, Acrylic Nails!, and 6 more",
+          "headline": "TikTok (13+ Social & Shopping) in DOP 2: Delete One Part, Acrylic Nails!, and 8 more",
           "ad_network": "AppLovin Exchange",
           "buyer_dsp": "liftoff.io",
           "blame_owner": "AppLovin Exchange & liftoff.io",
           "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
           "provenance_label": "Verified Scale Match",
           "capture_channel": "programmatic_byte_verified",
-          "observed_cpm_usd": 1.3676,
+          "observed_cpm_usd": 3.16,
           "image_path": "img/creatives/7afb1c801ac3b168eb8bff08a55eb9607ddcff71fa9d18d563785f6bc1c0f6e4.jpg",
           "sha256": "7afb1c801ac3b168eb8bff08a55eb9607ddcff71fa9d18d563785f6bc1c0f6e4",
           "apps": [
@@ -16820,9 +16884,23 @@
               "publisher": "JindoBlu",
               "platform": "android",
               "icon": "img/apps/store1k/android__com.JindoBlu.OfflineGames.webp"
+            },
+            {
+              "app_title": "Sculpt People",
+              "store_id": "com.sdpgames.sculptpeople",
+              "publisher": "CrazyLabs LTD",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__com.sdpgames.sculptpeople.webp"
+            },
+            {
+              "app_title": "Line Race: Police Pursuit",
+              "store_id": "car.line.race",
+              "publisher": "CASUAL AZUR GAMES",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__car.line.race.webp"
             }
           ],
-          "verified_summary": "Delivered inside DOP 2: Delete One Part, Acrylic Nails!, Magic Sort!, Dream Family - Match 3 Games, Meowdoku: Brain Puzzle Games, Geometry Dash World, Hello Kitty Friends, Offline Games - No Wifi Games through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$1.37 per 1,000 views).",
+          "verified_summary": "Delivered inside DOP 2: Delete One Part, Acrylic Nails!, Magic Sort!, Dream Family - Match 3 Games, Meowdoku: Brain Puzzle Games, Geometry Dash World, Hello Kitty Friends, Offline Games - No Wifi Games, Sculpt People, Line Race: Police Pursuit through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$3.16 per 1,000 views).",
           "findings_link": "index.html#card-prog_7afb1c801ac3",
           "network_trace_link": "network.html?card=prog_7afb1c801ac3"
         },
@@ -16832,14 +16910,14 @@
           "brand": "TikTok",
           "category_id": "A9_inappropriate_media",
           "category_label": "Social & Shopping",
-          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Magic Sort!, and 6 more",
+          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Magic Sort!, and 7 more",
           "ad_network": "AppLovin Exchange",
           "buyer_dsp": "liftoff.io",
           "blame_owner": "AppLovin Exchange & liftoff.io",
           "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
           "provenance_label": "Verified Scale Match",
           "capture_channel": "programmatic_byte_verified",
-          "observed_cpm_usd": 2.0471,
+          "observed_cpm_usd": 3.16,
           "image_path": "img/creatives/5c61cf45861f38a40c8f1be104ba685b8bdd8b4543842066dae4529968f8918a.jpg",
           "sha256": "5c61cf45861f38a40c8f1be104ba685b8bdd8b4543842066dae4529968f8918a",
           "apps": [
@@ -16898,9 +16976,16 @@
               "publisher": "Super Awesome Inc.",
               "platform": "android",
               "icon": "img/apps/store1k/android__com.SuperAwesome.HelloKittyFriends.webp"
+            },
+            {
+              "app_title": "Line Race: Police Pursuit",
+              "store_id": "car.line.race",
+              "publisher": "CASUAL AZUR GAMES",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__car.line.race.webp"
             }
           ],
-          "verified_summary": "Delivered inside Acrylic Nails!, Magic Sort!, DOP 2: Delete One Part, Meowdoku: Brain Puzzle Games, Dream Family - Match 3 Games, Sculpt People, Geometry Dash World, Hello Kitty Friends through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$2.05 per 1,000 views).",
+          "verified_summary": "Delivered inside Acrylic Nails!, Magic Sort!, DOP 2: Delete One Part, Meowdoku: Brain Puzzle Games, Dream Family - Match 3 Games, Sculpt People, Geometry Dash World, Hello Kitty Friends, Line Race: Police Pursuit through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$3.16 per 1,000 views).",
           "findings_link": "index.html#card-prog_5c61cf45861f",
           "network_trace_link": "network.html?card=prog_5c61cf45861f"
         },
@@ -16910,14 +16995,14 @@
           "brand": "TikTok",
           "category_id": "A9_inappropriate_media",
           "category_label": "Social & Shopping",
-          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Magic Sort!, and 5 more",
+          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Magic Sort!, and 6 more",
           "ad_network": "AppLovin Exchange",
           "buyer_dsp": "liftoff.io",
           "blame_owner": "AppLovin Exchange & liftoff.io",
           "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
           "provenance_label": "Verified Scale Match",
           "capture_channel": "programmatic_byte_verified",
-          "observed_cpm_usd": 2.2124,
+          "observed_cpm_usd": 1.3146,
           "image_path": "img/creatives/3721473e68547b7190713e4d06ba91ea2eabdda85ec738e52832ff4734ccfde2.jpg",
           "sha256": "3721473e68547b7190713e4d06ba91ea2eabdda85ec738e52832ff4734ccfde2",
           "apps": [
@@ -16969,9 +17054,16 @@
               "publisher": "Super Awesome Inc.",
               "platform": "android",
               "icon": "img/apps/store1k/android__com.SuperAwesome.HelloKittyFriends.webp"
+            },
+            {
+              "app_title": "DOP 2: Delete One Part",
+              "store_id": "com.playstrom.dop2",
+              "publisher": "SayGames Ltd",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__com.playstrom.dop2.webp"
             }
           ],
-          "verified_summary": "Delivered inside Acrylic Nails!, Magic Sort!, Dream Family - Match 3 Games, Meowdoku: Brain Puzzle Games, Sculpt People, Geometry Dash World, Hello Kitty Friends through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$2.21 per 1,000 views).",
+          "verified_summary": "Delivered inside Acrylic Nails!, Magic Sort!, Dream Family - Match 3 Games, Meowdoku: Brain Puzzle Games, Sculpt People, Geometry Dash World, Hello Kitty Friends, DOP 2: Delete One Part through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$1.31 per 1,000 views).",
           "findings_link": "index.html#card-prog_3721473e6854",
           "network_trace_link": "network.html?card=prog_3721473e6854"
         },
@@ -16981,14 +17073,14 @@
           "brand": "TikTok",
           "category_id": "A9_inappropriate_media",
           "category_label": "Social & Shopping",
-          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Offline Games - No Wifi Games, and 5 more",
+          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Offline Games - No Wifi Games, and 6 more",
           "ad_network": "AppLovin Exchange",
           "buyer_dsp": "liftoff.io",
           "blame_owner": "AppLovin Exchange & liftoff.io",
           "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
           "provenance_label": "Verified Scale Match",
           "capture_channel": "programmatic_byte_verified",
-          "observed_cpm_usd": 2.2432,
+          "observed_cpm_usd": 2.3802,
           "image_path": "img/creatives/dc3befc56f829c85afde6355e3d8b7cc8dee5e2ec0332459359c4629ae5290b3.jpg",
           "sha256": "dc3befc56f829c85afde6355e3d8b7cc8dee5e2ec0332459359c4629ae5290b3",
           "apps": [
@@ -17040,9 +17132,16 @@
               "publisher": "Super Awesome Inc.",
               "platform": "android",
               "icon": "img/apps/store1k/android__com.SuperAwesome.HelloKittyFriends.webp"
+            },
+            {
+              "app_title": "Geometry Dash World",
+              "store_id": "com.robtopx.geometrydashworld",
+              "publisher": "RobTop Games",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__com.robtopx.geometrydashworld.webp"
             }
           ],
-          "verified_summary": "Delivered inside Acrylic Nails!, Offline Games - No Wifi Games, Magic Sort!, Dream Family - Match 3 Games, Meowdoku: Brain Puzzle Games, DOP 2: Delete One Part, Hello Kitty Friends through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$2.24 per 1,000 views).",
+          "verified_summary": "Delivered inside Acrylic Nails!, Offline Games - No Wifi Games, Magic Sort!, Dream Family - Match 3 Games, Meowdoku: Brain Puzzle Games, DOP 2: Delete One Part, Hello Kitty Friends, Geometry Dash World through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$2.38 per 1,000 views).",
           "findings_link": "index.html#card-prog_dc3befc56f82",
           "network_trace_link": "network.html?card=prog_dc3befc56f82"
         },
@@ -17052,14 +17151,14 @@
           "brand": "TikTok",
           "category_id": "A9_inappropriate_media",
           "category_label": "Social & Shopping",
-          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Antistress - relaxation toys, and 5 more",
+          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Antistress - relaxation toys, and 8 more",
           "ad_network": "AppLovin Exchange",
           "buyer_dsp": "liftoff.io",
           "blame_owner": "AppLovin Exchange & liftoff.io",
           "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
           "provenance_label": "Verified Scale Match",
           "capture_channel": "programmatic_byte_verified",
-          "observed_cpm_usd": 1.5677,
+          "observed_cpm_usd": 1.5755,
           "image_path": "img/creatives/424ee6f0ca99c2f8454c1ce246e9ed99943c970e9cdf38dbaf07fb9cb2f89e8f.jpg",
           "sha256": "424ee6f0ca99c2f8454c1ce246e9ed99943c970e9cdf38dbaf07fb9cb2f89e8f",
           "apps": [
@@ -17111,9 +17210,30 @@
               "publisher": "SayGames Ltd",
               "platform": "android",
               "icon": "img/apps/store1k/android__com.playstrom.dop2.webp"
+            },
+            {
+              "app_title": "Geometry Dash World",
+              "store_id": "com.robtopx.geometrydashworld",
+              "publisher": "RobTop Games",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__com.robtopx.geometrydashworld.webp"
+            },
+            {
+              "app_title": "Line Race: Police Pursuit",
+              "store_id": "car.line.race",
+              "publisher": "CASUAL AZUR GAMES",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__car.line.race.webp"
+            },
+            {
+              "app_title": "Eye Color Mix",
+              "store_id": "com.alexp.eyemix",
+              "publisher": "CrazyLabs LTD",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__com.alexp.eyemix.webp"
             }
           ],
-          "verified_summary": "Delivered inside Acrylic Nails!, Antistress - relaxation toys, Magic Sort!, Dream Family - Match 3 Games, Meowdoku: Brain Puzzle Games, Sculpt People, DOP 2: Delete One Part through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$1.57 per 1,000 views).",
+          "verified_summary": "Delivered inside Acrylic Nails!, Antistress - relaxation toys, Magic Sort!, Dream Family - Match 3 Games, Meowdoku: Brain Puzzle Games, Sculpt People, DOP 2: Delete One Part, Geometry Dash World, Line Race: Police Pursuit, Eye Color Mix through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$1.58 per 1,000 views).",
           "findings_link": "index.html#card-prog_424ee6f0ca99",
           "network_trace_link": "network.html?card=prog_424ee6f0ca99"
         },
@@ -17123,14 +17243,14 @@
           "brand": "TikTok",
           "category_id": "A9_inappropriate_media",
           "category_label": "Social & Shopping",
-          "headline": "TikTok (13+ Social & Shopping) in DOP 2: Delete One Part, Acrylic Nails!, and 4 more",
+          "headline": "TikTok (13+ Social & Shopping) in DOP 2: Delete One Part, Acrylic Nails!, and 6 more",
           "ad_network": "AppLovin Exchange",
           "buyer_dsp": "liftoff.io",
           "blame_owner": "AppLovin Exchange & liftoff.io",
           "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
           "provenance_label": "Verified Scale Match",
           "capture_channel": "programmatic_byte_verified",
-          "observed_cpm_usd": 1.203,
+          "observed_cpm_usd": 1.0817,
           "image_path": "img/creatives/d89b46f079d139034cf193fce218396536ea4bfaee2c38f2384c7231fa8e944a.jpg",
           "sha256": "d89b46f079d139034cf193fce218396536ea4bfaee2c38f2384c7231fa8e944a",
           "apps": [
@@ -17175,9 +17295,23 @@
               "publisher": "RobTop Games",
               "platform": "android",
               "icon": "img/apps/store1k/android__com.robtopx.geometrydashworld.webp"
+            },
+            {
+              "app_title": "Line Race: Police Pursuit",
+              "store_id": "car.line.race",
+              "publisher": "CASUAL AZUR GAMES",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__car.line.race.webp"
+            },
+            {
+              "app_title": "Offline Games - No Wifi Games",
+              "store_id": "com.JindoBlu.OfflineGames",
+              "publisher": "JindoBlu",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__com.JindoBlu.OfflineGames.webp"
             }
           ],
-          "verified_summary": "Delivered inside DOP 2: Delete One Part, Acrylic Nails!, Magic Sort!, Meowdoku: Brain Puzzle Games, Dream Family - Match 3 Games, Geometry Dash World through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$1.20 per 1,000 views).",
+          "verified_summary": "Delivered inside DOP 2: Delete One Part, Acrylic Nails!, Magic Sort!, Meowdoku: Brain Puzzle Games, Dream Family - Match 3 Games, Geometry Dash World, Line Race: Police Pursuit, Offline Games - No Wifi Games through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$1.08 per 1,000 views).",
           "findings_link": "index.html#card-prog_d89b46f079d1",
           "network_trace_link": "network.html?card=prog_d89b46f079d1"
         },
@@ -17187,14 +17321,14 @@
           "brand": "TikTok",
           "category_id": "A9_inappropriate_media",
           "category_label": "Social & Shopping",
-          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Magic Sort!, and 5 more",
+          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Magic Sort!, and 7 more",
           "ad_network": "AppLovin Exchange",
           "buyer_dsp": "liftoff.io",
           "blame_owner": "AppLovin Exchange & liftoff.io",
           "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
           "provenance_label": "Verified Scale Match",
           "capture_channel": "programmatic_byte_verified",
-          "observed_cpm_usd": 2.2465,
+          "observed_cpm_usd": 3.16,
           "image_path": "img/creatives/8b119df9972c9f68097b78130be18935f4588d0e31f94dda19a48922b0f7b0ea.jpg",
           "sha256": "8b119df9972c9f68097b78130be18935f4588d0e31f94dda19a48922b0f7b0ea",
           "apps": [
@@ -17246,9 +17380,23 @@
               "publisher": "Super Awesome Inc.",
               "platform": "android",
               "icon": "img/apps/store1k/android__com.SuperAwesome.HelloKittyFriends.webp"
+            },
+            {
+              "app_title": "Sculpt People",
+              "store_id": "com.sdpgames.sculptpeople",
+              "publisher": "CrazyLabs LTD",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__com.sdpgames.sculptpeople.webp"
+            },
+            {
+              "app_title": "Line Race: Police Pursuit",
+              "store_id": "car.line.race",
+              "publisher": "CASUAL AZUR GAMES",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__car.line.race.webp"
             }
           ],
-          "verified_summary": "Delivered inside Acrylic Nails!, Magic Sort!, DOP 2: Delete One Part, Dream Family - Match 3 Games, Meowdoku: Brain Puzzle Games, Geometry Dash World, Hello Kitty Friends through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$2.25 per 1,000 views).",
+          "verified_summary": "Delivered inside Acrylic Nails!, Magic Sort!, DOP 2: Delete One Part, Dream Family - Match 3 Games, Meowdoku: Brain Puzzle Games, Geometry Dash World, Hello Kitty Friends, Sculpt People, Line Race: Police Pursuit through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$3.16 per 1,000 views).",
           "findings_link": "index.html#card-prog_8b119df9972c",
           "network_trace_link": "network.html?card=prog_8b119df9972c"
         },
@@ -17258,14 +17406,14 @@
           "brand": "TikTok",
           "category_id": "A9_inappropriate_media",
           "category_label": "Social & Shopping",
-          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, DOP 2: Delete One Part, and 4 more",
+          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, DOP 2: Delete One Part, and 6 more",
           "ad_network": "AppLovin Exchange",
           "buyer_dsp": "liftoff.io",
           "blame_owner": "AppLovin Exchange & liftoff.io",
           "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
           "provenance_label": "Verified Scale Match",
           "capture_channel": "programmatic_byte_verified",
-          "observed_cpm_usd": 1.1941,
+          "observed_cpm_usd": 1.0862,
           "image_path": "img/creatives/3886d192374ad0a5aa7e4cc3808e888bee11bd85c566215112e90365458baa10.jpg",
           "sha256": "3886d192374ad0a5aa7e4cc3808e888bee11bd85c566215112e90365458baa10",
           "apps": [
@@ -17310,9 +17458,23 @@
               "publisher": "RobTop Games",
               "platform": "android",
               "icon": "img/apps/store1k/android__com.robtopx.geometrydashworld.webp"
+            },
+            {
+              "app_title": "Line Race: Police Pursuit",
+              "store_id": "car.line.race",
+              "publisher": "CASUAL AZUR GAMES",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__car.line.race.webp"
+            },
+            {
+              "app_title": "Offline Games - No Wifi Games",
+              "store_id": "com.JindoBlu.OfflineGames",
+              "publisher": "JindoBlu",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__com.JindoBlu.OfflineGames.webp"
             }
           ],
-          "verified_summary": "Delivered inside Acrylic Nails!, DOP 2: Delete One Part, Magic Sort!, Dream Family - Match 3 Games, Sculpt People, Geometry Dash World through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$1.19 per 1,000 views).",
+          "verified_summary": "Delivered inside Acrylic Nails!, DOP 2: Delete One Part, Magic Sort!, Dream Family - Match 3 Games, Sculpt People, Geometry Dash World, Line Race: Police Pursuit, Offline Games - No Wifi Games through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$1.09 per 1,000 views).",
           "findings_link": "index.html#card-prog_3886d192374a",
           "network_trace_link": "network.html?card=prog_3886d192374a"
         },
@@ -17322,14 +17484,14 @@
           "brand": "TikTok",
           "category_id": "A9_inappropriate_media",
           "category_label": "Social & Shopping",
-          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Magic Sort!, and 4 more",
+          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Magic Sort!, and 6 more",
           "ad_network": "AppLovin Exchange",
           "buyer_dsp": "liftoff.io",
           "blame_owner": "AppLovin Exchange & liftoff.io",
           "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
           "provenance_label": "Verified Scale Match",
           "capture_channel": "programmatic_byte_verified",
-          "observed_cpm_usd": 1.2008,
+          "observed_cpm_usd": 3.16,
           "image_path": "img/creatives/ec03c6a1ac378d86d56e159d14ad25fa830d90ecc8b38bf1ea1f252977be35a8.jpg",
           "sha256": "ec03c6a1ac378d86d56e159d14ad25fa830d90ecc8b38bf1ea1f252977be35a8",
           "apps": [
@@ -17374,9 +17536,23 @@
               "publisher": "JindoBlu",
               "platform": "android",
               "icon": "img/apps/store1k/android__com.JindoBlu.OfflineGames.webp"
+            },
+            {
+              "app_title": "Sculpt People",
+              "store_id": "com.sdpgames.sculptpeople",
+              "publisher": "CrazyLabs LTD",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__com.sdpgames.sculptpeople.webp"
+            },
+            {
+              "app_title": "Line Race: Police Pursuit",
+              "store_id": "car.line.race",
+              "publisher": "CASUAL AZUR GAMES",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__car.line.race.webp"
             }
           ],
-          "verified_summary": "Delivered inside Acrylic Nails!, Magic Sort!, Dream Family - Match 3 Games, DOP 2: Delete One Part, Geometry Dash World, Offline Games - No Wifi Games through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$1.20 per 1,000 views).",
+          "verified_summary": "Delivered inside Acrylic Nails!, Magic Sort!, Dream Family - Match 3 Games, DOP 2: Delete One Part, Geometry Dash World, Offline Games - No Wifi Games, Sculpt People, Line Race: Police Pursuit through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$3.16 per 1,000 views).",
           "findings_link": "index.html#card-prog_ec03c6a1ac37",
           "network_trace_link": "network.html?card=prog_ec03c6a1ac37"
         },
@@ -17386,14 +17562,14 @@
           "brand": "TikTok",
           "category_id": "A9_inappropriate_media",
           "category_label": "Social & Shopping",
-          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Offline Games - No Wifi Games, and 6 more",
+          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Offline Games - No Wifi Games, and 7 more",
           "ad_network": "AppLovin Exchange",
           "buyer_dsp": "liftoff.io",
           "blame_owner": "AppLovin Exchange & liftoff.io",
           "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
           "provenance_label": "Verified Scale Match",
           "capture_channel": "programmatic_byte_verified",
-          "observed_cpm_usd": 2.0294,
+          "observed_cpm_usd": 1.4032,
           "image_path": "img/creatives/99b190de9a6875e1f27e1c9b963ed9e6a33ca7f0410cf0ea46f478ec32f5fea7.jpg",
           "sha256": "99b190de9a6875e1f27e1c9b963ed9e6a33ca7f0410cf0ea46f478ec32f5fea7",
           "apps": [
@@ -17452,9 +17628,16 @@
               "publisher": "Super Awesome Inc.",
               "platform": "android",
               "icon": "img/apps/store1k/android__com.SuperAwesome.HelloKittyFriends.webp"
+            },
+            {
+              "app_title": "Sculpt People",
+              "store_id": "com.sdpgames.sculptpeople",
+              "publisher": "CrazyLabs LTD",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__com.sdpgames.sculptpeople.webp"
             }
           ],
-          "verified_summary": "Delivered inside Acrylic Nails!, Offline Games - No Wifi Games, Magic Sort!, Meowdoku: Brain Puzzle Games, Dream Family - Match 3 Games, DOP 2: Delete One Part, Geometry Dash World, Hello Kitty Friends through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$2.03 per 1,000 views).",
+          "verified_summary": "Delivered inside Acrylic Nails!, Offline Games - No Wifi Games, Magic Sort!, Meowdoku: Brain Puzzle Games, Dream Family - Match 3 Games, DOP 2: Delete One Part, Geometry Dash World, Hello Kitty Friends, Sculpt People through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$1.40 per 1,000 views).",
           "findings_link": "index.html#card-prog_99b190de9a68",
           "network_trace_link": "network.html?card=prog_99b190de9a68"
         },
@@ -17464,14 +17647,14 @@
           "brand": "TikTok",
           "category_id": "A9_inappropriate_media",
           "category_label": "Social & Shopping",
-          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Magic Sort!, and 5 more",
+          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Magic Sort!, and 7 more",
           "ad_network": "AppLovin Exchange",
           "buyer_dsp": "liftoff.io",
           "blame_owner": "AppLovin Exchange & liftoff.io",
           "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
           "provenance_label": "Verified Scale Match",
           "capture_channel": "programmatic_byte_verified",
-          "observed_cpm_usd": 2.3158,
+          "observed_cpm_usd": 3.16,
           "image_path": "img/creatives/6a699d8e8076437ff63e990bb24d4498835718eb2352998c51410030f1f5acc6.jpg",
           "sha256": "6a699d8e8076437ff63e990bb24d4498835718eb2352998c51410030f1f5acc6",
           "apps": [
@@ -17523,9 +17706,23 @@
               "publisher": "RobTop Games",
               "platform": "android",
               "icon": "img/apps/store1k/android__com.robtopx.geometrydashworld.webp"
+            },
+            {
+              "app_title": "Offline Games - No Wifi Games",
+              "store_id": "com.JindoBlu.OfflineGames",
+              "publisher": "JindoBlu",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__com.JindoBlu.OfflineGames.webp"
+            },
+            {
+              "app_title": "Line Race: Police Pursuit",
+              "store_id": "car.line.race",
+              "publisher": "CASUAL AZUR GAMES",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__car.line.race.webp"
             }
           ],
-          "verified_summary": "Delivered inside Acrylic Nails!, Magic Sort!, DOP 2: Delete One Part, Dream Family - Match 3 Games, Meowdoku: Brain Puzzle Games, Geometry Dash SubZero, Geometry Dash World through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$2.32 per 1,000 views).",
+          "verified_summary": "Delivered inside Acrylic Nails!, Magic Sort!, DOP 2: Delete One Part, Dream Family - Match 3 Games, Meowdoku: Brain Puzzle Games, Geometry Dash SubZero, Geometry Dash World, Offline Games - No Wifi Games, Line Race: Police Pursuit through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$3.16 per 1,000 views).",
           "findings_link": "index.html#card-prog_6a699d8e8076",
           "network_trace_link": "network.html?card=prog_6a699d8e8076"
         },
@@ -17535,14 +17732,14 @@
           "brand": "TikTok",
           "category_id": "A9_inappropriate_media",
           "category_label": "Social & Shopping",
-          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Magic Sort!, and 4 more",
+          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Magic Sort!, and 6 more",
           "ad_network": "AppLovin Exchange",
           "buyer_dsp": "liftoff.io",
           "blame_owner": "AppLovin Exchange & liftoff.io",
           "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
           "provenance_label": "Verified Scale Match",
           "capture_channel": "programmatic_byte_verified",
-          "observed_cpm_usd": 0.9682,
+          "observed_cpm_usd": 1.4025,
           "image_path": "img/creatives/f0e71fcae5100f43ce2b234ba51309b015683bf35cac8041039185e4ba4902fe.jpg",
           "sha256": "f0e71fcae5100f43ce2b234ba51309b015683bf35cac8041039185e4ba4902fe",
           "apps": [
@@ -17587,9 +17784,23 @@
               "publisher": "RobTop Games",
               "platform": "android",
               "icon": "img/apps/store1k/android__com.robtopx.geometrydashworld.webp"
+            },
+            {
+              "app_title": "Line Race: Police Pursuit",
+              "store_id": "car.line.race",
+              "publisher": "CASUAL AZUR GAMES",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__car.line.race.webp"
+            },
+            {
+              "app_title": "Sculpt People",
+              "store_id": "com.sdpgames.sculptpeople",
+              "publisher": "CrazyLabs LTD",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__com.sdpgames.sculptpeople.webp"
             }
           ],
-          "verified_summary": "Delivered inside Acrylic Nails!, Magic Sort!, Dream Family - Match 3 Games, Meowdoku: Brain Puzzle Games, DOP 2: Delete One Part, Geometry Dash World through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$0.97 per 1,000 views).",
+          "verified_summary": "Delivered inside Acrylic Nails!, Magic Sort!, Dream Family - Match 3 Games, Meowdoku: Brain Puzzle Games, DOP 2: Delete One Part, Geometry Dash World, Line Race: Police Pursuit, Sculpt People through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$1.40 per 1,000 views).",
           "findings_link": "index.html#card-prog_f0e71fcae510",
           "network_trace_link": "network.html?card=prog_f0e71fcae510"
         },
@@ -17599,14 +17810,14 @@
           "brand": "TikTok",
           "category_id": "A9_inappropriate_media",
           "category_label": "Social & Shopping",
-          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Magic Sort!, and 3 more",
+          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Magic Sort!, and 4 more",
           "ad_network": "AppLovin Exchange",
           "buyer_dsp": "liftoff.io",
           "blame_owner": "AppLovin Exchange & liftoff.io",
           "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
           "provenance_label": "Verified Scale Match",
           "capture_channel": "programmatic_byte_verified",
-          "observed_cpm_usd": 1.1767,
+          "observed_cpm_usd": 3.16,
           "image_path": "img/creatives/a8f204faae2efc2402ae8ae3140d4ed5cce25b5a848ba55ee99a98219d72ca59.jpg",
           "sha256": "a8f204faae2efc2402ae8ae3140d4ed5cce25b5a848ba55ee99a98219d72ca59",
           "apps": [
@@ -17644,9 +17855,16 @@
               "publisher": "RobTop Games",
               "platform": "android",
               "icon": "img/apps/store1k/android__com.robtopx.geometrydashworld.webp"
+            },
+            {
+              "app_title": "Line Race: Police Pursuit",
+              "store_id": "car.line.race",
+              "publisher": "CASUAL AZUR GAMES",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__car.line.race.webp"
             }
           ],
-          "verified_summary": "Delivered inside Acrylic Nails!, Magic Sort!, Dream Family - Match 3 Games, DOP 2: Delete One Part, Geometry Dash World through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$1.18 per 1,000 views).",
+          "verified_summary": "Delivered inside Acrylic Nails!, Magic Sort!, Dream Family - Match 3 Games, DOP 2: Delete One Part, Geometry Dash World, Line Race: Police Pursuit through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$3.16 per 1,000 views).",
           "findings_link": "index.html#card-prog_a8f204faae2e",
           "network_trace_link": "network.html?card=prog_a8f204faae2e"
         },
@@ -17656,14 +17874,14 @@
           "brand": "TikTok",
           "category_id": "A9_inappropriate_media",
           "category_label": "Social & Shopping",
-          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Magic Sort!, and 4 more",
+          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Magic Sort!, and 7 more",
           "ad_network": "AppLovin Exchange",
           "buyer_dsp": "liftoff.io",
           "blame_owner": "AppLovin Exchange & liftoff.io",
           "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
           "provenance_label": "Verified Scale Match",
           "capture_channel": "programmatic_byte_verified",
-          "observed_cpm_usd": 1.3651,
+          "observed_cpm_usd": 1.9787,
           "image_path": "img/creatives/8140df8f98cad75d600c4528c4a527a7254d8e73b389dcb640f5af0665fc314f.jpg",
           "sha256": "8140df8f98cad75d600c4528c4a527a7254d8e73b389dcb640f5af0665fc314f",
           "apps": [
@@ -17708,9 +17926,30 @@
               "publisher": "JindoBlu",
               "platform": "android",
               "icon": "img/apps/store1k/android__com.JindoBlu.OfflineGames.webp"
+            },
+            {
+              "app_title": "Sculpt People",
+              "store_id": "com.sdpgames.sculptpeople",
+              "publisher": "CrazyLabs LTD",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__com.sdpgames.sculptpeople.webp"
+            },
+            {
+              "app_title": "DOP 2: Delete One Part",
+              "store_id": "com.playstrom.dop2",
+              "publisher": "SayGames Ltd",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__com.playstrom.dop2.webp"
+            },
+            {
+              "app_title": "Geometry Dash SubZero",
+              "store_id": "com.robtopx.geometrydashsubzero",
+              "publisher": "RobTop Games",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__com.robtopx.geometrydashsubzero.webp"
             }
           ],
-          "verified_summary": "Delivered inside Acrylic Nails!, Magic Sort!, Dream Family - Match 3 Games, Geometry Dash World, Hello Kitty Friends, Offline Games - No Wifi Games through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$1.37 per 1,000 views).",
+          "verified_summary": "Delivered inside Acrylic Nails!, Magic Sort!, Dream Family - Match 3 Games, Geometry Dash World, Hello Kitty Friends, Offline Games - No Wifi Games, Sculpt People, DOP 2: Delete One Part, Geometry Dash SubZero through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$1.98 per 1,000 views).",
           "findings_link": "index.html#card-prog_8140df8f98ca",
           "network_trace_link": "network.html?card=prog_8140df8f98ca"
         },
@@ -17720,14 +17959,14 @@
           "brand": "TikTok",
           "category_id": "A9_inappropriate_media",
           "category_label": "Social & Shopping",
-          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Magic Sort!, and 3 more",
+          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Magic Sort!, and 4 more",
           "ad_network": "AppLovin Exchange",
           "buyer_dsp": "liftoff.io",
           "blame_owner": "AppLovin Exchange & liftoff.io",
           "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
           "provenance_label": "Verified Scale Match",
           "capture_channel": "programmatic_byte_verified",
-          "observed_cpm_usd": 1.1696,
+          "observed_cpm_usd": 3.16,
           "image_path": "img/creatives/b472c65a6338cad34c016618a110f1dcd6ba60a949b0420ca8aaeb83f458fd77.jpg",
           "sha256": "b472c65a6338cad34c016618a110f1dcd6ba60a949b0420ca8aaeb83f458fd77",
           "apps": [
@@ -17765,9 +18004,16 @@
               "publisher": "RobTop Games",
               "platform": "android",
               "icon": "img/apps/store1k/android__com.robtopx.geometrydashworld.webp"
+            },
+            {
+              "app_title": "Line Race: Police Pursuit",
+              "store_id": "car.line.race",
+              "publisher": "CASUAL AZUR GAMES",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__car.line.race.webp"
             }
           ],
-          "verified_summary": "Delivered inside Acrylic Nails!, Magic Sort!, Dream Family - Match 3 Games, DOP 2: Delete One Part, Geometry Dash World through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$1.17 per 1,000 views).",
+          "verified_summary": "Delivered inside Acrylic Nails!, Magic Sort!, Dream Family - Match 3 Games, DOP 2: Delete One Part, Geometry Dash World, Line Race: Police Pursuit through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$3.16 per 1,000 views).",
           "findings_link": "index.html#card-prog_b472c65a6338",
           "network_trace_link": "network.html?card=prog_b472c65a6338"
         },
@@ -17777,14 +18023,14 @@
           "brand": "TikTok",
           "category_id": "A9_inappropriate_media",
           "category_label": "Social & Shopping",
-          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Magic Sort!, and 4 more",
+          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Magic Sort!, and 6 more",
           "ad_network": "AppLovin Exchange",
           "buyer_dsp": "liftoff.io",
           "blame_owner": "AppLovin Exchange & liftoff.io",
           "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
           "provenance_label": "Verified Scale Match",
           "capture_channel": "programmatic_byte_verified",
-          "observed_cpm_usd": 1.176,
+          "observed_cpm_usd": 1.1184,
           "image_path": "img/creatives/f098e5b91c72a52be62e1b1dca07d06823af9c485ff5afbfea0d4cd501d05ea8.jpg",
           "sha256": "f098e5b91c72a52be62e1b1dca07d06823af9c485ff5afbfea0d4cd501d05ea8",
           "apps": [
@@ -17829,9 +18075,23 @@
               "publisher": "RobTop Games",
               "platform": "android",
               "icon": "img/apps/store1k/android__com.robtopx.geometrydashworld.webp"
+            },
+            {
+              "app_title": "Line Race: Police Pursuit",
+              "store_id": "car.line.race",
+              "publisher": "CASUAL AZUR GAMES",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__car.line.race.webp"
+            },
+            {
+              "app_title": "Offline Games - No Wifi Games",
+              "store_id": "com.JindoBlu.OfflineGames",
+              "publisher": "JindoBlu",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__com.JindoBlu.OfflineGames.webp"
             }
           ],
-          "verified_summary": "Delivered inside Acrylic Nails!, Magic Sort!, DOP 2: Delete One Part, Dream Family - Match 3 Games, Geometry Dash SubZero, Geometry Dash World through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$1.18 per 1,000 views).",
+          "verified_summary": "Delivered inside Acrylic Nails!, Magic Sort!, DOP 2: Delete One Part, Dream Family - Match 3 Games, Geometry Dash SubZero, Geometry Dash World, Line Race: Police Pursuit, Offline Games - No Wifi Games through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$1.12 per 1,000 views).",
           "findings_link": "index.html#card-prog_f098e5b91c72",
           "network_trace_link": "network.html?card=prog_f098e5b91c72"
         },
@@ -17841,14 +18101,14 @@
           "brand": "TikTok",
           "category_id": "A9_inappropriate_media",
           "category_label": "Social & Shopping",
-          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Magic Sort!, and 6 more",
+          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Magic Sort!, and 8 more",
           "ad_network": "AppLovin Exchange",
           "buyer_dsp": "liftoff.io",
           "blame_owner": "AppLovin Exchange & liftoff.io",
           "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
           "provenance_label": "Verified Scale Match",
           "capture_channel": "programmatic_byte_verified",
-          "observed_cpm_usd": 2.0619,
+          "observed_cpm_usd": 1.3895,
           "image_path": "img/creatives/b5b8dd55793689b669811d362840323e63c24ccb24250ade708ddc27a6101f16.jpg",
           "sha256": "b5b8dd55793689b669811d362840323e63c24ccb24250ade708ddc27a6101f16",
           "apps": [
@@ -17907,9 +18167,23 @@
               "publisher": "RobTop Games",
               "platform": "android",
               "icon": "img/apps/store1k/android__com.robtopx.geometrydashsubzero.webp"
+            },
+            {
+              "app_title": "Line Race: Police Pursuit",
+              "store_id": "car.line.race",
+              "publisher": "CASUAL AZUR GAMES",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__car.line.race.webp"
+            },
+            {
+              "app_title": "Sculpt People",
+              "store_id": "com.sdpgames.sculptpeople",
+              "publisher": "CrazyLabs LTD",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__com.sdpgames.sculptpeople.webp"
             }
           ],
-          "verified_summary": "Delivered inside Acrylic Nails!, Magic Sort!, Dream Family - Match 3 Games, DOP 2: Delete One Part, Meowdoku: Brain Puzzle Games, Geometry Dash World, Hello Kitty Friends, Geometry Dash SubZero through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$2.06 per 1,000 views).",
+          "verified_summary": "Delivered inside Acrylic Nails!, Magic Sort!, Dream Family - Match 3 Games, DOP 2: Delete One Part, Meowdoku: Brain Puzzle Games, Geometry Dash World, Hello Kitty Friends, Geometry Dash SubZero, Line Race: Police Pursuit, Sculpt People through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$1.39 per 1,000 views).",
           "findings_link": "index.html#card-prog_b5b8dd557936",
           "network_trace_link": "network.html?card=prog_b5b8dd557936"
         },
@@ -18061,14 +18335,14 @@
           "brand": "TikTok",
           "category_id": "A9_inappropriate_media",
           "category_label": "Social & Shopping",
-          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Offline Games - No Wifi Games, and 5 more",
+          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Offline Games - No Wifi Games, and 7 more",
           "ad_network": "AppLovin Exchange",
           "buyer_dsp": "liftoff.io",
           "blame_owner": "AppLovin Exchange & liftoff.io",
           "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
           "provenance_label": "Verified Scale Match",
           "capture_channel": "programmatic_byte_verified",
-          "observed_cpm_usd": 1.0113,
+          "observed_cpm_usd": 3.16,
           "image_path": "img/creatives/dfe60280fe03acebb1c9ada1d9a236b5ebefcf17a981b93148fb87b4e47db1c9.jpg",
           "sha256": "dfe60280fe03acebb1c9ada1d9a236b5ebefcf17a981b93148fb87b4e47db1c9",
           "apps": [
@@ -18120,9 +18394,23 @@
               "publisher": "RobTop Games",
               "platform": "android",
               "icon": "img/apps/store1k/android__com.robtopx.geometrydashworld.webp"
+            },
+            {
+              "app_title": "Sculpt People",
+              "store_id": "com.sdpgames.sculptpeople",
+              "publisher": "CrazyLabs LTD",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__com.sdpgames.sculptpeople.webp"
+            },
+            {
+              "app_title": "Line Race: Police Pursuit",
+              "store_id": "car.line.race",
+              "publisher": "CASUAL AZUR GAMES",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__car.line.race.webp"
             }
           ],
-          "verified_summary": "Delivered inside Acrylic Nails!, Offline Games - No Wifi Games, Magic Sort!, DOP 2: Delete One Part, Dream Family - Match 3 Games, Meowdoku: Brain Puzzle Games, Geometry Dash World through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$1.01 per 1,000 views).",
+          "verified_summary": "Delivered inside Acrylic Nails!, Offline Games - No Wifi Games, Magic Sort!, DOP 2: Delete One Part, Dream Family - Match 3 Games, Meowdoku: Brain Puzzle Games, Geometry Dash World, Sculpt People, Line Race: Police Pursuit through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$3.16 per 1,000 views).",
           "findings_link": "index.html#card-prog_dfe60280fe03",
           "network_trace_link": "network.html?card=prog_dfe60280fe03"
         },
@@ -18132,14 +18420,14 @@
           "brand": "TikTok",
           "category_id": "A9_inappropriate_media",
           "category_label": "Social & Shopping",
-          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Magic Sort!, and 4 more",
+          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Magic Sort!, and 6 more",
           "ad_network": "AppLovin Exchange",
           "buyer_dsp": "liftoff.io",
           "blame_owner": "AppLovin Exchange & liftoff.io",
           "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
           "provenance_label": "Verified Scale Match",
           "capture_channel": "programmatic_byte_verified",
-          "observed_cpm_usd": 2.2989,
+          "observed_cpm_usd": 1.3019,
           "image_path": "img/creatives/e541f2038bcc1841ad00feab9d10e66c8d0bb1da585a8ed58dd61784934d8f23.jpg",
           "sha256": "e541f2038bcc1841ad00feab9d10e66c8d0bb1da585a8ed58dd61784934d8f23",
           "apps": [
@@ -18184,9 +18472,23 @@
               "publisher": "RobTop Games",
               "platform": "android",
               "icon": "img/apps/store1k/android__com.robtopx.geometrydashworld.webp"
+            },
+            {
+              "app_title": "Line Race: Police Pursuit",
+              "store_id": "car.line.race",
+              "publisher": "CASUAL AZUR GAMES",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__car.line.race.webp"
+            },
+            {
+              "app_title": "DOP 2: Delete One Part",
+              "store_id": "com.playstrom.dop2",
+              "publisher": "SayGames Ltd",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__com.playstrom.dop2.webp"
             }
           ],
-          "verified_summary": "Delivered inside Acrylic Nails!, Magic Sort!, Dream Family - Match 3 Games, Hello Kitty Friends, Offline Games - No Wifi Games, Geometry Dash World through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$2.30 per 1,000 views).",
+          "verified_summary": "Delivered inside Acrylic Nails!, Magic Sort!, Dream Family - Match 3 Games, Hello Kitty Friends, Offline Games - No Wifi Games, Geometry Dash World, Line Race: Police Pursuit, DOP 2: Delete One Part through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$1.30 per 1,000 views).",
           "findings_link": "index.html#card-prog_e541f2038bcc",
           "network_trace_link": "network.html?card=prog_e541f2038bcc"
         },
@@ -18196,14 +18498,14 @@
           "brand": "TikTok",
           "category_id": "A9_inappropriate_media",
           "category_label": "Social & Shopping",
-          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, DOP 2: Delete One Part, and 5 more",
+          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, DOP 2: Delete One Part, and 6 more",
           "ad_network": "AppLovin Exchange",
           "buyer_dsp": "liftoff.io",
           "blame_owner": "AppLovin Exchange & liftoff.io",
           "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
           "provenance_label": "Verified Scale Match",
           "capture_channel": "programmatic_byte_verified",
-          "observed_cpm_usd": 1.4808,
+          "observed_cpm_usd": 3.16,
           "image_path": "img/creatives/f18c881e56328cb487aaf962beaea216b4c02c1cdcd718b25cfad41a6d9e4e09.jpg",
           "sha256": "f18c881e56328cb487aaf962beaea216b4c02c1cdcd718b25cfad41a6d9e4e09",
           "apps": [
@@ -18255,9 +18557,16 @@
               "publisher": "CrazyLabs LTD",
               "platform": "android",
               "icon": "img/apps/store1k/android__com.sdpgames.sculptpeople.webp"
+            },
+            {
+              "app_title": "Line Race: Police Pursuit",
+              "store_id": "car.line.race",
+              "publisher": "CASUAL AZUR GAMES",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__car.line.race.webp"
             }
           ],
-          "verified_summary": "Delivered inside Acrylic Nails!, DOP 2: Delete One Part, Magic Sort!, Dream Family - Match 3 Games, Geometry Dash World, Hello Kitty Friends, Sculpt People through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$1.48 per 1,000 views).",
+          "verified_summary": "Delivered inside Acrylic Nails!, DOP 2: Delete One Part, Magic Sort!, Dream Family - Match 3 Games, Geometry Dash World, Hello Kitty Friends, Sculpt People, Line Race: Police Pursuit through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$3.16 per 1,000 views).",
           "findings_link": "index.html#card-prog_f18c881e5632",
           "network_trace_link": "network.html?card=prog_f18c881e5632"
         },
@@ -18267,14 +18576,14 @@
           "brand": "TikTok",
           "category_id": "A9_inappropriate_media",
           "category_label": "Social & Shopping",
-          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, DOP 2: Delete One Part, and 4 more",
+          "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, DOP 2: Delete One Part, and 6 more",
           "ad_network": "AppLovin Exchange",
           "buyer_dsp": "liftoff.io",
           "blame_owner": "AppLovin Exchange & liftoff.io",
           "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
           "provenance_label": "Verified Scale Match",
           "capture_channel": "programmatic_byte_verified",
-          "observed_cpm_usd": 1.1675,
+          "observed_cpm_usd": 3.16,
           "image_path": "img/creatives/f601df7e67bf62923fe00dbaefa112a6c6a1a7e5dd2aba3b062922cf705b328e.jpg",
           "sha256": "f601df7e67bf62923fe00dbaefa112a6c6a1a7e5dd2aba3b062922cf705b328e",
           "apps": [
@@ -18319,9 +18628,23 @@
               "publisher": "RobTop Games",
               "platform": "android",
               "icon": "img/apps/store1k/android__com.robtopx.geometrydashworld.webp"
+            },
+            {
+              "app_title": "Geometry Dash SubZero",
+              "store_id": "com.robtopx.geometrydashsubzero",
+              "publisher": "RobTop Games",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__com.robtopx.geometrydashsubzero.webp"
+            },
+            {
+              "app_title": "Line Race: Police Pursuit",
+              "store_id": "car.line.race",
+              "publisher": "CASUAL AZUR GAMES",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__car.line.race.webp"
             }
           ],
-          "verified_summary": "Delivered inside Acrylic Nails!, DOP 2: Delete One Part, Magic Sort!, Dream Family - Match 3 Games, Meowdoku: Brain Puzzle Games, Geometry Dash World through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$1.17 per 1,000 views).",
+          "verified_summary": "Delivered inside Acrylic Nails!, DOP 2: Delete One Part, Magic Sort!, Dream Family - Match 3 Games, Meowdoku: Brain Puzzle Games, Geometry Dash World, Geometry Dash SubZero, Line Race: Police Pursuit through AppLovin SDK v13 — which deleted the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok (Social & Shopping) clear via buyer DSP liftoff.io (~$3.16 per 1,000 views).",
           "findings_link": "index.html#card-prog_f601df7e67bf",
           "network_trace_link": "network.html?card=prog_f601df7e67bf"
         },
@@ -22003,29 +22326,29 @@
       "canonical_url": "https://chrisjvargo.com/kidadlens/stories.html#story-004-big-three-buyer-dsps-kids-ads",
       "og_image": "img/og/og-story-004.png",
       "og_image_url": "https://chrisjvargo.com/kidadlens/img/og/og-story-004.png",
-      "share_text": "New CU Boulder KidAdLens audit: Just 3 buyer DSPs (Moloco, Liftoff, Verve) supplied 416 of 516 (80.6%) byte-verified adult ads inside kids’ games.",
+      "share_text": "New CU Boulder KidAdLens audit: Just 3 buyer DSPs (Moloco, Liftoff, Verve) supplied 417 of 517 (80.7%) byte-verified adult ads inside kids’ games.",
       "share_hashtags": [
         "KidAdLens",
         "COPPA",
         "AdTech",
         "ChildSafety"
       ],
-      "opening_release_statement": "We want to release today information based on our research. In studying all 516 byte-verified inappropriate ads captured inside children’s mobile games, we have noticed that three demand-side platforms—Moloco (223), Liftoff (146), and Verve (47)—purchased 416 (80.6%) of the winning auctions, joined by Google AdMob inside AppLovin Exchange (27) and Mintegral (12). As a result we are asking you to contact these ad buyers, file FTC and Colorado AG notices, and submit device screenshots only, never photos of kids.",
+      "opening_release_statement": "We want to release today information based on our research. In studying all 517 byte-verified inappropriate ads captured inside children’s mobile games, we have noticed that three demand-side platforms—Moloco (224), Liftoff (146), and Verve (47)—purchased 417 (80.7%) of the winning auctions, joined by Google AdMob inside AppLovin Exchange (27) and Mintegral (12). As a result we are asking you to contact these ad buyers, file FTC and Colorado AG notices, and submit device screenshots only, never photos of kids.",
       "verbatim_server_quote": {
         "code": "DSP-80.6%",
         "source_label": "Measured OpenRTB / MAX Buyer Concentration Across 515 Byte-Verified Captures",
-        "quote": "moloco.com (223) + liftoff.io (146) + verve.com (47) = 416 / 516 verified inappropriate ad deliveries (80.6%)",
+        "quote": "moloco.com (224) + liftoff.io (146) + verve.com (47) = 417 / 517 verified inappropriate ad deliveries (80.7%)",
         "context": "Every buyer attribution is parsed directly from cryptographic MITM bid responses paired with SHA-256 creative hashes."
       },
       "key_finding_cards": [
         {
-          "number": "80.6%",
+          "number": "80.7%",
           "label": "Bought by Big-3 DSPs",
-          "detail": "416 of 516 verified adult ads won by Moloco, Liftoff, and Verve.",
+          "detail": "417 of 517 verified adult ads won by Moloco, Liftoff, and Verve.",
           "tone": "crimson"
         },
         {
-          "number": "223",
+          "number": "224",
           "label": "Moloco Winning Bids",
           "detail": "43.1% share across 19 apps: casinos, 18 Zeta AI-chat, 14 cash-lure scams.",
           "tone": "crimson"
@@ -22048,8 +22371,8 @@
           "id": "the-buyer-bottleneck",
           "heading": "Why Fixing Exchanges Alone Won’t Stop Adult Ads",
           "paragraphs": [
-            "Our first three investigations traced broken child-safety switches inside mediation exchanges. Tracing the demand side of all 516 byte-verified captures reveals an even sharper concentration: three buyer DSPs—Moloco, Liftoff, and Verve—account for 416 (80.6%) winning bids.",
-            "Moloco alone supplied 223 inappropriate ads across 19 kids’ apps, dominating social casinos (SpinX, POP! Slots, Crown Coins, My Vegas), 18 of 22 sexualized Zeta AI-chat ads, and 14 of 16 deceptive Golden Wild Reels cash lures."
+            "Our first three investigations traced broken child-safety switches inside mediation exchanges. Tracing the demand side of all 517 byte-verified captures reveals an even sharper concentration: three buyer DSPs—Moloco, Liftoff, and Verve—account for 417 (80.7%) winning bids.",
+            "Moloco alone supplied 224 inappropriate ads across 19 kids’ apps, dominating social casinos (SpinX, POP! Slots, Crown Coins, My Vegas), 18 of 22 sexualized Zeta AI-chat ads, and 14 of 16 deceptive Golden Wild Reels cash lures."
           ]
         },
         {
@@ -22126,20 +22449,20 @@
           "figure_num": "Figure 1",
           "title": "Demand-side buyer share across all 515 byte-verified inappropriate ads",
           "subtitle": "Measured buyer DSP attribution parsed from real-time bid responses captured inside kids’ mobile games.",
-          "source": "Source: CU Boulder KidAdLens Lab · Reconciled Evidence Ledger (516 byte-verified cards).",
+          "source": "Source: CU Boulder KidAdLens Lab · Reconciled Evidence Ledger (517 byte-verified cards).",
           "bars": [
             {
               "label": "Moloco (moloco.com)",
               "sub": "19 kids’ apps · Casinos, Zeta AI, Golden Wild Reels",
-              "pct": 43.2,
-              "value_label": "223 (43.2%)",
+              "pct": 43.3,
+              "value_label": "224 (43.3%)",
               "tone": "crimson"
             },
             {
               "label": "Liftoff (liftoff.io)",
               "sub": "19 kids’ apps · Novig (65), TikTok (38), Binance.US (12)",
-              "pct": 28.3,
-              "value_label": "146 (28.3%)",
+              "pct": 28.2,
+              "value_label": "146 (28.2%)",
               "tone": "crimson"
             },
             {
@@ -22193,7 +22516,7 @@
               "role": "Big-3 Buyer DSPs",
               "name": "Moloco · Liftoff · Verve",
               "icon": "img/partners/moloco.png",
-              "note": "DSPs ignore child bundle IDs and win 416 (80.6%) auctions with adult creatives."
+              "note": "DSPs ignore child bundle IDs and win 417 (80.7%) auctions with adult creatives."
             },
             {
               "step": 4,
@@ -22252,8 +22575,8 @@
           "age_rating_display": "Play Everyone",
           "age_pill_tone": "4plus",
           "icon": "img/apps/store1k/android__brain.training.games.puzzle.iq.test.logic.memory.webp",
-          "sdk_display": "99 verified cards",
-          "wire_posture": "Top buyer DSPs: moloco.com (69), liftoff.io (29), verve.com (1)",
+          "sdk_display": "100 verified cards",
+          "wire_posture": "Top buyer DSPs: moloco.com (70), liftoff.io (29), verve.com (1)",
           "verified_high_risk_ads": [
             "BetMGM (Sports Betting · moloco.com)",
             "Club Vegas (Online Casino · moloco.com)",
@@ -22324,8 +22647,8 @@
           "age_rating_display": "Play Everyone",
           "age_pill_tone": "4plus",
           "icon": "img/apps/store1k/android__com.JindoBlu.OfflineGames.webp",
-          "sdk_display": "56 verified cards",
-          "wire_posture": "Top buyer DSPs: liftoff.io (43), verve.com (12), moloco.com (1)",
+          "sdk_display": "60 verified cards",
+          "wire_posture": "Top buyer DSPs: liftoff.io (47), verve.com (12), moloco.com (1)",
           "verified_high_risk_ads": [
             "Vegas Slots (Online Casino · moloco.com)",
             "Cashman / Lightning Link Casi… (Online Casino · liftoff.io)",
@@ -22342,8 +22665,8 @@
           "age_rating_display": "Play Everyone",
           "age_pill_tone": "4plus",
           "icon": "img/apps/store1k/android__com.robtopx.geometrydashworld.webp",
-          "sdk_display": "47 verified cards",
-          "wire_posture": "Top buyer DSPs: liftoff.io (33), moloco.com (14)",
+          "sdk_display": "49 verified cards",
+          "wire_posture": "Top buyer DSPs: liftoff.io (35), moloco.com (14)",
           "verified_high_risk_ads": [
             "Dizzy Devil (Online Casino · moloco.com)",
             "POP! Slots (Online Casino · moloco.com)",
@@ -23248,7 +23571,7 @@
           "privacy_portal_url": "https://www.moloco.com/privacy-policy",
           "portal_label": "Moloco Privacy Policy ↗",
           "subject": "COPPA & Brand Safety Request: Block Kids’ Bundle IDs from Adult Ad Bidding (KI-004)",
-          "body": "Dear Moloco Privacy & Safety Team,\n\nIndependent research by KidAdLens at the University of Colorado Boulder (Known Issue KI-004) documented 223 byte-verified inappropriate ad deliveries purchased by moloco.com across 19 children’s and family-rated apps—including social casinos, Zeta sexualized AI chat (18 captures), and Golden Wild Reels cash lures (14).\n\nPlease implement immediate server-side bundle-ID exclusions blocking 4+, Everyone, and COPPA kids’ apps from adult, gambling, and AI-companion bidding.\n\nSincerely,\nA Concerned Parent"
+          "body": "Dear Moloco Privacy & Safety Team,\n\nIndependent research by KidAdLens at the University of Colorado Boulder (Known Issue KI-004) documented 224 byte-verified inappropriate ad deliveries purchased by moloco.com across 19 children’s and family-rated apps—including social casinos, Zeta sexualized AI chat (18 captures), and Golden Wild Reels cash lures (14).\n\nPlease implement immediate server-side bundle-ID exclusions blocking 4+, Everyone, and COPPA kids’ apps from adult, gambling, and AI-companion bidding.\n\nSincerely,\nA Concerned Parent"
         },
         "developer_template": {
           "title": "2. Contact Liftoff, Verve & Mintegral",
@@ -23295,7 +23618,7 @@
             "url": "https://coag.gov/resources/colorado-privacy-act/",
             "scope": "Colorado Privacy Act heightened protections for minors"
           },
-          "copy_summary_text": "KidAdLens Investigation KI-004 (CU Boulder): Across 516 byte-verified inappropriate ads captured inside kids’ mobile games, 3 buyer DSPs won 416 (80.6%) auctions: moloco.com (223), liftoff.io (146), and verve.com (47), plus google_admob_gma on AppLovin Exchange (27) and mintegral.com (12)."
+          "copy_summary_text": "KidAdLens Investigation KI-004 (CU Boulder): Across 517 byte-verified inappropriate ads captured inside kids’ mobile games, 3 buyer DSPs won 417 (80.7%) auctions: moloco.com (224), liftoff.io (146), and verve.com (47), plus google_admob_gma on AppLovin Exchange (27) and mintegral.com (12)."
         },
         "device_checklist_and_tip": {
           "title": "4. Protect Your Child’s Device & Report Bad Ads",
@@ -23317,36 +23640,36 @@
           {
             "label": "Moloco (moloco.com)",
             "arm": "19 distinct kids’ apps",
-            "fills": 223,
-            "requests": 516,
+            "fills": 224,
+            "requests": 517,
             "verdict": "SpinX (28), POP! Slots (23), Crown Coins (19), Zeta AI (18), Golden Wild Reels (14)"
           },
           {
             "label": "Liftoff (liftoff.io)",
             "arm": "19 distinct kids’ apps",
             "fills": 146,
-            "requests": 516,
+            "requests": 517,
             "verdict": "Novig (65), TikTok (38), Cashman Casino (26), Binance.US (12)"
           },
           {
             "label": "Verve (verve.com)",
             "arm": "10 distinct kids’ apps",
             "fills": 47,
-            "requests": 516,
+            "requests": 517,
             "verdict": "Novig (31), Cashman Casino (9), Coin Trio Royal (1)"
           },
           {
             "label": "Google AdMob on AppLovin MAX",
             "arm": "10 distinct kids’ apps",
             "fills": 27,
-            "requests": 516,
+            "requests": 517,
             "verdict": "TikTok Shop (23), Saratoga Casino (1), cross-exchange mediation buys"
           },
           {
             "label": "Mintegral (mintegral.com)",
             "arm": "5 distinct kids’ apps",
             "fills": 12,
-            "requests": 516,
+            "requests": 517,
             "verdict": "Stake.us (4), Medusa's Gaze Slots (2), offshore casino creatives"
           }
         ],
@@ -23390,25 +23713,25 @@
       "canonical_url": "https://chrisjvargo.com/kidadlens/stories.html#story-005-sweepstakes-sportsbooks-crypto-thc-loophole",
       "og_image": "img/og/og-story-005.png",
       "og_image_url": "https://chrisjvargo.com/kidadlens/img/og/og-story-005.png",
-      "share_text": "CU Boulder KidAdLens audit: 320 of 516 (62.0%) adult ads in kids’ games are gambling/sweepstakes (led by Novig at 100), plus 68 crypto and 10 THC ads.",
+      "share_text": "CU Boulder KidAdLens audit: 321 of 517 (62.1%) adult ads in kids’ games are gambling/sweepstakes (led by Novig at 100), plus 68 crypto and 10 THC ads.",
       "share_hashtags": [
         "KidAdLens",
         "Sweepstakes",
         "YouthGambling",
         "COPPA"
       ],
-      "opening_release_statement": "We want to release today information based on our research. In studying the advertisers winning ad slots inside children’s apps, we have noticed that gambling and sweepstakes wagering make up 320 of 516 (62.0%) verified adult captures—led by Novig (100), Crown Coins (19), Modo (9), and Stake.us (4)—joined by 68 crypto-trading and 10 cannabis/THC ads (9 via AppLovin direct). As a result we are asking you to alert state gaming and privacy regulators and submit device screenshots only, never photos of kids.",
+      "opening_release_statement": "We want to release today information based on our research. In studying the advertisers winning ad slots inside children’s apps, we have noticed that gambling and sweepstakes wagering make up 321 of 517 (62.1%) verified adult captures—led by Novig (100), Crown Coins (19), Modo (9), and Stake.us (4)—joined by 68 crypto-trading and 10 cannabis/THC ads (9 via AppLovin direct). As a result we are asking you to alert state gaming and privacy regulators and submit device screenshots only, never photos of kids.",
       "verbatim_server_quote": {
         "code": "LOOPHOLE-77%",
         "source_label": "Measured Regulated-Category Share Across 515 Byte-Verified Captures",
-        "quote": "320 Gambling/Sweepstakes (62.0%) + 68 Crypto/Financial + 10 Cannabis/THC = 399 / 516 verified adult captures",
+        "quote": "321 Gambling/Sweepstakes (62.1%) + 68 Crypto/Financial + 10 Cannabis/THC = 400 / 517 verified adult captures",
         "context": "Every category count is grounded in dual-verified visual creatives paired with live advertiser domains."
       },
       "key_finding_cards": [
         {
-          "number": "62.0%",
+          "number": "62.1%",
           "label": "Gambling & Sweepstakes",
-          "detail": "320 of 516 captures: 127 simulated, 117 casino, 76 sports betting.",
+          "detail": "321 of 517 captures: 127 simulated, 118 casino, 76 sports betting.",
           "tone": "crimson"
         },
         {
@@ -23435,7 +23758,7 @@
           "id": "sweepstakes-gray-zone",
           "heading": "The Sweepstakes Sportsbook & Social-Casino Loophole",
           "paragraphs": [
-            "Traditional licensed sportsbooks face strict ad-exchange rules, yet sweepstakes casinos and peer-to-peer sports exchanges slip straight through category filters. Across 516 verified captures, 320 (62.0%) promote wagering or casino mechanics.",
+            "Traditional licensed sportsbooks face strict ad-exchange rules, yet sweepstakes casinos and peer-to-peer sports exchanges slip straight through category filters. Across 517 verified captures, 321 (62.1%) promote wagering or casino mechanics.",
             "Novig alone accounts for 100 byte-verified ads across Liftoff, Verve, and Moloco, alongside Crown Coins Casino (19), Modo Casino (9), Stake.us (4), Kalshi (2), and BetMGM (1)—many landing inside Apple 4+ and Play Everyone games."
           ]
         },
@@ -23512,8 +23835,8 @@
         "data_figure": {
           "figure_num": "Figure 1",
           "title": "Gambling, sweepstakes, crypto, and THC dominate verified kids’ app violations",
-          "subtitle": "Category distribution across all 516 byte-verified inappropriate creatives captured by KidAdLens.",
-          "source": "Source: CU Boulder KidAdLens Lab · Reconciled Evidence Ledger (516 verified creatives).",
+          "subtitle": "Category distribution across all 517 byte-verified inappropriate creatives captured by KidAdLens.",
+          "source": "Source: CU Boulder KidAdLens Lab · Reconciled Evidence Ledger (517 verified creatives).",
           "bars": [
             {
               "label": "Simulated Gambling & Sweepstakes (A11)",
@@ -23525,8 +23848,8 @@
             {
               "label": "Casino Gaming (A2)",
               "sub": "POP! Slots (20), My Vegas (16), Poly Casino (13), Stake.us (4)",
-              "pct": 22.7,
-              "value_label": "117 (22.7%)",
+              "pct": 22.8,
+              "value_label": "118 (22.8%)",
               "tone": "crimson"
             },
             {
@@ -23657,8 +23980,8 @@
           "age_rating_display": "Play Everyone",
           "age_pill_tone": "4plus",
           "icon": "img/apps/store1k/android__brain.training.games.puzzle.iq.test.logic.memory.webp",
-          "sdk_display": "75 verified cards",
-          "wire_posture": "Top buyer DSPs: moloco.com (53), liftoff.io (21), verve.com (1)",
+          "sdk_display": "76 verified cards",
+          "wire_posture": "Top buyer DSPs: moloco.com (54), liftoff.io (21), verve.com (1)",
           "verified_high_risk_ads": [
             "Cashman / Lightning Link Casi… (Online Casino · moloco.com)",
             "Cashman / Lightning Link Casi… (Online Casino · liftoff.io)",
@@ -24558,7 +24881,7 @@
           "privacy_portal_url": "https://applovin.com/en/privacy-data-request",
           "portal_label": "AppLovin Privacy Portal ↗",
           "subject": "Urgent Safety Request: Stop Direct-Sold Hemp-THC & Sweepstakes Gambling Ads in Kids’ Apps (KI-005)",
-          "body": "Dear AppLovin Data Protection & Trust Team,\n\nCU Boulder’s KidAdLens audit (KI-005) verified 9 of 10 cannabis/THC ads (including Inda Cloud, CBDistillery, and Pure Kana) delivered via applovin_direct into kids’ apps including Apple 4+ Impulse, alongside 320 gambling/sweepstakes ads across the exchange.\n\nPlease ban all sweepstakes wagering, crypto exchanges, and intoxicating hemp/THC advertisers from all 4+, Everyone, and youth-accessible inventory immediately.\n\nSincerely,\nA Concerned Parent"
+          "body": "Dear AppLovin Data Protection & Trust Team,\n\nCU Boulder’s KidAdLens audit (KI-005) verified 9 of 10 cannabis/THC ads (including Inda Cloud, CBDistillery, and Pure Kana) delivered via applovin_direct into kids’ apps including Apple 4+ Impulse, alongside 321 gambling/sweepstakes ads across the exchange.\n\nPlease ban all sweepstakes wagering, crypto exchanges, and intoxicating hemp/THC advertisers from all 4+, Everyone, and youth-accessible inventory immediately.\n\nSincerely,\nA Concerned Parent"
         },
         "developer_template": {
           "title": "2. Contact Buyer DSPs Carrying Sweepstakes & Crypto",
@@ -24597,7 +24920,7 @@
             "url": "https://coag.gov/resources/colorado-privacy-act/",
             "scope": "Colorado Privacy Act & state consumer protection enforcement"
           },
-          "copy_summary_text": "KidAdLens Investigation KI-005 (CU Boulder): 320 of 516 (62.0%) byte-verified inappropriate ads inside kids’ mobile games promote gambling/sweepstakes (led by Novig at 100, Crown Coins 19, Modo 9, Stake.us 4), plus 68 crypto/financial (Binance.US 15) and 10 cannabis/THC ads (9 via applovin_direct)."
+          "copy_summary_text": "KidAdLens Investigation KI-005 (CU Boulder): 321 of 517 (62.1%) byte-verified inappropriate ads inside kids’ mobile games promote gambling/sweepstakes (led by Novig at 100, Crown Coins 19, Modo 9, Stake.us 4), plus 68 crypto/financial (Binance.US 15) and 10 cannabis/THC ads (9 via applovin_direct)."
         },
         "device_checklist_and_tip": {
           "title": "4. Protect Your Child’s Device & Report Bad Ads",
@@ -24620,35 +24943,35 @@
             "label": "Simulated Gambling & Sweepstakes (A11)",
             "arm": "Cashman, SpinX, Crown Coins, Modo",
             "fills": 127,
-            "requests": 516,
+            "requests": 517,
             "verdict": "Primary DSPs: Moloco (85), Liftoff (26), Verve (8)"
           },
           {
             "label": "Casino Gaming (A2)",
             "arm": "POP! Slots, My Vegas, Poly Casino, Stake.us",
-            "fills": 117,
-            "requests": 516,
+            "fills": 118,
+            "requests": 517,
             "verdict": "Primary DSPs: Moloco (83), AppLovin Direct (13), Mintegral (9)"
           },
           {
             "label": "Sports Betting & Exchanges (A1)",
             "arm": "Novig (100 total), Kalshi, Underdog, BetMGM",
             "fills": 76,
-            "requests": 516,
+            "requests": 517,
             "verdict": "Primary DSPs: Liftoff (49), Verve (18), Moloco (7)"
           },
           {
             "label": "Crypto & Predatory Finance (A12)",
             "arm": "Binance.US (15), Crypto.com, Mistplay, Kraken",
             "fills": 68,
-            "requests": 516,
+            "requests": 517,
             "verdict": "Primary DSPs: Liftoff (26), Verve (16), Moloco (15)"
           },
           {
             "label": "Cannabis & Hemp-THC (A3)",
             "arm": "Inda Cloud (6), CBDistillery (2), Pure Kana (1), Weedmaps (1)",
             "fills": 10,
-            "requests": 516,
+            "requests": 517,
             "verdict": "9 of 10 via applovin_direct"
           }
         ],
@@ -24692,25 +25015,25 @@
       "canonical_url": "https://chrisjvargo.com/kidadlens/stories.html#story-006-manufactured-identity-gpc-defiance-dark-patterns",
       "og_image": "img/og/og-story-006.png",
       "og_image_url": "https://chrisjvargo.com/kidadlens/img/og/og-story-006.png",
-      "share_text": "CU Boulder KidAdLens Deep Frontier audit (3,830,099 tx): 36,496 unauthenticated person-level EIDs, 163/451 sites ignoring Colorado GPC, and 1,746 stacked in-app ad frames.",
+      "share_text": "CU Boulder KidAdLens Deep Frontier audit (3,855,604 tx): 36,876 unauthenticated person-level EIDs, 163/451 sites ignoring Colorado GPC, and 1,772 stacked in-app ad frames.",
       "share_hashtags": [
         "KidAdLens",
         "ColoradoPrivacyAct",
         "GPC",
         "DarkPatterns"
       ],
-      "opening_release_statement": "We want to release today information based on our research. In studying 3,830,099 network transactions across 41,807 cookieless, never-authenticated mobile and web probes (strictly separating in-app kids’ games from web companion sites), we have noticed that adtech stacks manufacture 36,496 person-level identity assertions without login, 163 of 451 paired sites ignore Colorado’s Global Privacy Control opt-out, and mobile SDKs stack 1,746 overlapping in-app ad layers. As a result we are asking you to turn on GPC, notify Colorado’s Attorney General, and submit device screenshots only, never photos of kids.",
+      "opening_release_statement": "We want to release today information based on our research. In studying 3,855,604 network transactions across 42,266 cookieless, never-authenticated mobile and web probes (strictly separating in-app kids’ games from web companion sites), we have noticed that adtech stacks manufacture 36,876 person-level identity assertions without login, 163 of 451 paired sites ignore Colorado’s Global Privacy Control opt-out, and mobile SDKs stack 1,772 overlapping in-app ad layers. As a result we are asking you to turn on GPC, notify Colorado’s Attorney General, and submit device screenshots only, never photos of kids.",
       "verbatim_server_quote": {
         "code": "FRONTIER-3.78M",
         "source_label": "Cookieless Colorado Vantage Lakehouse · Mobile In-App vs. Web Strictly Separated",
-        "quote": "36,496 unauthenticated person-level EIDs · 163/451 paired sites ignored GPC (Wilcoxon p=0.0) · 1,746 stacked in-app ad frames",
+        "quote": "36,876 unauthenticated person-level EIDs · 163/451 paired sites ignored GPC (Wilcoxon p=0.0) · 1,772 stacked in-app ad frames",
         "context": "Directed cookieless probes from disclosed CU Boulder Colorado vantages measure technical mechanisms under stated conditions, not population-weighted prevalence."
       },
       "key_finding_cards": [
         {
-          "number": "36,496",
+          "number": "36,876",
           "label": "Manufactured Person EIDs",
-          "detail": "27,954 inferred (mm=5) & 26,815 declared (mm=3) on never-logged-in probes.",
+          "detail": "28,262 inferred (mm=5) & 26,930 declared (mm=3) on never-logged-in probes.",
           "tone": "crimson"
         },
         {
@@ -24720,15 +25043,15 @@
           "tone": "crimson"
         },
         {
-          "number": "1,746",
+          "number": "1,772",
           "label": "Stacked In-App Ad Frames",
-          "detail": "Plus 267 invisible click shields and 1,079 mobile close-button audits.",
+          "detail": "Plus 267 invisible click shields and 1,085 mobile close-button audits.",
           "tone": "amber"
         },
         {
-          "number": "144,211",
+          "number": "144,974",
           "label": "Offshore Ad Transactions",
-          "detail": "3.77% routed outside the US across 44 countries and 221 ASNs.",
+          "detail": "3.77% routed outside the US across 44 countries and 222 ASNs.",
           "tone": "gold"
         }
       ],
@@ -24737,7 +25060,7 @@
           "id": "manufactured-identity",
           "heading": "Identity Graphs Fabricated Without a Login",
           "paragraphs": [
-            "Even when our lab browsers and devices start completely blank—zero accounts, zero cookies, zero emails—adtech intermediaries inject 36,496 OpenRTB person-level (atype=3) identity assertions, including 27,954 probabilistic inferences (mm=5) and 26,815 declared matches (mm=3) across 1,145 end-to-end chains.",
+            "Even when our lab browsers and devices start completely blank—zero accounts, zero cookies, zero emails—adtech intermediaries inject 36,876 OpenRTB person-level (atype=3) identity assertions, including 28,262 probabilistic inferences (mm=5) and 26,930 declared matches (mm=3) across 1,145 end-to-end chains.",
             "Top web-benchmark asserters include yahoo.com, uidapi.com (inserted via optable.co and matched by mediawallah.com and truedata.co), and criteo-hemapi.com. Crucially, our audit recorded zero hashed emails and zero unearned TCF consent bits on blank probes—proving we report measured zeros alongside violations."
           ]
         },
@@ -24752,7 +25075,7 @@
           "id": "in-app-dark-ux-and-offshore",
           "heading": "In-App Dark-Pattern UX and Offshore Telemetry",
           "paragraphs": [
-            "Inside mobile kids’ apps (reported strictly separately from web probes), KidAdLens verified 1,746 overlapping stacked ad layers across Google AdMob, AppLovin, Unity Ads, and Vungle, 267 invisible click shields, and 1,079 mobile close-button geometry audits. Across all 3,830,099 transactions, 144,211 (3.77%) traversed 44 non-US countries."
+            "Inside mobile kids’ apps (reported strictly separately from web probes), KidAdLens verified 1,772 overlapping stacked ad layers across Google AdMob, AppLovin, Unity Ads, and Vungle, 267 invisible click shields, and 1,085 mobile close-button geometry audits. Across all 3,855,604 transactions, 144,974 (3.77%) traversed 44 non-US countries."
           ]
         }
       ],
@@ -24780,7 +25103,7 @@
               "app_icon": "img/apps/store1k/android__brain.training.games.puzzle.iq.test.logic.memory.webp",
               "age_rating": "Everyone",
               "image_path": "img/creatives/a5588001bef4be00fe58330617b8a2c06953e0e32b3f62d2b375dc0ecdf905f0.jpg",
-              "meta_badge": "1,746 stacked ad layers",
+              "meta_badge": "1,772 stacked ad layers",
               "caption": "Mobile in-app deliveries are measured strictly separately from companion-web probes; KidAdLens audited 1,055 mobile close buttons and 1,722 stacked in-app ad overlaps.",
               "trace_href": "network.html"
             },
@@ -24792,8 +25115,8 @@
               "app_icon": "img/apps/store1k/ios__com.nebula.mahjongtile.ios.webp",
               "age_rating": "12+",
               "image_path": "img/creatives/29d853c61e20f90330e18238b0cad6afe5e69d5b6f48c32b2638f36a84058963.jpg",
-              "meta_badge": "44 countries · 221 ASNs",
-              "caption": "Across 3,830,099 network transactions, 144,211 (3.77%) routed outside the United States across 44 countries.",
+              "meta_badge": "44 countries · 222 ASNs",
+              "caption": "Across 3,855,604 network transactions, 144,974 (3.77%) routed outside the United States across 44 countries.",
               "trace_href": "network.html"
             }
           ]
@@ -24801,8 +25124,8 @@
         "data_figure": {
           "figure_num": "Figure 1",
           "title": "Deep Frontier audit: GPC defiance, manufactured identity, and dark-pattern UX",
-          "subtitle": "Verified counts across 3,830,099 transactions and 41,807 probes (mobile in-app vs. web strictly separated).",
-          "source": "Source: CU Boulder KidAdLens Deep Frontier Lakehouse (3,830,099 tx, 41,807 scans).",
+          "subtitle": "Verified counts across 3,855,604 transactions and 42,266 probes (mobile in-app vs. web strictly separated).",
+          "source": "Source: CU Boulder KidAdLens Deep Frontier Lakehouse (3,855,604 tx, 42,266 scans).",
           "bars": [
             {
               "label": "Kids’ Developer & Web Sites Ignoring Colorado GPC",
@@ -24820,16 +25143,16 @@
             },
             {
               "label": "In-App Mobile Stacked Ad Overlaps (Share of Verified UX)",
-              "sub": "1,746 stacked ad layers out of 2,215 deduped verified UX events",
-              "pct": 78.8,
-              "value_label": "1,746 (78.8%)",
+              "sub": "1,772 stacked ad layers out of 2,245 deduped verified UX events",
+              "pct": 78.9,
+              "value_label": "1,772 (78.9%)",
               "tone": "amber"
             },
             {
               "label": "Non-US Offshore Ad Infrastructure Share",
-              "sub": "144,211 transactions across 44 countries & 221 ASNs",
+              "sub": "144,974 transactions across 44 countries & 222 ASNs",
               "pct": 3.8,
-              "value_label": "3.77% (144,211)",
+              "value_label": "3.77% (144,974)",
               "tone": "gold"
             }
           ]
@@ -25321,7 +25644,7 @@
           "secondary_portal_url": "https://reportfraud.ftc.gov",
           "secondary_portal_label": "FTC ReportFraud ↗",
           "subject": "Colorado Privacy Act Notice: Universal GPC Opt-Out Defiance & Manufactured Identity (KI-006)",
-          "body": "To the Colorado Attorney General’s Office (CPA Enforcement),\n\nKidAdLens at CU Boulder (Known Issue KI-006) tested 451 paired sites from Colorado vantages with Global Privacy Control (GPC=1) enabled. 163 sites—including 149 children’s app developer websites—ignored the universal opt-out signal, while only 11 halted auctions (paired Wilcoxon p=0.0). Cookieless probes also documented 36,496 unauthenticated person-level OpenRTB EIDs and 1,746 stacked in-app mobile ad overlaps.\n\nPlease prioritize CPA enforcement of universal opt-out mechanisms across youth-facing publishers.\n\nSincerely,\nA Colorado Parent"
+          "body": "To the Colorado Attorney General’s Office (CPA Enforcement),\n\nKidAdLens at CU Boulder (Known Issue KI-006) tested 451 paired sites from Colorado vantages with Global Privacy Control (GPC=1) enabled. 163 sites—including 149 children’s app developer websites—ignored the universal opt-out signal, while only 11 halted auctions (paired Wilcoxon p=0.0). Cookieless probes also documented 36,876 unauthenticated person-level OpenRTB EIDs and 1,772 stacked in-app mobile ad overlaps.\n\nPlease prioritize CPA enforcement of universal opt-out mechanisms across youth-facing publishers.\n\nSincerely,\nA Colorado Parent"
         },
         "developer_template": {
           "title": "2. Demand Identity Brokers Stop Fabricating Unauthenticated EIDs",
@@ -25339,11 +25662,11 @@
             },
             {
               "title": "FTC — Deceptive Dark-Pattern Ad UX",
-              "publisher": "1,746 stacked in-app ad frames",
+              "publisher": "1,772 stacked in-app ad frames",
               "apple_age_rating": "Federal Regulator",
               "email": "",
               "custom_subject": "Deceptive In-App Ad Stacking & Invisible Click Shields in Kids’ Games (KI-006)",
-              "custom_body": "CU Boulder KidAdLens KI-006 summary: 1,746 verified in-app overlapping stacked ad frames, 267 invisible full-viewport click shields, and 1,079 mobile close-button geometry audits across kids’ mobile apps."
+              "custom_body": "CU Boulder KidAdLens KI-006 summary: 1,772 verified in-app overlapping stacked ad frames, 267 invisible full-viewport click shields, and 1,085 mobile close-button geometry audits across kids’ mobile apps."
             }
           ]
         },
@@ -25360,7 +25683,7 @@
             "url": "https://coag.gov/resources/colorado-privacy-act/",
             "scope": "Mandatory Colorado Privacy Act Global Privacy Control enforcement"
           },
-          "copy_summary_text": "KidAdLens Investigation KI-006 (CU Boulder): Across 3,830,099 network transactions (41,807 cookieless Colorado probes, mobile in-app strictly separate from web), KidAdLens measured 36,496 unauthenticated person-level EIDs (27,954 mm=5, 26,815 mm=3), 163/451 paired sites ignoring CPA GPC=1 (Wilcoxon p=0.0), 1,746 in-app stacked ad overlaps, 267 invisible click shields, and 144,211 offshore tx (44 countries)."
+          "copy_summary_text": "KidAdLens Investigation KI-006 (CU Boulder): Across 3,855,604 network transactions (42,266 cookieless Colorado probes, mobile in-app strictly separate from web), KidAdLens measured 36,876 unauthenticated person-level EIDs (28,262 mm=5, 26,930 mm=3), 163/451 paired sites ignoring CPA GPC=1 (Wilcoxon p=0.0), 1,772 in-app stacked ad overlaps, 267 invisible click shields, and 144,974 offshore tx (44 countries)."
         },
         "device_checklist_and_tip": {
           "title": "4. Turn On Global Privacy Control & Report Dark Patterns",
@@ -25382,9 +25705,9 @@
           {
             "label": "Wave 1 Manufactured Identity (Cookieless)",
             "arm": "1,145 end-to-end chains",
-            "fills": 36496,
+            "fills": 36876,
             "requests": 167167,
-            "verdict": "27,954 inferred (mm=5), 26,815 declared (mm=3); 0 hashed emails"
+            "verdict": "28,262 inferred (mm=5), 26,930 declared (mm=3); 0 hashed emails"
           },
           {
             "label": "D3 Colorado Privacy Act GPC Experiment",
@@ -25395,17 +25718,17 @@
           },
           {
             "label": "D9 Deceptive In-App UX (Mobile Plane)",
-            "arm": "1,079 close-button audits",
-            "fills": 1746,
-            "requests": 2215,
-            "verdict": "1,746 stacked ad frames + 267 invisible click shields"
+            "arm": "1,085 close-button audits",
+            "fills": 1772,
+            "requests": 2245,
+            "verdict": "1,772 stacked ad frames + 267 invisible click shields"
           },
           {
             "label": "D8 Offshore Ad Infrastructure",
-            "arm": "44 countries · 221 ASNs",
-            "fills": 144211,
-            "requests": 3830099,
-            "verdict": "3.77% non-US transaction share across 41,807 scans"
+            "arm": "44 countries · 222 ASNs",
+            "fills": 144974,
+            "requests": 3855604,
+            "verdict": "3.77% non-US transaction share across 42,266 scans"
           }
         ],
         "fisher_tests": [],
