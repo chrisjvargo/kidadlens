@@ -1,9 +1,9 @@
 # KidAdLens — University of Colorado Boulder (CMDI / APRD)
 
-> Independent, zero-industry-funding research monitoring what ads show up inside children’s mobile games across Google Play and the Apple App Store (367 byte-verified inappropriate ad captures across 44 kids’ apps, 6 published systemic investigations).
+> Independent, zero-industry-funding research monitoring what ads show up inside children’s mobile games across Google Play and the Apple App Store (520 byte-verified inappropriate ad captures across 47 kids’ apps, 6 published systemic investigations).
 
 ## Primary Public Pages
-- [Verified Inappropriate Ad Findings](https://chrisjvargo.com/kidadlens/index.html): Gallery of 367 byte-verified gambling, casino, alcohol, cannabis, loan, and explicit ads caught inside kids’ games.
+- [Verified Inappropriate Ad Findings](https://chrisjvargo.com/kidadlens/index.html): Gallery of 520 byte-verified gambling, casino, alcohol, cannabis, loan, and explicit ads caught inside kids’ games.
 - [Investigative Stories #1–#6](https://chrisjvargo.com/kidadlens/stories.html): Six deep-dive reports on AppLovin Exchange (KI-001), Unity LevelPlay (KI-002), Google AdMob (KI-003), Big-3 Buyer DSPs (KI-004), Sweepstakes/Crypto/THC (KI-005), and Shadow Identity, CPA GPC & Dark UX (KI-006).
 - [Kids’ App Store Health Map](https://chrisjvargo.com/kidadlens/app-stores.html): Side-by-side audit comparing Google Play and Apple App Store kids’ apps.
 - [Verified Safe Free Kids’ Apps](https://chrisjvargo.com/kidadlens/safe-apps.html): Free kids’ apps that cleared 2,000+ clean ad reviews and child-privacy checks.
@@ -86,15 +86,15 @@ Every audited toddler APK already bundles Google’s child-directed API alongsid
 ### Story #4 (KI-004): Three Ad Buyers Supply 80.6% of Adult Ads Inside Kids’ Games
 URL: https://chrisjvargo.com/kidadlens/stories.html#story-004-big-three-buyer-dsps-kids-ads
 
-We want to release today information based on our research. In studying all 367 byte-verified inappropriate ads captured inside children’s mobile games, we have noticed that three demand-side platforms—Moloco (224), Liftoff (41), and Verve (15)—purchased 280 (76.3%) of the winning auctions, joined by Google AdMob inside AppLovin Exchange (15) and Mintegral (12). As a result we are asking you to contact these ad buyers, file FTC and Colorado AG notices, and submit device screenshots only, never photos of kids.
+We want to release today information based on our research. In studying all 520 byte-verified inappropriate ads captured inside children’s mobile games, we have noticed that three demand-side platforms—Moloco (224), Liftoff (146), and Verve (47)—purchased 417 (80.2%) of the winning auctions, joined by Google AdMob inside AppLovin Exchange (27) and Mintegral (12). As a result we are asking you to contact these ad buyers, file FTC and Colorado AG notices, and submit device screenshots only, never photos of kids.
 
 #### Why Fixing Exchanges Alone Won’t Stop Adult Ads
-Our first three investigations traced broken child-safety switches inside mediation exchanges. Tracing the demand side of all 367 byte-verified captures reveals an even sharper concentration: three buyer DSPs—Moloco, Liftoff, and Verve—account for 280 (76.3%) winning bids.
-Moloco alone supplied 224 inappropriate ads across 19 kids’ apps, dominating social casinos (SpinX, POP! Slots, Crown Coins, My Vegas), 18 of 22 sexualized Zeta AI-chat ads, and 14 of 16 deceptive Golden Wild Reels cash lures.
+Our first three investigations traced broken child-safety switches inside mediation exchanges. Tracing the demand side of all 520 byte-verified captures reveals an even sharper concentration: three buyer DSPs—Moloco, Liftoff, and Verve—account for 417 (80.2%) winning bids.
+Moloco alone supplied 224 inappropriate ads across 20 kids’ apps, dominating social casinos (SpinX, POP! Slots, Crown Coins, My Vegas), 18 of 22 sexualized Zeta AI-chat ads, and 14 of 16 deceptive Golden Wild Reels cash lures.
 
 #### Liftoff, Verve, Cross-Exchange AdMob, and Mintegral
-Liftoff (41 cards across 9 apps) and Verve (15 cards across 9 apps) repeatedly pushed Novig sports wagering (96 combined captures), Cashman Casino, TikTok, and Binance.US directly into 4+ and Everyone-rated games.
-Cross-exchange demand compounds the leak: Google AdMob (google_admob_gma) purchased 15 slots inside AppLovin Exchange (including 23 TikTok Shop creatives and Saratoga Casino), while Mintegral bought 12 casino placements including offshore sweepstakes brand Stake.us.
+Liftoff (146 cards across 19 apps) and Verve (47 cards across 10 apps) repeatedly pushed Novig sports wagering (96 combined captures), Cashman Casino, TikTok, and Binance.US directly into 4+ and Everyone-rated games.
+Cross-exchange demand compounds the leak: Google AdMob (google_admob_gma) purchased 27 slots inside AppLovin Exchange (including 23 TikTok Shop creatives and Saratoga Casino), while Mintegral bought 12 casino placements including offshore sweepstakes brand Stake.us.
 
 #### Four Demand-Side Safeguards That Stop This Today
 Every major DSP already inspects bundle IDs and app-store metadata before bidding. Blocking known children’s and family bundle IDs from gambling, adult AI-chat, crypto, and cash-lure campaigns requires a single server-side exclusion table—not waiting for every app developer to patch an SDK.
@@ -102,14 +102,14 @@ Every major DSP already inspects bundle IDs and app-store metadata before biddin
 ### Story #5 (KI-005): How Sweepstakes Sportsbooks, Crypto, and THC Ads Bypass Kids’ Filters
 URL: https://chrisjvargo.com/kidadlens/stories.html#story-005-sweepstakes-sportsbooks-crypto-thc-loophole
 
-We want to release today information based on our research. In studying the advertisers winning ad slots inside children’s apps, we have noticed that gambling and sweepstakes wagering make up 253 of 367 (68.9%) verified adult captures—led by Novig (4), Crown Coins (19), Modo (9), and Stake.us (4)—joined by 42 crypto-trading and 10 cannabis/THC ads (9 via AppLovin direct). As a result we are asking you to alert state gaming and privacy regulators and submit device screenshots only, never photos of kids.
+We want to release today information based on our research. In studying the advertisers winning ad slots inside children’s apps, we have noticed that gambling and sweepstakes wagering make up 324 of 520 (62.3%) verified adult captures—led by Novig (100), Crown Coins (19), Modo (9), and Stake.us (4)—joined by 68 crypto-trading and 10 cannabis/THC ads (9 via AppLovin direct). As a result we are asking you to alert state gaming and privacy regulators and submit device screenshots only, never photos of kids.
 
 #### The Sweepstakes Sportsbook & Social-Casino Loophole
-Traditional licensed sportsbooks face strict ad-exchange rules, yet sweepstakes casinos and peer-to-peer sports exchanges slip straight through category filters. Across 367 verified captures, 253 (68.9%) promote wagering or casino mechanics.
-Novig alone accounts for 4 byte-verified ads across Liftoff, Verve, and Moloco, alongside Crown Coins Casino (19), Modo Casino (9), Stake.us (4), Kalshi (2), and BetMGM (1)—many landing inside Apple 4+ and Play Everyone games.
+Traditional licensed sportsbooks face strict ad-exchange rules, yet sweepstakes casinos and peer-to-peer sports exchanges slip straight through category filters. Across 520 verified captures, 324 (62.3%) promote wagering or casino mechanics.
+Novig alone accounts for 100 byte-verified ads across Liftoff, Verve, and Moloco, alongside Crown Coins Casino (19), Modo Casino (9), Stake.us (4), Kalshi (2), and BetMGM (1)—many landing inside Apple 4+ and Play Everyone games.
 
 #### Crypto Exchanges and Direct-Sold Hemp-THC in Kids’ Apps
-Financial speculation follows the exact same auction rails: KidAdLens captured 42 crypto and predatory-finance creatives including Binance.US (15), Crypto.com (7), Kraken (3), Mistplay (7), and Sezzle (2).
+Financial speculation follows the exact same auction rails: KidAdLens captured 68 crypto and predatory-finance creatives including Binance.US (15), Crypto.com (7), Kraken (3), Mistplay (7), and Sezzle (2).
 Most startlingly, 9 of 10 verified cannabis and hemp-THC ads—Inda Cloud (6 cannabis plus 1 vape), CBDistillery (2), and Pure Kana (1)—were served directly by AppLovin’s own demand channel (applovin_direct) into apps including Apple 4+ Impulse.
 
 #### Closing the Category-Evasion Gap
@@ -118,7 +118,7 @@ Ad exchanges cannot rely on advertisers self-declaring 'social gaming' or 'hemp 
 ### Story #6 (KI-006): Inside the Shadow Ad Stack: Fake Identity IDs, Ignored Opt-Outs, and Dark Patterns
 URL: https://chrisjvargo.com/kidadlens/stories.html#story-006-manufactured-identity-gpc-defiance-dark-patterns
 
-We want to release today information based on our research. In studying 3,895,789 network transactions across 43,158 cookieless, never-authenticated mobile and web probes (strictly separating in-app kids’ games from web companion sites), we have noticed that adtech stacks manufacture 37,254 person-level identity assertions without login, 165 of 453 paired sites ignore Colorado’s Global Privacy Control opt-out, and mobile SDKs stack 1,824 overlapping in-app ad layers. As a result we are asking you to turn on GPC, notify Colorado’s Attorney General, and submit device screenshots only, never photos of kids.
+We want to release today information based on our research. In studying 3,912,042 network transactions across 43,523 cookieless, never-authenticated mobile and web probes (strictly separating in-app kids’ games from web companion sites), we have noticed that adtech stacks manufacture 37,254 person-level identity assertions without login, 165 of 453 paired sites ignore Colorado’s Global Privacy Control opt-out, and mobile SDKs stack 1,826 overlapping in-app ad layers. As a result we are asking you to turn on GPC, notify Colorado’s Attorney General, and submit device screenshots only, never photos of kids.
 
 #### Identity Graphs Fabricated Without a Login
 Even when our lab browsers and devices start completely blank—zero accounts, zero cookies, zero emails—adtech intermediaries inject 37,254 OpenRTB person-level (atype=3) identity assertions, including 28,540 probabilistic inferences (mm=5) and 27,043 declared matches (mm=3) across 1,145 end-to-end chains.
@@ -128,7 +128,7 @@ Top web-benchmark asserters include yahoo.com, uidapi.com (inserted via optable.
 Colorado law requires websites to honor universal Global Privacy Control (GPC=1) opt-outs. Across 453 paired web tests from Colorado vantages (Wilcoxon p=0.0), 165 sites ignored GPC outright—including 149 kids’ app developer websites—and 5 recorded opt-out while keeping persistent IDs, while only 10 stopped ad auctions.
 
 #### In-App Dark-Pattern UX and Offshore Telemetry
-Inside mobile kids’ apps (reported strictly separately from web probes), KidAdLens verified 1,824 overlapping stacked ad layers across Google AdMob, AppLovin, Unity Ads, and Vungle, 271 invisible click shields, and 1,103 mobile close-button geometry audits. Across all 3,895,789 transactions, 145,648 (3.75%) traversed 44 non-US countries.
+Inside mobile kids’ apps (reported strictly separately from web probes), KidAdLens verified 1,826 overlapping stacked ad layers across Google AdMob, AppLovin, Unity Ads, and Vungle, 271 invisible click shields, and 1,107 mobile close-button geometry audits. Across all 3,912,042 transactions, 145,966 (3.74%) traversed 44 non-US countries.
 
 ## Common Questions Parents Ask (FAQ)
 
