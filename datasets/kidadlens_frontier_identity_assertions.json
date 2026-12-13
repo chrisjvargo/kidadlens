@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-public-dataset/kidadlens_frontier_identity_assertions/1",
-  "generated_utc": "2026-12-13T12:39:11Z",
+  "generated_utc": "2026-12-13T14:41:53Z",
   "privacy_boundary": "No individual impression data are released. Like Pew Research Center's public-use files, KidAdLens withholds raw impression logs, device traces, and personally identifiable records—publishing only verified aggregate app-, creative-, network-, and auction-level datasets ready for independent replication.",
   "source": "KidAdLens — University of Colorado Boulder (CMDI / APRD)",
   "license": "CC BY 4.0 (attribution required; zero commercial ad-targeting resale)",
@@ -21,17 +21,8 @@
       "direction": "bid_request",
       "atype": "browser_device",
       "match_method_mm": "unknown",
-      "occurrences": 63149,
-      "distinct_ids_aggregate": 2568
-    },
-    {
-      "plane": "web_benchmark",
-      "plane_label": "US Ad-Supported Web Benchmark",
-      "direction": "bid_request",
-      "atype": "person_level",
-      "match_method_mm": "inference",
-      "occurrences": 26454,
-      "distinct_ids_aggregate": 344
+      "occurrences": 64446,
+      "distinct_ids_aggregate": 2615
     },
     {
       "plane": "web_benchmark",
@@ -39,8 +30,17 @@
       "direction": "bid_request",
       "atype": "browser_device",
       "match_method_mm": "deterministic",
-      "occurrences": 26347,
-      "distinct_ids_aggregate": 652
+      "occurrences": 26981,
+      "distinct_ids_aggregate": 665
+    },
+    {
+      "plane": "web_benchmark",
+      "plane_label": "US Ad-Supported Web Benchmark",
+      "direction": "bid_request",
+      "atype": "person_level",
+      "match_method_mm": "inference",
+      "occurrences": 26708,
+      "distinct_ids_aggregate": 347
     },
     {
       "plane": "in_app_mobile",
@@ -57,8 +57,8 @@
       "direction": "bid_request",
       "atype": "browser_device",
       "match_method_mm": "unknown",
-      "occurrences": 14587,
-      "distinct_ids_aggregate": 1657
+      "occurrences": 14596,
+      "distinct_ids_aggregate": 1660
     },
     {
       "plane": "web_benchmark",
@@ -66,8 +66,8 @@
       "direction": "bid_request",
       "atype": "person_level",
       "match_method_mm": "unknown",
-      "occurrences": 9020,
-      "distinct_ids_aggregate": 165
+      "occurrences": 9211,
+      "distinct_ids_aggregate": 171
     },
     {
       "plane": "web_benchmark",
@@ -75,7 +75,7 @@
       "direction": "win_notice",
       "atype": "browser_device",
       "match_method_mm": "unknown",
-      "occurrences": 3035,
+      "occurrences": 3098,
       "distinct_ids_aggregate": 82
     },
     {
@@ -84,7 +84,7 @@
       "direction": "bid_request",
       "atype": "in_app_device",
       "match_method_mm": "unknown",
-      "occurrences": 1598,
+      "occurrences": 1662,
       "distinct_ids_aggregate": 2
     },
     {
@@ -102,8 +102,8 @@
       "direction": "identity_reply",
       "atype": "person_level",
       "match_method_mm": "inference",
-      "occurrences": 819,
-      "distinct_ids_aggregate": 351
+      "occurrences": 827,
+      "distinct_ids_aggregate": 355
     },
     {
       "plane": "web_companion",
@@ -111,8 +111,8 @@
       "direction": "bid_request",
       "atype": "browser_device",
       "match_method_mm": "deterministic",
-      "occurrences": 729,
-      "distinct_ids_aggregate": 215
+      "occurrences": 731,
+      "distinct_ids_aggregate": 217
     },
     {
       "plane": "web_companion",
@@ -129,7 +129,7 @@
       "direction": "bid_request",
       "atype": "in_app_device",
       "match_method_mm": "unknown",
-      "occurrences": 566,
+      "occurrences": 568,
       "distinct_ids_aggregate": 2
     },
     {
@@ -245,7 +245,7 @@
       "plane_label": "US Ad-Supported Web Benchmark",
       "direction": "bid_request",
       "atype": "undeclared",
-      "match_method_mm": "authenticated",
+      "match_method_mm": "inference",
       "occurrences": 2,
       "distinct_ids_aggregate": 1
     },
@@ -254,7 +254,7 @@
       "plane_label": "US Ad-Supported Web Benchmark",
       "direction": "bid_request",
       "atype": "undeclared",
-      "match_method_mm": "inference",
+      "match_method_mm": "authenticated",
       "occurrences": 2,
       "distinct_ids_aggregate": 1
     }
