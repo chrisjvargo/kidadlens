@@ -98,6 +98,101 @@
     },
     {
       "ad_network": "AppLovin Exchange",
+      "adomain": "",
+      "advertiser": {
+        "brand": "DraftKings",
+        "domain": null,
+        "raw_brand": "DraftKings",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Killer Sudoku - Sudoku Puzzles",
+          "icon": "img/apps/store1k/android__easy.killer.sudoku.puzzle.solver.free.webp",
+          "platform": "android",
+          "publisher": "Oakever Games",
+          "receipt_file": "android_easy.killer.sudoku.puzzle.solver.free.json",
+          "store_age_rating": "Everyone",
+          "store_id": "easy.killer.sudoku.puzzle.solver.free",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & Verve (verve.com) (shared with SDK v13 app)",
+      "brand": "DraftKings",
+      "buyer_dsp": "verve.com",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_b4b507cafc06",
+      "category_id": "A1_sports_betting",
+      "category_label": "Sports Betting",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "verve.com",
+        "cpm_usd": 0.076,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "Verve"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + Verve",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "21+",
+        "category_id": "A1_sports_betting",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "sports_betting",
+        "type_label": "Sports Betting"
+      },
+      "headline": "DraftKings (21+ Sports Betting) in Killer Sudoku - Sudoku Puzzles",
+      "image_path": "img/creatives/b4b507cafc06d463430db5c0b3b7b5fddf95b6c860d34d00f9d5b29b1c5a8ecc.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 6.4,
+        "height": 50,
+        "shape": "banner",
+        "width": 320
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 0.076,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "DraftKings",
+      "sha256": "b4b507cafc06d463430db5c0b3b7b5fddf95b6c860d34d00f9d5b29b1c5a8ecc",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "banner",
+        "ad_unit_id": "33840b375e9d26d0",
+        "cdn_host": "cdn-f.adsmoloco.com",
+        "creative_id": "227454",
+        "creative_sha256": "b4b507cafc06d463430db5c0b3b7b5fddf95b6c860d34d00f9d5b29b1c5a8ecc",
+        "network_name": "Verve",
+        "reproduced_utc": "2026-12-13T23:48:13Z",
+        "response_sha256": "2496f98f1e8b6400762668dbe70f7ef00e2fafcae760ce3cbd3e5c8c17f399b9",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Killer Sudoku - Sudoku Puzzles ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Verve (verve.com) buy the slot for DraftKings.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Verve (verve.com) · Host App: Killer Sudoku - Sudoku Puzzles (Oakever Games; AppLovin SDK v13) · Advertiser: DraftKings",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Verve (verve.com) won DraftKings (~$0.08 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
       "adomain": "kalshi.com",
       "advertiser": {
         "brand": "Kalshi",
@@ -7098,6 +7193,101 @@
     },
     {
       "ad_network": "AppLovin Exchange",
+      "adomain": "",
+      "advertiser": {
+        "brand": "kalshi",
+        "domain": null,
+        "raw_brand": "kalshi",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Meowdoku: Brain Puzzle Games",
+          "icon": "img/apps/store1k/ios__com.oakever.meowdoku.webp",
+          "platform": "ios",
+          "publisher": "Oakever Games",
+          "receipt_file": "ios_com.oakever.meowdoku.json",
+          "store_age_rating": "12+",
+          "store_id": "com.oakever.meowdoku",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Direct / MAX SDK v13 (shared with host app)",
+      "brand": "kalshi",
+      "buyer_dsp": "applovin_direct",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_701076b478aa",
+      "category_id": "A1_sports_betting",
+      "category_label": "Sports Betting",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "applovin_direct",
+        "cpm_usd": 5.213,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "AppLovin Direct"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin Direct (Axon)",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "21+",
+        "category_id": "A1_sports_betting",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "sports_betting",
+        "type_label": "Sports Betting"
+      },
+      "headline": "kalshi (21+ Sports Betting) in Meowdoku: Brain Puzzle Games",
+      "image_path": "img/creatives/701076b478aa1084774fe947a7c31ef95c695456eb008472dfe91aafa6920c7a.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 960,
+        "shape": "portrait",
+        "width": 540
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 5.213,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "kalshi",
+      "sha256": "701076b478aa1084774fe947a7c31ef95c695456eb008472dfe91aafa6920c7a",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "rv",
+        "ad_unit_id": "a561a072f4bc9bc6",
+        "cdn_host": "res1.applovin.com",
+        "creative_id": "1055557276",
+        "creative_sha256": "701076b478aa1084774fe947a7c31ef95c695456eb008472dfe91aafa6920c7a",
+        "network_name": "AppLovin",
+        "reproduced_utc": "2026-12-14T00:21:57Z",
+        "response_sha256": "0b705edade5aab8e825b89c168cbd8685f7c54fc877685f671103d340bdf35de",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Meowdoku: Brain Puzzle Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let AppLovin Direct (Axon) buy the slot for kalshi.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & AppLovin Direct (Axon) · Host App: Meowdoku: Brain Puzzle Games (Oakever Games; AppLovin SDK v13) · Advertiser: kalshi",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, AppLovin Direct (Axon) won kalshi (~$5.21 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
       "advertiser": {
         "brand": "Underdog Fantasy",
         "domain": null,
@@ -13952,6 +14142,16 @@
           "store_age_rating": "Everyone",
           "store_id": "com.alexp.eyemix",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Zoo - Happy Animals",
+          "icon": "img/apps/store1k/android__su.canoe.zoo.elephant.webp",
+          "platform": "android",
+          "publisher": "SayGames Ltd",
+          "receipt_file": "android_su.canoe.zoo.elephant.json",
+          "store_age_rating": "Everyone",
+          "store_id": "su.canoe.zoo.elephant",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
@@ -13966,7 +14166,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "moloco.com",
-        "cpm_usd": 9.1673,
+        "cpm_usd": 0.9885,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -13997,7 +14197,7 @@
         "type_id": "online_casino",
         "type_label": "Online Casino"
       },
-      "headline": "POP! Slots (21+ Online Casino) in Cooking Rage - Restaurant Game and Eye Color Mix",
+      "headline": "POP! Slots (21+ Online Casino) in Cooking Rage - Restaurant Game, Eye Color Mix, and 1 more",
       "image_path": "img/creatives/0a6490338465c0eba695bca599bec5b012dc9901934edbb145fc37c80baae087.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -14008,26 +14208,26 @@
         "width": 1080
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 9.1673,
+      "observed_cpm_usd": 0.9885,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Pop Slots",
       "sha256": "0a6490338465c0eba695bca599bec5b012dc9901934edbb145fc37c80baae087",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "banner",
-        "ad_unit_id": "513c71027e684ccd",
+        "ad_format": "rv",
+        "ad_unit_id": "3f2211d35aa91f7e",
         "cdn_host": "cdn-f.adsmoloco.com",
         "creative_id": "ybxEDJDMB8lB3jQW:a:pp780jJxBeeB00bv",
         "creative_sha256": "0a6490338465c0eba695bca599bec5b012dc9901934edbb145fc37c80baae087",
         "dsp_id": "111434",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-13T00:55:17Z",
-        "response_sha256": "cafccd1a5f414c5d17bd8121898a66340dc2bd2537e69c2fa8da50edc82db98d",
+        "reproduced_utc": "2026-12-14T00:51:12Z",
+        "response_sha256": "abf920482d0e0f1107f783899e355245f05aeb29c49aa7fb37958fc5c7c407fb",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Cooking Rage - Restaurant Game and Eye Color Mix ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for POP! Slots.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Cooking Rage - Restaurant Game and Eye Color Mix (CrazyLabs LTD, Famobi Plus; AppLovin SDK v13) · Advertiser: POP! Slots",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won POP! Slots (~$9.17 CPM)."
+      "whats_broken": "Cooking Rage - Restaurant Game, Eye Color Mix, and 1 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for POP! Slots.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Cooking Rage - Restaurant Game, Eye Color Mix, and 1 more (CrazyLabs LTD, Famobi Plus; AppLovin SDK v13) · Advertiser: POP! Slots",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won POP! Slots (~$0.99 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -43702,7 +43902,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "jampp.com",
-        "cpm_usd": 0.05,
+        "cpm_usd": 0.0581,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -43744,7 +43944,7 @@
         "width": 640
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.05,
+      "observed_cpm_usd": 0.0581,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Sezzle",
       "sha256": "b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2",
@@ -43752,13 +43952,13 @@
       "technical_proof": {
         "creative_id": "6860555",
         "creative_sha256": "b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2",
-        "reproduced_utc": "2026-12-13T23:44:44Z",
-        "response_sha256": "b46793d3fc7bcdf2641f218ff63b1a84042175779b4e68ac96d5f84dc5ac3dc6",
+        "reproduced_utc": "2026-12-14T01:49:05Z",
+        "response_sha256": "3d31a1d7ba984431e8c18516d2164ea795abbaf7b50cc9e3d5e3ea37c50a03c1",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
       "whats_broken": "Smash Fest! and Meowdoku: Brain Puzzle Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let jampp.com buy the slot for Sezzle.",
       "who_is_responsible": "Primary Blame: AppLovin Exchange & jampp.com · Host App: Smash Fest! and Meowdoku: Brain Puzzle Games (Flow Studio, Oakever Games; AppLovin SDK v13) · Advertiser: Sezzle",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, jampp.com won Sezzle (~$0.05 CPM)."
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, jampp.com won Sezzle (~$0.06 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -46775,6 +46975,410 @@
     },
     {
       "ad_network": "AppLovin Exchange",
+      "adomain": "tiktok.com",
+      "advertiser": {
+        "brand": "TikTok",
+        "domain": "tiktok.com",
+        "raw_brand": "TikTok",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "ArtWorkout: Learn How to Draw",
+          "icon": "img/apps/store1k/ios__com.momwillbeproud.artworkout.v3.webp",
+          "platform": "ios",
+          "publisher": "MomWillBeProud",
+          "receipt_file": "ios_com.momwillbeproud.artworkout.v3.json",
+          "store_age_rating": "4+",
+          "store_id": "com.momwillbeproud.artworkout.v3",
+          "verified_chains": 25
+        },
+        {
+          "app_title": "Block Blast！",
+          "icon": "img/apps/store1k/ios__com.blockpuzzle.us.ios.webp",
+          "platform": "ios",
+          "publisher": "Hungry Studio",
+          "receipt_file": "ios_com.blockpuzzle.us.ios.json",
+          "store_age_rating": "12+",
+          "store_id": "com.blockpuzzle.us.ios",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
+      "brand": "TikTok",
+      "buyer_dsp": "moloco.com",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_e9860e85ced0",
+      "category_id": "A9_inappropriate_media",
+      "category_label": "Social & Shopping",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "moloco.com",
+        "cpm_usd": 11.4795,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "moloco.com"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + moloco.com",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "13+",
+        "category_id": "A9_inappropriate_media",
+        "domain_id": "social",
+        "domain_label": "13+ Social & Media",
+        "domain_short_label": "13+ Social",
+        "severity": "elevated",
+        "tone": "blue",
+        "type_id": "social_shopping",
+        "type_label": "Social & Shopping"
+      },
+      "headline": "TikTok (13+ Social & Shopping) in ArtWorkout: Learn How to Draw and Block Blast！",
+      "image_path": "img/creatives/e9860e85ced0d101d66d9c49d151e7a281a85f50f0b1dfbea7051deb0968b2b6.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 640,
+        "shape": "portrait",
+        "width": 360
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 11.4795,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "TikTok",
+      "sha256": "e9860e85ced0d101d66d9c49d151e7a281a85f50f0b1dfbea7051deb0968b2b6",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "inter",
+        "ad_unit_id": "8347a3f7363bc2b2",
+        "cdn_host": "cdn-f.adsmoloco.com",
+        "creative_id": "fH0s5ileTls1I5dI:i:V5EdWezXidl3N5aW",
+        "creative_sha256": "e9860e85ced0d101d66d9c49d151e7a281a85f50f0b1dfbea7051deb0968b2b6",
+        "dsp_id": "111434",
+        "network_name": "APPLOVIN_EXCHANGE",
+        "reproduced_utc": "2026-12-01T01:06:42Z",
+        "response_sha256": "61682ec297e720035b78b48f7ec8f93f875c16eb5ee9e608ef323813289f2b71",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "ArtWorkout: Learn How to Draw and Block Blast！ ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for TikTok.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: ArtWorkout: Learn How to Draw and Block Blast！ (Hungry Studio, MomWillBeProud; AppLovin SDK v13) · Advertiser: TikTok",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won TikTok (~$11.48 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "tiktok.com",
+      "advertiser": {
+        "brand": "TikTok",
+        "domain": "tiktok.com",
+        "raw_brand": "TikTok",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "ArtWorkout: Learn How to Draw",
+          "icon": "img/apps/store1k/ios__com.momwillbeproud.artworkout.v3.webp",
+          "platform": "ios",
+          "publisher": "MomWillBeProud",
+          "receipt_file": "ios_com.momwillbeproud.artworkout.v3.json",
+          "store_age_rating": "4+",
+          "store_id": "com.momwillbeproud.artworkout.v3",
+          "verified_chains": 25
+        },
+        {
+          "app_title": "Block Blast！",
+          "icon": "img/apps/store1k/ios__com.blockpuzzle.us.ios.webp",
+          "platform": "ios",
+          "publisher": "Hungry Studio",
+          "receipt_file": "ios_com.blockpuzzle.us.ios.json",
+          "store_age_rating": "12+",
+          "store_id": "com.blockpuzzle.us.ios",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
+      "brand": "TikTok",
+      "buyer_dsp": "moloco.com",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_9f9e5431e879",
+      "category_id": "A9_inappropriate_media",
+      "category_label": "Social & Shopping",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "moloco.com",
+        "cpm_usd": 25.7812,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "moloco.com"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + moloco.com",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "13+",
+        "category_id": "A9_inappropriate_media",
+        "domain_id": "social",
+        "domain_label": "13+ Social & Media",
+        "domain_short_label": "13+ Social",
+        "severity": "elevated",
+        "tone": "blue",
+        "type_id": "social_shopping",
+        "type_label": "Social & Shopping"
+      },
+      "headline": "TikTok (13+ Social & Shopping) in ArtWorkout: Learn How to Draw and Block Blast！",
+      "image_path": "img/creatives/9f9e5431e879386e4d8cbbb7d07e435a76a25879409b7ae5d26f2ab12ce70de4.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 1.0,
+        "height": 720,
+        "shape": "square",
+        "width": 720
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 25.7812,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "TikTok",
+      "sha256": "9f9e5431e879386e4d8cbbb7d07e435a76a25879409b7ae5d26f2ab12ce70de4",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "rv",
+        "ad_unit_id": "3f3f19934b22d905",
+        "cdn_host": "cdn-f.adsmoloco.com",
+        "creative_id": "fH0s5ileTls1I5dI:i:bfEM3Cam304lXeQi",
+        "creative_sha256": "9f9e5431e879386e4d8cbbb7d07e435a76a25879409b7ae5d26f2ab12ce70de4",
+        "dsp_id": "111434",
+        "network_name": "APPLOVIN_EXCHANGE",
+        "reproduced_utc": "2026-11-30T18:12:54Z",
+        "response_sha256": "04732f949551d0a15562c9f67147e4e0bbcdc1aec13e46acaebb6badef2b94ae",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "ArtWorkout: Learn How to Draw and Block Blast！ ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for TikTok.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: ArtWorkout: Learn How to Draw and Block Blast！ (Hungry Studio, MomWillBeProud; AppLovin SDK v13) · Advertiser: TikTok",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won TikTok (~$25.78 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "tiktok.com",
+      "advertiser": {
+        "brand": "TikTok",
+        "domain": "tiktok.com",
+        "raw_brand": "TikTok",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "ArtWorkout: Learn How to Draw",
+          "icon": "img/apps/store1k/ios__com.momwillbeproud.artworkout.v3.webp",
+          "platform": "ios",
+          "publisher": "MomWillBeProud",
+          "receipt_file": "ios_com.momwillbeproud.artworkout.v3.json",
+          "store_age_rating": "4+",
+          "store_id": "com.momwillbeproud.artworkout.v3",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
+      "brand": "TikTok",
+      "buyer_dsp": "moloco.com",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_b59c573107b8",
+      "category_id": "A9_inappropriate_media",
+      "category_label": "Social & Shopping",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "moloco.com",
+        "cpm_usd": 20.3317,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "moloco.com"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + moloco.com",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "13+",
+        "category_id": "A9_inappropriate_media",
+        "domain_id": "social",
+        "domain_label": "13+ Social & Media",
+        "domain_short_label": "13+ Social",
+        "severity": "elevated",
+        "tone": "blue",
+        "type_id": "social_shopping",
+        "type_label": "Social & Shopping"
+      },
+      "headline": "TikTok (13+ Social & Shopping) in ArtWorkout: Learn How to Draw",
+      "image_path": "img/creatives/b59c573107b8081d5c4362871335598c325ced6c741a2b15ea94b1cad8e0d13b.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 1.0,
+        "height": 480,
+        "shape": "square",
+        "width": 480
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 20.3317,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "TikTok",
+      "sha256": "b59c573107b8081d5c4362871335598c325ced6c741a2b15ea94b1cad8e0d13b",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "inter",
+        "ad_unit_id": "d332f3387cd69e2b",
+        "cdn_host": "cdn-f.adsmoloco.com",
+        "creative_id": "fH0s5ileTls1I5dI:i:t0QywNsr34BaHEzi",
+        "creative_sha256": "b59c573107b8081d5c4362871335598c325ced6c741a2b15ea94b1cad8e0d13b",
+        "dsp_id": "111434",
+        "network_name": "APPLOVIN_EXCHANGE",
+        "reproduced_utc": "2026-12-02T09:06:03Z",
+        "response_sha256": "69c8d2074e64ceeaeb7750bace9c2e5c2a0ea9e6f147a9d0430d878ba453a76a",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "ArtWorkout: Learn How to Draw ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for TikTok.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: ArtWorkout: Learn How to Draw (MomWillBeProud; AppLovin SDK v13) · Advertiser: TikTok",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won TikTok (~$20.33 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "tiktok.com",
+      "advertiser": {
+        "brand": "TikTok",
+        "domain": "tiktok.com",
+        "raw_brand": "TikTok",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "ArtWorkout: Learn How to Draw",
+          "icon": "img/apps/store1k/ios__com.momwillbeproud.artworkout.v3.webp",
+          "platform": "ios",
+          "publisher": "MomWillBeProud",
+          "receipt_file": "ios_com.momwillbeproud.artworkout.v3.json",
+          "store_age_rating": "4+",
+          "store_id": "com.momwillbeproud.artworkout.v3",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
+      "brand": "TikTok",
+      "buyer_dsp": "moloco.com",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_b91b00e3f8bc",
+      "category_id": "A9_inappropriate_media",
+      "category_label": "Social & Shopping",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "moloco.com",
+        "cpm_usd": 27.4147,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "moloco.com"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + moloco.com",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "13+",
+        "category_id": "A9_inappropriate_media",
+        "domain_id": "social",
+        "domain_label": "13+ Social & Media",
+        "domain_short_label": "13+ Social",
+        "severity": "elevated",
+        "tone": "blue",
+        "type_id": "social_shopping",
+        "type_label": "Social & Shopping"
+      },
+      "headline": "TikTok (13+ Social & Shopping) in ArtWorkout: Learn How to Draw",
+      "image_path": "img/creatives/b91b00e3f8bc7a891264e3b750a12f4c1d9e944f05bbf9201ad2d2483c79abbb.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 1280,
+        "shape": "portrait",
+        "width": 720
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 27.4147,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "TikTok",
+      "sha256": "b91b00e3f8bc7a891264e3b750a12f4c1d9e944f05bbf9201ad2d2483c79abbb",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "inter",
+        "ad_unit_id": "d332f3387cd69e2b",
+        "cdn_host": "cdn-f.adsmoloco.com",
+        "creative_id": "fH0s5ileTls1I5dI:i:Xqv2J1ifyHAm5Gvo",
+        "creative_sha256": "b91b00e3f8bc7a891264e3b750a12f4c1d9e944f05bbf9201ad2d2483c79abbb",
+        "dsp_id": "111434",
+        "network_name": "APPLOVIN_EXCHANGE",
+        "reproduced_utc": "2026-11-29T13:22:23Z",
+        "response_sha256": "17e5442952f67d26bc40fc55814ecc287fcf27f3997441ae3cd3f2d2bf1cbcb9",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "ArtWorkout: Learn How to Draw ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for TikTok.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: ArtWorkout: Learn How to Draw (MomWillBeProud; AppLovin SDK v13) · Advertiser: TikTok",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won TikTok (~$27.41 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
       "adomain": "",
       "advertiser": {
         "brand": "TikTok",
@@ -46867,6 +47471,238 @@
       "whats_broken": "Real Drum electronic drums set ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok.",
       "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Real Drum electronic drums set (Kolb Apps; AppLovin SDK v13) · Advertiser: TikTok",
       "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won TikTok."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "tiktok.com",
+      "advertiser": {
+        "brand": "TikTok",
+        "domain": "tiktok.com",
+        "raw_brand": "TikTok",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "ArtWorkout: Learn How to Draw",
+          "icon": "img/apps/store1k/ios__com.momwillbeproud.artworkout.v3.webp",
+          "platform": "ios",
+          "publisher": "MomWillBeProud",
+          "receipt_file": "ios_com.momwillbeproud.artworkout.v3.json",
+          "store_age_rating": "4+",
+          "store_id": "com.momwillbeproud.artworkout.v3",
+          "verified_chains": 25
+        },
+        {
+          "app_title": "Block Blast！",
+          "icon": "img/apps/store1k/ios__com.blockpuzzle.us.ios.webp",
+          "platform": "ios",
+          "publisher": "Hungry Studio",
+          "receipt_file": "ios_com.blockpuzzle.us.ios.json",
+          "store_age_rating": "12+",
+          "store_id": "com.blockpuzzle.us.ios",
+          "verified_chains": 25
+        },
+        {
+          "app_title": "Vita Mahjong",
+          "icon": "img/apps/store1k/ios__com.vitastudio.mahjong.webp",
+          "platform": "ios",
+          "publisher": "Vita Studio",
+          "receipt_file": "ios_com.vitastudio.mahjong.json",
+          "store_age_rating": "12+",
+          "store_id": "com.vitastudio.mahjong",
+          "verified_chains": 20
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
+      "brand": "TikTok",
+      "buyer_dsp": "moloco.com",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_f9347e708ccd",
+      "category_id": "A9_inappropriate_media",
+      "category_label": "Social & Shopping",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "moloco.com",
+        "cpm_usd": 16.7453,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "moloco.com"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + moloco.com",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "13+",
+        "category_id": "A9_inappropriate_media",
+        "domain_id": "social",
+        "domain_label": "13+ Social & Media",
+        "domain_short_label": "13+ Social",
+        "severity": "elevated",
+        "tone": "blue",
+        "type_id": "social_shopping",
+        "type_label": "Social & Shopping"
+      },
+      "headline": "TikTok (13+ Social & Shopping) in ArtWorkout: Learn How to Draw, Block Blast！, and 1 more",
+      "image_path": "img/creatives/f9347e708ccdab670030e494767848aa38108cb0c3873fe5e7c630f7914f730e.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 0.54,
+        "height": 1996,
+        "shape": "portrait",
+        "width": 1080
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 16.7453,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "TikTok",
+      "sha256": "f9347e708ccdab670030e494767848aa38108cb0c3873fe5e7c630f7914f730e",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "rv",
+        "ad_unit_id": "22f5d673c261f1d9",
+        "cdn_host": "cdn-f.adsmoloco.com",
+        "creative_id": "fH0s5ileTls1I5dI:i:Iy5BxRIYFUOylGKi",
+        "creative_sha256": "f9347e708ccdab670030e494767848aa38108cb0c3873fe5e7c630f7914f730e",
+        "dsp_id": "111434",
+        "network_name": "APPLOVIN_EXCHANGE",
+        "reproduced_utc": "2026-11-30T03:13:53Z",
+        "response_sha256": "ca7fe7f1d09c78ca4e246091e265ff86c2e6d8e1be1e90c4215639cadbc3eb33",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "ArtWorkout: Learn How to Draw, Block Blast！, and 1 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for TikTok.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: ArtWorkout: Learn How to Draw, Block Blast！, and 1 more (Hungry Studio, MomWillBeProud; AppLovin SDK v13) · Advertiser: TikTok",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won TikTok (~$16.75 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "tiktok.com",
+      "advertiser": {
+        "brand": "TikTok",
+        "domain": "tiktok.com",
+        "raw_brand": "TikTok",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Vita Mahjong",
+          "icon": "img/apps/store1k/ios__com.vitastudio.mahjong.webp",
+          "platform": "ios",
+          "publisher": "Vita Studio",
+          "receipt_file": "ios_com.vitastudio.mahjong.json",
+          "store_age_rating": "12+",
+          "store_id": "com.vitastudio.mahjong",
+          "verified_chains": 20
+        },
+        {
+          "app_title": "ArtWorkout: Learn How to Draw",
+          "icon": "img/apps/store1k/ios__com.momwillbeproud.artworkout.v3.webp",
+          "platform": "ios",
+          "publisher": "MomWillBeProud",
+          "receipt_file": "ios_com.momwillbeproud.artworkout.v3.json",
+          "store_age_rating": "4+",
+          "store_id": "com.momwillbeproud.artworkout.v3",
+          "verified_chains": 25
+        },
+        {
+          "app_title": "Block Blast！",
+          "icon": "img/apps/store1k/ios__com.blockpuzzle.us.ios.webp",
+          "platform": "ios",
+          "publisher": "Hungry Studio",
+          "receipt_file": "ios_com.blockpuzzle.us.ios.json",
+          "store_age_rating": "12+",
+          "store_id": "com.blockpuzzle.us.ios",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
+      "brand": "TikTok",
+      "buyer_dsp": "moloco.com",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_fdaf2111424e",
+      "category_id": "A9_inappropriate_media",
+      "category_label": "Social & Shopping",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "moloco.com",
+        "cpm_usd": 27.8888,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "moloco.com"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + moloco.com",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "13+",
+        "category_id": "A9_inappropriate_media",
+        "domain_id": "social",
+        "domain_label": "13+ Social & Media",
+        "domain_short_label": "13+ Social",
+        "severity": "elevated",
+        "tone": "blue",
+        "type_id": "social_shopping",
+        "type_label": "Social & Shopping"
+      },
+      "headline": "TikTok (13+ Social & Shopping) in Vita Mahjong, ArtWorkout: Learn How to Draw, and 1 more",
+      "image_path": "img/creatives/fdaf2111424e9c3374b2f1b6d71133ee8521fc4c73750f7d2a039bce3ddbc02f.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 1920,
+        "shape": "portrait",
+        "width": 1080
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 27.8888,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "TikTok",
+      "sha256": "fdaf2111424e9c3374b2f1b6d71133ee8521fc4c73750f7d2a039bce3ddbc02f",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "inter",
+        "ad_unit_id": "8347a3f7363bc2b2",
+        "cdn_host": "cdn-f.adsmoloco.com",
+        "creative_id": "fH0s5ileTls1I5dI:i:HTfgdCUmLXB6Pm2q",
+        "creative_sha256": "fdaf2111424e9c3374b2f1b6d71133ee8521fc4c73750f7d2a039bce3ddbc02f",
+        "dsp_id": "111434",
+        "network_name": "APPLOVIN_EXCHANGE",
+        "reproduced_utc": "2026-11-30T20:04:04Z",
+        "response_sha256": "e4265cebd537f9a5b4ee5563110359ab7d273fb14ce8877f53d392ddc4a96aaa",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Vita Mahjong, ArtWorkout: Learn How to Draw, and 1 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for TikTok.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Vita Mahjong, ArtWorkout: Learn How to Draw, and 1 more (Hungry Studio, MomWillBeProud; AppLovin SDK v13) · Advertiser: TikTok",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won TikTok (~$27.89 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -47721,6 +48557,16 @@
           "store_age_rating": "Everyone",
           "store_id": "com.alexp.eyemix",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Cooking Rage - Restaurant Game",
+          "icon": "img/apps/store1k/android__com.trmx.cookingragerestaurant.webp",
+          "platform": "android",
+          "publisher": "Famobi Plus",
+          "receipt_file": "android_com.trmx.cookingragerestaurant.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.trmx.cookingragerestaurant",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & liftoff.io (shared with SDK v13 app)",
@@ -47735,7 +48581,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "liftoff.io",
-        "cpm_usd": 1.7078,
+        "cpm_usd": 0.0075,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -47766,7 +48612,7 @@
         "type_id": "social_shopping",
         "type_label": "Social & Shopping"
       },
-      "headline": "TikTok (13+ Social & Shopping) in DOP 2: Delete One Part, Sudoku - Classic Sudoku Puzzle, and 15 more",
+      "headline": "TikTok (13+ Social & Shopping) in DOP 2: Delete One Part, Sudoku - Classic Sudoku Puzzle, and 16 more",
       "image_path": "img/creatives/db00327bec4d6368a0f57ac82f1b0d7bc51e768d3319a900fd807551d8bfac25.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -47777,26 +48623,26 @@
         "width": 1080
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 1.7078,
+      "observed_cpm_usd": 0.0075,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "TikTok",
       "sha256": "db00327bec4d6368a0f57ac82f1b0d7bc51e768d3319a900fd807551d8bfac25",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
         "ad_format": "banner",
-        "ad_unit_id": "513c71027e684ccd",
+        "ad_unit_id": "bdb0ec350af7b466",
         "cdn_host": "cdn.liftoff-creatives.io",
-        "creative_id": "2111165",
+        "creative_id": "2111188",
         "creative_sha256": "db00327bec4d6368a0f57ac82f1b0d7bc51e768d3319a900fd807551d8bfac25",
         "dsp_id": "81665",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-13T04:33:05Z",
-        "response_sha256": "6df5d8f18e3c06c1634acff864c4d3b0710d0be1495869cb14c72781bdac4304",
+        "reproduced_utc": "2026-12-14T00:46:45Z",
+        "response_sha256": "7c8e1cc9c8a7cd08c0ad796362da8e8088bdba85a5a85c8d3bebb4d6a16777ef",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "DOP 2: Delete One Part, Sudoku - Classic Sudoku Puzzle, and 15 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for TikTok.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: DOP 2: Delete One Part, Sudoku - Classic Sudoku Puzzle, and 15 more (AIBY Inc., CASUAL AZUR GAMES; AppLovin SDK v13) · Advertiser: TikTok",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won TikTok (~$1.71 CPM)."
+      "whats_broken": "DOP 2: Delete One Part, Sudoku - Classic Sudoku Puzzle, and 16 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for TikTok.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: DOP 2: Delete One Part, Sudoku - Classic Sudoku Puzzle, and 16 more (AIBY Inc., CASUAL AZUR GAMES; AppLovin SDK v13) · Advertiser: TikTok",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won TikTok (~$0.01 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -47967,6 +48813,36 @@
           "store_age_rating": "Everyone",
           "store_id": "com.SuperAwesome.HelloKittyFriends",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Fidget Toys Trading・Pop It 3D",
+          "icon": "img/apps/store1k/android__com.fidgettrading.game.webp",
+          "platform": "android",
+          "publisher": "Freeplay Inc",
+          "receipt_file": "android_com.fidgettrading.game.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.fidgettrading.game",
+          "verified_chains": 25
+        },
+        {
+          "app_title": "Eye Color Mix",
+          "icon": "img/apps/store1k/android__com.alexp.eyemix.webp",
+          "platform": "android",
+          "publisher": "CrazyLabs LTD",
+          "receipt_file": "android_com.alexp.eyemix.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.alexp.eyemix",
+          "verified_chains": 25
+        },
+        {
+          "app_title": "Cooking Rage - Restaurant Game",
+          "icon": "img/apps/store1k/android__com.trmx.cookingragerestaurant.webp",
+          "platform": "android",
+          "publisher": "Famobi Plus",
+          "receipt_file": "android_com.trmx.cookingragerestaurant.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.trmx.cookingragerestaurant",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & liftoff.io (shared with SDK v13 app)",
@@ -47981,7 +48857,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "liftoff.io",
-        "cpm_usd": 3.7339,
+        "cpm_usd": 2.5346,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -48012,7 +48888,7 @@
         "type_id": "social_shopping",
         "type_label": "Social & Shopping"
       },
-      "headline": "TikTok (13+ Social & Shopping) in DOP 2: Delete One Part, Magic Sort!, and 14 more",
+      "headline": "TikTok (13+ Social & Shopping) in DOP 2: Delete One Part, Magic Sort!, and 17 more",
       "image_path": "img/creatives/82bf9588cae3bcb0978dd712107a3ad9f5f77db9144858d7f9c49e748b7e4d6f.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -48023,26 +48899,26 @@
         "width": 1080
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 3.7339,
+      "observed_cpm_usd": 2.5346,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "TikTok",
       "sha256": "82bf9588cae3bcb0978dd712107a3ad9f5f77db9144858d7f9c49e748b7e4d6f",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "inter",
-        "ad_unit_id": "2a398d209632444e",
+        "ad_format": "rv",
+        "ad_unit_id": "bdb0ec350af7b466",
         "cdn_host": "cdn.liftoff-creatives.io",
         "creative_id": "2090242",
         "creative_sha256": "82bf9588cae3bcb0978dd712107a3ad9f5f77db9144858d7f9c49e748b7e4d6f",
         "dsp_id": "81665",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-13T00:52:48Z",
-        "response_sha256": "8f9a79227ce72a1bce0543aece24ec3c733664245c52cb581f47403c113f456f",
+        "reproduced_utc": "2026-12-14T00:51:25Z",
+        "response_sha256": "692d845af914b36b97f0a10f431defc8f03db9426b47c717d622abe7475fc54d",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "DOP 2: Delete One Part, Magic Sort!, and 14 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for TikTok.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: DOP 2: Delete One Part, Magic Sort!, and 14 more (AIBY Inc., CASUAL AZUR GAMES; AppLovin SDK v13) · Advertiser: TikTok",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won TikTok (~$3.73 CPM)."
+      "whats_broken": "DOP 2: Delete One Part, Magic Sort!, and 17 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for TikTok.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: DOP 2: Delete One Part, Magic Sort!, and 17 more (AIBY Inc., CASUAL AZUR GAMES; AppLovin SDK v13) · Advertiser: TikTok",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won TikTok (~$2.53 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -49072,6 +49948,16 @@
           "store_age_rating": "Everyone",
           "store_id": "com.fidgettrading.game",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Offline Games - No Wifi Games",
+          "icon": "img/apps/store1k/android__com.JindoBlu.OfflineGames.webp",
+          "platform": "android",
+          "publisher": "JindoBlu",
+          "receipt_file": "android_com.JindoBlu.OfflineGames.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.JindoBlu.OfflineGames",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & liftoff.io (shared with SDK v13 app)",
@@ -49086,7 +49972,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "liftoff.io",
-        "cpm_usd": 1.8586,
+        "cpm_usd": 1.0541,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -49117,7 +50003,7 @@
         "type_id": "social_shopping",
         "type_label": "Social & Shopping"
       },
-      "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Magic Sort!, and 8 more",
+      "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Magic Sort!, and 9 more",
       "image_path": "img/creatives/59417ae4b41e191d9c1b96d02645cc0851b2ea46ede1c84b1c3fb746efd8ffb2.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -49128,26 +50014,26 @@
         "width": 1080
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 1.8586,
+      "observed_cpm_usd": 1.0541,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "TikTok",
       "sha256": "59417ae4b41e191d9c1b96d02645cc0851b2ea46ede1c84b1c3fb746efd8ffb2",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "banner",
-        "ad_unit_id": "19a83540fc96256f",
+        "ad_format": "inter",
+        "ad_unit_id": "814fc1255b704160",
         "cdn_host": "cdn.liftoff-creatives.io",
         "creative_id": "2234358",
         "creative_sha256": "59417ae4b41e191d9c1b96d02645cc0851b2ea46ede1c84b1c3fb746efd8ffb2",
         "dsp_id": "81665",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-13T21:58:49Z",
-        "response_sha256": "01cfb0b95444646bb15723a3ff3297bf447da8f25957558afdf11537634fd46c",
+        "reproduced_utc": "2026-12-14T01:43:59Z",
+        "response_sha256": "44097613ddcd7dcd420f83313d3f6949928d4feb3b0888d4242b7c1f5fc20af5",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Acrylic Nails!, Magic Sort!, and 8 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for TikTok.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Acrylic Nails!, Magic Sort!, and 8 more (CrazyLabs LTD, Freeplay Inc; AppLovin SDK v13) · Advertiser: TikTok",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won TikTok (~$1.86 CPM)."
+      "whats_broken": "Acrylic Nails!, Magic Sort!, and 9 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for TikTok.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Acrylic Nails!, Magic Sort!, and 9 more (CrazyLabs LTD, Freeplay Inc; AppLovin SDK v13) · Advertiser: TikTok",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won TikTok (~$1.05 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -49278,6 +50164,16 @@
           "store_age_rating": "Everyone",
           "store_id": "brain.training.games.puzzle.iq.test.logic.memory",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Eye Color Mix",
+          "icon": "img/apps/store1k/android__com.alexp.eyemix.webp",
+          "platform": "android",
+          "publisher": "CrazyLabs LTD",
+          "receipt_file": "android_com.alexp.eyemix.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.alexp.eyemix",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & liftoff.io (shared with SDK v13 app)",
@@ -49292,7 +50188,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "liftoff.io",
-        "cpm_usd": 3.1807,
+        "cpm_usd": 1.4416,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -49323,7 +50219,7 @@
         "type_id": "social_shopping",
         "type_label": "Social & Shopping"
       },
-      "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, DOP 2: Delete One Part, and 10 more",
+      "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, DOP 2: Delete One Part, and 11 more",
       "image_path": "img/creatives/00b798b352d5921405924592942fa3ba39d1455027165de9b71490225b880c04.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -49334,26 +50230,26 @@
         "width": 720
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 3.1807,
+      "observed_cpm_usd": 1.4416,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "TikTok",
       "sha256": "00b798b352d5921405924592942fa3ba39d1455027165de9b71490225b880c04",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
         "ad_format": "rv",
-        "ad_unit_id": "760e8da2c52dd60f",
+        "ad_unit_id": "513c71027e684ccd",
         "cdn_host": "cdn.liftoff-creatives.io",
         "creative_id": "2234416",
         "creative_sha256": "00b798b352d5921405924592942fa3ba39d1455027165de9b71490225b880c04",
         "dsp_id": "81665",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-13T22:00:49Z",
-        "response_sha256": "82b4c2c455adaf08c641d890371f62fc680e1097fc94524e0bc027090d1c093c",
+        "reproduced_utc": "2026-12-14T01:46:40Z",
+        "response_sha256": "1fafb98c881bbddae8e48812923edfcb046683f295c70018a5b00d231f822bb6",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Acrylic Nails!, DOP 2: Delete One Part, and 10 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for TikTok.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Acrylic Nails!, DOP 2: Delete One Part, and 10 more (AIBY Inc., CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won TikTok (~$3.18 CPM)."
+      "whats_broken": "Acrylic Nails!, DOP 2: Delete One Part, and 11 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for TikTok.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Acrylic Nails!, DOP 2: Delete One Part, and 11 more (AIBY Inc., CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won TikTok (~$1.44 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -49474,6 +50370,16 @@
           "store_age_rating": "Everyone",
           "store_id": "car.line.race",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Fidget Toys Trading・Pop It 3D",
+          "icon": "img/apps/store1k/android__com.fidgettrading.game.webp",
+          "platform": "android",
+          "publisher": "Freeplay Inc",
+          "receipt_file": "android_com.fidgettrading.game.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.fidgettrading.game",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & liftoff.io (shared with SDK v13 app)",
@@ -49488,7 +50394,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "liftoff.io",
-        "cpm_usd": 1.5821,
+        "cpm_usd": 2.2418,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -49519,7 +50425,7 @@
         "type_id": "social_shopping",
         "type_label": "Social & Shopping"
       },
-      "headline": "TikTok (13+ Social & Shopping) in Offline Games - No Wifi Games, Acrylic Nails!, and 9 more",
+      "headline": "TikTok (13+ Social & Shopping) in Offline Games - No Wifi Games, Acrylic Nails!, and 10 more",
       "image_path": "img/creatives/dfd211b0910a5f83f0f9c146a7b66947e064511ddcf94e8ab06d2c8a179aa36c.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -49530,26 +50436,26 @@
         "width": 1080
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 1.5821,
+      "observed_cpm_usd": 2.2418,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "TikTok",
       "sha256": "dfd211b0910a5f83f0f9c146a7b66947e064511ddcf94e8ab06d2c8a179aa36c",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "inter",
-        "ad_unit_id": "9dcdd15e0cf838e5",
+        "ad_format": "rv",
+        "ad_unit_id": "19a83540fc96256f",
         "cdn_host": "cdn.liftoff-creatives.io",
         "creative_id": "2234356",
         "creative_sha256": "dfd211b0910a5f83f0f9c146a7b66947e064511ddcf94e8ab06d2c8a179aa36c",
         "dsp_id": "81665",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-13T22:00:16Z",
-        "response_sha256": "6d865b208800f7b7da2db35c9d4043a636107193c34f3488e0ba63c7d97947b8",
+        "reproduced_utc": "2026-12-14T00:48:52Z",
+        "response_sha256": "c2a4b33959888310d897c9a4e5772e4d14fb282fa2c24007d60f5ba8c421d164",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Offline Games - No Wifi Games, Acrylic Nails!, and 9 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for TikTok.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Offline Games - No Wifi Games, Acrylic Nails!, and 9 more (CASUAL AZUR GAMES, CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won TikTok (~$1.58 CPM)."
+      "whats_broken": "Offline Games - No Wifi Games, Acrylic Nails!, and 10 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for TikTok.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Offline Games - No Wifi Games, Acrylic Nails!, and 10 more (CASUAL AZUR GAMES, CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won TikTok (~$2.24 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -49640,11 +50546,41 @@
           "store_age_rating": "Everyone",
           "store_id": "su.canoe.zoo.elephant",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Fidget Toys Trading・Pop It 3D",
+          "icon": "img/apps/store1k/android__com.fidgettrading.game.webp",
+          "platform": "android",
+          "publisher": "Freeplay Inc",
+          "receipt_file": "android_com.fidgettrading.game.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.fidgettrading.game",
+          "verified_chains": 25
+        },
+        {
+          "app_title": "Offline Games - No Wifi Games",
+          "icon": "img/apps/store1k/android__com.JindoBlu.OfflineGames.webp",
+          "platform": "android",
+          "publisher": "JindoBlu",
+          "receipt_file": "android_com.JindoBlu.OfflineGames.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.JindoBlu.OfflineGames",
+          "verified_chains": 25
+        },
+        {
+          "app_title": "Hello Kitty Friends",
+          "icon": "img/apps/store1k/android__com.SuperAwesome.HelloKittyFriends.webp",
+          "platform": "android",
+          "publisher": "Super Awesome Inc.",
+          "receipt_file": "android_com.SuperAwesome.HelloKittyFriends.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.SuperAwesome.HelloKittyFriends",
+          "verified_chains": 25
         }
       ],
-      "blame_owner": "AppLovin Exchange & bidease.com (shared with SDK v13 app)",
+      "blame_owner": "AppLovin Exchange & liftoff.io (shared with SDK v13 app)",
       "brand": "TikTok",
-      "buyer_dsp": "bidease.com",
+      "buyer_dsp": "liftoff.io",
       "byte_verified": true,
       "capture_channel": "programmatic_byte_verified",
       "card_id": "prog_582038c8d162",
@@ -49653,15 +50589,15 @@
       "coppa_fault_class": "ignored_by_exchange_dsp",
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
-        "buyer_dsp": "bidease.com",
-        "cpm_usd": 0.4052,
+        "buyer_dsp": "liftoff.io",
+        "cpm_usd": 2.283,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
         "route_tokens": [
           "MAX v13",
           "AppLovin",
-          "bidease.com"
+          "liftoff.io"
         ]
       },
       "failure": {
@@ -49669,7 +50605,7 @@
         "fault_class": "ignored_by_exchange_dsp",
         "known_issue_id": "KI-001",
         "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
-        "responsible_short": "AppLovin + bidease.com",
+        "responsible_short": "AppLovin + liftoff.io",
         "short_label": "SDK v13 removed child switch",
         "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
         "wire_fact": "aru omitted · code 2061 bypassed"
@@ -49685,7 +50621,7 @@
         "type_id": "social_shopping",
         "type_label": "Social & Shopping"
       },
-      "headline": "TikTok (13+ Social & Shopping) in DOP 2: Delete One Part, Acrylic Nails!, and 6 more",
+      "headline": "TikTok (13+ Social & Shopping) in DOP 2: Delete One Part, Acrylic Nails!, and 9 more",
       "image_path": "img/creatives/582038c8d162d54584707610685900d25561abb7051cd54b80c9158b1a107959.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -49696,26 +50632,26 @@
         "width": 1080
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.4052,
+      "observed_cpm_usd": 2.283,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "TikTok",
       "sha256": "582038c8d162d54584707610685900d25561abb7051cd54b80c9158b1a107959",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "inter",
-        "ad_unit_id": "669abbb06446a57e",
+        "ad_format": "rv",
+        "ad_unit_id": "a2ebb70953303ac1",
         "cdn_host": "cdn.liftoff-creatives.io",
         "creative_id": "2234418",
         "creative_sha256": "582038c8d162d54584707610685900d25561abb7051cd54b80c9158b1a107959",
-        "dsp_id": "374682",
+        "dsp_id": "81665",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-13T22:02:37Z",
-        "response_sha256": "d2960b6889a783c13946b9526b6aa8ca7dbd0f43e3cf7c1b6e6ec677fa735e0c",
+        "reproduced_utc": "2026-12-14T01:49:26Z",
+        "response_sha256": "599b7576993ae05b75bd281279d51eb8b3a6cdaf3da44b3eaac34f08813c918a",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "DOP 2: Delete One Part, Acrylic Nails!, and 6 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let bidease.com buy the slot for TikTok.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & bidease.com · Host App: DOP 2: Delete One Part, Acrylic Nails!, and 6 more (CASUAL AZUR GAMES, CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, bidease.com won TikTok (~$0.41 CPM)."
+      "whats_broken": "DOP 2: Delete One Part, Acrylic Nails!, and 9 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for TikTok.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: DOP 2: Delete One Part, Acrylic Nails!, and 9 more (CASUAL AZUR GAMES, CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won TikTok (~$2.28 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -49866,6 +50802,16 @@
           "store_age_rating": "Everyone",
           "store_id": "com.trmx.cookingragerestaurant",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Baking Games: Cooking Games",
+          "icon": "img/apps/store1k/android__com.colorgame.cookingworld.webp",
+          "platform": "android",
+          "publisher": "WEFUN: Casual,Cooking,Spa & Hospital Games",
+          "receipt_file": "android_com.colorgame.cookingworld.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.colorgame.cookingworld",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & liftoff.io (shared with SDK v13 app)",
@@ -49880,7 +50826,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "liftoff.io",
-        "cpm_usd": 2.163,
+        "cpm_usd": 2.3214,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -49911,7 +50857,7 @@
         "type_id": "social_shopping",
         "type_label": "Social & Shopping"
       },
-      "headline": "TikTok (13+ Social & Shopping) in DOP 2: Delete One Part, Acrylic Nails!, and 12 more",
+      "headline": "TikTok (13+ Social & Shopping) in DOP 2: Delete One Part, Acrylic Nails!, and 13 more",
       "image_path": "img/creatives/7afb1c801ac3b168eb8bff08a55eb9607ddcff71fa9d18d563785f6bc1c0f6e4.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -49922,26 +50868,26 @@
         "width": 1080
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 2.163,
+      "observed_cpm_usd": 2.3214,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "TikTok",
       "sha256": "7afb1c801ac3b168eb8bff08a55eb9607ddcff71fa9d18d563785f6bc1c0f6e4",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
         "ad_format": "rv",
-        "ad_unit_id": "bdb0ec350af7b466",
+        "ad_unit_id": "05ef8655ccfcb142",
         "cdn_host": "cdn.liftoff-creatives.io",
         "creative_id": "2234355",
         "creative_sha256": "7afb1c801ac3b168eb8bff08a55eb9607ddcff71fa9d18d563785f6bc1c0f6e4",
         "dsp_id": "81665",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-13T22:02:28Z",
-        "response_sha256": "09a5fa93b07b998801811072e5e37aa748d0928c4b5fecff82df00c03b43b523",
+        "reproduced_utc": "2026-12-14T01:46:42Z",
+        "response_sha256": "3fbbe417dc277cd9164ea4e01deee00336980f090e742c520dda3bd021b667a6",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "DOP 2: Delete One Part, Acrylic Nails!, and 12 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for TikTok.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: DOP 2: Delete One Part, Acrylic Nails!, and 12 more (CASUAL AZUR GAMES, CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won TikTok (~$2.16 CPM)."
+      "whats_broken": "DOP 2: Delete One Part, Acrylic Nails!, and 13 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for TikTok.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: DOP 2: Delete One Part, Acrylic Nails!, and 13 more (CASUAL AZUR GAMES, CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won TikTok (~$2.32 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -50062,6 +51008,16 @@
           "store_age_rating": "Everyone",
           "store_id": "com.fidgettrading.game",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Offline Games - No Wifi Games",
+          "icon": "img/apps/store1k/android__com.JindoBlu.OfflineGames.webp",
+          "platform": "android",
+          "publisher": "JindoBlu",
+          "receipt_file": "android_com.JindoBlu.OfflineGames.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.JindoBlu.OfflineGames",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & liftoff.io (shared with SDK v13 app)",
@@ -50076,7 +51032,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "liftoff.io",
-        "cpm_usd": 1.8583,
+        "cpm_usd": 1.5767,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -50107,7 +51063,7 @@
         "type_id": "social_shopping",
         "type_label": "Social & Shopping"
       },
-      "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Magic Sort!, and 9 more",
+      "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Magic Sort!, and 10 more",
       "image_path": "img/creatives/5c61cf45861f38a40c8f1be104ba685b8bdd8b4543842066dae4529968f8918a.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -50118,26 +51074,26 @@
         "width": 1080
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 1.8583,
+      "observed_cpm_usd": 1.5767,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "TikTok",
       "sha256": "5c61cf45861f38a40c8f1be104ba685b8bdd8b4543842066dae4529968f8918a",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "rv",
-        "ad_unit_id": "19a83540fc96256f",
+        "ad_format": "inter",
+        "ad_unit_id": "3746ee5ed2a9c1e8",
         "cdn_host": "cdn.liftoff-creatives.io",
         "creative_id": "2234391",
         "creative_sha256": "5c61cf45861f38a40c8f1be104ba685b8bdd8b4543842066dae4529968f8918a",
         "dsp_id": "81665",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-13T21:58:37Z",
-        "response_sha256": "640bf968126a627b03933040d6174fb11da40018bfa3bda4947f8aef963333f7",
+        "reproduced_utc": "2026-12-14T01:45:40Z",
+        "response_sha256": "ee5eb32bd63016e3a683e9afd66fe20a0ebbb08bc9749f9d42d26972cc1507e2",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Acrylic Nails!, Magic Sort!, and 9 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for TikTok.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Acrylic Nails!, Magic Sort!, and 9 more (CASUAL AZUR GAMES, CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won TikTok (~$1.86 CPM)."
+      "whats_broken": "Acrylic Nails!, Magic Sort!, and 10 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for TikTok.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Acrylic Nails!, Magic Sort!, and 10 more (CASUAL AZUR GAMES, CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won TikTok (~$1.58 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -50248,6 +51204,16 @@
           "store_age_rating": "Everyone",
           "store_id": "car.line.race",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Offline Games - No Wifi Games",
+          "icon": "img/apps/store1k/android__com.JindoBlu.OfflineGames.webp",
+          "platform": "android",
+          "publisher": "JindoBlu",
+          "receipt_file": "android_com.JindoBlu.OfflineGames.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.JindoBlu.OfflineGames",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & liftoff.io (shared with SDK v13 app)",
@@ -50262,7 +51228,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "liftoff.io",
-        "cpm_usd": 1.5888,
+        "cpm_usd": 1.1112,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -50293,7 +51259,7 @@
         "type_id": "social_shopping",
         "type_label": "Social & Shopping"
       },
-      "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Magic Sort!, and 8 more",
+      "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Magic Sort!, and 9 more",
       "image_path": "img/creatives/3721473e68547b7190713e4d06ba91ea2eabdda85ec738e52832ff4734ccfde2.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -50304,26 +51270,26 @@
         "width": 1080
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 1.5888,
+      "observed_cpm_usd": 1.1112,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "TikTok",
       "sha256": "3721473e68547b7190713e4d06ba91ea2eabdda85ec738e52832ff4734ccfde2",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "rv",
-        "ad_unit_id": "9dcdd15e0cf838e5",
+        "ad_format": "banner",
+        "ad_unit_id": "814fc1255b704160",
         "cdn_host": "cdn.liftoff-creatives.io",
         "creative_id": "2234464",
         "creative_sha256": "3721473e68547b7190713e4d06ba91ea2eabdda85ec738e52832ff4734ccfde2",
         "dsp_id": "81665",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-13T21:59:33Z",
-        "response_sha256": "6aeb642111af304885f0de9d017c8e6635a0cdad961c981c041d8197b1956a55",
+        "reproduced_utc": "2026-12-14T01:44:07Z",
+        "response_sha256": "63b21ade047e7feb76172e4b47e6069f689ec7a97a7e327cff885ef16eee746e",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Acrylic Nails!, Magic Sort!, and 8 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for TikTok.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Acrylic Nails!, Magic Sort!, and 8 more (CASUAL AZUR GAMES, CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won TikTok (~$1.59 CPM)."
+      "whats_broken": "Acrylic Nails!, Magic Sort!, and 9 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for TikTok.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Acrylic Nails!, Magic Sort!, and 9 more (CASUAL AZUR GAMES, CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won TikTok (~$1.11 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -50660,6 +51626,56 @@
           "store_age_rating": "Everyone",
           "store_id": "com.big.my.cruise.ship",
           "verified_chains": 2
+        },
+        {
+          "app_title": "Fidget Toys Trading・Pop It 3D",
+          "icon": "img/apps/store1k/android__com.fidgettrading.game.webp",
+          "platform": "android",
+          "publisher": "Freeplay Inc",
+          "receipt_file": "android_com.fidgettrading.game.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.fidgettrading.game",
+          "verified_chains": 25
+        },
+        {
+          "app_title": "Zoo - Happy Animals",
+          "icon": "img/apps/store1k/android__su.canoe.zoo.elephant.webp",
+          "platform": "android",
+          "publisher": "SayGames Ltd",
+          "receipt_file": "android_su.canoe.zoo.elephant.json",
+          "store_age_rating": "Everyone",
+          "store_id": "su.canoe.zoo.elephant",
+          "verified_chains": 25
+        },
+        {
+          "app_title": "Hello Kitty Friends",
+          "icon": "img/apps/store1k/android__com.SuperAwesome.HelloKittyFriends.webp",
+          "platform": "android",
+          "publisher": "Super Awesome Inc.",
+          "receipt_file": "android_com.SuperAwesome.HelloKittyFriends.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.SuperAwesome.HelloKittyFriends",
+          "verified_chains": 25
+        },
+        {
+          "app_title": "Offline Games - No Wifi Games",
+          "icon": "img/apps/store1k/android__com.JindoBlu.OfflineGames.webp",
+          "platform": "android",
+          "publisher": "JindoBlu",
+          "receipt_file": "android_com.JindoBlu.OfflineGames.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.JindoBlu.OfflineGames",
+          "verified_chains": 25
+        },
+        {
+          "app_title": "Baking Games: Cooking Games",
+          "icon": "img/apps/store1k/android__com.colorgame.cookingworld.webp",
+          "platform": "android",
+          "publisher": "WEFUN: Casual,Cooking,Spa & Hospital Games",
+          "receipt_file": "android_com.colorgame.cookingworld.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.colorgame.cookingworld",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & liftoff.io (shared with SDK v13 app)",
@@ -50674,7 +51690,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "liftoff.io",
-        "cpm_usd": 1.2533,
+        "cpm_usd": 2.2316,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -50705,7 +51721,7 @@
         "type_id": "social_shopping",
         "type_label": "Social & Shopping"
       },
-      "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Antistress - relaxation toys, and 10 more",
+      "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Antistress - relaxation toys, and 15 more",
       "image_path": "img/creatives/424ee6f0ca99c2f8454c1ce246e9ed99943c970e9cdf38dbaf07fb9cb2f89e8f.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -50716,26 +51732,26 @@
         "width": 1080
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 1.2533,
+      "observed_cpm_usd": 2.2316,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "TikTok",
       "sha256": "424ee6f0ca99c2f8454c1ce246e9ed99943c970e9cdf38dbaf07fb9cb2f89e8f",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
         "ad_format": "banner",
-        "ad_unit_id": "7105ba37b6d89872",
+        "ad_unit_id": "05ef8655ccfcb142",
         "cdn_host": "cdn.liftoff-creatives.io",
         "creative_id": "2234624",
         "creative_sha256": "424ee6f0ca99c2f8454c1ce246e9ed99943c970e9cdf38dbaf07fb9cb2f89e8f",
         "dsp_id": "81665",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-13T21:56:53Z",
-        "response_sha256": "62413eb870e7489ffd3e613394854152731430ecf7b6983b55f0e81ef451ee5d",
+        "reproduced_utc": "2026-12-14T01:45:44Z",
+        "response_sha256": "dd5bf3879681b0f22aa348ef5dcd41f29d330fe280123023f794c96cf268e3f3",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Acrylic Nails!, Antistress - relaxation toys, and 10 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for TikTok.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Acrylic Nails!, Antistress - relaxation toys, and 10 more (CASUAL AZUR GAMES, CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won TikTok (~$1.25 CPM)."
+      "whats_broken": "Acrylic Nails!, Antistress - relaxation toys, and 15 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for TikTok.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Acrylic Nails!, Antistress - relaxation toys, and 15 more (CASUAL AZUR GAMES, CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won TikTok (~$2.23 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -50846,11 +51862,31 @@
           "store_age_rating": "Everyone",
           "store_id": "com.big.my.cruise.ship",
           "verified_chains": 2
+        },
+        {
+          "app_title": "Cooking Rage - Restaurant Game",
+          "icon": "img/apps/store1k/android__com.trmx.cookingragerestaurant.webp",
+          "platform": "android",
+          "publisher": "Famobi Plus",
+          "receipt_file": "android_com.trmx.cookingragerestaurant.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.trmx.cookingragerestaurant",
+          "verified_chains": 25
+        },
+        {
+          "app_title": "Zoo - Happy Animals",
+          "icon": "img/apps/store1k/android__su.canoe.zoo.elephant.webp",
+          "platform": "android",
+          "publisher": "SayGames Ltd",
+          "receipt_file": "android_su.canoe.zoo.elephant.json",
+          "store_age_rating": "Everyone",
+          "store_id": "su.canoe.zoo.elephant",
+          "verified_chains": 25
         }
       ],
-      "blame_owner": "AppLovin Exchange & liftoff.io (shared with SDK v13 app)",
+      "blame_owner": "AppLovin Exchange & bidease.com (shared with SDK v13 app)",
       "brand": "TikTok",
-      "buyer_dsp": "liftoff.io",
+      "buyer_dsp": "bidease.com",
       "byte_verified": true,
       "capture_channel": "programmatic_byte_verified",
       "card_id": "prog_d89b46f079d1",
@@ -50859,15 +51895,15 @@
       "coppa_fault_class": "ignored_by_exchange_dsp",
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
-        "buyer_dsp": "liftoff.io",
-        "cpm_usd": 1.096,
+        "buyer_dsp": "bidease.com",
+        "cpm_usd": 0.3659,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
         "route_tokens": [
           "MAX v13",
           "AppLovin",
-          "liftoff.io"
+          "bidease.com"
         ]
       },
       "failure": {
@@ -50875,7 +51911,7 @@
         "fault_class": "ignored_by_exchange_dsp",
         "known_issue_id": "KI-001",
         "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
-        "responsible_short": "AppLovin + liftoff.io",
+        "responsible_short": "AppLovin + bidease.com",
         "short_label": "SDK v13 removed child switch",
         "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
         "wire_fact": "aru omitted · code 2061 bypassed"
@@ -50891,7 +51927,7 @@
         "type_id": "social_shopping",
         "type_label": "Social & Shopping"
       },
-      "headline": "TikTok (13+ Social & Shopping) in DOP 2: Delete One Part, Acrylic Nails!, and 8 more",
+      "headline": "TikTok (13+ Social & Shopping) in DOP 2: Delete One Part, Acrylic Nails!, and 10 more",
       "image_path": "img/creatives/d89b46f079d139034cf193fce218396536ea4bfaee2c38f2384c7231fa8e944a.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -50902,26 +51938,26 @@
         "width": 720
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 1.096,
+      "observed_cpm_usd": 0.3659,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "TikTok",
       "sha256": "d89b46f079d139034cf193fce218396536ea4bfaee2c38f2384c7231fa8e944a",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "rv",
-        "ad_unit_id": "7105ba37b6d89872",
+        "ad_format": "banner",
+        "ad_unit_id": "3f2211d35aa91f7e",
         "cdn_host": "cdn.liftoff-creatives.io",
         "creative_id": "2234417",
         "creative_sha256": "d89b46f079d139034cf193fce218396536ea4bfaee2c38f2384c7231fa8e944a",
-        "dsp_id": "81665",
+        "dsp_id": "374682",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-13T21:59:09Z",
-        "response_sha256": "a8308bfca3c0f20cead9d9419ac7a2ec6f53f8297632a987c8e91ffbac7c5433",
+        "reproduced_utc": "2026-12-14T01:49:16Z",
+        "response_sha256": "18fdbb71f5751dae1d2dd72ffd27f5a6fbe715b571928c4f2a4fb85f8a020d3c",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "DOP 2: Delete One Part, Acrylic Nails!, and 8 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for TikTok.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: DOP 2: Delete One Part, Acrylic Nails!, and 8 more (CASUAL AZUR GAMES, CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won TikTok (~$1.10 CPM)."
+      "whats_broken": "DOP 2: Delete One Part, Acrylic Nails!, and 10 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let bidease.com buy the slot for TikTok.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & bidease.com · Host App: DOP 2: Delete One Part, Acrylic Nails!, and 10 more (CASUAL AZUR GAMES, CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, bidease.com won TikTok (~$0.37 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -51424,6 +52460,16 @@
           "store_age_rating": "Everyone",
           "store_id": "com.fidgettrading.game",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Baking Games: Cooking Games",
+          "icon": "img/apps/store1k/android__com.colorgame.cookingworld.webp",
+          "platform": "android",
+          "publisher": "WEFUN: Casual,Cooking,Spa & Hospital Games",
+          "receipt_file": "android_com.colorgame.cookingworld.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.colorgame.cookingworld",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & liftoff.io (shared with SDK v13 app)",
@@ -51438,7 +52484,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "liftoff.io",
-        "cpm_usd": 1.8506,
+        "cpm_usd": 2.2641,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -51469,7 +52515,7 @@
         "type_id": "social_shopping",
         "type_label": "Social & Shopping"
       },
-      "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Magic Sort!, and 8 more",
+      "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Magic Sort!, and 9 more",
       "image_path": "img/creatives/ec03c6a1ac378d86d56e159d14ad25fa830d90ecc8b38bf1ea1f252977be35a8.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -51480,26 +52526,26 @@
         "width": 1080
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 1.8506,
+      "observed_cpm_usd": 2.2641,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "TikTok",
       "sha256": "ec03c6a1ac378d86d56e159d14ad25fa830d90ecc8b38bf1ea1f252977be35a8",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "rv",
-        "ad_unit_id": "19a83540fc96256f",
+        "ad_format": "banner",
+        "ad_unit_id": "05ef8655ccfcb142",
         "cdn_host": "cdn.liftoff-creatives.io",
         "creative_id": "2234106",
         "creative_sha256": "ec03c6a1ac378d86d56e159d14ad25fa830d90ecc8b38bf1ea1f252977be35a8",
         "dsp_id": "81665",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-13T21:55:36Z",
-        "response_sha256": "5ec1f4269786e123fd6c146d8011aa2846cc14ff2ef5d5c2016132a948eb2ba1",
+        "reproduced_utc": "2026-12-14T01:49:17Z",
+        "response_sha256": "88c2b1accbb054ed9888633e52030e4a7f3a3438a5a1c400a772dd8abef39e09",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Acrylic Nails!, Magic Sort!, and 8 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for TikTok.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Acrylic Nails!, Magic Sort!, and 8 more (CASUAL AZUR GAMES, CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won TikTok (~$1.85 CPM)."
+      "whats_broken": "Acrylic Nails!, Magic Sort!, and 9 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for TikTok.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Acrylic Nails!, Magic Sort!, and 9 more (CASUAL AZUR GAMES, CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won TikTok (~$2.26 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -51620,11 +52666,31 @@
           "store_age_rating": "Everyone",
           "store_id": "car.line.race",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Eye Color Mix",
+          "icon": "img/apps/store1k/android__com.alexp.eyemix.webp",
+          "platform": "android",
+          "publisher": "CrazyLabs LTD",
+          "receipt_file": "android_com.alexp.eyemix.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.alexp.eyemix",
+          "verified_chains": 25
+        },
+        {
+          "app_title": "Zoo - Happy Animals",
+          "icon": "img/apps/store1k/android__su.canoe.zoo.elephant.webp",
+          "platform": "android",
+          "publisher": "SayGames Ltd",
+          "receipt_file": "android_su.canoe.zoo.elephant.json",
+          "store_age_rating": "Everyone",
+          "store_id": "su.canoe.zoo.elephant",
+          "verified_chains": 25
         }
       ],
-      "blame_owner": "AppLovin Exchange & liftoff.io (shared with SDK v13 app)",
+      "blame_owner": "AppLovin Exchange & bidease.com (shared with SDK v13 app)",
       "brand": "TikTok",
-      "buyer_dsp": "liftoff.io",
+      "buyer_dsp": "bidease.com",
       "byte_verified": true,
       "capture_channel": "programmatic_byte_verified",
       "card_id": "prog_99b190de9a68",
@@ -51633,15 +52699,15 @@
       "coppa_fault_class": "ignored_by_exchange_dsp",
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
-        "buyer_dsp": "liftoff.io",
-        "cpm_usd": 3.16,
+        "buyer_dsp": "bidease.com",
+        "cpm_usd": 0.3704,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
         "route_tokens": [
           "MAX v13",
           "AppLovin",
-          "liftoff.io"
+          "bidease.com"
         ]
       },
       "failure": {
@@ -51649,7 +52715,7 @@
         "fault_class": "ignored_by_exchange_dsp",
         "known_issue_id": "KI-001",
         "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
-        "responsible_short": "AppLovin + liftoff.io",
+        "responsible_short": "AppLovin + bidease.com",
         "short_label": "SDK v13 removed child switch",
         "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
         "wire_fact": "aru omitted · code 2061 bypassed"
@@ -51665,7 +52731,7 @@
         "type_id": "social_shopping",
         "type_label": "Social & Shopping"
       },
-      "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Offline Games - No Wifi Games, and 9 more",
+      "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Offline Games - No Wifi Games, and 11 more",
       "image_path": "img/creatives/99b190de9a6875e1f27e1c9b963ed9e6a33ca7f0410cf0ea46f478ec32f5fea7.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -51676,26 +52742,26 @@
         "width": 1080
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 3.16,
+      "observed_cpm_usd": 0.3704,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "TikTok",
       "sha256": "99b190de9a6875e1f27e1c9b963ed9e6a33ca7f0410cf0ea46f478ec32f5fea7",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "rv",
-        "ad_unit_id": "80c52b2d16861818",
+        "ad_format": "inter",
+        "ad_unit_id": "3f2211d35aa91f7e",
         "cdn_host": "cdn.liftoff-creatives.io",
         "creative_id": "2234105",
         "creative_sha256": "99b190de9a6875e1f27e1c9b963ed9e6a33ca7f0410cf0ea46f478ec32f5fea7",
-        "dsp_id": "81665",
+        "dsp_id": "374682",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-13T14:04:09Z",
-        "response_sha256": "99e88b21e0b70f78e8997b41ffda97e4b4c928098a57da730401a7bd54682c30",
+        "reproduced_utc": "2026-12-14T01:48:23Z",
+        "response_sha256": "03b9b9880e48c4f744c6f3acd814a058f015ea27101464743e3aa6eb2ff25062",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Acrylic Nails!, Offline Games - No Wifi Games, and 9 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for TikTok.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Acrylic Nails!, Offline Games - No Wifi Games, and 9 more (CASUAL AZUR GAMES, CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won TikTok (~$3.16 CPM)."
+      "whats_broken": "Acrylic Nails!, Offline Games - No Wifi Games, and 11 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let bidease.com buy the slot for TikTok.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & bidease.com · Host App: Acrylic Nails!, Offline Games - No Wifi Games, and 11 more (CASUAL AZUR GAMES, CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, bidease.com won TikTok (~$0.37 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -51816,11 +52882,21 @@
           "store_age_rating": "Everyone",
           "store_id": "com.big.my.cruise.ship",
           "verified_chains": 2
+        },
+        {
+          "app_title": "Zoo - Happy Animals",
+          "icon": "img/apps/store1k/android__su.canoe.zoo.elephant.webp",
+          "platform": "android",
+          "publisher": "SayGames Ltd",
+          "receipt_file": "android_su.canoe.zoo.elephant.json",
+          "store_age_rating": "Everyone",
+          "store_id": "su.canoe.zoo.elephant",
+          "verified_chains": 25
         }
       ],
-      "blame_owner": "AppLovin Exchange & liftoff.io (shared with SDK v13 app)",
+      "blame_owner": "AppLovin Exchange & bidease.com (shared with SDK v13 app)",
       "brand": "TikTok",
-      "buyer_dsp": "liftoff.io",
+      "buyer_dsp": "bidease.com",
       "byte_verified": true,
       "capture_channel": "programmatic_byte_verified",
       "card_id": "prog_6a699d8e8076",
@@ -51829,15 +52905,15 @@
       "coppa_fault_class": "ignored_by_exchange_dsp",
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
-        "buyer_dsp": "liftoff.io",
-        "cpm_usd": 1.018,
+        "buyer_dsp": "bidease.com",
+        "cpm_usd": 0.3623,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
         "route_tokens": [
           "MAX v13",
           "AppLovin",
-          "liftoff.io"
+          "bidease.com"
         ]
       },
       "failure": {
@@ -51845,7 +52921,7 @@
         "fault_class": "ignored_by_exchange_dsp",
         "known_issue_id": "KI-001",
         "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
-        "responsible_short": "AppLovin + liftoff.io",
+        "responsible_short": "AppLovin + bidease.com",
         "short_label": "SDK v13 removed child switch",
         "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
         "wire_fact": "aru omitted · code 2061 bypassed"
@@ -51861,7 +52937,7 @@
         "type_id": "social_shopping",
         "type_label": "Social & Shopping"
       },
-      "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Magic Sort!, and 9 more",
+      "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Magic Sort!, and 10 more",
       "image_path": "img/creatives/6a699d8e8076437ff63e990bb24d4498835718eb2352998c51410030f1f5acc6.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -51872,26 +52948,26 @@
         "width": 1080
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 1.018,
+      "observed_cpm_usd": 0.3623,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "TikTok",
       "sha256": "6a699d8e8076437ff63e990bb24d4498835718eb2352998c51410030f1f5acc6",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "rv",
-        "ad_unit_id": "7105ba37b6d89872",
+        "ad_format": "inter",
+        "ad_unit_id": "669abbb06446a57e",
         "cdn_host": "cdn.liftoff-creatives.io",
         "creative_id": "2234463",
         "creative_sha256": "6a699d8e8076437ff63e990bb24d4498835718eb2352998c51410030f1f5acc6",
-        "dsp_id": "81665",
+        "dsp_id": "374682",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-13T21:49:49Z",
-        "response_sha256": "5e690a4a0d0fdfc346f5605eafe501060e8144d2615e34232ecb6c3efbd84e3f",
+        "reproduced_utc": "2026-12-14T01:46:32Z",
+        "response_sha256": "34217a396e93cca5796b0a831e464049cdc873b30027007a9fb6f400aac0df09",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Acrylic Nails!, Magic Sort!, and 9 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for TikTok.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Acrylic Nails!, Magic Sort!, and 9 more (CASUAL AZUR GAMES, CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won TikTok (~$1.02 CPM)."
+      "whats_broken": "Acrylic Nails!, Magic Sort!, and 10 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let bidease.com buy the slot for TikTok.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & bidease.com · Host App: Acrylic Nails!, Magic Sort!, and 10 more (CASUAL AZUR GAMES, CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, bidease.com won TikTok (~$0.36 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -52012,11 +53088,31 @@
           "store_age_rating": "Everyone",
           "store_id": "com.trmx.cookingragerestaurant",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Offline Games - No Wifi Games",
+          "icon": "img/apps/store1k/android__com.JindoBlu.OfflineGames.webp",
+          "platform": "android",
+          "publisher": "JindoBlu",
+          "receipt_file": "android_com.JindoBlu.OfflineGames.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.JindoBlu.OfflineGames",
+          "verified_chains": 25
+        },
+        {
+          "app_title": "Zoo - Happy Animals",
+          "icon": "img/apps/store1k/android__su.canoe.zoo.elephant.webp",
+          "platform": "android",
+          "publisher": "SayGames Ltd",
+          "receipt_file": "android_su.canoe.zoo.elephant.json",
+          "store_age_rating": "Everyone",
+          "store_id": "su.canoe.zoo.elephant",
+          "verified_chains": 25
         }
       ],
-      "blame_owner": "AppLovin Exchange & liftoff.io (shared with SDK v13 app)",
+      "blame_owner": "AppLovin Exchange & bidease.com (shared with SDK v13 app)",
       "brand": "TikTok",
-      "buyer_dsp": "liftoff.io",
+      "buyer_dsp": "bidease.com",
       "byte_verified": true,
       "capture_channel": "programmatic_byte_verified",
       "card_id": "prog_f0e71fcae510",
@@ -52025,15 +53121,15 @@
       "coppa_fault_class": "ignored_by_exchange_dsp",
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
-        "buyer_dsp": "liftoff.io",
-        "cpm_usd": 1.4924,
+        "buyer_dsp": "bidease.com",
+        "cpm_usd": 0.3733,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
         "route_tokens": [
           "MAX v13",
           "AppLovin",
-          "liftoff.io"
+          "bidease.com"
         ]
       },
       "failure": {
@@ -52041,7 +53137,7 @@
         "fault_class": "ignored_by_exchange_dsp",
         "known_issue_id": "KI-001",
         "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
-        "responsible_short": "AppLovin + liftoff.io",
+        "responsible_short": "AppLovin + bidease.com",
         "short_label": "SDK v13 removed child switch",
         "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
         "wire_fact": "aru omitted · code 2061 bypassed"
@@ -52057,7 +53153,7 @@
         "type_id": "social_shopping",
         "type_label": "Social & Shopping"
       },
-      "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Magic Sort!, and 9 more",
+      "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Magic Sort!, and 11 more",
       "image_path": "img/creatives/f0e71fcae5100f43ce2b234ba51309b015683bf35cac8041039185e4ba4902fe.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -52068,26 +53164,26 @@
         "width": 1080
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 1.4924,
+      "observed_cpm_usd": 0.3733,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "TikTok",
       "sha256": "f0e71fcae5100f43ce2b234ba51309b015683bf35cac8041039185e4ba4902fe",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
         "ad_format": "rv",
-        "ad_unit_id": "b8e381fb81455613",
+        "ad_unit_id": "669abbb06446a57e",
         "cdn_host": "cdn.liftoff-creatives.io",
         "creative_id": "2234107",
         "creative_sha256": "f0e71fcae5100f43ce2b234ba51309b015683bf35cac8041039185e4ba4902fe",
-        "dsp_id": "81665",
+        "dsp_id": "374682",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-13T21:58:37Z",
-        "response_sha256": "e25eedc0104b431dc57c9c0dca556f6cf115fb37ea5c6f9cdb4a3c3728bc8f25",
+        "reproduced_utc": "2026-12-14T01:46:34Z",
+        "response_sha256": "29e8275de3e3e25de35a34c9616fe9d005c5be64d53ab309bdde2fb1f9f25a55",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Acrylic Nails!, Magic Sort!, and 9 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for TikTok.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Acrylic Nails!, Magic Sort!, and 9 more (CASUAL AZUR GAMES, CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won TikTok (~$1.49 CPM)."
+      "whats_broken": "Acrylic Nails!, Magic Sort!, and 11 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let bidease.com buy the slot for TikTok.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & bidease.com · Host App: Acrylic Nails!, Magic Sort!, and 11 more (CASUAL AZUR GAMES, CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, bidease.com won TikTok (~$0.37 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -52188,6 +53284,26 @@
           "store_age_rating": "Everyone",
           "store_id": "com.fidgettrading.game",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Offline Games - No Wifi Games",
+          "icon": "img/apps/store1k/android__com.JindoBlu.OfflineGames.webp",
+          "platform": "android",
+          "publisher": "JindoBlu",
+          "receipt_file": "android_com.JindoBlu.OfflineGames.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.JindoBlu.OfflineGames",
+          "verified_chains": 25
+        },
+        {
+          "app_title": "Eye Color Mix",
+          "icon": "img/apps/store1k/android__com.alexp.eyemix.webp",
+          "platform": "android",
+          "publisher": "CrazyLabs LTD",
+          "receipt_file": "android_com.alexp.eyemix.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.alexp.eyemix",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & liftoff.io (shared with SDK v13 app)",
@@ -52202,7 +53318,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "liftoff.io",
-        "cpm_usd": 1.9069,
+        "cpm_usd": 1.5547,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -52233,7 +53349,7 @@
         "type_id": "social_shopping",
         "type_label": "Social & Shopping"
       },
-      "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Magic Sort!, and 7 more",
+      "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Magic Sort!, and 9 more",
       "image_path": "img/creatives/a8f204faae2efc2402ae8ae3140d4ed5cce25b5a848ba55ee99a98219d72ca59.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -52244,26 +53360,26 @@
         "width": 1080
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 1.9069,
+      "observed_cpm_usd": 1.5547,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "TikTok",
       "sha256": "a8f204faae2efc2402ae8ae3140d4ed5cce25b5a848ba55ee99a98219d72ca59",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "inter",
-        "ad_unit_id": "0771debe7f5432c6",
+        "ad_format": "banner",
+        "ad_unit_id": "b0acf5d5ca43efe2",
         "cdn_host": "cdn.liftoff-creatives.io",
         "creative_id": "2234005",
         "creative_sha256": "a8f204faae2efc2402ae8ae3140d4ed5cce25b5a848ba55ee99a98219d72ca59",
         "dsp_id": "81665",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-13T21:48:38Z",
-        "response_sha256": "cb00d2ce15fbd4139b8acca3158b549213dcf4b617d2785fbd97b14138c8c508",
+        "reproduced_utc": "2026-12-14T01:46:32Z",
+        "response_sha256": "995047ec27bb3cf7c3c35af76378a929f57f2c679559628eef322082b03fef16",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Acrylic Nails!, Magic Sort!, and 7 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for TikTok.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Acrylic Nails!, Magic Sort!, and 7 more (CASUAL AZUR GAMES, CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won TikTok (~$1.91 CPM)."
+      "whats_broken": "Acrylic Nails!, Magic Sort!, and 9 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for TikTok.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Acrylic Nails!, Magic Sort!, and 9 more (CASUAL AZUR GAMES, CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won TikTok (~$1.55 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -52374,6 +53490,26 @@
           "store_age_rating": "Everyone",
           "store_id": "car.line.race",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Fidget Toys Trading・Pop It 3D",
+          "icon": "img/apps/store1k/android__com.fidgettrading.game.webp",
+          "platform": "android",
+          "publisher": "Freeplay Inc",
+          "receipt_file": "android_com.fidgettrading.game.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.fidgettrading.game",
+          "verified_chains": 25
+        },
+        {
+          "app_title": "Cooking Rage - Restaurant Game",
+          "icon": "img/apps/store1k/android__com.trmx.cookingragerestaurant.webp",
+          "platform": "android",
+          "publisher": "Famobi Plus",
+          "receipt_file": "android_com.trmx.cookingragerestaurant.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.trmx.cookingragerestaurant",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & liftoff.io (shared with SDK v13 app)",
@@ -52388,7 +53524,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "liftoff.io",
-        "cpm_usd": 3.16,
+        "cpm_usd": 2.435,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -52419,7 +53555,7 @@
         "type_id": "social_shopping",
         "type_label": "Social & Shopping"
       },
-      "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Magic Sort!, and 8 more",
+      "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Magic Sort!, and 10 more",
       "image_path": "img/creatives/8140df8f98cad75d600c4528c4a527a7254d8e73b389dcb640f5af0665fc314f.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -52430,26 +53566,26 @@
         "width": 1080
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 3.16,
+      "observed_cpm_usd": 2.435,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "TikTok",
       "sha256": "8140df8f98cad75d600c4528c4a527a7254d8e73b389dcb640f5af0665fc314f",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "inter",
-        "ad_unit_id": "80c52b2d16861818",
+        "ad_format": "banner",
+        "ad_unit_id": "bdb0ec350af7b466",
         "cdn_host": "cdn.liftoff-creatives.io",
         "creative_id": "2234437",
         "creative_sha256": "8140df8f98cad75d600c4528c4a527a7254d8e73b389dcb640f5af0665fc314f",
         "dsp_id": "81665",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-13T14:03:49Z",
-        "response_sha256": "b369f04146d41ca3af2ad52e76f89135ffb76c153e12ef3ab8194dde937cc57d",
+        "reproduced_utc": "2026-12-14T01:44:07Z",
+        "response_sha256": "1a8434a2f5c61ce1be3a4144f2ffa3a5efb0bbcb7fb6b6dd617449bdf4c5d3d3",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Acrylic Nails!, Magic Sort!, and 8 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for TikTok.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Acrylic Nails!, Magic Sort!, and 8 more (CASUAL AZUR GAMES, CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won TikTok (~$3.16 CPM)."
+      "whats_broken": "Acrylic Nails!, Magic Sort!, and 10 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for TikTok.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Acrylic Nails!, Magic Sort!, and 10 more (CASUAL AZUR GAMES, CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won TikTok (~$2.44 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -52570,6 +53706,16 @@
           "store_age_rating": "Everyone",
           "store_id": "com.big.my.cruise.ship",
           "verified_chains": 2
+        },
+        {
+          "app_title": "Eye Color Mix",
+          "icon": "img/apps/store1k/android__com.alexp.eyemix.webp",
+          "platform": "android",
+          "publisher": "CrazyLabs LTD",
+          "receipt_file": "android_com.alexp.eyemix.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.alexp.eyemix",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & liftoff.io (shared with SDK v13 app)",
@@ -52584,7 +53730,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "liftoff.io",
-        "cpm_usd": 1.0907,
+        "cpm_usd": 1.4246,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -52615,7 +53761,7 @@
         "type_id": "social_shopping",
         "type_label": "Social & Shopping"
       },
-      "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Magic Sort!, and 9 more",
+      "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Magic Sort!, and 10 more",
       "image_path": "img/creatives/b472c65a6338cad34c016618a110f1dcd6ba60a949b0420ca8aaeb83f458fd77.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -52626,26 +53772,26 @@
         "width": 1080
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 1.0907,
+      "observed_cpm_usd": 1.4246,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "TikTok",
       "sha256": "b472c65a6338cad34c016618a110f1dcd6ba60a949b0420ca8aaeb83f458fd77",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "inter",
-        "ad_unit_id": "7105ba37b6d89872",
+        "ad_format": "rv",
+        "ad_unit_id": "513c71027e684ccd",
         "cdn_host": "cdn.liftoff-creatives.io",
         "creative_id": "2234108",
         "creative_sha256": "b472c65a6338cad34c016618a110f1dcd6ba60a949b0420ca8aaeb83f458fd77",
         "dsp_id": "81665",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-13T21:59:09Z",
-        "response_sha256": "6e9dcb4caeb98e4c70d5812e03755db254341e2ced82979269d59c54995ed851",
+        "reproduced_utc": "2026-12-14T01:45:52Z",
+        "response_sha256": "478680e71aacfd65273494f7e61186112a311a9d2e0707c207e4c438855316d6",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Acrylic Nails!, Magic Sort!, and 9 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for TikTok.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Acrylic Nails!, Magic Sort!, and 9 more (AIBY Inc., CASUAL AZUR GAMES; AppLovin SDK v13) · Advertiser: TikTok",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won TikTok (~$1.09 CPM)."
+      "whats_broken": "Acrylic Nails!, Magic Sort!, and 10 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for TikTok.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Acrylic Nails!, Magic Sort!, and 10 more (AIBY Inc., CASUAL AZUR GAMES; AppLovin SDK v13) · Advertiser: TikTok",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won TikTok (~$1.42 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -53786,6 +54932,16 @@
           "store_age_rating": "Everyone",
           "store_id": "brain.training.games.puzzle.iq.test.logic.memory",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Eye Color Mix",
+          "icon": "img/apps/store1k/android__com.alexp.eyemix.webp",
+          "platform": "android",
+          "publisher": "CrazyLabs LTD",
+          "receipt_file": "android_com.alexp.eyemix.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.alexp.eyemix",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & liftoff.io (shared with SDK v13 app)",
@@ -53800,7 +54956,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "liftoff.io",
-        "cpm_usd": 3.2488,
+        "cpm_usd": 1.4207,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -53831,7 +54987,7 @@
         "type_id": "social_shopping",
         "type_label": "Social & Shopping"
       },
-      "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Magic Sort!, and 12 more",
+      "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Magic Sort!, and 13 more",
       "image_path": "img/creatives/e541f2038bcc1841ad00feab9d10e66c8d0bb1da585a8ed58dd61784934d8f23.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -53842,26 +54998,26 @@
         "width": 1080
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 3.2488,
+      "observed_cpm_usd": 1.4207,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "TikTok",
       "sha256": "e541f2038bcc1841ad00feab9d10e66c8d0bb1da585a8ed58dd61784934d8f23",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "inter",
-        "ad_unit_id": "760e8da2c52dd60f",
+        "ad_format": "banner",
+        "ad_unit_id": "513c71027e684ccd",
         "cdn_host": "cdn.liftoff-creatives.io",
         "creative_id": "2234011",
         "creative_sha256": "e541f2038bcc1841ad00feab9d10e66c8d0bb1da585a8ed58dd61784934d8f23",
         "dsp_id": "81665",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-13T22:00:26Z",
-        "response_sha256": "e0be00b2af8123df3905d6ae22d24cbf03fb570e0763f437c1d073bec83d724d",
+        "reproduced_utc": "2026-12-14T01:48:23Z",
+        "response_sha256": "7b66d5d3660c559613682698bd6abdcd9f76fdd8ceeb4fca49c2b1aeee98ab7c",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Acrylic Nails!, Magic Sort!, and 12 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for TikTok.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Acrylic Nails!, Magic Sort!, and 12 more (AIBY Inc., CASUAL AZUR GAMES; AppLovin SDK v13) · Advertiser: TikTok",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won TikTok (~$3.25 CPM)."
+      "whats_broken": "Acrylic Nails!, Magic Sort!, and 13 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for TikTok.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Acrylic Nails!, Magic Sort!, and 13 more (AIBY Inc., CASUAL AZUR GAMES; AppLovin SDK v13) · Advertiser: TikTok",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won TikTok (~$1.42 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -53992,6 +55148,16 @@
           "store_age_rating": "Everyone",
           "store_id": "com.fidgettrading.game",
           "verified_chains": 25
+        },
+        {
+          "app_title": "BrainGain - Brain Training",
+          "icon": "img/apps/store1k/android__brain.training.games.puzzle.iq.test.logic.memory.webp",
+          "platform": "android",
+          "publisher": "AIBY Inc.",
+          "receipt_file": "android_brain.training.games.puzzle.iq.test.logic.memory.json",
+          "store_age_rating": "Everyone",
+          "store_id": "brain.training.games.puzzle.iq.test.logic.memory",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & liftoff.io (shared with SDK v13 app)",
@@ -54006,7 +55172,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "liftoff.io",
-        "cpm_usd": 1.8883,
+        "cpm_usd": 4.1471,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -54037,7 +55203,7 @@
         "type_id": "social_shopping",
         "type_label": "Social & Shopping"
       },
-      "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, DOP 2: Delete One Part, and 10 more",
+      "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, DOP 2: Delete One Part, and 11 more",
       "image_path": "img/creatives/f18c881e56328cb487aaf962beaea216b4c02c1cdcd718b25cfad41a6d9e4e09.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -54048,26 +55214,26 @@
         "width": 1080
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 1.8883,
+      "observed_cpm_usd": 4.1471,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "TikTok",
       "sha256": "f18c881e56328cb487aaf962beaea216b4c02c1cdcd718b25cfad41a6d9e4e09",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "rv",
-        "ad_unit_id": "19a83540fc96256f",
+        "ad_format": "inter",
+        "ad_unit_id": "760e8da2c52dd60f",
         "cdn_host": "cdn.liftoff-creatives.io",
         "creative_id": "2234357",
         "creative_sha256": "f18c881e56328cb487aaf962beaea216b4c02c1cdcd718b25cfad41a6d9e4e09",
         "dsp_id": "81665",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-13T22:02:29Z",
-        "response_sha256": "fa312c74dc2f69a3a23e4c8a83fe20100c02d2d6cf45ea720d40b81a856e41e4",
+        "reproduced_utc": "2026-12-14T01:47:37Z",
+        "response_sha256": "0c926109b548cf51bf1f41827884bccfd7ace688a6b386b8c4781feaec4835c3",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Acrylic Nails!, DOP 2: Delete One Part, and 10 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for TikTok.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Acrylic Nails!, DOP 2: Delete One Part, and 10 more (CASUAL AZUR GAMES, CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won TikTok (~$1.89 CPM)."
+      "whats_broken": "Acrylic Nails!, DOP 2: Delete One Part, and 11 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for TikTok.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Acrylic Nails!, DOP 2: Delete One Part, and 11 more (AIBY Inc., CASUAL AZUR GAMES; AppLovin SDK v13) · Advertiser: TikTok",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won TikTok (~$4.15 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -54178,11 +55344,21 @@
           "store_age_rating": "Everyone",
           "store_id": "su.canoe.zoo.elephant",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Offline Games - No Wifi Games",
+          "icon": "img/apps/store1k/android__com.JindoBlu.OfflineGames.webp",
+          "platform": "android",
+          "publisher": "JindoBlu",
+          "receipt_file": "android_com.JindoBlu.OfflineGames.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.JindoBlu.OfflineGames",
+          "verified_chains": 25
         }
       ],
-      "blame_owner": "AppLovin Exchange & bidease.com (shared with SDK v13 app)",
+      "blame_owner": "AppLovin Exchange & liftoff.io (shared with SDK v13 app)",
       "brand": "TikTok",
-      "buyer_dsp": "bidease.com",
+      "buyer_dsp": "liftoff.io",
       "byte_verified": true,
       "capture_channel": "programmatic_byte_verified",
       "card_id": "prog_f601df7e67bf",
@@ -54191,15 +55367,15 @@
       "coppa_fault_class": "ignored_by_exchange_dsp",
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
-        "buyer_dsp": "bidease.com",
-        "cpm_usd": 0.3641,
+        "buyer_dsp": "liftoff.io",
+        "cpm_usd": 1.1265,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
         "route_tokens": [
           "MAX v13",
           "AppLovin",
-          "bidease.com"
+          "liftoff.io"
         ]
       },
       "failure": {
@@ -54207,7 +55383,7 @@
         "fault_class": "ignored_by_exchange_dsp",
         "known_issue_id": "KI-001",
         "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
-        "responsible_short": "AppLovin + bidease.com",
+        "responsible_short": "AppLovin + liftoff.io",
         "short_label": "SDK v13 removed child switch",
         "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
         "wire_fact": "aru omitted · code 2061 bypassed"
@@ -54223,7 +55399,7 @@
         "type_id": "social_shopping",
         "type_label": "Social & Shopping"
       },
-      "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, DOP 2: Delete One Part, and 8 more",
+      "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, DOP 2: Delete One Part, and 9 more",
       "image_path": "img/creatives/f601df7e67bf62923fe00dbaefa112a6c6a1a7e5dd2aba3b062922cf705b328e.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -54234,26 +55410,26 @@
         "width": 1080
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.3641,
+      "observed_cpm_usd": 1.1265,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "TikTok",
       "sha256": "f601df7e67bf62923fe00dbaefa112a6c6a1a7e5dd2aba3b062922cf705b328e",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "rv",
-        "ad_unit_id": "3f2211d35aa91f7e",
+        "ad_format": "inter",
+        "ad_unit_id": "814fc1255b704160",
         "cdn_host": "cdn.liftoff-creatives.io",
         "creative_id": "2234007",
         "creative_sha256": "f601df7e67bf62923fe00dbaefa112a6c6a1a7e5dd2aba3b062922cf705b328e",
-        "dsp_id": "374682",
+        "dsp_id": "81665",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-13T21:50:27Z",
-        "response_sha256": "6c632422cbb135407411636137fe53381c3f11e5f21c4a6bd32f3262da6a9a35",
+        "reproduced_utc": "2026-12-14T01:43:09Z",
+        "response_sha256": "cc6cb1c889b272de58fd1fe9848ab3834cd2e4d323d47cfd705a05c8946a4747",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Acrylic Nails!, DOP 2: Delete One Part, and 8 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let bidease.com buy the slot for TikTok.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & bidease.com · Host App: Acrylic Nails!, DOP 2: Delete One Part, and 8 more (CASUAL AZUR GAMES, CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, bidease.com won TikTok (~$0.36 CPM)."
+      "whats_broken": "Acrylic Nails!, DOP 2: Delete One Part, and 9 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for TikTok.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Acrylic Nails!, DOP 2: Delete One Part, and 9 more (CASUAL AZUR GAMES, CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won TikTok (~$1.13 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -58345,21 +59521,21 @@
       "why_it_happened": "Decrypted traffic shows Subway Surfers, City Firefighter Heroes 3D, and 2 more routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
     }
   ],
-  "generated_utc": "2026-12-13T23:48:52Z",
+  "generated_utc": "2026-12-14T01:50:52Z",
   "policy": "verify_it_or_out_byte_for_byte",
   "schema": "kidadlens-reconciled-public-cards/2",
   "summary": {
-    "distinct_apps_affected": 51,
-    "newly_caught_stage2_cards": 496,
-    "programmatic_byte_verified_cards": 499,
+    "distinct_apps_affected": 52,
+    "newly_caught_stage2_cards": 504,
+    "programmatic_byte_verified_cards": 507,
     "quarantined_unverified_cards": 27,
-    "total_published_cards": 521,
+    "total_published_cards": 529,
     "virtualized_in_game_cards": 22
   },
   "taxonomy": {
     "harm_domains": [
       {
-        "count": 339,
+        "count": 341,
         "id": "gambling",
         "label": "Gambling & Casinos",
         "short_label": "Gambling",
@@ -58387,7 +59563,7 @@
         "tone": "plum"
       },
       {
-        "count": 73,
+        "count": 79,
         "id": "social",
         "label": "13+ Social & Media",
         "short_label": "13+ Social",
@@ -58396,7 +59572,7 @@
     ],
     "known_issues": [
       {
-        "count": 499,
+        "count": 507,
         "id": "KI-001",
         "label": "SDK v13 removed child switch",
         "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
