@@ -695,6 +695,28 @@
 .kl-story-parent-mode .kl-forensic-expand-banner {
   display: flex;
 }
+
+.kl-story-index-drawer {
+  margin-top: 0.65rem;
+  background: var(--surface, #fff);
+  border: 1px solid var(--border, #d9d9d9);
+  border-radius: 4px;
+  padding: 0.55rem 0.85rem;
+}
+.kl-story-index-drawer > summary {
+  cursor: pointer;
+  font-weight: 700;
+  font-size: 0.88rem;
+  color: var(--ink, #111);
+}
+.kl-story-mode-label {
+  font-size: 0.84rem;
+  color: var(--ink-muted, #555);
+}
+.kl-btn-compact {
+  padding: 0.35rem 0.75rem;
+  font-size: 0.82rem;
+}
 </style>
 <meta name="keywords" content="AppLovin kids ads, Unity LevelPlay COPPA, Kayzen SpinQuest Subway Surfers, Google AdMob Piano Kids child safety, FTC COPPA complaint template" />
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
@@ -820,7 +842,7 @@
           <span>Shadow IDs, GPC &amp; Dark UX (KI-006)</span>
         </button>
       </nav>
-      <details class="kl-story-index-drawer" style="margin-top:0.65rem;background:var(--surface,#fff);border:1px solid var(--border,#d9d9d9);border-radius:4px;padding:0.55rem 0.85rem;"><summary style="cursor:pointer;font-weight:700;font-size:0.88rem;color:var(--ink,#111);">Browse All 6 Investigations at a Glance (Plain-English Summaries)</summary><div class="kl-story-overview-grid" id="story-overview-grid" aria-label="All 6 investigations at a glance"></div></details>
+      <details class="kl-story-index-drawer"><summary>All 6 Stories at a Glance</summary><div class="kl-story-overview-grid" id="story-overview-grid" aria-label="All 6 investigations at a glance"></div></details>
     </div>
   </section>
 
@@ -846,15 +868,15 @@
             </span>
           </div>
           <div class="kl-story-mode-bar" id="story-view-toggle" role="region" aria-label="Reading depth">
-            <span style="font-size:0.84rem;color:var(--ink-muted,#555);"><strong>Reading mode:</strong> Switch between a plain-English parent walkthrough and full forensic charts.</span>
+            <span class="kl-story-mode-label"><strong>View:</strong></span>
             <div class="kl-story-mode-btns" role="group" aria-label="Story detail level">
               <button type="button" class="kl-story-mode-btn is-active" data-story-mode="parent" aria-pressed="true">Parent Summary</button>
-              <button type="button" class="kl-story-mode-btn" data-story-mode="full" aria-pressed="false">Full Forensic Dossier &amp; Charts</button>
+              <button type="button" class="kl-story-mode-btn" data-story-mode="full" aria-pressed="false">Full Charts &amp; Proof</button>
             </div>
           </div>
           <div class="kl-forensic-expand-banner" id="forensic-expand-banner">
-            <span>Charts, raw ad-network headers, and statistical tests are tucked away for easier reading.</span>
-            <button type="button" class="kl-btn-ghost" style="padding:0.35rem 0.75rem;font-size:0.82rem;" data-story-mode="full">Show All Charts &amp; Forensic Evidence →</button>
+            <span>Charts &amp; raw network proof hidden for faster reading.</span>
+            <button type="button" class="kl-btn-ghost kl-btn-compact" data-story-mode="full">Show Charts →</button>
           </div>
         </header>
 

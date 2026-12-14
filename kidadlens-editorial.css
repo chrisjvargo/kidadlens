@@ -8099,3 +8099,29 @@ main.kl-page-main {
   .kl-header.ucb-header,
   .kl-footer.ucb-footer { display: none !important; }
 }
+
+
+.kl-safe-caveat-note {
+  margin-top: 0.55rem;
+  max-width: 60ch;
+  background: rgba(255, 255, 255, 0.72);
+  padding: 0.55rem 0.75rem;
+  border-left: 3px solid var(--gold, #cfb87c);
+  border-radius: 3px;
+}
+.kl-safe-genre-banner {
+  margin: 0 0 1rem;
+  padding: 0.65rem 0.9rem;
+  background: #fbf8ef;
+  border: 1px solid #e5d8b0;
+  border-radius: 4px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 0.75rem;
+  flex-wrap: wrap;
+  font-size: 0.9rem;
+}
+.kl-safe-genre-banner[hidden] {
+  display: none;
+}
