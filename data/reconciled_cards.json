@@ -43942,7 +43942,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "jampp.com",
-        "cpm_usd": 0.058,
+        "cpm_usd": 0.0548,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -43984,7 +43984,7 @@
         "width": 640
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.058,
+      "observed_cpm_usd": 0.0548,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Sezzle",
       "sha256": "b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2",
@@ -43992,13 +43992,13 @@
       "technical_proof": {
         "creative_id": "6860555",
         "creative_sha256": "b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2",
-        "reproduced_utc": "2026-12-14T03:45:30Z",
-        "response_sha256": "60a4ca8bd95a84ebdc9761352718c6d3c118f67cf5981c1082d3d36fcb7e486c",
+        "reproduced_utc": "2026-12-14T05:40:49Z",
+        "response_sha256": "105cbd15bb90bbc1dd95eb2f50a2547662fe005fc002ce75b7eb8a6cf460e1de",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
       "whats_broken": "Smash Fest! and Meowdoku: Brain Puzzle Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let jampp.com buy the slot for Sezzle.",
       "who_is_responsible": "Primary Blame: AppLovin Exchange & jampp.com · Host App: Smash Fest! and Meowdoku: Brain Puzzle Games (Flow Studio, Oakever Games; AppLovin SDK v13) · Advertiser: Sezzle",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, jampp.com won Sezzle (~$0.06 CPM)."
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, jampp.com won Sezzle (~$0.05 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -45061,6 +45061,16 @@
           "store_age_rating": "Everyone",
           "store_id": "com.robtopx.geometrydashworld",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Magic Sort!",
+          "icon": "img/apps/store1k/android__com.grandgames.magicsort.webp",
+          "platform": "android",
+          "publisher": "Grand Games",
+          "receipt_file": "android_com.grandgames.magicsort.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.grandgames.magicsort",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
@@ -45075,7 +45085,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "moloco.com",
-        "cpm_usd": 0.162,
+        "cpm_usd": 0.033,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -45106,7 +45116,7 @@
         "type_id": "adult_ai_chat",
         "type_label": "Adult AI Chat"
       },
-      "headline": "Zeta (17+ Adult AI Chat) in BrainGain - Brain Training and Geometry Dash World",
+      "headline": "Zeta (17+ Adult AI Chat) in BrainGain - Brain Training, Geometry Dash World, and 1 more",
       "image_path": "img/creatives/d93d476e531710f41ca0f096d4024fc992573856359441425ff6a34932e311b9.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -45117,26 +45127,26 @@
         "width": 320
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.162,
+      "observed_cpm_usd": 0.033,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Zeta",
       "sha256": "d93d476e531710f41ca0f096d4024fc992573856359441425ff6a34932e311b9",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "banner",
-        "ad_unit_id": "5335991e86207c67",
+        "ad_format": "rv",
+        "ad_unit_id": "dafc9a6b98ca5ab9",
         "cdn_host": "cdn-f.adsmoloco.com",
         "creative_id": "Pf8FREuVXApyalCB:a:HSbd2041aOnE9M76",
         "creative_sha256": "d93d476e531710f41ca0f096d4024fc992573856359441425ff6a34932e311b9",
         "dsp_id": "111434",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-07T09:33:54Z",
-        "response_sha256": "9a5ec654b68e97d2bffd2fed29d35cc74735d6d4a3aef9d6be6a6d056da9110f",
+        "reproduced_utc": "2026-12-14T03:56:59Z",
+        "response_sha256": "919992df957aa0399773d200e35c7736bb2856350f0b7692704d568f5797f779",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "BrainGain - Brain Training and Geometry Dash World ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Zeta.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: BrainGain - Brain Training and Geometry Dash World (AIBY Inc., RobTop Games; AppLovin SDK v13) · Advertiser: Zeta",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Zeta (~$0.16 CPM)."
+      "whats_broken": "BrainGain - Brain Training, Geometry Dash World, and 1 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Zeta.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: BrainGain - Brain Training, Geometry Dash World, and 1 more (AIBY Inc., Grand Games; AppLovin SDK v13) · Advertiser: Zeta",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Zeta (~$0.03 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -45167,6 +45177,16 @@
           "store_age_rating": "Everyone",
           "store_id": "com.robtopx.geometrydashworld",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Magic Sort!",
+          "icon": "img/apps/store1k/android__com.grandgames.magicsort.webp",
+          "platform": "android",
+          "publisher": "Grand Games",
+          "receipt_file": "android_com.grandgames.magicsort.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.grandgames.magicsort",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
@@ -45181,7 +45201,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "moloco.com",
-        "cpm_usd": 0.162,
+        "cpm_usd": 0.033,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -45212,7 +45232,7 @@
         "type_id": "adult_ai_chat",
         "type_label": "Adult AI Chat"
       },
-      "headline": "Zeta (17+ Adult AI Chat) in BrainGain - Brain Training and Geometry Dash World",
+      "headline": "Zeta (17+ Adult AI Chat) in BrainGain - Brain Training, Geometry Dash World, and 1 more",
       "image_path": "img/creatives/028b0a1bc969e996e0af63d603ce5790818b39a2ae912fc7a87f4bde7402e50a.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -45223,26 +45243,26 @@
         "width": 640
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.162,
+      "observed_cpm_usd": 0.033,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Zeta",
       "sha256": "028b0a1bc969e996e0af63d603ce5790818b39a2ae912fc7a87f4bde7402e50a",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "banner",
-        "ad_unit_id": "5335991e86207c67",
+        "ad_format": "rv",
+        "ad_unit_id": "dafc9a6b98ca5ab9",
         "cdn_host": "cdn-f.adsmoloco.com",
         "creative_id": "Pf8FREuVXApyalCB:a:HSbd2041aOnE9M76",
         "creative_sha256": "028b0a1bc969e996e0af63d603ce5790818b39a2ae912fc7a87f4bde7402e50a",
         "dsp_id": "111434",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-07T09:33:55Z",
-        "response_sha256": "9a5ec654b68e97d2bffd2fed29d35cc74735d6d4a3aef9d6be6a6d056da9110f",
+        "reproduced_utc": "2026-12-14T03:57:00Z",
+        "response_sha256": "919992df957aa0399773d200e35c7736bb2856350f0b7692704d568f5797f779",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "BrainGain - Brain Training and Geometry Dash World ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Zeta.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: BrainGain - Brain Training and Geometry Dash World (AIBY Inc., RobTop Games; AppLovin SDK v13) · Advertiser: Zeta",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Zeta (~$0.16 CPM)."
+      "whats_broken": "BrainGain - Brain Training, Geometry Dash World, and 1 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Zeta.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: BrainGain - Brain Training, Geometry Dash World, and 1 more (AIBY Inc., Grand Games; AppLovin SDK v13) · Advertiser: Zeta",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Zeta (~$0.03 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -46101,6 +46121,16 @@
           "store_age_rating": "Everyone",
           "store_id": "com.robtopx.geometrydashworld",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Find Em All! - Hidden Objects",
+          "icon": "img/apps/store1k/android__com.agavegames.findemall.webp",
+          "platform": "android",
+          "publisher": "Agave Games",
+          "receipt_file": "android_com.agavegames.findemall.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.agavegames.findemall",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
@@ -46115,7 +46145,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "moloco.com",
-        "cpm_usd": 0.1725,
+        "cpm_usd": 0.0203,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -46146,7 +46176,7 @@
         "type_id": "adult_ai_chat",
         "type_label": "Adult AI Chat"
       },
-      "headline": "Zeta (17+ Adult AI Chat) in BrainGain - Brain Training, Magic Sort!, and 1 more",
+      "headline": "Zeta (17+ Adult AI Chat) in BrainGain - Brain Training, Magic Sort!, and 2 more",
       "image_path": "img/creatives/288cf90a442c3ea559247339b9a1ffa9c5083f3301b0535c008cce56f06f6c26.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -46157,26 +46187,26 @@
         "width": 320
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.1725,
+      "observed_cpm_usd": 0.0203,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Zeta",
       "sha256": "288cf90a442c3ea559247339b9a1ffa9c5083f3301b0535c008cce56f06f6c26",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "rv",
-        "ad_unit_id": "5335991e86207c67",
+        "ad_format": "inter",
+        "ad_unit_id": "9feeabf579be5530",
         "cdn_host": "cdn-f.adsmoloco.com",
         "creative_id": "Pf8FREuVXApyalCB:a:rlVx038ZuwD9BBQY",
         "creative_sha256": "288cf90a442c3ea559247339b9a1ffa9c5083f3301b0535c008cce56f06f6c26",
         "dsp_id": "111434",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-07T07:07:47Z",
-        "response_sha256": "44603c1d9136b7ca787285af120eb5a8549a16e018fae67413b4f864919bdbc3",
+        "reproduced_utc": "2026-12-14T04:39:01Z",
+        "response_sha256": "a7fa664e2152491f064f96583c2a58545289ca133ebc1b47a8e726f5e8a19285",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "BrainGain - Brain Training, Magic Sort!, and 1 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Zeta.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: BrainGain - Brain Training, Magic Sort!, and 1 more (AIBY Inc., Grand Games; AppLovin SDK v13) · Advertiser: Zeta",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Zeta (~$0.17 CPM)."
+      "whats_broken": "BrainGain - Brain Training, Magic Sort!, and 2 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Zeta.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: BrainGain - Brain Training, Magic Sort!, and 2 more (AIBY Inc., Agave Games; AppLovin SDK v13) · Advertiser: Zeta",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Zeta (~$0.02 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -46217,6 +46247,16 @@
           "store_age_rating": "Everyone",
           "store_id": "com.robtopx.geometrydashworld",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Find Em All! - Hidden Objects",
+          "icon": "img/apps/store1k/android__com.agavegames.findemall.webp",
+          "platform": "android",
+          "publisher": "Agave Games",
+          "receipt_file": "android_com.agavegames.findemall.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.agavegames.findemall",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
@@ -46231,7 +46271,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "moloco.com",
-        "cpm_usd": 0.1725,
+        "cpm_usd": 0.0203,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -46262,7 +46302,7 @@
         "type_id": "adult_ai_chat",
         "type_label": "Adult AI Chat"
       },
-      "headline": "Zeta (17+ Adult AI Chat) in BrainGain - Brain Training, Magic Sort!, and 1 more",
+      "headline": "Zeta (17+ Adult AI Chat) in BrainGain - Brain Training, Magic Sort!, and 2 more",
       "image_path": "img/creatives/f89c09086f7932132867b8c1a479ffc9107db87f3c0d9c8dac401fe6345c9bbc.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -46273,26 +46313,26 @@
         "width": 640
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.1725,
+      "observed_cpm_usd": 0.0203,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Zeta",
       "sha256": "f89c09086f7932132867b8c1a479ffc9107db87f3c0d9c8dac401fe6345c9bbc",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "rv",
-        "ad_unit_id": "5335991e86207c67",
+        "ad_format": "inter",
+        "ad_unit_id": "9feeabf579be5530",
         "cdn_host": "cdn-f.adsmoloco.com",
         "creative_id": "Pf8FREuVXApyalCB:a:rlVx038ZuwD9BBQY",
         "creative_sha256": "f89c09086f7932132867b8c1a479ffc9107db87f3c0d9c8dac401fe6345c9bbc",
         "dsp_id": "111434",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-07T07:07:47Z",
-        "response_sha256": "44603c1d9136b7ca787285af120eb5a8549a16e018fae67413b4f864919bdbc3",
+        "reproduced_utc": "2026-12-14T04:39:01Z",
+        "response_sha256": "a7fa664e2152491f064f96583c2a58545289ca133ebc1b47a8e726f5e8a19285",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "BrainGain - Brain Training, Magic Sort!, and 1 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Zeta.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: BrainGain - Brain Training, Magic Sort!, and 1 more (AIBY Inc., Grand Games; AppLovin SDK v13) · Advertiser: Zeta",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Zeta (~$0.17 CPM)."
+      "whats_broken": "BrainGain - Brain Training, Magic Sort!, and 2 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Zeta.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: BrainGain - Brain Training, Magic Sort!, and 2 more (AIBY Inc., Agave Games; AppLovin SDK v13) · Advertiser: Zeta",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Zeta (~$0.02 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -48657,6 +48697,26 @@
           "store_age_rating": "Everyone",
           "store_id": "com.trmx.cookingragerestaurant",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Fidget Toys Trading・Pop It 3D",
+          "icon": "img/apps/store1k/android__com.fidgettrading.game.webp",
+          "platform": "android",
+          "publisher": "Freeplay Inc",
+          "receipt_file": "android_com.fidgettrading.game.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.fidgettrading.game",
+          "verified_chains": 25
+        },
+        {
+          "app_title": "Baking Games: Cooking Games",
+          "icon": "img/apps/store1k/android__com.colorgame.cookingworld.webp",
+          "platform": "android",
+          "publisher": "WEFUN: Casual,Cooking,Spa & Hospital Games",
+          "receipt_file": "android_com.colorgame.cookingworld.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.colorgame.cookingworld",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & liftoff.io (shared with SDK v13 app)",
@@ -48671,7 +48731,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "liftoff.io",
-        "cpm_usd": 0.0075,
+        "cpm_usd": 1.9323,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -48702,7 +48762,7 @@
         "type_id": "social_shopping",
         "type_label": "Social & Shopping"
       },
-      "headline": "TikTok (13+ Social & Shopping) in DOP 2: Delete One Part, Sudoku - Classic Sudoku Puzzle, and 17 more",
+      "headline": "TikTok (13+ Social & Shopping) in DOP 2: Delete One Part, Sudoku - Classic Sudoku Puzzle, and 19 more",
       "image_path": "img/creatives/db00327bec4d6368a0f57ac82f1b0d7bc51e768d3319a900fd807551d8bfac25.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -48713,26 +48773,26 @@
         "width": 1080
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.0075,
+      "observed_cpm_usd": 1.9323,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "TikTok",
       "sha256": "db00327bec4d6368a0f57ac82f1b0d7bc51e768d3319a900fd807551d8bfac25",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
         "ad_format": "banner",
-        "ad_unit_id": "bdb0ec350af7b466",
+        "ad_unit_id": "05ef8655ccfcb142",
         "cdn_host": "cdn.liftoff-creatives.io",
         "creative_id": "2111188",
         "creative_sha256": "db00327bec4d6368a0f57ac82f1b0d7bc51e768d3319a900fd807551d8bfac25",
         "dsp_id": "81665",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-14T00:46:45Z",
-        "response_sha256": "7c8e1cc9c8a7cd08c0ad796362da8e8088bdba85a5a85c8d3bebb4d6a16777ef",
+        "reproduced_utc": "2026-12-14T04:54:32Z",
+        "response_sha256": "5e45500827a2e7e62e8845c0cde55502dfea3f6ed3a54f2f4b0f9e84b5d85e1d",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "DOP 2: Delete One Part, Sudoku - Classic Sudoku Puzzle, and 17 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for TikTok.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: DOP 2: Delete One Part, Sudoku - Classic Sudoku Puzzle, and 17 more (AIBY Inc., CASUAL AZUR GAMES; AppLovin SDK v13) · Advertiser: TikTok",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won TikTok (~$0.01 CPM)."
+      "whats_broken": "DOP 2: Delete One Part, Sudoku - Classic Sudoku Puzzle, and 19 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for TikTok.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: DOP 2: Delete One Part, Sudoku - Classic Sudoku Puzzle, and 19 more (AIBY Inc., CASUAL AZUR GAMES; AppLovin SDK v13) · Advertiser: TikTok",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won TikTok (~$1.93 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -58504,6 +58564,16 @@
           "store_age_rating": "Everyone",
           "store_id": "br.com.rodrigokolb.classicdrum",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Real Drum electronic drums set",
+          "icon": "img/apps/store1k/android__br.com.rodrigokolb.realdrum.webp",
+          "platform": "android",
+          "publisher": "Kolb Apps",
+          "receipt_file": "android_br.com.rodrigokolb.realdrum.json",
+          "store_age_rating": "Everyone",
+          "store_id": "br.com.rodrigokolb.realdrum",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & google_admob_gma (shared with SDK v13 app)",
@@ -58549,7 +58619,7 @@
         "type_id": "social_shopping",
         "type_label": "Social & Shopping"
       },
-      "headline": "TikTok Shop (13+ Social & Shopping) in Word Search Explorer®, DIY Makeup, and 4 more",
+      "headline": "TikTok Shop (13+ Social & Shopping) in Word Search Explorer®, DIY Makeup, and 5 more",
       "image_path": "img/creatives/1dac7a33f9676039c1c7e4dbc58935ae17a87dbae2ae9a08950ca4b82646b7b0.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -58567,17 +58637,17 @@
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
         "ad_format": "interstitial_mb",
-        "ad_unit_id": "ca-app-pub-6268675248191294/5360051357",
+        "ad_unit_id": "ca-app-pub-6268675248191294/4944651677",
         "cdn_host": "tpc.googlesyndication.com",
         "creative_id": "x",
         "creative_sha256": "1dac7a33f9676039c1c7e4dbc58935ae17a87dbae2ae9a08950ca4b82646b7b0",
         "network_name": "GOOGLE_ADMOB_GMA",
-        "reproduced_utc": "2026-12-09T19:43:50Z",
-        "response_sha256": "d58cfdc9f24f331d6232c0a53b1195244c0a9424703641532e69cc137dead7fa",
+        "reproduced_utc": "2026-12-14T05:34:50Z",
+        "response_sha256": "5930ea6a86a6f1c677592dc1ed307fda0227fa9eb6f605183cb306ab383624be",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Word Search Explorer®, DIY Makeup, and 4 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Word Search Explorer®, DIY Makeup, and 4 more (CrazyLabs LTD, Kolb Apps; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "whats_broken": "Word Search Explorer®, DIY Makeup, and 5 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Word Search Explorer®, DIY Makeup, and 5 more (CrazyLabs LTD, Kolb Apps; AppLovin SDK v13) · Advertiser: TikTok Shop",
       "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won TikTok Shop."
     },
     {
@@ -60211,11 +60281,11 @@
       "why_it_happened": "Decrypted traffic shows Subway Surfers, City Firefighter Heroes 3D, and 2 more routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
     }
   ],
-  "generated_utc": "2026-12-14T03:49:37Z",
+  "generated_utc": "2026-12-14T05:49:10Z",
   "policy": "verify_it_or_out_byte_for_byte",
   "schema": "kidadlens-reconciled-public-cards/2",
   "summary": {
-    "distinct_apps_affected": 56,
+    "distinct_apps_affected": 57,
     "newly_caught_stage2_cards": 504,
     "programmatic_byte_verified_cards": 507,
     "quarantined_unverified_cards": 27,
