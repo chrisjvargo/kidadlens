@@ -58804,6 +58804,16 @@
           "store_age_rating": "4+",
           "store_id": "in.playsimple.wordsearch",
           "verified_chains": 2
+        },
+        {
+          "app_title": "Tie Dye",
+          "icon": "img/apps/store1k/android__com.crazylabs.tie.dye.art.webp",
+          "platform": "android",
+          "publisher": "CrazyLabs LTD",
+          "receipt_file": "android_com.crazylabs.tie.dye.art.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.crazylabs.tie.dye.art",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & google_admob_gma (shared with SDK v13 app)",
@@ -58849,7 +58859,7 @@
         "type_id": "social_shopping",
         "type_label": "Social & Shopping"
       },
-      "headline": "TikTok Shop (13+ Social & Shopping) in AMAZE!, Dessert DIY, and 1 more",
+      "headline": "TikTok Shop (13+ Social & Shopping) in AMAZE!, Dessert DIY, and 2 more",
       "image_path": "img/creatives/76d18c7d84a76f62b7f1ca3cb2dc2b1fefc2b6400dbee1f8ac7029dccc00fd00.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -58867,17 +58877,17 @@
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
         "ad_format": "interstitial_mb",
-        "ad_unit_id": "ca-app-pub-1028832266258400/8040145267",
+        "ad_unit_id": "ca-app-pub-6381704506941825/8650416910",
         "cdn_host": "tpc.googlesyndication.com",
         "creative_id": "x",
         "creative_sha256": "76d18c7d84a76f62b7f1ca3cb2dc2b1fefc2b6400dbee1f8ac7029dccc00fd00",
         "network_name": "GOOGLE_ADMOB_GMA",
-        "reproduced_utc": "2026-12-10T03:39:17Z",
-        "response_sha256": "52da5534ba308ea4ec900c2451304831411c7e100b7432662a3cb797ded28bce",
+        "reproduced_utc": "2026-12-14T19:55:27Z",
+        "response_sha256": "6a391afd616d19950fee48c44154aeb35a5a0e8632f1ce18bfc0f7165b0149f1",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "AMAZE!, Dessert DIY, and 1 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: AMAZE!, Dessert DIY, and 1 more (CrazyLabs LTD, PlaySimple Games Pte Ltd; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "whats_broken": "AMAZE!, Dessert DIY, and 2 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: AMAZE!, Dessert DIY, and 2 more (CrazyLabs LTD, PlaySimple Games Pte Ltd; AppLovin SDK v13) · Advertiser: TikTok Shop",
       "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won TikTok Shop."
     },
     {
@@ -60481,7 +60491,7 @@
       "why_it_happened": "Decrypted traffic shows Subway Surfers, City Firefighter Heroes 3D, and 2 more routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
     }
   ],
-  "generated_utc": "2026-12-14T18:27:33Z",
+  "generated_utc": "2026-12-14T20:26:14Z",
   "policy": "verify_it_or_out_byte_for_byte",
   "schema": "kidadlens-reconciled-public-cards/2",
   "summary": {
