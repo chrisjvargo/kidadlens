@@ -328,9 +328,30 @@
         heldBack = graduated.filter(function (e) { return celebrated.indexOf(e) === -1; });
       }
 
+      var requestedGenre = "";
+      try {
+        requestedGenre = (new URLSearchParams(window.location.search).get("genre") || "").trim();
+      } catch (_e) {}
+
       celebrated.sort(function (a, b) {
+        if (requestedGenre) {
+          var q = requestedGenre.toLowerCase();
+          var aText = (String(a.name || "") + " " + String(a.genre || "") + " " + String(a.category || "")).toLowerCase();
+          var bText = (String(b.name || "") + " " + String(b.genre || "") + " " + String(b.category || "")).toLowerCase();
+          var aMatch = aText.indexOf(q) >= 0 ? 1 : 0;
+          var bMatch = bText.indexOf(q) >= 0 ? 1 : 0;
+          if (aMatch !== bMatch) return bMatch - aMatch;
+        }
         return Number(b.creatives_reviewed || 0) - Number(a.creatives_reviewed || 0);
       });
+
+      var genreBanner = document.getElementById("safe-genre-banner");
+      if (genreBanner && requestedGenre) {
+        genreBanner.hidden = false;
+        genreBanner.innerHTML =
+          '<span>Looking for a safer <strong>' + esc(requestedGenre) + '</strong> alternative? Closest matches appear first below alongside all ' + celebrated.length + ' audited Safe Apps.</span>' +
+          '<a class="kl-btn-ghost" style="padding:0.3rem 0.7rem;font-size:0.82rem;" href="safe-apps.html">Show Default Order</a>';
+      }
 
       var totalCleanCreatives = celebrated.reduce(function (acc, e) {
         return acc + Number(e.creatives_reviewed || 0);

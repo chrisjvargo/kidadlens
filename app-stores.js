@@ -421,6 +421,67 @@
     hc.setAttribute("aria-hidden", "true");
   }
 
+  var KI_STORY_MAP = {
+    "KI-001": { num: 1, slug: "story-001-applovin-exchange-open-auction-kids-apps" },
+    "KI-002": { num: 2, slug: "story-002-unity-levelplay-non-coppa-routing" },
+    "KI-003": { num: 3, slug: "story-003-toddler-apps-google-admob-child-flags" },
+    "KI-004": { num: 4, slug: "story-004-big-three-buyer-dsps-kids-ads" },
+    "KI-005": { num: 5, slug: "story-005-sweepstakes-sportsbooks-crypto-thc-loophole" },
+    "KI-006": { num: 6, slug: "story-006-manufactured-identity-gpc-defiance-dark-patterns" }
+  };
+
+  function translateCoppaFinding(raw) {
+    var s = String(raw || "");
+    var low = s.toLowerCase();
+    if (low.indexOf("child-safety flag") >= 0 || low.indexOf("flag missing") >= 0) {
+      return {
+        title: "Child-safety switch was turned OFF",
+        explain: "When this app requested ads, it did not tell ad networks that a child was playing—allowing adult-targeted ads through.",
+        raw: s
+      };
+    }
+    if (low.indexOf("persistent tracking id") >= 0 || low.indexOf("gaid") >= 0 || low.indexOf("idfa") >= 0 || low.indexOf("advertising id") >= 0) {
+      return {
+        title: "Shared a persistent device tracking ID",
+        explain: "The app sent a unique device ID to ad companies that can be used to track and profile a child across different apps.",
+        raw: s
+      };
+    }
+    if (low.indexOf("misdeclaration") >= 0) {
+      return {
+        title: "Kid-friendly store label didn’t match ad setup",
+        explain: "The app is listed for children in the app store, but its ad network traffic did not enforce federal child-privacy rules.",
+        raw: s
+      };
+    }
+    if (low.indexOf("creative content") >= 0) {
+      return {
+        title: "Age-inappropriate ad caught inside the app",
+        explain: "Our live audit captured an adult or restricted ad displaying directly to a child playing this app.",
+        raw: s
+      };
+    }
+    if (low.indexOf("webview") >= 0 || low.indexOf("offerwall") >= 0) {
+      return {
+        title: "Hidden web ad or offerwall detected",
+        explain: "The app opens embedded web pages that can bypass normal app-store ad controls.",
+        raw: s
+      };
+    }
+    if (low.indexOf("third-party") >= 0 || low.indexOf("behavioral") >= 0 || low.indexOf("data") >= 0) {
+      return {
+        title: "Third-party ad tracking detected",
+        explain: "The app shared device or behavioral data with outside ad-tech brokers.",
+        raw: s
+      };
+    }
+    return {
+      title: s,
+      explain: "Flagged during automated live network and privacy inspection.",
+      raw: s
+    };
+  }
+
   function openDrawer(a) {
     var drawer = document.getElementById("as-drawer");
     var head = document.getElementById("as-drawer-head-inner");
@@ -466,18 +527,27 @@
 
     var coppaHtml = "";
     if (a.coppa && a.coppa.length) {
+      var translated = a.coppa.map(translateCoppaFinding);
       coppaHtml =
         '<div class="as-dr-section">' +
-          '<h4>COPPA &amp; Child-Privacy Findings (' + a.coppa.length + ')</h4>' +
+          '<h4>Why Parents Should Be Cautious (' + a.coppa.length + ' Privacy Finding' + (a.coppa.length === 1 ? '' : 's') + ')</h4>' +
           '<ul class="as-dr-list">' +
-            a.coppa.map(function (lbl) { return '<li>' + esc(lbl) + '</li>'; }).join("") +
+            translated.map(function (t) {
+              return '<li><strong>' + esc(t.title) + '</strong><div style="font-size:0.84rem;color:var(--ink-muted,#555);margin-top:2px;">' + esc(t.explain) + '</div></li>';
+            }).join("") +
           '</ul>' +
+          '<details style="margin-top:0.55rem;font-size:0.8rem;color:var(--ink-muted,#555);">' +
+            '<summary style="cursor:pointer;font-weight:600;">Technical evidence labels (for researchers &amp; regulators)</summary>' +
+            '<ul style="margin:0.4rem 0 0 1.1rem;padding:0;">' +
+              translated.map(function (t) { return '<li><code>' + esc(t.raw) + '</code></li>'; }).join("") +
+            '</ul>' +
+          '</details>' +
         '</div>';
     } else if (a.safe) {
       coppaHtml =
         '<div class="as-dr-section">' +
           '<div class="as-dr-safe-box">' +
-            '<strong>Verified Safe Kids’ App</strong> — Cleared 2,000+ clean ad creative checks with zero child-privacy conduct flags. ' +
+            '<strong>Audited Low-Risk Kids’ App</strong> — Observed 2,000+ clean ads with zero child-privacy flags in our latest audit (live ad networks can change; not a permanent guarantee). ' +
             '<a href="safe-apps.html">See Safe Apps showcase \u2192</a>' +
           '</div>' +
         '</div>';
@@ -490,10 +560,10 @@
           '<h4>Linked Systemic Investigations</h4>' +
           '<div style="display:flex;flex-wrap:wrap;gap:0.45rem;">' +
             a.ki.map(function (kid) {
-              var href = kid === "KI-001"
-                ? "stories.html#story-001-applovin-exchange-open-auction-kids-apps"
-                : "stories.html#known-issues";
-              return '<a class="kl-issue-pill" href="' + href + '">' + esc(kid) + (kid === "KI-001" ? " · Read Story #1 \u2192" : " · Known Issue \u2192") + '</a>';
+              var info = KI_STORY_MAP[kid];
+              var href = info ? ("stories.html#" + info.slug) : "stories.html#known-issues";
+              var lbl = info ? (kid + " · Read Story #" + info.num + " \u2192") : (kid + " · Known Issue \u2192");
+              return '<a class="kl-issue-pill" href="' + href + '">' + esc(lbl) + '</a>';
             }).join("") +
           '</div>' +
         '</div>';
@@ -528,7 +598,7 @@
         '<dl class="as-dr-kv">' +
           '<div><dt>Audience Reach</dt><dd>' + esc(a.aud_f) + '</dd></div>' +
           '<div><dt>Store ID</dt><dd><code>' + esc(a.id) + '</code></dd></div>' +
-          '<div><dt>Embedded SDKs</dt><dd>' + esc(a.sdks) + ' ad &amp; analytics libraries detected in binary</dd></div>' +
+          '<div><dt>Ad &amp; Tracking Tools</dt><dd>' + esc(a.sdks) + ' third-party ad &amp; tracking tools built into this app <small style="color:var(--ink-muted,#666);">(SDKs)</small></dd></div>' +
         '</dl>' +
       '</div>' +
       cardsHtml +
@@ -539,7 +609,7 @@
         : '') +
       '<div class="kl-btn-row kl-mt-1">' +
         '<a class="kl-btn-gold" href="report.html?app=' + encodeURIComponent(a.n || a.id) + '&platform=' + encodeURIComponent(a.p || "") + '">Report an Ad in This App →</a>' +
-        '<a class="kl-btn-ghost" href="safe-apps.html">See Safe Apps →</a>' +
+        '<a class="kl-btn-ghost" href="safe-apps.html' + (!a.safe && a.genre ? ('?genre=' + encodeURIComponent(a.genre)) : '') + '">' + (!a.safe && a.genre ? ('See Safer ' + esc(a.genre) + ' &amp; Kids’ Apps →') : 'See Safe Apps →') + '</a>' +
       '</div>';
 
     drawer.classList.add("is-open");

@@ -926,6 +926,9 @@
       }
     }
 
+    document.querySelectorAll("#story-overview-grid [data-ov-slug]").forEach(function (card) {
+      card.classList.toggle("is-active", card.getAttribute("data-ov-slug") === story.slug);
+    });
     document.querySelectorAll("#story-switcher .kl-story-tab[data-story-slug]").forEach(function (btn) {
       var match = btn.getAttribute("data-story-slug") === story.slug;
       btn.classList.toggle("is-active", match);
@@ -997,11 +1000,77 @@
     });
   }
 
+  var activeViewMode = "parent";
+
+  function applyViewMode(mode) {
+    activeViewMode = mode === "full" ? "full" : "parent";
+    var art = document.querySelector("main article");
+    if (art) {
+      art.classList.toggle("kl-story-parent-mode", activeViewMode === "parent");
+    }
+    document.querySelectorAll("[data-story-mode]").forEach(function (btn) {
+      var m = btn.getAttribute("data-story-mode");
+      if (btn.classList.contains("kl-story-mode-btn")) {
+        var on = m === activeViewMode;
+        btn.classList.toggle("is-active", on);
+        btn.setAttribute("aria-pressed", on ? "true" : "false");
+      }
+    });
+  }
+
+  function renderStoryOverviewGrid(storiesDoc) {
+    var grid = document.getElementById("story-overview-grid");
+    if (!grid || !storiesDoc || !Array.isArray(storiesDoc.stories)) return;
+    grid.innerHTML = storiesDoc.stories.map(function (st) {
+      var isAct = st.slug === activeStorySlug;
+      var appsCount = Array.isArray(st.affected_apps) ? st.affected_apps.length : 0;
+      return (
+        '<button type="button" class="kl-story-ov-card' + (isAct ? ' is-active' : '') + '" data-ov-slug="' + esc(st.slug) + '">' +
+          '<span class="kl-story-ov-kicker">Story #' + esc(st.story_number) + ' · ' + esc(st.issue_id || '') + (appsCount ? (' · ' + appsCount + ' apps') : '') + '</span>' +
+          '<span class="kl-story-ov-title">' + esc(st.headline || '') + '</span>' +
+          '<span class="kl-story-ov-dek">' + esc(st.dek || '') + '</span>' +
+        '</button>'
+      );
+    }).join("");
+    grid.querySelectorAll("[data-ov-slug]").forEach(function (card) {
+      card.addEventListener("click", function () {
+        var slug = card.getAttribute("data-ov-slug");
+        selectStoryBySlug(slug, false);
+        var art = document.querySelector("main article");
+        if (art) art.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+    });
+  }
+
+  function wireViewModeToggle() {
+    document.querySelectorAll("[data-story-mode]").forEach(function (btn) {
+      btn.addEventListener("click", function () {
+        applyViewMode(btn.getAttribute("data-story-mode"));
+      });
+    });
+    document.querySelectorAll('a[href="#researcher-addendum"]').forEach(function (lnk) {
+      lnk.addEventListener("click", function () { applyViewMode("full"); });
+    });
+    try {
+      var qs = new URLSearchParams(window.location.search);
+      var h = (window.location.hash || "").toLowerCase();
+      if (qs.get("view") === "full" || h === "#researcher-addendum") {
+        applyViewMode("full");
+      } else {
+        applyViewMode("parent");
+      }
+    } catch (_e) {
+      applyViewMode("parent");
+    }
+  }
+
   function hydratePage(storiesDoc, issuesDoc) {
     cachedStoriesDoc = storiesDoc;
     cachedIssuesDoc = issuesDoc;
     renderKnownIssuesDirectory(issuesDoc);
     wireSwitcher();
+    renderStoryOverviewGrid(storiesDoc);
+    wireViewModeToggle();
     var initial = findStoryByHashOrSlug(window.location.hash);
     renderStory(initial || (storiesDoc.stories || [])[0]);
   }

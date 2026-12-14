@@ -305,22 +305,40 @@
     var apiBase = resolveApiBase();
     if (!apiBase) {
       var ghUrl = buildGitHubIntakeUrl(app);
-      window.open(ghUrl, "_blank", "noopener,noreferrer");
+      var mailSubj = "[App Request] " + payload.title + " (" + payload.platform + (payload.store_id ? ": " + payload.store_id : "") + ")";
+      var mailBody =
+        "Hi CU Boulder KidAdLens Team,\n\n" +
+        "Please audit this kids' app:\n" +
+        "- App Name: " + payload.title + "\n" +
+        "- Platform: " + payload.platform + "\n" +
+        (payload.store_id ? ("- Store ID: " + payload.store_id + "\n") : "") +
+        (payload.developer ? ("- Developer: " + payload.developer + "\n") : "") +
+        (payload.genre ? ("- Category: " + payload.genre + "\n") : "") +
+        "\nNotes (optional — e.g., what ad your child saw):\n";
+      var mailUrl = "mailto:kidadlens@colorado.edu?subject=" + encodeURIComponent(mailSubj) + "&body=" + encodeURIComponent(mailBody);
+      var reportUrl = "report.html?mode=request&app=" + encodeURIComponent(payload.title) + "&platform=" + encodeURIComponent(payload.platform);
       saveLocalRequested(payload.platform, payload.store_id || payload.title, {
-        label: "Intake Opened",
+        label: "Request Ready",
         pos: 0,
         at: Date.now()
       });
       if (btnEl) {
-        btnEl.textContent = "Intake Opened →";
+        btnEl.textContent = "Choose How to Send ↓";
         btnEl.classList.add("is-queued");
       }
       if (feedbackEl) {
         feedbackEl.hidden = false;
         feedbackEl.innerHTML =
-          'Opened automated queue intake for <strong>' + esc(payload.title) + '</strong>. ' +
-          'Click <strong>Create</strong> on GitHub and our lab worker ingests it into Priority #0 automatically within 5 minutes. ' +
-          '<a href="' + esc(ghUrl) + '" target="_blank" rel="noopener noreferrer">Re-open link</a>';
+          '<div style="line-height:1.45;">' +
+            '<strong>Request an audit for ' + esc(payload.title) + ' (no account required):</strong>' +
+            '<div style="display:flex;flex-wrap:wrap;gap:0.45rem;margin-top:0.45rem;">' +
+              '<a class="kl-sr-req-btn" style="text-decoration:none;" href="' + esc(mailUrl) + '">Email Lab (1 Click) →</a>' +
+              '<a class="kl-sr-req-btn" style="text-decoration:none;background:#f3f1ea;color:#111;border:1px solid #d4cbb0;" href="' + esc(reportUrl) + '">Add Screenshot / Details →</a>' +
+            '</div>' +
+            '<div style="margin-top:0.4rem;font-size:0.75rem;color:#666;">' +
+              'No sign-up needed. (Developers with a GitHub account can also <a href="' + esc(ghUrl) + '" target="_blank" rel="noopener noreferrer">queue via GitHub</a>.)' +
+            '</div>' +
+          '</div>';
       }
       return;
     }
