@@ -15360,6 +15360,101 @@
       "advertiser": {
         "brand": "POP! Slots",
         "domain": null,
+        "raw_brand": "POP! Slots",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Tile Club - Match Puzzle Games",
+          "icon": "img/apps/store1k/android__com.gamovation.tileclub.webp",
+          "platform": "android",
+          "publisher": "GamoVation",
+          "receipt_file": "android_com.gamovation.tileclub.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.gamovation.tileclub",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & Verve (verve.com) (shared with SDK v13 app)",
+      "brand": "POP! Slots",
+      "buyer_dsp": "verve.com",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_6f6fe7e49989",
+      "category_id": "A2_casino_gaming",
+      "category_label": "Online Casino",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "verve.com",
+        "cpm_usd": 2.106,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "Verve"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + Verve",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "21+",
+        "category_id": "A2_casino_gaming",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "online_casino",
+        "type_label": "Online Casino"
+      },
+      "headline": "POP! Slots (21+ Online Casino) in Tile Club - Match Puzzle Games",
+      "image_path": "img/creatives/6f6fe7e4998900780c60b8bccaea392e41b9044e27622fa9144e34b2e7864122.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 1280,
+        "shape": "portrait",
+        "width": 720
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 2.106,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "POP! Slots",
+      "sha256": "6f6fe7e4998900780c60b8bccaea392e41b9044e27622fa9144e34b2e7864122",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "banner",
+        "ad_unit_id": "524057711703aca5",
+        "cdn_host": "cdn-f.adsmoloco.com",
+        "creative_id": "2191264",
+        "creative_sha256": "6f6fe7e4998900780c60b8bccaea392e41b9044e27622fa9144e34b2e7864122",
+        "network_name": "Verve",
+        "reproduced_utc": "2026-12-15T14:01:33Z",
+        "response_sha256": "7e3c915b60b6c56d9ce94698dfdd1ef2e61feec69bd8367b49b7561f2ff9b5be",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Tile Club - Match Puzzle Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Verve (verve.com) buy the slot for POP! Slots.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Verve (verve.com) · Host App: Tile Club - Match Puzzle Games (GamoVation; AppLovin SDK v13) · Advertiser: POP! Slots",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Verve (verve.com) won POP! Slots (~$2.11 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "",
+      "advertiser": {
+        "brand": "POP! Slots",
+        "domain": null,
         "raw_brand": "POP! SLOTS",
         "subtitle": null
       },
@@ -32750,6 +32845,16 @@
           "store_age_rating": "12+",
           "store_id": "com.oakever.arrows",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Smash Fest!",
+          "icon": "img/apps/store1k/ios__com.flow.cannon-ball.webp",
+          "platform": "ios",
+          "publisher": "Flow Studio",
+          "receipt_file": "ios_com.flow.cannon-ball.json",
+          "store_age_rating": "4+",
+          "store_id": "com.flow.cannon-ball",
+          "verified_chains": 16
         }
       ],
       "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
@@ -32764,7 +32869,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "moloco.com",
-        "cpm_usd": 1.8195,
+        "cpm_usd": 0.2573,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -32795,7 +32900,7 @@
         "type_id": "online_casino",
         "type_label": "Online Casino"
       },
-      "headline": "SpinX Casino Slots (18+ Online Casino) in Amaze GO!™",
+      "headline": "SpinX Casino Slots (18+ Online Casino) in Amaze GO!™ and Smash Fest!",
       "image_path": "img/creatives/529adb25bcc30393376b92d158596059c74af177f1123525a0a8a11c69222001.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -32806,26 +32911,26 @@
         "width": 320
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 1.8195,
+      "observed_cpm_usd": 0.2573,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "SpinX Casino Slots",
       "sha256": "529adb25bcc30393376b92d158596059c74af177f1123525a0a8a11c69222001",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "rv",
-        "ad_unit_id": "3b6c5ffa998e1375",
+        "ad_format": "inter",
+        "ad_unit_id": "dedbcf920b0a69bf",
         "cdn_host": "cdn-f.adsmoloco.com",
         "creative_id": "HBn6Tx3i7HrrlET9:i:bW7TcB7hBfymnE1p",
         "creative_sha256": "529adb25bcc30393376b92d158596059c74af177f1123525a0a8a11c69222001",
         "dsp_id": "111434",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-11-30T09:07:13Z",
-        "response_sha256": "66d1efff8440916e3a89403e3b22f41fe118b93956ab988afc0062f98db5ea97",
+        "reproduced_utc": "2026-12-15T15:20:39Z",
+        "response_sha256": "7b684fece3eb9532ece26e120be5f09206d002835b21ae3a2e35e60b23d99901",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Amaze GO!™ ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for SpinX Casino Slots.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Amaze GO!™ (Oakever Games; AppLovin SDK v13) · Advertiser: SpinX Casino Slots",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won SpinX Casino Slots (~$1.82 CPM)."
+      "whats_broken": "Amaze GO!™ and Smash Fest! ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for SpinX Casino Slots.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Amaze GO!™ and Smash Fest! (Flow Studio, Oakever Games; AppLovin SDK v13) · Advertiser: SpinX Casino Slots",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won SpinX Casino Slots (~$0.26 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -44344,7 +44449,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "jampp.com",
-        "cpm_usd": 0.0526,
+        "cpm_usd": 0.0531,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -44386,7 +44491,7 @@
         "width": 640
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.0526,
+      "observed_cpm_usd": 0.0531,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Sezzle",
       "sha256": "b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2",
@@ -44394,8 +44499,8 @@
       "technical_proof": {
         "creative_id": "6860555",
         "creative_sha256": "b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2",
-        "reproduced_utc": "2026-12-15T13:29:05Z",
-        "response_sha256": "6f0c3f4a2e1c36612e4319a2d34056e2521144d106ae21cc95f8a369b92ce929",
+        "reproduced_utc": "2026-12-15T15:26:26Z",
+        "response_sha256": "7d7921bb416e22ee203b7925c5080b0f2a10bec4d87ab8c007af9c653ee7ed0f",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
       "whats_broken": "Smash Fest! and Meowdoku: Brain Puzzle Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let jampp.com buy the slot for Sezzle.",
@@ -62219,21 +62324,21 @@
       "why_it_happened": "Decrypted traffic shows Subway Surfers, City Firefighter Heroes 3D, and 2 more routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
     }
   ],
-  "generated_utc": "2026-12-15T13:34:25Z",
+  "generated_utc": "2026-12-15T15:27:07Z",
   "policy": "verify_it_or_out_byte_for_byte",
   "schema": "kidadlens-reconciled-public-cards/2",
   "summary": {
     "distinct_apps_affected": 61,
-    "newly_caught_stage2_cards": 510,
-    "programmatic_byte_verified_cards": 513,
+    "newly_caught_stage2_cards": 511,
+    "programmatic_byte_verified_cards": 514,
     "quarantined_unverified_cards": 72,
-    "total_published_cards": 538,
+    "total_published_cards": 539,
     "virtualized_in_game_cards": 25
   },
   "taxonomy": {
     "harm_domains": [
       {
-        "count": 345,
+        "count": 346,
         "id": "gambling",
         "label": "Gambling & Casinos",
         "short_label": "Gambling",
@@ -62270,7 +62375,7 @@
     ],
     "known_issues": [
       {
-        "count": 513,
+        "count": 514,
         "id": "KI-001",
         "label": "SDK v13 removed child switch",
         "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
