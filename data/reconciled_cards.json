@@ -32812,7 +32812,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "jampp.com",
-        "cpm_usd": 0.0553,
+        "cpm_usd": 0.0538,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -32854,7 +32854,7 @@
         "width": 640
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.0553,
+      "observed_cpm_usd": 0.0538,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Sezzle",
       "sha256": "b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2",
@@ -32862,13 +32862,13 @@
       "technical_proof": {
         "creative_id": "6860555",
         "creative_sha256": "b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2",
-        "reproduced_utc": "2026-12-15T01:24:53Z",
-        "response_sha256": "d5547e6e9d6a4caea7fb40009dc5e82029110efbc094570570affa4de2c0e733",
+        "reproduced_utc": "2026-12-15T02:07:44Z",
+        "response_sha256": "a907e72e254ebf50f1863b870012630db98f36c6be1a40fb634d18b62707cd0f",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
       "whats_broken": "Smash Fest! and Meowdoku: Brain Puzzle Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let jampp.com buy the slot for Sezzle.",
       "who_is_responsible": "Primary Blame: AppLovin Exchange & jampp.com · Host App: Smash Fest! and Meowdoku: Brain Puzzle Games (Flow Studio, Oakever Games; AppLovin SDK v13) · Advertiser: Sezzle",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, jampp.com won Sezzle (~$0.06 CPM)."
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, jampp.com won Sezzle (~$0.05 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -33972,6 +33972,16 @@
           "store_age_rating": "Everyone",
           "store_id": "com.colorgame.cookingworld",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Magic Sort!",
+          "icon": "img/apps/store1k/android__com.grandgames.magicsort.webp",
+          "platform": "android",
+          "publisher": "Grand Games",
+          "receipt_file": "android_com.grandgames.magicsort.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.grandgames.magicsort",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
@@ -33986,7 +33996,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "moloco.com",
-        "cpm_usd": 0.09,
+        "cpm_usd": 0.033,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -34017,7 +34027,7 @@
         "type_id": "adult_ai_chat",
         "type_label": "Adult AI Chat"
       },
-      "headline": "Zeta (17+ Adult AI Chat) in BrainGain - Brain Training and Baking Games: Cooking Games",
+      "headline": "Zeta (17+ Adult AI Chat) in BrainGain - Brain Training, Baking Games: Cooking Games, and 1 more",
       "image_path": "img/creatives/f8fe626791b48499bfc23a7b9dd89fc2adc6ad9cd0dace414eab8bb53c504b48.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -34028,26 +34038,26 @@
         "width": 640
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.09,
+      "observed_cpm_usd": 0.033,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Zeta",
       "sha256": "f8fe626791b48499bfc23a7b9dd89fc2adc6ad9cd0dace414eab8bb53c504b48",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "inter",
-        "ad_unit_id": "9c823c999ba2f8a0",
+        "ad_format": "banner",
+        "ad_unit_id": "dafc9a6b98ca5ab9",
         "cdn_host": "cdn-f.adsmoloco.com",
         "creative_id": "Pf8FREuVXApyalCB:a:FQXwB8bIz7HIcZbJ",
         "creative_sha256": "f8fe626791b48499bfc23a7b9dd89fc2adc6ad9cd0dace414eab8bb53c504b48",
         "dsp_id": "111434",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-13T18:09:16Z",
-        "response_sha256": "7d7b2ce864731c44b2411723654d0aeb8d4702f130fcc9ac1c2e07a51a886e54",
+        "reproduced_utc": "2026-12-15T02:25:26Z",
+        "response_sha256": "979984822776da0be30d26b109bf4528e6f6e800f4199291d853f62a80b5952f",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "BrainGain - Brain Training and Baking Games: Cooking Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Zeta.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: BrainGain - Brain Training and Baking Games: Cooking Games (AIBY Inc., WEFUN: Casual,Cooking,Spa & Hospital Games; AppLovin SDK v13) · Advertiser: Zeta",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Zeta (~$0.09 CPM)."
+      "whats_broken": "BrainGain - Brain Training, Baking Games: Cooking Games, and 1 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Zeta.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: BrainGain - Brain Training, Baking Games: Cooking Games, and 1 more (AIBY Inc., Grand Games; AppLovin SDK v13) · Advertiser: Zeta",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Zeta (~$0.03 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -42437,6 +42447,16 @@
           "store_age_rating": "Everyone",
           "store_id": "brain.training.games.puzzle.iq.test.logic.memory",
           "verified_chains": 25
+        },
+        {
+          "app_title": "My Cruise: Idle ship Tycoon",
+          "icon": "img/apps/store1k/android__com.big.my.cruise.ship.webp",
+          "platform": "android",
+          "publisher": "Focus apps",
+          "receipt_file": "android_com.big.my.cruise.ship.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.big.my.cruise.ship",
+          "verified_chains": 2
         }
       ],
       "blame_owner": "AppLovin Exchange & liftoff.io (shared with SDK v13 app)",
@@ -42451,7 +42471,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "liftoff.io",
-        "cpm_usd": 8.9398,
+        "cpm_usd": 2.522,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -42482,7 +42502,7 @@
         "type_id": "social_shopping",
         "type_label": "Social & Shopping"
       },
-      "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Magic Sort!, and 11 more",
+      "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Magic Sort!, and 12 more",
       "image_path": "img/creatives/a8f204faae2efc2402ae8ae3140d4ed5cce25b5a848ba55ee99a98219d72ca59.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -42493,26 +42513,26 @@
         "width": 1080
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 8.9398,
+      "observed_cpm_usd": 2.522,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "TikTok",
       "sha256": "a8f204faae2efc2402ae8ae3140d4ed5cce25b5a848ba55ee99a98219d72ca59",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "banner",
-        "ad_unit_id": "a3c0bf57639446f6",
+        "ad_format": "inter",
+        "ad_unit_id": "7105ba37b6d89872",
         "cdn_host": "cdn.liftoff-creatives.io",
         "creative_id": "2234005",
         "creative_sha256": "a8f204faae2efc2402ae8ae3140d4ed5cce25b5a848ba55ee99a98219d72ca59",
         "dsp_id": "81665",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-14T21:32:16Z",
-        "response_sha256": "54eac873b30d8dfc8e47b7fdc7597d60bf0f99ae2c8a0348555b35c108acf0b2",
+        "reproduced_utc": "2026-12-15T01:43:25Z",
+        "response_sha256": "d07fbaef8b584548a3fd252ddbf4a005ffda19b8ba8c5a3a1f2b701c9f90f861",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Acrylic Nails!, Magic Sort!, and 11 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for TikTok.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Acrylic Nails!, Magic Sort!, and 11 more (AIBY Inc., CASUAL AZUR GAMES; AppLovin SDK v13) · Advertiser: TikTok",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won TikTok (~$8.94 CPM)."
+      "whats_broken": "Acrylic Nails!, Magic Sort!, and 12 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for TikTok.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Acrylic Nails!, Magic Sort!, and 12 more (AIBY Inc., CASUAL AZUR GAMES; AppLovin SDK v13) · Advertiser: TikTok",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won TikTok (~$2.52 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -47312,6 +47332,16 @@
           "store_age_rating": "Everyone",
           "store_id": "com.crazylabs.i.can.paint",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Crossword Jam",
+          "icon": "img/apps/store1k/android__in.playsimple.tripcross.webp",
+          "platform": "android",
+          "publisher": "PlaySimple Games",
+          "receipt_file": "android_in.playsimple.tripcross.json",
+          "store_age_rating": "Everyone",
+          "store_id": "in.playsimple.tripcross",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & google_admob_gma (shared with SDK v13 app)",
@@ -47357,7 +47387,7 @@
         "type_id": "social_shopping",
         "type_label": "Social & Shopping"
       },
-      "headline": "TikTok Shop (13+ Social & Shopping) in Word Search Explorer®, DIY Makeup, and 6 more",
+      "headline": "TikTok Shop (13+ Social & Shopping) in Word Search Explorer®, DIY Makeup, and 7 more",
       "image_path": "img/creatives/1dac7a33f9676039c1c7e4dbc58935ae17a87dbae2ae9a08950ca4b82646b7b0.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -47375,17 +47405,17 @@
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
         "ad_format": "interstitial_mb",
-        "ad_unit_id": "ca-app-pub-6381704506941825/3596993959",
+        "ad_unit_id": "ca-app-pub-1028832266258400/1436505595",
         "cdn_host": "tpc.googlesyndication.com",
         "creative_id": "x",
         "creative_sha256": "1dac7a33f9676039c1c7e4dbc58935ae17a87dbae2ae9a08950ca4b82646b7b0",
         "network_name": "GOOGLE_ADMOB_GMA",
-        "reproduced_utc": "2026-12-14T20:29:58Z",
-        "response_sha256": "a8e84fc6374d5b3348ddd0422890a4576255dea986dbfbe134d55ba6cd3bd2b6",
+        "reproduced_utc": "2026-12-15T01:47:19Z",
+        "response_sha256": "2ea5ef50c4efbf5f6fab9ce41cb05a1b192c8f5e4b76b09e0476a447e89bbcf9",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Word Search Explorer®, DIY Makeup, and 6 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Word Search Explorer®, DIY Makeup, and 6 more (Coco Play By TabTale, CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "whats_broken": "Word Search Explorer®, DIY Makeup, and 7 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Word Search Explorer®, DIY Makeup, and 7 more (Coco Play By TabTale, CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok Shop",
       "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won TikTok Shop."
     },
     {
@@ -49104,11 +49134,11 @@
       "why_it_happened": "Decrypted traffic shows Subway Surfers, City Firefighter Heroes 3D, and 2 more routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
     }
   ],
-  "generated_utc": "2026-12-15T01:25:39Z",
+  "generated_utc": "2026-12-15T03:28:13Z",
   "policy": "verify_it_or_out_byte_for_byte",
   "schema": "kidadlens-reconciled-public-cards/2",
   "summary": {
-    "distinct_apps_affected": 54,
+    "distinct_apps_affected": 55,
     "newly_caught_stage2_cards": 389,
     "programmatic_byte_verified_cards": 392,
     "quarantined_unverified_cards": 27,
