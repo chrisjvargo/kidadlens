@@ -1,10 +1,10 @@
 {
   "schema": "kidadlens-public-dataset/kidadlens_verified_findings/1",
-  "generated_utc": "2026-12-15T17:43:58Z",
+  "generated_utc": "2026-12-15T18:19:19Z",
   "privacy_boundary": "No individual impression data are released. Like Pew Research Center's public-use files, KidAdLens withholds raw impression logs, device traces, and personally identifiable records—publishing only verified aggregate app-, creative-, network-, and auction-level datasets ready for independent replication.",
   "source": "KidAdLens — University of Colorado Boulder (CMDI / APRD)",
   "license": "CC BY 4.0 (attribution required; zero commercial ad-targeting resale)",
-  "row_count": 539,
+  "row_count": 540,
   "fields": [
     "card_id",
     "known_issue_id",
@@ -2336,6 +2336,27 @@
       "measured_cpm_usd": 0.8375,
       "verification_channel": "Verified Scale Match",
       "creative_sha256_prefix": "57003e3f40758119"
+    },
+    {
+      "card_id": "prog_c59d436f2b38",
+      "known_issue_id": "KI-001",
+      "brand": "MOBO CASINO",
+      "advertiser_domain": "modo.us",
+      "harm_domain": "Gambling & Casinos",
+      "category": "Online Casino",
+      "age_gate": "21+",
+      "severity": "critical",
+      "apps_observed": "Smash Fest!",
+      "platforms": "ios",
+      "store_age_ratings": "4+",
+      "ad_exchange": "AppLovin Exchange",
+      "buyer_dsp": "moloco.com",
+      "mediation_sdk": "AppLovin MAX v13",
+      "failure_mechanism": "SDK v13 removed child switch",
+      "responsible_party_short": "AppLovin + moloco.com",
+      "measured_cpm_usd": 0.3465,
+      "verification_channel": "Verified Scale Match",
+      "creative_sha256_prefix": "c59d436f2b38508f"
     },
     {
       "card_id": "prog_f2f073f8454a",
@@ -8948,7 +8969,7 @@
       "mediation_sdk": "AppLovin MAX v13",
       "failure_mechanism": "SDK v13 removed child switch",
       "responsible_party_short": "AppLovin + jampp.com",
-      "measured_cpm_usd": 0.0559,
+      "measured_cpm_usd": 0.0514,
       "verification_channel": "Verified Scale Match",
       "creative_sha256_prefix": "b7eedb71b21cbe0a"
     },
