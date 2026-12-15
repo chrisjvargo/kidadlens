@@ -6156,7 +6156,7 @@
           "receipt_file": "android_com.ministone.game.risingsuperchef2.json",
           "store_age_rating": "Everyone",
           "store_id": "com.ministone.game.risingsuperchef2",
-          "verified_chains": 23
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
@@ -6706,7 +6706,7 @@
           "receipt_file": "android_com.ministone.game.risingsuperchef2.json",
           "store_age_rating": "Everyone",
           "store_id": "com.ministone.game.risingsuperchef2",
-          "verified_chains": 23
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
@@ -7160,7 +7160,7 @@
           "receipt_file": "android_com.ministone.game.risingsuperchef2.json",
           "store_age_rating": "Everyone",
           "store_id": "com.ministone.game.risingsuperchef2",
-          "verified_chains": 23
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
@@ -13507,7 +13507,7 @@
           "receipt_file": "android_com.ministone.game.risingsuperchef2.json",
           "store_age_rating": "Everyone",
           "store_id": "com.ministone.game.risingsuperchef2",
-          "verified_chains": 23
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
@@ -25675,6 +25675,96 @@
       "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, smadex.com won Modo Casino (~$0.70 CPM)."
     },
     {
+      "ad_network": "Unity Ads",
+      "advertiser": {
+        "brand": "SpinQuest",
+        "domain": null,
+        "raw_brand": "SpinQuest",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Subway Surfers",
+          "icon": "img/apps/store1k/android__com.kiloo.subwaysurf.webp",
+          "platform": "android",
+          "publisher": "SYBO Games",
+          "receipt_file": "android_com.kiloo.subwaysurf.json",
+          "store_age_rating": "Everyone 10+",
+          "store_id": "com.kiloo.subwaysurf",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "Subway Surfers (SYBO Games) & Unity LevelPlay",
+      "brand": "SpinQuest",
+      "buyer_dsp": "kayzen.io",
+      "byte_verified": true,
+      "capture_channel": "virtualized_in_game",
+      "card_id": "virt_6bf03c7fdd78",
+      "category_id": "A11_simulated_gambling",
+      "category_label": "Sweepstakes Casino",
+      "coppa_fault_class": "false_flag_and_mediation_override",
+      "coppa_signal_badge": "Kids’ Flag OFF · Labeled Adult",
+      "delivery": {
+        "buyer_dsp": "kayzen.io",
+        "cpm_usd": 1.0107,
+        "exchange": "Unity Ads",
+        "exchange_short": "Unity Ads",
+        "mediation": "Unity LevelPlay",
+        "route_tokens": [
+          "LevelPlay",
+          "Unity Ads",
+          "kayzen.io"
+        ]
+      },
+      "failure": {
+        "code": "FLAG_OFF_ADULT_ROUTE",
+        "fault_class": "false_flag_and_mediation_override",
+        "known_issue_id": "KI-002",
+        "known_issue_label": "Known Issue #2 · Unity LevelPlay Adult Override",
+        "responsible_short": "SYBO Games + Unity LevelPlay",
+        "short_label": "Kids’ flag OFF · routed as adult",
+        "story_slug": "story-002-unity-levelplay-non-coppa-routing",
+        "wire_fact": "coppa=false · 70/70 NON-COPPA"
+      },
+      "harm": {
+        "age_gate": "18+",
+        "category_id": "A11_simulated_gambling",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "sweepstakes_casino",
+        "type_label": "Sweepstakes Casino"
+      },
+      "headline": "SpinQuest (18+ Sweepstakes Casino) in Subway Surfers",
+      "image_path": "img/creatives/6bf03c7fdd78b7bb5e281dbb4bebdd91c860f077099b5faa4360c16339d35b8a.jpg",
+      "known_issue_id": "KI-002",
+      "known_issue_label": "Known Issue #2 · Unity LevelPlay Adult Override",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 1280,
+        "shape": "portrait",
+        "width": 720
+      },
+      "observed_cpm_usd": 1.01065,
+      "provenance_label": "In-Game Capture",
+      "raw_brand": "SpinQuest",
+      "sha256": "6bf03c7fdd78b7bb5e281dbb4bebdd91c860f077099b5faa4360c16339d35b8a",
+      "story_slug": "story-002-unity-levelplay-non-coppa-routing",
+      "technical_proof": {
+        "auction_instance": "UnityAds_18703629",
+        "cdn_host": "disk.akamaized.net",
+        "cdn_resolution_proof": "decrypted gw1.mediation.unity3d.com/auction UnityAds_18703629 adMarkup VASTAdTagURI -> events-dca.bidder.kayzen.io + gateway.unityads.unity3d.com -> disk.akamaized.net",
+        "creative_sha256": "6bf03c7fdd78b7bb5e281dbb4bebdd91c860f077099b5faa4360c16339d35b8a",
+        "verification_method": "Virtualized device screen capture + Stage 1/2 byte-identical pipe receipt",
+        "verified_chains_count": 25
+      },
+      "whats_broken": "Subway Surfers sent the kids’ safety flag OFF and Unity LevelPlay labeled the session adult, letting Unity Ads serve SpinQuest.",
+      "who_is_responsible": "Primary Blame: Subway Surfers (SYBO Games) & Unity LevelPlay · Ad Network: Unity Ads via kayzen.io · Advertiser: SpinQuest",
+      "why_it_happened": "Decrypted traffic shows Subway Surfers routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
+    },
+    {
       "ad_network": "AppLovin Exchange",
       "adomain": "",
       "advertiser": {
@@ -26834,7 +26924,7 @@
           "receipt_file": "android_appinventor.ai_vedantjoshi006.STEM_Tinkering_Lab.json",
           "store_age_rating": "Everyone",
           "store_id": "appinventor.ai_vedantjoshi006.STEM_Tinkering_Lab",
-          "verified_chains": 8
+          "verified_chains": 7
         }
       ],
       "blame_owner": "STEM Tinkering Lab & Google",
@@ -26896,7 +26986,7 @@
       "technical_proof": {
         "creative_sha256": "4910aa8a475cbc8e3a3640acf27b16c65054bc692d0634d3c6e51d31534e1795",
         "verification_method": "Virtualized device screen capture + Stage 1/2 byte-identical pipe receipt",
-        "verified_chains_count": 8
+        "verified_chains_count": 7
       },
       "whats_broken": "STEM Tinkering Lab did not enforce a working kids’ safety flag on its Google ad slot.",
       "who_is_responsible": "App: STEM Tinkering Lab (Vedant Joshi) · Ad Broker: Google · Advertiser: Unknown Brand",
@@ -26919,7 +27009,7 @@
           "receipt_file": "android_appinventor.ai_vedantjoshi006.STEM_Tinkering_Lab.json",
           "store_age_rating": "Everyone",
           "store_id": "appinventor.ai_vedantjoshi006.STEM_Tinkering_Lab",
-          "verified_chains": 8
+          "verified_chains": 7
         }
       ],
       "blame_owner": "STEM Tinkering Lab & Google",
@@ -26981,7 +27071,7 @@
       "technical_proof": {
         "creative_sha256": "96f60399e2c7ecb5cb3f19a10d6a428dff6519d035c7e8ad8b09dcf3da9a5a01",
         "verification_method": "Virtualized device screen capture + Stage 1/2 byte-identical pipe receipt",
-        "verified_chains_count": 8
+        "verified_chains_count": 7
       },
       "whats_broken": "STEM Tinkering Lab did not enforce a working kids’ safety flag on its Google ad slot.",
       "who_is_responsible": "App: STEM Tinkering Lab (Vedant Joshi) · Ad Broker: Google · Advertiser: Unknown Product",
@@ -27004,7 +27094,7 @@
           "receipt_file": "android_appinventor.ai_vedantjoshi006.STEM_Tinkering_Lab.json",
           "store_age_rating": "Everyone",
           "store_id": "appinventor.ai_vedantjoshi006.STEM_Tinkering_Lab",
-          "verified_chains": 8
+          "verified_chains": 7
         }
       ],
       "blame_owner": "STEM Tinkering Lab & Google",
@@ -27066,7 +27156,7 @@
       "technical_proof": {
         "creative_sha256": "80357edc06685c11357de4e8a1871e8fd66d1326a906e5e95b5f0917ffd021b4",
         "verification_method": "Virtualized device screen capture + Stage 1/2 byte-identical pipe receipt",
-        "verified_chains_count": 8
+        "verified_chains_count": 7
       },
       "whats_broken": "STEM Tinkering Lab did not enforce a working kids’ safety flag on its Google ad slot.",
       "who_is_responsible": "App: STEM Tinkering Lab (Vedant Joshi) · Ad Broker: Google · Advertiser: YouTube",
@@ -29185,91 +29275,6 @@
       "whats_broken": "Meowdoku: Brain Puzzle Games, Block Blast！, and 5 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let AppLovin Direct (Axon) buy the slot for New Policy 2026 Bait.",
       "who_is_responsible": "Primary Blame: AppLovin Exchange & AppLovin Direct (Axon) · Host App: Meowdoku: Brain Puzzle Games, Block Blast！, and 5 more (Flow Studio, Grand Games; AppLovin SDK v13) · Advertiser: New Policy 2026 Bait",
       "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, AppLovin Direct (Axon) won New Policy 2026 Bait (~$11.82 CPM)."
-    },
-    {
-      "ad_network": "Moloco",
-      "advertiser": {
-        "brand": "myCashery",
-        "domain": null,
-        "raw_brand": "myCashery",
-        "subtitle": null
-      },
-      "apps": [
-        {
-          "app_title": "Beat Drum - Real Easy Drum",
-          "icon": "img/apps/store1k/android__beat.drum.real.easy.drum.set.webp",
-          "platform": "android",
-          "publisher": "AVA GAMES",
-          "receipt_file": "android_beat.drum.real.easy.drum.set.json",
-          "store_age_rating": "Everyone",
-          "store_id": "beat.drum.real.easy.drum.set",
-          "verified_chains": 25
-        }
-      ],
-      "blame_owner": "Beat Drum - Real Easy Drum & Moloco",
-      "brand": "myCashery",
-      "buyer_dsp": null,
-      "byte_verified": true,
-      "capture_channel": "virtualized_in_game",
-      "card_id": "virt_1b3aa4f5f00e",
-      "category_id": "A13_deceptive_scam",
-      "category_label": "Slot Cash Lure",
-      "coppa_fault_class": "false_or_missing_flag_by_app",
-      "coppa_signal_badge": "Safety Guardrail Broken",
-      "delivery": {
-        "buyer_dsp": null,
-        "cpm_usd": null,
-        "exchange": "Moloco",
-        "exchange_short": "Moloco",
-        "mediation": null,
-        "route_tokens": [
-          "Moloco"
-        ]
-      },
-      "failure": {
-        "code": "GUARDRAIL_BROKEN",
-        "fault_class": "false_or_missing_flag_by_app",
-        "known_issue_id": "KI-003",
-        "known_issue_label": "Known Issue #3 · Google AdMob Child Flags & Tracker Leaks",
-        "responsible_short": "AVA GAMES + Moloco",
-        "short_label": "Child-safety flag missing",
-        "story_slug": "story-003-toddler-apps-google-admob-child-flags",
-        "wire_fact": "No child-directed flag on wire"
-      },
-      "harm": {
-        "age_gate": "17+",
-        "category_id": "A13_deceptive_scam",
-        "domain_id": "gambling",
-        "domain_label": "Gambling & Casinos",
-        "domain_short_label": "Gambling",
-        "severity": "critical",
-        "tone": "crimson",
-        "type_id": "slot_cash_lure",
-        "type_label": "Slot Cash Lure"
-      },
-      "headline": "myCashery (17+ Slot Cash Lure) in Beat Drum - Real Easy Drum",
-      "image_path": "img/creatives/1b3aa4f5f00e578da576623e93d1431d184ca54152552c496f13fa0edfd40c26.jpg",
-      "known_issue_id": "KI-003",
-      "known_issue_label": "Known Issue #3 · Google AdMob Child Flags & Tracker Leaks",
-      "media": {
-        "aspect_ratio": 0.56,
-        "height": 1280,
-        "shape": "portrait",
-        "width": 720
-      },
-      "observed_cpm_usd": null,
-      "provenance_label": "In-Game Capture",
-      "raw_brand": "myCashery",
-      "sha256": "1b3aa4f5f00e578da576623e93d1431d184ca54152552c496f13fa0edfd40c26",
-      "story_slug": "story-003-toddler-apps-google-admob-child-flags",
-      "technical_proof": {
-        "creative_sha256": "1b3aa4f5f00e578da576623e93d1431d184ca54152552c496f13fa0edfd40c26",
-        "verification_method": "Virtualized device screen capture + Stage 1/2 byte-identical pipe receipt",
-        "verified_chains_count": 25
-      },
-      "whats_broken": "Beat Drum - Real Easy Drum did not enforce a working kids’ safety flag on its Moloco ad slot.",
-      "who_is_responsible": "App: Beat Drum - Real Easy Drum (AVA GAMES) · Ad Broker: Moloco · Advertiser: myCashery",
-      "why_it_happened": "An automated ad auction delivered myCashery (slot cash lure) inside Beat Drum - Real Easy Drum."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -32807,7 +32812,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "jampp.com",
-        "cpm_usd": 0.0486,
+        "cpm_usd": 0.0532,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -32849,7 +32854,7 @@
         "width": 640
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.0486,
+      "observed_cpm_usd": 0.0532,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Sezzle",
       "sha256": "b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2",
@@ -32857,8 +32862,8 @@
       "technical_proof": {
         "creative_id": "6860555",
         "creative_sha256": "b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2",
-        "reproduced_utc": "2026-12-15T05:25:05Z",
-        "response_sha256": "d58f6874e62de3877cabce01b929cec0408878d7ed0acfb3031230528d447d9e",
+        "reproduced_utc": "2026-12-15T06:19:38Z",
+        "response_sha256": "e001e94d26aa1360dbc6e2982708104ea8646604c426e952036108719a34bc60",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
       "whats_broken": "Smash Fest! and Meowdoku: Brain Puzzle Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let jampp.com buy the slot for Sezzle.",
@@ -36610,7 +36615,7 @@
           "receipt_file": "android_com.ministone.game.risingsuperchef2.json",
           "store_age_rating": "Everyone",
           "store_id": "com.ministone.game.risingsuperchef2",
-          "verified_chains": 23
+          "verified_chains": 25
         },
         {
           "app_title": "Drum Kit Music Games Simulator",
@@ -37304,7 +37309,7 @@
           "receipt_file": "android_com.ministone.game.risingsuperchef2.json",
           "store_age_rating": "Everyone",
           "store_id": "com.ministone.game.risingsuperchef2",
-          "verified_chains": 23
+          "verified_chains": 25
         },
         {
           "app_title": "Cooking Rage - Restaurant Game",
@@ -37856,7 +37861,7 @@
           "receipt_file": "android_com.ministone.game.risingsuperchef2.json",
           "store_age_rating": "Everyone",
           "store_id": "com.ministone.game.risingsuperchef2",
-          "verified_chains": 23
+          "verified_chains": 25
         },
         {
           "app_title": "Fidget Toys Trading・Pop It 3D",
@@ -38318,7 +38323,7 @@
           "receipt_file": "android_com.ministone.game.risingsuperchef2.json",
           "store_age_rating": "Everyone",
           "store_id": "com.ministone.game.risingsuperchef2",
-          "verified_chains": 23
+          "verified_chains": 25
         },
         {
           "app_title": "Fidget Toys Trading・Pop It 3D",
@@ -38604,7 +38609,7 @@
           "receipt_file": "android_com.ministone.game.risingsuperchef2.json",
           "store_age_rating": "Everyone",
           "store_id": "com.ministone.game.risingsuperchef2",
-          "verified_chains": 23
+          "verified_chains": 25
         },
         {
           "app_title": "Fidget Toys Trading・Pop It 3D",
@@ -39001,7 +39006,7 @@
           "receipt_file": "android_com.ministone.game.risingsuperchef2.json",
           "store_age_rating": "Everyone",
           "store_id": "com.ministone.game.risingsuperchef2",
-          "verified_chains": 23
+          "verified_chains": 25
         },
         {
           "app_title": "Drum Kit Music Games Simulator",
@@ -39257,7 +39262,7 @@
           "receipt_file": "android_com.ministone.game.risingsuperchef2.json",
           "store_age_rating": "Everyone",
           "store_id": "com.ministone.game.risingsuperchef2",
-          "verified_chains": 23
+          "verified_chains": 25
         },
         {
           "app_title": "Eye Color Mix",
@@ -39463,7 +39468,7 @@
           "receipt_file": "android_com.ministone.game.risingsuperchef2.json",
           "store_age_rating": "Everyone",
           "store_id": "com.ministone.game.risingsuperchef2",
-          "verified_chains": 23
+          "verified_chains": 25
         },
         {
           "app_title": "Fidget Toys Trading・Pop It 3D",
@@ -39689,7 +39694,7 @@
           "receipt_file": "android_com.ministone.game.risingsuperchef2.json",
           "store_age_rating": "Everyone",
           "store_id": "com.ministone.game.risingsuperchef2",
-          "verified_chains": 23
+          "verified_chains": 25
         },
         {
           "app_title": "Fidget Toys Trading・Pop It 3D",
@@ -39925,7 +39930,7 @@
           "receipt_file": "android_com.ministone.game.risingsuperchef2.json",
           "store_age_rating": "Everyone",
           "store_id": "com.ministone.game.risingsuperchef2",
-          "verified_chains": 23
+          "verified_chains": 25
         },
         {
           "app_title": "Fidget Toys Trading・Pop It 3D",
@@ -40603,7 +40608,7 @@
           "receipt_file": "android_com.ministone.game.risingsuperchef2.json",
           "store_age_rating": "Everyone",
           "store_id": "com.ministone.game.risingsuperchef2",
-          "verified_chains": 23
+          "verified_chains": 25
         },
         {
           "app_title": "Cooking Rage - Restaurant Game",
@@ -41507,7 +41512,7 @@
           "receipt_file": "android_com.ministone.game.risingsuperchef2.json",
           "store_age_rating": "Everyone",
           "store_id": "com.ministone.game.risingsuperchef2",
-          "verified_chains": 23
+          "verified_chains": 25
         },
         {
           "app_title": "Fidget Toys Trading・Pop It 3D",
@@ -41743,7 +41748,7 @@
           "receipt_file": "android_com.ministone.game.risingsuperchef2.json",
           "store_age_rating": "Everyone",
           "store_id": "com.ministone.game.risingsuperchef2",
-          "verified_chains": 23
+          "verified_chains": 25
         },
         {
           "app_title": "Drum Kit Music Games Simulator",
@@ -41989,7 +41994,7 @@
           "receipt_file": "android_com.ministone.game.risingsuperchef2.json",
           "store_age_rating": "Everyone",
           "store_id": "com.ministone.game.risingsuperchef2",
-          "verified_chains": 23
+          "verified_chains": 25
         },
         {
           "app_title": "Hello Kitty Friends",
@@ -42853,7 +42858,7 @@
           "receipt_file": "android_com.ministone.game.risingsuperchef2.json",
           "store_age_rating": "Everyone",
           "store_id": "com.ministone.game.risingsuperchef2",
-          "verified_chains": 23
+          "verified_chains": 25
         },
         {
           "app_title": "Drum Kit Music Games Simulator",
@@ -43079,7 +43084,7 @@
           "receipt_file": "android_com.ministone.game.risingsuperchef2.json",
           "store_age_rating": "Everyone",
           "store_id": "com.ministone.game.risingsuperchef2",
-          "verified_chains": 23
+          "verified_chains": 25
         },
         {
           "app_title": "My Cruise: Idle ship Tycoon",
@@ -43325,7 +43330,7 @@
           "receipt_file": "android_com.ministone.game.risingsuperchef2.json",
           "store_age_rating": "Everyone",
           "store_id": "com.ministone.game.risingsuperchef2",
-          "verified_chains": 23
+          "verified_chains": 25
         },
         {
           "app_title": "Eye Color Mix",
@@ -43521,7 +43526,7 @@
           "receipt_file": "android_com.ministone.game.risingsuperchef2.json",
           "store_age_rating": "Everyone",
           "store_id": "com.ministone.game.risingsuperchef2",
-          "verified_chains": 23
+          "verified_chains": 25
         },
         {
           "app_title": "Fidget Toys Trading・Pop It 3D",
@@ -43777,7 +43782,7 @@
           "receipt_file": "android_com.ministone.game.risingsuperchef2.json",
           "store_age_rating": "Everyone",
           "store_id": "com.ministone.game.risingsuperchef2",
-          "verified_chains": 23
+          "verified_chains": 25
         },
         {
           "app_title": "BrainGain - Brain Training",
@@ -43983,7 +43988,7 @@
           "receipt_file": "android_com.ministone.game.risingsuperchef2.json",
           "store_age_rating": "Everyone",
           "store_id": "com.ministone.game.risingsuperchef2",
-          "verified_chains": 23
+          "verified_chains": 25
         },
         {
           "app_title": "Drum Kit Music Games Simulator",
@@ -44279,7 +44284,7 @@
           "receipt_file": "android_com.ministone.game.risingsuperchef2.json",
           "store_age_rating": "Everyone",
           "store_id": "com.ministone.game.risingsuperchef2",
-          "verified_chains": 23
+          "verified_chains": 25
         },
         {
           "app_title": "Baking Games: Cooking Games",
@@ -44505,7 +44510,7 @@
           "receipt_file": "android_com.ministone.game.risingsuperchef2.json",
           "store_age_rating": "Everyone",
           "store_id": "com.ministone.game.risingsuperchef2",
-          "verified_chains": 23
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & liftoff.io (shared with SDK v13 app)",
@@ -45821,7 +45826,7 @@
           "receipt_file": "android_com.ministone.game.risingsuperchef2.json",
           "store_age_rating": "Everyone",
           "store_id": "com.ministone.game.risingsuperchef2",
-          "verified_chains": 23
+          "verified_chains": 25
         },
         {
           "app_title": "I Can Paint - Art your way",
@@ -47501,7 +47506,7 @@
           "receipt_file": "android_com.ministone.game.risingsuperchef2.json",
           "store_age_rating": "Everyone",
           "store_id": "com.ministone.game.risingsuperchef2",
-          "verified_chains": 23
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & google_admob_gma (shared with SDK v13 app)",
@@ -47946,7 +47951,7 @@
           "receipt_file": "android_com.ministone.game.risingsuperchef2.json",
           "store_age_rating": "Everyone",
           "store_id": "com.ministone.game.risingsuperchef2",
-          "verified_chains": 23
+          "verified_chains": 25
         },
         {
           "app_title": "Fidget Toys Trading・Pop It 3D",
@@ -48772,6 +48777,94 @@
     {
       "ad_network": "Google",
       "advertiser": {
+        "brand": "Facebook",
+        "domain": null,
+        "raw_brand": "Facebook",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Subway Surfers",
+          "icon": "img/apps/store1k/android__com.kiloo.subwaysurf.webp",
+          "platform": "android",
+          "publisher": "SYBO Games",
+          "receipt_file": "android_com.kiloo.subwaysurf.json",
+          "store_age_rating": "Everyone 10+",
+          "store_id": "com.kiloo.subwaysurf",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "Subway Surfers (SYBO Games) & Unity LevelPlay",
+      "brand": "Facebook",
+      "buyer_dsp": null,
+      "byte_verified": true,
+      "capture_channel": "virtualized_in_game",
+      "card_id": "virt_4554fb033329",
+      "category_id": "A9_inappropriate_media",
+      "category_label": "Social Network",
+      "coppa_fault_class": "false_flag_and_mediation_override",
+      "coppa_signal_badge": "Kids’ Flag OFF · Labeled Adult",
+      "delivery": {
+        "buyer_dsp": null,
+        "cpm_usd": null,
+        "exchange": "Google",
+        "exchange_short": "Google",
+        "mediation": "Unity LevelPlay",
+        "route_tokens": [
+          "LevelPlay",
+          "Google"
+        ]
+      },
+      "failure": {
+        "code": "FLAG_OFF_ADULT_ROUTE",
+        "fault_class": "false_flag_and_mediation_override",
+        "known_issue_id": "KI-002",
+        "known_issue_label": "Known Issue #2 · Unity LevelPlay Adult Override",
+        "responsible_short": "SYBO Games + Unity LevelPlay",
+        "short_label": "Kids’ flag OFF · routed as adult",
+        "story_slug": "story-002-unity-levelplay-non-coppa-routing",
+        "wire_fact": "coppa=false · 70/70 NON-COPPA"
+      },
+      "harm": {
+        "age_gate": "13+",
+        "category_id": "A9_inappropriate_media",
+        "domain_id": "social",
+        "domain_label": "13+ Social & Media",
+        "domain_short_label": "13+ Social",
+        "severity": "elevated",
+        "tone": "blue",
+        "type_id": "social_network",
+        "type_label": "Social Network"
+      },
+      "headline": "Facebook (13+ Social Network) in Subway Surfers",
+      "image_path": "img/creatives/4554fb033329a7a0dbfc5a833bd5efbc039b93ea16eba79b55b35f359c855a96.jpg",
+      "known_issue_id": "KI-002",
+      "known_issue_label": "Known Issue #2 · Unity LevelPlay Adult Override",
+      "media": {
+        "aspect_ratio": 1.78,
+        "height": 360,
+        "shape": "landscape",
+        "width": 640
+      },
+      "observed_cpm_usd": null,
+      "provenance_label": "In-Game Capture",
+      "raw_brand": "Facebook",
+      "sha256": "4554fb033329a7a0dbfc5a833bd5efbc039b93ea16eba79b55b35f359c855a96",
+      "story_slug": "story-002-unity-levelplay-non-coppa-routing",
+      "technical_proof": {
+        "cdn_host": "rr1---sn-avobhvou-4oal.googlevideo.com",
+        "cdn_resolution_proof": "same-session googleads.g.doubleclick.net/mads/gma VAST delivering googlevideo.com/videoplayback",
+        "creative_sha256": "4554fb033329a7a0dbfc5a833bd5efbc039b93ea16eba79b55b35f359c855a96",
+        "verification_method": "Virtualized device screen capture + Stage 1/2 byte-identical pipe receipt",
+        "verified_chains_count": 25
+      },
+      "whats_broken": "Subway Surfers sent the kids’ safety flag OFF and Unity LevelPlay labeled the session adult, letting Google serve Facebook.",
+      "who_is_responsible": "Primary Blame: Subway Surfers (SYBO Games) & Unity LevelPlay · Ad Network: Google · Advertiser: Facebook",
+      "why_it_happened": "Decrypted traffic shows Subway Surfers routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
+    },
+    {
+      "ad_network": "Google",
+      "advertiser": {
         "brand": "Meta Reels",
         "domain": null,
         "raw_brand": "Reels",
@@ -48905,9 +48998,19 @@
           "store_age_rating": "Everyone",
           "store_id": "and.lihuhu.woober",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Gacha Club",
+          "icon": "img/apps/store1k/android__air.com.lunime.gachaclub.webp",
+          "platform": "android",
+          "publisher": "Lunime",
+          "receipt_file": "android_air.com.lunime.gachaclub.json",
+          "store_age_rating": "Everyone 10+",
+          "store_id": "air.com.lunime.gachaclub",
+          "verified_chains": 25
         }
       ],
-      "blame_owner": "Subway Surfers, City Firefighter Heroes 3D, and 2 more (Emergency Games, LIHUHU PTE. LTD.) & Unity LevelPlay",
+      "blame_owner": "Subway Surfers, City Firefighter Heroes 3D, and 3 more (Emergency Games, LIHUHU PTE. LTD.) & Unity LevelPlay",
       "brand": "TikTok",
       "buyer_dsp": null,
       "byte_verified": true,
@@ -48949,7 +49052,7 @@
         "type_id": "social_shopping",
         "type_label": "Social & Shopping"
       },
-      "headline": "TikTok (13+ Social & Shopping) in Subway Surfers, City Firefighter Heroes 3D, and 2 more",
+      "headline": "TikTok (13+ Social & Shopping) in Subway Surfers, City Firefighter Heroes 3D, and 3 more",
       "image_path": "img/creatives/b6099bca7ee95b0f9b93abb709da6dcfbff3032f17e7972f82e0be1c875caa90.jpg",
       "known_issue_id": "KI-002",
       "known_issue_label": "Known Issue #2 · Unity LevelPlay Adult Override",
@@ -48967,11 +49070,11 @@
       "technical_proof": {
         "creative_sha256": "b6099bca7ee95b0f9b93abb709da6dcfbff3032f17e7972f82e0be1c875caa90",
         "verification_method": "Virtualized device screen capture + Stage 1/2 byte-identical pipe receipt",
-        "verified_chains_count": 100
+        "verified_chains_count": 125
       },
-      "whats_broken": "Subway Surfers, City Firefighter Heroes 3D, and 2 more sent the kids’ safety flag OFF and Unity LevelPlay labeled the session adult, letting Liftoff serve TikTok.",
-      "who_is_responsible": "Primary Blame: Subway Surfers, City Firefighter Heroes 3D, and 2 more (Emergency Games, LIHUHU PTE. LTD.) & Unity LevelPlay · Ad Network: Liftoff · Advertiser: TikTok",
-      "why_it_happened": "Decrypted traffic shows Subway Surfers, City Firefighter Heroes 3D, and 2 more routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
+      "whats_broken": "Subway Surfers, City Firefighter Heroes 3D, and 3 more sent the kids’ safety flag OFF and Unity LevelPlay labeled the session adult, letting Liftoff serve TikTok.",
+      "who_is_responsible": "Primary Blame: Subway Surfers, City Firefighter Heroes 3D, and 3 more (Emergency Games, LIHUHU PTE. LTD.) & Unity LevelPlay · Ad Network: Liftoff · Advertiser: TikTok",
+      "why_it_happened": "Decrypted traffic shows Subway Surfers, City Firefighter Heroes 3D, and 3 more routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
     },
     {
       "ad_network": "Moloco",
@@ -49176,16 +49279,16 @@
       "why_it_happened": "Decrypted traffic shows Subway Surfers, City Firefighter Heroes 3D, and 2 more routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
     }
   ],
-  "generated_utc": "2026-12-15T05:28:28Z",
+  "generated_utc": "2026-12-15T06:23:55Z",
   "policy": "verify_it_or_out_byte_for_byte",
   "schema": "kidadlens-reconciled-public-cards/2",
   "summary": {
     "distinct_apps_affected": 58,
     "newly_caught_stage2_cards": 390,
     "programmatic_byte_verified_cards": 393,
-    "quarantined_unverified_cards": 61,
-    "total_published_cards": 414,
-    "virtualized_in_game_cards": 21
+    "quarantined_unverified_cards": 72,
+    "total_published_cards": 415,
+    "virtualized_in_game_cards": 22
   },
   "taxonomy": {
     "harm_domains": [
@@ -49218,7 +49321,7 @@
         "tone": "plum"
       },
       {
-        "count": 81,
+        "count": 82,
         "id": "social",
         "label": "13+ Social & Media",
         "short_label": "13+ Social",
@@ -49233,13 +49336,13 @@
         "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
       },
       {
-        "count": 8,
+        "count": 10,
         "id": "KI-002",
         "label": "Kids’ flag OFF · routed as adult",
         "story_slug": "story-002-unity-levelplay-non-coppa-routing"
       },
       {
-        "count": 13,
+        "count": 12,
         "id": "KI-003",
         "label": "Child-safety flag missing",
         "story_slug": "story-003-toddler-apps-google-admob-child-flags"
