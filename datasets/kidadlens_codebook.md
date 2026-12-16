@@ -2,7 +2,7 @@
 
 - **Institution:** University of Colorado Boulder, College of Communication, Media, Design and Information (CMDI), Department of Advertising, Public Relations and Design (APRD)
 - **Principal Investigator:** Dr. Chris J. Vargo · **Doctoral Researcher:** Md Shahedur Rahman
-- **Updated (UTC):** 2026-12-16T06:28:29Z
+- **Updated (UTC):** 2026-12-16T08:30:26Z
 - **Public Portal:** https://chrisjvargo.com/kidadlens/
 - **License:** Creative Commons Attribution 4.0 International (CC BY 4.0) — attribution required; zero commercial ad-targeting or profiling resale.
 
@@ -17,12 +17,12 @@ No individual impression data are released. Like Pew Research Center's public-us
 ## Sampling & Coverage Summary
 
 - **Colorado 3-Tier Coverage Model:** Tier 1 (25,000+ Colorado installs, audited monthly), Tier 2 (active Colorado titles, audited quarterly and on version update), Tier 3 (long-tail monthly probability-proportional-to-size sample).
-- **Current Measured Colorado Kids' App Exposure Coverage:** 86.74%
+- **Current Measured Colorado Kids' App Exposure Coverage:** 86.73%
 - **Verification Standard (Verify-It-or-Out):** Every harmful creative published in `kidadlens_verified_findings.csv` is byte-verified in controlled University of Colorado Boulder test runs and linked to its reproducible network delivery path.
 
 ## Dataset Files & Variable Definitions
 
-1. **`kidadlens_verified_findings.csv` / `.json`** (545 rows)
+1. **`kidadlens_verified_findings.csv` / `.json`** (547 rows)
    - `card_id`: Stable KidAdLens identifier for a unique verified creative.
    - `known_issue_id`: Systemic investigation grouping (`KI-001` AppLovin MAX/Exchange, `KI-002` Unity LevelPlay/Kayzen, `KI-003` Google AdMob/Toddler Apps).
    - `harm_domain`, `category`, `age_gate`, `severity`: Standardized child-appropriateness classification.

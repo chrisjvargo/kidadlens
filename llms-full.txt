@@ -1,9 +1,9 @@
 # KidAdLens — University of Colorado Boulder (CMDI / APRD)
 
-> Independent, zero-industry-funding research monitoring what ads show up inside children’s mobile games across Google Play and the Apple App Store (545 byte-verified inappropriate ad captures across 61 kids’ apps, 6 published systemic investigations).
+> Independent, zero-industry-funding research monitoring what ads show up inside children’s mobile games across Google Play and the Apple App Store (547 byte-verified inappropriate ad captures across 61 kids’ apps, 6 published systemic investigations).
 
 ## Primary Public Pages
-- [Verified Inappropriate Ad Findings](https://chrisjvargo.com/kidadlens/index.html): Gallery of 545 byte-verified gambling, casino, alcohol, cannabis, loan, and explicit ads caught inside kids’ games.
+- [Verified Inappropriate Ad Findings](https://chrisjvargo.com/kidadlens/index.html): Gallery of 547 byte-verified gambling, casino, alcohol, cannabis, loan, and explicit ads caught inside kids’ games.
 - [Investigative Stories #1–#6](https://chrisjvargo.com/kidadlens/stories.html): Six deep-dive reports on AppLovin Exchange (KI-001), Unity LevelPlay (KI-002), Google AdMob (KI-003), Big-3 Buyer DSPs (KI-004), Sweepstakes/Crypto/THC (KI-005), and Shadow Identity, CPA GPC & Dark UX (KI-006).
 - [Kids’ App Store Health Map](https://chrisjvargo.com/kidadlens/app-stores.html): Side-by-side audit comparing Google Play and Apple App Store kids’ apps.
 - [Verified Safe Free Kids’ Apps](https://chrisjvargo.com/kidadlens/safe-apps.html): Free kids’ apps that cleared 2,000+ clean ad reviews and child-privacy checks.
@@ -118,17 +118,17 @@ Ad exchanges cannot rely on advertisers self-declaring 'social gaming' or 'hemp 
 ### Story #6 (KI-006): Inside the Shadow Ad Stack: Fake Identity IDs, Ignored Opt-Outs, and Dark Patterns
 URL: https://chrisjvargo.com/kidadlens/stories.html#story-006-manufactured-identity-gpc-defiance-dark-patterns
 
-We want to release today information based on our research. In studying 4,737,708 network transactions across 57,275 cookieless, never-authenticated mobile and web probes (strictly separating in-app kids’ games from web companion sites), we have noticed that adtech stacks manufacture 44,568 person-level identity assertions without login, 164 of 460 paired sites ignore Colorado’s Global Privacy Control opt-out, and mobile SDKs stack 2,533 overlapping in-app ad layers. As a result we are asking you to turn on GPC, notify Colorado’s Attorney General, and submit device screenshots only, never photos of kids.
+We want to release today information based on our research. In studying 4,764,789 network transactions across 57,734 cookieless, never-authenticated mobile and web probes (strictly separating in-app kids’ games from web companion sites), we have noticed that adtech stacks manufacture 44,570 person-level identity assertions without login, 164 of 460 paired sites ignore Colorado’s Global Privacy Control opt-out, and mobile SDKs stack 2,551 overlapping in-app ad layers. As a result we are asking you to turn on GPC, notify Colorado’s Attorney General, and submit device screenshots only, never photos of kids.
 
 #### Identity Graphs Fabricated Without a Login
-Even when our lab browsers and devices start completely blank—zero accounts, zero cookies, zero emails—adtech intermediaries inject 44,568 OpenRTB person-level (atype=3) identity assertions, including 34,334 probabilistic inferences (mm=5) and 32,264 declared matches (mm=3) across 1,175 end-to-end chains.
+Even when our lab browsers and devices start completely blank—zero accounts, zero cookies, zero emails—adtech intermediaries inject 44,570 OpenRTB person-level (atype=3) identity assertions, including 34,336 probabilistic inferences (mm=5) and 32,282 declared matches (mm=3) across 1,175 end-to-end chains.
 Top web-benchmark asserters include yahoo.com, uidapi.com (inserted via optable.co and matched by mediawallah.com and truedata.co), and criteo-hemapi.com. Crucially, our audit recorded zero hashed emails and zero unearned TCF consent bits on blank probes—proving we report measured zeros alongside violations.
 
 #### Colorado Privacy Act Global Privacy Control Defiance
 Colorado law requires websites to honor universal Global Privacy Control (GPC=1) opt-outs. Across 460 paired web tests from Colorado vantages (Wilcoxon p=0.0), 164 sites ignored GPC outright—including 149 kids’ app developer websites—and 5 recorded opt-out while keeping persistent IDs, while only 11 stopped ad auctions.
 
 #### In-App Dark-Pattern UX and Offshore Telemetry
-Inside mobile kids’ apps (reported strictly separately from web probes), KidAdLens verified 2,533 overlapping stacked ad layers across Google AdMob, AppLovin, Unity Ads, and Vungle, 323 invisible click shields, and 1,388 mobile close-button geometry audits. Across all 4,737,708 transactions, 171,271 (3.62%) traversed 45 non-US countries.
+Inside mobile kids’ apps (reported strictly separately from web probes), KidAdLens verified 2,551 overlapping stacked ad layers across Google AdMob, AppLovin, Unity Ads, and Vungle, 325 invisible click shields, and 1,390 mobile close-button geometry audits. Across all 4,764,789 transactions, 171,749 (3.61%) traversed 45 non-US countries.
 
 ## Common Questions Parents Ask (FAQ)
 
