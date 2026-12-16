@@ -1,0 +1,101 @@
+{
+  "schema": "kidadlens-social-feed/1",
+  "generated_utc": "2026-12-16T22:39:59Z",
+  "platforms": [
+    {
+      "id": "tiktok",
+      "label": "TikTok",
+      "age_band": "13+",
+      "account_label": "CU Boulder lab research account",
+      "status": "instrumentation in progress"
+    },
+    {
+      "id": "instagram",
+      "label": "Instagram",
+      "age_band": "13+",
+      "account_label": "CU Boulder lab research account",
+      "status": "instrumentation in progress"
+    }
+  ],
+  "summary": {
+    "ads_seen": 0,
+    "replay_fills": 0,
+    "unique_advertisers": 0,
+    "categories": 0,
+    "code_findings": 0
+  },
+  "cards": [],
+  "code_findings": [],
+  "measured_zeros": [
+    {
+      "platform": "tiktok",
+      "surface": "in-feed ad creatives",
+      "statement": "No verified ad creatives observed inside TikTok on the CU Boulder lab research account — a measured zero from 0 lab-account sessions and 0 ad-call rows scanned so far. A zero is evidence, not a clean verdict."
+    },
+    {
+      "platform": "tiktok",
+      "surface": "COPPA code findings",
+      "statement": "No COPPA code findings published for TikTok yet — the binary code audit of its ad code paths is still in progress."
+    },
+    {
+      "platform": "instagram",
+      "surface": "in-feed ad creatives",
+      "statement": "No verified ad creatives observed inside Instagram on the CU Boulder lab research account — a measured zero from 0 lab-account sessions and 0 ad-call rows scanned so far. A zero is evidence, not a clean verdict."
+    },
+    {
+      "platform": "instagram",
+      "surface": "COPPA code findings",
+      "statement": "No COPPA code findings published for Instagram yet — the binary code audit of its ad code paths is still in progress."
+    },
+    {
+      "platform": "both",
+      "surface": "reproduced ad calls",
+      "statement": "No duplicated ad calls have been reproduced yet from 0 lab-account sessions and 0 ad-call rows scanned so far. Any future row will read 'reproduced request, not a child impression'."
+    }
+  ],
+  "labels": {
+    "eyebrow": "Social Platform Ad Safety · Lab Research Account",
+    "account_note": "Every row on this page was observed by the CU Boulder lab's own adult research persona (CU Boulder lab research account) with a network inspection profile installed. TikTok and Instagram are 13+ social platforms — they are not kids' apps, no child account or device is involved, and nothing here joins the kids' app exhibits.",
+    "status_in_progress": "instrumentation in progress",
+    "account_label": "CU Boulder lab research account",
+    "tiers": {
+      "social:account-natural": "observed on the lab research account feed",
+      "stimulated:social-replay": "reproduced request, not a child impression",
+      "static_codebase": "found in the app's code"
+    },
+    "category_names": {
+      "gambling": "Gambling & betting ads",
+      "vaping": "Vaping & nicotine ads",
+      "alcohol": "Alcohol ads",
+      "dark_pattern": "Dark-pattern & click-bait ads",
+      "loan": "Payday & loan ads",
+      "other": "Other flagged ads"
+    },
+    "platforms_heading": "Platforms under lab study",
+    "chart_eyebrow": "Aggregate only",
+    "chart_title": "Ad categories observed on the lab research account",
+    "chart_headline": "No ad categories observed yet — every count below is a measured zero, not a clean verdict.",
+    "chart_source": "Source: KidAdLens, University of Colorado Boulder (CMDI / APRD) · Lab research account observations.",
+    "chart_footer": "Source: KidAdLens, University of Colorado Boulder (CMDI / APRD) · No individual impression data.",
+    "cards_heading": "Ads observed on the lab research account",
+    "cards_empty": "No verified ad creatives published yet. When an ad is confirmed by two evidence planes it appears here, image byte-verified, with its observation label.",
+    "findings_heading": "COPPA-relevant code findings",
+    "findings_empty": "No COPPA code findings published yet for these platforms — the binary code audit of their ad code paths is still in progress.",
+    "zeros_heading": "Measured zeros",
+    "zeros_note": "A measured zero is evidence: it states exactly what was scanned and found nothing, never a clean verdict.",
+    "replay_note": "reproduced request, not a child impression",
+    "static_note": "found in the app's code"
+  },
+  "sources": {
+    "coverage": {
+      "sessions": 0,
+      "flows_scanned": 0
+    },
+    "inputs_present": {
+      "social_creative_cards": false,
+      "social_corroborated_positives": false,
+      "deep_coppa_code_findings": true,
+      "social_capture_ledger": false
+    }
+  }
+}

@@ -1,0 +1,389 @@
+
+(function () {
+  "use strict";
+
+  var ROOT_ID = "soc-root";
+  var SVGNS = "http://www.w3.org/2000/svg";
+  var SCHEMA_ID = "kidadlens-social-feed/1";
+
+  function root() {
+    return document.getElementById(ROOT_ID);
+  }
+
+  function selfDelete() {
+    var el0 = root();
+    if (el0 && el0.parentNode) el0.parentNode.removeChild(el0);
+  }
+
+  function el(tag, cls, text) {
+    var node = document.createElement(tag);
+    if (cls) node.className = cls;
+    if (text != null) node.textContent = String(text);
+    return node;
+  }
+
+  function fmt(n) {
+    var v = Number(n || 0);
+    if (!isFinite(v)) v = 0;
+    return v.toLocaleString("en-US");
+  }
+
+  function isStr(v) {
+    return typeof v === "string" && v.length > 0;
+  }
+
+  function validDoc(d) {
+    if (!d || d.schema !== SCHEMA_ID) return false;
+    if (!Array.isArray(d.platforms) || d.platforms.length < 1) return false;
+    if (!Array.isArray(d.cards) || !Array.isArray(d.code_findings)) return false;
+    if (!Array.isArray(d.measured_zeros)) return false;
+    if (!d.summary || typeof d.summary !== "object") return false;
+    if (!d.labels || typeof d.labels !== "object") return false;
+    var L = d.labels;
+    if (!isStr(L.chart_footer) || !isStr(L.chart_title) || !isStr(L.account_note)) return false;
+    if (!L.tiers || typeof L.tiers !== "object") return false;
+    if (!L.category_names || typeof L.category_names !== "object") return false;
+    var okPlat = d.platforms.every(function (p) {
+      return p && isStr(p.id) && isStr(p.label) && isStr(p.status);
+    });
+    if (!okPlat) return false;
+    return d.cards.every(function (c) {
+      return c && isStr(c.card_id) && isStr(c.brand) && isStr(c.image_path) && !!L.tiers[c.tier];
+    });
+  }
+
+  function stampKpis(d) {
+    var s = d.summary;
+    var m = {
+      "soc-cards-count": s.ads_seen,
+      "soc-advertisers-count": s.unique_advertisers,
+      "soc-findings-count": s.code_findings
+    };
+    Object.keys(m).forEach(function (id) {
+      var node = document.getElementById(id);
+      if (node) node.textContent = fmt(m[id]);
+    });
+  }
+
+  function renderNote(d) {
+    var host = document.getElementById("soc-account-note");
+    if (host) {
+      host.textContent = "";
+      host.appendChild(el("p", "kl-lead", d.labels.account_note));
+    }
+    var strip = document.getElementById("soc-platforms");
+    if (!strip) return;
+    strip.textContent = "";
+    d.platforms.forEach(function (p) {
+      var card = el("div", "kl-ops-card");
+      card.appendChild(el("span", "kl-ops-val", p.label));
+      card.appendChild(el("span", "kl-ops-label", p.age_band ? p.label + " · " + p.age_band : p.label));
+      card.appendChild(el("span", "kl-ops-sub", p.status));
+      strip.appendChild(card);
+    });
+  }
+
+  function svgEl(tag, attrs) {
+    var node = document.createElementNS(SVGNS, tag);
+    if (attrs) {
+      Object.keys(attrs).forEach(function (k) {
+        node.setAttribute(k, String(attrs[k]));
+      });
+    }
+    return node;
+  }
+
+  function svgText(x, y, size, fill, anchor, weight) {
+    return svgEl("text", {
+      x: x, y: y, "font-size": size, fill: fill,
+      "text-anchor": anchor || "start",
+      "font-weight": weight || "400",
+      "font-family": "Roboto, 'Helvetica Neue', Arial, sans-serif"
+    });
+  }
+
+  function categoryCounts(d) {
+    var names = d.labels.category_names;
+    var counts = {};
+    Object.keys(names).forEach(function (k) {
+      counts[k] = 0;
+    });
+    d.cards.forEach(function (c) {
+      var k = c.category_id;
+      if (counts[k] === undefined) counts[k] = 0;
+      counts[k] += 1;
+    });
+    return counts;
+  }
+
+  function buildSvg(counts, names, titleText) {
+    var keys = Object.keys(names);
+    var rows = Math.max(keys.length, 1);
+    var h = 46 * rows + 64;
+    var svg = svgEl("svg", {
+      viewBox: "0 0 820 " + h,
+      "class": "kl-chart-svg",
+      role: "img",
+      "aria-label": titleText
+    });
+    var maxV = 0;
+    keys.forEach(function (k) {
+      maxV = Math.max(maxV, counts[k] || 0);
+    });
+    var scaleMax = Math.max(1, maxV);
+    keys.forEach(function (k, i) {
+      var y = 28 + i * 46;
+      var v = counts[k] || 0;
+      var w = Math.max(2, Math.round((620 * v) / scaleMax));
+      if (v > 0) {
+        svg.appendChild(svgEl("rect", { x: 240, y: y, width: w, height: 26, rx: 4, fill: "#b42318" }));
+      } else {
+        svg.appendChild(svgEl("rect", { x: 240, y: y, width: 2, height: 26, fill: "#e5e2d9" }));
+      }
+      var lab = svgText(24, y + 18, 15, "#111214");
+      lab.textContent = names[k];
+      svg.appendChild(lab);
+      var val = svgText(252, y + 18, 15, "#4b4f58", null, "700");
+      val.textContent = fmt(v);
+      svg.appendChild(val);
+    });
+    return svg;
+  }
+
+  function downloadBlob(name, blob) {
+    var url = URL.createObjectURL(blob);
+    var a = document.createElement("a");
+    a.href = url;
+    a.download = name;
+    document.body.appendChild(a);
+    a.click();
+    document.body.removeChild(a);
+    setTimeout(function () {
+      URL.revokeObjectURL(url);
+    }, 4000);
+  }
+
+  function standaloneSvg(svg) {
+    var clone = svg.cloneNode(true);
+    clone.setAttribute("xmlns", SVGNS);
+    clone.setAttribute("width", "820");
+    var src = new XMLSerializer().serializeToString(clone);
+    return '<?xml version="1.0" encoding="UTF-8"?>' + src;
+  }
+
+  function trayButton(action, label) {
+    var b = el("button", "kl-tray-btn", label);
+    b.type = "button";
+    b.setAttribute("data-action", action);
+    return b;
+  }
+
+  function csvFromCounts(counts) {
+    var lines = ["category,ads_observed"];
+    Object.keys(counts).forEach(function (k) {
+      lines.push('"' + String(k).replace(/"/g, '""') + '",' + counts[k]);
+    });
+    return lines.join("\n") + "\n";
+  }
+
+  function wireTray(card, svg, counts, d) {
+    var toast = el("div", "kl-chart-toast");
+    toast.setAttribute("aria-live", "polite");
+    toast.hidden = true;
+    card.appendChild(toast);
+    function flash(msg) {
+      toast.textContent = msg;
+      toast.hidden = false;
+      clearTimeout(toast._t);
+      toast._t = setTimeout(function () {
+        toast.hidden = true;
+      }, 2400);
+    }
+    card.querySelector('[data-action="svg"]').addEventListener("click", function () {
+      downloadBlob("kidadlens-social-chart.svg",
+        new Blob([standaloneSvg(svg)], { type: "image/svg+xml;charset=utf-8" }));
+      flash("SVG downloaded.");
+    });
+    card.querySelector('[data-action="png"]').addEventListener("click", function () {
+      var src = standaloneSvg(svg);
+      var img = new Image();
+      img.onload = function () {
+        var canvas = document.createElement("canvas");
+        canvas.width = 1640;
+        canvas.height = Math.round((img.height || 400) * 2);
+        var ctx = canvas.getContext("2d");
+        ctx.fillStyle = "#ffffff";
+        ctx.fillRect(0, 0, canvas.width, canvas.height);
+        ctx.drawImage(img, 0, 0, canvas.width, canvas.height);
+        canvas.toBlob(function (blob) {
+          if (blob) {
+            downloadBlob("kidadlens-social-chart.png", blob);
+            flash("PNG downloaded (2×).");
+          }
+        });
+      };
+      img.src = "data:image/svg+xml;charset=utf-8," + encodeURIComponent(src);
+    });
+    card.querySelector('[data-action="csv"]').addEventListener("click", function () {
+      downloadBlob("kidadlens-social-chart.csv",
+        new Blob([csvFromCounts(counts)], { type: "text/csv;charset=utf-8" }));
+      flash("CSV downloaded.");
+    });
+    card.querySelector('[data-action="cite"]').addEventListener("click", function () {
+      var cite = "KidAdLens, CU Boulder CMDI. " + d.labels.chart_title + ". " + window.location.href;
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(cite).then(function () {
+          flash("Citation copied.");
+        });
+      } else {
+        flash("KidAdLens CU Boulder");
+      }
+    });
+    card.querySelector('[data-action="share"]').addEventListener("click", function () {
+      var url = window.location.origin + window.location.pathname + "#soc-chart";
+      if (navigator.share) {
+        navigator.share({ title: d.labels.chart_title, url: url }).catch(function () {});
+      } else if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(url).then(function () {
+          flash("Chart link copied.");
+        });
+      }
+    });
+  }
+
+  function renderChart(d) {
+    var host = document.getElementById("soc-chart");
+    if (!host) return;
+    host.textContent = "";
+    var counts = categoryCounts(d);
+    var card = el("div", "kl-chart-card");
+    card.id = "soc-chart-card";
+    card.setAttribute("data-chart-id", "soc-chart");
+
+    var head = el("div", "kl-chart-head");
+    head.appendChild(el("span", "kl-eyebrow", d.labels.chart_eyebrow));
+    head.appendChild(el("h3", "kl-chart-title", d.labels.chart_title));
+    head.appendChild(el("p", "kl-chart-sub", d.labels.chart_headline));
+    card.appendChild(head);
+
+    var body = el("div", "kl-chart-body");
+    var svg = buildSvg(counts, d.labels.category_names, d.labels.chart_title);
+    body.appendChild(svg);
+    card.appendChild(body);
+
+    var foot = el("div", "kl-chart-foot");
+    foot.appendChild(el("p", "kl-chart-source", d.labels.chart_footer));
+    var tray = el("div", "kl-chart-tray");
+    tray.setAttribute("role", "group");
+    tray.setAttribute("aria-label", "Export chart");
+    tray.appendChild(trayButton("png", "PNG (2×)"));
+    tray.appendChild(trayButton("svg", "SVG"));
+    tray.appendChild(trayButton("csv", "CSV"));
+    tray.appendChild(trayButton("cite", "Copy Cite"));
+    tray.appendChild(trayButton("share", "Share"));
+    foot.appendChild(tray);
+    card.appendChild(foot);
+
+    host.appendChild(card);
+    wireTray(card, svg, counts, d);
+  }
+
+  function renderCards(d) {
+    var host = document.getElementById("soc-cards");
+    if (!host) return;
+    host.textContent = "";
+    if (!d.cards.length) {
+      host.appendChild(el("p", "kl-empty-state", d.labels.cards_empty));
+      return;
+    }
+    var grid = el("div", "kl-card-grid");
+    d.cards.forEach(function (c) {
+      var art = el("article", "kl-card");
+      var img = el("img", "kl-creative-img soc-card-media");
+      img.src = c.image_path;
+      img.loading = "lazy";
+      img.width = 360;
+      img.height = 640;
+      img.alt = c.brand + " — " + (d.labels.tiers[c.tier] || "");
+      art.appendChild(img);
+      art.appendChild(el("span", "kl-card-brand", c.brand));
+      art.appendChild(el("span", "kl-card-sub", d.labels.category_names[c.category_id] || ""));
+      art.appendChild(el("span", "kl-badge", d.labels.tiers[c.tier] || ""));
+      if (Array.isArray(c.apps) && c.apps.length) {
+        art.appendChild(el("span", "kl-note-caption", c.apps.join(", ")));
+      }
+      grid.appendChild(art);
+    });
+    host.appendChild(grid);
+  }
+
+  function renderFindings(d) {
+    var host = document.getElementById("soc-findings");
+    if (!host) return;
+    host.textContent = "";
+    if (!d.code_findings.length) {
+      host.appendChild(el("p", "kl-empty-state", d.labels.findings_empty));
+      return;
+    }
+    var list = el("ul", "kl-check-list");
+    d.code_findings.forEach(function (f) {
+      var li = el("li");
+      li.appendChild(el("strong", null, f.title));
+      li.appendChild(el("p", "kl-mb-1", f.plain_language));
+      var row = el("div", "kl-label-row");
+      row.appendChild(el("span", "kl-badge", d.labels.tiers[f.evidence_tier] || d.labels.static_note));
+      row.appendChild(el("span", "kl-note-caption", f.statute_hook));
+      li.appendChild(row);
+      list.appendChild(li);
+    });
+    host.appendChild(list);
+  }
+
+  function renderZeros(d) {
+    var host = document.getElementById("soc-zeros");
+    if (!host) return;
+    host.textContent = "";
+    host.appendChild(el("p", "kl-muted", d.labels.zeros_note));
+    var list = el("ul", "kl-check-list");
+    d.measured_zeros.forEach(function (z) {
+      var li = el("li");
+      li.appendChild(el("strong", null, z.surface));
+      li.appendChild(el("p", "kl-mb-0", z.statement));
+      list.appendChild(li);
+    });
+    host.appendChild(list);
+  }
+
+  function render(d) {
+    stampKpis(d);
+    renderNote(d);
+    renderChart(d);
+    renderCards(d);
+    renderFindings(d);
+    renderZeros(d);
+  }
+
+  function boot() {
+    if (!root()) return;
+    fetch("data/social_feed.json", { cache: "no-store" })
+      .then(function (r) {
+        return r.ok ? r.json() : null;
+      })
+      .then(function (d) {
+        if (!validDoc(d)) {
+          selfDelete();
+          return;
+        }
+        render(d);
+      })
+      .catch(function () {
+        selfDelete();
+      });
+  }
+
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", boot);
+  } else {
+    boot();
+  }
+})();
