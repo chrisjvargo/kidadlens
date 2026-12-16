@@ -35990,6 +35990,91 @@
     {
       "ad_network": "Unity Ads",
       "advertiser": {
+        "brand": "Space Adventure Pinball",
+        "domain": null,
+        "raw_brand": "Space Adventure Pinball",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Police Car Puzzle for Baby",
+          "icon": "img/apps/store1k/android__by.alfasoft.PoliceCarWoodenPuzzles.webp",
+          "platform": "android",
+          "publisher": "Gadget Software Development and Research LLC.",
+          "receipt_file": "android_by.alfasoft.PoliceCarWoodenPuzzles.json",
+          "store_age_rating": "Everyone",
+          "store_id": "by.alfasoft.PoliceCarWoodenPuzzles",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "Police Car Puzzle for Baby & Unity Ads",
+      "brand": "Space Adventure Pinball",
+      "buyer_dsp": null,
+      "byte_verified": true,
+      "capture_channel": "virtualized_in_game",
+      "card_id": "virt_ef8f10546d47",
+      "category_id": "A11_simulated_gambling",
+      "category_label": "Online Casino",
+      "coppa_fault_class": "false_or_missing_flag_by_app",
+      "coppa_signal_badge": "Safety Guardrail Broken",
+      "delivery": {
+        "buyer_dsp": null,
+        "cpm_usd": null,
+        "exchange": "Unity Ads",
+        "exchange_short": "Unity Ads",
+        "mediation": null,
+        "route_tokens": [
+          "Unity Ads"
+        ]
+      },
+      "failure": {
+        "code": "GUARDRAIL_BROKEN",
+        "fault_class": "false_or_missing_flag_by_app",
+        "known_issue_id": "KI-003",
+        "known_issue_label": "Known Issue #3 · Google AdMob Child Flags & Tracker Leaks",
+        "responsible_short": "Gadget Software Development and Research LLC. + Unity Ads",
+        "short_label": "Child-safety flag missing",
+        "story_slug": "story-003-toddler-apps-google-admob-child-flags",
+        "wire_fact": "No child-directed flag on wire"
+      },
+      "harm": {
+        "age_gate": "18+",
+        "category_id": "A11_simulated_gambling",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "online_casino",
+        "type_label": "Online Casino"
+      },
+      "headline": "Space Adventure Pinball (18+ Online Casino) in Police Car Puzzle for Baby",
+      "image_path": "img/creatives/ef8f10546d47ffafe2a661cd2ba22ce6afdfb558bff4d6c054fd078266be1099.jpg",
+      "known_issue_id": "KI-003",
+      "known_issue_label": "Known Issue #3 · Google AdMob Child Flags & Tracker Leaks",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 1280,
+        "shape": "portrait",
+        "width": 720
+      },
+      "observed_cpm_usd": null,
+      "provenance_label": "In-Game Capture",
+      "raw_brand": "Space Adventure Pinball",
+      "sha256": "ef8f10546d47ffafe2a661cd2ba22ce6afdfb558bff4d6c054fd078266be1099",
+      "story_slug": "story-003-toddler-apps-google-admob-child-flags",
+      "technical_proof": {
+        "creative_sha256": "ef8f10546d47ffafe2a661cd2ba22ce6afdfb558bff4d6c054fd078266be1099",
+        "verification_method": "Virtualized device screen capture + Stage 1/2 byte-identical pipe receipt",
+        "verified_chains_count": 25
+      },
+      "whats_broken": "Police Car Puzzle for Baby did not enforce a working kids’ safety flag on its Unity Ads ad slot.",
+      "who_is_responsible": "App: Police Car Puzzle for Baby (Gadget Software Development and Research LLC.) · Ad Broker: Unity Ads · Advertiser: Space Adventure Pinball",
+      "why_it_happened": "An automated ad auction delivered Space Adventure Pinball (online casino) inside Police Car Puzzle for Baby."
+    },
+    {
+      "ad_network": "Unity Ads",
+      "advertiser": {
         "brand": "SpinQuest",
         "domain": null,
         "raw_brand": "SpinQuest",
@@ -45857,7 +45942,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "jampp.com",
-        "cpm_usd": 0.0463,
+        "cpm_usd": 0.0517,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -45899,7 +45984,7 @@
         "width": 640
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.0463,
+      "observed_cpm_usd": 0.0517,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Sezzle",
       "sha256": "b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2",
@@ -45907,8 +45992,8 @@
       "technical_proof": {
         "creative_id": "6860555",
         "creative_sha256": "b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2",
-        "reproduced_utc": "2026-12-16T14:27:06Z",
-        "response_sha256": "01d96784ea5c27e25cd365f0e2080d066f8b6b98af0554db1191969c8593819a",
+        "reproduced_utc": "2026-12-16T14:50:21Z",
+        "response_sha256": "ef11e4f649eb09e2ce4ec8c504480b2ad22027b351ffba3705d7d14229c87f4d",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
       "whats_broken": "Smash Fest! and Meowdoku: Brain Puzzle Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let jampp.com buy the slot for Sezzle.",
@@ -52268,102 +52353,6 @@
       "whats_broken": "Magic Sort!, Sudoku - Classic Sudoku Puzzle, and 18 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for TikTok.",
       "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Magic Sort!, Sudoku - Classic Sudoku Puzzle, and 18 more (AIBY Inc., CASUAL AZUR GAMES; AppLovin SDK v13) · Advertiser: TikTok",
       "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won TikTok (~$2.05 CPM)."
-    },
-    {
-      "ad_network": "AppLovin Exchange",
-      "adomain": "tiktok.com",
-      "advertiser": {
-        "brand": "TikTok",
-        "domain": "tiktok.com",
-        "raw_brand": "TikTok",
-        "subtitle": null
-      },
-      "apps": [
-        {
-          "app_title": "DOP 2: Delete One Part",
-          "icon": "img/apps/store1k/android__com.playstrom.dop2.webp",
-          "platform": "android",
-          "publisher": "SayGames Ltd",
-          "receipt_file": "android_com.playstrom.dop2.json",
-          "store_age_rating": "Everyone",
-          "store_id": "com.playstrom.dop2",
-          "verified_chains": 25
-        }
-      ],
-      "blame_owner": "AppLovin Exchange & bidease.com (shared with SDK v13 app)",
-      "brand": "TikTok",
-      "buyer_dsp": "bidease.com",
-      "byte_verified": true,
-      "capture_channel": "programmatic_byte_verified",
-      "card_id": "prog_f64259d8a41b",
-      "category_id": "A9_inappropriate_media",
-      "category_label": "Social & Shopping",
-      "coppa_fault_class": "ignored_by_exchange_dsp",
-      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
-      "delivery": {
-        "buyer_dsp": "bidease.com",
-        "cpm_usd": 1.6702,
-        "exchange": "AppLovin Exchange",
-        "exchange_short": "AppLovin",
-        "mediation": "AppLovin MAX v13",
-        "route_tokens": [
-          "MAX v13",
-          "AppLovin",
-          "bidease.com"
-        ]
-      },
-      "failure": {
-        "code": "SDK_SWITCH_REMOVED",
-        "fault_class": "ignored_by_exchange_dsp",
-        "known_issue_id": "KI-001",
-        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
-        "responsible_short": "AppLovin + bidease.com",
-        "short_label": "SDK v13 removed child switch",
-        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
-        "wire_fact": "aru omitted · code 2061 bypassed"
-      },
-      "harm": {
-        "age_gate": "13+",
-        "category_id": "A9_inappropriate_media",
-        "domain_id": "social",
-        "domain_label": "13+ Social & Media",
-        "domain_short_label": "13+ Social",
-        "severity": "elevated",
-        "tone": "blue",
-        "type_id": "social_shopping",
-        "type_label": "Social & Shopping"
-      },
-      "headline": "TikTok (13+ Social & Shopping) in DOP 2: Delete One Part",
-      "image_path": "img/creatives/f64259d8a41be939079d645417ac1e6cc84ef0fb454e75c546540021b02cbff4.jpg",
-      "known_issue_id": "KI-001",
-      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
-      "media": {
-        "aspect_ratio": 0.56,
-        "height": 1920,
-        "shape": "portrait",
-        "width": 1080
-      },
-      "newly_caught_stage2": true,
-      "observed_cpm_usd": 1.6702,
-      "provenance_label": "Verified Scale Match",
-      "raw_brand": "TikTok",
-      "sha256": "f64259d8a41be939079d645417ac1e6cc84ef0fb454e75c546540021b02cbff4",
-      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
-      "technical_proof": {
-        "ad_format": "rv",
-        "ad_unit_id": "0a4181d73b7e70ce",
-        "cdn_host": "cdn.liftoff-creatives.io",
-        "creative_id": "2016955",
-        "creative_sha256": "f64259d8a41be939079d645417ac1e6cc84ef0fb454e75c546540021b02cbff4",
-        "dsp_id": "374682",
-        "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-08T20:29:24Z",
-        "response_sha256": "faef98ea71b5b23193e480e27f198f0de7dd811db90a3ed6fc635965c8e37828",
-        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
-      },
-      "whats_broken": "DOP 2: Delete One Part ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let bidease.com buy the slot for TikTok.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & bidease.com · Host App: DOP 2: Delete One Part (SayGames Ltd; AppLovin SDK v13) · Advertiser: TikTok",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, bidease.com won TikTok (~$1.67 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -60625,6 +60614,16 @@
           "store_age_rating": "Everyone",
           "store_id": "ball.sort.water.color.hoop.stack.puzzle",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Difference: Spot & Find Master",
+          "icon": "img/apps/store1k/android__com.find.spot.photo.hunt.differences.free.hidden.webp",
+          "platform": "android",
+          "publisher": "LifePulse Puzzle Game Studio",
+          "receipt_file": "android_com.find.spot.photo.hunt.differences.free.hidden.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.find.spot.photo.hunt.differences.free.hidden",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & google_admob_gma (shared with SDK v13 app)",
@@ -60670,7 +60669,7 @@
         "type_id": "social_shopping",
         "type_label": "Social & Shopping"
       },
-      "headline": "TikTok Shop (13+ Social & Shopping) in Real Drum electronic drums set, Tie Dye, and 12 more",
+      "headline": "TikTok Shop (13+ Social & Shopping) in Real Drum electronic drums set, Tie Dye, and 13 more",
       "image_path": "img/creatives/955b11b64b261bb5d14faa82ed8e487c8d3b6214461e1855bbbc4e7fd3ab33ee.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -60688,17 +60687,17 @@
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
         "ad_format": "interstitial_mb",
-        "ad_unit_id": "ca-app-pub-2159211877050990/4197239387",
+        "ad_unit_id": "ca-app-pub-2298230885678240/9020198835",
         "cdn_host": "tpc.googlesyndication.com",
         "creative_id": "x",
         "creative_sha256": "955b11b64b261bb5d14faa82ed8e487c8d3b6214461e1855bbbc4e7fd3ab33ee",
         "network_name": "GOOGLE_ADMOB_GMA",
-        "reproduced_utc": "2026-12-15T18:20:02Z",
-        "response_sha256": "1c5f195ed56d4f1090ef2bd80c69f34fe0834f9153d51051701525ec776f0bcc",
+        "reproduced_utc": "2026-12-16T15:05:18Z",
+        "response_sha256": "1d71f0d83d788b2cca4aef89c2a765988bcfb3c6a1da73fb83fa414d21bd2897",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Real Drum electronic drums set, Tie Dye, and 12 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Real Drum electronic drums set, Tie Dye, and 12 more (Coco Play By TabTale, CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "whats_broken": "Real Drum electronic drums set, Tie Dye, and 13 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Real Drum electronic drums set, Tie Dye, and 13 more (Coco Play By TabTale, CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok Shop",
       "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won TikTok Shop."
     },
     {
@@ -64462,21 +64461,21 @@
       "why_it_happened": "Decrypted traffic shows Subway Surfers, City Firefighter Heroes 3D, and 2 more routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
     }
   ],
-  "generated_utc": "2026-12-16T14:28:29Z",
+  "generated_utc": "2026-12-16T16:09:50Z",
   "policy": "verify_it_or_out_byte_for_byte",
   "schema": "kidadlens-reconciled-public-cards/2",
   "summary": {
-    "distinct_apps_affected": 62,
-    "newly_caught_stage2_cards": 524,
-    "programmatic_byte_verified_cards": 527,
+    "distinct_apps_affected": 63,
+    "newly_caught_stage2_cards": 523,
+    "programmatic_byte_verified_cards": 526,
     "quarantined_unverified_cards": 72,
     "total_published_cards": 552,
-    "virtualized_in_game_cards": 25
+    "virtualized_in_game_cards": 26
   },
   "taxonomy": {
     "harm_domains": [
       {
-        "count": 357,
+        "count": 358,
         "id": "gambling",
         "label": "Gambling & Casinos",
         "short_label": "Gambling",
@@ -64504,7 +64503,7 @@
         "tone": "plum"
       },
       {
-        "count": 86,
+        "count": 85,
         "id": "social",
         "label": "13+ Social & Media",
         "short_label": "13+ Social",
@@ -64513,7 +64512,7 @@
     ],
     "known_issues": [
       {
-        "count": 527,
+        "count": 526,
         "id": "KI-001",
         "label": "SDK v13 removed child switch",
         "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
@@ -64525,7 +64524,7 @@
         "story_slug": "story-002-unity-levelplay-non-coppa-routing"
       },
       {
-        "count": 15,
+        "count": 16,
         "id": "KI-003",
         "label": "Child-safety flag missing",
         "story_slug": "story-003-toddler-apps-google-admob-child-flags"
