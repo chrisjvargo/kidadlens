@@ -7193,6 +7193,102 @@
     },
     {
       "ad_network": "AppLovin Exchange",
+      "adomain": "novig.com",
+      "advertiser": {
+        "brand": "Novig",
+        "domain": "novig.com",
+        "raw_brand": "Novig",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "DOP 2: Delete One Part",
+          "icon": "img/apps/store1k/android__com.playstrom.dop2.webp",
+          "platform": "android",
+          "publisher": "SayGames Ltd",
+          "receipt_file": "android_com.playstrom.dop2.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.playstrom.dop2",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & liftoff.io (shared with SDK v13 app)",
+      "brand": "Novig",
+      "buyer_dsp": "liftoff.io",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_37ca1aaa8ab8",
+      "category_id": "A1_sports_betting",
+      "category_label": "Sports Betting",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "liftoff.io",
+        "cpm_usd": 0.0094,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "liftoff.io"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + liftoff.io",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "21+",
+        "category_id": "A1_sports_betting",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "sports_betting",
+        "type_label": "Sports Betting"
+      },
+      "headline": "Novig (21+ Sports Betting) in DOP 2: Delete One Part",
+      "image_path": "img/creatives/37ca1aaa8ab88dd385a52eaf3d3cd87d817db027c726f089884188f54921bd5f.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 6.4,
+        "height": 50,
+        "shape": "banner",
+        "width": 320
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 0.0094,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Novig",
+      "sha256": "37ca1aaa8ab88dd385a52eaf3d3cd87d817db027c726f089884188f54921bd5f",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "banner",
+        "ad_unit_id": "49fa185d7b5d63ea",
+        "cdn_host": "cdn.liftoff-creatives.io",
+        "creative_id": "2119765",
+        "creative_sha256": "37ca1aaa8ab88dd385a52eaf3d3cd87d817db027c726f089884188f54921bd5f",
+        "dsp_id": "81665",
+        "network_name": "APPLOVIN_EXCHANGE",
+        "reproduced_utc": "2026-12-16T07:55:11Z",
+        "response_sha256": "eba562404da8532b96d581f3074cdb7d626506799e8a5fe84f16760dd13dcf83",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "DOP 2: Delete One Part ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for Novig.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: DOP 2: Delete One Part (SayGames Ltd; AppLovin SDK v13) · Advertiser: Novig",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won Novig (~$0.01 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
       "adomain": "",
       "advertiser": {
         "brand": "kalshi",
@@ -13235,6 +13331,36 @@
           "store_age_rating": "Everyone",
           "store_id": "brain.training.games.puzzle.iq.test.logic.memory",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Eye Color Mix",
+          "icon": "img/apps/store1k/android__com.alexp.eyemix.webp",
+          "platform": "android",
+          "publisher": "CrazyLabs LTD",
+          "receipt_file": "android_com.alexp.eyemix.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.alexp.eyemix",
+          "verified_chains": 25
+        },
+        {
+          "app_title": "Rising Super Chef - Cook Fast",
+          "icon": "img/apps/store1k/android__com.ministone.game.risingsuperchef2.webp",
+          "platform": "android",
+          "publisher": "Mini Stone Games - Chef & Restaurant Cooking Games",
+          "receipt_file": "android_com.ministone.game.risingsuperchef2.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.ministone.game.risingsuperchef2",
+          "verified_chains": 25
+        },
+        {
+          "app_title": "Cooking Rage - Restaurant Game",
+          "icon": "img/apps/store1k/android__com.trmx.cookingragerestaurant.webp",
+          "platform": "android",
+          "publisher": "Famobi Plus",
+          "receipt_file": "android_com.trmx.cookingragerestaurant.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.trmx.cookingragerestaurant",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
@@ -13249,7 +13375,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "moloco.com",
-        "cpm_usd": 1.0035,
+        "cpm_usd": 0.4755,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -13280,7 +13406,7 @@
         "type_id": "online_casino",
         "type_label": "Online Casino"
       },
-      "headline": "My Vegas Slots (21+ Online Casino) in BrainGain - Brain Training",
+      "headline": "My Vegas Slots (21+ Online Casino) in BrainGain - Brain Training, Eye Color Mix, and 2 more",
       "image_path": "img/creatives/8837cb54b8090995f1ec164c4c66824b0b9654fccf259a36e04132c66edd31fa.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -13291,26 +13417,26 @@
         "width": 1536
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 1.0035,
+      "observed_cpm_usd": 0.4755,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "My Vegas Slots",
       "sha256": "8837cb54b8090995f1ec164c4c66824b0b9654fccf259a36e04132c66edd31fa",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
         "ad_format": "banner",
-        "ad_unit_id": "760e8da2c52dd60f",
+        "ad_unit_id": "b8e381fb81455613",
         "cdn_host": "cdn-f.adsmoloco.com",
         "creative_id": "ybxEDJDMB8lB3jQW:a:JpBhWoCGvNJqvsgJ",
         "creative_sha256": "8837cb54b8090995f1ec164c4c66824b0b9654fccf259a36e04132c66edd31fa",
         "dsp_id": "111434",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-05T19:08:06Z",
-        "response_sha256": "d86f4fbaa55423922705dbc2f0750919520031810cddca4007fccb2038c5a27c",
+        "reproduced_utc": "2026-12-16T09:06:58Z",
+        "response_sha256": "01f668862e3210bf18d92be8c5185a61dc57c2f8b74af2aa6e6eead0cd8ecead",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "BrainGain - Brain Training ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for My Vegas Slots.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: BrainGain - Brain Training (AIBY Inc.; AppLovin SDK v13) · Advertiser: My Vegas Slots",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won My Vegas Slots (~$1.00 CPM)."
+      "whats_broken": "BrainGain - Brain Training, Eye Color Mix, and 2 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for My Vegas Slots.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: BrainGain - Brain Training, Eye Color Mix, and 2 more (AIBY Inc., CrazyLabs LTD; AppLovin SDK v13) · Advertiser: My Vegas Slots",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won My Vegas Slots (~$0.48 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -13775,6 +13901,36 @@
           "store_age_rating": "Everyone",
           "store_id": "brain.training.games.puzzle.iq.test.logic.memory",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Eye Color Mix",
+          "icon": "img/apps/store1k/android__com.alexp.eyemix.webp",
+          "platform": "android",
+          "publisher": "CrazyLabs LTD",
+          "receipt_file": "android_com.alexp.eyemix.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.alexp.eyemix",
+          "verified_chains": 25
+        },
+        {
+          "app_title": "Rising Super Chef - Cook Fast",
+          "icon": "img/apps/store1k/android__com.ministone.game.risingsuperchef2.webp",
+          "platform": "android",
+          "publisher": "Mini Stone Games - Chef & Restaurant Cooking Games",
+          "receipt_file": "android_com.ministone.game.risingsuperchef2.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.ministone.game.risingsuperchef2",
+          "verified_chains": 25
+        },
+        {
+          "app_title": "Cooking Rage - Restaurant Game",
+          "icon": "img/apps/store1k/android__com.trmx.cookingragerestaurant.webp",
+          "platform": "android",
+          "publisher": "Famobi Plus",
+          "receipt_file": "android_com.trmx.cookingragerestaurant.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.trmx.cookingragerestaurant",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
@@ -13789,7 +13945,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "moloco.com",
-        "cpm_usd": 1.0035,
+        "cpm_usd": 0.4755,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -13820,7 +13976,7 @@
         "type_id": "online_casino",
         "type_label": "Online Casino"
       },
-      "headline": "My Vegas Slots (21+ Online Casino) in BrainGain - Brain Training",
+      "headline": "My Vegas Slots (21+ Online Casino) in BrainGain - Brain Training, Eye Color Mix, and 2 more",
       "image_path": "img/creatives/c0dfdb1a830c82072818db45b03d6bbd540a4321f8b0de216e1f6f2b3c7c9977.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -13831,26 +13987,26 @@
         "width": 768
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 1.0035,
+      "observed_cpm_usd": 0.4755,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "My Vegas Slots",
       "sha256": "c0dfdb1a830c82072818db45b03d6bbd540a4321f8b0de216e1f6f2b3c7c9977",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
         "ad_format": "banner",
-        "ad_unit_id": "760e8da2c52dd60f",
+        "ad_unit_id": "b8e381fb81455613",
         "cdn_host": "cdn-f.adsmoloco.com",
         "creative_id": "ybxEDJDMB8lB3jQW:a:JpBhWoCGvNJqvsgJ",
         "creative_sha256": "c0dfdb1a830c82072818db45b03d6bbd540a4321f8b0de216e1f6f2b3c7c9977",
         "dsp_id": "111434",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-05T19:08:06Z",
-        "response_sha256": "d86f4fbaa55423922705dbc2f0750919520031810cddca4007fccb2038c5a27c",
+        "reproduced_utc": "2026-12-16T09:06:58Z",
+        "response_sha256": "01f668862e3210bf18d92be8c5185a61dc57c2f8b74af2aa6e6eead0cd8ecead",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "BrainGain - Brain Training ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for My Vegas Slots.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: BrainGain - Brain Training (AIBY Inc.; AppLovin SDK v13) · Advertiser: My Vegas Slots",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won My Vegas Slots (~$1.00 CPM)."
+      "whats_broken": "BrainGain - Brain Training, Eye Color Mix, and 2 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for My Vegas Slots.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: BrainGain - Brain Training, Eye Color Mix, and 2 more (AIBY Inc., CrazyLabs LTD; AppLovin SDK v13) · Advertiser: My Vegas Slots",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won My Vegas Slots (~$0.48 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -14587,6 +14743,16 @@
           "store_age_rating": "Everyone",
           "store_id": "com.alexp.eyemix",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Baking Games: Cooking Games",
+          "icon": "img/apps/store1k/android__com.colorgame.cookingworld.webp",
+          "platform": "android",
+          "publisher": "WEFUN: Casual,Cooking,Spa & Hospital Games",
+          "receipt_file": "android_com.colorgame.cookingworld.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.colorgame.cookingworld",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
@@ -14601,7 +14767,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "moloco.com",
-        "cpm_usd": 9.1673,
+        "cpm_usd": 0.8902,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -14632,7 +14798,7 @@
         "type_id": "online_casino",
         "type_label": "Online Casino"
       },
-      "headline": "POP! Slots (21+ Online Casino) in Cooking Rage - Restaurant Game and Eye Color Mix",
+      "headline": "POP! Slots (21+ Online Casino) in Cooking Rage - Restaurant Game, Eye Color Mix, and 1 more",
       "image_path": "img/creatives/0a6490338465c0eba695bca599bec5b012dc9901934edbb145fc37c80baae087.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -14643,26 +14809,26 @@
         "width": 1080
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 9.1673,
+      "observed_cpm_usd": 0.8902,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Pop Slots",
       "sha256": "0a6490338465c0eba695bca599bec5b012dc9901934edbb145fc37c80baae087",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
         "ad_format": "banner",
-        "ad_unit_id": "513c71027e684ccd",
+        "ad_unit_id": "97b6b3d5b9a91508",
         "cdn_host": "cdn-f.adsmoloco.com",
         "creative_id": "ybxEDJDMB8lB3jQW:a:pp780jJxBeeB00bv",
         "creative_sha256": "0a6490338465c0eba695bca599bec5b012dc9901934edbb145fc37c80baae087",
         "dsp_id": "111434",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-13T00:55:17Z",
-        "response_sha256": "cafccd1a5f414c5d17bd8121898a66340dc2bd2537e69c2fa8da50edc82db98d",
+        "reproduced_utc": "2026-12-16T10:27:55Z",
+        "response_sha256": "31995e3fb77668270781e32046e80849eb24ef622b19b173d4f1448294edb9dc",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Cooking Rage - Restaurant Game and Eye Color Mix ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for POP! Slots.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Cooking Rage - Restaurant Game and Eye Color Mix (CrazyLabs LTD, Famobi Plus; AppLovin SDK v13) · Advertiser: POP! Slots",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won POP! Slots (~$9.17 CPM)."
+      "whats_broken": "Cooking Rage - Restaurant Game, Eye Color Mix, and 1 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for POP! Slots.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Cooking Rage - Restaurant Game, Eye Color Mix, and 1 more (CrazyLabs LTD, Famobi Plus; AppLovin SDK v13) · Advertiser: POP! Slots",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won POP! Slots (~$0.89 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -15041,6 +15207,16 @@
           "store_age_rating": "Everyone",
           "store_id": "brain.training.games.puzzle.iq.test.logic.memory",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Baking Games: Cooking Games",
+          "icon": "img/apps/store1k/android__com.colorgame.cookingworld.webp",
+          "platform": "android",
+          "publisher": "WEFUN: Casual,Cooking,Spa & Hospital Games",
+          "receipt_file": "android_com.colorgame.cookingworld.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.colorgame.cookingworld",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
@@ -15055,7 +15231,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "moloco.com",
-        "cpm_usd": 4.005,
+        "cpm_usd": 0.771,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -15086,7 +15262,7 @@
         "type_id": "online_casino",
         "type_label": "Online Casino"
       },
-      "headline": "POP! Slots (21+ Online Casino) in Eye Color Mix and BrainGain - Brain Training",
+      "headline": "POP! Slots (21+ Online Casino) in Eye Color Mix, BrainGain - Brain Training, and 1 more",
       "image_path": "img/creatives/2530ed3545487bc1d61ea474ed89dec9b273a0a48ab34deeb166d3c590933a3b.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -15097,26 +15273,26 @@
         "width": 1080
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 4.005,
+      "observed_cpm_usd": 0.771,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Pop! Slots",
       "sha256": "2530ed3545487bc1d61ea474ed89dec9b273a0a48ab34deeb166d3c590933a3b",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "banner",
-        "ad_unit_id": "760e8da2c52dd60f",
+        "ad_format": "rv",
+        "ad_unit_id": "97b6b3d5b9a91508",
         "cdn_host": "cdn-f.adsmoloco.com",
         "creative_id": "ybxEDJDMB8lB3jQW:a:FIE8dbKv0AqJFAKP",
         "creative_sha256": "2530ed3545487bc1d61ea474ed89dec9b273a0a48ab34deeb166d3c590933a3b",
         "dsp_id": "111434",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-13T02:25:09Z",
-        "response_sha256": "3c0302531eb5a1d4f4743d0d430b5a2011cc84e9a17d0879e48635716b5f458e",
+        "reproduced_utc": "2026-12-16T10:29:25Z",
+        "response_sha256": "c6fcb6bfb990ccd5e9a2281b98948e8822ce9a2fae0a8fd2ad9a35ab84086b6a",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Eye Color Mix and BrainGain - Brain Training ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for POP! Slots.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Eye Color Mix and BrainGain - Brain Training (AIBY Inc., CrazyLabs LTD; AppLovin SDK v13) · Advertiser: POP! Slots",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won POP! Slots (~$4.00 CPM)."
+      "whats_broken": "Eye Color Mix, BrainGain - Brain Training, and 1 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for POP! Slots.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Eye Color Mix, BrainGain - Brain Training, and 1 more (AIBY Inc., CrazyLabs LTD; AppLovin SDK v13) · Advertiser: POP! Slots",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won POP! Slots (~$0.77 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -15731,6 +15907,16 @@
           "store_age_rating": "Everyone",
           "store_id": "com.robtopx.geometrydashworld",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Eye Color Mix",
+          "icon": "img/apps/store1k/android__com.alexp.eyemix.webp",
+          "platform": "android",
+          "publisher": "CrazyLabs LTD",
+          "receipt_file": "android_com.alexp.eyemix.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.alexp.eyemix",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
@@ -15745,7 +15931,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "moloco.com",
-        "cpm_usd": 0.525,
+        "cpm_usd": 1.5248,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -15776,7 +15962,7 @@
         "type_id": "online_casino",
         "type_label": "Online Casino"
       },
-      "headline": "POP! Slots (21+ Online Casino) in Tile Club - Match Puzzle Games, Cooking Rage - Restaurant Game, and 4 more",
+      "headline": "POP! Slots (21+ Online Casino) in Tile Club - Match Puzzle Games, Cooking Rage - Restaurant Game, and 5 more",
       "image_path": "img/creatives/6f6fe7e4998900780c60b8bccaea392e41b9044e27622fa9144e34b2e7864122.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -15787,26 +15973,26 @@
         "width": 720
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.525,
+      "observed_cpm_usd": 1.5248,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "POP! Slots",
       "sha256": "6f6fe7e4998900780c60b8bccaea392e41b9044e27622fa9144e34b2e7864122",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "banner",
-        "ad_unit_id": "9a12f132f48ab41f",
+        "ad_format": "rv",
+        "ad_unit_id": "b0acf5d5ca43efe2",
         "cdn_host": "cdn-f.adsmoloco.com",
-        "creative_id": "ybxEDJDMB8lB3jQW:a:bufLBp9twBwDVnTS",
+        "creative_id": "ybxEDJDMB8lB3jQW:a:LZz1PAyeLgIr7NXS",
         "creative_sha256": "6f6fe7e4998900780c60b8bccaea392e41b9044e27622fa9144e34b2e7864122",
         "dsp_id": "111434",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-16T05:40:16Z",
-        "response_sha256": "5d9a56c33ca0be0cff012b1f182d5bca9165727cd8beb550d3e3a04814604384",
+        "reproduced_utc": "2026-12-16T09:05:44Z",
+        "response_sha256": "268d9b82360a454e75a8e1852810bb9aca30e765666a9553b26db10dcb064ca7",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Tile Club - Match Puzzle Games, Cooking Rage - Restaurant Game, and 4 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for POP! Slots.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Tile Club - Match Puzzle Games, Cooking Rage - Restaurant Game, and 4 more (Famobi Plus, GamoVation; AppLovin SDK v13) · Advertiser: POP! Slots",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won POP! Slots (~$0.53 CPM)."
+      "whats_broken": "Tile Club - Match Puzzle Games, Cooking Rage - Restaurant Game, and 5 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for POP! Slots.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Tile Club - Match Puzzle Games, Cooking Rage - Restaurant Game, and 5 more (CrazyLabs LTD, Famobi Plus; AppLovin SDK v13) · Advertiser: POP! Slots",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won POP! Slots (~$1.52 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -17434,6 +17620,46 @@
           "store_age_rating": "Everyone",
           "store_id": "com.ministone.game.risingsuperchef2",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Cooking Rage - Restaurant Game",
+          "icon": "img/apps/store1k/android__com.trmx.cookingragerestaurant.webp",
+          "platform": "android",
+          "publisher": "Famobi Plus",
+          "receipt_file": "android_com.trmx.cookingragerestaurant.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.trmx.cookingragerestaurant",
+          "verified_chains": 25
+        },
+        {
+          "app_title": "Geometry Dash SubZero",
+          "icon": "img/apps/store1k/android__com.robtopx.geometrydashsubzero.webp",
+          "platform": "android",
+          "publisher": "RobTop Games",
+          "receipt_file": "android_com.robtopx.geometrydashsubzero.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.robtopx.geometrydashsubzero",
+          "verified_chains": 25
+        },
+        {
+          "app_title": "Eye Color Mix",
+          "icon": "img/apps/store1k/android__com.alexp.eyemix.webp",
+          "platform": "android",
+          "publisher": "CrazyLabs LTD",
+          "receipt_file": "android_com.alexp.eyemix.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.alexp.eyemix",
+          "verified_chains": 25
+        },
+        {
+          "app_title": "Geometry Dash World",
+          "icon": "img/apps/store1k/android__com.robtopx.geometrydashworld.webp",
+          "platform": "android",
+          "publisher": "RobTop Games",
+          "receipt_file": "android_com.robtopx.geometrydashworld.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.robtopx.geometrydashworld",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
@@ -17448,7 +17674,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "moloco.com",
-        "cpm_usd": 0.324,
+        "cpm_usd": 1.662,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -17479,7 +17705,7 @@
         "type_id": "online_casino",
         "type_label": "Online Casino"
       },
-      "headline": "POP! Slots (21+ Online Casino) in Baking Games: Cooking Games, Tile Club - Match Puzzle Games, and 1 more",
+      "headline": "POP! Slots (21+ Online Casino) in Baking Games: Cooking Games, Tile Club - Match Puzzle Games, and 5 more",
       "image_path": "img/creatives/fce3b8e4133bba74837ae2beb766543071697621f799c91f52949212d70292fd.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -17490,26 +17716,26 @@
         "width": 480
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.324,
+      "observed_cpm_usd": 1.662,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "POP! Slots",
       "sha256": "fce3b8e4133bba74837ae2beb766543071697621f799c91f52949212d70292fd",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
         "ad_format": "banner",
-        "ad_unit_id": "59984f67c7285138",
+        "ad_unit_id": "9a12f132f48ab41f",
         "cdn_host": "cdn-f.adsmoloco.com",
-        "creative_id": "ybxEDJDMB8lB3jQW:a:t9W9dNKdaWLz9QwM",
+        "creative_id": "ybxEDJDMB8lB3jQW:a:SlvSc2y8IyrqyqI0",
         "creative_sha256": "fce3b8e4133bba74837ae2beb766543071697621f799c91f52949212d70292fd",
         "dsp_id": "111434",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-16T01:30:09Z",
-        "response_sha256": "a87322099880d8398cf86df007fa5a1f298631af30e434e5f9836df3cb4a44f9",
+        "reproduced_utc": "2026-12-16T09:56:16Z",
+        "response_sha256": "ad0827c352c7459d6ff73952f4306eef450059688c99b640a86f25167c60c3c9",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Baking Games: Cooking Games, Tile Club - Match Puzzle Games, and 1 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for POP! Slots.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Baking Games: Cooking Games, Tile Club - Match Puzzle Games, and 1 more (GamoVation, Mini Stone Games - Chef & Restaurant Cooking Games; AppLovin SDK v13) · Advertiser: POP! Slots",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won POP! Slots (~$0.32 CPM)."
+      "whats_broken": "Baking Games: Cooking Games, Tile Club - Match Puzzle Games, and 5 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for POP! Slots.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Baking Games: Cooking Games, Tile Club - Match Puzzle Games, and 5 more (CrazyLabs LTD, Famobi Plus; AppLovin SDK v13) · Advertiser: POP! Slots",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won POP! Slots (~$1.66 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -25442,6 +25668,102 @@
       "whats_broken": "BrainGain - Brain Training ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for Cashman / Lightning Link Casi….",
       "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: BrainGain - Brain Training (AIBY Inc.; AppLovin SDK v13) · Advertiser: Cashman / Lightning Link Casi…",
       "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won Cashman / Lightning Link Casi… (~$3.73 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "productmadness.com",
+      "advertiser": {
+        "brand": "Cashman / Lightning Link Casi…",
+        "domain": "productmadness.com",
+        "raw_brand": "Cashman / Lightning Link Casino",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Sudoku - Classic Sudoku Puzzle",
+          "icon": "img/apps/store1k/android__easy.sudoku.puzzle.solver.free.webp",
+          "platform": "android",
+          "publisher": "Oakever Games",
+          "receipt_file": "android_easy.sudoku.puzzle.solver.free.json",
+          "store_age_rating": "Everyone",
+          "store_id": "easy.sudoku.puzzle.solver.free",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & liftoff.io (shared with SDK v13 app)",
+      "brand": "Cashman / Lightning Link Casi…",
+      "buyer_dsp": "liftoff.io",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_925f3e9a2db0",
+      "category_id": "A11_simulated_gambling",
+      "category_label": "Online Casino",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "liftoff.io",
+        "cpm_usd": 1.9366,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "liftoff.io"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + liftoff.io",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "18+",
+        "category_id": "A11_simulated_gambling",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "online_casino",
+        "type_label": "Online Casino"
+      },
+      "headline": "Cashman / Lightning Link Casi… (18+ Online Casino) in Sudoku - Classic Sudoku Puzzle",
+      "image_path": "img/creatives/925f3e9a2db0ff97285de5ebabf02e70cabc2218dcd407ab2dd04909418e60c9.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 1920,
+        "shape": "portrait",
+        "width": 1080
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 1.9366,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Cashman / Lightning Link Casino",
+      "sha256": "925f3e9a2db0ff97285de5ebabf02e70cabc2218dcd407ab2dd04909418e60c9",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "rv",
+        "ad_unit_id": "3d334ae5c61813be",
+        "cdn_host": "cdn.liftoff-creatives.io",
+        "creative_id": "2259090",
+        "creative_sha256": "925f3e9a2db0ff97285de5ebabf02e70cabc2218dcd407ab2dd04909418e60c9",
+        "dsp_id": "81665",
+        "network_name": "APPLOVIN_EXCHANGE",
+        "reproduced_utc": "2026-12-16T09:40:32Z",
+        "response_sha256": "28e78b0e3af1ebcc71ff566a52cae58fe58e991fe0c97ed334922168f7caa02c",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Sudoku - Classic Sudoku Puzzle ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for Cashman / Lightning Link Casi….",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Sudoku - Classic Sudoku Puzzle (Oakever Games; AppLovin SDK v13) · Advertiser: Cashman / Lightning Link Casi…",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won Cashman / Lightning Link Casi… (~$1.94 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -44882,6 +45204,16 @@
           "store_age_rating": "Everyone",
           "store_id": "brain.training.games.puzzle.iq.test.logic.memory",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Slime Art: Relaxing ASMR",
+          "icon": "img/apps/store1k/android__com.goodland.slimeart.webp",
+          "platform": "android",
+          "publisher": "Good Land Games",
+          "receipt_file": "android_com.goodland.slimeart.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.goodland.slimeart",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
@@ -44896,7 +45228,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "moloco.com",
-        "cpm_usd": 0.0285,
+        "cpm_usd": 0.0308,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -44927,7 +45259,7 @@
         "type_id": "crypto_trading",
         "type_label": "Crypto Trading"
       },
-      "headline": "Phantom (18+ Crypto Trading) in BrainGain - Brain Training",
+      "headline": "Phantom (18+ Crypto Trading) in BrainGain - Brain Training and Slime Art: Relaxing ASMR",
       "image_path": "img/creatives/6726297381563418dc1388b3eb25a292f1bb93e9984bea51e91c7000856c1af1.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -44938,25 +45270,25 @@
         "width": 640
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.0285,
+      "observed_cpm_usd": 0.0308,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Phantom",
       "sha256": "6726297381563418dc1388b3eb25a292f1bb93e9984bea51e91c7000856c1af1",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "inter",
-        "ad_unit_id": "ff7cffc715375591",
+        "ad_format": "banner",
+        "ad_unit_id": "d1f04d324ca24a54",
         "cdn_host": "cdn-f.adsmoloco.com",
         "creative_id": "NTpxoGCanJ1yFx64:a:mZq6FE4iYqr5M0VU",
         "creative_sha256": "6726297381563418dc1388b3eb25a292f1bb93e9984bea51e91c7000856c1af1",
         "dsp_id": "111434",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-02T22:26:13Z",
-        "response_sha256": "7f0865eece4e4c659fc8e4a839272735b1a2f00930c649b6b68f20cae4c0d8ca",
+        "reproduced_utc": "2026-12-16T10:21:58Z",
+        "response_sha256": "040f34c51cd585b99c9b6321330cc94f296c81ea7988b202aa43d0a31f967c2e",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "BrainGain - Brain Training ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Phantom.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: BrainGain - Brain Training (AIBY Inc.; AppLovin SDK v13) · Advertiser: Phantom",
+      "whats_broken": "BrainGain - Brain Training and Slime Art: Relaxing ASMR ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Phantom.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: BrainGain - Brain Training and Slime Art: Relaxing ASMR (AIBY Inc., Good Land Games; AppLovin SDK v13) · Advertiser: Phantom",
       "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Phantom (~$0.03 CPM)."
     },
     {
@@ -45197,7 +45529,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "jampp.com",
-        "cpm_usd": 0.0611,
+        "cpm_usd": 0.0711,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -45239,7 +45571,7 @@
         "width": 640
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.0611,
+      "observed_cpm_usd": 0.0711,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Sezzle",
       "sha256": "b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2",
@@ -45247,13 +45579,13 @@
       "technical_proof": {
         "creative_id": "6860555",
         "creative_sha256": "b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2",
-        "reproduced_utc": "2026-12-16T08:05:18Z",
-        "response_sha256": "033fb46b95d7431a3e752d47b581cb6cc648f47c9f6e99dd449097a78157771d",
+        "reproduced_utc": "2026-12-16T10:28:05Z",
+        "response_sha256": "74f6c4a3e3659fbb5ee50bdc3d2789be2ab153863508820148031a6f7b094d3a",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
       "whats_broken": "Smash Fest! and Meowdoku: Brain Puzzle Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let jampp.com buy the slot for Sezzle.",
       "who_is_responsible": "Primary Blame: AppLovin Exchange & jampp.com · Host App: Smash Fest! and Meowdoku: Brain Puzzle Games (Flow Studio, Oakever Games; AppLovin SDK v13) · Advertiser: Sezzle",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, jampp.com won Sezzle (~$0.06 CPM)."
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, jampp.com won Sezzle (~$0.07 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -63782,21 +64114,21 @@
       "why_it_happened": "Decrypted traffic shows Subway Surfers, City Firefighter Heroes 3D, and 2 more routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
     }
   ],
-  "generated_utc": "2026-12-16T08:29:10Z",
+  "generated_utc": "2026-12-16T10:29:36Z",
   "policy": "verify_it_or_out_byte_for_byte",
   "schema": "kidadlens-reconciled-public-cards/2",
   "summary": {
-    "distinct_apps_affected": 61,
-    "newly_caught_stage2_cards": 519,
-    "programmatic_byte_verified_cards": 522,
+    "distinct_apps_affected": 62,
+    "newly_caught_stage2_cards": 521,
+    "programmatic_byte_verified_cards": 524,
     "quarantined_unverified_cards": 72,
-    "total_published_cards": 547,
+    "total_published_cards": 549,
     "virtualized_in_game_cards": 25
   },
   "taxonomy": {
     "harm_domains": [
       {
-        "count": 352,
+        "count": 354,
         "id": "gambling",
         "label": "Gambling & Casinos",
         "short_label": "Gambling",
@@ -63833,7 +64165,7 @@
     ],
     "known_issues": [
       {
-        "count": 522,
+        "count": 524,
         "id": "KI-001",
         "label": "SDK v13 removed child switch",
         "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
