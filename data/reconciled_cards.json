@@ -11323,6 +11323,102 @@
       "ad_network": "AppLovin Exchange",
       "adomain": "modo.us",
       "advertiser": {
+        "brand": "MGM Casino",
+        "domain": "modo.us",
+        "raw_brand": "MGM Casino",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Smash Fest!",
+          "icon": "img/apps/store1k/ios__com.flow.cannon-ball.webp",
+          "platform": "ios",
+          "publisher": "Flow Studio",
+          "receipt_file": "ios_com.flow.cannon-ball.json",
+          "store_age_rating": "4+",
+          "store_id": "com.flow.cannon-ball",
+          "verified_chains": 16
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
+      "brand": "MGM Casino",
+      "buyer_dsp": "moloco.com",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_fcbaa2f127f2",
+      "category_id": "A2_casino_gaming",
+      "category_label": "Online Casino",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "moloco.com",
+        "cpm_usd": 0.8047,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "moloco.com"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + moloco.com",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "21+",
+        "category_id": "A2_casino_gaming",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "online_casino",
+        "type_label": "Online Casino"
+      },
+      "headline": "MGM Casino (21+ Online Casino) in Smash Fest!",
+      "image_path": "img/creatives/fcbaa2f127f28ccd223730b7ed5aaf31e2c3cd7e99b10ff9f9643fe868871c7d.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 6.4,
+        "height": 50,
+        "shape": "banner",
+        "width": 320
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 0.8047,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "MGM Casino",
+      "sha256": "fcbaa2f127f28ccd223730b7ed5aaf31e2c3cd7e99b10ff9f9643fe868871c7d",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "inter",
+        "ad_unit_id": "dedbcf920b0a69bf",
+        "cdn_host": "cdn-f.adsmoloco.com",
+        "creative_id": "h5OpTzQzpLk5DmM7:i:rwNfWNZnMdbuY33q",
+        "creative_sha256": "fcbaa2f127f28ccd223730b7ed5aaf31e2c3cd7e99b10ff9f9643fe868871c7d",
+        "dsp_id": "111434",
+        "network_name": "APPLOVIN_EXCHANGE",
+        "reproduced_utc": "2026-12-16T10:16:28Z",
+        "response_sha256": "e55019cd49aa3b7d170368f8e95f6664268a4e8155b53b916f9d3b0244ca059b",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Smash Fest! ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for MGM Casino.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Smash Fest! (Flow Studio; AppLovin SDK v13) · Advertiser: MGM Casino",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won MGM Casino (~$0.80 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "modo.us",
+      "advertiser": {
         "brand": "MOBO CASINO",
         "domain": "modo.us",
         "raw_brand": "MOBO CASINO",
@@ -13709,6 +13805,16 @@
           "store_age_rating": "Everyone",
           "store_id": "com.robtopx.geometrydashworld",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Baking Games: Cooking Games",
+          "icon": "img/apps/store1k/android__com.colorgame.cookingworld.webp",
+          "platform": "android",
+          "publisher": "WEFUN: Casual,Cooking,Spa & Hospital Games",
+          "receipt_file": "android_com.colorgame.cookingworld.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.colorgame.cookingworld",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
@@ -13723,7 +13829,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "moloco.com",
-        "cpm_usd": 2.4577,
+        "cpm_usd": 0.6202,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -13754,7 +13860,7 @@
         "type_id": "online_casino",
         "type_label": "Online Casino"
       },
-      "headline": "My Vegas Slots (21+ Online Casino) in Tile Club - Match Puzzle Games, BrainGain - Brain Training, and 4 more",
+      "headline": "My Vegas Slots (21+ Online Casino) in Tile Club - Match Puzzle Games, BrainGain - Brain Training, and 5 more",
       "image_path": "img/creatives/a91224bab40de75f2fe6e502cd2c96240d206cf8f8821615748b4cde85b31ae3.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -13765,26 +13871,26 @@
         "width": 1080
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 2.4577,
+      "observed_cpm_usd": 0.6202,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "My Vegas Slots",
       "sha256": "a91224bab40de75f2fe6e502cd2c96240d206cf8f8821615748b4cde85b31ae3",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
         "ad_format": "inter",
-        "ad_unit_id": "9a12f132f48ab41f",
+        "ad_unit_id": "97b6b3d5b9a91508",
         "cdn_host": "cdn-f.adsmoloco.com",
         "creative_id": "ybxEDJDMB8lB3jQW:a:D5k4cvUxIZj7gnon",
         "creative_sha256": "a91224bab40de75f2fe6e502cd2c96240d206cf8f8821615748b4cde85b31ae3",
         "dsp_id": "111434",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-13T12:43:34Z",
-        "response_sha256": "717f6cd477db0c6c62c5d5c42a626a6e3e4de62407b777605936a71e51f7feda",
+        "reproduced_utc": "2026-12-16T10:49:52Z",
+        "response_sha256": "4dd741322dc95afabda843e4430b2142cc6052c79944ddf7ca7488dbe9428f0e",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Tile Club - Match Puzzle Games, BrainGain - Brain Training, and 4 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for My Vegas Slots.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Tile Club - Match Puzzle Games, BrainGain - Brain Training, and 4 more (AIBY Inc., CrazyLabs LTD; AppLovin SDK v13) · Advertiser: My Vegas Slots",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won My Vegas Slots (~$2.46 CPM)."
+      "whats_broken": "Tile Club - Match Puzzle Games, BrainGain - Brain Training, and 5 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for My Vegas Slots.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Tile Club - Match Puzzle Games, BrainGain - Brain Training, and 5 more (AIBY Inc., CrazyLabs LTD; AppLovin SDK v13) · Advertiser: My Vegas Slots",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won My Vegas Slots (~$0.62 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -17282,6 +17388,16 @@
           "store_age_rating": "Everyone",
           "store_id": "com.alexp.eyemix",
           "verified_chains": 25
+        },
+        {
+          "app_title": "BrainGain - Brain Training",
+          "icon": "img/apps/store1k/android__brain.training.games.puzzle.iq.test.logic.memory.webp",
+          "platform": "android",
+          "publisher": "AIBY Inc.",
+          "receipt_file": "android_brain.training.games.puzzle.iq.test.logic.memory.json",
+          "store_age_rating": "Everyone",
+          "store_id": "brain.training.games.puzzle.iq.test.logic.memory",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
@@ -17296,7 +17412,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "moloco.com",
-        "cpm_usd": 8.5545,
+        "cpm_usd": 0.4477,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -17327,7 +17443,7 @@
         "type_id": "online_casino",
         "type_label": "Online Casino"
       },
-      "headline": "POP! Slots (21+ Online Casino) in Vita Mahjong, Smash Fest!, and 3 more",
+      "headline": "POP! Slots (21+ Online Casino) in Vita Mahjong, Smash Fest!, and 4 more",
       "image_path": "img/creatives/e5cc7eb62d28be527fce6c229e8c42f9c9b9d75a0774d2ef10b85a84461e84d9.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -17338,26 +17454,26 @@
         "width": 1080
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 8.5545,
+      "observed_cpm_usd": 0.4477,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Pop Slots",
       "sha256": "e5cc7eb62d28be527fce6c229e8c42f9c9b9d75a0774d2ef10b85a84461e84d9",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
         "ad_format": "inter",
-        "ad_unit_id": "513c71027e684ccd",
+        "ad_unit_id": "760e8da2c52dd60f",
         "cdn_host": "cdn-f.adsmoloco.com",
         "creative_id": "ybxEDJDMB8lB3jQW:a:V4Y1JtK1Etf6HQO6",
         "creative_sha256": "e5cc7eb62d28be527fce6c229e8c42f9c9b9d75a0774d2ef10b85a84461e84d9",
         "dsp_id": "111434",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-13T00:37:04Z",
-        "response_sha256": "ebb7be45477658220a73639e464e617a50979e4e63626b6405d6f90f6c721fdb",
+        "reproduced_utc": "2026-12-16T11:58:30Z",
+        "response_sha256": "274978152988bfbf6b7b4a58bcea77814adf954b4f36d5c9c60efd30fe21b736",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Vita Mahjong, Smash Fest!, and 3 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for POP! Slots.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Vita Mahjong, Smash Fest!, and 3 more (CrazyLabs LTD, Famobi Plus; AppLovin SDK v13) · Advertiser: POP! Slots",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won POP! Slots (~$8.55 CPM)."
+      "whats_broken": "Vita Mahjong, Smash Fest!, and 4 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for POP! Slots.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Vita Mahjong, Smash Fest!, and 4 more (AIBY Inc., CrazyLabs LTD; AppLovin SDK v13) · Advertiser: POP! Slots",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won POP! Slots (~$0.45 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -20998,6 +21114,16 @@
           "store_age_rating": "Everyone",
           "store_id": "com.playstrom.dop2",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Find Em All! - Hidden Objects",
+          "icon": "img/apps/store1k/android__com.agavegames.findemall.webp",
+          "platform": "android",
+          "publisher": "Agave Games",
+          "receipt_file": "android_com.agavegames.findemall.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.agavegames.findemall",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
@@ -21012,7 +21138,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "moloco.com",
-        "cpm_usd": 0.0915,
+        "cpm_usd": 0.0488,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -21043,7 +21169,7 @@
         "type_id": "online_casino",
         "type_label": "Online Casino"
       },
-      "headline": "Vegas Slots (21+ Online Casino) in Offline Games - No Wifi Games, BrainGain - Brain Training, and 3 more",
+      "headline": "Vegas Slots (21+ Online Casino) in Offline Games - No Wifi Games, BrainGain - Brain Training, and 4 more",
       "image_path": "img/creatives/1615a9bd03aac77a6033db9d40ab453b2f5de1287ebcd4ad7ee010f08a79cf9d.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -21054,26 +21180,26 @@
         "width": 640
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.0915,
+      "observed_cpm_usd": 0.0488,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Vegas Slots",
       "sha256": "1615a9bd03aac77a6033db9d40ab453b2f5de1287ebcd4ad7ee010f08a79cf9d",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "rv",
-        "ad_unit_id": "49fa185d7b5d63ea",
+        "ad_format": "banner",
+        "ad_unit_id": "9feeabf579be5530",
         "cdn_host": "cdn-f.adsmoloco.com",
         "creative_id": "ybxEDJDMB8lB3jQW:a:e6O7kmevzfl6hiuu",
         "creative_sha256": "1615a9bd03aac77a6033db9d40ab453b2f5de1287ebcd4ad7ee010f08a79cf9d",
         "dsp_id": "111434",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-08T11:05:54Z",
-        "response_sha256": "386d65783c753c547a8d5bf71fc559f7b3e7f375325123f036dafeac520b6e51",
+        "reproduced_utc": "2026-12-16T10:32:49Z",
+        "response_sha256": "5beb0a3532d7fc50e1e26865c40c35d00c9480467b69bcc428eb91a5dd012399",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Offline Games - No Wifi Games, BrainGain - Brain Training, and 3 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Vegas Slots.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Offline Games - No Wifi Games, BrainGain - Brain Training, and 3 more (AIBY Inc., JindoBlu; AppLovin SDK v13) · Advertiser: Vegas Slots",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Vegas Slots (~$0.09 CPM)."
+      "whats_broken": "Offline Games - No Wifi Games, BrainGain - Brain Training, and 4 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Vegas Slots.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Offline Games - No Wifi Games, BrainGain - Brain Training, and 4 more (AIBY Inc., Agave Games; AppLovin SDK v13) · Advertiser: Vegas Slots",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Vegas Slots (~$0.05 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -45529,7 +45655,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "jampp.com",
-        "cpm_usd": 0.0711,
+        "cpm_usd": 0.069,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -45571,7 +45697,7 @@
         "width": 640
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.0711,
+      "observed_cpm_usd": 0.069,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Sezzle",
       "sha256": "b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2",
@@ -45579,8 +45705,8 @@
       "technical_proof": {
         "creative_id": "6860555",
         "creative_sha256": "b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2",
-        "reproduced_utc": "2026-12-16T10:28:05Z",
-        "response_sha256": "74f6c4a3e3659fbb5ee50bdc3d2789be2ab153863508820148031a6f7b094d3a",
+        "reproduced_utc": "2026-12-16T12:28:08Z",
+        "response_sha256": "9710c62a48d355fb6fef6f7a728c070f89bf40cc6c1e091fdc0d410628d43da0",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
       "whats_broken": "Smash Fest! and Meowdoku: Brain Puzzle Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let jampp.com buy the slot for Sezzle.",
@@ -64114,21 +64240,21 @@
       "why_it_happened": "Decrypted traffic shows Subway Surfers, City Firefighter Heroes 3D, and 2 more routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
     }
   ],
-  "generated_utc": "2026-12-16T10:29:36Z",
+  "generated_utc": "2026-12-16T12:29:19Z",
   "policy": "verify_it_or_out_byte_for_byte",
   "schema": "kidadlens-reconciled-public-cards/2",
   "summary": {
     "distinct_apps_affected": 62,
-    "newly_caught_stage2_cards": 521,
-    "programmatic_byte_verified_cards": 524,
+    "newly_caught_stage2_cards": 522,
+    "programmatic_byte_verified_cards": 525,
     "quarantined_unverified_cards": 72,
-    "total_published_cards": 549,
+    "total_published_cards": 550,
     "virtualized_in_game_cards": 25
   },
   "taxonomy": {
     "harm_domains": [
       {
-        "count": 354,
+        "count": 355,
         "id": "gambling",
         "label": "Gambling & Casinos",
         "short_label": "Gambling",
@@ -64165,7 +64291,7 @@
     ],
     "known_issues": [
       {
-        "count": 524,
+        "count": 525,
         "id": "KI-001",
         "label": "SDK v13 removed child switch",
         "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
