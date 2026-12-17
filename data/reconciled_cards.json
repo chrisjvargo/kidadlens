@@ -12989,6 +12989,16 @@
           "store_age_rating": "Everyone",
           "store_id": "com.gismart.realdrum2free",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Cooking Rage - Restaurant Game",
+          "icon": "img/apps/store1k/android__com.trmx.cookingragerestaurant.webp",
+          "platform": "android",
+          "publisher": "Famobi Plus",
+          "receipt_file": "android_com.trmx.cookingragerestaurant.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.trmx.cookingragerestaurant",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
@@ -13003,7 +13013,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "moloco.com",
-        "cpm_usd": 0.8618,
+        "cpm_usd": 0.1898,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -13034,7 +13044,7 @@
         "type_id": "online_casino",
         "type_label": "Online Casino"
       },
-      "headline": "Monopoly Slots (21+ Online Casino) in Drum Kit Music Games Simulator",
+      "headline": "Monopoly Slots (21+ Online Casino) in Drum Kit Music Games Simulator and Cooking Rage - Restaurant Game",
       "image_path": "img/creatives/d242f597a5ced2e5e9e2fe742b3ef649bc87b28a448fa86d3dfe8e35d7a2300e.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -13045,26 +13055,26 @@
         "width": 360
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.8618,
+      "observed_cpm_usd": 0.1898,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Monopoly Slots",
       "sha256": "d242f597a5ced2e5e9e2fe742b3ef649bc87b28a448fa86d3dfe8e35d7a2300e",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "inter",
-        "ad_unit_id": "7023b81ff9da41a1",
+        "ad_format": "banner",
+        "ad_unit_id": "bdb0ec350af7b466",
         "cdn_host": "cdn-f.adsmoloco.com",
         "creative_id": "N6oEvk7uWUw1f7M6:a:orlDHfHd68O1bPtM",
         "creative_sha256": "d242f597a5ced2e5e9e2fe742b3ef649bc87b28a448fa86d3dfe8e35d7a2300e",
         "dsp_id": "111434",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-17T15:21:43Z",
-        "response_sha256": "0b8e022f7741261f3b48b233d820fa25874d2c26d15eb1c411632661c5341dc7",
+        "reproduced_utc": "2026-12-17T17:55:25Z",
+        "response_sha256": "f3d1682d5bcc75ad2cc2fb36e310ee113cb03e8c7b98e12abc65873d656be3de",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Drum Kit Music Games Simulator ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Monopoly Slots.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Drum Kit Music Games Simulator (Gismart; AppLovin SDK v13) · Advertiser: Monopoly Slots",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Monopoly Slots (~$0.86 CPM)."
+      "whats_broken": "Drum Kit Music Games Simulator and Cooking Rage - Restaurant Game ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Monopoly Slots.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Drum Kit Music Games Simulator and Cooking Rage - Restaurant Game (Famobi Plus, Gismart; AppLovin SDK v13) · Advertiser: Monopoly Slots",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Monopoly Slots (~$0.19 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -65771,7 +65781,7 @@
       "why_it_happened": "Decrypted traffic shows Subway Surfers, City Firefighter Heroes 3D, and 2 more routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
     }
   ],
-  "generated_utc": "2026-12-17T17:51:45Z",
+  "generated_utc": "2026-12-17T19:52:15Z",
   "policy": "verify_it_or_out_byte_for_byte",
   "schema": "kidadlens-reconciled-public-cards/2",
   "summary": {
