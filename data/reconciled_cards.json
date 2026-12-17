@@ -11803,6 +11803,102 @@
       "ad_network": "AppLovin Exchange",
       "adomain": "modo.us",
       "advertiser": {
+        "brand": "MOOD CASINO",
+        "domain": "modo.us",
+        "raw_brand": "MOOD CASINO",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Smash Fest!",
+          "icon": "img/apps/store1k/ios__com.flow.cannon-ball.webp",
+          "platform": "ios",
+          "publisher": "Flow Studio",
+          "receipt_file": "ios_com.flow.cannon-ball.json",
+          "store_age_rating": "4+",
+          "store_id": "com.flow.cannon-ball",
+          "verified_chains": 16
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
+      "brand": "MOOD CASINO",
+      "buyer_dsp": "moloco.com",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_a18e93c7b644",
+      "category_id": "A2_casino_gaming",
+      "category_label": "Online Casino",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "moloco.com",
+        "cpm_usd": 0.351,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "moloco.com"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + moloco.com",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "21+",
+        "category_id": "A2_casino_gaming",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "online_casino",
+        "type_label": "Online Casino"
+      },
+      "headline": "MOOD CASINO (21+ Online Casino) in Smash Fest!",
+      "image_path": "img/creatives/a18e93c7b64426533309228135446d04c7c1d043565a6075f5082eddaa5ae3e5.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 6.4,
+        "height": 50,
+        "shape": "banner",
+        "width": 320
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 0.351,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "MOOD CASINO",
+      "sha256": "a18e93c7b64426533309228135446d04c7c1d043565a6075f5082eddaa5ae3e5",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "inter",
+        "ad_unit_id": "dedbcf920b0a69bf",
+        "cdn_host": "cdn-f.adsmoloco.com",
+        "creative_id": "h5OpTzQzpLk5DmM7:i:iOdBSyxiZUTrZkrd",
+        "creative_sha256": "a18e93c7b64426533309228135446d04c7c1d043565a6075f5082eddaa5ae3e5",
+        "dsp_id": "111434",
+        "network_name": "APPLOVIN_EXCHANGE",
+        "reproduced_utc": "2026-12-17T00:02:12Z",
+        "response_sha256": "d658773165f4558311c8a20ea4c6dc3a1bc23cb02bb444f56cd522a66d8de475",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Smash Fest! ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for MOOD CASINO.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Smash Fest! (Flow Studio; AppLovin SDK v13) · Advertiser: MOOD CASINO",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won MOOD CASINO (~$0.35 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "modo.us",
+      "advertiser": {
         "brand": "Modo Casino",
         "domain": "modo.us",
         "raw_brand": "Modo Casino",
@@ -45952,7 +46048,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "jampp.com",
-        "cpm_usd": 0.0329,
+        "cpm_usd": 0.0399,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -45994,7 +46090,7 @@
         "width": 640
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.0329,
+      "observed_cpm_usd": 0.0399,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Sezzle",
       "sha256": "b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2",
@@ -46002,13 +46098,13 @@
       "technical_proof": {
         "creative_id": "6860555",
         "creative_sha256": "b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2",
-        "reproduced_utc": "2026-12-17T00:05:32Z",
-        "response_sha256": "c73b296eaf717c0225da935c547f2df3599c43828c15f0ca0c36c5ee4c0e0599",
+        "reproduced_utc": "2026-12-17T00:44:01Z",
+        "response_sha256": "7bb88b026c60c253a8cf37ffdf352220813378edb500ca94cdcfc44ef4470eee",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
       "whats_broken": "Smash Fest! and Meowdoku: Brain Puzzle Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let jampp.com buy the slot for Sezzle.",
       "who_is_responsible": "Primary Blame: AppLovin Exchange & jampp.com · Host App: Smash Fest! and Meowdoku: Brain Puzzle Games (Flow Studio, Oakever Games; AppLovin SDK v13) · Advertiser: Sezzle",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, jampp.com won Sezzle (~$0.03 CPM)."
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, jampp.com won Sezzle (~$0.04 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -49855,332 +49951,6 @@
       },
       "apps": [
         {
-          "app_title": "Line Race: Police Pursuit",
-          "icon": "img/apps/store1k/android__car.line.race.webp",
-          "platform": "android",
-          "publisher": "CASUAL AZUR GAMES",
-          "receipt_file": "android_car.line.race.json",
-          "store_age_rating": "Everyone",
-          "store_id": "car.line.race",
-          "verified_chains": 25
-        },
-        {
-          "app_title": "DOP 2: Delete One Part",
-          "icon": "img/apps/store1k/android__com.playstrom.dop2.webp",
-          "platform": "android",
-          "publisher": "SayGames Ltd",
-          "receipt_file": "android_com.playstrom.dop2.json",
-          "store_age_rating": "Everyone",
-          "store_id": "com.playstrom.dop2",
-          "verified_chains": 25
-        },
-        {
-          "app_title": "Acrylic Nails!",
-          "icon": "img/apps/store1k/android__com.crazylabs.acrylic.nails.webp",
-          "platform": "android",
-          "publisher": "CrazyLabs LTD",
-          "receipt_file": "android_com.crazylabs.acrylic.nails.json",
-          "store_age_rating": "Everyone",
-          "store_id": "com.crazylabs.acrylic.nails",
-          "verified_chains": 25
-        },
-        {
-          "app_title": "Meowdoku: Brain Puzzle Games",
-          "icon": "img/apps/store1k/ios__com.oakever.meowdoku.webp",
-          "platform": "ios",
-          "publisher": "Oakever Games",
-          "receipt_file": "ios_com.oakever.meowdoku.json",
-          "store_age_rating": "12+",
-          "store_id": "com.oakever.meowdoku",
-          "verified_chains": 25
-        },
-        {
-          "app_title": "BrainGain - Brain Training",
-          "icon": "img/apps/store1k/android__brain.training.games.puzzle.iq.test.logic.memory.webp",
-          "platform": "android",
-          "publisher": "AIBY Inc.",
-          "receipt_file": "android_brain.training.games.puzzle.iq.test.logic.memory.json",
-          "store_age_rating": "Everyone",
-          "store_id": "brain.training.games.puzzle.iq.test.logic.memory",
-          "verified_chains": 25
-        },
-        {
-          "app_title": "Sculpt People",
-          "icon": "img/apps/store1k/android__com.sdpgames.sculptpeople.webp",
-          "platform": "android",
-          "publisher": "CrazyLabs LTD",
-          "receipt_file": "android_com.sdpgames.sculptpeople.json",
-          "store_age_rating": "Everyone",
-          "store_id": "com.sdpgames.sculptpeople",
-          "verified_chains": 25
-        },
-        {
-          "app_title": "Sudoku - Classic Sudoku Puzzle",
-          "icon": "img/apps/store1k/android__easy.sudoku.puzzle.solver.free.webp",
-          "platform": "android",
-          "publisher": "Oakever Games",
-          "receipt_file": "android_easy.sudoku.puzzle.solver.free.json",
-          "store_age_rating": "Everyone",
-          "store_id": "easy.sudoku.puzzle.solver.free",
-          "verified_chains": 25
-        },
-        {
-          "app_title": "Antistress - relaxation toys",
-          "icon": "img/apps/store1k/android__com.JindoBlu.Antistress.webp",
-          "platform": "android",
-          "publisher": "JindoBlu",
-          "receipt_file": "android_com.JindoBlu.Antistress.json",
-          "store_age_rating": "Everyone",
-          "store_id": "com.JindoBlu.Antistress",
-          "verified_chains": 25
-        },
-        {
-          "app_title": "Geometry Dash World",
-          "icon": "img/apps/store1k/android__com.robtopx.geometrydashworld.webp",
-          "platform": "android",
-          "publisher": "RobTop Games",
-          "receipt_file": "android_com.robtopx.geometrydashworld.json",
-          "store_age_rating": "Everyone",
-          "store_id": "com.robtopx.geometrydashworld",
-          "verified_chains": 25
-        },
-        {
-          "app_title": "Offline Games - No Wifi Games",
-          "icon": "img/apps/store1k/android__com.JindoBlu.OfflineGames.webp",
-          "platform": "android",
-          "publisher": "JindoBlu",
-          "receipt_file": "android_com.JindoBlu.OfflineGames.json",
-          "store_age_rating": "Everyone",
-          "store_id": "com.JindoBlu.OfflineGames",
-          "verified_chains": 25
-        },
-        {
-          "app_title": "Dream Family - Match 3 Games",
-          "icon": "img/apps/store1k/android__com.cookie.match3.casual.webp",
-          "platform": "android",
-          "publisher": "Playflux",
-          "receipt_file": "android_com.cookie.match3.casual.json",
-          "store_age_rating": "Everyone",
-          "store_id": "com.cookie.match3.casual",
-          "verified_chains": 25
-        },
-        {
-          "app_title": "Color by Number：Coloring Games",
-          "icon": "img/apps/store1k/android__com.tfgco.apps.coloring.free.color.by.number.webp",
-          "platform": "android",
-          "publisher": "Wildlife Studios",
-          "receipt_file": "android_com.tfgco.apps.coloring.free.color.by.number.json",
-          "store_age_rating": "Everyone",
-          "store_id": "com.tfgco.apps.coloring.free.color.by.number",
-          "verified_chains": 25
-        },
-        {
-          "app_title": "Geometry Dash SubZero",
-          "icon": "img/apps/store1k/android__com.robtopx.geometrydashsubzero.webp",
-          "platform": "android",
-          "publisher": "RobTop Games",
-          "receipt_file": "android_com.robtopx.geometrydashsubzero.json",
-          "store_age_rating": "Everyone",
-          "store_id": "com.robtopx.geometrydashsubzero",
-          "verified_chains": 25
-        },
-        {
-          "app_title": "Magic Sort!",
-          "icon": "img/apps/store1k/android__com.grandgames.magicsort.webp",
-          "platform": "android",
-          "publisher": "Grand Games",
-          "receipt_file": "android_com.grandgames.magicsort.json",
-          "store_age_rating": "Everyone",
-          "store_id": "com.grandgames.magicsort",
-          "verified_chains": 25
-        },
-        {
-          "app_title": "Cooking Rage - Restaurant Game",
-          "icon": "img/apps/store1k/android__com.trmx.cookingragerestaurant.webp",
-          "platform": "android",
-          "publisher": "Famobi Plus",
-          "receipt_file": "android_com.trmx.cookingragerestaurant.json",
-          "store_age_rating": "Everyone",
-          "store_id": "com.trmx.cookingragerestaurant",
-          "verified_chains": 25
-        },
-        {
-          "app_title": "Eye Color Mix",
-          "icon": "img/apps/store1k/android__com.alexp.eyemix.webp",
-          "platform": "android",
-          "publisher": "CrazyLabs LTD",
-          "receipt_file": "android_com.alexp.eyemix.json",
-          "store_age_rating": "Everyone",
-          "store_id": "com.alexp.eyemix",
-          "verified_chains": 25
-        },
-        {
-          "app_title": "Hello Kitty Friends",
-          "icon": "img/apps/store1k/android__com.SuperAwesome.HelloKittyFriends.webp",
-          "platform": "android",
-          "publisher": "Super Awesome Inc.",
-          "receipt_file": "android_com.SuperAwesome.HelloKittyFriends.json",
-          "store_age_rating": "Everyone",
-          "store_id": "com.SuperAwesome.HelloKittyFriends",
-          "verified_chains": 25
-        },
-        {
-          "app_title": "Baking Games: Cooking Games",
-          "icon": "img/apps/store1k/android__com.colorgame.cookingworld.webp",
-          "platform": "android",
-          "publisher": "WEFUN: Casual,Cooking,Spa & Hospital Games",
-          "receipt_file": "android_com.colorgame.cookingworld.json",
-          "store_age_rating": "Everyone",
-          "store_id": "com.colorgame.cookingworld",
-          "verified_chains": 25
-        },
-        {
-          "app_title": "Spelling Quiz - Word Trivia",
-          "icon": "img/apps/store1k/android__spelling.quiz.trivia.question.answer.correct.word.learn.language.puzzle.webp",
-          "platform": "android",
-          "publisher": "Topy Games",
-          "receipt_file": "android_spelling.quiz.trivia.question.answer.correct.word.learn.language.puzzle.json",
-          "store_age_rating": "Everyone",
-          "store_id": "spelling.quiz.trivia.question.answer.correct.word.learn.language.puzzle",
-          "verified_chains": 25
-        },
-        {
-          "app_title": "My Cruise: Idle ship Tycoon",
-          "icon": "img/apps/store1k/android__com.big.my.cruise.ship.webp",
-          "platform": "android",
-          "publisher": "Focus apps",
-          "receipt_file": "android_com.big.my.cruise.ship.json",
-          "store_age_rating": "Everyone",
-          "store_id": "com.big.my.cruise.ship",
-          "verified_chains": 2
-        },
-        {
-          "app_title": "Fidget Toys Trading・Pop It 3D",
-          "icon": "img/apps/store1k/android__com.fidgettrading.game.webp",
-          "platform": "android",
-          "publisher": "Freeplay Inc",
-          "receipt_file": "android_com.fidgettrading.game.json",
-          "store_age_rating": "Everyone",
-          "store_id": "com.fidgettrading.game",
-          "verified_chains": 25
-        },
-        {
-          "app_title": "Rising Super Chef - Cook Fast",
-          "icon": "img/apps/store1k/android__com.ministone.game.risingsuperchef2.webp",
-          "platform": "android",
-          "publisher": "Mini Stone Games - Chef & Restaurant Cooking Games",
-          "receipt_file": "android_com.ministone.game.risingsuperchef2.json",
-          "store_age_rating": "Everyone",
-          "store_id": "com.ministone.game.risingsuperchef2",
-          "verified_chains": 25
-        },
-        {
-          "app_title": "Drum Kit Music Games Simulator",
-          "icon": "img/apps/store1k/android__com.gismart.realdrum2free.webp",
-          "platform": "android",
-          "publisher": "Gismart",
-          "receipt_file": "android_com.gismart.realdrum2free.json",
-          "store_age_rating": "Everyone",
-          "store_id": "com.gismart.realdrum2free",
-          "verified_chains": 25
-        },
-        {
-          "app_title": "Farm Manager - 2027",
-          "icon": "img/apps/store1k/android__com.trophygames.farmmanager.webp",
-          "platform": "android",
-          "publisher": "Xombat Development - Airline manager games",
-          "receipt_file": "android_com.trophygames.farmmanager.json",
-          "store_age_rating": "Everyone",
-          "store_id": "com.trophygames.farmmanager",
-          "verified_chains": 18
-        }
-      ],
-      "blame_owner": "AppLovin Exchange & liftoff.io (shared with SDK v13 app)",
-      "brand": "TikTok",
-      "buyer_dsp": "liftoff.io",
-      "byte_verified": true,
-      "capture_channel": "programmatic_byte_verified",
-      "card_id": "prog_f6a76f6281f0",
-      "category_id": "A9_inappropriate_media",
-      "category_label": "Social & Shopping",
-      "coppa_fault_class": "ignored_by_exchange_dsp",
-      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
-      "delivery": {
-        "buyer_dsp": "liftoff.io",
-        "cpm_usd": 1.355,
-        "exchange": "AppLovin Exchange",
-        "exchange_short": "AppLovin",
-        "mediation": "AppLovin MAX v13",
-        "route_tokens": [
-          "MAX v13",
-          "AppLovin",
-          "liftoff.io"
-        ]
-      },
-      "failure": {
-        "code": "SDK_SWITCH_REMOVED",
-        "fault_class": "ignored_by_exchange_dsp",
-        "known_issue_id": "KI-001",
-        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
-        "responsible_short": "AppLovin + liftoff.io",
-        "short_label": "SDK v13 removed child switch",
-        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
-        "wire_fact": "aru omitted · code 2061 bypassed"
-      },
-      "harm": {
-        "age_gate": "13+",
-        "category_id": "A9_inappropriate_media",
-        "domain_id": "social",
-        "domain_label": "13+ Social & Media",
-        "domain_short_label": "13+ Social",
-        "severity": "elevated",
-        "tone": "blue",
-        "type_id": "social_shopping",
-        "type_label": "Social & Shopping"
-      },
-      "headline": "TikTok (13+ Social & Shopping) in Line Race: Police Pursuit, DOP 2: Delete One Part, and 22 more",
-      "image_path": "img/creatives/f6a76f6281f04f009bb8d82f5a06484c8505c0b282d7a9e24a276b068bd4ecaa.jpg",
-      "known_issue_id": "KI-001",
-      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
-      "media": {
-        "aspect_ratio": 0.56,
-        "height": 1920,
-        "shape": "portrait",
-        "width": 1080
-      },
-      "newly_caught_stage2": true,
-      "observed_cpm_usd": 1.355,
-      "provenance_label": "Verified Scale Match",
-      "raw_brand": "TikTok",
-      "sha256": "f6a76f6281f04f009bb8d82f5a06484c8505c0b282d7a9e24a276b068bd4ecaa",
-      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
-      "technical_proof": {
-        "ad_format": "banner",
-        "ad_unit_id": "981f6527e8af357d",
-        "cdn_host": "cdn.liftoff-creatives.io",
-        "creative_id": "1890763",
-        "creative_sha256": "f6a76f6281f04f009bb8d82f5a06484c8505c0b282d7a9e24a276b068bd4ecaa",
-        "dsp_id": "81665",
-        "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-13T22:21:26Z",
-        "response_sha256": "50d80205d4f57a013727671e44b342842cd44c91fae9cfe34cf15008c84e262d",
-        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
-      },
-      "whats_broken": "Line Race: Police Pursuit, DOP 2: Delete One Part, and 22 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for TikTok.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Line Race: Police Pursuit, DOP 2: Delete One Part, and 22 more (AIBY Inc., CASUAL AZUR GAMES; AppLovin SDK v13) · Advertiser: TikTok",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won TikTok (~$1.35 CPM)."
-    },
-    {
-      "ad_network": "AppLovin Exchange",
-      "adomain": "tiktok.com",
-      "advertiser": {
-        "brand": "TikTok",
-        "domain": "tiktok.com",
-        "raw_brand": "TikTok",
-        "subtitle": null
-      },
-      "apps": [
-        {
           "app_title": "Magic Sort!",
           "icon": "img/apps/store1k/android__com.grandgames.magicsort.webp",
           "platform": "android",
@@ -50455,6 +50225,16 @@
           "store_age_rating": "Everyone",
           "store_id": "easy.sudoku.puzzle.solver.free",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Geometry Dash World",
+          "icon": "img/apps/store1k/android__com.robtopx.geometrydashworld.webp",
+          "platform": "android",
+          "publisher": "RobTop Games",
+          "receipt_file": "android_com.robtopx.geometrydashworld.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.robtopx.geometrydashworld",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & liftoff.io (shared with SDK v13 app)",
@@ -50469,7 +50249,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "liftoff.io",
-        "cpm_usd": 1.9869,
+        "cpm_usd": 0.0075,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -50500,7 +50280,7 @@
         "type_id": "social_shopping",
         "type_label": "Social & Shopping"
       },
-      "headline": "TikTok (13+ Social & Shopping) in Magic Sort!, DOP 2: Delete One Part, and 5 more",
+      "headline": "TikTok (13+ Social & Shopping) in Magic Sort!, DOP 2: Delete One Part, and 6 more",
       "image_path": "img/creatives/921fc8db23454c1357be47e8c13b05d60ed21f38a770a60dd829bcd6affcdee3.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -50511,26 +50291,26 @@
         "width": 1080
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 1.9869,
+      "observed_cpm_usd": 0.0075,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "TikTok",
       "sha256": "921fc8db23454c1357be47e8c13b05d60ed21f38a770a60dd829bcd6affcdee3",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "inter",
-        "ad_unit_id": "acfe40aab6d5610a",
+        "ad_format": "rv",
+        "ad_unit_id": "9a12f132f48ab41f",
         "cdn_host": "cdn.liftoff-creatives.io",
         "creative_id": "1793253",
         "creative_sha256": "921fc8db23454c1357be47e8c13b05d60ed21f38a770a60dd829bcd6affcdee3",
         "dsp_id": "81665",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-09T01:23:26Z",
-        "response_sha256": "bb11facf5382317b3f607c5f016f1d8c4821f87146013e9d56f7060c6d3e4974",
+        "reproduced_utc": "2026-12-17T00:54:12Z",
+        "response_sha256": "a7780be043727b6e9645ce755ef8511daf0607a9181a204f4c2a8828481ededc",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Magic Sort!, DOP 2: Delete One Part, and 5 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for TikTok.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Magic Sort!, DOP 2: Delete One Part, and 5 more (CASUAL AZUR GAMES, CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won TikTok (~$1.99 CPM)."
+      "whats_broken": "Magic Sort!, DOP 2: Delete One Part, and 6 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for TikTok.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Magic Sort!, DOP 2: Delete One Part, and 6 more (CASUAL AZUR GAMES, CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won TikTok (~$0.01 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -52317,6 +52097,36 @@
           "store_age_rating": "Everyone",
           "store_id": "com.colorgame.cookingworld",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Farm Manager - 2027",
+          "icon": "img/apps/store1k/android__com.trophygames.farmmanager.webp",
+          "platform": "android",
+          "publisher": "Xombat Development - Airline manager games",
+          "receipt_file": "android_com.trophygames.farmmanager.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.trophygames.farmmanager",
+          "verified_chains": 18
+        },
+        {
+          "app_title": "Spelling Quiz - Word Trivia",
+          "icon": "img/apps/store1k/android__spelling.quiz.trivia.question.answer.correct.word.learn.language.puzzle.webp",
+          "platform": "android",
+          "publisher": "Topy Games",
+          "receipt_file": "android_spelling.quiz.trivia.question.answer.correct.word.learn.language.puzzle.json",
+          "store_age_rating": "Everyone",
+          "store_id": "spelling.quiz.trivia.question.answer.correct.word.learn.language.puzzle",
+          "verified_chains": 25
+        },
+        {
+          "app_title": "Cooking Rage - Restaurant Game",
+          "icon": "img/apps/store1k/android__com.trmx.cookingragerestaurant.webp",
+          "platform": "android",
+          "publisher": "Famobi Plus",
+          "receipt_file": "android_com.trmx.cookingragerestaurant.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.trmx.cookingragerestaurant",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & liftoff.io (shared with SDK v13 app)",
@@ -52331,7 +52141,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "liftoff.io",
-        "cpm_usd": 2.0512,
+        "cpm_usd": 1.2607,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -52362,7 +52172,7 @@
         "type_id": "social_shopping",
         "type_label": "Social & Shopping"
       },
-      "headline": "TikTok (13+ Social & Shopping) in Magic Sort!, Sudoku - Classic Sudoku Puzzle, and 18 more",
+      "headline": "TikTok (13+ Social & Shopping) in Magic Sort!, Sudoku - Classic Sudoku Puzzle, and 21 more",
       "image_path": "img/creatives/c47ff947ee8a34d7d250b317dad234f6c85febc746def49400a26bca0cd71a93.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -52373,26 +52183,26 @@
         "width": 1080
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 2.0512,
+      "observed_cpm_usd": 1.2607,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "TikTok",
       "sha256": "c47ff947ee8a34d7d250b317dad234f6c85febc746def49400a26bca0cd71a93",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "inter",
-        "ad_unit_id": "97b6b3d5b9a91508",
+        "ad_format": "rv",
+        "ad_unit_id": "b8e381fb81455613",
         "cdn_host": "cdn.liftoff-creatives.io",
         "creative_id": "2016265",
         "creative_sha256": "c47ff947ee8a34d7d250b317dad234f6c85febc746def49400a26bca0cd71a93",
         "dsp_id": "81665",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-14T11:20:19Z",
-        "response_sha256": "7f790f89649a1fd6415a263d64acec525c75270cf642e95fade54acdb4d5affc",
+        "reproduced_utc": "2026-12-17T01:06:21Z",
+        "response_sha256": "2283a8531094eec02389266dd2a7b9dcefec581abec1b8b87c5d3b700f1ea894",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Magic Sort!, Sudoku - Classic Sudoku Puzzle, and 18 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for TikTok.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Magic Sort!, Sudoku - Classic Sudoku Puzzle, and 18 more (AIBY Inc., CASUAL AZUR GAMES; AppLovin SDK v13) · Advertiser: TikTok",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won TikTok (~$2.05 CPM)."
+      "whats_broken": "Magic Sort!, Sudoku - Classic Sudoku Puzzle, and 21 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for TikTok.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Magic Sort!, Sudoku - Classic Sudoku Puzzle, and 21 more (AIBY Inc., CASUAL AZUR GAMES; AppLovin SDK v13) · Advertiser: TikTok",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won TikTok (~$1.26 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -57064,6 +56874,16 @@
           "store_age_rating": "Everyone",
           "store_id": "com.big.my.cruise.ship",
           "verified_chains": 2
+        },
+        {
+          "app_title": "Cooking Rage - Restaurant Game",
+          "icon": "img/apps/store1k/android__com.trmx.cookingragerestaurant.webp",
+          "platform": "android",
+          "publisher": "Famobi Plus",
+          "receipt_file": "android_com.trmx.cookingragerestaurant.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.trmx.cookingragerestaurant",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & liftoff.io (shared with SDK v13 app)",
@@ -57078,7 +56898,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "liftoff.io",
-        "cpm_usd": 2.522,
+        "cpm_usd": 1.188,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -57109,7 +56929,7 @@
         "type_id": "social_shopping",
         "type_label": "Social & Shopping"
       },
-      "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Magic Sort!, and 16 more",
+      "headline": "TikTok (13+ Social & Shopping) in Acrylic Nails!, Magic Sort!, and 17 more",
       "image_path": "img/creatives/a8f204faae2efc2402ae8ae3140d4ed5cce25b5a848ba55ee99a98219d72ca59.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -57120,26 +56940,26 @@
         "width": 1080
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 2.522,
+      "observed_cpm_usd": 1.188,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "TikTok",
       "sha256": "a8f204faae2efc2402ae8ae3140d4ed5cce25b5a848ba55ee99a98219d72ca59",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "inter",
-        "ad_unit_id": "7105ba37b6d89872",
+        "ad_format": "rv",
+        "ad_unit_id": "bdb0ec350af7b466",
         "cdn_host": "cdn.liftoff-creatives.io",
         "creative_id": "2234005",
         "creative_sha256": "a8f204faae2efc2402ae8ae3140d4ed5cce25b5a848ba55ee99a98219d72ca59",
         "dsp_id": "81665",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-15T01:43:25Z",
-        "response_sha256": "d07fbaef8b584548a3fd252ddbf4a005ffda19b8ba8c5a3a1f2b701c9f90f861",
+        "reproduced_utc": "2026-12-17T00:26:20Z",
+        "response_sha256": "e262385ffe074119e5fe7189bc2ec5fe67d92bb97050cf09aff0836023b9e3d0",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Acrylic Nails!, Magic Sort!, and 16 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for TikTok.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Acrylic Nails!, Magic Sort!, and 16 more (AIBY Inc., CASUAL AZUR GAMES; AppLovin SDK v13) · Advertiser: TikTok",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won TikTok (~$2.52 CPM)."
+      "whats_broken": "Acrylic Nails!, Magic Sort!, and 17 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for TikTok.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Acrylic Nails!, Magic Sort!, and 17 more (AIBY Inc., CASUAL AZUR GAMES; AppLovin SDK v13) · Advertiser: TikTok",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won TikTok (~$1.19 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -59890,6 +59710,16 @@
           "store_age_rating": "Everyone",
           "store_id": "car.line.race",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Hello Kitty Friends",
+          "icon": "img/apps/store1k/android__com.SuperAwesome.HelloKittyFriends.webp",
+          "platform": "android",
+          "publisher": "Super Awesome Inc.",
+          "receipt_file": "android_com.SuperAwesome.HelloKittyFriends.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.SuperAwesome.HelloKittyFriends",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & liftoff.io (shared with SDK v13 app)",
@@ -59904,7 +59734,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "liftoff.io",
-        "cpm_usd": 3.3769,
+        "cpm_usd": 1.9244,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -59935,7 +59765,7 @@
         "type_id": "social_shopping",
         "type_label": "Social & Shopping"
       },
-      "headline": "TikTok (13+ Social & Shopping) in Dream Family - Match 3 Games, DOP 2: Delete One Part, and 1 more",
+      "headline": "TikTok (13+ Social & Shopping) in Dream Family - Match 3 Games, DOP 2: Delete One Part, and 2 more",
       "image_path": "img/creatives/56647d61df7c76c14ef71c671101be62e1311fbde263241a8df24e8af2fb121e.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -59946,26 +59776,26 @@
         "width": 1080
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 3.3769,
+      "observed_cpm_usd": 1.9244,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "TikTok",
       "sha256": "56647d61df7c76c14ef71c671101be62e1311fbde263241a8df24e8af2fb121e",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "inter",
-        "ad_unit_id": "9dcdd15e0cf838e5",
+        "ad_format": "rv",
+        "ad_unit_id": "2a398d209632444e",
         "cdn_host": "cdn.liftoff-creatives.io",
-        "creative_id": "2184450",
+        "creative_id": "2184438",
         "creative_sha256": "56647d61df7c76c14ef71c671101be62e1311fbde263241a8df24e8af2fb121e",
         "dsp_id": "81665",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-09T01:09:16Z",
-        "response_sha256": "3aeab128958cad027fc7f3d8eede26b46d3a5f7bf4dc4de0b07ad395d3491e77",
+        "reproduced_utc": "2026-12-17T01:10:00Z",
+        "response_sha256": "c30b8cd7c3eb4e46e3d01da0d08fe8fd1eda2dd291b1ed15b5f8815e335d4557",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Dream Family - Match 3 Games, DOP 2: Delete One Part, and 1 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for TikTok.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Dream Family - Match 3 Games, DOP 2: Delete One Part, and 1 more (CASUAL AZUR GAMES, Playflux; AppLovin SDK v13) · Advertiser: TikTok",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won TikTok (~$3.38 CPM)."
+      "whats_broken": "Dream Family - Match 3 Games, DOP 2: Delete One Part, and 2 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for TikTok.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Dream Family - Match 3 Games, DOP 2: Delete One Part, and 2 more (CASUAL AZUR GAMES, Playflux; AppLovin SDK v13) · Advertiser: TikTok",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won TikTok (~$1.92 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -60122,6 +59952,16 @@
           "store_age_rating": "Everyone",
           "store_id": "car.line.race",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Hello Kitty Friends",
+          "icon": "img/apps/store1k/android__com.SuperAwesome.HelloKittyFriends.webp",
+          "platform": "android",
+          "publisher": "Super Awesome Inc.",
+          "receipt_file": "android_com.SuperAwesome.HelloKittyFriends.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.SuperAwesome.HelloKittyFriends",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & liftoff.io (shared with SDK v13 app)",
@@ -60136,7 +59976,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "liftoff.io",
-        "cpm_usd": 3.4273,
+        "cpm_usd": 1.9318,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -60167,7 +60007,7 @@
         "type_id": "social_shopping",
         "type_label": "Social & Shopping"
       },
-      "headline": "TikTok (13+ Social & Shopping) in DOP 2: Delete One Part, Dream Family - Match 3 Games, and 1 more",
+      "headline": "TikTok (13+ Social & Shopping) in DOP 2: Delete One Part, Dream Family - Match 3 Games, and 2 more",
       "image_path": "img/creatives/b41cd33dd92b201250f16b750e4be4ed46812374737cb7c150a4cdbcdedca360.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -60178,26 +60018,26 @@
         "width": 1080
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 3.4273,
+      "observed_cpm_usd": 1.9318,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "TikTok",
       "sha256": "b41cd33dd92b201250f16b750e4be4ed46812374737cb7c150a4cdbcdedca360",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
         "ad_format": "rv",
-        "ad_unit_id": "9dcdd15e0cf838e5",
+        "ad_unit_id": "2a398d209632444e",
         "cdn_host": "cdn.liftoff-creatives.io",
-        "creative_id": "2184559",
+        "creative_id": "2184565",
         "creative_sha256": "b41cd33dd92b201250f16b750e4be4ed46812374737cb7c150a4cdbcdedca360",
         "dsp_id": "81665",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-09T01:09:16Z",
-        "response_sha256": "fab2193c77d4ddc3238819af184d88b09f693f2efc1090e35ced7e96db7bb506",
+        "reproduced_utc": "2026-12-17T01:09:30Z",
+        "response_sha256": "1ff839ec15e664d3a34daf13576c6dd5d0acf6885ab5f9e44e3e49d6be5e2cb6",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "DOP 2: Delete One Part, Dream Family - Match 3 Games, and 1 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for TikTok.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: DOP 2: Delete One Part, Dream Family - Match 3 Games, and 1 more (CASUAL AZUR GAMES, Playflux; AppLovin SDK v13) · Advertiser: TikTok",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won TikTok (~$3.43 CPM)."
+      "whats_broken": "DOP 2: Delete One Part, Dream Family - Match 3 Games, and 2 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for TikTok.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: DOP 2: Delete One Part, Dream Family - Match 3 Games, and 2 more (CASUAL AZUR GAMES, Playflux; AppLovin SDK v13) · Advertiser: TikTok",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won TikTok (~$1.93 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -61804,6 +61644,16 @@
           "store_age_rating": "Everyone",
           "store_id": "com.find.hidden.object.out.treasure.hunt.seek.puzzle.games",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Rising Super Chef - Cook Fast",
+          "icon": "img/apps/store1k/android__com.ministone.game.risingsuperchef2.webp",
+          "platform": "android",
+          "publisher": "Mini Stone Games - Chef & Restaurant Cooking Games",
+          "receipt_file": "android_com.ministone.game.risingsuperchef2.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.ministone.game.risingsuperchef2",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & google_admob_gma (shared with SDK v13 app)",
@@ -61849,7 +61699,7 @@
         "type_id": "social_shopping",
         "type_label": "Social & Shopping"
       },
-      "headline": "TikTok Shop (13+ Social & Shopping) in Real Drum electronic drums set, Sensory Fidget Games, and 12 more",
+      "headline": "TikTok Shop (13+ Social & Shopping) in Real Drum electronic drums set, Sensory Fidget Games, and 13 more",
       "image_path": "img/creatives/c60156b7e6f3a3d39818dceb87b083175db45e4a83a67c449aa0bef39ad21b2a.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -61867,17 +61717,17 @@
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
         "ad_format": "interstitial_mb",
-        "ad_unit_id": "ca-app-pub-3946952859060313/1557426614",
+        "ad_unit_id": "ca-app-pub-6268843646154456/7253155728",
         "cdn_host": "tpc.googlesyndication.com",
         "creative_id": "x",
         "creative_sha256": "c60156b7e6f3a3d39818dceb87b083175db45e4a83a67c449aa0bef39ad21b2a",
         "network_name": "GOOGLE_ADMOB_GMA",
-        "reproduced_utc": "2026-12-16T23:38:42Z",
-        "response_sha256": "1130f7e4584e9056ea2d90ee233ad6938f7efa920831c37928e21fe70f9c6d91",
+        "reproduced_utc": "2026-12-17T01:00:30Z",
+        "response_sha256": "28a28019bb0113f7e9fbc8ce34226889216b4fb40bb0d70e8fe8b1b4f3cf595c",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Real Drum electronic drums set, Sensory Fidget Games, and 12 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Real Drum electronic drums set, Sensory Fidget Games, and 12 more (Coco Play By TabTale, CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "whats_broken": "Real Drum electronic drums set, Sensory Fidget Games, and 13 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Real Drum electronic drums set, Sensory Fidget Games, and 13 more (Coco Play By TabTale, CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok Shop",
       "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won TikTok Shop."
     },
     {
@@ -64896,7 +64746,7 @@
       "why_it_happened": "Decrypted traffic shows Subway Surfers, City Firefighter Heroes 3D, and 2 more routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
     }
   ],
-  "generated_utc": "2026-12-17T00:06:12Z",
+  "generated_utc": "2026-12-17T02:29:39Z",
   "policy": "verify_it_or_out_byte_for_byte",
   "schema": "kidadlens-reconciled-public-cards/2",
   "summary": {
@@ -64910,7 +64760,7 @@
   "taxonomy": {
     "harm_domains": [
       {
-        "count": 358,
+        "count": 359,
         "id": "gambling",
         "label": "Gambling & Casinos",
         "short_label": "Gambling",
@@ -64938,7 +64788,7 @@
         "tone": "plum"
       },
       {
-        "count": 86,
+        "count": 85,
         "id": "social",
         "label": "13+ Social & Media",
         "short_label": "13+ Social",
