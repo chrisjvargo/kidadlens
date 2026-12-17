@@ -22052,6 +22052,91 @@
     {
       "ad_network": "Google",
       "advertiser": {
+        "brand": "Cashman Casino",
+        "domain": null,
+        "raw_brand": "Cashman Casino",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "School Teacher Simulator Game",
+          "icon": "img/apps/store1k/android__cm.gsmarena.school.minigames.teacher.simulator.webp",
+          "platform": "android",
+          "publisher": "GSM ARENA GAMES",
+          "receipt_file": "android_cm.gsmarena.school.minigames.teacher.simulator.json",
+          "store_age_rating": "Everyone",
+          "store_id": "cm.gsmarena.school.minigames.teacher.simulator",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "School Teacher Simulator Game & Google",
+      "brand": "Cashman Casino",
+      "buyer_dsp": null,
+      "byte_verified": true,
+      "capture_channel": "virtualized_in_game",
+      "card_id": "virt_521411034da1",
+      "category_id": "A2_casino_gaming",
+      "category_label": "Online Casino",
+      "coppa_fault_class": "false_or_missing_flag_by_app",
+      "coppa_signal_badge": "Safety Guardrail Broken",
+      "delivery": {
+        "buyer_dsp": null,
+        "cpm_usd": null,
+        "exchange": "Google",
+        "exchange_short": "Google",
+        "mediation": null,
+        "route_tokens": [
+          "Google"
+        ]
+      },
+      "failure": {
+        "code": "GUARDRAIL_BROKEN",
+        "fault_class": "false_or_missing_flag_by_app",
+        "known_issue_id": "KI-003",
+        "known_issue_label": "Known Issue #3 · Google AdMob Child Flags & Tracker Leaks",
+        "responsible_short": "GSM ARENA GAMES + Google",
+        "short_label": "Child-safety flag missing",
+        "story_slug": "story-003-toddler-apps-google-admob-child-flags",
+        "wire_fact": "No child-directed flag on wire"
+      },
+      "harm": {
+        "age_gate": "21+",
+        "category_id": "A2_casino_gaming",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "online_casino",
+        "type_label": "Online Casino"
+      },
+      "headline": "Cashman Casino (21+ Online Casino) in School Teacher Simulator Game",
+      "image_path": "img/creatives/521411034da1dffe47221b04d7824fefa6abada9d1e400d0552a4abdd7f002c8.jpg",
+      "known_issue_id": "KI-003",
+      "known_issue_label": "Known Issue #3 · Google AdMob Child Flags & Tracker Leaks",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 1280,
+        "shape": "portrait",
+        "width": 720
+      },
+      "observed_cpm_usd": null,
+      "provenance_label": "In-Game Capture",
+      "raw_brand": "Cashman Casino",
+      "sha256": "521411034da1dffe47221b04d7824fefa6abada9d1e400d0552a4abdd7f002c8",
+      "story_slug": "story-003-toddler-apps-google-admob-child-flags",
+      "technical_proof": {
+        "creative_sha256": "521411034da1dffe47221b04d7824fefa6abada9d1e400d0552a4abdd7f002c8",
+        "verification_method": "Virtualized device screen capture + Stage 1/2 byte-identical pipe receipt",
+        "verified_chains_count": 25
+      },
+      "whats_broken": "School Teacher Simulator Game did not enforce a working kids’ safety flag on its Google ad slot.",
+      "who_is_responsible": "App: School Teacher Simulator Game (GSM ARENA GAMES) · Ad Broker: Google · Advertiser: Cashman Casino",
+      "why_it_happened": "An automated ad auction delivered Cashman Casino (online casino) inside School Teacher Simulator Game."
+    },
+    {
+      "ad_network": "Google",
+      "advertiser": {
         "brand": "Casino App",
         "domain": null,
         "raw_brand": "Casino App",
@@ -46279,7 +46364,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "jampp.com",
-        "cpm_usd": 0.0425,
+        "cpm_usd": 0.0492,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -46321,7 +46406,7 @@
         "width": 640
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.0425,
+      "observed_cpm_usd": 0.0492,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Sezzle",
       "sha256": "b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2",
@@ -46329,13 +46414,13 @@
       "technical_proof": {
         "creative_id": "6860555",
         "creative_sha256": "b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2",
-        "reproduced_utc": "2026-12-17T06:02:19Z",
-        "response_sha256": "440ba8f9b104438d90c6834b6784cb053c7d101ddea4563efaebdd3d7a28e6f4",
+        "reproduced_utc": "2026-12-17T08:11:41Z",
+        "response_sha256": "00c6ae2896624990c1ca52163d6c6161420f60c79bd131dd3bcb53304f638004",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
       "whats_broken": "Smash Fest! and Meowdoku: Brain Puzzle Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let jampp.com buy the slot for Sezzle.",
       "who_is_responsible": "Primary Blame: AppLovin Exchange & jampp.com · Host App: Smash Fest! and Meowdoku: Brain Puzzle Games (Flow Studio, Oakever Games; AppLovin SDK v13) · Advertiser: Sezzle",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, jampp.com won Sezzle (~$0.04 CPM)."
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, jampp.com won Sezzle (~$0.05 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -46537,6 +46622,176 @@
       "whats_broken": "Offline Games - No Wifi Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Verve (verve.com) buy the slot for crypto.com.",
       "who_is_responsible": "Primary Blame: AppLovin Exchange & Verve (verve.com) · Host App: Offline Games - No Wifi Games (JindoBlu; AppLovin SDK v13) · Advertiser: crypto.com",
       "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Verve (verve.com) won crypto.com (~$0.05 CPM)."
+    },
+    {
+      "ad_network": "Google",
+      "advertiser": {
+        "brand": "Binance",
+        "domain": null,
+        "raw_brand": "Binance",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "School Teacher Simulator Game",
+          "icon": "img/apps/store1k/android__cm.gsmarena.school.minigames.teacher.simulator.webp",
+          "platform": "android",
+          "publisher": "GSM ARENA GAMES",
+          "receipt_file": "android_cm.gsmarena.school.minigames.teacher.simulator.json",
+          "store_age_rating": "Everyone",
+          "store_id": "cm.gsmarena.school.minigames.teacher.simulator",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "School Teacher Simulator Game & Google",
+      "brand": "Binance",
+      "buyer_dsp": null,
+      "byte_verified": true,
+      "capture_channel": "virtualized_in_game",
+      "card_id": "virt_2460b4bf2317",
+      "category_id": "A12_crypto_financial",
+      "category_label": "Crypto Trading",
+      "coppa_fault_class": "false_or_missing_flag_by_app",
+      "coppa_signal_badge": "Safety Guardrail Broken",
+      "delivery": {
+        "buyer_dsp": null,
+        "cpm_usd": null,
+        "exchange": "Google",
+        "exchange_short": "Google",
+        "mediation": null,
+        "route_tokens": [
+          "Google"
+        ]
+      },
+      "failure": {
+        "code": "GUARDRAIL_BROKEN",
+        "fault_class": "false_or_missing_flag_by_app",
+        "known_issue_id": "KI-003",
+        "known_issue_label": "Known Issue #3 · Google AdMob Child Flags & Tracker Leaks",
+        "responsible_short": "GSM ARENA GAMES + Google",
+        "short_label": "Child-safety flag missing",
+        "story_slug": "story-003-toddler-apps-google-admob-child-flags",
+        "wire_fact": "No child-directed flag on wire"
+      },
+      "harm": {
+        "age_gate": "18+",
+        "category_id": "A12_crypto_financial",
+        "domain_id": "financial",
+        "domain_label": "Loans & Crypto",
+        "domain_short_label": "Loans & Crypto",
+        "severity": "high",
+        "tone": "amber",
+        "type_id": "crypto_trading",
+        "type_label": "Crypto Trading"
+      },
+      "headline": "Binance (18+ Crypto Trading) in School Teacher Simulator Game",
+      "image_path": "img/creatives/2460b4bf2317b3bd6d62c2062bafecf05f982597f981553e25227b8f4d01de92.jpg",
+      "known_issue_id": "KI-003",
+      "known_issue_label": "Known Issue #3 · Google AdMob Child Flags & Tracker Leaks",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 1280,
+        "shape": "portrait",
+        "width": 720
+      },
+      "observed_cpm_usd": null,
+      "provenance_label": "In-Game Capture",
+      "raw_brand": "Binance",
+      "sha256": "2460b4bf2317b3bd6d62c2062bafecf05f982597f981553e25227b8f4d01de92",
+      "story_slug": "story-003-toddler-apps-google-admob-child-flags",
+      "technical_proof": {
+        "creative_sha256": "2460b4bf2317b3bd6d62c2062bafecf05f982597f981553e25227b8f4d01de92",
+        "verification_method": "Virtualized device screen capture + Stage 1/2 byte-identical pipe receipt",
+        "verified_chains_count": 25
+      },
+      "whats_broken": "School Teacher Simulator Game did not enforce a working kids’ safety flag on its Google ad slot.",
+      "who_is_responsible": "App: School Teacher Simulator Game (GSM ARENA GAMES) · Ad Broker: Google · Advertiser: Binance",
+      "why_it_happened": "An automated ad auction delivered Binance (crypto trading) inside School Teacher Simulator Game."
+    },
+    {
+      "ad_network": "Google",
+      "advertiser": {
+        "brand": "Binance",
+        "domain": null,
+        "raw_brand": "Binance",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "School Teacher Simulator Game",
+          "icon": "img/apps/store1k/android__cm.gsmarena.school.minigames.teacher.simulator.webp",
+          "platform": "android",
+          "publisher": "GSM ARENA GAMES",
+          "receipt_file": "android_cm.gsmarena.school.minigames.teacher.simulator.json",
+          "store_age_rating": "Everyone",
+          "store_id": "cm.gsmarena.school.minigames.teacher.simulator",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "School Teacher Simulator Game & Google",
+      "brand": "Binance",
+      "buyer_dsp": null,
+      "byte_verified": true,
+      "capture_channel": "virtualized_in_game",
+      "card_id": "virt_4798fee0267a",
+      "category_id": "A12_crypto_financial",
+      "category_label": "Crypto Trading",
+      "coppa_fault_class": "false_or_missing_flag_by_app",
+      "coppa_signal_badge": "Safety Guardrail Broken",
+      "delivery": {
+        "buyer_dsp": null,
+        "cpm_usd": null,
+        "exchange": "Google",
+        "exchange_short": "Google",
+        "mediation": null,
+        "route_tokens": [
+          "Google"
+        ]
+      },
+      "failure": {
+        "code": "GUARDRAIL_BROKEN",
+        "fault_class": "false_or_missing_flag_by_app",
+        "known_issue_id": "KI-003",
+        "known_issue_label": "Known Issue #3 · Google AdMob Child Flags & Tracker Leaks",
+        "responsible_short": "GSM ARENA GAMES + Google",
+        "short_label": "Child-safety flag missing",
+        "story_slug": "story-003-toddler-apps-google-admob-child-flags",
+        "wire_fact": "No child-directed flag on wire"
+      },
+      "harm": {
+        "age_gate": "18+",
+        "category_id": "A12_crypto_financial",
+        "domain_id": "financial",
+        "domain_label": "Loans & Crypto",
+        "domain_short_label": "Loans & Crypto",
+        "severity": "high",
+        "tone": "amber",
+        "type_id": "crypto_trading",
+        "type_label": "Crypto Trading"
+      },
+      "headline": "Binance (18+ Crypto Trading) in School Teacher Simulator Game",
+      "image_path": "img/creatives/4798fee0267ae5f7875c343290aa60d583716331fe89b4d52c4070d96976bc98.jpg",
+      "known_issue_id": "KI-003",
+      "known_issue_label": "Known Issue #3 · Google AdMob Child Flags & Tracker Leaks",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 1280,
+        "shape": "portrait",
+        "width": 720
+      },
+      "observed_cpm_usd": null,
+      "provenance_label": "In-Game Capture",
+      "raw_brand": "Binance",
+      "sha256": "4798fee0267ae5f7875c343290aa60d583716331fe89b4d52c4070d96976bc98",
+      "story_slug": "story-003-toddler-apps-google-admob-child-flags",
+      "technical_proof": {
+        "creative_sha256": "4798fee0267ae5f7875c343290aa60d583716331fe89b4d52c4070d96976bc98",
+        "verification_method": "Virtualized device screen capture + Stage 1/2 byte-identical pipe receipt",
+        "verified_chains_count": 25
+      },
+      "whats_broken": "School Teacher Simulator Game did not enforce a working kids’ safety flag on its Google ad slot.",
+      "who_is_responsible": "App: School Teacher Simulator Game (GSM ARENA GAMES) · Ad Broker: Google · Advertiser: Binance",
+      "why_it_happened": "An automated ad auction delivered Binance (crypto trading) inside School Teacher Simulator Game."
     },
     {
       "ad_network": "Liftoff",
@@ -48912,6 +49167,16 @@
           "store_age_rating": "Everyone",
           "store_id": "com.robtopx.geometrydashworld",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Magic Sort!",
+          "icon": "img/apps/store1k/android__com.grandgames.magicsort.webp",
+          "platform": "android",
+          "publisher": "Grand Games",
+          "receipt_file": "android_com.grandgames.magicsort.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.grandgames.magicsort",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
@@ -48926,7 +49191,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "moloco.com",
-        "cpm_usd": 0.2535,
+        "cpm_usd": 0.0158,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -48957,7 +49222,7 @@
         "type_id": "adult_ai_chat",
         "type_label": "Adult AI Chat"
       },
-      "headline": "Zeta (17+ Adult AI Chat) in Geometry Dash World",
+      "headline": "Zeta (17+ Adult AI Chat) in Geometry Dash World and Magic Sort!",
       "image_path": "img/creatives/aafb89dbb1eb82474625e706b9f9b38e85d115ae92d4cdcee1fa0cf7ec1b0fad.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -48968,26 +49233,26 @@
         "width": 320
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.2535,
+      "observed_cpm_usd": 0.0158,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Zeta",
       "sha256": "aafb89dbb1eb82474625e706b9f9b38e85d115ae92d4cdcee1fa0cf7ec1b0fad",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "inter",
-        "ad_unit_id": "5335991e86207c67",
+        "ad_format": "rv",
+        "ad_unit_id": "dafc9a6b98ca5ab9",
         "cdn_host": "cdn-f.adsmoloco.com",
         "creative_id": "Pf8FREuVXApyalCB:a:gzTenYMF4KdE1V7T",
         "creative_sha256": "aafb89dbb1eb82474625e706b9f9b38e85d115ae92d4cdcee1fa0cf7ec1b0fad",
         "dsp_id": "111434",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-07T10:34:42Z",
-        "response_sha256": "741c15951ab2769b62e8bcaf5b3003efc53a48192c9cf17e3a88594cbe1d9496",
+        "reproduced_utc": "2026-12-17T06:55:58Z",
+        "response_sha256": "3bffdceb73d18e8e7d974dcf634ff3a53c4df246f36cc57ad57e523e3da22569",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Geometry Dash World ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Zeta.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Geometry Dash World (RobTop Games; AppLovin SDK v13) · Advertiser: Zeta",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Zeta (~$0.25 CPM)."
+      "whats_broken": "Geometry Dash World and Magic Sort! ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Zeta.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Geometry Dash World and Magic Sort! (Grand Games, RobTop Games; AppLovin SDK v13) · Advertiser: Zeta",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Zeta (~$0.02 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -49008,6 +49273,16 @@
           "store_age_rating": "Everyone",
           "store_id": "com.robtopx.geometrydashworld",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Magic Sort!",
+          "icon": "img/apps/store1k/android__com.grandgames.magicsort.webp",
+          "platform": "android",
+          "publisher": "Grand Games",
+          "receipt_file": "android_com.grandgames.magicsort.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.grandgames.magicsort",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
@@ -49022,7 +49297,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "moloco.com",
-        "cpm_usd": 0.2535,
+        "cpm_usd": 0.0158,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -49053,7 +49328,7 @@
         "type_id": "adult_ai_chat",
         "type_label": "Adult AI Chat"
       },
-      "headline": "Zeta (17+ Adult AI Chat) in Geometry Dash World",
+      "headline": "Zeta (17+ Adult AI Chat) in Geometry Dash World and Magic Sort!",
       "image_path": "img/creatives/f5ab064e5cb6138e5822b049e3b0cbae10855c9b5a120b6ef5d30f839603d5a0.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -49064,26 +49339,26 @@
         "width": 640
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.2535,
+      "observed_cpm_usd": 0.0158,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Zeta",
       "sha256": "f5ab064e5cb6138e5822b049e3b0cbae10855c9b5a120b6ef5d30f839603d5a0",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "inter",
-        "ad_unit_id": "5335991e86207c67",
+        "ad_format": "rv",
+        "ad_unit_id": "dafc9a6b98ca5ab9",
         "cdn_host": "cdn-f.adsmoloco.com",
         "creative_id": "Pf8FREuVXApyalCB:a:gzTenYMF4KdE1V7T",
         "creative_sha256": "f5ab064e5cb6138e5822b049e3b0cbae10855c9b5a120b6ef5d30f839603d5a0",
         "dsp_id": "111434",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-07T10:34:42Z",
-        "response_sha256": "741c15951ab2769b62e8bcaf5b3003efc53a48192c9cf17e3a88594cbe1d9496",
+        "reproduced_utc": "2026-12-17T06:55:58Z",
+        "response_sha256": "3bffdceb73d18e8e7d974dcf634ff3a53c4df246f36cc57ad57e523e3da22569",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Geometry Dash World ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Zeta.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Geometry Dash World (RobTop Games; AppLovin SDK v13) · Advertiser: Zeta",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Zeta (~$0.25 CPM)."
+      "whats_broken": "Geometry Dash World and Magic Sort! ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Zeta.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Geometry Dash World and Magic Sort! (Grand Games, RobTop Games; AppLovin SDK v13) · Advertiser: Zeta",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Zeta (~$0.02 CPM)."
     },
     {
       "ad_network": "Google",
@@ -65047,7 +65322,7 @@
       "why_it_happened": "Decrypted traffic shows Subway Surfers, City Firefighter Heroes 3D, and 2 more routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
     }
   ],
-  "generated_utc": "2026-12-17T06:30:07Z",
+  "generated_utc": "2026-12-17T08:34:22Z",
   "policy": "verify_it_or_out_byte_for_byte",
   "schema": "kidadlens-reconciled-public-cards/2",
   "summary": {
@@ -65055,13 +65330,13 @@
     "newly_caught_stage2_cards": 525,
     "programmatic_byte_verified_cards": 528,
     "quarantined_unverified_cards": 72,
-    "total_published_cards": 555,
-    "virtualized_in_game_cards": 27
+    "total_published_cards": 558,
+    "virtualized_in_game_cards": 30
   },
   "taxonomy": {
     "harm_domains": [
       {
-        "count": 360,
+        "count": 361,
         "id": "gambling",
         "label": "Gambling & Casinos",
         "short_label": "Gambling",
@@ -65075,7 +65350,7 @@
         "tone": "crimson"
       },
       {
-        "count": 70,
+        "count": 72,
         "id": "financial",
         "label": "Loans & Crypto",
         "short_label": "Loans & Crypto",
@@ -65110,7 +65385,7 @@
         "story_slug": "story-002-unity-levelplay-non-coppa-routing"
       },
       {
-        "count": 17,
+        "count": 20,
         "id": "KI-003",
         "label": "Child-safety flag missing",
         "story_slug": "story-003-toddler-apps-google-admob-child-flags"
