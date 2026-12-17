@@ -7059,12 +7059,12 @@
     },
     {
       "arm": "ux_fleet_observe",
-      "distinct_targets": 1011,
+      "distinct_targets": 1012,
       "instrument": "mobile_ux_audit",
       "mean_cpm_usd": null,
       "plane": "in_app_mobile",
       "priced_bids": 0,
-      "scans": 39757,
+      "scans": 39867,
       "vantage_geo": "US-CO"
     },
     {
@@ -7550,17 +7550,6 @@
         "plane_label": "Kids’ Web & App Companion Sites"
       },
       {
-        "ad_sdk": "unknown",
-        "distinct_targets": 1,
-        "event_label": "Invisible full-viewport click shield",
-        "event_type": "invisible_click_shield",
-        "events_count": 32,
-        "evidence_tier": "dom_geometry_verified",
-        "evidence_tier_label": "Rendered DOM / view-tree verified",
-        "plane": "web_benchmark",
-        "plane_label": "US Ad-Supported Web Benchmark"
-      },
-      {
         "ad_sdk": "google-ads",
         "distinct_targets": 2,
         "event_label": "1x1 pixel-stuffed ad iframe",
@@ -7570,6 +7559,17 @@
         "evidence_tier_label": "Rendered DOM / view-tree verified",
         "plane": "web_companion",
         "plane_label": "Kids’ Web & App Companion Sites"
+      },
+      {
+        "ad_sdk": "unknown",
+        "distinct_targets": 1,
+        "event_label": "Invisible full-viewport click shield",
+        "event_type": "invisible_click_shield",
+        "events_count": 32,
+        "evidence_tier": "dom_geometry_verified",
+        "evidence_tier_label": "Rendered DOM / view-tree verified",
+        "plane": "web_benchmark",
+        "plane_label": "US Ad-Supported Web Benchmark"
       },
       {
         "ad_sdk": "vungle",
@@ -7660,17 +7660,6 @@
         "plane_label": "In-App Mobile (Kids’ Apps)"
       },
       {
-        "ad_sdk": "moloco",
-        "distinct_targets": 3,
-        "event_label": "Stacked overlapping ad frames (occluded layer)",
-        "event_type": "ad_stacking_overlap",
-        "events_count": 5,
-        "evidence_tier": "dom_geometry_verified",
-        "evidence_tier_label": "Rendered DOM / view-tree verified",
-        "plane": "in_app_mobile",
-        "plane_label": "In-App Mobile (Kids’ Apps)"
-      },
-      {
         "ad_sdk": "unknown",
         "distinct_targets": 1,
         "event_label": "Pop-under window / focus hijack",
@@ -7680,6 +7669,17 @@
         "evidence_tier_label": "Runtime causally verified",
         "plane": "web_companion",
         "plane_label": "Kids’ Web & App Companion Sites"
+      },
+      {
+        "ad_sdk": "moloco",
+        "distinct_targets": 3,
+        "event_label": "Stacked overlapping ad frames (occluded layer)",
+        "event_type": "ad_stacking_overlap",
+        "events_count": 5,
+        "evidence_tier": "dom_geometry_verified",
+        "evidence_tier_label": "Rendered DOM / view-tree verified",
+        "plane": "in_app_mobile",
+        "plane_label": "In-App Mobile (Kids’ Apps)"
       },
       {
         "ad_sdk": "ironsource",
@@ -7748,24 +7748,13 @@
         "plane_label": "In-App Mobile (Kids’ Apps)"
       },
       {
-        "ad_sdk": "google-ads",
+        "ad_sdk": "unknown",
         "distinct_targets": 1,
-        "event_label": "Invisible full-viewport click shield",
-        "event_type": "invisible_click_shield",
+        "event_label": "MRAID custom close without close handler",
+        "event_type": "mraid_custom_close_trap",
         "events_count": 1,
         "evidence_tier": "static_indicator",
         "evidence_tier_label": "Wire / SDK config indicator",
-        "plane": "in_app_mobile",
-        "plane_label": "In-App Mobile (Kids’ Apps)"
-      },
-      {
-        "ad_sdk": "google_admob",
-        "distinct_targets": 1,
-        "event_label": "Back-stack store or ad pop-under underneath ad",
-        "event_type": "backstack_activity_popunder",
-        "events_count": 1,
-        "evidence_tier": "runtime_causal_verified",
-        "evidence_tier_label": "Runtime causally verified",
         "plane": "in_app_mobile",
         "plane_label": "In-App Mobile (Kids’ Apps)"
       },
@@ -7774,6 +7763,17 @@
         "distinct_targets": 1,
         "event_label": "Zero-gesture automatic store or web redirect",
         "event_type": "zero_gesture_redirect",
+        "events_count": 1,
+        "evidence_tier": "static_indicator",
+        "evidence_tier_label": "Wire / SDK config indicator",
+        "plane": "in_app_mobile",
+        "plane_label": "In-App Mobile (Kids’ Apps)"
+      },
+      {
+        "ad_sdk": "google-ads",
+        "distinct_targets": 1,
+        "event_label": "Obscured or unskippable video Skip control",
+        "event_type": "obscured_skip_button",
         "events_count": 1,
         "evidence_tier": "static_indicator",
         "evidence_tier_label": "Wire / SDK config indicator",
@@ -7792,10 +7792,10 @@
         "plane_label": "In-App Mobile (Kids’ Apps)"
       },
       {
-        "ad_sdk": "unknown",
+        "ad_sdk": "google-ads",
         "distinct_targets": 1,
-        "event_label": "MRAID custom close without close handler",
-        "event_type": "mraid_custom_close_trap",
+        "event_label": "Invisible full-viewport click shield",
+        "event_type": "invisible_click_shield",
         "events_count": 1,
         "evidence_tier": "static_indicator",
         "evidence_tier_label": "Wire / SDK config indicator",
@@ -7803,13 +7803,13 @@
         "plane_label": "In-App Mobile (Kids’ Apps)"
       },
       {
-        "ad_sdk": "google-ads",
+        "ad_sdk": "google_admob",
         "distinct_targets": 1,
-        "event_label": "Obscured or unskippable video Skip control",
-        "event_type": "obscured_skip_button",
+        "event_label": "Back-stack store or ad pop-under underneath ad",
+        "event_type": "backstack_activity_popunder",
         "events_count": 1,
-        "evidence_tier": "static_indicator",
-        "evidence_tier_label": "Wire / SDK config indicator",
+        "evidence_tier": "runtime_causal_verified",
+        "evidence_tier_label": "Runtime causally verified",
         "plane": "in_app_mobile",
         "plane_label": "In-App Mobile (Kids’ Apps)"
       }
@@ -7875,11 +7875,11 @@
       },
       {
         "ad_sdk": "applovin",
-        "config_key": "fullscreen_display_delay_ms",
+        "config_key": "refresh_ad_view_timer_responds_to_store_kit",
         "distinct_apps": 706,
-        "median_value": 0.0,
+        "median_value": 1.0,
         "observations": 2823,
-        "true_count": 0
+        "true_count": 2823
       },
       {
         "ad_sdk": "applovin",
@@ -7891,14 +7891,6 @@
       },
       {
         "ad_sdk": "applovin",
-        "config_key": "ad_view_block_publisher_load_if_refresh_scheduled",
-        "distinct_apps": 706,
-        "median_value": 1.0,
-        "observations": 2823,
-        "true_count": 2823
-      },
-      {
-        "ad_sdk": "applovin",
         "config_key": "ad_load_failure_refresh_ms",
         "distinct_apps": 706,
         "median_value": 30000.0,
@@ -7907,7 +7899,15 @@
       },
       {
         "ad_sdk": "applovin",
-        "config_key": "refresh_ad_view_timer_responds_to_store_kit",
+        "config_key": "fullscreen_display_delay_ms",
+        "distinct_apps": 706,
+        "median_value": 0.0,
+        "observations": 2823,
+        "true_count": 0
+      },
+      {
+        "ad_sdk": "applovin",
+        "config_key": "ad_view_block_publisher_load_if_refresh_scheduled",
         "distinct_apps": 706,
         "median_value": 1.0,
         "observations": 2823,
@@ -7931,7 +7931,7 @@
       },
       {
         "ad_sdk": "applovin",
-        "config_key": "close_delay_graphic",
+        "config_key": "close_delay",
         "distinct_apps": 35,
         "median_value": 999.0,
         "observations": 703,
@@ -7939,7 +7939,7 @@
       },
       {
         "ad_sdk": "applovin",
-        "config_key": "close_delay",
+        "config_key": "close_delay_graphic",
         "distinct_apps": 35,
         "median_value": 999.0,
         "observations": 703,
@@ -8075,11 +8075,27 @@
       },
       {
         "ad_sdk": "unknown",
-        "config_key": "creative_autostorekit",
+        "config_key": "endcard_close_delay",
         "distinct_apps": 8,
-        "median_value": 1.0,
+        "median_value": 5.0,
         "observations": 10,
-        "true_count": 10
+        "true_count": 0
+      },
+      {
+        "ad_sdk": "unknown",
+        "config_key": "sdk_autostorekit",
+        "distinct_apps": 8,
+        "median_value": 0.0,
+        "observations": 10,
+        "true_count": 0
+      },
+      {
+        "ad_sdk": "unknown",
+        "config_key": "sdk_autostorekit_delay",
+        "distinct_apps": 8,
+        "median_value": 10.0,
+        "observations": 10,
+        "true_count": 0
       },
       {
         "ad_sdk": "unknown",
@@ -8088,22 +8104,6 @@
         "median_value": 1.0,
         "observations": 10,
         "true_count": 10
-      },
-      {
-        "ad_sdk": "unknown",
-        "config_key": "pc_skoverlayenabled",
-        "distinct_apps": 8,
-        "median_value": 1.0,
-        "observations": 10,
-        "true_count": 10
-      },
-      {
-        "ad_sdk": "unknown",
-        "config_key": "endcard_close_delay",
-        "distinct_apps": 8,
-        "median_value": 5.0,
-        "observations": 10,
-        "true_count": 0
       }
     ],
     "static_indicator_events": 1771,
@@ -8132,7 +8132,7 @@
     },
     "web_sites_audited": 51
   },
-  "generated_utc": "2026-12-17T00:00:37Z",
+  "generated_utc": "2026-12-17T00:41:07Z",
   "identity_assertions_expansion": {
     "by_plane_atype_mm": [
       {
@@ -8548,7 +8548,7 @@
     "openrtb_eids": 205630,
     "priced_bids": 16213,
     "provenance_chains": 1178,
-    "scans": 61128,
+    "scans": 61238,
     "sdk_ux_configs": 133721,
     "storage_and_globals": 635210,
     "transactions": 4985184
@@ -8556,7 +8556,7 @@
   "privacy_boundary": "No individual impression records, raw session logs, device IDs, RampIDs, UID2 tokens, hashed emails, or salted identifier hashes are released. All figures are verified aggregate measurements computed at CU Boulder.",
   "schema": "kidadlens-frontier-public-aggregates/1",
   "scope_note": "Expansion telemetry complements KidAdLens's core in-app children's mobile audit. In-app mobile findings are always reported strictly separately from web companion and benchmark browser probes.",
-  "source_report_utc": "2026-12-16T23:59:35Z",
+  "source_report_utc": "2026-12-17T00:34:01Z",
   "validity_boundary": "Measurements come from first-party automated, cookieless, never-authenticated probes (mobile in-app Android/iOS + self-hosted headless Chromium web panels) over disclosed first-party Colorado vantages verified offline via local GeoLite2/IP2Location databases. Mobile in-app deliveries are reported strictly separately from web/companion/offerwall observations. Directed panel scans measure technical mechanisms under stated conditions, not population-weighted traffic prevalence.",
   "visualization_thresholds": {
     "colorado_gpc_ab": {
