@@ -16553,6 +16553,16 @@
           "store_age_rating": "Everyone",
           "store_id": "com.gamovation.tileclub",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Cooking Rage - Restaurant Game",
+          "icon": "img/apps/store1k/android__com.trmx.cookingragerestaurant.webp",
+          "platform": "android",
+          "publisher": "Famobi Plus",
+          "receipt_file": "android_com.trmx.cookingragerestaurant.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.trmx.cookingragerestaurant",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
@@ -16567,7 +16577,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "moloco.com",
-        "cpm_usd": 0.162,
+        "cpm_usd": 0.2587,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -16598,7 +16608,7 @@
         "type_id": "online_casino",
         "type_label": "Online Casino"
       },
-      "headline": "POP! Slots (21+ Online Casino) in Tile Club - Match Puzzle Games",
+      "headline": "POP! Slots (21+ Online Casino) in Tile Club - Match Puzzle Games and Cooking Rage - Restaurant Game",
       "image_path": "img/creatives/7c25709e40d9072c316cce1663db4b7d404b8d70bc4e2409fa4e808bb46d1bac.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -16609,26 +16619,26 @@
         "width": 1080
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.162,
+      "observed_cpm_usd": 0.2587,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "POP! SLOTS",
       "sha256": "7c25709e40d9072c316cce1663db4b7d404b8d70bc4e2409fa4e808bb46d1bac",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "banner",
-        "ad_unit_id": "35e1ebb9bf5b3df5",
+        "ad_format": "inter",
+        "ad_unit_id": "b8e381fb81455613",
         "cdn_host": "cdn-f.adsmoloco.com",
         "creative_id": "ybxEDJDMB8lB3jQW:a:P38k4zLUzj1scg0M",
         "creative_sha256": "7c25709e40d9072c316cce1663db4b7d404b8d70bc4e2409fa4e808bb46d1bac",
         "dsp_id": "111434",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-16T05:22:55Z",
-        "response_sha256": "b5e5c532c3c884b8b15b5b4d760e51795a9bd6c4157fb05d7d8fc5cfee9d3063",
+        "reproduced_utc": "2026-12-17T17:31:00Z",
+        "response_sha256": "ada701413383879ac149b517e779bf7f89bfeadd8c1de88628221552b4c6c6e7",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Tile Club - Match Puzzle Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for POP! Slots.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Tile Club - Match Puzzle Games (GamoVation; AppLovin SDK v13) · Advertiser: POP! Slots",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won POP! Slots (~$0.16 CPM)."
+      "whats_broken": "Tile Club - Match Puzzle Games and Cooking Rage - Restaurant Game ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for POP! Slots.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Tile Club - Match Puzzle Games and Cooking Rage - Restaurant Game (Famobi Plus, GamoVation; AppLovin SDK v13) · Advertiser: POP! Slots",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won POP! Slots (~$0.26 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -64580,6 +64590,16 @@
           "store_age_rating": "4+",
           "store_id": "in.playsimple.wordsearch",
           "verified_chains": 2
+        },
+        {
+          "app_title": "Ball Sort - Color Sorting Game",
+          "icon": "img/apps/store1k/android__ball.sort.water.color.hoop.stack.puzzle.webp",
+          "platform": "android",
+          "publisher": "Puzzle Casual Games",
+          "receipt_file": "android_ball.sort.water.color.hoop.stack.puzzle.json",
+          "store_age_rating": "Everyone",
+          "store_id": "ball.sort.water.color.hoop.stack.puzzle",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & google_admob_gma (shared with SDK v13 app)",
@@ -64625,7 +64645,7 @@
         "type_id": "social_shopping",
         "type_label": "Social & Shopping"
       },
-      "headline": "TikTok Shop (13+ Social & Shopping) in Word Search Explorer®",
+      "headline": "TikTok Shop (13+ Social & Shopping) in Word Search Explorer® and Ball Sort - Color Sorting Game",
       "image_path": "img/creatives/941ce734e51ce2122c3d363e204308f857ddb2379b95d881a7f218a9cfd8c3dc.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -64643,17 +64663,17 @@
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
         "ad_format": "interstitial_mb",
-        "ad_unit_id": "ca-app-pub-1028832266258400/3369010420",
+        "ad_unit_id": "ca-app-pub-2159211877050990/4197239387",
         "cdn_host": "tpc.googlesyndication.com",
         "creative_id": "x",
         "creative_sha256": "941ce734e51ce2122c3d363e204308f857ddb2379b95d881a7f218a9cfd8c3dc",
         "network_name": "GOOGLE_ADMOB_GMA",
-        "reproduced_utc": "2026-12-15T08:13:50Z",
-        "response_sha256": "e8c17316adce35ad844d8df86dfd350c89a0e209a9c5921fc2766190a68cabea",
+        "reproduced_utc": "2026-12-17T17:51:27Z",
+        "response_sha256": "1fcdd4b04f1edeb841c54c42958cc3a78096d0bcff28f2680bfb6a2b03ef0cde",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Word Search Explorer® ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Word Search Explorer® (PlaySimple Games Pte Ltd; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "whats_broken": "Word Search Explorer® and Ball Sort - Color Sorting Game ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Word Search Explorer® and Ball Sort - Color Sorting Game (PlaySimple Games Pte Ltd, Puzzle Casual Games; AppLovin SDK v13) · Advertiser: TikTok Shop",
       "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won TikTok Shop."
     },
     {
@@ -65751,7 +65771,7 @@
       "why_it_happened": "Decrypted traffic shows Subway Surfers, City Firefighter Heroes 3D, and 2 more routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
     }
   ],
-  "generated_utc": "2026-12-17T16:33:05Z",
+  "generated_utc": "2026-12-17T17:51:45Z",
   "policy": "verify_it_or_out_byte_for_byte",
   "schema": "kidadlens-reconciled-public-cards/2",
   "summary": {
