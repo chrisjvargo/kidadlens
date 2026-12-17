@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-public-dataset/kidadlens_frontier_identity_assertions/1",
-  "generated_utc": "2026-12-17T04:43:43Z",
+  "generated_utc": "2026-12-17T06:44:57Z",
   "privacy_boundary": "No individual impression data are released. Like Pew Research Center's public-use files, KidAdLens withholds raw impression logs, device traces, and personally identifiable records—publishing only verified aggregate app-, creative-, network-, and auction-level datasets ready for independent replication.",
   "source": "KidAdLens — University of Colorado Boulder (CMDI / APRD)",
   "license": "CC BY 4.0 (attribution required; zero commercial ad-targeting resale)",
@@ -21,8 +21,8 @@
       "direction": "bid_request",
       "atype": "browser_device",
       "match_method_mm": "unknown",
-      "occurrences": 79577,
-      "distinct_ids_aggregate": 3220
+      "occurrences": 79775,
+      "distinct_ids_aggregate": 3232
     },
     {
       "plane": "web_benchmark",
@@ -30,8 +30,8 @@
       "direction": "bid_request",
       "atype": "browser_device",
       "match_method_mm": "deterministic",
-      "occurrences": 33543,
-      "distinct_ids_aggregate": 823
+      "occurrences": 33597,
+      "distinct_ids_aggregate": 827
     },
     {
       "plane": "web_benchmark",
@@ -39,8 +39,8 @@
       "direction": "bid_request",
       "atype": "person_level",
       "match_method_mm": "inference",
-      "occurrences": 32436,
-      "distinct_ids_aggregate": 435
+      "occurrences": 32583,
+      "distinct_ids_aggregate": 438
     },
     {
       "plane": "in_app_mobile",
@@ -57,8 +57,8 @@
       "direction": "bid_request",
       "atype": "browser_device",
       "match_method_mm": "unknown",
-      "occurrences": 16752,
-      "distinct_ids_aggregate": 1934
+      "occurrences": 16764,
+      "distinct_ids_aggregate": 1940
     },
     {
       "plane": "web_benchmark",
@@ -66,8 +66,8 @@
       "direction": "bid_request",
       "atype": "person_level",
       "match_method_mm": "unknown",
-      "occurrences": 11377,
-      "distinct_ids_aggregate": 205
+      "occurrences": 11398,
+      "distinct_ids_aggregate": 206
     },
     {
       "plane": "web_benchmark",
@@ -102,8 +102,8 @@
       "direction": "identity_reply",
       "atype": "person_level",
       "match_method_mm": "inference",
-      "occurrences": 1037,
-      "distinct_ids_aggregate": 461
+      "occurrences": 1044,
+      "distinct_ids_aggregate": 464
     },
     {
       "plane": "web_companion",
@@ -111,8 +111,8 @@
       "direction": "bid_request",
       "atype": "browser_device",
       "match_method_mm": "deterministic",
-      "occurrences": 827,
-      "distinct_ids_aggregate": 258
+      "occurrences": 829,
+      "distinct_ids_aggregate": 260
     },
     {
       "plane": "web_companion",
@@ -120,8 +120,8 @@
       "direction": "bid_request",
       "atype": "browser_device",
       "match_method_mm": "inference",
-      "occurrences": 786,
-      "distinct_ids_aggregate": 2
+      "occurrences": 788,
+      "distinct_ids_aggregate": 3
     },
     {
       "plane": "web_companion",
@@ -129,7 +129,7 @@
       "direction": "bid_request",
       "atype": "in_app_device",
       "match_method_mm": "unknown",
-      "occurrences": 665,
+      "occurrences": 669,
       "distinct_ids_aggregate": 2
     },
     {
@@ -174,8 +174,8 @@
       "direction": "bid_request",
       "atype": "undeclared",
       "match_method_mm": "unknown",
-      "occurrences": 130,
-      "distinct_ids_aggregate": 75
+      "occurrences": 131,
+      "distinct_ids_aggregate": 76
     },
     {
       "plane": "in_app_mobile",
@@ -245,7 +245,7 @@
       "plane_label": "US Ad-Supported Web Benchmark",
       "direction": "bid_request",
       "atype": "undeclared",
-      "match_method_mm": "inference",
+      "match_method_mm": "authenticated",
       "occurrences": 2,
       "distinct_ids_aggregate": 1
     },
@@ -254,7 +254,7 @@
       "plane_label": "US Ad-Supported Web Benchmark",
       "direction": "bid_request",
       "atype": "undeclared",
-      "match_method_mm": "authenticated",
+      "match_method_mm": "inference",
       "occurrences": 2,
       "distinct_ids_aggregate": 1
     }
