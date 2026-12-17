@@ -1,20 +1,20 @@
 {
   "schema": "kidadlens-social-feed/1",
-  "generated_utc": "2026-12-16T22:39:59Z",
+  "generated_utc": "2026-12-16T23:47:37Z",
   "platforms": [
     {
       "id": "tiktok",
       "label": "TikTok",
       "age_band": "13+",
       "account_label": "CU Boulder lab research account",
-      "status": "instrumentation in progress"
+      "status": "code observations published; feed observation pending"
     },
     {
       "id": "instagram",
       "label": "Instagram",
       "age_band": "13+",
       "account_label": "CU Boulder lab research account",
-      "status": "instrumentation in progress"
+      "status": "code observations published; feed observation pending"
     }
   ],
   "summary": {
@@ -22,10 +22,27 @@
     "replay_fills": 0,
     "unique_advertisers": 0,
     "categories": 0,
-    "code_findings": 0
+    "code_findings": 2
   },
   "cards": [],
-  "code_findings": [],
+  "code_findings": [
+    {
+      "cls": "FP_KI004_META_AN_NO_CHILD_FLAG",
+      "platform": "instagram",
+      "title": "Ad network initialised with the child-directed flag left off",
+      "plain_language": "The app's code starts Meta Audience Network advertising without ever setting its child-directed switch.",
+      "evidence_tier": "static_codebase",
+      "statute_hook": "FTC COPPA Rule, 16 CFR 312.5 (ad serving safeguards)"
+    },
+    {
+      "cls": "FP_KI005_TIKTOK_MINOR_TELEMETRY",
+      "platform": "tiktok",
+      "title": "Telemetry endpoints sit next to teen-account markers",
+      "plain_language": "Device-telemetry endpoints are wired alongside teen-account flags in the same advertising code path.",
+      "evidence_tier": "static_codebase",
+      "statute_hook": "FTC COPPA Rule, 16 CFR 312.5 · state UDAP"
+    }
+  ],
   "measured_zeros": [
     {
       "platform": "tiktok",
@@ -33,19 +50,9 @@
       "statement": "No verified ad creatives observed inside TikTok on the CU Boulder lab research account — a measured zero from 0 lab-account sessions and 0 ad-call rows scanned so far. A zero is evidence, not a clean verdict."
     },
     {
-      "platform": "tiktok",
-      "surface": "COPPA code findings",
-      "statement": "No COPPA code findings published for TikTok yet — the binary code audit of its ad code paths is still in progress."
-    },
-    {
       "platform": "instagram",
       "surface": "in-feed ad creatives",
       "statement": "No verified ad creatives observed inside Instagram on the CU Boulder lab research account — a measured zero from 0 lab-account sessions and 0 ad-call rows scanned so far. A zero is evidence, not a clean verdict."
-    },
-    {
-      "platform": "instagram",
-      "surface": "COPPA code findings",
-      "statement": "No COPPA code findings published for Instagram yet — the binary code audit of its ad code paths is still in progress."
     },
     {
       "platform": "both",
