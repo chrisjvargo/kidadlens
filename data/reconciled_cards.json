@@ -49669,6 +49669,91 @@
       "why_it_happened": "Decrypted traffic shows Subway Surfers routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
     },
     {
+      "ad_network": "Unity Ads",
+      "advertiser": {
+        "brand": "Bumble and bumble Hairdresser…",
+        "domain": null,
+        "raw_brand": "Bumble and bumble Hairdresser's Invisible Oil",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Woodber - Classic Number Game",
+          "icon": "img/apps/store1k/android__and.lihuhu.woober.webp",
+          "platform": "android",
+          "publisher": "LIHUHU PTE. LTD.",
+          "receipt_file": "android_and.lihuhu.woober.json",
+          "store_age_rating": "Everyone",
+          "store_id": "and.lihuhu.woober",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "Woodber - Classic Number Game & Unity Ads",
+      "brand": "Bumble and bumble Hairdresser…",
+      "buyer_dsp": null,
+      "byte_verified": true,
+      "capture_channel": "virtualized_in_game",
+      "card_id": "virt_1791894700c8",
+      "category_id": "A8_dating",
+      "category_label": "Adult Dating",
+      "coppa_fault_class": "false_or_missing_flag_by_app",
+      "coppa_signal_badge": "Safety Guardrail Broken",
+      "delivery": {
+        "buyer_dsp": null,
+        "cpm_usd": null,
+        "exchange": "Unity Ads",
+        "exchange_short": "Unity Ads",
+        "mediation": null,
+        "route_tokens": [
+          "Unity Ads"
+        ]
+      },
+      "failure": {
+        "code": "GUARDRAIL_BROKEN",
+        "fault_class": "false_or_missing_flag_by_app",
+        "known_issue_id": "KI-003",
+        "known_issue_label": "Known Issue #3 · Google AdMob Child Flags & Tracker Leaks",
+        "responsible_short": "LIHUHU PTE. LTD. + Unity Ads",
+        "short_label": "Child-safety flag missing",
+        "story_slug": "story-003-toddler-apps-google-admob-child-flags",
+        "wire_fact": "No child-directed flag on wire"
+      },
+      "harm": {
+        "age_gate": "18+",
+        "category_id": "A8_dating",
+        "domain_id": "mature",
+        "domain_label": "Adult & Mature",
+        "domain_short_label": "Adult & Mature",
+        "severity": "high",
+        "tone": "plum",
+        "type_id": "adult_dating",
+        "type_label": "Adult Dating"
+      },
+      "headline": "Bumble and bumble Hairdresser… (18+ Adult Dating) in Woodber - Classic Number Game",
+      "image_path": "img/creatives/1791894700c804d9762bce58d678ff514dd2b053152a3c16247fc10f243e70cb.jpg",
+      "known_issue_id": "KI-003",
+      "known_issue_label": "Known Issue #3 · Google AdMob Child Flags & Tracker Leaks",
+      "media": {
+        "aspect_ratio": 0.56,
+        "height": 1280,
+        "shape": "portrait",
+        "width": 720
+      },
+      "observed_cpm_usd": null,
+      "provenance_label": "In-Game Capture",
+      "raw_brand": "Bumble and bumble Hairdresser's Invisible Oil",
+      "sha256": "1791894700c804d9762bce58d678ff514dd2b053152a3c16247fc10f243e70cb",
+      "story_slug": "story-003-toddler-apps-google-admob-child-flags",
+      "technical_proof": {
+        "creative_sha256": "1791894700c804d9762bce58d678ff514dd2b053152a3c16247fc10f243e70cb",
+        "verification_method": "Virtualized device screen capture + Stage 1/2 byte-identical pipe receipt",
+        "verified_chains_count": 25
+      },
+      "whats_broken": "Woodber - Classic Number Game did not enforce a working kids’ safety flag on its Unity Ads ad slot.",
+      "who_is_responsible": "App: Woodber - Classic Number Game (LIHUHU PTE. LTD.) · Ad Broker: Unity Ads · Advertiser: Bumble and bumble Hairdresser…",
+      "why_it_happened": "An automated ad auction delivered Bumble and bumble Hairdresser… (adult dating) inside Woodber - Classic Number Game."
+    },
+    {
       "ad_network": "Google",
       "advertiser": {
         "brand": "CFP Board",
@@ -64525,6 +64610,16 @@
           "store_age_rating": "Everyone",
           "store_id": "br.com.rodrigokolb.realdrum",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Tie Dye",
+          "icon": "img/apps/store1k/android__com.crazylabs.tie.dye.art.webp",
+          "platform": "android",
+          "publisher": "CrazyLabs LTD",
+          "receipt_file": "android_com.crazylabs.tie.dye.art.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.crazylabs.tie.dye.art",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & google_admob_gma (shared with SDK v13 app)",
@@ -64570,7 +64665,7 @@
         "type_id": "social_shopping",
         "type_label": "Social & Shopping"
       },
-      "headline": "TikTok Shop (13+ Social & Shopping) in I Can Paint - Art your way and Real Drum electronic drums set",
+      "headline": "TikTok Shop (13+ Social & Shopping) in I Can Paint - Art your way, Real Drum electronic drums set, and 1 more",
       "image_path": "img/creatives/e26a511dbb190f73ecbeae088ddb25b8c0dcef16da09a2b671635be92c5d0e2c.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -64588,17 +64683,17 @@
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
         "ad_format": "interstitial_mb",
-        "ad_unit_id": "ca-app-pub-6268675248191294/7771391039",
+        "ad_unit_id": "ca-app-pub-6381704506941825/8650416910",
         "cdn_host": "tpc.googlesyndication.com",
         "creative_id": "x",
         "creative_sha256": "e26a511dbb190f73ecbeae088ddb25b8c0dcef16da09a2b671635be92c5d0e2c",
         "network_name": "GOOGLE_ADMOB_GMA",
-        "reproduced_utc": "2026-12-16T20:22:24Z",
-        "response_sha256": "a571e3ecd7b5df5d51e4e38367a7a51a8f8e896ec025a447d9580d7fbe0bf8d5",
+        "reproduced_utc": "2026-12-17T22:58:51Z",
+        "response_sha256": "c5221d9dafcddcc57359a24508b4336a48120821cf08fef4ad78bfcc63d8d0ce",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "I Can Paint - Art your way and Real Drum electronic drums set ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: I Can Paint - Art your way and Real Drum electronic drums set (Coco Play By TabTale, Kolb Apps; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "whats_broken": "I Can Paint - Art your way, Real Drum electronic drums set, and 1 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: I Can Paint - Art your way, Real Drum electronic drums set, and 1 more (Coco Play By TabTale, CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok Shop",
       "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won TikTok Shop."
     },
     {
@@ -65050,6 +65145,16 @@
           "store_age_rating": "Everyone",
           "store_id": "com.find.spot.photo.hunt.differences.free.hidden",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Rising Super Chef - Cook Fast",
+          "icon": "img/apps/store1k/android__com.ministone.game.risingsuperchef2.webp",
+          "platform": "android",
+          "publisher": "Mini Stone Games - Chef & Restaurant Cooking Games",
+          "receipt_file": "android_com.ministone.game.risingsuperchef2.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.ministone.game.risingsuperchef2",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & google_admob_gma (shared with SDK v13 app)",
@@ -65095,7 +65200,7 @@
         "type_id": "social_shopping",
         "type_label": "Social & Shopping"
       },
-      "headline": "TikTok Shop (13+ Social & Shopping) in Mystical Mixing, Dessert DIY, and 2 more",
+      "headline": "TikTok Shop (13+ Social & Shopping) in Mystical Mixing, Dessert DIY, and 3 more",
       "image_path": "img/creatives/23b182b71c1e9f4f95cdab0fc4c5d493771a37bf72ff643374aafed2b31ae714.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -65113,17 +65218,17 @@
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
         "ad_format": "interstitial_mb",
-        "ad_unit_id": "ca-app-pub-2298230885678240/9020198835",
+        "ad_unit_id": "ca-app-pub-6268843646154456/7253155728",
         "cdn_host": "tpc.googlesyndication.com",
         "creative_id": "x",
         "creative_sha256": "23b182b71c1e9f4f95cdab0fc4c5d493771a37bf72ff643374aafed2b31ae714",
         "network_name": "GOOGLE_ADMOB_GMA",
-        "reproduced_utc": "2026-12-17T21:38:06Z",
-        "response_sha256": "4f66bb319140619a9b3c1d2553d2e6b9afca7538df8b902f5054d79591f97b28",
+        "reproduced_utc": "2026-12-17T22:29:30Z",
+        "response_sha256": "b351bce1e9659876ca37501021d3fa43a7a5e337384ddbcb904f1ea1f2b71519",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Mystical Mixing, Dessert DIY, and 2 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Mystical Mixing, Dessert DIY, and 2 more (CrazyLabs LTD, LifePulse Puzzle Game Studio; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "whats_broken": "Mystical Mixing, Dessert DIY, and 3 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Mystical Mixing, Dessert DIY, and 3 more (CrazyLabs LTD, LifePulse Puzzle Game Studio; AppLovin SDK v13) · Advertiser: TikTok Shop",
       "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won TikTok Shop."
     },
     {
@@ -65906,7 +66011,7 @@
       "why_it_happened": "Decrypted traffic shows Subway Surfers, City Firefighter Heroes 3D, and 2 more routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
     }
   ],
-  "generated_utc": "2026-12-17T21:54:52Z",
+  "generated_utc": "2026-12-17T23:52:19Z",
   "policy": "verify_it_or_out_byte_for_byte",
   "schema": "kidadlens-reconciled-public-cards/2",
   "summary": {
@@ -65914,8 +66019,8 @@
     "newly_caught_stage2_cards": 529,
     "programmatic_byte_verified_cards": 532,
     "quarantined_unverified_cards": 72,
-    "total_published_cards": 563,
-    "virtualized_in_game_cards": 31
+    "total_published_cards": 564,
+    "virtualized_in_game_cards": 32
   },
   "taxonomy": {
     "harm_domains": [
@@ -65941,7 +66046,7 @@
         "tone": "amber"
       },
       {
-        "count": 23,
+        "count": 24,
         "id": "mature",
         "label": "Adult & Mature",
         "short_label": "Adult & Mature",
@@ -65969,7 +66074,7 @@
         "story_slug": "story-002-unity-levelplay-non-coppa-routing"
       },
       {
-        "count": 21,
+        "count": 22,
         "id": "KI-003",
         "label": "Child-safety flag missing",
         "story_slug": "story-003-toddler-apps-google-admob-child-flags"
