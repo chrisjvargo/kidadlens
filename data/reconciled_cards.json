@@ -22024,6 +22024,16 @@
           "store_age_rating": "Everyone",
           "store_id": "com.agavegames.findemall",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Baking Games: Cooking Games",
+          "icon": "img/apps/store1k/android__com.colorgame.cookingworld.webp",
+          "platform": "android",
+          "publisher": "WEFUN: Casual,Cooking,Spa & Hospital Games",
+          "receipt_file": "android_com.colorgame.cookingworld.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.colorgame.cookingworld",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
@@ -22038,7 +22048,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "moloco.com",
-        "cpm_usd": 0.0488,
+        "cpm_usd": 0.0907,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -22069,7 +22079,7 @@
         "type_id": "online_casino",
         "type_label": "Online Casino"
       },
-      "headline": "Vegas Slots (21+ Online Casino) in Offline Games - No Wifi Games, BrainGain - Brain Training, and 5 more",
+      "headline": "Vegas Slots (21+ Online Casino) in Offline Games - No Wifi Games, BrainGain - Brain Training, and 6 more",
       "image_path": "img/creatives/1615a9bd03aac77a6033db9d40ab453b2f5de1287ebcd4ad7ee010f08a79cf9d.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -22080,26 +22090,26 @@
         "width": 640
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.0488,
+      "observed_cpm_usd": 0.0907,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Vegas Slots",
       "sha256": "1615a9bd03aac77a6033db9d40ab453b2f5de1287ebcd4ad7ee010f08a79cf9d",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "banner",
-        "ad_unit_id": "9feeabf579be5530",
+        "ad_format": "inter",
+        "ad_unit_id": "9c823c999ba2f8a0",
         "cdn_host": "cdn-f.adsmoloco.com",
         "creative_id": "ybxEDJDMB8lB3jQW:a:e6O7kmevzfl6hiuu",
         "creative_sha256": "1615a9bd03aac77a6033db9d40ab453b2f5de1287ebcd4ad7ee010f08a79cf9d",
         "dsp_id": "111434",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-16T10:32:49Z",
-        "response_sha256": "5beb0a3532d7fc50e1e26865c40c35d00c9480467b69bcc428eb91a5dd012399",
+        "reproduced_utc": "2026-12-18T09:38:17Z",
+        "response_sha256": "bf4bbf2bb0f5e6bbf5d9d5a68a7d33efb06f4927fadd3caad2d3f4140044fea2",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Offline Games - No Wifi Games, BrainGain - Brain Training, and 5 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Vegas Slots.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Offline Games - No Wifi Games, BrainGain - Brain Training, and 5 more (AIBY Inc., Agave Games; AppLovin SDK v13) · Advertiser: Vegas Slots",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Vegas Slots (~$0.05 CPM)."
+      "whats_broken": "Offline Games - No Wifi Games, BrainGain - Brain Training, and 6 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Vegas Slots.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Offline Games - No Wifi Games, BrainGain - Brain Training, and 6 more (AIBY Inc., Agave Games; AppLovin SDK v13) · Advertiser: Vegas Slots",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Vegas Slots (~$0.09 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -67816,7 +67826,7 @@
       "why_it_happened": "Decrypted traffic shows Subway Surfers, City Firefighter Heroes 3D, and 2 more routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
     }
   ],
-  "generated_utc": "2026-12-18T08:29:56Z",
+  "generated_utc": "2026-12-18T10:28:20Z",
   "policy": "verify_it_or_out_byte_for_byte",
   "schema": "kidadlens-reconciled-public-cards/2",
   "summary": {
