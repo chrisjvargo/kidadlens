@@ -71,9 +71,7 @@
     var host = document.getElementById("pod-scope-note");
     if (!host) return;
     host.textContent = "";
-    var box = el("div", "kl-callout");
-    box.appendChild(el("p", "kl-mb-0", d.labels.scope_note));
-    host.appendChild(box);
+    host.appendChild(el("p", "kl-pod-scope", d.labels.scope_note));
   }
 
   function buildDaiSvg(rows, title) {
@@ -291,7 +289,7 @@
       ));
 
       if (c.evidence_quote) {
-        var bq = el("blockquote", "kl-callout kl-mb-0", "“" + c.evidence_quote + "”");
+        var bq = el("blockquote", "kl-pod-quote kl-mb-0", "“" + c.evidence_quote + "”");
         bq.style.fontSize = "0.9rem";
         bq.style.padding = "8px 12px";
         art.appendChild(bq);
