@@ -16394,10 +16394,10 @@
     },
     {
       "ad_network": "AppLovin Exchange",
-      "adomain": "playstudios.com",
+      "adomain": "",
       "advertiser": {
         "brand": "POP! Slots",
-        "domain": "playstudios.com",
+        "domain": null,
         "raw_brand": "Pop! Slots",
         "subtitle": null
       },
@@ -16531,11 +16531,21 @@
           "store_age_rating": "Everyone",
           "store_id": "com.ministone.game.risingsuperchef2",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Sudoku Game - Daily Puzzles",
+          "icon": "img/apps/store1k/android__com.gamovation.sudoku.webp",
+          "platform": "android",
+          "publisher": "GamoVation",
+          "receipt_file": "android_com.gamovation.sudoku.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.gamovation.sudoku",
+          "verified_chains": 25
         }
       ],
-      "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
+      "blame_owner": "AppLovin Exchange & Verve (verve.com) (shared with SDK v13 app)",
       "brand": "POP! Slots",
-      "buyer_dsp": "moloco.com",
+      "buyer_dsp": "verve.com",
       "byte_verified": true,
       "capture_channel": "programmatic_byte_verified",
       "card_id": "prog_696b3e5ea17a",
@@ -16544,15 +16554,15 @@
       "coppa_fault_class": "ignored_by_exchange_dsp",
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
-        "buyer_dsp": "moloco.com",
-        "cpm_usd": 0.4898,
+        "buyer_dsp": "verve.com",
+        "cpm_usd": 3.619,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
         "route_tokens": [
           "MAX v13",
           "AppLovin",
-          "moloco.com"
+          "Verve"
         ]
       },
       "failure": {
@@ -16560,7 +16570,7 @@
         "fault_class": "ignored_by_exchange_dsp",
         "known_issue_id": "KI-001",
         "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
-        "responsible_short": "AppLovin + moloco.com",
+        "responsible_short": "AppLovin + Verve",
         "short_label": "SDK v13 removed child switch",
         "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
         "wire_fact": "aru omitted · code 2061 bypassed"
@@ -16576,7 +16586,7 @@
         "type_id": "online_casino",
         "type_label": "Online Casino"
       },
-      "headline": "POP! Slots (21+ Online Casino) in ArtWorkout: Learn How to Draw, Amaze GO!™, and 11 more",
+      "headline": "POP! Slots (21+ Online Casino) in ArtWorkout: Learn How to Draw, Amaze GO!™, and 12 more",
       "image_path": "img/creatives/696b3e5ea17ac19ec774b6eede47d9cb6f5ed52213acc5fdb8dedc75214d5cc1.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -16587,26 +16597,25 @@
         "width": 1080
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.4898,
+      "observed_cpm_usd": 3.619,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Pop! Slots",
       "sha256": "696b3e5ea17ac19ec774b6eede47d9cb6f5ed52213acc5fdb8dedc75214d5cc1",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "banner",
-        "ad_unit_id": "59984f67c7285138",
+        "ad_format": "inter",
+        "ad_unit_id": "7daf906a7fc7e538",
         "cdn_host": "cdn-f.adsmoloco.com",
-        "creative_id": "ybxEDJDMB8lB3jQW:a:o6A41b5LHLT5eJN4",
+        "creative_id": "408880",
         "creative_sha256": "696b3e5ea17ac19ec774b6eede47d9cb6f5ed52213acc5fdb8dedc75214d5cc1",
-        "dsp_id": "111434",
-        "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-16T16:18:57Z",
-        "response_sha256": "f626b97d421c67dd16491b38ac4de62c7d3bedc3503a180dd2b34dae8e4cc82b",
+        "network_name": "Verve",
+        "reproduced_utc": "2026-12-18T14:20:37Z",
+        "response_sha256": "546b53bb40e6242d5ff6283d76ad60c5241bcc2f8c134d710540b352fa34a551",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "ArtWorkout: Learn How to Draw, Amaze GO!™, and 11 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for POP! Slots.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: ArtWorkout: Learn How to Draw, Amaze GO!™, and 11 more (AIBY Inc., CrazyLabs LTD; AppLovin SDK v13) · Advertiser: POP! Slots",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won POP! Slots (~$0.49 CPM)."
+      "whats_broken": "ArtWorkout: Learn How to Draw, Amaze GO!™, and 12 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Verve (verve.com) buy the slot for POP! Slots.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Verve (verve.com) · Host App: ArtWorkout: Learn How to Draw, Amaze GO!™, and 12 more (AIBY Inc., CrazyLabs LTD; AppLovin SDK v13) · Advertiser: POP! Slots",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Verve (verve.com) won POP! Slots (~$3.62 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -67846,7 +67855,7 @@
       "why_it_happened": "Decrypted traffic shows Subway Surfers, City Firefighter Heroes 3D, and 2 more routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
     }
   ],
-  "generated_utc": "2026-12-18T12:28:29Z",
+  "generated_utc": "2026-12-18T14:30:08Z",
   "policy": "verify_it_or_out_byte_for_byte",
   "schema": "kidadlens-reconciled-public-cards/2",
   "summary": {
