@@ -1,0 +1,247 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Kids’ Podcasts (DAI) Ad Audit — Dynamic Ad Insertion Trace | KidAdLens</title>
+<meta name="description" content="CU Boulder KidAdLens audits top US Kids &amp; Family podcasts for Dynamic Ad Insertion (DAI), HTTP ad-tech redirect chains, paired dynamic splices, and corroborated audio ad clips." />
+<meta property="og:type" content="website" />
+<meta property="og:site_name" content="KidAdLens — University of Colorado Boulder" />
+<meta property="og:title" content="Kids’ Podcasts (DAI) Ad Audit — Dynamic Ad Insertion Trace" />
+<meta property="og:description" content="Colorado residential audit of top US Kids &amp; Family podcasts: DAI redirect chains, paired dynamic-splice proof, CPU Parakeet ASR, and verified bounded audio ad clips." />
+<meta property="og:url" content="https://chrisjvargo.com/kidadlens/podcasts.html" />
+<meta property="og:image" content="https://chrisjvargo.com/kidadlens/img/og/og-default.png" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Kids’ Podcasts (DAI) Ad Audit — KidAdLens" />
+<meta name="twitter:description" content="Colorado residential audit of top US Kids &amp; Family podcasts: DAI redirect chains, dynamic splices, and verified audio ad exhibits." />
+<meta name="twitter:image" content="https://chrisjvargo.com/kidadlens/img/og/og-default.png" />
+<link rel="preload" href="fonts/roboto-condensed-700.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="fonts/roboto-400.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="preload" href="fonts/roboto-700.woff2" as="font" type="font/woff2" crossorigin />
+<link rel="stylesheet" href="kidadlens-editorial.css" />
+<script src="cu-shell.js" defer></script>
+<script src="app-search.js" defer></script>
+<script src="podcasts-front.js" defer></script>
+<meta name="keywords" content="kids podcasts dynamic ad insertion, DAI podcast ad audit, Libsyn Megaphone ART19 kids podcasts, CU Boulder KidAdLens audio ad safety" />
+<meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large" />
+<meta name="referrer" content="strict-origin-when-cross-origin" />
+<meta name="kl-mirror-mode" content="static" />
+<link rel="canonical" href="https://chrisjvargo.com/kidadlens/podcasts.html" />
+<link rel="alternate" type="text/plain" title="LLMs Context" href="https://chrisjvargo.com/kidadlens/llms.txt" />
+<link rel="sitemap" type="application/xml" href="https://chrisjvargo.com/kidadlens/sitemap.xml" />
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "KidAdLens — Independent Kids’ App Ad Safety Monitor", "url": "https://chrisjvargo.com/kidadlens/", "description": "Independent University of Colorado Boulder investigation exposing gambling, alcohol, cannabis, loan, and explicit ads inside 4+ and Everyone-rated kids’ games — with verified network proof and safe app alternatives.", "publisher": {"@type": "EducationalOrganization", "name": "KidAdLens — University of Colorado Boulder (CMDI / APRD)", "url": "https://chrisjvargo.com/kidadlens/", "email": "mailto:kidadlens@colorado.edu", "parentOrganization": {"@type": "CollegeOrUniversity", "name": "University of Colorado Boulder", "url": "https://www.colorado.edu/"}}, "inLanguage": "en-US"}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "KidAdLens Home", "item": "https://chrisjvargo.com/kidadlens/"}, {"@type": "ListItem", "position": 2, "name": "Kids’ Podcasts (DAI) Ad Audit", "item": "https://chrisjvargo.com/kidadlens/podcasts.html"}]}</script>
+</head>
+<body class="kl-editorial">
+<a class="ucb-skip-link" href="#main-content">Skip to main content</a>
+
+<header class="kl-header ucb-header">
+  <div class="ucb-brand-bar">
+    <div class="ucb-brand-bar-inner">
+      <a class="ucb-campus-home" href="https://www.colorado.edu" target="_blank" rel="noopener noreferrer" aria-label="University of Colorado Boulder">
+        <img class="ucb-campus-logo" src="img/cu-boulder-logo-text-black.svg" alt="University of Colorado Boulder" width="224" height="21" />
+      </a>
+      <div class="ucb-brand-meta">
+        <a href="who-we-are.html">CMDI · APRD Lab</a>
+        <span aria-hidden="true">·</span>
+        <a href="datasets.html">Open Data (CC BY 4.0)</a>
+      </div>
+    </div>
+  </div>
+  <div class="ucb-unit-banner">
+    <div class="ucb-unit-banner-inner">
+      <a class="ucb-unit-link" href="index.html">
+        <span class="ucb-site-title">KidAdLens</span>
+        <span class="ucb-site-affiliation">College of Communication, Media, Design and Information</span>
+      </a>
+    </div>
+  </div>
+  <div class="ucb-nav-slot">
+    <div class="ucb-nav-bar">
+      <div class="ucb-nav-bar-inner">
+        <a class="ucb-sticky-brand" href="index.html" aria-label="KidAdLens Home">
+          <img src="img/cu-boulder-logo-text-white.svg" alt="" width="150" height="14" />
+          <span>KidAdLens</span>
+        </a>
+        <nav class="kl-nav" aria-label="Primary navigation">
+          <a href="safe-apps.html">Safe Apps</a>
+          <a href="app-stores.html">App Reviews</a>
+          <a href="stories.html">Investigations</a>
+          <a href="report.html">Report an Ad</a>
+          <details class="kl-nav-drop">
+            <summary>Research</summary>
+            <div class="kl-nav-menu kl-nav-menu-grouped" role="menu">
+              <div class="kl-nav-group" role="group" aria-label="Evidence and Telemetry">
+                <span class="kl-nav-group-title" role="presentation">Evidence &amp; Telemetry</span>
+                <a href="research.html" role="menuitem">Research Hub Overview</a>
+                <a href="index.html#gallery" role="menuitem">Verified Ad Gallery</a>
+                <a href="network.html" role="menuitem">COPPA &amp; Supply-Chain Trace</a>
+                <a href="economy.html" role="menuitem">Kids’ Ad Economy</a>
+                <a href="social.html" role="menuitem">Social Platform Feeds</a>
+                <a href="podcasts.html" aria-current="page" role="menuitem">Kids’ Podcasts (DAI)</a>
+              </div>
+              <div class="kl-nav-group" role="group" aria-label="Methodology and Coverage">
+                <span class="kl-nav-group-title" role="presentation">Methodology &amp; Coverage</span>
+                <a href="methods.html" role="menuitem">How It Works</a>
+                <a href="progress.html" role="menuitem">Live Colorado Coverage</a>
+              </div>
+              <div class="kl-nav-group" role="group" aria-label="Open Data and CU Boulder Lab">
+                <span class="kl-nav-group-title" role="presentation">Open Data &amp; CU Boulder Lab</span>
+                <a href="datasets.html" role="menuitem">Open Datasets &amp; Charts</a>
+                <a href="who-we-are.html" role="menuitem">Who We Are (CMDI)</a>
+                <a href="alerts.html" role="menuitem">Parent Email Alerts</a>
+                <a href="api.html" role="menuitem">API Access</a>
+        <a href="support.html" role="menuitem">Support CU Boulder Research</a>
+              </div>
+            </div>
+          </details>
+        </nav>
+        <div class="kl-nav-search-wrap" data-kl-app-search>
+          <form class="kl-nav-search" role="search" action="app-stores.html" method="get">
+            <label class="kl-sr-only" for="kl-global-app-search">Find a kids game</label>
+            <input id="kl-global-app-search" class="kl-nav-search-input" type="search" name="q" placeholder="Find a kids game" autocomplete="off" spellcheck="false" aria-label="Find a kids game" aria-controls="kl-nav-search-panel" />
+            <button type="submit" class="kl-nav-search-btn" aria-label="Find a kids game">
+              <svg viewBox="0 0 20 20" width="16" height="16" aria-hidden="true" focusable="false">
+                <circle cx="8.5" cy="8.5" r="5.5" fill="none" stroke="currentColor" stroke-width="2" />
+                <line x1="12.7" y1="12.7" x2="17.5" y2="17.5" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+              </svg>
+            </button>
+          </form>
+          <div id="kl-nav-search-panel" class="kl-nav-search-panel" role="region" aria-label="App search results" hidden></div>
+        </div>
+      </div>
+    </div>
+  </div>
+</header>
+
+<main id="main-content" class="kl-page-main">
+  <section class="kl-band kl-band--black kl-band--compact" aria-label="Kids podcasts DAI audit summary">
+    <div class="kl-container">
+      <div class="kl-hero kl-mb-2">
+        <span class="kl-eyebrow">Kids’ Podcasts · DAI Audit</span>
+        <h1>Ads inside top US kids’ podcasts</h1>
+        <p class="kl-lead">We check top kids’ shows from Colorado to track ad servers, live ad swaps, and real ad clips.</p>
+      </div>
+      <div class="kl-stat-row kl-mt-0 kl-mb-0">
+        <div class="kl-stat-card">
+          <span class="kl-stat-num" id="pod-shows-audited">63</span>
+          <span class="kl-stat-label">Shows audited</span>
+          <span class="kl-stat-sub" id="pod-shows-cataloged">from top US charts</span>
+        </div>
+        <div class="kl-stat-card kl-stat-card--blue">
+          <span class="kl-stat-num" id="pod-episodes-pulled">194</span>
+          <span class="kl-stat-label">Episode pulls</span>
+          <span class="kl-stat-sub" id="pod-episodes-transcribed">with redirect trace</span>
+        </div>
+        <div class="kl-stat-card">
+          <span class="kl-stat-num" id="pod-splices-confirmed">10</span>
+          <span class="kl-stat-label">Dynamic splices</span>
+          <span class="kl-stat-sub">Paired byte diffs</span>
+        </div>
+        <div class="kl-stat-card kl-stat-card--harm">
+          <span class="kl-stat-num kl-text-harm" id="pod-ads-verified">143</span>
+          <span class="kl-stat-label">Verified ads</span>
+          <span class="kl-stat-sub" id="pod-high-harm-sub">bounded 15–30s clips</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div id="pod-root">
+    <section class="kl-band kl-band--white" aria-label="Podcast DAI scope and vendor breakdown">
+      <div class="kl-container">
+        <div id="pod-scope-note" class="soc-slot kl-mb-2"></div>
+        <div id="pod-dai-chart" class="soc-slot soc-slot--chart"></div>
+      </div>
+    </section>
+
+    <section class="kl-band kl-band--gray" aria-label="Corroborated audio ad exhibits">
+      <div class="kl-container">
+        <div class="kl-section-head kl-mb-1">
+          <h2>Audio ad exhibits</h2>
+        </div>
+        <div id="pod-cards" class="soc-slot"></div>
+      </div>
+    </section>
+
+    <section class="kl-band kl-band--white" aria-label="Top kids podcasts DAI ledger">
+      <div class="kl-container">
+        <div class="kl-section-head kl-mb-1">
+          <h2>Podcast DAI ledger</h2>
+          <p class="kl-muted"><a href="datasets/kidadlens_podcast_dai_ledger.csv">Download CSV (CC BY 4.0)</a></p>
+        </div>
+        <div class="kl-filter-bar kl-mb-1" id="pod-controls">
+          <label class="kl-sr-only" for="pod-search">Filter podcasts</label>
+          <input id="pod-search" type="search" class="kl-input" placeholder="Search show, vendor, or genre…" autocomplete="off" />
+          <div class="kl-chip-row" role="group" aria-label="Filter shows">
+            <button type="button" class="kl-chip is-active" data-filter="audited">Audited</button>
+            <button type="button" class="kl-chip" data-filter="spliced">Spliced</button>
+            <button type="button" class="kl-chip" data-filter="ads">Verified Ads</button>
+            <button type="button" class="kl-chip" data-filter="direct_kids">Direct Kids</button>
+            <button type="button" class="kl-chip" data-filter="all">All</button>
+          </div>
+        </div>
+        <div id="pod-ledger-table" class="soc-slot"></div>
+      </div>
+    </section>
+
+    <section class="kl-band kl-band--gray" aria-label="Measured zeros and method boundaries">
+      <div class="kl-container">
+        <div class="kl-section-head kl-mb-1">
+          <h2>Measured zeros</h2>
+        </div>
+        <div id="pod-zeros" class="soc-slot"></div>
+      </div>
+    </section>
+  </div>
+</main>
+
+<footer class="kl-footer ucb-footer">
+  <div class="ucb-footer-utility">
+    <div class="ucb-footer-utility-inner">
+      <div class="kl-footer-links">
+        <a href="index.html">Findings</a>
+        <a href="stories.html">Stories</a>
+        <a href="app-stores.html">App Stores</a>
+        <a href="network.html">COPPA Trace</a>
+        <a href="safe-apps.html">Safe Apps</a>
+        <a href="report.html">Report an Ad</a>
+        <a href="research.html">Research Hub</a>
+        <a href="economy.html">Ad Economy</a>
+        <a href="methods.html">How It Works</a>
+        <a href="progress.html">Progress</a>
+        <a href="alerts.html">Alerts</a>
+        <a href="datasets.html">Open Datasets</a>
+        <a href="who-we-are.html">Who We Are</a>
+        <a href="api.html">API Access</a>
+      <a href="https://chrisjvargo.com/privacy">Privacy Policy</a>
+      <a href="https://chrisjvargo.com/tos">Terms of Service</a>
+      <a href="support.html">Support Us</a>
+      </div>
+    </div>
+  </div>
+  <div class="ucb-footer-main">
+    <div>
+      <p class="ucb-footer-unit-title">KidAdLens · Independent Children’s Digital Media Audit</p>
+      <address class="ucb-footer-addr">
+        Department of Advertising, Public Relations and Design (APRD)<br />
+        College of Communication, Media, Design and Information (CMDI)<br />
+        University of Colorado Boulder · CASE Building, UCB 200 · 1725 Euclid Ave., Boulder, CO 80309<br />
+        <a href="mailto:kidadlens@colorado.edu">kidadlens@colorado.edu</a>
+      </address>
+    </div>
+    <div class="ucb-footer-campus">
+      <img class="ucb-be-boulder-img" src="img/be-boulder-white.svg" alt="Be Boulder." width="175" height="31" loading="lazy" />
+      <div class="ucb-footer-cu-name">University of Colorado Boulder</div>
+      <div class="ucb-footer-legal">
+        &copy; Regents of the University of Colorado<br />
+        <a href="https://www.colorado.edu/about/privacy-statement" target="_blank" rel="noopener noreferrer">Privacy</a> &bull;
+        <a href="https://www.colorado.edu/about/legal-trademarks" target="_blank" rel="noopener noreferrer">Legal &amp; Trademarks</a> &bull;
+        <a href="https://www.colorado.edu/map" target="_blank" rel="noopener noreferrer">Campus Map</a> &bull;
+        <a href="https://www.colorado.edu/accessibility" target="_blank" rel="noopener noreferrer">Accessibility</a>
+      </div>
+    </div>
+  </div>
+</footer>
+</body>
+</html>

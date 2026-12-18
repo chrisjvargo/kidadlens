@@ -81,6 +81,23 @@
       card.appendChild(el("span", "kl-ops-sub", p.status));
       strip.appendChild(card);
     });
+    var covHost = document.getElementById("soc-coverage-strip");
+    var cov = (d.sources && d.sources.coverage) ? d.sources.coverage : null;
+    if (covHost && cov) {
+      covHost.textContent = "";
+      [
+        [fmt(cov.sessions || 0), "Lab sessions", "authenticated natural feed runs"],
+        [fmt(cov.flows_scanned || 0), "Network flows logged", "isolated social forensics lane"],
+        [fmt(cov.frames_vlm_screened || 0), "Frames VLM-screened", fmt(cov.frames_captured || 0) + " captured · " + fmt(cov.clips_captured || 0) + " video clips"],
+        [fmt(cov.tls_pinned_rejects || 0), "Native TLS pin rejects", "measured honestly; visual VLM bridges gap"]
+      ].forEach(function (item) {
+        var c = el("div", "kl-ops-card");
+        c.appendChild(el("span", "kl-ops-val", item[0]));
+        c.appendChild(el("span", "kl-ops-label", item[1]));
+        c.appendChild(el("span", "kl-ops-sub", item[2]));
+        covHost.appendChild(c);
+      });
+    }
   }
 
   function svgEl(tag, attrs) {
