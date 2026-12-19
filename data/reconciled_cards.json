@@ -67069,6 +67069,16 @@
           "store_age_rating": "Everyone",
           "store_id": "bubble.shooter.pop.marble.cannon.match.color.three.puzzle.game",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Word Search Explorer®",
+          "icon": "img/apps/store1k/ios__in.playsimple.wordsearch.webp",
+          "platform": "ios",
+          "publisher": "PlaySimple Games Pte Ltd",
+          "receipt_file": "ios_in.playsimple.wordsearch.json",
+          "store_age_rating": "4+",
+          "store_id": "in.playsimple.wordsearch",
+          "verified_chains": 2
         }
       ],
       "blame_owner": "AppLovin Exchange & google_admob_gma (shared with SDK v13 app)",
@@ -67114,7 +67124,7 @@
         "type_id": "social_shopping",
         "type_label": "Social & Shopping"
       },
-      "headline": "TikTok Shop (13+ Social & Shopping) in Mystical Mixing, Dessert DIY, and 4 more",
+      "headline": "TikTok Shop (13+ Social & Shopping) in Mystical Mixing, Dessert DIY, and 5 more",
       "image_path": "img/creatives/23b182b71c1e9f4f95cdab0fc4c5d493771a37bf72ff643374aafed2b31ae714.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -67132,17 +67142,17 @@
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
         "ad_format": "interstitial_mb",
-        "ad_unit_id": "ca-app-pub-8398348750393618/4580831381",
+        "ad_unit_id": "ca-app-pub-1028832266258400/3369010420",
         "cdn_host": "tpc.googlesyndication.com",
         "creative_id": "x",
         "creative_sha256": "23b182b71c1e9f4f95cdab0fc4c5d493771a37bf72ff643374aafed2b31ae714",
         "network_name": "GOOGLE_ADMOB_GMA",
-        "reproduced_utc": "2026-12-18T20:41:15Z",
-        "response_sha256": "1044204843a0c16f278007022f4a5a22b4dc843344080f747a57f10bf0b4dc56",
+        "reproduced_utc": "2026-12-18T23:14:01Z",
+        "response_sha256": "709f50690fbff5ccfdc0a6ad70d8d3e0cae4dbcc6a31af30f51b0d7b160ba332",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Mystical Mixing, Dessert DIY, and 4 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Mystical Mixing, Dessert DIY, and 4 more (Brainit Games, CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "whats_broken": "Mystical Mixing, Dessert DIY, and 5 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Mystical Mixing, Dessert DIY, and 5 more (Brainit Games, CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok Shop",
       "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won TikTok Shop."
     },
     {
@@ -68135,7 +68145,7 @@
       "why_it_happened": "Decrypted traffic shows Subway Surfers, City Firefighter Heroes 3D, and 2 more routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
     }
   ],
-  "generated_utc": "2026-12-18T22:31:53Z",
+  "generated_utc": "2026-12-19T00:28:34Z",
   "policy": "verify_it_or_out_byte_for_byte",
   "schema": "kidadlens-reconciled-public-cards/2",
   "summary": {
