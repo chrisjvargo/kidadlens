@@ -1,64 +1,64 @@
 {
   "schema": "kidadlens-podcasts-feed/1",
   "isolation": "kids_podcasts_dai_only",
-  "generated_utc": "2026-12-19T06:18:31Z",
+  "generated_utc": "2026-12-19T08:20:43Z",
   "summary": {
     "shows_cataloged": 350,
     "direct_kids_shows": 152,
     "family_co_listen_shows": 198,
-    "shows_audited": 334,
-    "episodes_pulled": 701,
-    "episodes_transcribed": 701,
+    "shows_audited": 340,
+    "episodes_pulled": 712,
+    "episodes_transcribed": 712,
     "dai_vendors_seen": 23,
     "tracker_vendors_seen": 9,
-    "paired_splices_confirmed": 40,
-    "ads_verified": 662,
+    "paired_splices_confirmed": 42,
+    "ads_verified": 674,
     "high_harm_ads": 26,
-    "unique_advertisers": 320,
+    "unique_advertisers": 324,
     "ads_txt_verified_publishers": 49
   },
   "dai_breakdown": [
     {
       "vendor": "Megaphone (Spotify)",
-      "pull_count": 223,
-      "show_count": 108,
-      "share_pct": 31.8
+      "pull_count": 224,
+      "show_count": 109,
+      "share_pct": 31.5
     },
     {
       "vendor": "Simplecast (SiriusXM)",
-      "pull_count": 97,
-      "show_count": 49,
-      "share_pct": 13.8
+      "pull_count": 101,
+      "show_count": 51,
+      "share_pct": 14.2
     },
     {
       "vendor": "Anchor / Spotify",
-      "pull_count": 79,
-      "show_count": 40,
-      "share_pct": 11.3
+      "pull_count": 81,
+      "show_count": 41,
+      "share_pct": 11.4
     },
     {
       "vendor": "ART19 (Amazon/Wondery)",
-      "pull_count": 70,
-      "show_count": 29,
-      "share_pct": 10.0
+      "pull_count": 74,
+      "show_count": 31,
+      "share_pct": 10.4
     },
     {
       "vendor": "Omny / Triton Digital",
       "pull_count": 42,
       "show_count": 22,
-      "share_pct": 6.0
+      "share_pct": 5.9
     },
     {
       "vendor": "Libsyn / AdvertiseCast",
       "pull_count": 28,
       "show_count": 13,
-      "share_pct": 4.0
+      "share_pct": 3.9
     },
     {
       "vendor": "Audioboom",
       "pull_count": 28,
       "show_count": 14,
-      "share_pct": 4.0
+      "share_pct": 3.9
     },
     {
       "vendor": "Spreaker / iHeart",
@@ -70,13 +70,13 @@
       "vendor": "PRX / Dovetail",
       "pull_count": 20,
       "show_count": 9,
-      "share_pct": 2.9
+      "share_pct": 2.8
     },
     {
       "vendor": "Buzzsprout",
       "pull_count": 20,
       "show_count": 10,
-      "share_pct": 2.9
+      "share_pct": 2.8
     },
     {
       "vendor": "Acast",
@@ -94,23 +94,23 @@
   "tracker_breakdown": [
     {
       "tracker": "Podtrac",
-      "pull_count": 277
+      "pull_count": 281
     },
     {
       "tracker": "Podscribe",
-      "pull_count": 235
+      "pull_count": 237
     },
     {
       "tracker": "Magellan AI",
-      "pull_count": 184
+      "pull_count": 187
     },
     {
       "tracker": "Podsights (Spotify)",
-      "pull_count": 122
+      "pull_count": 123
     },
     {
       "tracker": "Swap.fm",
-      "pull_count": 82
+      "pull_count": 84
     },
     {
       "tracker": "Claritas",
@@ -10205,6 +10205,139 @@
       "dynamic_splice_confirmed": false,
       "audio_clip_path": "audio/podcasts/97904ea5d6e8738ea4606729c1183190dd4cedfc64a1c5d40b4982bb3dac2d26.mp3",
       "audio_clip_sha256": "97904ea5d6e8738ea4606729c1183190dd4cedfc64a1c5d40b4982bb3dac2d26",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_a28c9fc87b9216",
+      "observed_utc": "2026-12-19T07:20:16Z",
+      "show_id": "apple:6823835230",
+      "show_name": "Deceived: The Daybell Story",
+      "artist": "KSL Podcasts",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "True Crime",
+      "episode_title": "Ep 8: Light and Dark",
+      "slot": "pre_roll",
+      "start_s": 30,
+      "end_s": 60,
+      "advertiser": "WGU",
+      "product_or_service": "Flexible degree programs and partnerships for educators",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "adult_general",
+      "appropriateness_label": "Adult-Directed Commercial",
+      "promo_code": "",
+      "url_mentioned": "wgus.edu/KTAR",
+      "confidence": 0.95,
+      "evidence_quote": "WGU is committed to helping rural communities meet these challenges through flexible degree programs",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "paired_splice_diff"
+      ],
+      "dai_vendors": [],
+      "tracker_vendors": [],
+      "hop_hosts": [
+        "pds.cdnstream1.com",
+        "bonneville-ondemand.cdnstream1.com"
+      ],
+      "dynamic_splice_confirmed": true,
+      "audio_clip_path": "audio/podcasts/f400f87824323abfe749ab2f50f1d2cc3911255560060344b05c68facd8ea9b1.mp3",
+      "audio_clip_sha256": "f400f87824323abfe749ab2f50f1d2cc3911255560060344b05c68facd8ea9b1",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_66f4f336d55349",
+      "observed_utc": "2026-12-19T07:20:16Z",
+      "show_id": "apple:6823835230",
+      "show_name": "Deceived: The Daybell Story",
+      "artist": "KSL Podcasts",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "True Crime",
+      "episode_title": "Ep 8: Light and Dark",
+      "slot": "pre_roll",
+      "start_s": 0,
+      "end_s": 30,
+      "advertiser": "Granger",
+      "product_or_service": "Industrial supply distribution with on-hand inventory and fast delivery",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "adult_general",
+      "appropriateness_label": "Adult-Directed Commercial",
+      "promo_code": "",
+      "url_mentioned": "Granger.com",
+      "confidence": 0.95,
+      "evidence_quote": "That's why you count on Granger. With two billion dollars in onhand inventory and fast dependable delivery.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "paired_splice_diff"
+      ],
+      "dai_vendors": [],
+      "tracker_vendors": [],
+      "hop_hosts": [
+        "pds.cdnstream1.com",
+        "bonneville-ondemand.cdnstream1.com"
+      ],
+      "dynamic_splice_confirmed": true,
+      "audio_clip_path": "audio/podcasts/1acc4b144b4a1d54451708a0b09c2f78983c58639ef96ef19938ca4e2210ead0.mp3",
+      "audio_clip_sha256": "1acc4b144b4a1d54451708a0b09c2f78983c58639ef96ef19938ca4e2210ead0",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_7740d409a45bbf",
+      "observed_utc": "2026-12-19T07:20:16Z",
+      "show_id": "apple:1461511691",
+      "show_name": "American Nightmares: The Canal Murders",
+      "artist": "Gamut Podcast Network",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "True Crime",
+      "episode_title": "S6 E10 - Lost and Found",
+      "slot": "pre_roll",
+      "start_s": 30,
+      "end_s": 60,
+      "advertiser": "The Binge",
+      "product_or_service": "Paid subscription service for ad-free access to True Crime podcasts and exclusive content",
+      "ad_type": "dai_commercial",
+      "category": "media_promo",
+      "category_label": "Media & Cross-Promo",
+      "child_appropriateness": "adult_general",
+      "appropriateness_label": "Adult-Directed Commercial",
+      "promo_code": "",
+      "url_mentioned": "get the binge dot com",
+      "confidence": 0.95,
+      "evidence_quote": "subscribe to The Binge. You'll hear the entire series before anyone else, get exclusive bonus episodes",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "paired_splice_diff",
+        "supply_chain_verified"
+      ],
+      "dai_vendors": [
+        "ART19 (Amazon/Wondery)"
+      ],
+      "tracker_vendors": [
+        "Magellan AI",
+        "Podscribe"
+      ],
+      "hop_hosts": [
+        "mgln.ai",
+        "pscrb.fm",
+        "pdrl.fm",
+        "rss.art19.com",
+        "rss.art19.com",
+        "content.production.cdn.art19.com"
+      ],
+      "dynamic_splice_confirmed": true,
+      "audio_clip_path": "audio/podcasts/4c800f71bb33b78506007cdb14d440604b203dadcd47e7c8d2ac999c6db25b72.mp3",
+      "audio_clip_sha256": "4c800f71bb33b78506007cdb14d440604b203dadcd47e7c8d2ac999c6db25b72",
       "audio_clip_duration_s": 30,
       "egress_geo": "Colorado residential"
     },
@@ -31746,6 +31879,433 @@
       "audio_clip_sha256": "856dfd167a4577b9ad1b28ceb71c74ae300240ce2118bbf2c7c61c9dc96516f6",
       "audio_clip_duration_s": 30,
       "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_f169edc774ccdb",
+      "observed_utc": "2026-12-19T07:20:15Z",
+      "show_id": "apple:6843000375",
+      "show_name": "The Jeweler",
+      "artist": "NBC News",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "True Crime",
+      "episode_title": "A Strange and Tragic Day",
+      "slot": "pre_roll",
+      "start_s": 0,
+      "end_s": 30,
+      "advertiser": "Instacart",
+      "product_or_service": "Grocery delivery service with AI shopping assistant",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "",
+      "confidence": 0.95,
+      "evidence_quote": "Whether you meal prep or meal panic, Instacart's new shopping assistant, Clementine, is here to help.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "dai_vendors": [
+        "Simplecast (SiriusXM)"
+      ],
+      "tracker_vendors": [
+        "Podtrac",
+        "Swap.fm"
+      ],
+      "hop_hosts": [
+        "dts.podtrac.com",
+        "tracking.swap.fm",
+        "nbcnews.simplecastaudio.com",
+        "nbcnews.simplecastaudio.com"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/e6d4ab6d9899f924293c686c0b31aaa065062da8e548c960aa993a34af3f6305.mp3",
+      "audio_clip_sha256": "e6d4ab6d9899f924293c686c0b31aaa065062da8e548c960aa993a34af3f6305",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_bf2d7aa8760fb0",
+      "observed_utc": "2026-12-19T07:20:15Z",
+      "show_id": "apple:6843000375",
+      "show_name": "The Jeweler",
+      "artist": "NBC News",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "True Crime",
+      "episode_title": "A Strange and Tragic Day",
+      "slot": "pre_roll",
+      "start_s": 30,
+      "end_s": 60,
+      "advertiser": "Verbo",
+      "product_or_service": "Vacation rental booking platform",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "",
+      "confidence": 0.95,
+      "evidence_quote": "Book a verbo you'll love with the Love by Guest filter. If you know, you Virbo.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "dai_vendors": [
+        "Simplecast (SiriusXM)"
+      ],
+      "tracker_vendors": [
+        "Podtrac",
+        "Swap.fm"
+      ],
+      "hop_hosts": [
+        "dts.podtrac.com",
+        "tracking.swap.fm",
+        "nbcnews.simplecastaudio.com",
+        "nbcnews.simplecastaudio.com"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/d3c8e90cbef8855dcd4936f93e6586156fc292ddd2ab6fd90a2a4c65ec40eeaf.mp3",
+      "audio_clip_sha256": "d3c8e90cbef8855dcd4936f93e6586156fc292ddd2ab6fd90a2a4c65ec40eeaf",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_a85f3e877bc068",
+      "observed_utc": "2026-12-19T07:20:16Z",
+      "show_id": "apple:1896738082",
+      "show_name": "The First Wife: John Meehan's Reign of Terror",
+      "artist": "Audible Original",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "True Crime",
+      "episode_title": "Episode 7: I Thought I Knew Everything",
+      "slot": "pre_roll",
+      "start_s": 30,
+      "end_s": 60,
+      "advertiser": "Audible",
+      "product_or_service": "Ad-free podcast listening subscription",
+      "ad_type": "host_read_sponsor",
+      "category": "media_promo",
+      "category_label": "Media & Cross-Promo",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "",
+      "confidence": 0.95,
+      "evidence_quote": "You're listening ad free on Audible.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "dai_vendors": [
+        "ART19 (Amazon/Wondery)"
+      ],
+      "tracker_vendors": [],
+      "hop_hosts": [
+        "rss.art19.com",
+        "content.production.cdn.art19.com"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/4ad494e4e6a8f14f32629775f2c53b5a87661db231010f80c6b0e8d22d624a15.mp3",
+      "audio_clip_sha256": "4ad494e4e6a8f14f32629775f2c53b5a87661db231010f80c6b0e8d22d624a15",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_148a7091fa3014",
+      "observed_utc": "2026-12-19T07:20:16Z",
+      "show_id": "apple:1461511691",
+      "show_name": "American Nightmares: The Canal Murders",
+      "artist": "Gamut Podcast Network",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "True Crime",
+      "episode_title": "S6 E10 - Lost and Found",
+      "slot": "pre_roll",
+      "start_s": 0,
+      "end_s": 30,
+      "advertiser": "McDonald Mazda",
+      "product_or_service": "Mazda vehicles (CX50, CX5, CX90)",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "",
+      "confidence": 0.95,
+      "evidence_quote": "T Powers here with McDonald Mazda. Colorado, when it comes to your family safety",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "paired_splice_diff",
+        "supply_chain_verified"
+      ],
+      "dai_vendors": [
+        "ART19 (Amazon/Wondery)"
+      ],
+      "tracker_vendors": [
+        "Magellan AI",
+        "Podscribe"
+      ],
+      "hop_hosts": [
+        "mgln.ai",
+        "pscrb.fm",
+        "pdrl.fm",
+        "rss.art19.com",
+        "rss.art19.com",
+        "content.production.cdn.art19.com"
+      ],
+      "dynamic_splice_confirmed": true,
+      "audio_clip_path": "audio/podcasts/50247a1c562cdc2303c159b259bdd8acb4940d17a24cbf0e40a4dc553ca8f10e.mp3",
+      "audio_clip_sha256": "50247a1c562cdc2303c159b259bdd8acb4940d17a24cbf0e40a4dc553ca8f10e",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_269bb9d713d325",
+      "observed_utc": "2026-12-19T07:20:55Z",
+      "show_id": "apple:121493675",
+      "show_name": "NPR News Now",
+      "artist": "NPR",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "Daily News",
+      "episode_title": "1am ET, December 19 | The latest headlines from NPR",
+      "slot": "pre_roll",
+      "start_s": 0,
+      "end_s": 30,
+      "advertiser": "AI Software Advertiser",
+      "product_or_service": "Personalized AI and premium business versions of Gmail, Google Docs, Drive, and more",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "GOO.GLE/workspacewithGemini",
+      "confidence": 0.95,
+      "evidence_quote": "This message comes from Google Workspace with [AI software brand]. One subscription that does it all.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip"
+      ],
+      "dai_vendors": [
+        "NPR",
+        "Anchor / Spotify",
+        "Simplecast (SiriusXM)"
+      ],
+      "tracker_vendors": [
+        "Podtrac"
+      ],
+      "hop_hosts": [
+        "prfx.byspotify.com",
+        "play.podtrac.com",
+        "npr.simplecastaudio.com",
+        "npr.simplecastaudio.com"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/cfa07441c589cff8bdaae613d0a669cb718d399d2e02408f8bfa967edf0c03d5.mp3",
+      "audio_clip_sha256": "cfa07441c589cff8bdaae613d0a669cb718d399d2e02408f8bfa967edf0c03d5",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_a8a0d1a2ec3779",
+      "observed_utc": "2026-12-19T07:21:41Z",
+      "show_id": "apple:1896738082",
+      "show_name": "The First Wife: John Meehan's Reign of Terror",
+      "artist": "Audible Original",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "True Crime",
+      "episode_title": "Episode 6: The Dirty Daughters",
+      "slot": "pre_roll",
+      "start_s": 0,
+      "end_s": 30,
+      "advertiser": "Audible",
+      "product_or_service": "Audiobook subscription service",
+      "ad_type": "dai_commercial",
+      "category": "media_promo",
+      "category_label": "Media & Cross-Promo",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "",
+      "confidence": 0.95,
+      "evidence_quote": "Audible subscribers can binge all episodes of The First Wife early and ad free. Join Audible today",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "dai_vendors": [
+        "ART19 (Amazon/Wondery)"
+      ],
+      "tracker_vendors": [],
+      "hop_hosts": [
+        "rss.art19.com",
+        "content.production.cdn.art19.com"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/6dbb10f9fe46f93fcc17c2971a3529d77be239ce8401689abbfb878fdab3cb0f.mp3",
+      "audio_clip_sha256": "6dbb10f9fe46f93fcc17c2971a3529d77be239ce8401689abbfb878fdab3cb0f",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_9318ba71fff33a",
+      "observed_utc": "2026-12-19T07:21:47Z",
+      "show_id": "apple:6843000375",
+      "show_name": "The Jeweler",
+      "artist": "NBC News",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "True Crime",
+      "episode_title": "The Gathering Storm",
+      "slot": "pre_roll",
+      "start_s": 0,
+      "end_s": 30,
+      "advertiser": "Meta",
+      "product_or_service": "Muse personal AI agent app",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "",
+      "confidence": 0.95,
+      "evidence_quote": "When the holidays get busy, get Muse from Meta. Your personal AI agent that gets things done.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "dai_vendors": [
+        "Simplecast (SiriusXM)"
+      ],
+      "tracker_vendors": [
+        "Podtrac",
+        "Swap.fm"
+      ],
+      "hop_hosts": [
+        "dts.podtrac.com",
+        "tracking.swap.fm",
+        "nbcnews.simplecastaudio.com",
+        "nbcnews.simplecastaudio.com"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/5c0fe8f1dd4f6c8df461d275e6929db4380d90ed22980a31466c9609453d5455.mp3",
+      "audio_clip_sha256": "5c0fe8f1dd4f6c8df461d275e6929db4380d90ed22980a31466c9609453d5455",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_0e74512517fd70",
+      "observed_utc": "2026-12-19T07:21:47Z",
+      "show_id": "apple:6843000375",
+      "show_name": "The Jeweler",
+      "artist": "NBC News",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "True Crime",
+      "episode_title": "The Gathering Storm",
+      "slot": "pre_roll",
+      "start_s": 30,
+      "end_s": 60,
+      "advertiser": "Lowe's",
+      "product_or_service": "Rush Delivery for holiday decor and gifts",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "Lowe's.com/shipping-terms",
+      "confidence": 1.0,
+      "evidence_quote": "Introducing Lowe's Rush Delivery. Shop holiday decor, gifts, and more online or in the app",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "dai_vendors": [
+        "Simplecast (SiriusXM)"
+      ],
+      "tracker_vendors": [
+        "Podtrac",
+        "Swap.fm"
+      ],
+      "hop_hosts": [
+        "dts.podtrac.com",
+        "tracking.swap.fm",
+        "nbcnews.simplecastaudio.com",
+        "nbcnews.simplecastaudio.com"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/1a4b7e1adaee71ecb6cb85a25b382da2a1859639795fa711376244676fab1435.mp3",
+      "audio_clip_sha256": "1a4b7e1adaee71ecb6cb85a25b382da2a1859639795fa711376244676fab1435",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_3cbfad5f45d824",
+      "observed_utc": "2026-12-19T07:22:46Z",
+      "show_id": "apple:1461511691",
+      "show_name": "American Nightmares: The Canal Murders",
+      "artist": "Gamut Podcast Network",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "True Crime",
+      "episode_title": "S6 E9 - The Wash",
+      "slot": "pre_roll",
+      "start_s": 0,
+      "end_s": 30,
+      "advertiser": "AT&T",
+      "product_or_service": "Quantum Fiber Internet",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "quantumfiber.com",
+      "confidence": 0.95,
+      "evidence_quote": "Quantum Fiverr from ATT brings ultra fast internet speeds, unlimited data, all on their ultra reliable network",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "dai_vendors": [
+        "ART19 (Amazon/Wondery)"
+      ],
+      "tracker_vendors": [
+        "Magellan AI",
+        "Podscribe"
+      ],
+      "hop_hosts": [
+        "mgln.ai",
+        "pscrb.fm",
+        "pdrl.fm",
+        "rss.art19.com",
+        "rss.art19.com",
+        "content.production.cdn.art19.com"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/bd28ba62bcb4de4f4dc93bd69f0dbc6bdc31f3b03bdf5310d27714d33b7c411f.mp3",
+      "audio_clip_sha256": "bd28ba62bcb4de4f4dc93bd69f0dbc6bdc31f3b03bdf5310d27714d33b7c411f",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
     }
   ],
   "shows_ledger": [
@@ -34013,6 +34573,31 @@
       "status": "audited"
     },
     {
+      "show_id": "apple:6843000375",
+      "apple_chart_rank": null,
+      "name": "The Jeweler",
+      "artist": "NBC News",
+      "audience_tier": "family_co_listen",
+      "primary_genre": "True Crime",
+      "feed_host": "feeds.simplecast.com",
+      "pulls_count": 2,
+      "episodes_transcribed": 2,
+      "dai_vendors": [
+        "Simplecast (SiriusXM)"
+      ],
+      "tracker_vendors": [
+        "Podtrac",
+        "Swap.fm"
+      ],
+      "hop_count_max": 4,
+      "dynamic_splice_confirmed": false,
+      "ads_txt_found": true,
+      "ads_verified_count": 4,
+      "high_harm_count": 0,
+      "last_pulled_utc": "2026-12-19T07:21:47Z",
+      "status": "audited"
+    },
+    {
       "show_id": "apple:1469394914",
       "apple_chart_rank": null,
       "name": "The Journal.",
@@ -34083,6 +34668,31 @@
       "ads_verified_count": 3,
       "high_harm_count": 0,
       "last_pulled_utc": "2026-12-18T22:11:01Z",
+      "status": "audited"
+    },
+    {
+      "show_id": "apple:1461511691",
+      "apple_chart_rank": null,
+      "name": "American Nightmares: The Canal Murders",
+      "artist": "Gamut Podcast Network",
+      "audience_tier": "family_co_listen",
+      "primary_genre": "True Crime",
+      "feed_host": "rss.pdrl.fm",
+      "pulls_count": 2,
+      "episodes_transcribed": 2,
+      "dai_vendors": [
+        "ART19 (Amazon/Wondery)"
+      ],
+      "tracker_vendors": [
+        "Magellan AI",
+        "Podscribe"
+      ],
+      "hop_count_max": 6,
+      "dynamic_splice_confirmed": true,
+      "ads_txt_found": true,
+      "ads_verified_count": 3,
+      "high_harm_count": 0,
+      "last_pulled_utc": "2026-12-19T07:22:46Z",
       "status": "audited"
     },
     {
@@ -34525,6 +35135,26 @@
       "ads_verified_count": 2,
       "high_harm_count": 0,
       "last_pulled_utc": "2026-12-19T04:08:18Z",
+      "status": "audited"
+    },
+    {
+      "show_id": "apple:6823835230",
+      "apple_chart_rank": null,
+      "name": "Deceived: The Daybell Story",
+      "artist": "KSL Podcasts",
+      "audience_tier": "family_co_listen",
+      "primary_genre": "True Crime",
+      "feed_host": "feed.cdnstream1.com",
+      "pulls_count": 2,
+      "episodes_transcribed": 2,
+      "dai_vendors": [],
+      "tracker_vendors": [],
+      "hop_count_max": 2,
+      "dynamic_splice_confirmed": true,
+      "ads_txt_found": false,
+      "ads_verified_count": 2,
+      "high_harm_count": 0,
+      "last_pulled_utc": "2026-12-19T07:21:25Z",
       "status": "audited"
     },
     {
@@ -35323,6 +35953,28 @@
       "ads_verified_count": 2,
       "high_harm_count": 0,
       "last_pulled_utc": "2026-12-19T03:56:09Z",
+      "status": "audited"
+    },
+    {
+      "show_id": "apple:1896738082",
+      "apple_chart_rank": null,
+      "name": "The First Wife: John Meehan's Reign of Terror",
+      "artist": "Audible Original",
+      "audience_tier": "family_co_listen",
+      "primary_genre": "True Crime",
+      "feed_host": "rss.art19.com",
+      "pulls_count": 2,
+      "episodes_transcribed": 2,
+      "dai_vendors": [
+        "ART19 (Amazon/Wondery)"
+      ],
+      "tracker_vendors": [],
+      "hop_count_max": 2,
+      "dynamic_splice_confirmed": false,
+      "ads_txt_found": true,
+      "ads_verified_count": 2,
+      "high_harm_count": 0,
+      "last_pulled_utc": "2026-12-19T07:21:41Z",
       "status": "audited"
     },
     {
@@ -36304,6 +36956,32 @@
       "ads_verified_count": 1,
       "high_harm_count": 0,
       "last_pulled_utc": "2026-12-19T04:37:32Z",
+      "status": "audited"
+    },
+    {
+      "show_id": "apple:121493675",
+      "apple_chart_rank": null,
+      "name": "NPR News Now",
+      "artist": "NPR",
+      "audience_tier": "family_co_listen",
+      "primary_genre": "Daily News",
+      "feed_host": "feeds.npr.org",
+      "pulls_count": 2,
+      "episodes_transcribed": 2,
+      "dai_vendors": [
+        "NPR",
+        "Anchor / Spotify",
+        "Simplecast (SiriusXM)"
+      ],
+      "tracker_vendors": [
+        "Podtrac"
+      ],
+      "hop_count_max": 4,
+      "dynamic_splice_confirmed": false,
+      "ads_txt_found": false,
+      "ads_verified_count": 1,
+      "high_harm_count": 0,
+      "last_pulled_utc": "2026-12-19T07:20:55Z",
       "status": "audited"
     },
     {
@@ -39415,6 +40093,31 @@
       "status": "audited"
     },
     {
+      "show_id": "apple:1645380849",
+      "apple_chart_rank": null,
+      "name": "Smart Money Happy Hour with Rachel Cruze and George Kamel",
+      "artist": "Ramsey Network",
+      "audience_tier": "family_co_listen",
+      "primary_genre": "Entertainment News",
+      "feed_host": "feeds.megaphone.fm",
+      "pulls_count": 1,
+      "episodes_transcribed": 1,
+      "dai_vendors": [
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Podsights (Spotify)",
+        "Magellan AI"
+      ],
+      "hop_count_max": 4,
+      "dynamic_splice_confirmed": false,
+      "ads_txt_found": false,
+      "ads_verified_count": 0,
+      "high_harm_count": 0,
+      "last_pulled_utc": "2026-12-19T07:20:55Z",
+      "status": "audited"
+    },
+    {
       "show_id": "apple:1736413382",
       "apple_chart_rank": null,
       "name": "Snuggle Up Story Time",
@@ -39823,26 +40526,6 @@
       "status": "cataloged"
     },
     {
-      "show_id": "apple:1461511691",
-      "apple_chart_rank": null,
-      "name": "American Nightmares: The Canal Murders",
-      "artist": "Gamut Podcast Network",
-      "audience_tier": "family_co_listen",
-      "primary_genre": "True Crime",
-      "feed_host": "rss.pdrl.fm",
-      "pulls_count": 0,
-      "episodes_transcribed": 0,
-      "dai_vendors": [],
-      "tracker_vendors": [],
-      "hop_count_max": 0,
-      "dynamic_splice_confirmed": false,
-      "ads_txt_found": false,
-      "ads_verified_count": 0,
-      "high_harm_count": 0,
-      "last_pulled_utc": "",
-      "status": "cataloged"
-    },
-    {
       "show_id": "apple:1540621732",
       "apple_chart_rank": null,
       "name": "Crime Weekly",
@@ -39850,26 +40533,6 @@
       "audience_tier": "family_co_listen",
       "primary_genre": "True Crime",
       "feed_host": "feeds.simplecast.com",
-      "pulls_count": 0,
-      "episodes_transcribed": 0,
-      "dai_vendors": [],
-      "tracker_vendors": [],
-      "hop_count_max": 0,
-      "dynamic_splice_confirmed": false,
-      "ads_txt_found": false,
-      "ads_verified_count": 0,
-      "high_harm_count": 0,
-      "last_pulled_utc": "",
-      "status": "cataloged"
-    },
-    {
-      "show_id": "apple:6823835230",
-      "apple_chart_rank": null,
-      "name": "Deceived: The Daybell Story",
-      "artist": "KSL Podcasts",
-      "audience_tier": "family_co_listen",
-      "primary_genre": "True Crime",
-      "feed_host": "feed.cdnstream1.com",
       "pulls_count": 0,
       "episodes_transcribed": 0,
       "dai_vendors": [],
@@ -39963,26 +40626,6 @@
       "status": "cataloged"
     },
     {
-      "show_id": "apple:121493675",
-      "apple_chart_rank": null,
-      "name": "NPR News Now",
-      "artist": "NPR",
-      "audience_tier": "family_co_listen",
-      "primary_genre": "Daily News",
-      "feed_host": "feeds.npr.org",
-      "pulls_count": 0,
-      "episodes_transcribed": 0,
-      "dai_vendors": [],
-      "tracker_vendors": [],
-      "hop_count_max": 0,
-      "dynamic_splice_confirmed": false,
-      "ads_txt_found": false,
-      "ads_verified_count": 0,
-      "high_harm_count": 0,
-      "last_pulled_utc": "",
-      "status": "cataloged"
-    },
-    {
       "show_id": "apple:6838421011",
       "apple_chart_rank": null,
       "name": "Sleep Tight Stories - Bedtime Stories for Kids",
@@ -40003,26 +40646,6 @@
       "status": "cataloged"
     },
     {
-      "show_id": "apple:1645380849",
-      "apple_chart_rank": null,
-      "name": "Smart Money Happy Hour with Rachel Cruze and George Kamel",
-      "artist": "Ramsey Network",
-      "audience_tier": "family_co_listen",
-      "primary_genre": "Entertainment News",
-      "feed_host": "feeds.megaphone.fm",
-      "pulls_count": 0,
-      "episodes_transcribed": 0,
-      "dai_vendors": [],
-      "tracker_vendors": [],
-      "hop_count_max": 0,
-      "dynamic_splice_confirmed": false,
-      "ads_txt_found": false,
-      "ads_verified_count": 0,
-      "high_harm_count": 0,
-      "last_pulled_utc": "",
-      "status": "cataloged"
-    },
-    {
       "show_id": "apple:1498106610",
       "apple_chart_rank": null,
       "name": "The Clay Travis and Buck Sexton Show",
@@ -40030,46 +40653,6 @@
       "audience_tier": "family_co_listen",
       "primary_genre": "Daily News",
       "feed_host": "www.omnycontent.com",
-      "pulls_count": 0,
-      "episodes_transcribed": 0,
-      "dai_vendors": [],
-      "tracker_vendors": [],
-      "hop_count_max": 0,
-      "dynamic_splice_confirmed": false,
-      "ads_txt_found": false,
-      "ads_verified_count": 0,
-      "high_harm_count": 0,
-      "last_pulled_utc": "",
-      "status": "cataloged"
-    },
-    {
-      "show_id": "apple:1896738082",
-      "apple_chart_rank": null,
-      "name": "The First Wife: John Meehan's Reign of Terror",
-      "artist": "Audible Original",
-      "audience_tier": "family_co_listen",
-      "primary_genre": "True Crime",
-      "feed_host": "rss.art19.com",
-      "pulls_count": 0,
-      "episodes_transcribed": 0,
-      "dai_vendors": [],
-      "tracker_vendors": [],
-      "hop_count_max": 0,
-      "dynamic_splice_confirmed": false,
-      "ads_txt_found": false,
-      "ads_verified_count": 0,
-      "high_harm_count": 0,
-      "last_pulled_utc": "",
-      "status": "cataloged"
-    },
-    {
-      "show_id": "apple:6843000375",
-      "apple_chart_rank": null,
-      "name": "The Jeweler",
-      "artist": "NBC News",
-      "audience_tier": "family_co_listen",
-      "primary_genre": "True Crime",
-      "feed_host": "feeds.simplecast.com",
       "pulls_count": 0,
       "episodes_transcribed": 0,
       "dai_vendors": [],
@@ -40106,7 +40689,7 @@
   "measured_zeros": [
     {
       "surface": "Shows with zero verified ads in current Colorado pulls",
-      "statement": "143 of 334 audited shows had 0 verified commercial ads inserted during these Colorado residential pulls. Public radio and subscription-backed shows frequently serve sponsor-free audio or house promos; DAI-enabled feeds may serve different ads on subsequent pulls."
+      "statement": "144 of 340 audited shows had 0 verified commercial ads inserted during these Colorado residential pulls. Public radio and subscription-backed shows frequently serve sponsor-free audio or house promos; DAI-enabled feeds may serve different ads on subsequent pulls."
     }
   ],
   "labels": {
@@ -40114,9 +40697,9 @@
     "scope_note": "KidAdLens audits ranked US Kids & Family podcasts as a strictly isolated third measurement plane. Episodes are pulled over Colorado residential egress, tracing every HTTP redirect hop, DAI server, measurement prefix tracker, and publisher ads.txt file. Audio is transcribed on CPU (Parakeet TDT) and verified on open-weights Dual-GPU models. Nothing here mixes with mobile kids’ app seals or 13+ social captures.",
     "chart_eyebrow": "Podcast Ad-Tech Supply Chain",
     "chart_title": "Dynamic Ad Insertion (DAI) & hosting servers observed across kids’ podcast pulls",
-    "chart_sub": "Share of 701 Colorado episode pulls routed through each DAI or hosting vendor. 40 episodes showed cryptographic byte differences on immediate paired re-pulls, proving server-side dynamic ad insertion.",
+    "chart_sub": "Share of 712 Colorado episode pulls routed through each DAI or hosting vendor. 42 episodes showed cryptographic byte differences on immediate paired re-pulls, proving server-side dynamic ad insertion.",
     "chart_footer": "Source: KidAdLens CU Boulder Kids’ Podcasts DAI Audit (Colorado residential egress). Observed HTTP redirect hops & audio pulls only — no individual listener data.",
-    "cards_empty": "No corroborated commercial audio ad clips have cleared the >=2-plane gate across 334 audited shows and 701 Colorado residential episode pulls (701 transcribed) yet. DAI vendor chains, redirect hops, and paired dynamic-splice proofs are published in the ledger below.",
+    "cards_empty": "No corroborated commercial audio ad clips have cleared the >=2-plane gate across 340 audited shows and 712 Colorado residential episode pulls (712 transcribed) yet. DAI vendor chains, redirect hops, and paired dynamic-splice proofs are published in the ledger below.",
     "zeros_note": "Measured zeros are published explicitly with exact denominators. DAI rotates creatives dynamically across time and geography."
   }
 }
