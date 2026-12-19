@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-datasets-manifest/1",
-  "generated_utc": "2026-12-19T18:18:37Z",
+  "generated_utc": "2026-12-19T20:20:44Z",
   "privacy_boundary": "No individual impression data are released. Like Pew Research Center's public-use files, KidAdLens withholds raw impression logs, device traces, and personally identifiable records—publishing only verified aggregate app-, creative-, network-, and auction-level datasets ready for independent replication.",
   "codebook": "datasets/kidadlens_codebook.md",
   "citation_bib": "datasets/kidadlens_citation.bib",
@@ -14,10 +14,10 @@
       "row_count": 570,
       "csv": "datasets/kidadlens_verified_findings.csv",
       "json": "datasets/kidadlens_verified_findings.json",
-      "csv_bytes": 189534,
-      "json_bytes": 478555,
-      "csv_sha256": "47bdf1ba70989e82",
-      "json_sha256": "6838b77d356a329d"
+      "csv_bytes": 189599,
+      "json_bytes": 478620,
+      "csv_sha256": "2fa6cc1e0603fdd9",
+      "json_sha256": "bf8bdfda78c35a67"
     },
     {
       "id": "kidadlens_app_store_scores",
@@ -27,10 +27,10 @@
       "row_count": 812,
       "csv": "datasets/kidadlens_app_store_scores.csv",
       "json": "datasets/kidadlens_app_store_scores.json",
-      "csv_bytes": 127188,
-      "json_bytes": 530709,
-      "csv_sha256": "9b10de39ab5447c2",
-      "json_sha256": "8726549841264364"
+      "csv_bytes": 127189,
+      "json_bytes": 530710,
+      "csv_sha256": "cdaea6098286ec95",
+      "json_sha256": "bdfebf1796007ebf"
     },
     {
       "id": "kidadlens_ad_economy_summary",
@@ -43,20 +43,20 @@
       "csv_bytes": 880,
       "json_bytes": 4197,
       "csv_sha256": "f405ea69950ed186",
-      "json_sha256": "560599b3d7fa34d6"
+      "json_sha256": "87b3b1d0f742dc2a"
     },
     {
       "id": "kidadlens_coppa_network_paths",
       "title": "COPPA Child-Safety Signal & Per-Ad Programmatic Supply Paths (IAB schain)",
       "description": "Verified app-to-mediation-to-exchange-to-DSP supply chains for every confirmed inappropriate ad, enriched with IAB app-ads.txt / sellers.json verification, buyer seat IDs, CDN/tracker hosts, and explicit S2S opacity flags (complete=0).",
       "unit_of_analysis": "Unique verified delivery path (aggregate occurrence count; no individual session logs)",
-      "row_count": 1974,
+      "row_count": 1977,
       "csv": "datasets/kidadlens_coppa_network_paths.csv",
       "json": "datasets/kidadlens_coppa_network_paths.json",
-      "csv_bytes": 1766231,
-      "json_bytes": 3204925,
-      "csv_sha256": "10a373975a0f2e8d",
-      "json_sha256": "05f1226ab884091d"
+      "csv_bytes": 1768772,
+      "json_bytes": 3209658,
+      "csv_sha256": "1a56e617e24a42aa",
+      "json_sha256": "8e45a710b23b456d"
     },
     {
       "id": "kidadlens_frontier_cpm_signals",
@@ -68,8 +68,8 @@
       "json": "datasets/kidadlens_frontier_cpm_signals.json",
       "csv_bytes": 1000,
       "json_bytes": 3680,
-      "csv_sha256": "498ea4c1b2469297",
-      "json_sha256": "708f071d64b04587"
+      "csv_sha256": "7167456b3e5b5e23",
+      "json_sha256": "c73c6770f0455b67"
     },
     {
       "id": "kidadlens_frontier_consent_rates",
@@ -81,8 +81,8 @@
       "json": "datasets/kidadlens_frontier_consent_rates.json",
       "csv_bytes": 511,
       "json_bytes": 2525,
-      "csv_sha256": "60993e63fa0eb5cd",
-      "json_sha256": "9e2e441bef715f5e"
+      "csv_sha256": "3289611a9e901619",
+      "json_sha256": "77dc18878090d61b"
     },
     {
       "id": "kidadlens_frontier_colorado_gpc",
@@ -92,10 +92,10 @@
       "row_count": 464,
       "csv": "datasets/kidadlens_frontier_colorado_gpc.csv",
       "json": "datasets/kidadlens_frontier_colorado_gpc.json",
-      "csv_bytes": 47377,
-      "json_bytes": 182209,
-      "csv_sha256": "9b68c628ddee5794",
-      "json_sha256": "5a795c608dfb2bfa"
+      "csv_bytes": 47376,
+      "json_bytes": 182208,
+      "csv_sha256": "e5e66d4c1ff28169",
+      "json_sha256": "c1af4cd27f5e9cf6"
     },
     {
       "id": "kidadlens_frontier_identity_assertions",
@@ -107,8 +107,8 @@
       "json": "datasets/kidadlens_frontier_identity_assertions.json",
       "csv_bytes": 2612,
       "json_bytes": 8466,
-      "csv_sha256": "c1b09b466ab9c3fd",
-      "json_sha256": "b9488d7b8a3fe3a2"
+      "csv_sha256": "ecf8671d1eaeea22",
+      "json_sha256": "d5832c7083e01791"
     },
     {
       "id": "kidadlens_frontier_adtech_asns",
@@ -120,8 +120,8 @@
       "json": "datasets/kidadlens_frontier_adtech_asns.json",
       "csv_bytes": 8180,
       "json_bytes": 27792,
-      "csv_sha256": "1d24fb770e3e7abd",
-      "json_sha256": "5b4296eb07b7543a"
+      "csv_sha256": "cb62b760d75567b1",
+      "json_sha256": "36bf30eb731f85e8"
     },
     {
       "id": "kidadlens_frontier_deceptive_ux",
@@ -133,8 +133,8 @@
       "json": "datasets/kidadlens_frontier_deceptive_ux.json",
       "csv_bytes": 6367,
       "json_bytes": 15303,
-      "csv_sha256": "eab0387f4dff7f84",
-      "json_sha256": "398b0ad82c89342b"
+      "csv_sha256": "96bde2b3a3520aa5",
+      "json_sha256": "9e70ae33753a754a"
     },
     {
       "id": "kidadlens_podcast_dai_ledger",
@@ -147,7 +147,7 @@
       "csv_bytes": 66782,
       "json_bytes": 223588,
       "csv_sha256": "bde0fdd489939527",
-      "json_sha256": "bf0e3fab663da003"
+      "json_sha256": "57f365e7e3c9e607"
     },
     {
       "id": "kidadlens_social_observations",
@@ -159,8 +159,8 @@
       "json": "datasets/kidadlens_social_observations.json",
       "csv_bytes": 381,
       "json_bytes": 1675,
-      "csv_sha256": "5308357ab37f18e5",
-      "json_sha256": "ad52b89d920dbfa9"
+      "csv_sha256": "842eb2a8c3f086fe",
+      "json_sha256": "98cc36df19d87c41"
     }
   ]
 }
