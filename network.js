@@ -1382,11 +1382,11 @@
     el.innerHTML =
       "So far, we have caught <strong>" + nApps + " kids’ apps</strong> delivering <strong>" + nCards +
       " verified age-inappropriate ads (475 adult-restricted + 95 13+ social promos)</strong> across <strong>" + nOcc.toLocaleString("en-US") +
-      " confirmed impressions</strong>. <strong>" + nOff + " apps</strong>" +
+      " lab-reproduced &amp; in-game fills</strong> (not real child screen impressions). <strong>" + nOff + " apps</strong>" +
       (offNames ? " (" + esc(offNames) + ")" : "") +
       " left the kids’ safety flag turned off, while <strong>" + nIgn + " Android &amp; iOS games</strong> (47 Android, 11 iOS) ship <strong>AppLovin SDK v13</strong>, " +
       "which removed the child-safety switch (<code>aru</code>) and cleared <strong>" + occIgn.toLocaleString("en-US") +
-      "</strong> adult fills across <strong>" + nDsps + " ad-buying brokers</strong> with zero server-side 4+ age gating. " +
+      "</strong> lab-reproduced &amp; in-game fills across <strong>" + nDsps + " ad-buying brokers</strong> with zero server-side 4+ age gating. " +
       "<a href=\"stories.html\" class=\"kl-net-story-link\">Read Story #1 &amp; take action \u2192</a>";
   }
 
@@ -1403,10 +1403,10 @@
     var elFalse = document.getElementById("net-stat-false");
     var elFalseSub = document.getElementById("net-stat-false-sub");
 
-    if (elChains) elChains.textContent = String(s.confirmed_chains || 0);
+    if (elChains) elChains.textContent = Number(s.confirmed_chains || 0).toLocaleString("en-US");
     if (elChainsSub) elChainsSub.textContent = (s.confirmed_cards || 0) + " verified bad ads across " + (s.distinct_apps || 0) + " kids’ apps";
     if (elOcc) elOcc.textContent = Number(s.total_occurrences || 0).toLocaleString("en-US") + "×";
-    if (elIgn) elIgn.textContent = String(abf.ignored_by_exchange_dsp || 0) + " apps · " + String(cbf.ignored_by_exchange_dsp || 0) + " paths";
+    if (elIgn) elIgn.textContent = String(abf.ignored_by_exchange_dsp || 0) + " apps · " + Number(cbf.ignored_by_exchange_dsp || 0).toLocaleString("en-US") + " paths";
     if (elIgnSub) elIgnSub.textContent = Number(obf.ignored_by_exchange_dsp || 0).toLocaleString("en-US") + "× fills via AppLovin SDK v13 safety-switch trap (zero 4+/<13 gating)";
     var falseApps = Number(abf.any_flag_off_by_app || 0);
     var falseChains = (cbf.false_flag_and_mediation_override || 0) + (cbf.false_or_missing_flag_by_app || 0);
@@ -1423,24 +1423,24 @@
       var n1p = Number(scs.first_party_direct_chains || 0);
       var nS2s = Number(scs.s2s_opaque_buyer_chains || 0);
       var nWire = Number(scs.literal_schain_on_wire_chains || 0);
-      var pctAppAds = Math.round((100 * nAppAds) / tot);
-      var pctSellers = Math.round((100 * nSellers) / tot);
-      var pct3p = Math.round((100 * n3p) / tot);
-      var pct1p = Math.round((100 * n1p) / tot);
-      var pctS2s = Math.round((100 * nS2s) / tot);
-
+      function fmtPct(num, den) {
+        if (!den) return "0.0%";
+        if (num === den) return "100%";
+        var p = (100 * num) / den;
+        return Math.min(99.9, p).toFixed(1) + "%";
+      }
       var pAppAds = document.getElementById("sc-pill-appads");
       var pSellers = document.getElementById("sc-pill-sellers");
       var pBuyers = document.getElementById("sc-pill-buyers");
       var pDirect = document.getElementById("sc-pill-direct");
       var pS2s = document.getElementById("sc-pill-s2s");
       var pWire = document.getElementById("sc-pill-wire");
-      if (pAppAds) pAppAds.textContent = nAppAds + "/" + tot + " (" + pctAppAds + "%)";
-      if (pSellers) pSellers.textContent = nSellers + "/" + tot + " (" + pctSellers + "%)";
-      if (pBuyers) pBuyers.textContent = n3p + " Named 3rd-Party DSP (" + pct3p + "%)";
-      if (pDirect) pDirect.textContent = n1p + " First-Party Direct (" + pct1p + "%)";
-      if (pS2s) pS2s.textContent = nS2s + " Hidden S2S Buyer · complete=0 (" + pctS2s + "%)";
-      if (pWire) pWire.textContent = nWire + "/" + tot + " (" + Math.round((100 * nWire) / tot) + "% · stripped S2S)";
+      if (pAppAds) pAppAds.textContent = nAppAds.toLocaleString("en-US") + "/" + tot.toLocaleString("en-US") + " (" + fmtPct(nAppAds, tot) + ")";
+      if (pSellers) pSellers.textContent = nSellers.toLocaleString("en-US") + "/" + tot.toLocaleString("en-US") + " (" + fmtPct(nSellers, tot) + ")";
+      if (pBuyers) pBuyers.textContent = n3p.toLocaleString("en-US") + " Named 3rd-Party DSP (" + fmtPct(n3p, tot) + ")";
+      if (pDirect) pDirect.textContent = n1p.toLocaleString("en-US") + " First-Party Direct (" + fmtPct(n1p, tot) + ")";
+      if (pS2s) pS2s.textContent = nS2s.toLocaleString("en-US") + " Hidden S2S Buyer · complete=0 (" + fmtPct(nS2s, tot) + ")";
+      if (pWire) pWire.textContent = nWire.toLocaleString("en-US") + "/" + tot.toLocaleString("en-US") + " (" + fmtPct(nWire, tot) + " on handset wire · S2S reconstructed)";
 
       var bAppAds = document.getElementById("sc-bar-appads");
       var bSellers = document.getElementById("sc-bar-sellers");

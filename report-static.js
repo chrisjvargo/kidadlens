@@ -1,11 +1,11 @@
 (function () {
   "use strict";
-  var form = document.getElementById("tip-form");
+  var form = document.getElementById("kl-tip-form") || document.getElementById("tip-form");
   if (!form) return;
   var fileInput = document.getElementById("tip-screenshot");
   var previewBox = document.getElementById("tip-preview");
   var previewImg = document.getElementById("tip-preview-img");
-  var removeBtn = document.getElementById("tip-remove-img");
+  var removeBtn = document.getElementById("tip-clear-file") || document.getElementById("tip-remove-img");
   var submitBtn = document.getElementById("tip-submit-btn");
   var receipt = document.getElementById("tip-receipt");
   var scrubbedBlobUrl = "";
@@ -92,7 +92,7 @@
     ev.preventDefault();
     var appName = ((document.getElementById("tip-app-name") || {}).value || "").trim();
     var platform = ((document.getElementById("tip-platform") || {}).value || "").trim();
-    var harm = ((document.getElementById("tip-harm") || {}).value || "").trim();
+    var harm = ((document.getElementById("tip-category") || document.getElementById("tip-harm") || {}).value || "").trim();
     var adv = ((document.getElementById("tip-advertiser") || {}).value || "").trim();
     var desc = ((document.getElementById("tip-description") || {}).value || "").trim();
     var email = ((document.getElementById("tip-email") || {}).value || "").trim();

@@ -11,6 +11,13 @@
   // Disclose static-mirror 1-click email subscription upfront before form submit
   var submitBtn = form.querySelector('button[type="submit"]');
   if (submitBtn) submitBtn.textContent = "Prepare 1-Click Alert Email (No Account Needed)";
+  var alH2 = signedOut ? signedOut.querySelector("h2") : null;
+  if (alH2) alH2.textContent = "Subscribe to Parent Email Alerts (No Account Needed)";
+  document.querySelectorAll(".kl-check-list li").forEach(function (li) {
+    if (li.textContent && li.textContent.indexOf("15-minute") >= 0) {
+      li.innerHTML = "<strong>No accounts or passwords:</strong> Subscribe and unsubscribe anytime by email to kidadlens@colorado.edu.";
+    }
+  });
   if (!document.getElementById("kl-static-alerts-note")) {
     var note = document.createElement("p");
     note.id = "kl-static-alerts-note";
@@ -31,7 +38,7 @@
     var wEl = form.querySelector('input[name*="watch"], input[id*="watch"], textarea[id*="watch"]');
     if (wEl) watched = (wEl.value || "").trim();
     var pace = "";
-    var paceEl = form.querySelector('input[type="radio"]:checked, select[id*="pace"], select[name*="pace"], select[id*="freq"]');
+    var paceEl = form.querySelector('#login-cadence, select[name="cadence"], input[type="radio"]:checked, select[id*="pace"], select[name*="pace"], select[id*="freq"]');
     if (paceEl) pace = (paceEl.value || (paceEl.closest("label") && paceEl.closest("label").innerText) || "").trim();
 
     var lines = [

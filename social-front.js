@@ -357,8 +357,10 @@
       var li = el("li");
       li.appendChild(el("strong", null, f.title));
       li.appendChild(el("p", "kl-mb-1", f.plain_language));
+      var platLbl = f.platform === "tiktok" ? "TikTok (Android APK)" : (f.platform === "instagram" ? "Instagram (Android APK)" : String(f.platform || ""));
       var row = el("div", "kl-label-row");
-      row.appendChild(el("span", "kl-badge", d.labels.tiers[f.evidence_tier] || d.labels.static_note));
+      row.appendChild(el("span", "kl-badge kl-badge--colisten", platLbl));
+      row.appendChild(el("span", "kl-badge kl-badge--neutral", d.labels.tiers[f.evidence_tier] || d.labels.static_note));
       row.appendChild(el("span", "kl-note-caption", f.statute_hook));
       li.appendChild(row);
       list.appendChild(li);

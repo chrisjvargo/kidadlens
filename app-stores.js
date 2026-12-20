@@ -217,7 +217,7 @@
         '<div><a href="safe-apps.html" class="as-kpi-link" title="View all Safe Apps"><span class="as-kpi-val is-green">' + esc(tierCounts.verified_safe || 0) + '</span><span class="as-kpi-lbl">Safe Apps ↗</span></a></div>' +
         '<div><span class="as-kpi-val is-red">' + esc(tierCounts.critical || 0) + '</span><span class="as-kpi-lbl">Critical</span></div>' +
         '<div><span class="as-kpi-val is-amber">' + esc(tierCounts.caution || 0) + '</span><span class="as-kpi-lbl">Caution</span></div>' +
-        '<div><span class="as-kpi-val">' + esc(st.median_sdks) + '</span><span class="as-kpi-lbl">Median SDKs</span></div>' +
+        '<div><span class="as-kpi-val">' + esc(st.median_sdks) + '</span><span class="as-kpi-lbl">Ad & Tracking Tools (Median)</span></div>' +
       '</div>';
   }
 
@@ -632,6 +632,29 @@
           ? '<div style="margin-top:0.45rem;font-size:0.82rem;color:#334155;"><strong>Why ' + esc(a.sc) + '/100?</strong> 55% Ads Tested (' + (a.cr_sc != null ? esc(a.cr_sc) + '/100' : 'pending') + ' — any verified adult ad caps this score) + 45% Kids’ Privacy / COPPA (' + (a.cp_sc != null ? esc(a.cp_sc) + '/100' : 'pending') + ').</div>'
           : '';
         var fireNote = '<div style="margin-top:0.45rem;font-size:0.8rem;color:#475569;"><strong>Using an Amazon Fire Tablet?</strong> Fire OS runs Android-based apps; check the Android score as an early warning and manage access in <em>Amazon Parent Dashboard</em>.</div>';
+        var saferAltsHtml = "";
+        if (!a.safe && DATA && Array.isArray(DATA.apps)) {
+          var sameGenre = String(a.genre || "").toLowerCase();
+          var alts = DATA.apps.filter(function (x) {
+            if (x.id === a.id && x.p === a.p) return false;
+            return x.safe || x.tier === "verified_safe" || (x.tier === "clean_so_far" && x.p === a.p && (x.sc || 0) >= 70);
+          });
+          alts.sort(function (u, v) {
+            var uSameP = u.p === a.p ? 0 : 1, vSameP = v.p === a.p ? 0 : 1;
+            var uSameG = (sameGenre && String(u.genre || "").toLowerCase() === sameGenre) ? 0 : 1;
+            var vSameG = (sameGenre && String(v.genre || "").toLowerCase() === sameGenre) ? 0 : 1;
+            var uSafe = u.safe ? 0 : 1, vSafe = v.safe ? 0 : 1;
+            return (uSameP - vSameP) || (uSameG - vSameG) || (uSafe - vSafe) || ((v.sc || 0) - (u.sc || 0));
+          });
+          var topAlts = alts.slice(0, 3);
+          if (topAlts.length) {
+            saferAltsHtml = '<div style="margin-top:0.55rem;padding:0.55rem 0.7rem;background:#f0fdf4;border:1px solid #bbf7d0;border-radius:6px;font-size:0.82rem;color:#14532d;"><strong>Closest safer options (' + (a.p === "ios" ? "iPhone/iPad — clean so far, iOS certification underway" : "Android") + '):</strong> ' +
+              topAlts.map(function (x) {
+                var lbl = x.safe ? "Verified Safe" : ("Clean so far · " + x.sc + "/100 (in testing)");
+                return '<a href="app-stores.html?app=' + encodeURIComponent(x.id) + '" style="color:#065f46;font-weight:700;">' + esc(x.n) + '</a> <span style="color:#475569;">(' + esc(lbl) + ')</span>';
+              }).join(" · ") + '</div>';
+          }
+        }
         var topCtas = (!a.safe)
           ? '<div class="kl-btn-row" style="margin-top:0.65rem;">' +
               '<a class="kl-btn-gold" href="safe-apps.html">Try Verified Safe Kids’ Apps Instead →</a>' +
@@ -641,7 +664,7 @@
         return '<div class="as-dr-section" style="background:' + vBg + ';border:1px solid ' + vBd + ';border-left:4px solid ' + vBd + ';border-radius:8px;padding:0.85rem 0.95rem;margin-bottom:0.85rem;">' +
           '<div style="font-weight:800;font-size:1rem;color:#111214;">' + esc(vHead) + '</div>' +
           '<p style="margin:0.25rem 0 0;font-size:0.88rem;color:#1e293b;">' + esc(vCopy) + '</p>' +
-          whyScore + sibWarn + fireNote + topCtas +
+          whyScore + sibWarn + saferAltsHtml + fireNote + topCtas +
         '</div>';
       })() +
       '<div class="as-dr-section">' +

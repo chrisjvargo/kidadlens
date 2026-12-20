@@ -133,14 +133,14 @@
           <p class="kl-muted">Snapshot version: <strong id="ds-version-tag">v2026-12-20</strong> · Full 64-character SHA-256 digests in <a href="datasets/manifest.json"><code>datasets/manifest.json</code></a> · Complete column dictionary in <a href="datasets/kidadlens_codebook.md"><code>kidadlens_codebook.md</code></a>.</p>
         </div>
         <p class="kl-citation-apa"><strong>APA 7:</strong> Vargo, C. J., &amp; Rahman, M. S. (2026). <em>KidAdLens Public Children’s Advertising &amp; COPPA Audit Datasets</em> (Version 2026-12-20) [Data set]. University of Colorado Boulder, College of Communication, Media, Design and Information. https://chrisjvargo.com/kidadlens/datasets.html (CC BY 4.0)</p>
-        <pre class="kl-code-block">@dataset{vargo_rahman_2026_kidadlens,
+        <pre class="kl-code-block">@misc{vargo_rahman_2026_kidadlens,
   author    = {Vargo, Christopher J. and Rahman, Md Shahedur},
   title     = {KidAdLens Public Children's Advertising and COPPA Audit Datasets},
   year      = {2026},
   version   = {v2026-12-20},
   publisher = {University of Colorado Boulder, CMDI / APRD},
   license   = {CC-BY-4.0},
-  url       = {https://chrisjvargo.com/kidadlens/datasets.html},
+  howpublished = {\url{https://chrisjvargo.com/kidadlens/datasets.html}},
   note      = {Full 64-char SHA-256 digests published at datasets/manifest.json}
 }</pre>
       </div>
@@ -219,14 +219,21 @@
               </td>
             </tr>
             <tr>
-              <td><strong>Deep Measurement Expansion — Multi-Hop Privacy &amp; Identity Assertions</strong><br /><span class="kl-td-sub">Aggregate GDPR/TCF/GPP signal rates (<span data-kl-ds-count="kidadlens_frontier_consent_rates">live</span>) &amp; OpenRTB <code>atype</code> / <code>mm</code> assertions on clean probes (<span data-kl-ds-count="kidadlens_frontier_identity_assertions">live</span>)</span></td>
-              <td>Protocol / code aggregate</td>
+              <td><strong>Deep Measurement Expansion — Consent Signal Rates (GDPR / TCF / GPP)</strong><br /><span class="kl-td-sub">Aggregate privacy-string emission &amp; parsing rates (<span data-kl-ds-count="kidadlens_frontier_consent_rates">live</span>)</span></td>
+              <td>Protocol aggregate</td>
               <td>Zero raw or hashed IDs</td>
               <td class="kl-dl-cell">
-                <a class="kl-dl-pill" href="datasets/kidadlens_frontier_consent_rates.csv" download>Consent CSV</a>
-                <a class="kl-dl-pill" href="datasets/kidadlens_frontier_consent_rates.json" download>Consent JSON</a>
-                <a class="kl-dl-pill" href="datasets/kidadlens_frontier_identity_assertions.csv" download>Identity CSV</a>
-                <a class="kl-dl-pill" href="datasets/kidadlens_frontier_identity_assertions.json" download>Identity JSON</a>
+                <a class="kl-dl-pill" href="datasets/kidadlens_frontier_consent_rates.csv" download>CSV</a>
+                <a class="kl-dl-pill" href="datasets/kidadlens_frontier_consent_rates.json" download>JSON</a>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Deep Measurement Expansion — OpenRTB Identity Assertions (<code>atype</code> / <code>mm</code>)</strong><br /><span class="kl-td-sub">Clean-probe identity assertion rates across mobile &amp; web (<span data-kl-ds-count="kidadlens_frontier_identity_assertions">live</span>)</span></td>
+              <td>Code aggregate</td>
+              <td>Zero raw or hashed IDs</td>
+              <td class="kl-dl-cell">
+                <a class="kl-dl-pill" href="datasets/kidadlens_frontier_identity_assertions.csv" download>CSV</a>
+                <a class="kl-dl-pill" href="datasets/kidadlens_frontier_identity_assertions.json" download>JSON</a>
               </td>
             </tr>
             <tr>
@@ -264,6 +271,24 @@
                 <a class="kl-dl-pill" href="datasets/kidadlens_social_observations.csv" download>CSV</a>
                 <a class="kl-dl-pill" href="datasets/kidadlens_social_observations.json" download>JSON</a>
                 <a class="kl-dl-pill" href="data/social_feed.json" download>Cards JSON</a>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>Kids’ &amp; Family Podcasts — Verified Audio Ad Clips (Flat Table)</strong><br /><span class="kl-td-sub">Clip-level corroborated audio ads stratified by <code>direct_kids</code> vs <code>family_co_listen</code></span></td>
+              <td>Verified audio ad clip</td>
+              <td>Stratified audio plane</td>
+              <td class="kl-dl-cell">
+                <a class="kl-dl-pill" href="datasets/kidadlens_podcast_ad_clips.csv" download>CSV</a>
+                <a class="kl-dl-pill" href="datasets/kidadlens_podcast_ad_clips.json" download>JSON</a>
+              </td>
+            </tr>
+            <tr>
+              <td><strong>13+ Social Platform Observations — Ad Cards &amp; Static Code Findings (Flat Table)</strong><br /><span class="kl-td-sub">Unique verified 13+ lab ad placements and static APK COPPA findings (isolated from kids’ apps)</span></td>
+              <td>Ad placement / code finding</td>
+              <td>13+ lab account only</td>
+              <td class="kl-dl-cell">
+                <a class="kl-dl-pill" href="datasets/kidadlens_social_ad_cards.csv" download>CSV</a>
+                <a class="kl-dl-pill" href="datasets/kidadlens_social_ad_cards.json" download>JSON</a>
               </td>
             </tr>
           </tbody>

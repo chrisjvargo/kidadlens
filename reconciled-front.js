@@ -286,7 +286,7 @@
         domBtns.push(
           '<button class="kl-pill' + (STATE.domain === d.id ? " is-active" : "") + '" data-domain="' + esc(d.id) + '">' +
             '<span class="kl-tone-dot tone-' + esc(d.tone) + '" aria-hidden="true"></span>' +
-            esc(d.short_label || d.label) +
+            esc((d.domain_id === "social" ? "13+ Social App Promos" : (d.short_label || d.label))) +
             ' <span class="kl-pill-ct">' + esc(d.count) + '</span>' +
           '</button>'
         );
@@ -365,49 +365,51 @@
     if (!grid) return;
     var filtered = ALL_CARDS.filter(matchesState);
     if (STATE.domain === "all" && STATE.channel === "all" && STATE.issue === "all" && !STATE.query) {
-      var buckets = {};
-      var order = [];
-      filtered.forEach(function (c) {
-        var a0 = (c.apps && c.apps[0] && (c.apps[0].app_title || c.apps[0].store_id)) || "other";
-        var key = a0 + "|" + (cardAdv(c).brand || "");
-        if (!buckets[key]) { buckets[key] = []; order.push(key); }
-        buckets[key].push(c);
-      });
-      var interleaved = [];
-      var more = true;
-      var roundIdx = 0;
-      while (more) {
-        more = false;
-        for (var oi = 0; oi < order.length; oi++) {
-          var arr = buckets[order[oi]];
-          if (roundIdx < arr.length) {
-            interleaved.push(arr[roundIdx]);
-            more = true;
-          }
-        }
-        roundIdx++;
+      var hashId = (window.location.hash || "").indexOf("#card-") === 0 ? decodeURIComponent(window.location.hash.slice(6)) : "";
+      var featured = [];
+      var usedIds = {};
+      var usedApps = {};
+      var usedBrands = {};
+      function addIfNew(c) {
+        if (!c || usedIds[c.card_id]) return false;
+        usedIds[c.card_id] = true;
+        featured.push(c);
+        var a0 = (c.apps && c.apps[0] && (c.apps[0].app_title || c.apps[0].store_id)) || "";
+        var b0 = (cardAdv(c).brand || "").toLowerCase();
+        if (a0) usedApps[a0] = (usedApps[a0] || 0) + 1;
+        if (b0) usedBrands[b0] = (usedBrands[b0] || 0) + 1;
+        return true;
       }
-      filtered = interleaved;
+      if (hashId) {
+        var target = filtered.find(function (c) { return c.card_id === hashId; });
+        if (target) addIfNew(target);
+      }
+      filtered.filter(function (c) { return c.capture_channel === "virtualized_in_game"; }).forEach(function (c) {
+        if (featured.length >= 4) return;
+        var a0 = (c.apps && c.apps[0] && (c.apps[0].app_title || c.apps[0].store_id)) || "";
+        var b0 = (cardAdv(c).brand || "").toLowerCase();
+        if (!usedApps[a0] && !usedBrands[b0]) addIfNew(c);
+      });
+      ["KI-002", "KI-003"].forEach(function (ki) {
+        var hit = filtered.find(function (c) { return c.known_issue_id === ki && !usedIds[c.card_id]; });
+        if (hit) addIfNew(hit);
+      });
+      ["alcohol", "finance", "adult", "gambling", "social"].forEach(function (dom) {
+        var hit = filtered.find(function (c) {
+          var b0 = (cardAdv(c).brand || "").toLowerCase();
+          return cardHarm(c).domain_id === dom && !usedIds[c.card_id] && !usedBrands[b0];
+        });
+        if (hit) addIfNew(hit);
+      });
+      filtered.forEach(function (c) {
+        if (featured.length >= 12) return;
+        var a0 = (c.apps && c.apps[0] && (c.apps[0].app_title || c.apps[0].store_id)) || "";
+        var b0 = (cardAdv(c).brand || "").toLowerCase();
+        if (!usedIds[c.card_id] && !usedApps[a0] && !usedBrands[b0]) addIfNew(c);
+      });
+      filtered.forEach(function (c) { if (!usedIds[c.card_id]) featured.push(c); });
+      filtered = featured;
     }
-
-    var countEl = document.getElementById("gallery-count");
-    if (countEl) {
-      countEl.textContent = filtered.length === ALL_CARDS.length
-        ? ALL_CARDS.length + " verified"
-        : filtered.length + " of " + ALL_CARDS.length + " shown";
-    }
-
-    if (!filtered.length) {
-      grid.innerHTML =
-        '<div class="kl-empty-state">' +
-          '<p>No verified ads match this combination of filters.</p>' +
-          '<button type="button" class="kl-pill is-active" id="kl-reset-filters">Reset filters</button>' +
-        '</div>';
-      var rBtn = document.getElementById("kl-reset-filters");
-      if (rBtn) rBtn.addEventListener("click", resetAllFilters);
-      return;
-    }
-
     var pageSlice = filtered.slice(0, VISIBLE_LIMIT);
     grid.innerHTML = pageSlice.map(renderCard).join("");
     var oldMore = document.getElementById("kl-gallery-more-wrap");
@@ -423,7 +425,7 @@
       btnMore.textContent = "Show 12 more verified ads (" + (filtered.length - pageSlice.length) + " remaining of " + filtered.length + ")";
       btnMore.addEventListener("click", function () {
         VISIBLE_LIMIT += 12;
-        renderGallery();
+        renderCards();
       });
       wrapMore.appendChild(btnMore);
       if (grid.parentNode) grid.parentNode.insertBefore(wrapMore, grid.nextSibling);
@@ -482,8 +484,8 @@
     }
 
     var elApps = document.getElementById("stat-apps");
-    if (elApps && prog && prog.overall) {
-      elApps.textContent = Number(prog.overall.apps_total || 1000).toLocaleString("en-US");
+    if (elApps && prog && prog.kpis && prog.kpis.apps_scored) {
+      elApps.textContent = Number(prog.kpis.apps_scored).toLocaleString("en-US");
     }
 
     var elCpm = document.getElementById("stat-cpm");

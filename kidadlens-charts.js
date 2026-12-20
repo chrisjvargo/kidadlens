@@ -394,13 +394,13 @@
     var ap = st.apple_app_store || {};
     var items = [
       {
-        label: "Google Play — Audience Audited",
+        label: "Google Play — Install-Weighted Share Scored",
         sub: fmtNum(gp.apps_scored || 150) + " of " + fmtNum(gp.apps_total || 494) + " core Android games scored",
         value: Number(gp.scored_audience_pct || 86.2),
         color: "#111111",
       },
       {
-        label: "Apple App Store — Audience Audited",
+        label: "Apple App Store — Rating-Weighted Share Scored",
         sub: fmtNum(ap.apps_scored || 196) + " of " + fmtNum(ap.apps_total || 324) + " core iOS games scored",
         value: Number(ap.scored_audience_pct || 78.1),
         color: "#565a5c",
@@ -424,7 +424,7 @@
     renderChartCard(el, {
       id: "chart-store-comparison",
       eyebrow: "App Store Ecosystem Health · Google Play vs. Apple",
-      title: "Audience-weighted kids’ app safety: Google Play " + Number(gp.audience_weighted_score || 53) + "/100 vs. Apple " + Number(ap.audience_weighted_score || 61) + "/100",
+      title: "Audited kids’ app safety scores: Google Play " + Number(gp.audience_weighted_score || 53) + "/100 (weighted) · Apple " + Number(ap.audience_weighted_score || 61) + "/100 (weighted)",
       subtitle: "Share of kids-eligible apps scored so far (17 adult 17+ titles excluded). Weighting units differ by store: Google Play installs est. vs. Apple rating counts.",
       innerSvg: built.svg,
       svgHeight: built.height,
@@ -445,7 +445,7 @@
     var items = [
       {
         label: "CO Install-Weighted Exposure Covered",
-        sub: "Install-weighted share (" + fmtNum(kp.co_apps_audited || ov.co_apps_audited || 1214) + " / " + fmtNum(kp.co_apps_eligible || ov.co_apps_eligible || 3001) + " = 40.5% of eligible apps)",
+        sub: "Install-weighted share (" + fmtNum(kp.co_apps_audited || ov.co_apps_audited || 1214) + " / " + fmtNum(kp.co_apps_eligible || ov.co_apps_eligible || 3000) + " = 40.5% of eligible apps)",
         value: Math.min(100, covPct),
         color: "#065f46",
       },
@@ -457,14 +457,14 @@
       },
       {
         label: "CO-Eligible Apps Byte-Verified",
-        sub: fmtNum(ov.apps_byte_verified_exhaustive || 1291) + " of " + fmtNum(kp.co_apps_eligible || ov.co_apps_eligible || 3001) + " CO-eligible apps @ 100% wire parity",
-        value: Math.min(100, Math.round(((ov.apps_byte_verified_exhaustive || 1291) / (kp.co_apps_eligible || ov.co_apps_eligible || 3001)) * 1000) / 10),
+        sub: fmtNum(ov.apps_byte_verified_exhaustive || 1291) + " of " + fmtNum(kp.co_apps_eligible || ov.co_apps_eligible || 3000) + " CO-eligible apps @ 100% wire parity",
+        value: Math.min(100, Math.round(((ov.apps_byte_verified_exhaustive || 1291) / (kp.co_apps_eligible || ov.co_apps_eligible || 3000)) * 1000) / 10),
         color: "#111111",
       },
       {
         label: "Deep COPPA Binary Audits",
-        sub: fmtNum(coppaDone) + " of " + fmtNum(kp.co_apps_eligible || ov.co_apps_eligible || 3001) + " CO-eligible apps (static SDK & flag audits)",
-        value: Math.min(100, Math.round((coppaDone / (kp.co_apps_eligible || ov.co_apps_eligible || 3001)) * 1000) / 10),
+        sub: fmtNum(coppaDone) + " of " + fmtNum(kp.co_apps_eligible || ov.co_apps_eligible || 3000) + " CO-eligible apps (static SDK & flag audits)",
+        value: Math.min(100, Math.round((coppaDone / (kp.co_apps_eligible || ov.co_apps_eligible || 3000)) * 1000) / 10),
         color: "#8d7334",
       },
     ];
@@ -722,7 +722,7 @@
       var pTxt = pVal < 0.001 ? "p<0.001*" : ("p=" + pVal.toFixed(3) + (sig ? "*" : " (n.s.)"));
       items.push({
         label: meta.label,
-        sub: trimLabel(meta.sub + " · " + pTxt, 40),
+        sub: meta.sub + " (" + pTxt + ")",
         rawLift: rawVal,
         ciLo: ciLo,
         ciHi: ciHi,
@@ -732,7 +732,7 @@
     });
     if (!items.length) return;
     var loBound = Math.min(-25, Math.min.apply(null, items.map(function (it) { return it.ciLo != null ? Math.max(-100, it.ciLo) : it.rawLift; })));
-    var hiBound = Math.max(25, Math.max.apply(null, items.map(function (it) { return it.ciHi != null ? Math.min(250, it.ciHi) : it.rawLift; })));
+    var hiBound = Math.max(25, Math.max.apply(null, items.map(function (it) { return it.ciHi != null ? Math.min(400, it.ciHi) : it.rawLift; })));
     var span = Math.max(40, hiBound - loBound);
     var plotX = 275, plotW = 420;
     function xPos(val) {
@@ -906,99 +906,73 @@
     });
   }
 
-  function renderFrontierDeceptiveUx(el, frontier) {
-    if (!frontier || !frontier.deceptive_ux_expansion) return;
-    var ux = frontier.deceptive_ux_expansion;
-    var th = (frontier.visualization_thresholds || {}).deceptive_ux_and_popunders || {};
-    var minN = Number(th.min_web_sites_or_events || 5);
-    var curSites = Number(ux.web_sites_audited || 0);
-    var curVer = Number(ux.verified_events || 0);
-    var curTot = Number(ux.total_events || 0);
-    var cba = ux.mobile_close_button_audits || {};
-    if (!th.ready) {
-      renderThresholdPendingCard(el, {
-        eyebrow: "Deceptive Ad UX & Pop-Unders · Auto-Activates at Threshold",
-        title: "Pop-unders, ad stacking, click shields, and deceptive close controls",
-        note: "Activates automatically once at least " + fmtNum(minN) + " sites or verified mobile/web UX checks populate.",
-        current: Math.max(curSites, curVer, curTot),
-        target: minN,
-        progressLabel: "Sites and verified UX checks collected",
-        progressText: fmtNum(Math.max(curSites, curVer, curTot)) + " / " + fmtNum(minN) + " checks",
-      });
-      return;
-    }
-
-    var byType = (ux.by_event_type || []).slice(0, 7);
-    var items = [];
-    byType.forEach(function (r) {
-      var ver = Number(r.verified_events || 0);
-      var stat = Number(r.static_events || 0);
-      var cnt = ver > 0 ? ver : stat;
+  function renderFrontierDeceptiveUx(el, fr) {
+    if (!fr || !fr.deceptive_ad_ux) return;
+    var ux = fr.deceptive_ad_ux;
+    var rows = ux.by_event_type || ux.rows || [];
+    if (!rows.length) return;
+    var plainMap = {
+      ad_stacking_overlap: "Stacked overlapping ad frames",
+      invisible_click_shield: "Invisible click-trap overlay",
+      tiny_close_target: "Tiny (<24dp) or hidden close button",
+      background_ad_timer: "Hidden background ad timer",
+      popunder_tabunder: "Hidden pop-under or tab-under",
+      forced_redirect: "Forced app-store redirect",
+      pixel_stuffed_iframe: "Hidden 1×1 ad frame",
+      auto_refresh_loop: "Rapid auto-refresh ad loop",
+      fullscreen_unclosable: "Unclosable full-screen ad",
+    };
+    var grouped = {};
+    var order = [];
+    rows.forEach(function (r) {
+      var plane = String(r.plane || "unknown");
+      var et = String(r.event_type || r.label || "other");
+      var key = plane + "::" + et;
+      var cnt = Number(r.count || r.events || r.verified_count || 0);
       if (cnt <= 0) return;
-      var tierTag = ver > 0
-        ? (stat > 0 ? "Verified runtime/DOM (+" + fmtNum(stat) + " static)" : "Verified runtime/DOM")
-        : "Wire / SDK indicator";
-      var plStr = (r.plane_labels || []).slice(0, 2).join(" · ");
-      items.push({
-        label: String(r.event_label || r.event_type || "UX signal").slice(0, 34),
-        sub: tierTag + (plStr ? " · " + plStr : ""),
-        value: cnt,
-        color: ver > 0 ? "#b42318" : "#8d7334",
-      });
+      if (!grouped[key]) {
+        var pShort = plane.indexOf("mobile") >= 0 ? "In-App Kids’ Games" : (plane.indexOf("kids") >= 0 ? "Kids’ Web Companion" : "Web Benchmark");
+        var lbl = plainMap[et] || String(r.event_label || et).replace(/_/g, " ");
+        if (lbl.length > 34) lbl = lbl.slice(0, 31).replace(/\s+\S*$/, "") + "…";
+        grouped[key] = { label: lbl, plane: pShort, tier: String(r.verification_tier || "runtime"), value: 0 };
+        order.push(key);
+      }
+      grouped[key].value += cnt;
     });
-
-    if (!items.length) {
-      var webCov = ux.web_coverage_by_plane || {};
-      Object.keys(webCov).forEach(function (pl) {
-        var c = webCov[pl] || {};
-        items.push({
-          label: String(c.plane_label || pl).slice(0, 34),
-          sub: fmtNum(c.active_click_probe_scans || 0) + " click probes · 0 pop-unders/stacking",
-          value: Number(c.distinct_sites || 0),
-          color: "#067647",
-        });
-      });
-    }
+    var items = order.map(function (k) {
+      var g = grouped[k];
+      return {
+        label: g.label,
+        sub: g.plane + (g.tier.indexOf("static") >= 0 ? " · static check" : " · runtime verified"),
+        value: g.value,
+        color: g.plane === "In-App Kids’ Games" ? "#b42318" : "#0277bd",
+      };
+    }).sort(function (a, b) { return b.value - a.value; }).slice(0, 8);
     if (!items.length) return;
-
-    var maxV = Math.max.apply(null, items.map(function (it) { return it.value; }).concat([1]));
-    var built = buildHorizontalBarsSvg(items, maxV * 1.25, function (v) { return fmtNum(v); });
-    var subParts = [
-      fmtNum(curVer) + " runtime/DOM-verified UX findings",
-      fmtNum(ux.static_indicator_events || 0) + " wire/SDK config indicators",
-      fmtNum(curSites) + " web sites probed (" + fmtNum(ux.web_active_click_probes || 0) + " active pop-under/tab-under probes)",
-    ];
-    if (Number(cba.total_audits || 0) > 0) {
-      subParts.push(
-        fmtNum(cba.total_audits) + " mobile close-button audits (" +
-        fmtNum(cba.hijacked_to_store_or_browser || 0) + " store/web hijacks, " +
-        fmtNum(cba.microscopic_close_under_24dp || 0) + " under 24dp)"
-      );
-    }
-    var sdkCfgs = ux.sdk_ux_configs || [];
-    if (sdkCfgs.length) {
-      var refCfg = sdkCfgs.find(function (c) { return c.config_key === "ad_refresh_ms"; }) || sdkCfgs[0];
-      var refDesc = refCfg.config_key === "ad_refresh_ms" && refCfg.median_value != null
-        ? refCfg.ad_sdk + " median ad_refresh_ms=" + fmtNum(refCfg.median_value) + "ms across " + fmtNum(refCfg.observations) + " mobile responses"
-        : refCfg.ad_sdk + " " + refCfg.config_key.replace(/_/g, " ") + " observed across " + fmtNum(refCfg.observations) + " mobile responses";
-      subParts.push("SDK timer baseline: " + refDesc + ".");
-    }
-    var headline = curVer > 0
-      ? "Verified deceptive ad UX, layering, and pop-under signals detected across audited targets"
-      : "Deceptive ad UX, pop-under, and SDK background-timer signals tracked across mobile and web audits";
-
+    var maxV = Math.max.apply(null, items.map(function (i) { return i.value; }).concat([1]));
+    var rowH = 52, topPad = 18, barX = 305, barMaxW = 390;
+    var svgH = topPad + items.length * rowH + 14;
+    var parts = [];
+    items.forEach(function (it, idx) {
+      var y = topPad + idx * rowH;
+      var w = Math.max(4, Math.round((it.value / maxV) * barMaxW));
+      parts.push('<text x="16" y="' + (y + 15) + '" font-size="13" font-weight="700" fill="#111214">' + esc(it.label) + '</text>');
+      parts.push('<text x="16" y="' + (y + 32) + '" font-size="11" fill="#475569">' + esc(it.sub) + '</text>');
+      parts.push('<rect x="' + barX + '" y="' + (y + 8) + '" width="' + barMaxW + '" height="20" rx="4" fill="#f1f5f9" />');
+      parts.push('<rect x="' + barX + '" y="' + (y + 8) + '" width="' + w + '" height="20" rx="4" fill="' + it.color + '" />');
+      parts.push('<text x="' + (barX + barMaxW + 10) + '" y="' + (y + 23) + '" font-size="12.5" font-weight="700" fill="#111214">' + fmtNum(it.value) + '</text>');
+    });
     renderChartCard(el, {
       id: "chart-frontier-deceptive-ux",
-      eyebrow: "Deceptive Ad UX, Pop-Unders & Click Manipulation · 4-Layer Audit",
-      title: headline,
-      subtitle: subParts.join(" · ") + " In-app mobile measurements are reported strictly separately from web probes; zero individual impression logs released.",
-      innerSvg: built.svg,
-      svgHeight: built.height,
-      csvHeaders: ["pattern_or_plane", "verification_tier_and_plane", "count"],
+      eyebrow: "Deceptive Ad Behavior · Strictly Separated by Plane",
+      title: "Verified deceptive ad layouts, click traps, and pop-unders",
+      subtitle: "Red = In-App Kids’ Games; Blue = Web Benchmark / Companion probes (never pooled across planes).",
+      innerSvg: parts.join(""),
+      svgHeight: svgH,
+      csvHeaders: ["pattern", "plane_and_tier", "events"],
       csvRows: items.map(function (it) { return [it.label, it.sub, it.value]; }),
     });
   }
-
   function hydrateDatasetRowCounts() {
     var badges = document.querySelectorAll("[data-kl-ds-count]");
     if (!badges.length) return;

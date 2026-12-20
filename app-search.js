@@ -130,8 +130,9 @@
       parts.forEach(function (part) {
         var pTokens = part.split(/[^a-z0-9]+/).filter(Boolean);
         for (var k = 0; k < apps.length; k++) {
+          var _nm = String(apps[k].n || "").toLowerCase();
           var ps = scoreMatch(apps[k], part, pTokens);
-          if (ps !== null) {
+          if (ps !== null && (ps <= 2 || pTokens.every(function (pt) { return _nm.indexOf(pt) >= 0; }))) {
             var pk = apps[k].p + ":" + apps[k].id;
             if (!seenPartKeys[pk] || ps < seenPartKeys[pk][0]) {
               seenPartKeys[pk] = [ps, apps[k]];
@@ -280,8 +281,8 @@
   function statusTextFor(app, localReq) {
     
     if (app && app.sc == null && app.sib && app.sib.sc != null) {
-      var sPlat = app.sib.p === "android" ? "Android" : "iOS";
-      return "Not yet scored here · " + sPlat + " scored " + app.sib.sc + "/100" + (app.sib.bad > 0 ? " (" + app.sib.bad + " harmful ad" + (app.sib.bad === 1 ? "" : "s") + ")" : "");
+      var sP = app.sib.p === "android" ? "Android" : "iOS";
+      return sP + ": " + app.sib.sc + "/100";
     }
     if (localReq) {
       return localReq.pos ? ("Queued #" + localReq.pos) : (localReq.label || "Queued for Audit");

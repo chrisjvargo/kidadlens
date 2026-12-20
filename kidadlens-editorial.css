@@ -8374,3 +8374,80 @@ main.kl-page-main {
   word-break: break-word;
   margin: 0.65rem 0 0;
 }
+
+
+
+.kl-hp-field {
+  display: none !important;
+  visibility: hidden !important;
+}
+.kl-mobile-menu-btn {
+  min-height: 44px;
+  min-width: 72px;
+  border: 1.5px solid var(--gold) !important;
+  background: #111214 !important;
+  color: #ffffff !important;
+  border-radius: 8px;
+}
+.kl-sr-link,
+.kl-sr-item {
+  flex-wrap: wrap !important;
+  gap: 0.4rem 0.6rem !important;
+}
+.kl-sr-meta {
+  flex: 1 1 160px !important;
+  min-width: 150px !important;
+}
+.kl-sr-badge {
+  white-space: nowrap;
+  flex-shrink: 0;
+  max-width: 100%;
+}
+.kl-sr-sib-note {
+  display: block;
+  margin-top: 2px;
+  font-size: 0.76rem;
+  font-weight: 700;
+  color: #991b1b;
+  white-space: normal;
+  line-height: 1.3;
+}
+.as-scorecard {
+  min-height: 0 !important;
+}
+@media (max-width: 768px) {
+  .ucb-unit-banner {
+    padding: 0.3rem 0 !important;
+  }
+  .ucb-site-title {
+    font-size: 1.12rem !important;
+    line-height: 1.15 !important;
+  }
+  .ucb-site-affiliation {
+    display: none !important;
+  }
+  .ucb-brand-links {
+    display: none !important;
+  }
+  .kl-ralphie-medallion {
+    margin: 18px auto 12px !important;
+    position: static !important;
+    transform: none !important;
+  }
+  .kl-story-switcher,
+  #story-switcher {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    overflow-x: auto !important;
+    -webkit-overflow-scrolling: touch;
+    gap: 0.45rem !important;
+    padding: 0.35rem 0.25rem 0.5rem !important;
+  }
+  .kl-story-switcher > *,
+  #story-switcher > *,
+  .kl-story-tab {
+    flex: 0 0 auto !important;
+    white-space: nowrap !important;
+    width: auto !important;
+  }
+}

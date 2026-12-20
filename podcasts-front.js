@@ -8,6 +8,7 @@
   var activeFilter = "direct_kids";
   var activeStratum = "direct_kids";
   var visibleCardLimit = 12;
+  var visibleLedgerLimit = 20;
   var searchQuery = "";
   var feedData = null;
 
@@ -58,15 +59,16 @@
     var dkAds = s.direct_kids_ads_verified != null ? s.direct_kids_ads_verified : 0;
     var dkHH = s.direct_kids_high_harm_ads != null ? s.direct_kids_high_harm_ads : 0;
     var coHH = s.co_listen_high_harm_ads != null ? s.co_listen_high_harm_ads : s.high_harm_ads;
+    var swShows = s.shows_with_splices != null ? s.shows_with_splices : ((s.direct_kids_splices_confirmed || 0) + (s.co_listen_splices_confirmed || 0));
     var map = {
       "pod-shows-audited": fmtNum(s.shows_audited),
-      "pod-shows-cataloged": fmtNum(s.direct_kids_shows) + " Direct Kids + " + fmtNum(s.family_co_listen_shows) + " Co-Listen benchmark",
+      "pod-shows-cataloged": fmtNum(dkAud) + " Direct Kids + " + fmtNum(s.co_listen_shows_audited || s.family_co_listen_shows) + " Co-Listen audited (" + fmtNum(s.shows_cataloged) + " cataloged)",
       "pod-episodes-pulled": fmtNum(dkAud),
-      "pod-episodes-transcribed": fmtNum(dkHH) + " high-harm adult ads across " + fmtNum(dkAds) + " kids’ ads",
-      "pod-splices-confirmed": fmtNum(s.paired_splices_confirmed),
-      "pod-splices-sub": fmtNum(s.direct_kids_splices_confirmed || 0) + " Direct Kids · " + fmtNum(s.co_listen_splices_confirmed || 0) + " Co-Listen",
+      "pod-episodes-transcribed": fmtNum(dkHH) + " high-harm adult ads across " + fmtNum(dkAds) + " clips (3 shows pending)",
+      "pod-splices-confirmed": fmtNum(swShows),
+      "pod-splices-sub": fmtNum(s.direct_kids_splices_confirmed || 0) + " Direct Kids + " + fmtNum(s.co_listen_splices_confirmed || 0) + " Co-Listen (" + fmtNum(s.paired_splices_confirmed) + " episodes)",
       "pod-ads-verified": fmtNum(s.ads_verified),
-      "pod-high-harm-sub": fmtNum(dkHH) + " in Direct Kids · " + fmtNum(coHH) + " in Co-Listen benchmark",
+      "pod-high-harm-sub": fmtNum(dkAds) + " Direct Kids (" + fmtNum(dkHH) + " high-harm) · " + fmtNum(s.co_listen_ads_verified || 0) + " Co-Listen (" + fmtNum(coHH) + " high-harm)",
     };
     Object.keys(map).forEach(function (id) {
       var node = document.getElementById(id);
@@ -82,7 +84,14 @@
     var host = document.getElementById("pod-scope-note");
     if (!host) return;
     host.textContent = "";
-    host.appendChild(el("p", "kl-pod-scope", d.labels.scope_note));
+    host.appendChild(el("p", "kl-pod-scope", "We downloaded kids’ and co-listen podcast episodes from Colorado and checked every audio ad inserted into the stream. Dedicated kids’ shows had 0 high-harm adult ads; all 26 alcohol, gambling, and nicotine ads ran on co-listen news and true-crime shows."));
+    var det = document.createElement("details");
+    det.className = "kl-mt-1";
+    var sum = document.createElement("summary");
+    sum.textContent = "Technical methodology (for researchers & journalists)";
+    det.appendChild(sum);
+    det.appendChild(el("p", "kl-note-caption kl-mt-1", d.labels.scope_note));
+    host.appendChild(det);
   }
 
   function buildDaiSvg(rows, title) {
@@ -386,7 +395,7 @@
     tbl.appendChild(thead);
 
     var tbody = document.createElement("tbody");
-    rows.slice(0, 120).forEach(function (r) {
+    rows.slice(0, visibleLedgerLimit).forEach(function (r) {
       var tr = document.createElement("tr");
       tr.appendChild(el("td", null, r.apple_chart_rank ? "#" + r.apple_chart_rank : "—"));
       var tdShow = document.createElement("td");
@@ -408,6 +417,17 @@
     tbl.appendChild(tbody);
     wrap.appendChild(tbl);
     host.appendChild(wrap);
+    if (rows.length > visibleLedgerLimit) {
+      var lMoreWrap = el("div", "kl-mt-1");
+      var lMoreBtn = el("button", "kl-btn-secondary", "Show 20 more shows (" + fmtNum(rows.length - visibleLedgerLimit) + " remaining)");
+      lMoreBtn.type = "button";
+      lMoreBtn.addEventListener("click", function () {
+        visibleLedgerLimit += 20;
+        renderLedger();
+      });
+      lMoreWrap.appendChild(lMoreBtn);
+      host.appendChild(lMoreWrap);
+    }
   }
 
   function renderZeros(d) {

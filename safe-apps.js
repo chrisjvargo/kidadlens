@@ -159,10 +159,10 @@
     });
   }
 
-  function buildCoppaChecksHtml(reviewedStr) {
+  function buildCoppaChecksHtml(reviewedStr, storeId) {
     var items = [
       {
-        title: reviewedStr + " clean in-app ad &amp; screen checks completed (0 adult ads)",
+        title: (String(storeId || "").indexOf("khanacademy") >= 0 ? ("0 third-party ads shown across " + reviewedStr + " clean screen checks") : (reviewedStr + " clean in-app ad & screen checks completed (0 adult ads)")),
         detail: "Zero gambling, casino, payday-loan, alcohol, cannabis, or mature ads served."
       },
       {
@@ -257,7 +257,7 @@
           "</div>" +
           buildCoppaChecksHtml(reviewed) +
           '<dl class="kl-safe-metrics">' +
-            '<div><dt>Clean Ads Reviewed</dt><dd>' + esc(reviewed) + ' <span class="kl-safe-zero">(0 harmful)</span></dd></div>' +
+            '<div><dt>Clean Ad & Screen Checks</dt><dd>' + esc(reviewed) + ' <span class="kl-safe-zero">(0 harmful)</span></dd></div>' +
             '<div><dt>Audit Standard</dt><dd>' + Number(threshold || 2000).toLocaleString("en-US") + '+ creatives · Conduct clean</dd></div>' +
             '<div><dt>Certified</dt><dd>' + esc(certMonth) + "</dd></div>" +
             '<div><dt>Next Renewal Audit</dt><dd>' + esc(renewMonth) + "</dd></div>" +

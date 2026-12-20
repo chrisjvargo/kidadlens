@@ -110,18 +110,16 @@
     });
   }
 
-  if (document.readyState === "loading") {
-    document.addEventListener("DOMContentLoaded", function () {
-      initStickyNav();
-      initMobileNav();
-      initDropdownClose();
-      initTabs();
-      initAuctionDiagram();
-    });
-  } else {
+  function bootShell() {
     initStickyNav();
+    initMobileNav();
     initDropdownClose();
     initTabs();
     initAuctionDiagram();
+  }
+  if (document.readyState === "loading") {
+    document.addEventListener("DOMContentLoaded", bootShell);
+  } else {
+    bootShell();
   }
 })();

@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-social-feed/1",
-  "generated_utc": "2026-12-20T01:54:24Z",
+  "generated_utc": "2026-12-20T02:43:20Z",
   "platforms": [
     {
       "id": "tiktok",
@@ -18,26 +18,13 @@
     }
   ],
   "summary": {
-    "ads_seen": 4,
+    "ads_seen": 3,
     "replay_fills": 0,
     "unique_advertisers": 3,
     "categories": 2,
     "code_findings": 2
   },
   "cards": [
-    {
-      "card_id": "soccard_ba26e90bc5d766",
-      "platform": "instagram",
-      "brand": "modelousa",
-      "category_id": "alcohol",
-      "is_harm_restricted": true,
-      "image_path": "img/social/ba26e90bc5d766f42c13e4f9bfd2f410f8eac376430f6ab04c33983234fa8e1e.jpg",
-      "tier": "social:account-natural",
-      "seen_at": "2026-12-20T00:36:14+00:00",
-      "apps": [
-        "Instagram"
-      ]
-    },
     {
       "card_id": "soccard_e764244cca312c",
       "platform": "instagram",
@@ -82,7 +69,7 @@
     {
       "cls": "FP_KI004_META_AN_NO_CHILD_FLAG",
       "platform": "instagram",
-      "title": "Ad network initialised with the child-directed flag left off",
+      "title": "Ad network initialized with the child-directed flag left off",
       "plain_language": "The app's code starts Meta Audience Network advertising without ever setting its child-directed switch.",
       "evidence_tier": "static_codebase",
       "statute_hook": "FTC COPPA Rule, 16 CFR Part 312 (COPPA Rule — child-directed ad & tracking safeguards)"
@@ -100,12 +87,12 @@
     {
       "platform": "tiktok",
       "surface": "in-feed ad creatives",
-      "statement": "No verified ad creatives observed inside TikTok on the CU Boulder lab research account — a measured zero from 22 lab-account sessions and 4140 ad-call rows scanned so far. A zero is evidence, not a clean verdict."
+      "statement": "No verified ad creatives observed inside TikTok on the CU Boulder lab research account — a measured zero from 23 lab-account sessions and 4329 ad-call rows scanned so far. A zero is evidence, not a clean verdict."
     },
     {
       "platform": "both",
       "surface": "reproduced ad calls",
-      "statement": "No duplicated ad calls have been reproduced yet from 22 lab-account sessions and 4140 ad-call rows scanned so far. Any future row will read 'reproduced request, not a child impression'."
+      "statement": "No duplicated ad calls have been reproduced yet from 23 lab-account sessions and 4329 ad-call rows scanned so far. Any future row will read 'reproduced request, not a child impression'."
     }
   ],
   "labels": {
@@ -129,7 +116,7 @@
     "platforms_heading": "Platforms under lab study",
     "chart_eyebrow": "Aggregate only",
     "chart_title": "Ad categories observed on the lab research account",
-    "chart_headline": "2 age-restricted ads (Alcohol) and 2 general-audience baseline ads observed on our 13+ Instagram lab account (n = 4; small-sample descriptive snapshot, not population-representative).",
+    "chart_headline": "1 age-restricted ad (Alcohol) and 2 general-audience baseline ads observed on our 13+ Instagram lab account (n = 3; small-sample descriptive snapshot, not population-representative).",
     "chart_source": "Source: KidAdLens, University of Colorado Boulder (CMDI / APRD) · Lab research account observations.",
     "chart_footer": "Source: KidAdLens, University of Colorado Boulder (CMDI / APRD) · Observation window: Dec 2026 · Single 13+ lab research persona · No individual impression data.",
     "cards_heading": "Ads observed on the lab research account",
@@ -143,11 +130,11 @@
   },
   "sources": {
     "coverage": {
-      "sessions": 22,
-      "flows_scanned": 4140,
-      "frames_captured": 281,
+      "sessions": 23,
+      "flows_scanned": 4329,
+      "frames_captured": 300,
       "frames_vlm_screened": 235,
-      "clips_captured": 16,
+      "clips_captured": 17,
       "tls_pinned_rejects": 1102,
       "ui_sponsored_cues": 2
     },
