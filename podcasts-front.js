@@ -82,6 +82,39 @@
     if (h1) h1.textContent = "Direct kids’ podcasts had 0 high-harm adult ads; co-listen shows had " + fmtNum(coHH);
     var lead = document.querySelector(".kl-hero .kl-lead");
     if (lead) lead.textContent = "We tested " + fmtNum(dkAud) + " of " + fmtNum(s.direct_kids_shows || 152) + " direct kids’ shows apart from " + fmtNum(s.co_listen_shows_audited || 198) + " co-listen shows in Colorado. Direct kids’ shows had 0 high-harm adult ads. All " + fmtNum(coHH) + " high-harm adult ads ran on co-listen news and crime shows.";
+    var pGuide = document.getElementById("pod-parent-guide");
+    if (pGuide && !document.getElementById("pod-parent-show-search")) {
+      var sBox = document.createElement("div");
+      sBox.style.cssText = "margin:0.85rem 0 0;padding:0.75rem 0.9rem;background:#f8f6f0;border:1px solid #e2d8bd;border-radius:8px;";
+      sBox.innerHTML =
+        '<label for="pod-parent-show-search" style="display:block;font-weight:750;font-size:0.9rem;color:#111;margin-bottom:0.35rem;">Check your child’s podcast across all ' + fmtNum(s.shows_audited || 383) + ' audited shows</label>' +
+        '<input type="search" id="pod-parent-show-search" class="kl-net-search" placeholder="Search a podcast (e.g., Brains On!, Wow in the World, The Daily)…" style="width:100%;max-width:520px;background:#fff;" />' +
+        '<div id="pod-parent-search-out" style="margin-top:0.5rem;font-size:0.86rem;color:#334155;"></div>';
+      pGuide.appendChild(sBox);
+      var inp = document.getElementById("pod-parent-show-search");
+      var outEl = document.getElementById("pod-parent-search-out");
+      if (inp && outEl) {
+        inp.addEventListener("input", function () {
+          var q = String(inp.value || "").trim().toLowerCase();
+          if (q.length < 2) { outEl.innerHTML = ""; return; }
+          var hits = (d.shows_ledger || []).filter(function (r) {
+            return (String(r.name || "").toLowerCase().indexOf(q) >= 0) || (String(r.artist || "").toLowerCase().indexOf(q) >= 0);
+          }).slice(0, 6);
+          if (!hits.length) {
+            outEl.textContent = "Not in our 383-show Colorado catalog yet. Use Report an Ad to request a podcast check.";
+            return;
+          }
+          outEl.innerHTML = hits.map(function (r) {
+            var tierLbl = r.audience_tier === "direct_kids" ? "Direct Kids’ Show" : "Co-Listen / General Show";
+            var hh = Number(r.high_harm_count || 0);
+            var badge = hh > 0
+              ? '<strong style="color:#b42318;">' + hh + ' high-harm adult ad' + (hh === 1 ? '' : 's') + ' caught</strong>'
+              : '<strong style="color:#065f46;">0 high-harm adult ads caught</strong>';
+            return '<div style="padding:0.3rem 0;border-bottom:1px solid #e5e7eb;"><strong>' + esc(r.name) + '</strong> (' + esc(tierLbl) + ') · ' + badge + ' · ' + fmtNum(r.ads_verified_count || 0) + ' ad clips checked</div>';
+          }).join("");
+        });
+      }
+    }
     var pc1 = document.querySelector("#pod-parent-guide .kl-parent-action-card p");
     if (pc1) {
       var dkt = s.direct_kids_by_tier || {};

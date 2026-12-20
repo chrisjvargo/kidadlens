@@ -27,16 +27,22 @@
     if (adv === "risk") lp += Number(COEF.is_gambling_or_finance_advertiser || 0);
 
     var pred = Math.max(0.02, Math.exp(lp));
-    document.getElementById("calc-out").textContent = usd(pred);
+    var outOfSupport = (
+      (app === "mega" && (fmt === "banner" || adv === "risk")) ||
+      (app === "mid" && (broker === "safe" || broker === "tier1"))
+    );
+    document.getElementById("calc-out").textContent = outOfSupport ? (usd(pred) + "*") : usd(pred);
     var note = document.getElementById("calc-note");
-    if (broker === "safe") {
-      note.textContent = "Kid-safe contextual advertising earns nearly identical top-tier CPMs without tracking children.";
+    if (outOfSupport) {
+      note.innerHTML = '<strong style="color:#92400e;">Out-of-sample extrapolation (n = 0 observed bids in this cell):</strong> In our 1,024-bid sample, all SuperAwesome (n=155) and Tier-1 (n=413) bids occur on Subway Surfers full-screen slots, while all banners (n=20) and gambling/finance bids (n=19) occur on the 12 iOS puzzle apps.';
+    } else if (broker === "safe") {
+      note.textContent = "Observed cell (n=155 SuperAwesome bids in Subway Surfers): clears at 0.98× (95% CI 0.88–1.08×) vs. behavioral peers without tracking children.";
     } else if (fmt === "banner") {
-      note.textContent = "Small strip banners sell for pennies — making them an easy target for bargain cash-lure & loan ads.";
+      note.textContent = "Observed cell (n=20 iOS banner bids): small strip banners clear for pennies—an easy entry point for discount cash-lure & loan ads.";
     } else if (adv === "risk") {
-      note.textContent = "Gambling and credit advertisers can reach 1,000 kids' screens for far less than a single customer signup costs.";
+      note.textContent = "Observed cell (n=19 iOS gambling/finance bids): unguarded open-exchange slots clear at low CPMs relative to customer acquisition value.";
     } else {
-      note.textContent = "Full-screen placements on popular games command the highest competition from major ad brokers.";
+      note.textContent = "Observed cell: full-screen placements on high-reach titles draw the highest competition from major ad brokers.";
     }
   }
 

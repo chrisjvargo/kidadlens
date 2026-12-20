@@ -4,7 +4,7 @@
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
 <title>Kids’ Ad Economy — Contextual Kid-Safe CPM Parity & Auction Analysis | KidAdLens</title>
-<meta name="description" content="Across 1,030 real auction bids inside kids' games, kid-safe contextual ads averaged $10.72 CPM while gambling and loan ads cleared for pennies." />
+<meta name="description" content="Across 1,024 real auction bids inside 13 kids' games, kid-safe contextual network SuperAwesome averaged $10.72 CPM (0.98x parity in our single-app Subway Surfers benchmark)." />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="KidAdLens — University of Colorado Boulder" />
 <meta property="og:title" content="Contextual Kid-Safe Networks Earn Competitive CPMs (0.98× · 95% CI 0.88–1.09×) Without Tracking Kids" />
@@ -196,7 +196,7 @@
             <div>
               <div class="kl-eyebrow kl-mb-0">Predicted Winning Bid</div>
               <div class="kl-calc-price" id="calc-out">$—</div>
-              <div class="kl-note-caption">per 1,000 views on a child’s screen</div>
+              <div class="kl-note-caption" id="calc-unit-cap">predicted geometric-mean (median) winning bid — lab-observed auctions</div>
             </div>
             <div id="calc-note" class="kl-muted kl-small"></div>
           </div>
@@ -259,7 +259,7 @@
           <div data-kl-chart="frontier-cpm-signals"></div>
           <details class="kl-card kl-mt-1" open>
             <summary class="kl-fe-summary">Researcher Regression Table: Fitted Within-Target Fixed-Effects <code>log(CPM)</code> Models</summary>
-            <p class="kl-muted kl-small kl-mt-1">Separate OpenRTB wire FE panel (1,434 mobile bids, mean $0.79 vs. $6.27 mediation sample above) + Subway Surfers sensitivity fits. <em>G</em> &lt; 20 carries small-cluster caveats.</p>
+            <p class="kl-muted kl-small kl-mt-1">Separate OpenRTB wire FE panel (1,434 mobile bids, mean $0.79 vs. $6.30 mediation sample above) + Subway Surfers sensitivity fits. <em>G</em> &lt; 20 carries small-cluster caveats.</p>
             <div class="kl-table-wrap kl-mt-1">
               <table class="kl-table kl-fe-table">
                 <thead><tr><th>Plane</th><th>Term</th><th class="kl-num">n (G)</th><th class="kl-num">β (SE)</th><th class="kl-num">p</th><th class="kl-num">% Effect [95% CI]</th></tr></thead>

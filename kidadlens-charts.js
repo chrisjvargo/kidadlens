@@ -318,15 +318,19 @@
     var saNet = nets.find(function (n) { return String(n.network || "").toLowerCase().indexOf("superawesome") >= 0; }) || {};
     var saBids = Number(saNet.bid_count || 155);
     var safe = Number(hm.child_safe_superawesome_avg_cpm_usd || saNet.avg_cpm_usd || 10.72);
-    var overall = Number(hm.overall_avg_cpm_usd || 6.27);
-    var median = Number(hm.overall_median_cpm_usd || 4.55);
+    var overall = Number(hm.overall_avg_cpm_usd || 6.30);
+    var median = Number(hm.overall_median_cpm_usd || 4.57);
     var gamb = Number(hm.gambling_advertiser_avg_cpm_usd || 0.76);
-    var totalBids = Number(hm.total_real_bids_analyzed || 1030);
+    var vgAvg = Number(hm.verified_gambling_ledger_avg_cpm_usd || 6.82);
+    var vgMed = Number(hm.verified_gambling_ledger_median_cpm_usd || 1.24);
+    var vgN = Number(hm.verified_gambling_ledger_n || 382);
+    var totalBids = Number(hm.total_real_bids_analyzed || 1024);
+    var ssShare = ((100 * 947) / Math.max(1, totalBids)).toFixed(1);
     var floors = Number(hm.static_waterfall_floors_excluded || 3555);
     var items = [
-      { label: "Kid-Safe Contextual (SuperAwesome)", sub: "Zero child tracking · n=" + fmtNum(saBids) + " (med $13.87)", value: safe, color: "#065f46" },
-      { label: "All Kids’ Game Bids (Mean CPM)", sub: fmtNum(totalBids) + " bids · med " + fmtUsd(median) + " · 91.9% Subway Surfers", value: overall, color: "#111111" },
-      { label: "Verified Gambling Ledger (Mean)", sub: "n=382 priced gambling bids (med $1.24)", value: 6.82, color: "#b45309" },
+      { label: "Kid-Safe Contextual (SuperAwesome)", sub: "Zero child tracking · n=" + fmtNum(saBids) + " (Subway Surfers, med $13.87)", value: safe, color: "#065f46" },
+      { label: "All Kids’ Game Bids (Mean CPM)", sub: fmtNum(totalBids) + " bids · med " + fmtUsd(median) + " · " + ssShare + "% Subway Surfers", value: overall, color: "#111111" },
+      { label: "Verified Gambling Ledger (Mean)", sub: "n=" + fmtNum(vgN) + " priced gambling bids (med " + fmtUsd(vgMed) + ")", value: vgAvg, color: "#b45309" },
       { label: "Gambling Open-Exchange Subsample", sub: "n=15 open-exchange bids (excl. 4 Sezzle loan bids)", value: gamb, color: "#b71c1c" },
     ];
     var built = buildHorizontalBarsSvg(items, Math.max(safe, overall) * 1.15, function (v) {
@@ -335,8 +339,8 @@
     renderChartCard(el, {
       id: "chart-cpm-paradox",
       eyebrow: "The Kids’ Ad Economy · Real Auction Telemetry",
-      title: "Kid-safe SuperAwesome bids ($10.72) vs. $6.27 all-bid & $6.82 gambling averages",
-      subtitle: "Average winning auction bid (USD CPM) across " + fmtNum(totalBids) + " real bids (" + fmtNum(floors) + " static floors excluded; Subway Surfers = 91.9% of all bids). SuperAwesome contextual bids (n=" + fmtNum(saBids) + ") achieve ~0.98× format- and scale-adjusted parity vs. behavioral tracking; $0.76 reflects the n=15 open-exchange gambling/loan subsample.",
+      title: "Kid-safe SuperAwesome bids (" + fmtUsd(safe) + ") vs. " + fmtUsd(overall) + " all-bid & " + fmtUsd(vgAvg) + " gambling averages",
+      subtitle: "Average winning auction bid (USD CPM) across " + fmtNum(totalBids) + " real bids (" + fmtNum(floors) + " static floors excluded; Subway Surfers = " + ssShare + "% of all bids). In this single-app Subway Surfers benchmark, SuperAwesome (n=" + fmtNum(saBids) + ") clears at 0.98× (95% CI 0.88–1.08×) vs. behavioral peers; " + fmtUsd(gamb) + " reflects the n=15 open-exchange subsample.",
       innerSvg: built.svg,
       svgHeight: built.height,
       csvHeaders: ["segment", "detail", "cpm_usd"],
@@ -432,8 +436,8 @@
     renderChartCard(el, {
       id: "chart-store-comparison",
       eyebrow: "App Store Ecosystem Health · Reach-Weighted Scores",
-      title: "Google Play (" + Math.round(Number(gp.audience_weighted_score || 53)) + "/100) vs. Apple App Store (" + Math.round(Number(ap.audience_weighted_score || 61)) + "/100)",
-      subtitle: "Reach-weighted safety scores (0–100) and share of store audience reach scored (%). Android uses install estimates; iOS uses public rating counts (never pooled raw).",
+      title: "Google Play (" + Math.round(Number(gp.audience_weighted_score || 55)) + "/100) vs. Apple App Store (" + Math.round(Number(ap.audience_weighted_score || 61)) + "*/100 — " + Math.round(Number(ap.privacy_only_reach_pct || 92)) + "% privacy-only, ads untested)",
+      subtitle: "Top 2 bars: % of store reach scored (installs on Android; ratings on iOS, never pooled raw). Bottom 2 bars: reach-weighted safety score (0–100; both ads & privacy tested: Android " + Math.round(Number(gp.dual_lane_weighted_score || 50)) + "/100 on " + Math.round(Number(gp.dual_lane_reach_pct || 60)) + "% reach vs. iOS " + Math.round(Number(ap.dual_lane_weighted_score || 18)) + "/100 on " + Math.round(Number(ap.dual_lane_reach_pct || 8)) + "% reach).",
       innerSvg: built.svg,
       svgHeight: built.height,
       csvHeaders: ["store_metric", "detail", "value", "unit"],

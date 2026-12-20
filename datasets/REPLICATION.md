@@ -20,7 +20,7 @@ def load_csv(name):
         return list(csv.DictReader(fh))
 
 if __name__ == '__main__':
-    # 1. Re-estimate mobile_log_ols_v1 from de-identified 1,030-bid sample
+    # 1. Re-estimate mobile_log_ols_v1 from de-identified 1,024-bid strictly kids-eligible sample
     bids = load_csv('kidadlens_economy_bids_sample.csv')
     cols = ['is_interstitial', 'is_rewarded', 'is_mega_reach_app', 'is_tier1_broker', 'is_child_safe_contextual', 'is_gambling_or_finance_advertiser']
     X = np.array([[1.0] + [float(r[c]) for c in cols] for r in bids], dtype=np.float64)
@@ -48,7 +48,7 @@ if __name__ == '__main__':
     # 3. Rule-of-Three sensitivity bounds using kidadlens_screening_validity.json
     sv = json.loads((HERE / 'kidadlens_screening_validity.json').read_text(encoding='utf-8'))
     w_lo = sv['confirmed_positive_recall']['wilson_ci95'][0]
-    cpr = sv['confirmed_positive_recall']; print('3. Screening recall:', cpr['recalled_tp'], '/', cpr['total_confirmed_positives'], 'Wilson 95% lower=', round(w_lo, 4), '-> n=2000 bound <=', round(3.0/(2000.0*w_lo)*100, 3), '%')
+    cpr = sv['confirmed_positive_recall']; print('3. Screening recall (v1 gambling-framed):', cpr['recalled_tp'], '/', cpr['total_confirmed_positives'], 'Wilson 95% lower=', round(w_lo, 4), '-> n=2000 bound <=', round(3.0/(2000.0*w_lo)*100, 3), '% | Note: v2 recall is unmeasured (TP=0, recall=None) and non-gambling recall is unmeasured.')
 
     # 1b. Sensitivity (a): Subway-Surfers-only (app_cluster_id == app_01, Rewarded ref, full rank 4/4)
     ss_bids = [r for r in bids if r.get('is_mega_reach_app') == '1']

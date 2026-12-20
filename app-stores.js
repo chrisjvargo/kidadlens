@@ -192,12 +192,26 @@
     var awTier = awScore == null ? "unscored" : (awScore >= 90 ? "verified_safe" : awScore >= 70 ? "clean_so_far" : awScore >= 45 ? "caution" : "critical");
     var awColor = (TIER_MAP[awTier] || {}).accent || "#52565e";
 
+    var privOnlyAud = 0;
+    var privOnlyCt = 0;
+    if (STATE.metric === "overall") {
+      sub.forEach(function (a) {
+        if (isPrivacyOnly(a)) {
+          privOnlyAud += Number(a.aud || 1);
+          privOnlyCt += 1;
+        }
+      });
+    }
     var segsHtml = (DATA.tiers || []).map(function (t) {
-      var pct = (100 * (tierAud[t.id] || 0)) / totalAud;
+      var rawAud = tierAud[t.id] || 0;
+      if (STATE.metric === "overall" && t.id !== "unscored") {
+        rawAud = sub.reduce(function (acc, a) { return acc + ((activeTier(a) === t.id && !isPrivacyOnly(a)) ? Number(a.aud || 1) : 0); }, 0);
+      }
+      var pct = (100 * rawAud) / totalAud;
       if (pct <= 0.15) return "";
       return '<div class="as-bar-seg" style="width:' + pct.toFixed(2) + '%;background:' + esc(t.border) + ';" title="' +
-        esc(t.label + ": " + tierCounts[t.id] + " apps (" + pct.toFixed(1) + "% of reach)") + '"></div>';
-    }).join("");
+        esc(t.label + " (dual-lane): " + pct.toFixed(1) + "% of reach") + '"></div>';
+    }).join("") + (privOnlyAud > 0 ? '<div class="as-bar-seg" style="width:' + ((100 * privOnlyAud) / totalAud).toFixed(2) + '%;background:#64748b;" title="' + esc("Privacy-only (ads pending): " + privOnlyCt + " apps (" + ((100 * privOnlyAud) / totalAud).toFixed(1) + "% of reach)") + '"></div>' : '');
 
     var mostlyPrivOnly = STATE.metric === "overall" && Number(st.privacy_only_reach_pct || 0) >= 50;
     var metricCaption = STATE.metric === "creatives"
@@ -338,16 +352,21 @@
       var showIcon = a.ico && tw >= 24 && th >= 22;
       var isConfirmedBad = a.bad > 0 && STATE.metric !== "coppa";
 
-      var scoreBg = (STATE.metric === "overall" && (isPrivacyOnly(a) || isUnderReview(a)))
-        ? (isUnderReview(a) ? "#92400e" : "#334155")
-        : scoreBadgeBg(tId, tObj, isConfirmedBad);
+      var isPrivCritical = STATE.metric === "overall" && (isPrivacyOnly(a) || isUnderReview(a)) && sc != null && sc <= 30;
+      var scoreBg = isPrivCritical
+        ? "#b91c1c"
+        : ((STATE.metric === "overall" && (isPrivacyOnly(a) || isUnderReview(a)))
+          ? (isUnderReview(a) ? "#92400e" : "#334155")
+          : scoreBadgeBg(tId, tObj, isConfirmedBad));
       var scDisp = sc != null
-        ? (STATE.metric === "overall" && isUnderReview(a)
-          ? ("P:" + sc + " · Rev")
-          : (STATE.metric === "overall" && isPrivacyOnly(a) ? ("P:" + sc) : String(sc)))
+        ? (isPrivCritical
+          ? ("P:" + sc + "!")
+          : (STATE.metric === "overall" && isUnderReview(a)
+            ? ("P:" + sc + " · Rev")
+            : (STATE.metric === "overall" && isPrivacyOnly(a) ? ("P:" + sc) : String(sc))))
         : "—";
       var scDispCompact = sc != null
-        ? (STATE.metric === "overall" && (isUnderReview(a) || isPrivacyOnly(a)) ? ("P:" + sc) : String(sc))
+        ? (isPrivCritical ? ("P:" + sc + "!") : (STATE.metric === "overall" && (isUnderReview(a) || isPrivacyOnly(a)) ? ("P:" + sc) : String(sc)))
         : "—";
       var tileTag = a.bad > 0
         ? (' · ' + a.bad + ' bad ad' + (a.bad > 1 ? 's' : ''))
@@ -386,9 +405,9 @@
       var hasBadCls = isConfirmedBad ? " has-bad-ad" : "";
       var rad = tw >= 48 && th >= 38 ? 7 : (tw >= 20 && th >= 20 ? 4 : 1);
       var isCritTile = isConfirmedBad || (tId === "critical");
-      var tileBg = isConfirmedBad ? "#b42318" : (tId === "critical" ? "#fee2e2" : tObj.fill);
-      var tileBorder = isConfirmedBad ? "#7a271a" : (tId === "critical" ? "#b91c1c" : tObj.border);
-      var tileInk = isConfirmedBad ? "#ffffff" : (tId === "critical" ? "#7f1d1d" : tObj.text);
+      var tileBg = isConfirmedBad ? "#b42318" : ((STATE.metric === "overall" && (isPrivacyOnly(a) || isUnderReview(a))) ? tObj.fill : (tId === "critical" ? "#fee2e2" : tObj.fill));
+      var tileBorder = isConfirmedBad ? "#7a271a" : (isPrivCritical ? "#ef4444" : (tId === "critical" ? "#b91c1c" : tObj.border));
+      var tileInk = isConfirmedBad ? "#ffffff" : ((STATE.metric === "overall" && (isPrivacyOnly(a) || isUnderReview(a))) ? tObj.text : (tId === "critical" ? "#7f1d1d" : tObj.text));
       var tileSummary = a.n + ", " + a.aud_f + ", " + (sc != null ? "score " + sc + " of 100" : "not yet scored");
       var a11yAttr = (sizeCls === "is-lg" || sizeCls === "is-md")
         ? 'title="' + esc(tileSummary) + '" '
@@ -740,11 +759,18 @@
           var cleanList = topAlts.filter(function (x) { return !x.safe; });
           var fmtAlt = function (x) {
             var devBit = x.dev ? (" by " + x.dev) : "";
-            return '<a href="app-stores.html?app=' + encodeURIComponent(x.p + ":" + x.id) + '" style="color:#065f46;font-weight:700;">' + esc(x.n) + '</a> <span style="color:#475569;">(' + esc((x.safe ? "Verified Safe" : "Clean so far, not yet certified") + devBit) + ')</span>';
+            var rvCaveat = (x.safe && String(x.dev || "").toLowerCase().indexOf("rv appstudios") >= 0) ? " — exact title only" : "";
+            return '<a href="app-stores.html?app=' + encodeURIComponent(x.p + ":" + x.id) + '" style="color:#065f46;font-weight:700;">' + esc(x.n) + '</a>' +
+              (devBit ? '<span style="color:#334155;">' + esc(devBit) + '</span>' : '') +
+              ' <span style="color:#475569;">(' + esc((x.safe ? "KidAdLens Verified Safe" : "Clean so far, not yet certified") + rvCaveat) + ')</span>';
           };
+          var noGenreSafeNote = (sameGenre === "music" && certList.length && !certList.some(function (x) { return kwScore(x) > 0; }))
+            ? '<div style="margin-bottom:0.25rem;color:#334155;"><em>No music/piano game is Certified Safe yet; closest clean-so-far music title &amp; other Verified Safe games:</em></div>'
+            : '';
           if (certList.length || cleanList.length) {
             saferAltsHtml = '<div style="margin-top:0.55rem;padding:0.55rem 0.7rem;background:#f0fdf4;border:1px solid #bbf7d0;border-radius:6px;font-size:0.82rem;color:#14532d;">' +
-              (certList.length ? '<div><strong>Verified Safe options (' + (a.p === "ios" ? "iOS" : "Android") + '):</strong> ' + certList.map(fmtAlt).join(" · ") + '</div>' : '<div><strong>No certified ' + (a.p === "ios" ? "iPhone/iPad" : "Android") + ' Safe Apps yet in this slot.</strong></div>') +
+              noGenreSafeNote +
+              (certList.length ? '<div><strong>KidAdLens Verified Safe (' + (a.p === "ios" ? "iOS" : "Android") + '):</strong> ' + certList.map(fmtAlt).join(" · ") + '</div>' : '<div><strong>No certified ' + (a.p === "ios" ? "iPhone/iPad" : "Android") + ' Safe Apps yet.</strong></div>') +
               (cleanList.length ? '<div style="margin-top:0.25rem;color:#334155;"><strong>Clean so far (not yet certified):</strong> ' + cleanList.map(fmtAlt).join(" · ") + '</div>' : '') +
               '</div>';
           }

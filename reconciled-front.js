@@ -136,7 +136,7 @@
           '</div>' +
           '<div class="kl-head-sub">' +
             '<span class="kl-app-chip-pub">' + subline + '</span>' +
-            '<span class="' + provCls + '">' + esc(c.provenance_label) + '</span>' +
+            '<span class="' + provCls + '">' + esc(isProg ? "Reproduced in lab" : "Seen in game") + '</span>' +
           '</div>' +
         '</div>' +
       '</div>'
@@ -304,7 +304,7 @@
     if (issWrap) {
       var issBtns = ['<button class="kl-seg' + (STATE.issue === "all" ? " is-active" : "") + '" data-issue="all">All Issues</button>'];
       var ISSUE_PLAIN = {
-        "KI-001": "AppLovin Switch",
+        "KI-001": "Safety switch removed",
         "KI-002": "Unity Routing",
         "KI-003": "Google AdMob",
         "KI-004": "Big-3 Buyers",

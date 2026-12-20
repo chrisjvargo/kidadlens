@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-public-dataset/kidadlens_economy_model_coefficients/1",
-  "generated_utc": "2026-12-20T10:09:55Z",
+  "generated_utc": "2026-12-20T10:37:33Z",
   "privacy_boundary": "No individual impression data are released. Like Pew Research Center's public-use files, KidAdLens withholds raw impression logs, device traces, and personally identifiable records—publishing only verified aggregate app-, creative-, network-, and auction-level datasets ready for independent replication.",
   "source": "KidAdLens — University of Colorado Boulder (CMDI / APRD)",
   "license": "CC BY 4.0 (Creative Commons Attribution 4.0 International)",
@@ -37,7 +37,7 @@
       "pct_effect_or_pred_cpm": "$0.06 baseline banner CPM",
       "ci95_low_pct": -96.0,
       "ci95_high_pct": -89.6,
-      "model_notes": "Unpenalized OLS on log(CPM) across 13 apps (91.9% Subway Surfers; HC3 robust SEs, 1,000-draw bootstrap 95% CIs, 5-fold CV R2=0.561, MAE=$3.02). Exact multiplicative ratio = exp(beta)."
+      "model_notes": "Unpenalized OLS on log(CPM) across 13 strictly kids-eligible apps (92.5% Subway Surfers Android/Unity vs. iOS/AppLovin; HC3 robust SEs, 1,000-draw bootstrap 95% CIs, 5-fold CV R2=0.561, MAE=$3.02). Exact multiplicative ratio = exp(beta)."
     },
     {
       "model_id": "mobile_log_ols_v1",
@@ -53,7 +53,7 @@
       "pct_effect_or_pred_cpm": "-2.4% (0.98x CPM ratio; $0.06 ref pred)",
       "ci95_low_pct": -12.2,
       "ci95_high_pct": 7.9,
-      "model_notes": "Unpenalized OLS on log(CPM) across 13 apps (91.9% Subway Surfers; HC3 robust SEs, 1,000-draw bootstrap 95% CIs, 5-fold CV R2=0.561, MAE=$3.02). Exact multiplicative ratio = exp(beta)."
+      "model_notes": "Unpenalized OLS on log(CPM) across 13 strictly kids-eligible apps (92.5% Subway Surfers Android/Unity vs. iOS/AppLovin; HC3 robust SEs, 1,000-draw bootstrap 95% CIs, 5-fold CV R2=0.561, MAE=$3.02). Exact multiplicative ratio = exp(beta)."
     },
     {
       "model_id": "mobile_log_ols_v1",
@@ -69,7 +69,7 @@
       "pct_effect_or_pred_cpm": "+9.3% (1.09x CPM ratio; $0.07 ref pred)",
       "ci95_low_pct": -43.5,
       "ci95_high_pct": 116.6,
-      "model_notes": "Unpenalized OLS on log(CPM) across 13 apps (91.9% Subway Surfers; HC3 robust SEs, 1,000-draw bootstrap 95% CIs, 5-fold CV R2=0.561, MAE=$3.02). Exact multiplicative ratio = exp(beta)."
+      "model_notes": "Unpenalized OLS on log(CPM) across 13 strictly kids-eligible apps (92.5% Subway Surfers Android/Unity vs. iOS/AppLovin; HC3 robust SEs, 1,000-draw bootstrap 95% CIs, 5-fold CV R2=0.561, MAE=$3.02). Exact multiplicative ratio = exp(beta)."
     },
     {
       "model_id": "mobile_log_ols_v1",
@@ -85,7 +85,7 @@
       "pct_effect_or_pred_cpm": "+871.9% (9.72x CPM ratio; $0.60 ref pred)",
       "ci95_low_pct": 383.2,
       "ci95_high_pct": 1841.1,
-      "model_notes": "Unpenalized OLS on log(CPM) across 13 apps (91.9% Subway Surfers; HC3 robust SEs, 1,000-draw bootstrap 95% CIs, 5-fold CV R2=0.561, MAE=$3.02). Exact multiplicative ratio = exp(beta)."
+      "model_notes": "Unpenalized OLS on log(CPM) across 13 strictly kids-eligible apps (92.5% Subway Surfers Android/Unity vs. iOS/AppLovin; HC3 robust SEs, 1,000-draw bootstrap 95% CIs, 5-fold CV R2=0.561, MAE=$3.02). Exact multiplicative ratio = exp(beta)."
     },
     {
       "model_id": "mobile_log_ols_v1",
@@ -101,7 +101,7 @@
       "pct_effect_or_pred_cpm": "+358.4% (4.58x CPM ratio; $0.28 ref pred)",
       "ci95_low_pct": 147.3,
       "ci95_high_pct": 732.7,
-      "model_notes": "Unpenalized OLS on log(CPM) across 13 apps (91.9% Subway Surfers; HC3 robust SEs, 1,000-draw bootstrap 95% CIs, 5-fold CV R2=0.561, MAE=$3.02). Exact multiplicative ratio = exp(beta)."
+      "model_notes": "Unpenalized OLS on log(CPM) across 13 strictly kids-eligible apps (92.5% Subway Surfers Android/Unity vs. iOS/AppLovin; HC3 robust SEs, 1,000-draw bootstrap 95% CIs, 5-fold CV R2=0.561, MAE=$3.02). Exact multiplicative ratio = exp(beta)."
     },
     {
       "model_id": "mobile_log_ols_v1",
@@ -117,7 +117,7 @@
       "pct_effect_or_pred_cpm": "+558.5% (6.59x CPM ratio; $0.41 ref pred)",
       "ci95_low_pct": 223.3,
       "ci95_high_pct": 1215.5,
-      "model_notes": "Unpenalized OLS on log(CPM) across 13 apps (91.9% Subway Surfers; HC3 robust SEs, 1,000-draw bootstrap 95% CIs, 5-fold CV R2=0.561, MAE=$3.02). Exact multiplicative ratio = exp(beta)."
+      "model_notes": "Unpenalized OLS on log(CPM) across 13 strictly kids-eligible apps (92.5% Subway Surfers Android/Unity vs. iOS/AppLovin; HC3 robust SEs, 1,000-draw bootstrap 95% CIs, 5-fold CV R2=0.561, MAE=$3.02). Exact multiplicative ratio = exp(beta)."
     },
     {
       "model_id": "mobile_log_ols_v1",
@@ -125,7 +125,7 @@
       "n_obs": 1024,
       "n_clusters": 13,
       "term": "is_tier1_broker",
-      "term_label": "Major Brand Ad Networks (Meta, Google, AppLovin, SuperAwesome)",
+      "term_label": "Major Brand Ad Networks (Google AdMob, InMobi, Vungle/Liftoff, SuperAwesome, ironSource)",
       "estimate_log_scale": 1.54507,
       "se": 0.05788,
       "t_stat": 26.693,
@@ -133,7 +133,7 @@
       "pct_effect_or_pred_cpm": "+368.8% (4.69x CPM ratio; $0.29 ref pred)",
       "ci95_low_pct": 319.6,
       "ci95_high_pct": 422.2,
-      "model_notes": "Unpenalized OLS on log(CPM) across 13 apps (91.9% Subway Surfers; HC3 robust SEs, 1,000-draw bootstrap 95% CIs, 5-fold CV R2=0.561, MAE=$3.02). Exact multiplicative ratio = exp(beta)."
+      "model_notes": "Unpenalized OLS on log(CPM) across 13 strictly kids-eligible apps (92.5% Subway Surfers Android/Unity vs. iOS/AppLovin; HC3 robust SEs, 1,000-draw bootstrap 95% CIs, 5-fold CV R2=0.561, MAE=$3.02). Exact multiplicative ratio = exp(beta)."
     },
     {
       "model_id": "mobile_log_ols_leave_subway_surfers_out_v1",

@@ -115,7 +115,9 @@
     s = s.replace(/\bDSP buyers?\b/gi, "ad buyers");
     s = s.replace(/\bByte-verified\b/gi, "Lab-verified");
     s = s.replace(/\bCOPPA-reachable\b/gi, "under-13 reachable");
-    s = s.replace(/\bopen-exchange\b/gi, "unfiltered ad-auction");
+    s = s.replace(/\bopen-exchange\b/gi, "unvetted ad");
+    s = s.replace(/\s*\(10M\+ installs; iOS 12\+ SDK v[0-9.]+\)/gi, " (10M+ installs)");
+    s = s.replace(/\biOS 12\+ SDK v[0-9.]+\b/gi, "iOS 12+");
     return s.replace(/\s{2,}/g, " ").trim();
   }
 
@@ -157,7 +159,7 @@
           (exhibits.subtitle ? '<p class="kl-story-fig-sub"><span class="kl-parent-only">' + esc(plainParentAd(exhibits.subtitle)) + '</span><span class="kl-parent-hide">' + esc(exhibits.subtitle) + "</span></p>" : "") +
         "</div>" +
         '<div class="kl-exhibit-grid">' + cardsHtml + "</div>" +
-        '<figcaption class="kl-story-fig-source">' + esc(exhibits.fair_use_note || "Fair-use journalistic exhibits · CU Boulder KidAdLens Lab") + "</figcaption>" +
+        '<figcaption class="kl-story-fig-source"><span class="kl-parent-only">Fair-use journalistic exhibits · Every ad example carries a tamper-evident lab timestamp in our public record.</span><span class="kl-parent-hide">' + esc(exhibits.fair_use_note || "Fair-use journalistic exhibits · CU Boulder KidAdLens Lab") + "</span></figcaption>" +
       "</figure>"
     );
   }
@@ -599,11 +601,11 @@
             "</div>" +
           "</div></td>" +
           '<td><span class="kl-age-pill ' + ratingClass + '">' + storePrefix + esc(app.apple_age_rating) + "</span>" +
-            '<div style="font-size:0.74rem;color:var(--ink-subtle);margin-top:0.2rem;">' + esc(app.coppa_scope) + "</div></td>" +
-          '<td><span class="kl-num">v' + esc(app.applovin_sdk_version) + "</span>" +
+            '<div style="font-size:0.74rem;color:var(--ink-subtle);margin-top:0.2rem;"><span class="kl-parent-only">' + esc(String(app.coppa_scope || "").replace(/Under-13 COPPA-reachable \(Apple App Store 12\+\)/gi, "Kids under 13 can still download (Apple 12+)").replace(/COPPA-covered child-directed/gi, "Made for kids under 13")) + '</span><span class="kl-parent-hide">' + esc(app.coppa_scope) + "</span></div></td>" +
+          '<td><span class="kl-parent-only" style="font-size:0.8rem;color:var(--accent-red);font-weight:650;">Safety switch removed</span><span class="kl-parent-hide"><span class="kl-num">v' + esc(app.applovin_sdk_version) + "</span>" +
             '<div style="font-size:0.74rem;color:var(--accent-red);font-weight:650;">No <code>setIsAgeRestrictedUser:</code></div>' +
             '<div style="font-size:0.74rem;color:var(--ink-subtle);">' + (app.platform === "android" ? "Android Google Play" : ("ATT IDFA classifier criteria · " + esc(app.skadnetwork_items_count) + " SKAN IDs")) + "</div>" +
-            orphanNote +
+            orphanNote + "</span>" +
           "</td>" +
           '<td><div class="kl-num">Omitted: ' + esc(app.fills_baseline_omitted) + "</div>" +
             '<div class="kl-num">ATT denied: ' + esc(app.fills_ios_v13_att_denied) + "</div>" +
@@ -639,7 +641,8 @@
           "Representative in-app mobile captures from audited kids’ games (strictly separated from Deep Frontier companion-web telemetry).";
       } else {
         intro.innerHTML =
-          "Byte-verified ad captures linked to AppLovin Exchange and DSP buyers (<code>aarki.com</code>, <code>smadex.com</code>, <code>moloco.com</code>, <code>jampp.com</code>).";
+          '<span class="kl-parent-only">Verified ads returned by AppLovin’s ad system to our CU Boulder lab replays of these kids’ games (reproduced in our lab, not captured on a child’s screen).</span>' +
+          '<span class="kl-parent-hide">Byte-verified ad captures linked to AppLovin Exchange and DSP buyers (<code>aarki.com</code>, <code>smadex.com</code>, <code>moloco.com</code>, <code>jampp.com</code>).</span>';
       }
     }
 
@@ -683,15 +686,20 @@
       var html = displaySlice.map(function (c) {
       var cpm = c.observed_cpm_usd != null ? ("$" + Number(c.observed_cpm_usd).toFixed(2) + " CPM") : "";
       var appNames = (c.apps || []).map(function (a) { return a.app_title; }).join(", ");
-      var plainDesc = "Verified " + String(c.category_label || "age-restricted").toLowerCase() + " ad for " + (c.brand || "this advertiser") + " shown inside " + (appNames || "a kids’ game") + " because the child-safety switch was missing or ignored.";
+      var isInGameEv = c.capture_channel === "virtualized_in_game" || String(c.provenance_label || "").toLowerCase().indexOf("in-game") >= 0;
+      var evChannelLbl = isInGameEv ? "Seen in game" : "Reproduced in lab";
+      var plainDesc = isInGameEv
+        ? ("Verified " + String(c.category_label || "age-restricted").toLowerCase() + " ad for " + (c.brand || "this advertiser") + " captured live inside " + (appNames || "a kids’ game") + " because the child-safety switch was off or ignored.")
+        : ("Verified " + String(c.category_label || "age-restricted").toLowerCase() + " ad for " + (c.brand || "this advertiser") + " returned in our lab replay of " + (appNames || "a kids’ game") + "’s ad request because the child-safety switch was missing or ignored.");
       return (
         '<article class="kl-ev-card">' +
           '<div class="kl-ev-thumb-wrap">' +
-            '<img src="' + esc(c.image_path) + '" alt="' + esc(c.brand + " ad captured in " + appNames) + '" />' +
+            '<img src="' + esc(c.image_path) + '" alt="' + esc(c.brand + " ad for " + appNames) + '" />' +
           "</div>" +
           '<div class="kl-ev-body">' +
             '<div class="kl-ev-badges">' +
               '<span class="kl-badge kl-badge-prog">' + esc(c.category_label) + "</span>" +
+              '<span class="kl-badge kl-badge-cat">' + esc(evChannelLbl) + "</span>" +
               (!isParentMode && c.buyer_dsp ? '<span class="kl-badge kl-badge-cat">DSP: ' + esc(String(c.buyer_dsp).replace(/google_admob_gma/gi, "Google AdMob")) + "</span>" : "") +
               (!isParentMode && cpm ? '<span class="kl-badge kl-badge-cat">' + esc(cpm) + "</span>" : "") +
             "</div>" +

@@ -188,6 +188,7 @@
           '<a class="kl-btn-primary" href="' + esc(mailHref) + '">Open Pre-Filled Email to kidadlens@colorado.edu →</a>' +
           (scrubbedBlobUrl ? '<a class="kl-btn-gold" href="' + esc(scrubbedBlobUrl) + '" download="' + esc(scrubbedName) + '">Download EXIF-Scrubbed Screenshot (PNG) ↓</a>' : '') +
           '<button type="button" class="kl-btn-secondary" id="kl-copy-static-tip">Copy Report Text</button>' +
+          '<button type="button" class="kl-btn-secondary" id="kl-copy-reg-tip">Copy FTC / Colorado AG Complaint</button>' +
           '<button type="button" class="kl-btn-ghost" id="kl-edit-static-tip">Edit / Report Another App</button>' +
         '</div>' +
         '<p style="color:var(--ink-muted);font-size:0.84rem;margin:0.75rem 0 0;">Using Gmail or webmail with no mail app? Click <strong>Copy Report Text</strong> above and paste it into an email to <strong>kidadlens@colorado.edu</strong>. Need immediate protection? Jump back to <a href="#parent-immediate-steps">Remove app / FTC &amp; Colorado AG steps ↑</a>.</p>';
@@ -197,6 +198,20 @@
           if (navigator.clipboard && navigator.clipboard.writeText) {
             navigator.clipboard.writeText("To: kidadlens@colorado.edu\nSubject: " + subj + "\n\n" + body).then(function () {
               copyBtn.textContent = "Copied! Paste into Gmail or Outlook";
+            });
+          }
+        };
+      }
+      var regBtn = document.getElementById("kl-copy-reg-tip");
+      if (regBtn) {
+        regBtn.onclick = function () {
+          var regTxt = "Consumer Complaint — Inappropriate Ad in Child-Rated App\n" +
+            "App Name: " + appName + "\nPlatform: " + platform + "\nAd Category: " + cat + "\n" +
+            "Details: " + desc + "\n" +
+            "Requested Action: Please investigate COPPA / child-directed advertising compliance and age-gating controls for this app and its ad network.";
+          if (navigator.clipboard && navigator.clipboard.writeText) {
+            navigator.clipboard.writeText(regTxt).then(function () {
+              regBtn.textContent = "Copied FTC / CO AG Complaint!";
             });
           }
         };
