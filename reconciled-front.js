@@ -164,7 +164,8 @@
         '</a>'
       : "";
 
-    var routeHtml = (deliv.route_tokens || []).map(function (tok) {
+    var routeHtml = (deliv.route_tokens || []).map(function (rawTok) {
+      var tok = String(rawTok || "").replace(/google_admob_gma/gi, "Google AdMob");
       return '<span class="kl-route-hop">' + esc(tok) + '</span>';
     }).join('<span class="kl-route-sep" aria-hidden="true">\u203a</span>');
 

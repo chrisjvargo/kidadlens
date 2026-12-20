@@ -6,7 +6,7 @@
     "Source: KidAdLens, University of Colorado Boulder (CMDI / APRD) · No individual impression data released.";
 
   var APA_CITE =
-    "Vargo, C. J., & Rahman, M. S. (2026). KidAdLens: Children's Mobile Advertising Safety & COPPA Transparency. University of Colorado Boulder, CMDI. https://chrisjvargo.com/kidadlens/datasets.html";
+    "Vargo, C. J., & Rahman, M. S. (2026). KidAdLens Public Children’s Advertising & COPPA Audit Datasets (Version 2026-12-20) [Data set]. University of Colorado Boulder, College of Communication, Media, Design and Information. https://chrisjvargo.com/kidadlens/datasets.html (CC BY 4.0)";
 
   function esc(s) {
     return String(s == null ? "" : s)
@@ -327,7 +327,7 @@
       { label: "Kid-Safe Contextual (SuperAwesome)", sub: "COPPA-safe · n=" + fmtNum(saBids) + " bids (median $13.87)", value: safe, color: "#065f46" },
       { label: "All Kids’ Game Bids (Mean)", sub: fmtNum(totalBids) + " real bids (" + fmtNum(floors) + " static floors excluded)", value: overall, color: "#111111" },
       { label: "All Kids’ Game Bids (Median)", sub: "Typical clearing price · 91.9% Subway Surfers", value: median, color: "#565a5c" },
-      { label: "Gambling & Loan Remnant Bids", sub: "n=15 open-exchange bids (vs. 350+ gambling cards)", value: gamb, color: "#b71c1c" },
+      { label: "Gambling & Loan Remnant Bids", sub: "n=15 open-exchange bids (full ledger: n=347 gambling, $7.27 mean)", value: gamb, color: "#b71c1c" },
     ];
     var built = buildHorizontalBarsSvg(items, Math.max(safe, overall) * 1.15, function (v) {
       return fmtUsd(v) + " CPM";
@@ -464,15 +464,15 @@
         color: "#0277bd",
       },
       {
-        label: "CO-Eligible Apps Byte-Verified",
-        sub: fmtNum(ov.apps_byte_verified_exhaustive || 1291) + " of " + fmtNum(kp.co_apps_eligible || ov.co_apps_eligible || 2999) + " CO-eligible apps @ 100% wire parity",
-        value: Math.min(100, Math.round(((ov.apps_byte_verified_exhaustive || 1291) / (kp.co_apps_eligible || ov.co_apps_eligible || 2999)) * 1000) / 10),
+        label: "CO Install-Weighted Byte-Parity",
+        sub: "CO-eligible install share @ 100% wire parity (" + fmtNum(ov.apps_byte_verified_exhaustive || 1291) + " all-corpus apps byte-verified)",
+        value: Math.min(100, Number((prog && prog.co_coverage && prog.co_coverage.co_exposure_byte_parity_pct) || 63.5)),
         color: "#111111",
       },
       {
-        label: "Deep COPPA Binary Audits",
-        sub: fmtNum(coppaDone) + " of " + fmtNum(kp.co_apps_eligible || ov.co_apps_eligible || 2999) + " CO-eligible apps (static SDK & flag audits)",
-        value: Math.min(100, Math.round((coppaDone / (kp.co_apps_eligible || ov.co_apps_eligible || 2999)) * 1000) / 10),
+        label: "All-Corpus Deep COPPA Binary Audits",
+        sub: fmtNum(coppaDone) + " of " + fmtNum((prog && prog.co_coverage && prog.co_coverage.active_corpus_evaluated) || 6744) + " total evaluated apps (static SDK & flag audits)",
+        value: Math.min(100, Math.round((coppaDone / Number((prog && prog.co_coverage && prog.co_coverage.active_corpus_evaluated) || 6744)) * 1000) / 10),
         color: "#8d7334",
       },
     ];
@@ -563,6 +563,14 @@
             sub: fmtNum(byCf.omitted.n) + " bids sent without an explicit child flag",
             value: Number(byCf.omitted.mean_cpm_usd || 0),
             color: "#b42318",
+          });
+        }
+        if (byCf.child_off && byCf.child_off.n >= 5) {
+          items.push({
+            label: "In-App Mobile · Child Flag OFF (small sample)",
+            sub: fmtNum(byCf.child_off.n) + " bids w/ explicit flag OFF · med " + fmtUsd(byCf.child_off.median_cpm_usd) + " (438+955+41 = 1,434)",
+            value: Number(byCf.child_off.mean_cpm_usd || 0),
+            color: "#7f1d1d",
           });
         }
       }
@@ -949,12 +957,12 @@
       var et = String(r.event_type || r.label || "other");
       var cnt = Number(r.events_count != null ? r.events_count : (r.verified_events != null ? r.verified_events : (r.count || r.events || 0)));
       if (cnt <= 0) return;
-      var pGroup = planeRaw === "in_app_mobile" ? "In-App Kids’ Games" : (planeRaw.indexOf("web") >= 0 ? "Web Companion / Developer Sites" : "Web & Mobile Probes");
+      var pGroup = planeRaw === "in_app_mobile" ? "In-App Kids’ Games" : (planeRaw === "web_benchmark" ? "US Web Benchmark (separate plane)" : ((planeRaw === "web_companion" || planeRaw === "web_kids_developer") ? "Kids’ Web & Developer Sites" : "Web Probes"));
       var key = pGroup + "::" + et;
       if (!grouped[key]) {
-        var rawLbl = plainMap[et] || (et.indexOf("sdk_ad_refresh") === 0 ? "Background ads keep reloading" : String(r.event_label || et).replace(/_/g, " "));
+        var rawLbl = plainMap[et] || ((et.indexOf("sdk_ad_refresh") >= 0 || String(r.event_label || "").toLowerCase().indexOf("ad-refresh") >= 0 || String(r.event_label || "").toLowerCase().indexOf("refresh") >= 0) ? "Background SDK ad-refresh timer" : String(r.event_label || et).replace(/_/g, " "));
         var lbl = rawLbl.charAt(0).toUpperCase() + rawLbl.slice(1);
-        if (lbl.length > 44) lbl = lbl.slice(0, 41).replace(/\s+\S*$/, "") + "…";
+        if (lbl.length > 40) lbl = lbl.slice(0, 38).replace(/\s+\S*$/, "");
         grouped[key] = { label: lbl, plane: pGroup, tier: tierRaw, value: 0 };
         order.push(key);
       }
@@ -964,9 +972,9 @@
       var g = grouped[k];
       return {
         label: g.label,
-        sub: g.plane + (g.tier.indexOf("static") >= 0 ? " · static check" : " · runtime / DOM verified"),
+        sub: g.plane + (g.tier.indexOf("static") >= 0 ? " · static SDK check" : " · verified live"),
         value: g.value,
-        color: g.plane === "In-App Kids’ Games" ? "#b42318" : "#0277bd",
+        color: g.plane === "In-App Kids’ Games" ? "#b42318" : (g.plane.indexOf("Benchmark") >= 0 ? "#475569" : "#0277bd"),
       };
     }).sort(function (a, b) { return b.value - a.value; }).slice(0, 7);
     if (!items.length) return;

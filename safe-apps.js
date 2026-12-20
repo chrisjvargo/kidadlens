@@ -9,9 +9,15 @@
 
   var KNOWN_AGE_BANDS = {
     "org.pbskids.gamesapp": "Ages 2–8 · Early Learning",
+    "org.khankids.android": "Ages 2–8 · Early Learning",
     "com.edokicademy.montessoriacademy": "Ages 3–7 · Preschool",
+    "com.intellijoy.android.reading.free": "Ages 3–7 · Early Reading",
+    "com.rvappstudios.kids.coloring.book.color.painting": "Ages 2–6 · Coloring & Art",
+    "com.rvappstudios.sight.words.phonics.reading.kids.games": "Ages 3–7 · Phonics & Reading",
+    "com.rvappstudios.toddler.preschool.kids.learning.games": "Ages 2–5 · Toddler & Preschool",
     "com.sagosago.World.googleplay": "Ages 2–5 · Preschool Play",
     "com.sinyee.babybus.taxi": "Ages 2–6 · Kids Learning",
+    "jigsaw.puzzle.casual.games.word.brain": "Ages 3–8 · Kids Puzzles",
     "com.rvappstudios.abc_kids_toddler_tracing_phonics": "Ages 2–6 · Phonics & Tracing",
     "com.budgestudios.googleplay.PawPatrolRescueWorld": "Ages 3–7 · Preschool Play"
   };
@@ -181,7 +187,7 @@
       grid.innerHTML =
         '<div class="kl-panel">' +
           "<h3>Strict Safety Audits In Progress</h3>" +
-          '<p class="kl-muted kl-mb-0">No apps currently clear both our 2,000+ creative screen and child-privacy conduct check. <a href="alerts.html">Sign up for Safe App Alerts</a> to hear the moment the next free kids’ app graduates.</p>' +
+          '<p class="kl-muted kl-mb-0">No apps currently clear both our 2,000+ ad check and child-privacy conduct check. <a href="alerts.html">Sign up for Safe App Alerts</a> to hear the moment the next free kids’ app graduates.</p>' +
         "</div>";
       return;
     }
@@ -222,7 +228,7 @@
           buildCoppaChecksHtml(reviewed, entry.store_id, entry.name) +
           '<dl class="kl-safe-metrics">' +
             '<div><dt>Clean Ad & Screen Checks</dt><dd>' + esc(reviewed) + ' <span class="kl-safe-zero">(0 harmful)</span></dd></div>' +
-            '<div><dt>Audit Standard</dt><dd>' + Number(threshold || 2000).toLocaleString("en-US") + '+ creatives · Conduct clean</dd></div>' +
+            '<div><dt>Audit Standard</dt><dd>' + Number(threshold || 2000).toLocaleString("en-US") + '+ ad checks · Clean</dd></div>' +
             '<div><dt>Certified</dt><dd>' + esc(certMonth) + "</dd></div>" +
             '<div><dt>Next Renewal Audit</dt><dd>' + esc(renewMonth) + "</dd></div>" +
           "</dl>" +

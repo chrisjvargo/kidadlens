@@ -318,7 +318,7 @@
       art.appendChild(topRow);
 
       art.appendChild(el("strong", null, (c.advertiser || "Sponsor") + (c.product_or_service ? " — " + c.product_or_service : "")));
-      art.appendChild(el("p", "kl-note-caption kl-mb-0", (c.show_name || "") + (c.primary_genre ? " · " + c.primary_genre : "") + (c.episode_title ? " — " + c.episode_title.slice(0, 90) : "")));
+      art.appendChild(el("p", "kl-note-caption kl-mb-0", (c.show_name || "") + (c.primary_genre ? " · " + c.primary_genre : "") + (c.episode_title ? " — " + (c.episode_title.length > 84 ? c.episode_title.slice(0, 82).replace(/\s+\S*$/, "") + "…" : c.episode_title) : "")));
 
       if (c.evidence_quote) {
         var qEl = el("blockquote", "kl-mb-0", "“" + c.evidence_quote + "”");
@@ -340,7 +340,7 @@
         art.appendChild(audio);
       }
 
-      var plainPlanes = Array.isArray(c.plane_labels) && c.plane_labels.length ? c.plane_labels.join(" · ") : "Verified Audio Clip";
+      var plainPlanes = Array.isArray(c.plane_labels) && c.plane_labels.length ? c.plane_labels.map(function (pl) { return String(pl).replace(/Paired Splice Diff/gi, "Swapped between downloads").replace(/DAI Wire Chain/gi, "Dynamic ad server verified"); }).join(" · ") : "Verified Audio Clip";
       art.appendChild(el("span", "kl-note-caption", plainPlanes));
       grid.appendChild(art);
     });
@@ -394,12 +394,19 @@
     thead.appendChild(hr);
     tbl.appendChild(thead);
 
+    var nameFreq = {};
+    (feedData.shows_ledger || []).forEach(function (x) {
+      var k = String(x.name || "").trim().toLowerCase();
+      nameFreq[k] = (nameFreq[k] || 0) + 1;
+    });
     var tbody = document.createElement("tbody");
     rows.slice(0, visibleLedgerLimit).forEach(function (r) {
       var tr = document.createElement("tr");
       tr.appendChild(el("td", null, r.apple_chart_rank ? "#" + r.apple_chart_rank : "—"));
       var tdShow = document.createElement("td");
-      tdShow.appendChild(el("strong", null, r.name));
+      var nmKey = String(r.name || "").trim().toLowerCase();
+      var dispName = r.name + (nameFreq[nmKey] > 1 && r.show_id ? " (" + String(r.show_id).replace(/^apple:/i, "Apple ID ") + ")" : "");
+      tdShow.appendChild(el("strong", null, dispName));
       if (r.artist) {
         tdShow.appendChild(document.createElement("br"));
         tdShow.appendChild(el("span", "kl-note-caption", r.artist + (r.primary_genre ? " · " + r.primary_genre : "")));

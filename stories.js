@@ -120,10 +120,10 @@
           '<div class="kl-exhibit-foot">' +
             '<div class="kl-exhibit-badges">' +
               '<span class="kl-exhibit-harm">' + esc(it.harm_badge || "Adult Ad") + "</span>" +
-              (it.meta_badge ? '<span class="kl-exhibit-meta">' + esc(it.meta_badge) + "</span>" : "") +
+              (it.meta_badge ? '<span class="kl-exhibit-meta kl-parent-hide">' + esc(it.meta_badge) + "</span>" : "") +
             "</div>" +
             '<p class="kl-exhibit-cap">' + esc(it.caption || "") + "</p>" +
-            '<a class="kl-exhibit-trace" href="' + esc(it.trace_href || "network.html") + '">Trace exact wire chain →</a>' +
+            '<a class="kl-exhibit-trace kl-parent-hide" href="' + esc(it.trace_href || "network.html") + '">Trace exact wire chain →</a>' +
           "</div>" +
         "</div>"
       );
@@ -575,9 +575,31 @@
     var shownLimit = Math.min(cards.length, initialLimit);
     function renderEvSlice(lim) {
       var slice = cards.slice(0, lim);
-      var html = slice.map(function (c) {
+      var isParentMode = document.body.classList.contains("kl-parent-summary");
+      var displaySlice = slice;
+      if (isParentMode && lim <= 12 && cards.length > lim) {
+        var picked = [], seenPair = {}, seenApp = {};
+        for (var pi = 0; pi < cards.length && picked.length < lim; pi++) {
+          var pc = cards[pi];
+          var pa = ((pc.apps && pc.apps[0] && pc.apps[0].app_title) || "").toLowerCase();
+          var pk = pa + "::" + String(pc.brand || "").toLowerCase();
+          if (!seenApp[pa] && !seenPair[pk]) { picked.push(pc); seenApp[pa] = 1; seenPair[pk] = 1; }
+        }
+        for (var pj = 0; pj < cards.length && picked.length < lim; pj++) {
+          var qc = cards[pj];
+          var qa = ((qc.apps && qc.apps[0] && qc.apps[0].app_title) || "").toLowerCase();
+          var qk = qa + "::" + String(qc.brand || "").toLowerCase();
+          if (!seenPair[qk]) { picked.push(qc); seenPair[qk] = 1; }
+        }
+        for (var pk2 = 0; pk2 < cards.length && picked.length < lim; pk2++) {
+          if (picked.indexOf(cards[pk2]) === -1) picked.push(cards[pk2]);
+        }
+        displaySlice = picked;
+      }
+      var html = displaySlice.map(function (c) {
       var cpm = c.observed_cpm_usd != null ? ("$" + Number(c.observed_cpm_usd).toFixed(2) + " CPM") : "";
       var appNames = (c.apps || []).map(function (a) { return a.app_title; }).join(", ");
+      var plainDesc = "Verified " + String(c.category_label || "age-restricted").toLowerCase() + " ad for " + (c.brand || "this advertiser") + " shown inside " + (appNames || "a kids’ game") + " because the child-safety switch was missing or ignored.";
       return (
         '<article class="kl-ev-card">' +
           '<div class="kl-ev-thumb-wrap">' +
@@ -586,14 +608,14 @@
           '<div class="kl-ev-body">' +
             '<div class="kl-ev-badges">' +
               '<span class="kl-badge kl-badge-prog">' + esc(c.category_label) + "</span>" +
-              (c.buyer_dsp ? '<span class="kl-badge kl-badge-cat">DSP: ' + esc(c.buyer_dsp) + "</span>" : "") +
-              (cpm ? '<span class="kl-badge kl-badge-cat">' + esc(cpm) + "</span>" : "") +
+              (!isParentMode && c.buyer_dsp ? '<span class="kl-badge kl-badge-cat">DSP: ' + esc(String(c.buyer_dsp).replace(/google_admob_gma/gi, "Google AdMob")) + "</span>" : "") +
+              (!isParentMode && cpm ? '<span class="kl-badge kl-badge-cat">' + esc(cpm) + "</span>" : "") +
             "</div>" +
             '<h3 class="kl-ev-title">' + esc(c.brand) + " inside " + esc(appNames) + "</h3>" +
-            '<p class="kl-ev-meta">' + esc(c.verified_summary) + "</p>" +
+            '<p class="kl-ev-meta">' + esc(isParentMode ? plainDesc : String(c.verified_summary || "").replace(/google_admob_gma/gi, "Google AdMob")) + "</p>" +
             '<div class="kl-ev-links">' +
-              '<a href="' + esc(c.network_trace_link) + '">Trace in COPPA Graph →</a>' +
-              '<a href="' + esc(c.findings_link) + '">View Finding Card</a>' +
+              (!isParentMode ? '<a href="' + esc(c.network_trace_link) + '">Trace in COPPA Graph →</a>' : "") +
+              '<a href="' + esc(c.findings_link) + '">' + (isParentMode ? "View Ad Details →" : "View Finding Card") + "</a>" +
             "</div>" +
           "</div>" +
         "</article>"
@@ -955,6 +977,19 @@
     document.querySelectorAll("#story-overview-grid [data-ov-slug]").forEach(function (card) {
       card.classList.toggle("is-active", card.getAttribute("data-ov-slug") === story.slug);
     });
+    var mobSel = document.getElementById("story-mobile-select");
+    if (mobSel && cachedStoriesDoc && Array.isArray(cachedStoriesDoc.stories)) {
+      if (!mobSel.options.length) {
+        cachedStoriesDoc.stories.forEach(function (st) {
+          var opt = document.createElement("option");
+          opt.value = st.slug;
+          opt.textContent = "Story #" + st.story_number + " of " + cachedStoriesDoc.stories.length + ": " + (st.tab_label || st.headline || "").slice(0, 44);
+          mobSel.appendChild(opt);
+        });
+        mobSel.addEventListener("change", function () { selectStoryBySlug(mobSel.value, false); });
+      }
+      mobSel.value = story.slug;
+    }
     document.querySelectorAll("#story-switcher .kl-story-tab[data-story-slug]").forEach(function (btn) {
       var match = btn.getAttribute("data-story-slug") === story.slug;
       btn.classList.toggle("is-active", match);
@@ -1072,6 +1107,10 @@
     document.querySelectorAll("[data-story-mode]").forEach(function (btn) {
       btn.addEventListener("click", function () {
         applyViewMode(btn.getAttribute("data-story-mode"));
+        if (cachedStoriesDoc && activeStorySlug) {
+          var curSt = (cachedStoriesDoc.stories || []).find(function (s) { return s.slug === activeStorySlug; });
+          if (curSt) renderEvidenceGallery(curSt);
+        }
       });
     });
     document.querySelectorAll('a[href="#researcher-addendum"]').forEach(function (lnk) {

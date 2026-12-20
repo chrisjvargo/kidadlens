@@ -10,7 +10,7 @@
 
   // Disclose static-mirror 1-click email subscription upfront before form submit
   var submitBtn = form.querySelector('button[type="submit"]');
-  if (submitBtn) submitBtn.textContent = "Prepare 1-Click Alert Email (No Account Needed)";
+  if (submitBtn) submitBtn.textContent = "Open Pre-Filled Alert Email (No Account Needed)";
   var alH2 = signedOut ? signedOut.querySelector("h2") : null;
   if (alH2) alH2.textContent = "Subscribe to Parent Email Alerts (No Account Needed)";
   document.querySelectorAll(".kl-check-list li").forEach(function (li) {
@@ -22,7 +22,7 @@
     var note = document.createElement("p");
     note.id = "kl-static-alerts-note";
     note.className = "kl-device-note";
-    note.textContent = "Public mirror signup: Selecting your alert topics, watched games, and cadence below prepares a pre-filled subscription email directly to kidadlens@colorado.edu — no account or password required.";
+    note.textContent = "No account needed: Choose your topics and watched games below to open a pre-filled email to kidadlens@colorado.edu (or copy the text for Gmail/webmail).";
     form.insertBefore(note, form.firstChild);
   }
 

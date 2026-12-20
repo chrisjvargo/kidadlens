@@ -122,7 +122,14 @@
       if (receipt) {
         receipt.hidden = false;
         receipt.innerHTML = '<div class="kl-receipt-eyebrow" style="color:#b71c1c;">Almost Ready</div><p style="margin:0.3rem 0 0;">Please ' + esc(errs.join("; ")) + '.</p>';
-        receipt.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        var editBtn = document.getElementById("kl-edit-static-tip");
+      if (editBtn) {
+        editBtn.onclick = function () {
+          receipt.hidden = true;
+          form.scrollIntoView({ behavior: "smooth", block: "start" });
+        };
+      }
+      receipt.scrollIntoView({ behavior: "smooth", block: "nearest" });
       }
       return;
     }
@@ -153,7 +160,9 @@
           '<a class="kl-btn-primary" href="' + esc(mailHref) + '">Open Pre-Filled Email to kidadlens@colorado.edu →</a>' +
           (scrubbedBlobUrl ? '<a class="kl-btn-gold" href="' + esc(scrubbedBlobUrl) + '" download="' + esc(scrubbedName) + '">Download EXIF-Scrubbed Screenshot (PNG) ↓</a>' : '') +
           '<button type="button" class="kl-btn-secondary" id="kl-copy-static-tip">Copy Report Text</button>' +
-        '</div>';
+          '<button type="button" class="kl-btn-ghost" id="kl-edit-static-tip">Edit / Report Another App</button>' +
+        '</div>' +
+        '<p style="color:var(--ink-muted);font-size:0.84rem;margin:0.75rem 0 0;">Using Gmail or webmail with no mail app? Click <strong>Copy Report Text</strong> above and paste it into an email to <strong>kidadlens@colorado.edu</strong>. Need immediate protection? Jump back to <a href="#parent-immediate-steps">Remove app / FTC &amp; Colorado AG steps ↑</a>.</p>';
       var copyBtn = document.getElementById("kl-copy-static-tip");
       if (copyBtn) {
         copyBtn.onclick = function () {

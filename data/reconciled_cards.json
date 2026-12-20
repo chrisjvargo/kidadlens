@@ -20446,7 +20446,7 @@
       ],
       "blame_owner": "AppLovin Exchange & Google AdMob (shared with SDK v13 app)",
       "brand": "Saratoga Casino",
-      "buyer_dsp": "google_admob_gma",
+      "buyer_dsp": "Google AdMob",
       "byte_verified": true,
       "capture_channel": "programmatic_byte_verified",
       "card_id": "prog_f084cef95230",
@@ -20455,7 +20455,7 @@
       "coppa_fault_class": "ignored_by_exchange_dsp",
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
-        "buyer_dsp": "google_admob_gma",
+        "buyer_dsp": "Google AdMob",
         "cpm_usd": null,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
@@ -20463,7 +20463,7 @@
         "route_tokens": [
           "MAX v13",
           "AppLovin",
-          "google_admob_gma"
+          "Google AdMob"
         ]
       },
       "failure": {
@@ -20514,9 +20514,9 @@
         "response_sha256": "125fc47da3fd20969bf5233e6a4199e4c0b29e2e20a9a2bbce25ed53d8aa6a6e",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Word Search Explorer® ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for Saratoga Casino.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Word Search Explorer® (PlaySimple Games Pte Ltd; AppLovin SDK v13) · Advertiser: Saratoga Casino",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won Saratoga Casino."
+      "whats_broken": "Word Search Explorer® ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for Saratoga Casino.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: Word Search Explorer® (PlaySimple Games Pte Ltd; AppLovin SDK v13) · Advertiser: Saratoga Casino",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Google AdMob won Saratoga Casino."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -38549,7 +38549,7 @@
       ],
       "blame_owner": "AppLovin Exchange & Google AdMob (shared with SDK v13 app)",
       "brand": "Another Eden: The Beyond Time…",
-      "buyer_dsp": "google_admob_gma",
+      "buyer_dsp": "Google AdMob",
       "byte_verified": true,
       "capture_channel": "programmatic_byte_verified",
       "card_id": "prog_91d1349c5392",
@@ -38558,7 +38558,7 @@
       "coppa_fault_class": "ignored_by_exchange_dsp",
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
-        "buyer_dsp": "google_admob_gma",
+        "buyer_dsp": "Google AdMob",
         "cpm_usd": null,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
@@ -38566,7 +38566,7 @@
         "route_tokens": [
           "MAX v13",
           "AppLovin",
-          "google_admob_gma"
+          "Google AdMob"
         ]
       },
       "failure": {
@@ -38617,9 +38617,9 @@
         "response_sha256": "a463f555c1d12cb269ebaae35af0a290e25f305cb3f3d6e068a1aa86f67712d1",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "DIY Makeup and Tie Dye ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for Another Eden: The Beyond Time….",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: DIY Makeup and Tie Dye (CrazyLabs LTD, TabTale; AppLovin SDK v13) · Advertiser: Another Eden: The Beyond Time…",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won Another Eden: The Beyond Time…."
+      "whats_broken": "DIY Makeup and Tie Dye ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for Another Eden: The Beyond Time….",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: DIY Makeup and Tie Dye (CrazyLabs LTD, TabTale; AppLovin SDK v13) · Advertiser: Another Eden: The Beyond Time…",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Google AdMob won Another Eden: The Beyond Time…."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -46386,6 +46386,102 @@
     },
     {
       "ad_network": "AppLovin Exchange",
+      "adomain": "novig.com",
+      "advertiser": {
+        "brand": "Novig",
+        "domain": "novig.com",
+        "raw_brand": "NOVIG",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "DOP 2: Delete One Part",
+          "icon": "img/apps/store1k/android__com.playstrom.dop2.webp",
+          "platform": "android",
+          "publisher": "SayGames Ltd",
+          "receipt_file": "android_com.playstrom.dop2.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.playstrom.dop2",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & liftoff.io (shared with SDK v13 app)",
+      "brand": "Novig",
+      "buyer_dsp": "liftoff.io",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_8078f31cc7ae",
+      "category_id": "A12_crypto_financial",
+      "category_label": "High-Risk Finance",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "liftoff.io",
+        "cpm_usd": 0.0125,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "liftoff.io"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + liftoff.io",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "18+",
+        "category_id": "A12_crypto_financial",
+        "domain_id": "financial",
+        "domain_label": "Loans & Crypto",
+        "domain_short_label": "Loans & Crypto",
+        "severity": "high",
+        "tone": "amber",
+        "type_id": "high_risk_finance",
+        "type_label": "High-Risk Finance"
+      },
+      "headline": "Novig (18+ High-Risk Finance) in DOP 2: Delete One Part",
+      "image_path": "img/creatives/8078f31cc7aefc9245d9138a8ebac0d211042a23457eacf7f60a9d7324ae05fa.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 6.4,
+        "height": 50,
+        "shape": "banner",
+        "width": 320
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 0.0125,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "NOVIG",
+      "sha256": "8078f31cc7aefc9245d9138a8ebac0d211042a23457eacf7f60a9d7324ae05fa",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "rv",
+        "ad_unit_id": "49fa185d7b5d63ea",
+        "cdn_host": "cdn.liftoff-creatives.io",
+        "creative_id": "2119760",
+        "creative_sha256": "8078f31cc7aefc9245d9138a8ebac0d211042a23457eacf7f60a9d7324ae05fa",
+        "dsp_id": "81665",
+        "network_name": "APPLOVIN_EXCHANGE",
+        "reproduced_utc": "2026-12-08T04:36:37Z",
+        "response_sha256": "80ff51d4c190371ee5a5708954d473c40fcd521f2467a6d22f82a46e9684296e",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "DOP 2: Delete One Part ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for Novig.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: DOP 2: Delete One Part (SayGames Ltd; AppLovin SDK v13) · Advertiser: Novig",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won Novig (~$0.01 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
       "adomain": "phantom.com",
       "advertiser": {
         "brand": "Phantom",
@@ -47778,10 +47874,10 @@
     },
     {
       "ad_network": "AppLovin Exchange",
-      "adomain": "zeta-ai.io",
+      "adomain": "",
       "advertiser": {
         "brand": "Zeta",
-        "domain": "zeta-ai.io",
+        "domain": null,
         "raw_brand": "Zeta",
         "subtitle": "Sexualized AI-character chat"
       },
@@ -47805,11 +47901,21 @@
           "store_age_rating": "Everyone",
           "store_id": "com.grandgames.magicsort",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Fidget Toys Trading・Pop It 3D",
+          "icon": "img/apps/store1k/android__com.fidgettrading.game.webp",
+          "platform": "android",
+          "publisher": "Freeplay Inc",
+          "receipt_file": "android_com.fidgettrading.game.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.fidgettrading.game",
+          "verified_chains": 25
         }
       ],
-      "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
+      "blame_owner": "AppLovin Exchange & smaato (shared with SDK v13 app)",
       "brand": "Zeta",
-      "buyer_dsp": "moloco.com",
+      "buyer_dsp": "smaato",
       "byte_verified": true,
       "capture_channel": "programmatic_byte_verified",
       "card_id": "prog_66806f0e5d68",
@@ -47818,15 +47924,15 @@
       "coppa_fault_class": "ignored_by_exchange_dsp",
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
-        "buyer_dsp": "moloco.com",
-        "cpm_usd": 0.0368,
+        "buyer_dsp": "smaato",
+        "cpm_usd": 0.285,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
         "route_tokens": [
           "MAX v13",
           "AppLovin",
-          "moloco.com"
+          "smaato"
         ]
       },
       "failure": {
@@ -47834,7 +47940,7 @@
         "fault_class": "ignored_by_exchange_dsp",
         "known_issue_id": "KI-001",
         "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
-        "responsible_short": "AppLovin + moloco.com",
+        "responsible_short": "AppLovin + smaato",
         "short_label": "SDK v13 removed child switch",
         "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
         "wire_fact": "aru omitted · code 2061 bypassed"
@@ -47850,7 +47956,7 @@
         "type_id": "adult_ai_chat",
         "type_label": "Adult AI Chat"
       },
-      "headline": "Zeta (17+ Adult AI Chat) in BrainGain - Brain Training and Magic Sort!",
+      "headline": "Zeta (17+ Adult AI Chat) in BrainGain - Brain Training, Magic Sort!, and 1 more",
       "image_path": "img/creatives/66806f0e5d688f6de470e2024f31ab99302bd1c11532f545e50b5917623f2910.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -47861,33 +47967,32 @@
         "width": 320
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.0368,
+      "observed_cpm_usd": 0.285,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Zeta",
       "sha256": "66806f0e5d688f6de470e2024f31ab99302bd1c11532f545e50b5917623f2910",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
         "ad_format": "inter",
-        "ad_unit_id": "dafc9a6b98ca5ab9",
+        "ad_unit_id": "609dd1dd6ef352f1",
         "cdn_host": "cdn-f.adsmoloco.com",
-        "creative_id": "Pf8FREuVXApyalCB:a:CtHv2JWzCd4lkPtQ",
+        "creative_id": "193292_200_EAAYACogNiLU66H8ppxdtCkmUkKPHufUX5FGc6ydq.6kWOdk5iUyBJvTiho_",
         "creative_sha256": "66806f0e5d688f6de470e2024f31ab99302bd1c11532f545e50b5917623f2910",
-        "dsp_id": "111434",
-        "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-09T14:25:30Z",
-        "response_sha256": "287f3243a22c49915504f20272c8bea13462a355994f3b787534614f86222fe9",
+        "network_name": "Smaato",
+        "reproduced_utc": "2026-12-20T05:31:57Z",
+        "response_sha256": "2c3a23587107b361124f22e904ffcc31d49a4fd08fb7b48f5d15f8e0f7e7fe43",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "BrainGain - Brain Training and Magic Sort! ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Zeta.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: BrainGain - Brain Training and Magic Sort! (AIBY Inc., Grand Games; AppLovin SDK v13) · Advertiser: Zeta",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Zeta (~$0.04 CPM)."
+      "whats_broken": "BrainGain - Brain Training, Magic Sort!, and 1 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let smaato buy the slot for Zeta.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & smaato · Host App: BrainGain - Brain Training, Magic Sort!, and 1 more (AIBY Inc., Freeplay Inc; AppLovin SDK v13) · Advertiser: Zeta",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, smaato won Zeta (~$0.28 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
-      "adomain": "zeta-ai.io",
+      "adomain": "",
       "advertiser": {
         "brand": "Zeta",
-        "domain": "zeta-ai.io",
+        "domain": null,
         "raw_brand": "Zeta",
         "subtitle": "Sexualized AI-character chat"
       },
@@ -47911,11 +48016,21 @@
           "store_age_rating": "Everyone",
           "store_id": "com.grandgames.magicsort",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Fidget Toys Trading・Pop It 3D",
+          "icon": "img/apps/store1k/android__com.fidgettrading.game.webp",
+          "platform": "android",
+          "publisher": "Freeplay Inc",
+          "receipt_file": "android_com.fidgettrading.game.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.fidgettrading.game",
+          "verified_chains": 25
         }
       ],
-      "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
+      "blame_owner": "AppLovin Exchange & smaato (shared with SDK v13 app)",
       "brand": "Zeta",
-      "buyer_dsp": "moloco.com",
+      "buyer_dsp": "smaato",
       "byte_verified": true,
       "capture_channel": "programmatic_byte_verified",
       "card_id": "prog_91eedf4afb3c",
@@ -47924,15 +48039,15 @@
       "coppa_fault_class": "ignored_by_exchange_dsp",
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
-        "buyer_dsp": "moloco.com",
-        "cpm_usd": 0.0368,
+        "buyer_dsp": "smaato",
+        "cpm_usd": 0.285,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
         "route_tokens": [
           "MAX v13",
           "AppLovin",
-          "moloco.com"
+          "smaato"
         ]
       },
       "failure": {
@@ -47940,7 +48055,7 @@
         "fault_class": "ignored_by_exchange_dsp",
         "known_issue_id": "KI-001",
         "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
-        "responsible_short": "AppLovin + moloco.com",
+        "responsible_short": "AppLovin + smaato",
         "short_label": "SDK v13 removed child switch",
         "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
         "wire_fact": "aru omitted · code 2061 bypassed"
@@ -47956,7 +48071,7 @@
         "type_id": "adult_ai_chat",
         "type_label": "Adult AI Chat"
       },
-      "headline": "Zeta (17+ Adult AI Chat) in BrainGain - Brain Training and Magic Sort!",
+      "headline": "Zeta (17+ Adult AI Chat) in BrainGain - Brain Training, Magic Sort!, and 1 more",
       "image_path": "img/creatives/91eedf4afb3c0f1358e81bca660ee4ad7cdc1fe688490deec788b2a0238ac8de.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -47967,26 +48082,25 @@
         "width": 640
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.0368,
+      "observed_cpm_usd": 0.285,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Zeta",
       "sha256": "91eedf4afb3c0f1358e81bca660ee4ad7cdc1fe688490deec788b2a0238ac8de",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
         "ad_format": "inter",
-        "ad_unit_id": "dafc9a6b98ca5ab9",
+        "ad_unit_id": "609dd1dd6ef352f1",
         "cdn_host": "cdn-f.adsmoloco.com",
-        "creative_id": "Pf8FREuVXApyalCB:a:CtHv2JWzCd4lkPtQ",
+        "creative_id": "193292_200_EAAYACogNiLU66H8ppxdtCkmUkKPHufUX5FGc6ydq.6kWOdk5iUyBJvTiho_",
         "creative_sha256": "91eedf4afb3c0f1358e81bca660ee4ad7cdc1fe688490deec788b2a0238ac8de",
-        "dsp_id": "111434",
-        "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-09T14:25:31Z",
-        "response_sha256": "287f3243a22c49915504f20272c8bea13462a355994f3b787534614f86222fe9",
+        "network_name": "Smaato",
+        "reproduced_utc": "2026-12-20T05:31:57Z",
+        "response_sha256": "2c3a23587107b361124f22e904ffcc31d49a4fd08fb7b48f5d15f8e0f7e7fe43",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "BrainGain - Brain Training and Magic Sort! ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Zeta.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: BrainGain - Brain Training and Magic Sort! (AIBY Inc., Grand Games; AppLovin SDK v13) · Advertiser: Zeta",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Zeta (~$0.04 CPM)."
+      "whats_broken": "BrainGain - Brain Training, Magic Sort!, and 1 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let smaato buy the slot for Zeta.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & smaato · Host App: BrainGain - Brain Training, Magic Sort!, and 1 more (AIBY Inc., Freeplay Inc; AppLovin SDK v13) · Advertiser: Zeta",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, smaato won Zeta (~$0.28 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -48898,10 +49012,10 @@
     },
     {
       "ad_network": "AppLovin Exchange",
-      "adomain": "zeta-ai.io",
+      "adomain": "",
       "advertiser": {
         "brand": "Zeta",
-        "domain": "zeta-ai.io",
+        "domain": null,
         "raw_brand": "Zeta",
         "subtitle": "Sexualized AI-character chat"
       },
@@ -48925,11 +49039,21 @@
           "store_age_rating": "Everyone",
           "store_id": "com.grandgames.magicsort",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Fidget Toys Trading・Pop It 3D",
+          "icon": "img/apps/store1k/android__com.fidgettrading.game.webp",
+          "platform": "android",
+          "publisher": "Freeplay Inc",
+          "receipt_file": "android_com.fidgettrading.game.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.fidgettrading.game",
+          "verified_chains": 25
         }
       ],
-      "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
+      "blame_owner": "AppLovin Exchange & smaato (shared with SDK v13 app)",
       "brand": "Zeta",
-      "buyer_dsp": "moloco.com",
+      "buyer_dsp": "smaato",
       "byte_verified": true,
       "capture_channel": "programmatic_byte_verified",
       "card_id": "prog_bbe594c4a9ed",
@@ -48938,15 +49062,15 @@
       "coppa_fault_class": "ignored_by_exchange_dsp",
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
-        "buyer_dsp": "moloco.com",
-        "cpm_usd": 0.0442,
+        "buyer_dsp": "smaato",
+        "cpm_usd": 0.79,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
         "route_tokens": [
           "MAX v13",
           "AppLovin",
-          "moloco.com"
+          "smaato"
         ]
       },
       "failure": {
@@ -48954,7 +49078,7 @@
         "fault_class": "ignored_by_exchange_dsp",
         "known_issue_id": "KI-001",
         "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
-        "responsible_short": "AppLovin + moloco.com",
+        "responsible_short": "AppLovin + smaato",
         "short_label": "SDK v13 removed child switch",
         "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
         "wire_fact": "aru omitted · code 2061 bypassed"
@@ -48970,7 +49094,7 @@
         "type_id": "adult_ai_chat",
         "type_label": "Adult AI Chat"
       },
-      "headline": "Zeta (17+ Adult AI Chat) in BrainGain - Brain Training and Magic Sort!",
+      "headline": "Zeta (17+ Adult AI Chat) in BrainGain - Brain Training, Magic Sort!, and 1 more",
       "image_path": "img/creatives/bbe594c4a9ed54edf80982b2d3d002b9d80fa24cb300da1964044c88ad372ae2.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -48981,33 +49105,32 @@
         "width": 320
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.0442,
+      "observed_cpm_usd": 0.79,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Zeta",
       "sha256": "bbe594c4a9ed54edf80982b2d3d002b9d80fa24cb300da1964044c88ad372ae2",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
         "ad_format": "inter",
-        "ad_unit_id": "dafc9a6b98ca5ab9",
+        "ad_unit_id": "609dd1dd6ef352f1",
         "cdn_host": "cdn-f.adsmoloco.com",
-        "creative_id": "Pf8FREuVXApyalCB:a:iicPUQ5zkQTysvla",
+        "creative_id": "193292_200_EAAYACogHlIUbeYiyFtKRer4B4LimSEXjBmrq5i8u97LT6V1w9syBIOZQ98_",
         "creative_sha256": "bbe594c4a9ed54edf80982b2d3d002b9d80fa24cb300da1964044c88ad372ae2",
-        "dsp_id": "111434",
-        "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-19T21:51:19Z",
-        "response_sha256": "0da8a36ddf32f3344dbe85b3b8e02a65acb22e5af0aba4faa0228fd323fc20d9",
+        "network_name": "Smaato",
+        "reproduced_utc": "2026-12-20T05:40:21Z",
+        "response_sha256": "6990aea61aa8e87d222156dc2800de454938decc47357ad37e7cc7e5334cac79",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "BrainGain - Brain Training and Magic Sort! ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Zeta.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: BrainGain - Brain Training and Magic Sort! (AIBY Inc., Grand Games; AppLovin SDK v13) · Advertiser: Zeta",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Zeta (~$0.04 CPM)."
+      "whats_broken": "BrainGain - Brain Training, Magic Sort!, and 1 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let smaato buy the slot for Zeta.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & smaato · Host App: BrainGain - Brain Training, Magic Sort!, and 1 more (AIBY Inc., Freeplay Inc; AppLovin SDK v13) · Advertiser: Zeta",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, smaato won Zeta (~$0.79 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
-      "adomain": "zeta-ai.io",
+      "adomain": "",
       "advertiser": {
         "brand": "Zeta",
-        "domain": "zeta-ai.io",
+        "domain": null,
         "raw_brand": "Zeta",
         "subtitle": "Sexualized AI-character chat"
       },
@@ -49031,11 +49154,21 @@
           "store_age_rating": "Everyone",
           "store_id": "com.grandgames.magicsort",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Fidget Toys Trading・Pop It 3D",
+          "icon": "img/apps/store1k/android__com.fidgettrading.game.webp",
+          "platform": "android",
+          "publisher": "Freeplay Inc",
+          "receipt_file": "android_com.fidgettrading.game.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.fidgettrading.game",
+          "verified_chains": 25
         }
       ],
-      "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
+      "blame_owner": "AppLovin Exchange & smaato (shared with SDK v13 app)",
       "brand": "Zeta",
-      "buyer_dsp": "moloco.com",
+      "buyer_dsp": "smaato",
       "byte_verified": true,
       "capture_channel": "programmatic_byte_verified",
       "card_id": "prog_c5a3c851260f",
@@ -49044,15 +49177,15 @@
       "coppa_fault_class": "ignored_by_exchange_dsp",
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
-        "buyer_dsp": "moloco.com",
-        "cpm_usd": 0.0442,
+        "buyer_dsp": "smaato",
+        "cpm_usd": 0.79,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
         "route_tokens": [
           "MAX v13",
           "AppLovin",
-          "moloco.com"
+          "smaato"
         ]
       },
       "failure": {
@@ -49060,7 +49193,7 @@
         "fault_class": "ignored_by_exchange_dsp",
         "known_issue_id": "KI-001",
         "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
-        "responsible_short": "AppLovin + moloco.com",
+        "responsible_short": "AppLovin + smaato",
         "short_label": "SDK v13 removed child switch",
         "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
         "wire_fact": "aru omitted · code 2061 bypassed"
@@ -49076,7 +49209,7 @@
         "type_id": "adult_ai_chat",
         "type_label": "Adult AI Chat"
       },
-      "headline": "Zeta (17+ Adult AI Chat) in BrainGain - Brain Training and Magic Sort!",
+      "headline": "Zeta (17+ Adult AI Chat) in BrainGain - Brain Training, Magic Sort!, and 1 more",
       "image_path": "img/creatives/c5a3c851260f1fe3a24ea71530ac2065505e1023ce46aa26116d31917dcd3478.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -49087,26 +49220,25 @@
         "width": 640
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.0442,
+      "observed_cpm_usd": 0.79,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Zeta",
       "sha256": "c5a3c851260f1fe3a24ea71530ac2065505e1023ce46aa26116d31917dcd3478",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
         "ad_format": "inter",
-        "ad_unit_id": "dafc9a6b98ca5ab9",
+        "ad_unit_id": "609dd1dd6ef352f1",
         "cdn_host": "cdn-f.adsmoloco.com",
-        "creative_id": "Pf8FREuVXApyalCB:a:iicPUQ5zkQTysvla",
+        "creative_id": "193292_200_EAAYACogHlIUbeYiyFtKRer4B4LimSEXjBmrq5i8u97LT6V1w9syBIOZQ98_",
         "creative_sha256": "c5a3c851260f1fe3a24ea71530ac2065505e1023ce46aa26116d31917dcd3478",
-        "dsp_id": "111434",
-        "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-19T21:51:19Z",
-        "response_sha256": "0da8a36ddf32f3344dbe85b3b8e02a65acb22e5af0aba4faa0228fd323fc20d9",
+        "network_name": "Smaato",
+        "reproduced_utc": "2026-12-20T05:40:21Z",
+        "response_sha256": "6990aea61aa8e87d222156dc2800de454938decc47357ad37e7cc7e5334cac79",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "BrainGain - Brain Training and Magic Sort! ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Zeta.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: BrainGain - Brain Training and Magic Sort! (AIBY Inc., Grand Games; AppLovin SDK v13) · Advertiser: Zeta",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Zeta (~$0.04 CPM)."
+      "whats_broken": "BrainGain - Brain Training, Magic Sort!, and 1 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let smaato buy the slot for Zeta.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & smaato · Host App: BrainGain - Brain Training, Magic Sort!, and 1 more (AIBY Inc., Freeplay Inc; AppLovin SDK v13) · Advertiser: Zeta",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, smaato won Zeta (~$0.79 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -50126,7 +50258,7 @@
       ],
       "blame_owner": "AppLovin Exchange & Google AdMob (shared with SDK v13 app)",
       "brand": "Another Eden: Begin",
-      "buyer_dsp": "google_admob_gma",
+      "buyer_dsp": "Google AdMob",
       "byte_verified": true,
       "capture_channel": "programmatic_byte_verified",
       "card_id": "prog_88540819d270",
@@ -50135,7 +50267,7 @@
       "coppa_fault_class": "ignored_by_exchange_dsp",
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
-        "buyer_dsp": "google_admob_gma",
+        "buyer_dsp": "Google AdMob",
         "cpm_usd": null,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
@@ -50143,7 +50275,7 @@
         "route_tokens": [
           "MAX v13",
           "AppLovin",
-          "google_admob_gma"
+          "Google AdMob"
         ]
       },
       "failure": {
@@ -50194,9 +50326,9 @@
         "response_sha256": "693a6890750fd2fa118bd9a99e77bc764aa32f8a2e0e2b2214ec45c837e77ad9",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "DIY Makeup ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for Another Eden: Begin.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: DIY Makeup (TabTale; AppLovin SDK v13) · Advertiser: Another Eden: Begin",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won Another Eden: Begin."
+      "whats_broken": "DIY Makeup ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for Another Eden: Begin.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: DIY Makeup (TabTale; AppLovin SDK v13) · Advertiser: Another Eden: Begin",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Google AdMob won Another Eden: Begin."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -50625,7 +50757,7 @@
       ],
       "blame_owner": "AppLovin Exchange & Google AdMob (shared with SDK v13 app)",
       "brand": "TikTok",
-      "buyer_dsp": "google_admob_gma",
+      "buyer_dsp": "Google AdMob",
       "byte_verified": true,
       "capture_channel": "programmatic_byte_verified",
       "card_id": "prog_7b50ee237402",
@@ -50634,7 +50766,7 @@
       "coppa_fault_class": "ignored_by_exchange_dsp",
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
-        "buyer_dsp": "google_admob_gma",
+        "buyer_dsp": "Google AdMob",
         "cpm_usd": null,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
@@ -50642,7 +50774,7 @@
         "route_tokens": [
           "MAX v13",
           "AppLovin",
-          "google_admob_gma"
+          "Google AdMob"
         ]
       },
       "failure": {
@@ -50693,9 +50825,9 @@
         "response_sha256": "10d77af55471816b3692dfc27e1145312a5dfd0f0ff892b1d4a9a2ff33a2aaaf",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Real Drum electronic drums set ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Real Drum electronic drums set (Kolb Apps; AppLovin SDK v13) · Advertiser: TikTok",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won TikTok."
+      "whats_broken": "Real Drum electronic drums set ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for TikTok.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: Real Drum electronic drums set (Kolb Apps; AppLovin SDK v13) · Advertiser: TikTok",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Google AdMob won TikTok."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -53080,6 +53212,16 @@
           "store_age_rating": "Everyone",
           "store_id": "com.jamcity.snoopypop",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Bubble Shooter - Pop Puzzle",
+          "icon": "img/apps/store1k/android__bubble.shooter.pop.marble.cannon.match.color.three.puzzle.game.webp",
+          "platform": "android",
+          "publisher": "Brainit Games",
+          "receipt_file": "android_bubble.shooter.pop.marble.cannon.match.color.three.puzzle.game.json",
+          "store_age_rating": "Everyone",
+          "store_id": "bubble.shooter.pop.marble.cannon.match.color.three.puzzle.game",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & liftoff.io (shared with SDK v13 app)",
@@ -53094,7 +53236,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "liftoff.io",
-        "cpm_usd": 1.2953,
+        "cpm_usd": 0.6997,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -53125,7 +53267,7 @@
         "type_id": "social_shopping",
         "type_label": "Social & Shopping"
       },
-      "headline": "TikTok (13+ Social & Shopping) in Magic Sort!, Zoo - Happy Animals, and 25 more",
+      "headline": "TikTok (13+ Social & Shopping) in Magic Sort!, Zoo - Happy Animals, and 26 more",
       "image_path": "img/creatives/c47ff947ee8a34d7d250b317dad234f6c85febc746def49400a26bca0cd71a93.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -53136,26 +53278,26 @@
         "width": 1080
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 1.2953,
+      "observed_cpm_usd": 0.6997,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "TikTok",
       "sha256": "c47ff947ee8a34d7d250b317dad234f6c85febc746def49400a26bca0cd71a93",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "banner",
-        "ad_unit_id": "6b13012b0585ec9f",
+        "ad_format": "rv",
+        "ad_unit_id": "13208ccab129c3db",
         "cdn_host": "cdn.liftoff-creatives.io",
         "creative_id": "2016265",
         "creative_sha256": "c47ff947ee8a34d7d250b317dad234f6c85febc746def49400a26bca0cd71a93",
         "dsp_id": "81665",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-19T21:43:22Z",
-        "response_sha256": "fee9b0bb5463bca3317a92e75c97987d35f2f095dae41bf4b5e11c45f6db6862",
+        "reproduced_utc": "2026-12-20T05:50:15Z",
+        "response_sha256": "1ea0607bda7a45522008e3d04712ac9b276731e88cda138173f6566aee2c811a",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Magic Sort!, Zoo - Happy Animals, and 25 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for TikTok.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Magic Sort!, Zoo - Happy Animals, and 25 more (AIBY Inc., CASUAL AZUR GAMES; AppLovin SDK v13) · Advertiser: TikTok",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won TikTok (~$1.30 CPM)."
+      "whats_broken": "Magic Sort!, Zoo - Happy Animals, and 26 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let liftoff.io buy the slot for TikTok.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & liftoff.io · Host App: Magic Sort!, Zoo - Happy Animals, and 26 more (AIBY Inc., Brainit Games; AppLovin SDK v13) · Advertiser: TikTok",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won TikTok (~$0.70 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -62873,7 +63015,7 @@
       ],
       "blame_owner": "AppLovin Exchange & Google AdMob (shared with SDK v13 app)",
       "brand": "TikTok Shop",
-      "buyer_dsp": "google_admob_gma",
+      "buyer_dsp": "Google AdMob",
       "byte_verified": true,
       "capture_channel": "programmatic_byte_verified",
       "card_id": "prog_c844dc1ae63c",
@@ -62882,7 +63024,7 @@
       "coppa_fault_class": "ignored_by_exchange_dsp",
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
-        "buyer_dsp": "google_admob_gma",
+        "buyer_dsp": "Google AdMob",
         "cpm_usd": null,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
@@ -62890,7 +63032,7 @@
         "route_tokens": [
           "MAX v13",
           "AppLovin",
-          "google_admob_gma"
+          "Google AdMob"
         ]
       },
       "failure": {
@@ -62941,9 +63083,9 @@
         "response_sha256": "63f6eaebe639c6e8919e2d5592dde3382e236414f5bdb616ab583deaa142b7cf",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Real Drum electronic drums set, Word Search Explorer®, and 7 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Real Drum electronic drums set, Word Search Explorer®, and 7 more (Coco Play By TabTale, CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok Shop",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won TikTok Shop."
+      "whats_broken": "Real Drum electronic drums set, Word Search Explorer®, and 7 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: Real Drum electronic drums set, Word Search Explorer®, and 7 more (Coco Play By TabTale, CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Google AdMob won TikTok Shop."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -62968,7 +63110,7 @@
       ],
       "blame_owner": "AppLovin Exchange & Google AdMob (shared with SDK v13 app)",
       "brand": "TikTok Shop",
-      "buyer_dsp": "google_admob_gma",
+      "buyer_dsp": "Google AdMob",
       "byte_verified": true,
       "capture_channel": "programmatic_byte_verified",
       "card_id": "prog_7f1a752c1f28",
@@ -62977,7 +63119,7 @@
       "coppa_fault_class": "ignored_by_exchange_dsp",
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
-        "buyer_dsp": "google_admob_gma",
+        "buyer_dsp": "Google AdMob",
         "cpm_usd": null,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
@@ -62985,7 +63127,7 @@
         "route_tokens": [
           "MAX v13",
           "AppLovin",
-          "google_admob_gma"
+          "Google AdMob"
         ]
       },
       "failure": {
@@ -63036,9 +63178,9 @@
         "response_sha256": "6323a60823de053845eec25c8bef0903e1cc9c3c5442c81c3381033736a95642",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Real Drum electronic drums set ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Real Drum electronic drums set (Kolb Apps; AppLovin SDK v13) · Advertiser: TikTok Shop",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won TikTok Shop."
+      "whats_broken": "Real Drum electronic drums set ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: Real Drum electronic drums set (Kolb Apps; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Google AdMob won TikTok Shop."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -63203,7 +63345,7 @@
       ],
       "blame_owner": "AppLovin Exchange & Google AdMob (shared with SDK v13 app)",
       "brand": "TikTok Shop",
-      "buyer_dsp": "google_admob_gma",
+      "buyer_dsp": "Google AdMob",
       "byte_verified": true,
       "capture_channel": "programmatic_byte_verified",
       "card_id": "prog_955b11b64b26",
@@ -63212,7 +63354,7 @@
       "coppa_fault_class": "ignored_by_exchange_dsp",
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
-        "buyer_dsp": "google_admob_gma",
+        "buyer_dsp": "Google AdMob",
         "cpm_usd": null,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
@@ -63220,7 +63362,7 @@
         "route_tokens": [
           "MAX v13",
           "AppLovin",
-          "google_admob_gma"
+          "Google AdMob"
         ]
       },
       "failure": {
@@ -63271,9 +63413,9 @@
         "response_sha256": "1d71f0d83d788b2cca4aef89c2a765988bcfb3c6a1da73fb83fa414d21bd2897",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Real Drum electronic drums set, Tie Dye, and 13 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Real Drum electronic drums set, Tie Dye, and 13 more (Coco Play By TabTale, CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok Shop",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won TikTok Shop."
+      "whats_broken": "Real Drum electronic drums set, Tie Dye, and 13 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: Real Drum electronic drums set, Tie Dye, and 13 more (Coco Play By TabTale, CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Google AdMob won TikTok Shop."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -63298,7 +63440,7 @@
       ],
       "blame_owner": "AppLovin Exchange & Google AdMob (shared with SDK v13 app)",
       "brand": "TikTok Shop",
-      "buyer_dsp": "google_admob_gma",
+      "buyer_dsp": "Google AdMob",
       "byte_verified": true,
       "capture_channel": "programmatic_byte_verified",
       "card_id": "prog_a95611f9d2fb",
@@ -63307,7 +63449,7 @@
       "coppa_fault_class": "ignored_by_exchange_dsp",
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
-        "buyer_dsp": "google_admob_gma",
+        "buyer_dsp": "Google AdMob",
         "cpm_usd": null,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
@@ -63315,7 +63457,7 @@
         "route_tokens": [
           "MAX v13",
           "AppLovin",
-          "google_admob_gma"
+          "Google AdMob"
         ]
       },
       "failure": {
@@ -63366,9 +63508,9 @@
         "response_sha256": "b226b77b36947ed2e1e768f8a4e1da970da4d41dea77b92e5abc972ec51a0173",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Real Drum electronic drums set ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Real Drum electronic drums set (Kolb Apps; AppLovin SDK v13) · Advertiser: TikTok Shop",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won TikTok Shop."
+      "whats_broken": "Real Drum electronic drums set ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: Real Drum electronic drums set (Kolb Apps; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Google AdMob won TikTok Shop."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -63433,7 +63575,7 @@
       ],
       "blame_owner": "AppLovin Exchange & Google AdMob (shared with SDK v13 app)",
       "brand": "TikTok Shop",
-      "buyer_dsp": "google_admob_gma",
+      "buyer_dsp": "Google AdMob",
       "byte_verified": true,
       "capture_channel": "programmatic_byte_verified",
       "card_id": "prog_fcceadbe80f5",
@@ -63442,7 +63584,7 @@
       "coppa_fault_class": "ignored_by_exchange_dsp",
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
-        "buyer_dsp": "google_admob_gma",
+        "buyer_dsp": "Google AdMob",
         "cpm_usd": null,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
@@ -63450,7 +63592,7 @@
         "route_tokens": [
           "MAX v13",
           "AppLovin",
-          "google_admob_gma"
+          "Google AdMob"
         ]
       },
       "failure": {
@@ -63501,9 +63643,9 @@
         "response_sha256": "0160834c1db17254da483358c4b85bf95af1e9170b50b48e938b0e2c88415b4d",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Real Drum electronic drums set, AMAZE!, and 3 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Real Drum electronic drums set, AMAZE!, and 3 more (CrazyLabs LTD, Kolb Apps; AppLovin SDK v13) · Advertiser: TikTok Shop",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won TikTok Shop."
+      "whats_broken": "Real Drum electronic drums set, AMAZE!, and 3 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: Real Drum electronic drums set, AMAZE!, and 3 more (CrazyLabs LTD, Kolb Apps; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Google AdMob won TikTok Shop."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -63618,7 +63760,7 @@
       ],
       "blame_owner": "AppLovin Exchange & Google AdMob (shared with SDK v13 app)",
       "brand": "TikTok Shop",
-      "buyer_dsp": "google_admob_gma",
+      "buyer_dsp": "Google AdMob",
       "byte_verified": true,
       "capture_channel": "programmatic_byte_verified",
       "card_id": "prog_d5f0bc548e78",
@@ -63627,7 +63769,7 @@
       "coppa_fault_class": "ignored_by_exchange_dsp",
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
-        "buyer_dsp": "google_admob_gma",
+        "buyer_dsp": "Google AdMob",
         "cpm_usd": null,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
@@ -63635,7 +63777,7 @@
         "route_tokens": [
           "MAX v13",
           "AppLovin",
-          "google_admob_gma"
+          "Google AdMob"
         ]
       },
       "failure": {
@@ -63686,9 +63828,9 @@
         "response_sha256": "ab25d090d11b81968a867ffbfb18c0cfad0749a09afb839fd280f81286557cb7",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Real Drum electronic drums set, Classic Drum: play drums, and 8 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Real Drum electronic drums set, Classic Drum: play drums, and 8 more (CrazyLabs LTD, GeniusTools Labs; AppLovin SDK v13) · Advertiser: TikTok Shop",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won TikTok Shop."
+      "whats_broken": "Real Drum electronic drums set, Classic Drum: play drums, and 8 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: Real Drum electronic drums set, Classic Drum: play drums, and 8 more (CrazyLabs LTD, GeniusTools Labs; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Google AdMob won TikTok Shop."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -63723,7 +63865,7 @@
       ],
       "blame_owner": "AppLovin Exchange & Google AdMob (shared with SDK v13 app)",
       "brand": "TikTok Shop",
-      "buyer_dsp": "google_admob_gma",
+      "buyer_dsp": "Google AdMob",
       "byte_verified": true,
       "capture_channel": "programmatic_byte_verified",
       "card_id": "prog_332bbf3382e8",
@@ -63732,7 +63874,7 @@
       "coppa_fault_class": "ignored_by_exchange_dsp",
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
-        "buyer_dsp": "google_admob_gma",
+        "buyer_dsp": "Google AdMob",
         "cpm_usd": null,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
@@ -63740,7 +63882,7 @@
         "route_tokens": [
           "MAX v13",
           "AppLovin",
-          "google_admob_gma"
+          "Google AdMob"
         ]
       },
       "failure": {
@@ -63791,9 +63933,9 @@
         "response_sha256": "de499cfab6df04b6a5de9f83ec8758a0d0fa9be7f6915c6712259125a20117fc",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Real Drum electronic drums set and Word Search Explorer® ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Real Drum electronic drums set and Word Search Explorer® (Kolb Apps, PlaySimple Games Pte Ltd; AppLovin SDK v13) · Advertiser: TikTok Shop",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won TikTok Shop."
+      "whats_broken": "Real Drum electronic drums set and Word Search Explorer® ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: Real Drum electronic drums set and Word Search Explorer® (Kolb Apps, PlaySimple Games Pte Ltd; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Google AdMob won TikTok Shop."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -63858,7 +64000,7 @@
       ],
       "blame_owner": "AppLovin Exchange & Google AdMob (shared with SDK v13 app)",
       "brand": "TikTok Shop",
-      "buyer_dsp": "google_admob_gma",
+      "buyer_dsp": "Google AdMob",
       "byte_verified": true,
       "capture_channel": "programmatic_byte_verified",
       "card_id": "prog_6881a3117718",
@@ -63867,7 +64009,7 @@
       "coppa_fault_class": "ignored_by_exchange_dsp",
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
-        "buyer_dsp": "google_admob_gma",
+        "buyer_dsp": "Google AdMob",
         "cpm_usd": null,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
@@ -63875,7 +64017,7 @@
         "route_tokens": [
           "MAX v13",
           "AppLovin",
-          "google_admob_gma"
+          "Google AdMob"
         ]
       },
       "failure": {
@@ -63926,9 +64068,9 @@
         "response_sha256": "5424d715db17238d3398296e600e4c5ab8a7235f60cb3836cfea98bf9b1d1250",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Real Drum electronic drums set, Sensory Fidget Games, and 3 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Real Drum electronic drums set, Sensory Fidget Games, and 3 more (CrazyLabs LTD, Kolb Apps; AppLovin SDK v13) · Advertiser: TikTok Shop",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won TikTok Shop."
+      "whats_broken": "Real Drum electronic drums set, Sensory Fidget Games, and 3 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: Real Drum electronic drums set, Sensory Fidget Games, and 3 more (CrazyLabs LTD, Kolb Apps; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Google AdMob won TikTok Shop."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -64113,7 +64255,7 @@
       ],
       "blame_owner": "AppLovin Exchange & Google AdMob (shared with SDK v13 app)",
       "brand": "TikTok Shop",
-      "buyer_dsp": "google_admob_gma",
+      "buyer_dsp": "Google AdMob",
       "byte_verified": true,
       "capture_channel": "programmatic_byte_verified",
       "card_id": "prog_c60156b7e6f3",
@@ -64122,7 +64264,7 @@
       "coppa_fault_class": "ignored_by_exchange_dsp",
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
-        "buyer_dsp": "google_admob_gma",
+        "buyer_dsp": "Google AdMob",
         "cpm_usd": null,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
@@ -64130,7 +64272,7 @@
         "route_tokens": [
           "MAX v13",
           "AppLovin",
-          "google_admob_gma"
+          "Google AdMob"
         ]
       },
       "failure": {
@@ -64181,9 +64323,9 @@
         "response_sha256": "2238d2a035762db9b8fa424695a2f5078398fadbfc565af174f752b5950ddf76",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Real Drum electronic drums set, Sensory Fidget Games, and 15 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Real Drum electronic drums set, Sensory Fidget Games, and 15 more (Brainit Games, Coco Play By TabTale; AppLovin SDK v13) · Advertiser: TikTok Shop",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won TikTok Shop."
+      "whats_broken": "Real Drum electronic drums set, Sensory Fidget Games, and 15 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: Real Drum electronic drums set, Sensory Fidget Games, and 15 more (Brainit Games, Coco Play By TabTale; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Google AdMob won TikTok Shop."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -64228,7 +64370,7 @@
       ],
       "blame_owner": "AppLovin Exchange & Google AdMob (shared with SDK v13 app)",
       "brand": "TikTok Shop",
-      "buyer_dsp": "google_admob_gma",
+      "buyer_dsp": "Google AdMob",
       "byte_verified": true,
       "capture_channel": "programmatic_byte_verified",
       "card_id": "prog_e87a6622259f",
@@ -64237,7 +64379,7 @@
       "coppa_fault_class": "ignored_by_exchange_dsp",
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
-        "buyer_dsp": "google_admob_gma",
+        "buyer_dsp": "Google AdMob",
         "cpm_usd": null,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
@@ -64245,7 +64387,7 @@
         "route_tokens": [
           "MAX v13",
           "AppLovin",
-          "google_admob_gma"
+          "Google AdMob"
         ]
       },
       "failure": {
@@ -64296,9 +64438,9 @@
         "response_sha256": "a5d23876302baea3d70e023f056b9a458d2256014fcf0a6dbde472e1dbaba922",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Real Drum electronic drums set, Word Search Explorer®, and 1 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Real Drum electronic drums set, Word Search Explorer®, and 1 more (Kolb Apps, PlaySimple Games Pte Ltd; AppLovin SDK v13) · Advertiser: TikTok Shop",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won TikTok Shop."
+      "whats_broken": "Real Drum electronic drums set, Word Search Explorer®, and 1 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: Real Drum electronic drums set, Word Search Explorer®, and 1 more (Kolb Apps, PlaySimple Games Pte Ltd; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Google AdMob won TikTok Shop."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -64353,7 +64495,7 @@
       ],
       "blame_owner": "AppLovin Exchange & Google AdMob (shared with SDK v13 app)",
       "brand": "TikTok Shop",
-      "buyer_dsp": "google_admob_gma",
+      "buyer_dsp": "Google AdMob",
       "byte_verified": true,
       "capture_channel": "programmatic_byte_verified",
       "card_id": "prog_fce90c870ae8",
@@ -64362,7 +64504,7 @@
       "coppa_fault_class": "ignored_by_exchange_dsp",
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
-        "buyer_dsp": "google_admob_gma",
+        "buyer_dsp": "Google AdMob",
         "cpm_usd": null,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
@@ -64370,7 +64512,7 @@
         "route_tokens": [
           "MAX v13",
           "AppLovin",
-          "google_admob_gma"
+          "Google AdMob"
         ]
       },
       "failure": {
@@ -64421,9 +64563,9 @@
         "response_sha256": "65e324feaad0d0220f2ccf0b974c7e09003e120df95f93e41fc70656b19faa9c",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Real Drum electronic drums set, Word Search Explorer®, and 2 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Real Drum electronic drums set, Word Search Explorer®, and 2 more (Kolb Apps, PlaySimple Games Pte Ltd; AppLovin SDK v13) · Advertiser: TikTok Shop",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won TikTok Shop."
+      "whats_broken": "Real Drum electronic drums set, Word Search Explorer®, and 2 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: Real Drum electronic drums set, Word Search Explorer®, and 2 more (Kolb Apps, PlaySimple Games Pte Ltd; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Google AdMob won TikTok Shop."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -64448,7 +64590,7 @@
       ],
       "blame_owner": "AppLovin Exchange & Google AdMob (shared with SDK v13 app)",
       "brand": "TikTok Shop",
-      "buyer_dsp": "google_admob_gma",
+      "buyer_dsp": "Google AdMob",
       "byte_verified": true,
       "capture_channel": "programmatic_byte_verified",
       "card_id": "prog_33c57e62da50",
@@ -64457,7 +64599,7 @@
       "coppa_fault_class": "ignored_by_exchange_dsp",
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
-        "buyer_dsp": "google_admob_gma",
+        "buyer_dsp": "Google AdMob",
         "cpm_usd": null,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
@@ -64465,7 +64607,7 @@
         "route_tokens": [
           "MAX v13",
           "AppLovin",
-          "google_admob_gma"
+          "Google AdMob"
         ]
       },
       "failure": {
@@ -64516,9 +64658,9 @@
         "response_sha256": "9a6c0bb3b17b329c797bb7046683054e2eec1161d426ceede6495bff51820dff",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Real Drum electronic drums set ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Real Drum electronic drums set (Kolb Apps; AppLovin SDK v13) · Advertiser: TikTok Shop",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won TikTok Shop."
+      "whats_broken": "Real Drum electronic drums set ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: Real Drum electronic drums set (Kolb Apps; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Google AdMob won TikTok Shop."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -64633,7 +64775,7 @@
       ],
       "blame_owner": "AppLovin Exchange & Google AdMob (shared with SDK v13 app)",
       "brand": "TikTok Shop",
-      "buyer_dsp": "google_admob_gma",
+      "buyer_dsp": "Google AdMob",
       "byte_verified": true,
       "capture_channel": "programmatic_byte_verified",
       "card_id": "prog_4ca44c2ce0c8",
@@ -64642,7 +64784,7 @@
       "coppa_fault_class": "ignored_by_exchange_dsp",
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
-        "buyer_dsp": "google_admob_gma",
+        "buyer_dsp": "Google AdMob",
         "cpm_usd": null,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
@@ -64650,7 +64792,7 @@
         "route_tokens": [
           "MAX v13",
           "AppLovin",
-          "google_admob_gma"
+          "Google AdMob"
         ]
       },
       "failure": {
@@ -64701,9 +64843,9 @@
         "response_sha256": "b34487748e90b8504617b0acf5a0022a59362571ce93a4a2530e2967833b6ca3",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Real Drum electronic drums set, Classic Drum: play drums, and 8 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Real Drum electronic drums set, Classic Drum: play drums, and 8 more (Coco Play By TabTale, CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok Shop",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won TikTok Shop."
+      "whats_broken": "Real Drum electronic drums set, Classic Drum: play drums, and 8 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: Real Drum electronic drums set, Classic Drum: play drums, and 8 more (Coco Play By TabTale, CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Google AdMob won TikTok Shop."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -64828,7 +64970,7 @@
       ],
       "blame_owner": "AppLovin Exchange & Google AdMob (shared with SDK v13 app)",
       "brand": "TikTok Shop",
-      "buyer_dsp": "google_admob_gma",
+      "buyer_dsp": "Google AdMob",
       "byte_verified": true,
       "capture_channel": "programmatic_byte_verified",
       "card_id": "prog_1dac7a33f967",
@@ -64837,7 +64979,7 @@
       "coppa_fault_class": "ignored_by_exchange_dsp",
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
-        "buyer_dsp": "google_admob_gma",
+        "buyer_dsp": "Google AdMob",
         "cpm_usd": null,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
@@ -64845,7 +64987,7 @@
         "route_tokens": [
           "MAX v13",
           "AppLovin",
-          "google_admob_gma"
+          "Google AdMob"
         ]
       },
       "failure": {
@@ -64896,9 +65038,9 @@
         "response_sha256": "e149d9864cf932cb46b193d7111d8c5998dfb0fb59456472fc1922bf0aa2b159",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Word Search Explorer®, DIY Makeup, and 9 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Word Search Explorer®, DIY Makeup, and 9 more (Coco Play By TabTale, CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok Shop",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won TikTok Shop."
+      "whats_broken": "Word Search Explorer®, DIY Makeup, and 9 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: Word Search Explorer®, DIY Makeup, and 9 more (Coco Play By TabTale, CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Google AdMob won TikTok Shop."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -65013,7 +65155,7 @@
       ],
       "blame_owner": "AppLovin Exchange & Google AdMob (shared with SDK v13 app)",
       "brand": "TikTok Shop",
-      "buyer_dsp": "google_admob_gma",
+      "buyer_dsp": "Google AdMob",
       "byte_verified": true,
       "capture_channel": "programmatic_byte_verified",
       "card_id": "prog_76d18c7d84a7",
@@ -65022,7 +65164,7 @@
       "coppa_fault_class": "ignored_by_exchange_dsp",
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
-        "buyer_dsp": "google_admob_gma",
+        "buyer_dsp": "Google AdMob",
         "cpm_usd": null,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
@@ -65030,7 +65172,7 @@
         "route_tokens": [
           "MAX v13",
           "AppLovin",
-          "google_admob_gma"
+          "Google AdMob"
         ]
       },
       "failure": {
@@ -65081,9 +65223,9 @@
         "response_sha256": "5caf36a12867c7741b4bc4418fc437e108411cd30fdf9aec8c1b250bc4cbe4fd",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "AMAZE!, Dessert DIY, and 8 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: AMAZE!, Dessert DIY, and 8 more (Brainit Games, Coco Play By TabTale; AppLovin SDK v13) · Advertiser: TikTok Shop",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won TikTok Shop."
+      "whats_broken": "AMAZE!, Dessert DIY, and 8 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: AMAZE!, Dessert DIY, and 8 more (Brainit Games, Coco Play By TabTale; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Google AdMob won TikTok Shop."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -65108,7 +65250,7 @@
       ],
       "blame_owner": "AppLovin Exchange & Google AdMob (shared with SDK v13 app)",
       "brand": "TikTok Shop",
-      "buyer_dsp": "google_admob_gma",
+      "buyer_dsp": "Google AdMob",
       "byte_verified": true,
       "capture_channel": "programmatic_byte_verified",
       "card_id": "prog_1364776f106a",
@@ -65117,7 +65259,7 @@
       "coppa_fault_class": "ignored_by_exchange_dsp",
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
-        "buyer_dsp": "google_admob_gma",
+        "buyer_dsp": "Google AdMob",
         "cpm_usd": null,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
@@ -65125,7 +65267,7 @@
         "route_tokens": [
           "MAX v13",
           "AppLovin",
-          "google_admob_gma"
+          "Google AdMob"
         ]
       },
       "failure": {
@@ -65176,9 +65318,9 @@
         "response_sha256": "0634bbf19735e1df88cd42bdd1627dbaa53e83a2586ca133d0bb214421df8cf9",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Tie Dye ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Tie Dye (CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok Shop",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won TikTok Shop."
+      "whats_broken": "Tie Dye ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: Tie Dye (CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Google AdMob won TikTok Shop."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -65203,7 +65345,7 @@
       ],
       "blame_owner": "AppLovin Exchange & Google AdMob (shared with SDK v13 app)",
       "brand": "TikTok Shop",
-      "buyer_dsp": "google_admob_gma",
+      "buyer_dsp": "Google AdMob",
       "byte_verified": true,
       "capture_channel": "programmatic_byte_verified",
       "card_id": "prog_7c023e8feead",
@@ -65212,7 +65354,7 @@
       "coppa_fault_class": "ignored_by_exchange_dsp",
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
-        "buyer_dsp": "google_admob_gma",
+        "buyer_dsp": "Google AdMob",
         "cpm_usd": null,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
@@ -65220,7 +65362,7 @@
         "route_tokens": [
           "MAX v13",
           "AppLovin",
-          "google_admob_gma"
+          "Google AdMob"
         ]
       },
       "failure": {
@@ -65271,9 +65413,9 @@
         "response_sha256": "2f12e52460454573a3b7794dd77b14d1589ad43d524411aa5977f730ca104610",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Real Drum electronic drums set ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Real Drum electronic drums set (Kolb Apps; AppLovin SDK v13) · Advertiser: TikTok Shop",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won TikTok Shop."
+      "whats_broken": "Real Drum electronic drums set ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: Real Drum electronic drums set (Kolb Apps; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Google AdMob won TikTok Shop."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -65704,7 +65846,7 @@
       ],
       "blame_owner": "AppLovin Exchange & Google AdMob (shared with SDK v13 app)",
       "brand": "TikTok Shop",
-      "buyer_dsp": "google_admob_gma",
+      "buyer_dsp": "Google AdMob",
       "byte_verified": true,
       "capture_channel": "programmatic_byte_verified",
       "card_id": "prog_f722fcf8322b",
@@ -65713,7 +65855,7 @@
       "coppa_fault_class": "ignored_by_exchange_dsp",
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
-        "buyer_dsp": "google_admob_gma",
+        "buyer_dsp": "Google AdMob",
         "cpm_usd": null,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
@@ -65721,7 +65863,7 @@
         "route_tokens": [
           "MAX v13",
           "AppLovin",
-          "google_admob_gma"
+          "Google AdMob"
         ]
       },
       "failure": {
@@ -65772,9 +65914,9 @@
         "response_sha256": "72d21cd617ffd10fad5bb947a037c05f3a9b823a7dad286be7c47564adad178a",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Real Drum electronic drums set, Classic Drum: play drums, and 2 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Real Drum electronic drums set, Classic Drum: play drums, and 2 more (CrazyLabs LTD, Kolb Apps; AppLovin SDK v13) · Advertiser: TikTok Shop",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won TikTok Shop."
+      "whats_broken": "Real Drum electronic drums set, Classic Drum: play drums, and 2 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: Real Drum electronic drums set, Classic Drum: play drums, and 2 more (CrazyLabs LTD, Kolb Apps; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Google AdMob won TikTok Shop."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -65799,7 +65941,7 @@
       ],
       "blame_owner": "AppLovin Exchange & Google AdMob (shared with SDK v13 app)",
       "brand": "TikTok Shop",
-      "buyer_dsp": "google_admob_gma",
+      "buyer_dsp": "Google AdMob",
       "byte_verified": true,
       "capture_channel": "programmatic_byte_verified",
       "card_id": "prog_a7b26071d2ff",
@@ -65808,7 +65950,7 @@
       "coppa_fault_class": "ignored_by_exchange_dsp",
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
-        "buyer_dsp": "google_admob_gma",
+        "buyer_dsp": "Google AdMob",
         "cpm_usd": null,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
@@ -65816,7 +65958,7 @@
         "route_tokens": [
           "MAX v13",
           "AppLovin",
-          "google_admob_gma"
+          "Google AdMob"
         ]
       },
       "failure": {
@@ -65867,9 +66009,9 @@
         "response_sha256": "25ba9c5e1951b6a3a27b6dbebeeec323812e7a44612df1761443c52c501c53f7",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Tie Dye ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Tie Dye (CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok Shop",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won TikTok Shop."
+      "whats_broken": "Tie Dye ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: Tie Dye (CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Google AdMob won TikTok Shop."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -65904,7 +66046,7 @@
       ],
       "blame_owner": "AppLovin Exchange & Google AdMob (shared with SDK v13 app)",
       "brand": "TikTok Shop",
-      "buyer_dsp": "google_admob_gma",
+      "buyer_dsp": "Google AdMob",
       "byte_verified": true,
       "capture_channel": "programmatic_byte_verified",
       "card_id": "prog_e286437256f0",
@@ -65913,7 +66055,7 @@
       "coppa_fault_class": "ignored_by_exchange_dsp",
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
-        "buyer_dsp": "google_admob_gma",
+        "buyer_dsp": "Google AdMob",
         "cpm_usd": null,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
@@ -65921,7 +66063,7 @@
         "route_tokens": [
           "MAX v13",
           "AppLovin",
-          "google_admob_gma"
+          "Google AdMob"
         ]
       },
       "failure": {
@@ -65972,9 +66114,9 @@
         "response_sha256": "dd3991248ebebd609357802bdca3f619501f0c37912745aa007cf4737fea3d69",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Real Drum electronic drums set and Word Search Explorer® ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Real Drum electronic drums set and Word Search Explorer® (Kolb Apps, PlaySimple Games Pte Ltd; AppLovin SDK v13) · Advertiser: TikTok Shop",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won TikTok Shop."
+      "whats_broken": "Real Drum electronic drums set and Word Search Explorer® ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: Real Drum electronic drums set and Word Search Explorer® (Kolb Apps, PlaySimple Games Pte Ltd; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Google AdMob won TikTok Shop."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -66009,7 +66151,7 @@
       ],
       "blame_owner": "AppLovin Exchange & Google AdMob (shared with SDK v13 app)",
       "brand": "TikTok Shop",
-      "buyer_dsp": "google_admob_gma",
+      "buyer_dsp": "Google AdMob",
       "byte_verified": true,
       "capture_channel": "programmatic_byte_verified",
       "card_id": "prog_9356dc7401d7",
@@ -66018,7 +66160,7 @@
       "coppa_fault_class": "ignored_by_exchange_dsp",
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
-        "buyer_dsp": "google_admob_gma",
+        "buyer_dsp": "Google AdMob",
         "cpm_usd": null,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
@@ -66026,7 +66168,7 @@
         "route_tokens": [
           "MAX v13",
           "AppLovin",
-          "google_admob_gma"
+          "Google AdMob"
         ]
       },
       "failure": {
@@ -66077,9 +66219,9 @@
         "response_sha256": "8b05e41107291760fc160b7106a3aee1928ab80daace81bedab7e38c83337be1",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Real Drum electronic drums set and Mystical Mixing ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Real Drum electronic drums set and Mystical Mixing (CrazyLabs LTD, Kolb Apps; AppLovin SDK v13) · Advertiser: TikTok Shop",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won TikTok Shop."
+      "whats_broken": "Real Drum electronic drums set and Mystical Mixing ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: Real Drum electronic drums set and Mystical Mixing (CrazyLabs LTD, Kolb Apps; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Google AdMob won TikTok Shop."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -66104,7 +66246,7 @@
       ],
       "blame_owner": "AppLovin Exchange & Google AdMob (shared with SDK v13 app)",
       "brand": "TikTok Shop",
-      "buyer_dsp": "google_admob_gma",
+      "buyer_dsp": "Google AdMob",
       "byte_verified": true,
       "capture_channel": "programmatic_byte_verified",
       "card_id": "prog_201a2e425969",
@@ -66113,7 +66255,7 @@
       "coppa_fault_class": "ignored_by_exchange_dsp",
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
-        "buyer_dsp": "google_admob_gma",
+        "buyer_dsp": "Google AdMob",
         "cpm_usd": null,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
@@ -66121,7 +66263,7 @@
         "route_tokens": [
           "MAX v13",
           "AppLovin",
-          "google_admob_gma"
+          "Google AdMob"
         ]
       },
       "failure": {
@@ -66172,9 +66314,9 @@
         "response_sha256": "8a0cfb243182d4ed819954694429812dc90ba2db90e035ccd4545e85d3c16688",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Real Drum electronic drums set ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Real Drum electronic drums set (Kolb Apps; AppLovin SDK v13) · Advertiser: TikTok Shop",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won TikTok Shop."
+      "whats_broken": "Real Drum electronic drums set ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: Real Drum electronic drums set (Kolb Apps; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Google AdMob won TikTok Shop."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -66209,7 +66351,7 @@
       ],
       "blame_owner": "AppLovin Exchange & Google AdMob (shared with SDK v13 app)",
       "brand": "TikTok Shop",
-      "buyer_dsp": "google_admob_gma",
+      "buyer_dsp": "Google AdMob",
       "byte_verified": true,
       "capture_channel": "programmatic_byte_verified",
       "card_id": "prog_e032ab640e69",
@@ -66218,7 +66360,7 @@
       "coppa_fault_class": "ignored_by_exchange_dsp",
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
-        "buyer_dsp": "google_admob_gma",
+        "buyer_dsp": "Google AdMob",
         "cpm_usd": null,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
@@ -66226,7 +66368,7 @@
         "route_tokens": [
           "MAX v13",
           "AppLovin",
-          "google_admob_gma"
+          "Google AdMob"
         ]
       },
       "failure": {
@@ -66277,9 +66419,9 @@
         "response_sha256": "b94b9b6a37b7343df75b7cce96bc05e065627a3e19c474e10c5b40e814544fb6",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Word Search Explorer® and Classic Drum: play drums ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Word Search Explorer® and Classic Drum: play drums (Kolb Apps, PlaySimple Games Pte Ltd; AppLovin SDK v13) · Advertiser: TikTok Shop",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won TikTok Shop."
+      "whats_broken": "Word Search Explorer® and Classic Drum: play drums ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: Word Search Explorer® and Classic Drum: play drums (Kolb Apps, PlaySimple Games Pte Ltd; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Google AdMob won TikTok Shop."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -66314,7 +66456,7 @@
       ],
       "blame_owner": "AppLovin Exchange & Google AdMob (shared with SDK v13 app)",
       "brand": "TikTok Shop",
-      "buyer_dsp": "google_admob_gma",
+      "buyer_dsp": "Google AdMob",
       "byte_verified": true,
       "capture_channel": "programmatic_byte_verified",
       "card_id": "prog_260c4903cbf2",
@@ -66323,7 +66465,7 @@
       "coppa_fault_class": "ignored_by_exchange_dsp",
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
-        "buyer_dsp": "google_admob_gma",
+        "buyer_dsp": "Google AdMob",
         "cpm_usd": null,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
@@ -66331,7 +66473,7 @@
         "route_tokens": [
           "MAX v13",
           "AppLovin",
-          "google_admob_gma"
+          "Google AdMob"
         ]
       },
       "failure": {
@@ -66382,9 +66524,9 @@
         "response_sha256": "7c1bee53da6e04491c22ed2ad4aacc8cbd1457277d45bf2d8401cfb6a62e4c3e",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Find N Seek: Spy Hidden Object and Mystical Mixing ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Find N Seek: Spy Hidden Object and Mystical Mixing (CrazyLabs LTD, Joymaster Puzzle Game Studio; AppLovin SDK v13) · Advertiser: TikTok Shop",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won TikTok Shop."
+      "whats_broken": "Find N Seek: Spy Hidden Object and Mystical Mixing ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: Find N Seek: Spy Hidden Object and Mystical Mixing (CrazyLabs LTD, Joymaster Puzzle Game Studio; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Google AdMob won TikTok Shop."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -66429,7 +66571,7 @@
       ],
       "blame_owner": "AppLovin Exchange & Google AdMob (shared with SDK v13 app)",
       "brand": "TikTok Shop",
-      "buyer_dsp": "google_admob_gma",
+      "buyer_dsp": "Google AdMob",
       "byte_verified": true,
       "capture_channel": "programmatic_byte_verified",
       "card_id": "prog_e26a511dbb19",
@@ -66438,7 +66580,7 @@
       "coppa_fault_class": "ignored_by_exchange_dsp",
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
-        "buyer_dsp": "google_admob_gma",
+        "buyer_dsp": "Google AdMob",
         "cpm_usd": null,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
@@ -66446,7 +66588,7 @@
         "route_tokens": [
           "MAX v13",
           "AppLovin",
-          "google_admob_gma"
+          "Google AdMob"
         ]
       },
       "failure": {
@@ -66497,9 +66639,9 @@
         "response_sha256": "c5221d9dafcddcc57359a24508b4336a48120821cf08fef4ad78bfcc63d8d0ce",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "I Can Paint - Art your way, Real Drum electronic drums set, and 1 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: I Can Paint - Art your way, Real Drum electronic drums set, and 1 more (Coco Play By TabTale, CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok Shop",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won TikTok Shop."
+      "whats_broken": "I Can Paint - Art your way, Real Drum electronic drums set, and 1 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: I Can Paint - Art your way, Real Drum electronic drums set, and 1 more (Coco Play By TabTale, CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Google AdMob won TikTok Shop."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -66534,7 +66676,7 @@
       ],
       "blame_owner": "AppLovin Exchange & Google AdMob (shared with SDK v13 app)",
       "brand": "TikTok Shop",
-      "buyer_dsp": "google_admob_gma",
+      "buyer_dsp": "Google AdMob",
       "byte_verified": true,
       "capture_channel": "programmatic_byte_verified",
       "card_id": "prog_941ce734e51c",
@@ -66543,7 +66685,7 @@
       "coppa_fault_class": "ignored_by_exchange_dsp",
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
-        "buyer_dsp": "google_admob_gma",
+        "buyer_dsp": "Google AdMob",
         "cpm_usd": null,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
@@ -66551,7 +66693,7 @@
         "route_tokens": [
           "MAX v13",
           "AppLovin",
-          "google_admob_gma"
+          "Google AdMob"
         ]
       },
       "failure": {
@@ -66602,9 +66744,9 @@
         "response_sha256": "1fcdd4b04f1edeb841c54c42958cc3a78096d0bcff28f2680bfb6a2b03ef0cde",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Word Search Explorer® and Ball Sort - Color Sorting Game ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Word Search Explorer® and Ball Sort - Color Sorting Game (PlaySimple Games Pte Ltd, Puzzle Casual Games; AppLovin SDK v13) · Advertiser: TikTok Shop",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won TikTok Shop."
+      "whats_broken": "Word Search Explorer® and Ball Sort - Color Sorting Game ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: Word Search Explorer® and Ball Sort - Color Sorting Game (PlaySimple Games Pte Ltd, Puzzle Casual Games; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Google AdMob won TikTok Shop."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -66735,7 +66877,7 @@
       ],
       "blame_owner": "AppLovin Exchange & Google AdMob (shared with SDK v13 app)",
       "brand": "TikTok Shop",
-      "buyer_dsp": "google_admob_gma",
+      "buyer_dsp": "Google AdMob",
       "byte_verified": true,
       "capture_channel": "programmatic_byte_verified",
       "card_id": "prog_9dc43b559c13",
@@ -66744,7 +66886,7 @@
       "coppa_fault_class": "ignored_by_exchange_dsp",
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
-        "buyer_dsp": "google_admob_gma",
+        "buyer_dsp": "Google AdMob",
         "cpm_usd": null,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
@@ -66752,7 +66894,7 @@
         "route_tokens": [
           "MAX v13",
           "AppLovin",
-          "google_admob_gma"
+          "Google AdMob"
         ]
       },
       "failure": {
@@ -66803,9 +66945,9 @@
         "response_sha256": "a3e37eb233b3de9757f2de370f2ad239020b957d955da8346265518649a580d4",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Word Search Explorer® and Rising Super Chef - Cook Fast ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Word Search Explorer® and Rising Super Chef - Cook Fast (Mini Stone Games - Chef & Restaurant Cooking Games, PlaySimple Games Pte Ltd; AppLovin SDK v13) · Advertiser: TikTok Shop",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won TikTok Shop."
+      "whats_broken": "Word Search Explorer® and Rising Super Chef - Cook Fast ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: Word Search Explorer® and Rising Super Chef - Cook Fast (Mini Stone Games - Chef & Restaurant Cooking Games, PlaySimple Games Pte Ltd; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Google AdMob won TikTok Shop."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -66840,7 +66982,7 @@
       ],
       "blame_owner": "AppLovin Exchange & Google AdMob (shared with SDK v13 app)",
       "brand": "TikTok Shop",
-      "buyer_dsp": "google_admob_gma",
+      "buyer_dsp": "Google AdMob",
       "byte_verified": true,
       "capture_channel": "programmatic_byte_verified",
       "card_id": "prog_3717132b07f8",
@@ -66849,7 +66991,7 @@
       "coppa_fault_class": "ignored_by_exchange_dsp",
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
-        "buyer_dsp": "google_admob_gma",
+        "buyer_dsp": "Google AdMob",
         "cpm_usd": null,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
@@ -66857,7 +66999,7 @@
         "route_tokens": [
           "MAX v13",
           "AppLovin",
-          "google_admob_gma"
+          "Google AdMob"
         ]
       },
       "failure": {
@@ -66908,9 +67050,9 @@
         "response_sha256": "547dc57ec9fd91c17abfb1ff8040c8e4507524f3128e5f560111258a74d063de",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Mystical Mixing and Word Search Explorer® ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Mystical Mixing and Word Search Explorer® (CrazyLabs LTD, PlaySimple Games Pte Ltd; AppLovin SDK v13) · Advertiser: TikTok Shop",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won TikTok Shop."
+      "whats_broken": "Mystical Mixing and Word Search Explorer® ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: Mystical Mixing and Word Search Explorer® (CrazyLabs LTD, PlaySimple Games Pte Ltd; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Google AdMob won TikTok Shop."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -66935,7 +67077,7 @@
       ],
       "blame_owner": "AppLovin Exchange & Google AdMob (shared with SDK v13 app)",
       "brand": "TikTok Shop",
-      "buyer_dsp": "google_admob_gma",
+      "buyer_dsp": "Google AdMob",
       "byte_verified": true,
       "capture_channel": "programmatic_byte_verified",
       "card_id": "prog_e00bb60a4e5d",
@@ -66944,7 +67086,7 @@
       "coppa_fault_class": "ignored_by_exchange_dsp",
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
-        "buyer_dsp": "google_admob_gma",
+        "buyer_dsp": "Google AdMob",
         "cpm_usd": null,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
@@ -66952,7 +67094,7 @@
         "route_tokens": [
           "MAX v13",
           "AppLovin",
-          "google_admob_gma"
+          "Google AdMob"
         ]
       },
       "failure": {
@@ -67003,9 +67145,9 @@
         "response_sha256": "81f26f4e54f99f4e1018351ed5eb23d7b9c531c59e01b609e24caa9ad89ed602",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Word Search Explorer® ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Word Search Explorer® (PlaySimple Games Pte Ltd; AppLovin SDK v13) · Advertiser: TikTok Shop",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won TikTok Shop."
+      "whats_broken": "Word Search Explorer® ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: Word Search Explorer® (PlaySimple Games Pte Ltd; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Google AdMob won TikTok Shop."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -67130,7 +67272,7 @@
       ],
       "blame_owner": "AppLovin Exchange & Google AdMob (shared with SDK v13 app)",
       "brand": "TikTok Shop",
-      "buyer_dsp": "google_admob_gma",
+      "buyer_dsp": "Google AdMob",
       "byte_verified": true,
       "capture_channel": "programmatic_byte_verified",
       "card_id": "prog_23b182b71c1e",
@@ -67139,7 +67281,7 @@
       "coppa_fault_class": "ignored_by_exchange_dsp",
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
-        "buyer_dsp": "google_admob_gma",
+        "buyer_dsp": "Google AdMob",
         "cpm_usd": null,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
@@ -67147,7 +67289,7 @@
         "route_tokens": [
           "MAX v13",
           "AppLovin",
-          "google_admob_gma"
+          "Google AdMob"
         ]
       },
       "failure": {
@@ -67198,9 +67340,9 @@
         "response_sha256": "6434942c6a9af51ae02102bcc5c7cae4c2d917bf5f1de99cfdaec19b8fcf8b38",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Mystical Mixing, Dessert DIY, and 9 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Mystical Mixing, Dessert DIY, and 9 more (Brainit Games, Coco Play By TabTale; AppLovin SDK v13) · Advertiser: TikTok Shop",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won TikTok Shop."
+      "whats_broken": "Mystical Mixing, Dessert DIY, and 9 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: Mystical Mixing, Dessert DIY, and 9 more (Brainit Games, Coco Play By TabTale; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Google AdMob won TikTok Shop."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -67235,7 +67377,7 @@
       ],
       "blame_owner": "AppLovin Exchange & Google AdMob (shared with SDK v13 app)",
       "brand": "TikTok Shop",
-      "buyer_dsp": "google_admob_gma",
+      "buyer_dsp": "Google AdMob",
       "byte_verified": true,
       "capture_channel": "programmatic_byte_verified",
       "card_id": "prog_9780b6ecef0d",
@@ -67244,7 +67386,7 @@
       "coppa_fault_class": "ignored_by_exchange_dsp",
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
-        "buyer_dsp": "google_admob_gma",
+        "buyer_dsp": "Google AdMob",
         "cpm_usd": null,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
@@ -67252,7 +67394,7 @@
         "route_tokens": [
           "MAX v13",
           "AppLovin",
-          "google_admob_gma"
+          "Google AdMob"
         ]
       },
       "failure": {
@@ -67303,9 +67445,9 @@
         "response_sha256": "92522467c82d1533d8e551ac02acee92deed9e976e94632b3fa3260898c63545",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Find N Seek: Spy Hidden Object and Classic Drum: play drums ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Find N Seek: Spy Hidden Object and Classic Drum: play drums (Joymaster Puzzle Game Studio, Kolb Apps; AppLovin SDK v13) · Advertiser: TikTok Shop",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won TikTok Shop."
+      "whats_broken": "Find N Seek: Spy Hidden Object and Classic Drum: play drums ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: Find N Seek: Spy Hidden Object and Classic Drum: play drums (Joymaster Puzzle Game Studio, Kolb Apps; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Google AdMob won TikTok Shop."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -67360,7 +67502,7 @@
       ],
       "blame_owner": "AppLovin Exchange & Google AdMob (shared with SDK v13 app)",
       "brand": "TikTok Shop",
-      "buyer_dsp": "google_admob_gma",
+      "buyer_dsp": "Google AdMob",
       "byte_verified": true,
       "capture_channel": "programmatic_byte_verified",
       "card_id": "prog_6344beb4893e",
@@ -67369,7 +67511,7 @@
       "coppa_fault_class": "ignored_by_exchange_dsp",
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
-        "buyer_dsp": "google_admob_gma",
+        "buyer_dsp": "Google AdMob",
         "cpm_usd": null,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
@@ -67377,7 +67519,7 @@
         "route_tokens": [
           "MAX v13",
           "AppLovin",
-          "google_admob_gma"
+          "Google AdMob"
         ]
       },
       "failure": {
@@ -67428,9 +67570,9 @@
         "response_sha256": "38d77a67e7f68d38e4fd224b4c73aa84d9636ce6faa007a74817f32a4177a006",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Frozen Honey ASMR, AMAZE!, and 2 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Frozen Honey ASMR, AMAZE!, and 2 more (Brainit Games, CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok Shop",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won TikTok Shop."
+      "whats_broken": "Frozen Honey ASMR, AMAZE!, and 2 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: Frozen Honey ASMR, AMAZE!, and 2 more (Brainit Games, CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Google AdMob won TikTok Shop."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -67465,7 +67607,7 @@
       ],
       "blame_owner": "AppLovin Exchange & Google AdMob (shared with SDK v13 app)",
       "brand": "TikTok Shop",
-      "buyer_dsp": "google_admob_gma",
+      "buyer_dsp": "Google AdMob",
       "byte_verified": true,
       "capture_channel": "programmatic_byte_verified",
       "card_id": "prog_c6ded39f3a5c",
@@ -67474,7 +67616,7 @@
       "coppa_fault_class": "ignored_by_exchange_dsp",
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
-        "buyer_dsp": "google_admob_gma",
+        "buyer_dsp": "Google AdMob",
         "cpm_usd": null,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
@@ -67482,7 +67624,7 @@
         "route_tokens": [
           "MAX v13",
           "AppLovin",
-          "google_admob_gma"
+          "Google AdMob"
         ]
       },
       "failure": {
@@ -67533,9 +67675,9 @@
         "response_sha256": "fd994e3baa5e7c2414725e010acd2b44fe46e45b3aa4582542f58281cc9f84a2",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Classic Drum: play drums and Mystical Mixing ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Classic Drum: play drums and Mystical Mixing (CrazyLabs LTD, Kolb Apps; AppLovin SDK v13) · Advertiser: TikTok Shop",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won TikTok Shop."
+      "whats_broken": "Classic Drum: play drums and Mystical Mixing ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: Classic Drum: play drums and Mystical Mixing (CrazyLabs LTD, Kolb Apps; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Google AdMob won TikTok Shop."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -67600,7 +67742,7 @@
       ],
       "blame_owner": "AppLovin Exchange & Google AdMob (shared with SDK v13 app)",
       "brand": "TikTok Shop",
-      "buyer_dsp": "google_admob_gma",
+      "buyer_dsp": "Google AdMob",
       "byte_verified": true,
       "capture_channel": "programmatic_byte_verified",
       "card_id": "prog_8f8a65353249",
@@ -67609,7 +67751,7 @@
       "coppa_fault_class": "ignored_by_exchange_dsp",
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
-        "buyer_dsp": "google_admob_gma",
+        "buyer_dsp": "Google AdMob",
         "cpm_usd": null,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
@@ -67617,7 +67759,7 @@
         "route_tokens": [
           "MAX v13",
           "AppLovin",
-          "google_admob_gma"
+          "Google AdMob"
         ]
       },
       "failure": {
@@ -67668,9 +67810,9 @@
         "response_sha256": "ed64bcdeea4c8417840c18c9bebd49df4ab50ee78b71644dda8cd51670417db0",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Sensory Fidget Games, Elevate - Brain Training Games, and 3 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Sensory Fidget Games, Elevate - Brain Training Games, and 3 more (CrazyLabs LTD, Oddly Satisfying Games; AppLovin SDK v13) · Advertiser: TikTok Shop",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won TikTok Shop."
+      "whats_broken": "Sensory Fidget Games, Elevate - Brain Training Games, and 3 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: Sensory Fidget Games, Elevate - Brain Training Games, and 3 more (CrazyLabs LTD, Oddly Satisfying Games; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Google AdMob won TikTok Shop."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -67715,7 +67857,7 @@
       ],
       "blame_owner": "AppLovin Exchange & Google AdMob (shared with SDK v13 app)",
       "brand": "TikTok Shop",
-      "buyer_dsp": "google_admob_gma",
+      "buyer_dsp": "Google AdMob",
       "byte_verified": true,
       "capture_channel": "programmatic_byte_verified",
       "card_id": "prog_77af5043dd53",
@@ -67724,7 +67866,7 @@
       "coppa_fault_class": "ignored_by_exchange_dsp",
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
-        "buyer_dsp": "google_admob_gma",
+        "buyer_dsp": "Google AdMob",
         "cpm_usd": null,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
@@ -67732,7 +67874,7 @@
         "route_tokens": [
           "MAX v13",
           "AppLovin",
-          "google_admob_gma"
+          "Google AdMob"
         ]
       },
       "failure": {
@@ -67783,9 +67925,9 @@
         "response_sha256": "625755e5cca963d75c8c9ee2d939097c7ddcec1e1d43d7e2e32501f9605b0298",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Bubble Shooter - Pop Puzzle, AMAZE!, and 1 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let google_admob_gma buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & google_admob_gma · Host App: Bubble Shooter - Pop Puzzle, AMAZE!, and 1 more (Brainit Games, CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok Shop",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, google_admob_gma won TikTok Shop."
+      "whats_broken": "Bubble Shooter - Pop Puzzle, AMAZE!, and 1 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: Bubble Shooter - Pop Puzzle, AMAZE!, and 1 more (Brainit Games, CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Google AdMob won TikTok Shop."
     },
     {
       "ad_network": "Google",
@@ -68377,15 +68519,15 @@
       "why_it_happened": "Decrypted traffic shows Subway Surfers, City Firefighter Heroes 3D, and 2 more routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
     }
   ],
-  "generated_utc": "2026-12-20T05:15:59Z",
+  "generated_utc": "2026-12-20T06:26:59Z",
   "policy": "verify_it_or_out_byte_for_byte",
   "schema": "kidadlens-reconciled-public-cards/2",
   "summary": {
     "distinct_apps_affected": 67,
-    "newly_caught_stage2_cards": 535,
-    "programmatic_byte_verified_cards": 538,
+    "newly_caught_stage2_cards": 536,
+    "programmatic_byte_verified_cards": 539,
     "quarantined_unverified_cards": 75,
-    "total_published_cards": 567,
+    "total_published_cards": 568,
     "virtualized_in_game_cards": 29
   },
   "taxonomy": {
@@ -68405,7 +68547,7 @@
         "tone": "crimson"
       },
       {
-        "count": 72,
+        "count": 73,
         "id": "financial",
         "label": "Loans & Crypto",
         "short_label": "Loans & Crypto",
@@ -68428,7 +68570,7 @@
     ],
     "known_issues": [
       {
-        "count": 538,
+        "count": 539,
         "id": "KI-001",
         "label": "SDK v13 removed child switch",
         "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"

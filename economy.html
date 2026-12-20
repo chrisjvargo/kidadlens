@@ -31,7 +31,7 @@
 <link rel="sitemap" type="application/xml" href="https://chrisjvargo.com/kidadlens/sitemap.xml" />
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "KidAdLens — Independent Kids’ App Ad Safety Monitor", "url": "https://chrisjvargo.com/kidadlens/", "description": "Independent University of Colorado Boulder investigation exposing gambling, alcohol, cannabis, loan, and explicit ads inside 4+ and Everyone-rated kids’ games — with verified network proof and safe app alternatives.", "publisher": {"@type": "EducationalOrganization", "name": "KidAdLens — University of Colorado Boulder (CMDI / APRD)", "url": "https://chrisjvargo.com/kidadlens/", "email": "mailto:kidadlens@colorado.edu", "parentOrganization": {"@type": "CollegeOrUniversity", "name": "University of Colorado Boulder", "url": "https://www.colorado.edu/"}}, "inLanguage": "en-US"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "KidAdLens Home", "item": "https://chrisjvargo.com/kidadlens/"}, {"@type": "ListItem", "position": 2, "name": "Kids’ Mobile Ad Economy", "item": "https://chrisjvargo.com/kidadlens/economy.html"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "Kids’ Mobile Ad Economy — What Children’s Attention Sells For | KidAdLens", "description": "Real auction CPM prices paid inside kids’ mobile games, showing child-safe contextual auctions frequently pay more than adult casino and loan ads.", "url": "https://chrisjvargo.com/kidadlens/economy.html", "creator": {"@type": "EducationalOrganization", "name": "KidAdLens — University of Colorado Boulder (CMDI / APRD)", "url": "https://chrisjvargo.com/kidadlens/", "email": "mailto:kidadlens@colorado.edu", "parentOrganization": {"@type": "CollegeOrUniversity", "name": "University of Colorado Boulder", "url": "https://www.colorado.edu/"}}, "spatialCoverage": {"@type": "Place", "name": "Colorado, United States"}, "variableMeasured": ["567 byte-verified inappropriate in-app ad captures", "COPPA child-directed wire signal compliance", "Mobile ad auction CPM clearing prices"], "isAccessibleForFree": true, "distribution": {"@type": "DataDownload", "encodingFormat": "text/html", "contentUrl": "https://chrisjvargo.com/kidadlens/api.html"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "Kids’ Mobile Ad Economy — What Children’s Attention Sells For | KidAdLens", "description": "Real auction CPM prices paid inside kids’ mobile games, showing child-safe contextual auctions frequently pay more than adult casino and loan ads.", "url": "https://chrisjvargo.com/kidadlens/economy.html", "creator": {"@type": "EducationalOrganization", "name": "KidAdLens — University of Colorado Boulder (CMDI / APRD)", "url": "https://chrisjvargo.com/kidadlens/", "email": "mailto:kidadlens@colorado.edu", "parentOrganization": {"@type": "CollegeOrUniversity", "name": "University of Colorado Boulder", "url": "https://www.colorado.edu/"}}, "spatialCoverage": {"@type": "Place", "name": "Colorado, United States"}, "variableMeasured": ["568 byte-verified inappropriate in-app ad captures", "COPPA child-directed wire signal compliance", "Mobile ad auction CPM clearing prices"], "isAccessibleForFree": true, "distribution": {"@type": "DataDownload", "encodingFormat": "text/html", "contentUrl": "https://chrisjvargo.com/kidadlens/api.html"}}</script>
 </head>
 <body class="kl-editorial">
 <a class="ucb-skip-link" href="#main-content">Skip to main content</a>
@@ -138,12 +138,12 @@
         <div class="kl-stat-card kl-stat-card--harm">
           <span class="kl-stat-num kl-text-harm" id="ec-gamb-cpm">$0.76</span>
           <span class="kl-stat-label">Gambling &amp; loan avg bid</span>
-          <span class="kl-stat-sub">Slipping into unguarded slots for pennies</span>
+          <span class="kl-stat-sub">n=15 open-exchange bids (full ledger: $7.27 mean)</span>
         </div>
         <div class="kl-stat-card kl-stat-card--blue">
           <span class="kl-stat-num" id="ec-ratio">36×</span>
           <span class="kl-stat-label">Rewarded Video vs. banner (Interstitial: 55×)</span>
-          <span class="kl-stat-sub">Video breaks vs. tiny strip banners</span>
+          <span class="kl-stat-sub">Unadjusted (n=20 banners); adjusted: 1.39× / 1.88×</span>
         </div>
       </div>
     </div>
@@ -257,6 +257,7 @@
             or identifiers are published.
           </p>
           <div data-kl-chart="frontier-cpm-signals"></div>
+          <p class="kl-muted kl-small kl-mt-1"><strong>Model replication:</strong> Ridge coefficients (L2 &lambda;=1.0, CV R&sup2;=0.554, MAE=$3.09) &amp; web FE notes (<em>G</em>=8 clusters; wild-cluster bootstrap caveat; 0 UID2/RampID bids): <a href="datasets/kidadlens_economy_model_coefficients.csv">coefficients CSV</a>.</p>
           <div data-kl-chart="frontier-eid-premium" class="kl-mt-1"></div>
         </div>
       </details>

@@ -538,8 +538,9 @@
       }
 
       if (q.length >= 2) {
-        if (isSearchingStores) {
-          html.push('<div class="kl-sr-sec-head"><span>App Store &amp; Google Play</span><span class="kl-sr-sec-count">Searching…</span></div>');
+        if (isSearchingStores && (!knownMatches || !knownMatches.length)) {
+          var _srLbl = resolveApiBase() ? "App Store &amp; Google Play" : "Apple App Store (iOS)";
+          html.push('<div class="kl-sr-sec-head"><span>' + _srLbl + '</span><span class="kl-sr-sec-count">Checking…</span></div>');
         } else if (storeMatches && storeMatches.length) {
           html.push('<div class="kl-sr-sec-head"><span>Not Yet Audited — 1-Click Queue</span><span class="kl-sr-sec-count">' + esc(storeMatches.length) + " found</span></div>");
           html.push('<ul class="kl-sr-list">');

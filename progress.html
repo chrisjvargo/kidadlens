@@ -142,12 +142,12 @@
           <span class="kl-stat-sub" id="pr-grad-sub">2,000+ clean ads &amp; COPPA clean · <a href="safe-apps.html">view safe apps →</a></span>
         </div>
         <div class="kl-stat-card kl-stat-card--harm">
-          <span class="kl-stat-num kl-text-harm" id="pr-pos-cnt">567</span>
+          <span class="kl-stat-num kl-text-harm" id="pr-pos-cnt">568</span>
           <span class="kl-stat-label">Verified Age-Inappropriate Ads</span>
           <span class="kl-stat-sub" id="pr-pos-sub">Inside kids’ games · <a href="index.html#gallery">evidence →</a></span>
         </div>
         <div class="kl-stat-card kl-stat-card--blue">
-          <span class="kl-stat-num" id="pr-coppa-cnt">1,370</span>
+          <span class="kl-stat-num" id="pr-coppa-cnt" title="All-corpus count across 6,744 evaluated apps">1,370</span>
           <span class="kl-stat-label">COPPA Code Audits</span>
           <span class="kl-stat-sub" id="pr-coppa-sub">Deep binary &amp; wire privacy audits</span>
         </div>
@@ -341,7 +341,7 @@
         if (cc.tier1_monthly_target) document.getElementById("pr-co-t1").textContent = Number(cc.tier1_monthly_target).toLocaleString("en-US");
         if (cc.tier2_quarterly_update_target) document.getElementById("pr-co-t2").textContent = Number(cc.tier2_quarterly_update_target).toLocaleString("en-US");
         if (cc.tier3_rotating_annual_apps) document.getElementById("pr-co-t3").textContent = Number(cc.tier3_rotating_annual_apps).toLocaleString("en-US") + "/yr";
-        if (cc.active_tier1_count) document.getElementById("pr-co-t1-sub").textContent = Number(cc.active_tier1_count).toLocaleString("en-US") + " active corpus apps · monthly check";
+        if (cc.active_tier1_count) document.getElementById("pr-co-t1-sub").textContent = Number(cc.active_tier1_count).toLocaleString("en-US") + " Tier 1 + " + Number(cc.active_tier1b_overflow_count || 350).toLocaleString("en-US") + " Tier 1b overflow (= " + (Number(cc.active_tier1_count) + Number(cc.active_tier1b_overflow_count || 350)).toLocaleString("en-US") + " of 2,999)";
         if (cc.active_tier2_count) document.getElementById("pr-co-t2-sub").textContent = Number(cc.active_tier2_count).toLocaleString("en-US") + " active corpus apps · quarterly + on update";
         if (cc.active_tier3_count != null) document.getElementById("pr-co-t3-sub").textContent = Number(cc.tier3_rotating_monthly_sample || 200).toLocaleString("en-US") + "/mo sample · " + Number(cc.active_tier3_count).toLocaleString("en-US") + " active Tier 3 apps";
         document.getElementById("pr-updated").textContent = "Last updated: " + (d.generated_utc || "now");
