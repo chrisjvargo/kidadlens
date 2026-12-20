@@ -68,7 +68,7 @@
       var harmN = Number(s.flagged_harm_ads || 0);
       h1.textContent = harmN > 0
         ? "Instagram showed our 13+ test account " + fmt(harmN) + " alcohol " + (harmN === 1 ? "ad" : "ads") + " (TikTok: 0 observed yet)"
-        : "Ads observed on our 13+ Instagram test account (TikTok: 0 observed yet)";
+        : "Ads observed on Instagram (13+ platform) via our lab account";
     }
   }
 
@@ -93,7 +93,7 @@
     if (covHost && cov) {
       covHost.textContent = "";
       [
-        [fmt(cov.sessions || 0), "Lab sessions", "authenticated natural feed runs"],
+        [fmt(cov.sessions || 0), "Instagram sessions", "authenticated natural feed runs"],
         [fmt(cov.flows_scanned || 0), "Network flows logged", "isolated social forensics lane"],
         [fmt(cov.frames_vlm_screened || 0), "Screenshots checked", fmt(cov.frames_captured || 0) + " captured · " + fmt(cov.clips_captured || 0) + " video clips"],
         [fmt(cov.tls_pinned_rejects || 0), "Encrypted app connections", "verified visually on screen when app blocks network inspection"]
@@ -332,7 +332,8 @@
       img.height = 640;
       img.alt = c.brand + " — " + (d.labels.tiers[c.tier] || "");
       art.appendChild(img);
-      art.appendChild(el("span", "kl-card-brand", c.brand));
+      art.appendChild(el("span", "kl-card-brand", c.display_brand || c.brand));
+      if (c.caption) { art.appendChild(el("p", "kl-soc-caption", c.caption)); }
       var catLabel = d.labels.category_names[c.category_id] || "";
       art.appendChild(el("span", c.category_id === "other" ? "kl-badge kl-badge--neutral" : "kl-badge kl-badge--harm", catLabel));
       art.appendChild(el("span", "kl-note-caption", (c.category_id === "other" ? "Routine general-audience ad (not harmful) · " : "Age-restricted promotion · ") + (d.labels.tiers[c.tier] || "")));
@@ -357,6 +358,7 @@
       var li = el("li");
       li.appendChild(el("strong", null, f.title));
       li.appendChild(el("p", "kl-mb-1", f.plain_language));
+      if (f.parent_impact) { li.appendChild(el("p", "kl-soc-parent-impact", f.parent_impact)); }
       var platLbl = f.platform === "tiktok" ? "TikTok (Android APK)" : (f.platform === "instagram" ? "Instagram (Android APK)" : String(f.platform || ""));
       var row = el("div", "kl-label-row");
       row.appendChild(el("span", "kl-badge kl-badge--colisten", platLbl));

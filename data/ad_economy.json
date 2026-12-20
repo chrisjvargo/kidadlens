@@ -299,7 +299,7 @@
       "network": "Mintegral"
     }
   ],
-  "generated_utc": "2026-12-20T04:29:44Z",
+  "generated_utc": "2026-12-20T05:15:38Z",
   "headline_metrics": {
     "child_safe_superawesome_avg_cpm_usd": 10.72,
     "distinct_apps_with_cpm": 14,
@@ -783,11 +783,12 @@
         "log_coef": -0.0229,
         "multiplier": 0.98,
         "pct_effect": -2.0,
-        "plain_explanation": "Remarkably, Epic Games' child-safe contextual network pays a strong premium ($10.72 avg CPM) — proving apps do NOT need adult tracking to earn top ad revenue."
+        "plain_explanation": "Independent child-safe contextual network SuperAwesome achieves competitive parity (~0.98× format- and scale-adjusted; $10.72 unadjusted mean, $13.87 median across n=155 bids) — proving apps do not need behavioral child tracking to match market rates."
       }
     ],
-    "model_family": "Regularized Log-Linear Ridge Regression (5-Fold Cross-Validated)",
+    "model_family": "Regularized Log-Linear Ridge Regression on log1p(CPM) (L2 lambda=1.0, unpenalized intercept, 5-Fold CV)",
     "ok": true,
+    "ridge_alpha": 1.0,
     "training_observations": 1030
   },
   "schema": "kidadlens-ad-economy/1"

@@ -273,10 +273,13 @@
         : pool.length + " of " + totalInStore + " shown";
     }
 
+    var parentCard = box.closest(".as-store-card");
     if (!pool.length) {
+      if (parentCard && STATE.query) { parentCard.style.display = "none"; }
       box.innerHTML = '<div class="as-empty">No apps in this store match the active filters.</div>';
       return;
     }
+    if (parentCard) { parentCard.style.display = ""; }
 
     var W = Math.max(300, Math.floor(box.clientWidth || 620));
     var H = STATE.store === "both"
@@ -330,7 +333,7 @@
           '</div>' +
           '<div class="as-tile-name">' + esc(a.n) + '</div>' +
           '<div class="as-tile-meta">' + esc(a.aud_s) + (a.bad > 0 ? ' · ' + a.bad + ' bad ad' + (a.bad > 1 ? 's' : '') : '') + '</div>';
-      } else if (tw >= 60 && th >= 48) {
+      } else if (tw >= 60 && th >= 46) {
         sizeCls = "is-md";
         var icoMd = showIcon
           ? '<img class="as-tile-ico is-md" src="' + esc(a.ico) + '" alt="" aria-hidden="true" loading="eager" />'
@@ -340,8 +343,8 @@
             icoMd +
             (sc != null ? '<span class="as-tile-score is-compact" style="background:' + scoreBg + ';">' + esc(sc) + '</span>' : '') +
           '</div>' +
-          '<div class="as-tile-name is-clamp2">' + esc(a.n) + '</div>' +
-          (th >= 72 ? '<div class="as-tile-meta">' + esc(a.aud_s) + '</div>' : '');
+          (th >= 64 ? '<div class="as-tile-name" style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">' + esc(a.n) + '</div>' : '') +
+          (th >= 84 ? '<div class="as-tile-meta">' + esc(a.aud_s) + '</div>' : '');
       } else if (tw >= 26 && th >= 24) {
         sizeCls = "is-sm";
         inner = showIcon
@@ -505,6 +508,7 @@
     hideHoverCard();
 
     var tObj = TIER_MAP[a.tier] || TIER_MAP.unscored;
+    var drawerTierLabel = (a.tier === "critical" && !(a.bad > 0)) ? "COPPA Privacy Fail" : (tObj.label || a.tier);
     var ico = a.ico
       ? '<img class="as-dr-ico" src="' + esc(a.ico) + '" alt="' + esc(a.n) + '" />'
       : '<span class="as-dr-ico as-tile-mono">' + esc((a.n || "?").slice(0, 1)) + '</span>';
@@ -592,7 +596,7 @@
 
     body.innerHTML =
       '<div class="as-dr-status-banner" style="background:' + esc(tObj.fill) + ';border-color:' + esc(tObj.border) + ';color:' + esc(tObj.text) + ';">' +
-        '<strong>' + esc(tObj.label) + '</strong>' +
+        '<strong>' + esc(drawerTierLabel) + '</strong>' +
         '<span>' + esc(a.st) + '</span>' +
       '</div>' +
 
@@ -635,8 +639,18 @@
           var sPlat = a.sib.p === "android" ? "Android (Google Play)" : "iOS (App Store)";
           sibWarn = '<div style="margin-top:0.55rem;padding:0.55rem 0.7rem;background:#fef2f2;border:1px solid #fecaca;border-radius:6px;font-size:0.84rem;color:#991b1b;"><strong>Cross-platform warning:</strong> The ' + esc(sPlat) + ' version of this app scored <strong>' + esc(a.sib.sc) + '/100</strong>' + (a.sib.bad > 0 ? ' with <strong>' + esc(a.sib.bad) + ' harmful ad' + (a.sib.bad === 1 ? '' : 's') + ' caught</strong>' : '') + '.</div>';
         }
+        var crExplain = a.cr_sc == null
+          ? 'pending'
+          : (a.bad > 0
+            ? (esc(a.cr_sc) + '/100 — ' + a.bad + ' verified adult ad' + (a.bad > 1 ? 's' : '') + ' cap this score')
+            : (a.cr_sc === 54
+              ? '54/100 — 0 adult ads confirmed so far; flagged ads still under lab review'
+              : (esc(a.cr_sc) + '/100 — 0 harmful ads caught')));
+        var cpExplain = a.cp_sc == null
+          ? 'pending'
+          : (esc(a.cp_sc) + '/100' + (Array.isArray(a.coppa) && a.coppa.length ? (' — ' + a.coppa.length + ' verified COPPA privacy failure' + (a.coppa.length > 1 ? 's' : '')) : ''));
         var whyScore = a.sc != null
-          ? '<div style="margin-top:0.45rem;font-size:0.82rem;color:#334155;"><strong>Why ' + esc(a.sc) + '/100?</strong> 55% Ads Tested (' + (a.cr_sc != null ? esc(a.cr_sc) + '/100' : 'pending') + ' — any verified adult ad caps this score) + 45% Kids’ Privacy / COPPA (' + (a.cp_sc != null ? esc(a.cp_sc) + '/100' : 'pending') + ').</div>'
+          ? '<div style="margin-top:0.45rem;font-size:0.82rem;color:#334155;"><strong>Why ' + esc(a.sc) + '/100?</strong> 55% Ads Tested (' + crExplain + ') + 45% Kids’ Privacy / COPPA (' + cpExplain + ').</div>'
           : '';
         var fireNote = '<div style="margin-top:0.45rem;font-size:0.8rem;color:#475569;"><strong>Using an Amazon Fire Tablet?</strong> Fire OS runs Android-based apps; check the Android score as an early warning and manage access in <em>Amazon Parent Dashboard</em>.</div>';
         var saferAltsHtml = "";
@@ -956,6 +970,24 @@
       bindControls();
       try {
         var qs = new URLSearchParams(window.location.search);
+        var storeParam = (qs.get("store") || "").trim().toLowerCase();
+        var tierParam = (qs.get("tier") || "").trim().toLowerCase();
+        if (storeParam === "ios" || storeParam === "android") {
+          STATE.store = storeParam;
+          document.querySelectorAll("[data-as-store]").forEach(function (b) {
+            var act = b.getAttribute("data-as-store") === storeParam;
+            b.classList.toggle("is-active", act);
+            b.setAttribute("aria-pressed", act ? "true" : "false");
+          });
+        }
+        if (tierParam && TIER_MAP[tierParam]) {
+          STATE.tier = tierParam;
+          document.querySelectorAll("[data-as-tier]").forEach(function (b) {
+            var act = b.getAttribute("data-as-tier") === tierParam;
+            b.classList.toggle("is-active", act);
+            b.setAttribute("aria-pressed", act ? "true" : "false");
+          });
+        }
         var qParam = (qs.get("q") || "").trim();
         var appParam = (qs.get("app") || "").trim();
         if (qParam) {

@@ -363,13 +363,13 @@
       },
       {
         label: "Adult Key / Mediation Override",
-        sub: fmtNum(obf.false_flag_and_mediation_override || 235) + " verified deliveries · KI-002 (Unity / Kayzen)",
+        sub: fmtNum(obf.false_flag_and_mediation_override || 235) + " verified deliveries · Mediation adult-key override (Unity / Kayzen)",
         value: override,
         color: "#8d7334",
       },
       {
-        label: "Toddler App Flag Left OFF",
-        sub: fmtNum(obf.false_or_missing_flag_by_app || 3) + " verified deliveries · KI-003 (Google AdMob)",
+        label: "App Child-Safety Flag Missing / OFF",
+        sub: fmtNum(obf.false_or_missing_flag_by_app || 27) + " verified deliveries · App-side flag OFF (KI-003 & KI-002 apps)",
         value: appOff,
         color: "#0277bd",
       },
@@ -453,7 +453,7 @@
     var items = [
       {
         label: "CO Install-Weighted Exposure Covered",
-        sub: "Install-weighted share (" + fmtNum(kp.co_apps_audited || ov.co_apps_audited || 1214) + " / " + fmtNum(kp.co_apps_eligible || ov.co_apps_eligible || 3000) + " = 40.5% of eligible apps)",
+        sub: "Install-weighted share (" + fmtNum(kp.co_apps_audited || ov.co_apps_audited || 1213) + " / " + fmtNum(kp.co_apps_eligible || ov.co_apps_eligible || 2999) + " = 40.5% of eligible apps)",
         value: Math.min(100, covPct),
         color: "#065f46",
       },
@@ -465,14 +465,14 @@
       },
       {
         label: "CO-Eligible Apps Byte-Verified",
-        sub: fmtNum(ov.apps_byte_verified_exhaustive || 1291) + " of " + fmtNum(kp.co_apps_eligible || ov.co_apps_eligible || 3000) + " CO-eligible apps @ 100% wire parity",
-        value: Math.min(100, Math.round(((ov.apps_byte_verified_exhaustive || 1291) / (kp.co_apps_eligible || ov.co_apps_eligible || 3000)) * 1000) / 10),
+        sub: fmtNum(ov.apps_byte_verified_exhaustive || 1291) + " of " + fmtNum(kp.co_apps_eligible || ov.co_apps_eligible || 2999) + " CO-eligible apps @ 100% wire parity",
+        value: Math.min(100, Math.round(((ov.apps_byte_verified_exhaustive || 1291) / (kp.co_apps_eligible || ov.co_apps_eligible || 2999)) * 1000) / 10),
         color: "#111111",
       },
       {
         label: "Deep COPPA Binary Audits",
-        sub: fmtNum(coppaDone) + " of " + fmtNum(kp.co_apps_eligible || ov.co_apps_eligible || 3000) + " CO-eligible apps (static SDK & flag audits)",
-        value: Math.min(100, Math.round((coppaDone / (kp.co_apps_eligible || ov.co_apps_eligible || 3000)) * 1000) / 10),
+        sub: fmtNum(coppaDone) + " of " + fmtNum(kp.co_apps_eligible || ov.co_apps_eligible || 2999) + " CO-eligible apps (static SDK & flag audits)",
+        value: Math.min(100, Math.round((coppaDone / (kp.co_apps_eligible || ov.co_apps_eligible || 2999)) * 1000) / 10),
         color: "#8d7334",
       },
     ];
@@ -922,16 +922,21 @@
     var plainMap = {
       ad_stacking_overlap: "Stacked overlapping ad frames",
       invisible_click_shield: "Invisible click-trap overlay",
-      microscopic_or_hidden_close: "Tiny (<24dp) or hidden close button",
-      tiny_close_target: "Tiny (<24dp) or hidden close button",
-      pixel_stuffing_ad_iframe: "Hidden 1×1 pixel ad iframe",
-      popunder_window_blur: "Pop-under window / focus hijack",
+      microscopic_or_hidden_close: "Tiny or hidden Close button",
+      tiny_close_target: "Tiny or hidden Close button",
+      pixel_stuffing_ad_iframe: "Hidden 1×1 pixel ad frame",
+      popunder_window_blur: "Pop-under window hijack",
       backstack_activity_popunder: "Back-stack ad pop-under",
-      hidden_background_webview: "Hidden background ad WebView",
-      zero_gesture_redirect: "Auto app-store redirect (no tap)",
-      obscured_skip_button: "Obscured video Skip control",
-      mraid_custom_close_trap: "MRAID custom close trap",
-      wasm_evasion_in_ad: "WebAssembly ad-loader evasion",
+      hidden_background_webview: "Hidden background ad window",
+      zero_gesture_redirect: "Auto store redirect without a tap",
+      obscured_skip_button: "Blocked or hidden video Skip button",
+      mraid_custom_close_trap: "Fake Close button trap",
+      wasm_evasion_in_ad: "Hidden ad-script evasion loader",
+      webview_universal_file_access: "Unrestricted in-app file access",
+      close_button_lockout_delay: "Forced wait before Close works",
+      sdk_ad_refresh_ignores_background: "Background ads keep reloading",
+      sdk_ad_refresh_ignores_visibility: "Hidden ads keep auto-reloading",
+      sdk_background_ad_refresh: "Background ads keep reloading",
     };
     var grouped = {};
     var order = [];
@@ -947,8 +952,9 @@
       var pGroup = planeRaw === "in_app_mobile" ? "In-App Kids’ Games" : (planeRaw.indexOf("web") >= 0 ? "Web Companion / Developer Sites" : "Web & Mobile Probes");
       var key = pGroup + "::" + et;
       if (!grouped[key]) {
-        var lbl = plainMap[et] || String(r.event_label || et).replace(/_/g, " ");
-        if (lbl.length > 36) lbl = lbl.slice(0, 33).replace(/\s+\S*$/, "") + "…";
+        var rawLbl = plainMap[et] || (et.indexOf("sdk_ad_refresh") === 0 ? "Background ads keep reloading" : String(r.event_label || et).replace(/_/g, " "));
+        var lbl = rawLbl.charAt(0).toUpperCase() + rawLbl.slice(1);
+        if (lbl.length > 44) lbl = lbl.slice(0, 41).replace(/\s+\S*$/, "") + "…";
         grouped[key] = { label: lbl, plane: pGroup, tier: tierRaw, value: 0 };
         order.push(key);
       }

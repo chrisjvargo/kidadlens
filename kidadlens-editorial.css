@@ -8454,40 +8454,59 @@ main.kl-page-main {
 
 
 .kl-sr-item {
-  display: grid !important;
-  grid-template-columns: minmax(0, 1fr) auto !important;
-  align-items: center !important;
-  gap: 0.65rem !important;
-}
-.kl-sr-link {
   display: flex !important;
   align-items: center !important;
+  gap: 0.5rem !important;
+}
+.kl-sr-link {
+  display: grid !important;
+  grid-template-columns: 34px minmax(0, 1fr) auto !important;
+  align-items: center !important;
   gap: 0.6rem !important;
-  min-width: 0 !important;
-  flex-wrap: nowrap !important;
-}
-.kl-sr-text {
-  min-width: 0 !important;
   flex: 1 1 auto !important;
+  min-width: 0 !important;
 }
-.kl-sr-name {
+.kl-sr-store-info {
+  display: grid !important;
+  grid-template-columns: 34px minmax(0, 1fr) !important;
+  align-items: center !important;
+  gap: 0.6rem !important;
+  flex: 1 1 auto !important;
+  min-width: 0 !important;
+}
+.kl-sr-meta {
+  display: flex !important;
+  flex-direction: column !important;
+  min-width: 0 !important;
+  max-width: 100% !important;
+  gap: 2px !important;
+  overflow: hidden !important;
+}
+.kl-sr-title {
   display: block !important;
+  font-weight: 700 !important;
   white-space: nowrap !important;
   overflow: hidden !important;
   text-overflow: ellipsis !important;
 }
-.kl-sr-meta {
-  display: flex !important;
-  flex-wrap: wrap !important;
-  gap: 0.25rem 0.45rem !important;
+.kl-sr-sub {
+  display: block !important;
   white-space: normal !important;
   overflow: visible !important;
   text-overflow: clip !important;
-  line-height: 1.35 !important;
+  line-height: 1.3 !important;
+  word-break: break-word !important;
 }
-.kl-sr-actions, .kl-sr-badge-col {
+.kl-sr-badge, .kl-sr-req-btn {
   flex-shrink: 0 !important;
-  justify-self: end !important;
+  white-space: nowrap !important;
+  position: static !important;
+}
+.kl-spec-row {
+  grid-template-columns: 110px minmax(0, 1fr) !important;
+  column-gap: 0.55rem !important;
+}
+.kl-spec-row dt {
   white-space: nowrap !important;
 }
 .kl-safe-shared-checks {
@@ -8495,86 +8514,70 @@ main.kl-page-main {
   border: 1px solid #bbf7d0;
   border-left: 4px solid #065f46;
   border-radius: 6px;
-  padding: 1rem 1.2rem;
-  margin-bottom: 1.4rem;
+  padding: 0.85rem 1.1rem;
+  margin-bottom: 1.15rem;
 }
 .kl-safe-shared-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
-  gap: 0.6rem 1rem;
-  margin: 0.65rem 0 0;
+  gap: 0.45rem 0.9rem;
+  margin: 0.5rem 0 0;
   padding: 0;
   list-style: none;
-  font-size: 0.88rem;
+  font-size: 0.86rem;
 }
 .kl-safe-shared-grid li {
   display: flex;
   align-items: flex-start;
-  gap: 0.45rem;
+  gap: 0.4rem;
 }
 .kl-safe-card-compact-checks {
-  margin: 0.75rem 0;
-  padding: 0.65rem 0.8rem;
+  margin: 0.65rem 0;
+  padding: 0.6rem 0.75rem;
   background: #f8fafc;
   border: 1px solid #e2e8f0;
   border-radius: 5px;
   font-size: 0.86rem;
   line-height: 1.45;
 }
-.kl-soc-chip-strip {
-  display: flex;
-  flex-wrap: wrap;
-  gap: 0.55rem;
-  margin: 0.65rem 0 0.25rem;
-}
-.kl-soc-chip {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.4rem;
-  padding: 0.4rem 0.75rem;
-  border-radius: 999px;
-  font-size: 0.84rem;
-  font-weight: 700;
-  border: 1px solid #d4d7dc;
-  background: #ffffff;
-  color: #111214;
-}
-.kl-soc-chip--harm {
-  background: #fef2f2;
-  border-color: #fecaca;
-  color: #991b1b;
-}
-.kl-soc-chip--base {
-  background: #f8fafc;
-  border-color: #cbd5e1;
-  color: #334155;
-}
-.kl-soc-chip--zero {
-  background: #f0fdf4;
-  border-color: #bbf7d0;
-  color: #166534;
-}
 .kl-soc-caption {
   font-size: 0.84rem;
   color: #334155;
-  margin: 0.35rem 0 0;
+  margin: 0.35rem 0 0.25rem;
   line-height: 1.45;
 }
 .kl-soc-parent-impact {
-  margin: 0.45rem 0 0;
+  margin: 0.45rem 0 0.55rem;
   padding: 0.45rem 0.65rem;
   background: #fffbeb;
   border-left: 3px solid #b45309;
   font-size: 0.84rem;
   color: #451a03;
+  line-height: 1.45;
+}
+.kl-methods-protocol-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(360px, 1fr));
+  gap: 1.1rem;
+}
+.kl-story-tab {
+  flex-shrink: 0 !important;
+  white-space: nowrap !important;
+}
+.kl-story-ev-more-wrap {
+  margin-top: 1rem;
+  text-align: center;
 }
 @media (max-width: 768px) {
   .kl-story-toolbar, .kl-story-switcher-band {
-    padding-top: 0.45rem !important;
-    padding-bottom: 0.45rem !important;
+    padding-top: 0.35rem !important;
+    padding-bottom: 0.35rem !important;
   }
   .kl-story-hero {
-    padding-top: 0.85rem !important;
-    padding-bottom: 1rem !important;
+    padding-top: 0.65rem !important;
+    padding-bottom: 0.85rem !important;
+  }
+  .kl-methods-protocol-grid {
+    grid-template-columns: 1fr;
   }
 }

@@ -550,7 +550,7 @@
           "Byte-verified adult and 13+ ad captures inside Subway Surfers routed through Unity LevelPlay &amp; DSP buyers (<code>kayzen.io</code>, <code>Moloco</code>, <code>Liftoff</code>, <code>Google</code>).";
       } else if (story.issue_id === "KI-003") {
         intro.innerHTML =
-          "Byte-verified in-app captures delivered via Google AdMob inside Piano Kids (flag set OFF) and Subway Surfers child mode (child flags set ON).";
+          "Byte-verified in-app captures delivered via Google AdMob inside kids’ games whose child-safety flag was left OFF on Google AdMob (plus Subway Surfers child mode).";
       } else if (story.issue_id === "KI-004") {
         intro.innerHTML =
           "Byte-verified adult ad captures purchased by Moloco, Liftoff, Verve, Google AdMob-on-MAX, and Mintegral inside audited kids’ games.";
@@ -571,7 +571,11 @@
       grid.innerHTML = '<p style="color:var(--ink-muted);">No byte-verified creatives linked yet.</p>';
       return;
     }
-    grid.innerHTML = cards.map(function (c) {
+    var initialLimit = activeViewMode === "parent" ? 8 : 12;
+    var shownLimit = Math.min(cards.length, initialLimit);
+    function renderEvSlice(lim) {
+      var slice = cards.slice(0, lim);
+      var html = slice.map(function (c) {
       var cpm = c.observed_cpm_usd != null ? ("$" + Number(c.observed_cpm_usd).toFixed(2) + " CPM") : "";
       var appNames = (c.apps || []).map(function (a) { return a.app_title; }).join(", ");
       return (
@@ -595,6 +599,28 @@
         "</article>"
       );
     }).join("");
+      grid.innerHTML = html;
+      var oldWrap = document.getElementById("story-ev-more-wrap");
+      if (oldWrap) oldWrap.remove();
+      if (cards.length > lim) {
+        var wrap = document.createElement("div");
+        wrap.id = "story-ev-more-wrap";
+        wrap.className = "kl-story-ev-more-wrap";
+        var btn = document.createElement("button");
+        btn.type = "button";
+        btn.id = "story-ev-more-btn";
+        btn.className = "kl-btn-ghost";
+        var rem = cards.length - lim;
+        btn.textContent = "Show " + Math.min(24, rem) + " more verified ads (" + rem + " remaining of " + cards.length + ")";
+        btn.addEventListener("click", function () {
+          shownLimit = Math.min(cards.length, shownLimit + 24);
+          renderEvSlice(shownLimit);
+        });
+        wrap.appendChild(btn);
+        grid.parentNode.insertBefore(wrap, grid.nextSibling);
+      }
+    }
+    renderEvSlice(shownLimit);
   }
 
   function hydrateParentActionToolkit(story) {

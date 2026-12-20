@@ -64,7 +64,7 @@
       document.getElementById("ec-paradox-copy").innerHTML =
         "Controlling for app scale and ad format across <strong>" + Number(hm.total_real_bids_analyzed || 0).toLocaleString("en-US") + "</strong> real auction bids (91.9% from <em>Subway Surfers</em>), " +
         "<strong>SuperAwesome</strong> — a kid-safe contextual network that does not track children — achieves <strong>~0.98\u00d7 adjusted parity</strong> with major tracking brokers (unadjusted mean " +
-        "<strong>" + usd(hm.child_safe_superawesome_avg_cpm_usd) + "</strong> vs. " + usd(hm.gambling_advertiser_avg_cpm_usd) + " across n=15 discount open-exchange gambling bids; full 353-finding gambling ledger mean is $7.27, open-exchange subsample avg $0.76 (n=15)). " +
+        "<strong>" + usd(hm.child_safe_superawesome_avg_cpm_usd) + "</strong> vs. " + usd(hm.gambling_advertiser_avg_cpm_usd) + " across n=15 discount open-exchange gambling bids; full 350+-finding gambling ledger mean is $7.27, open-exchange subsample avg $0.76 (n=15)). " +
         "Note: the separate 1,434-bid mobile fixed-effects panel (35 apps, mean $0.79, median $0.37) uses a broader non-Subway-Surfers sample.";
 
       document.getElementById("ec-model-meta").textContent =
