@@ -1,12 +1,12 @@
 {
   "schema": "kidadlens-podcasts-feed/1",
   "isolation": "kids_podcasts_dai_only",
-  "generated_utc": "2026-12-20T18:17:12Z",
+  "generated_utc": "2026-12-20T20:17:11Z",
   "summary": {
     "shows_cataloged": 386,
     "direct_kids_shows": 164,
     "direct_kids_shows_audited": 161,
-    "direct_kids_ads_verified": 154,
+    "direct_kids_ads_verified": 159,
     "direct_kids_high_harm_ads": 0,
     "direct_kids_splices_confirmed": 12,
     "family_co_listen_shows": 222,
@@ -16,14 +16,14 @@
     "co_listen_splices_confirmed": 35,
     "shows_with_splices": 47,
     "shows_audited": 383,
-    "episodes_pulled": 804,
-    "episodes_transcribed": 804,
+    "episodes_pulled": 806,
+    "episodes_transcribed": 806,
     "dai_vendors_seen": 23,
     "tracker_vendors_seen": 9,
     "paired_splices_confirmed": 49,
-    "ads_verified": 705,
+    "ads_verified": 710,
     "high_harm_ads": 26,
-    "unique_advertisers": 348,
+    "unique_advertisers": 350,
     "high_harm_by_category": {
       "gambling": 10,
       "pharma": 8,
@@ -32,8 +32,8 @@
       "mature": 1
     },
     "direct_kids_by_tier": {
-      "child_or_family": 123,
-      "routine_adult": 31
+      "child_or_family": 127,
+      "routine_adult": 32
     },
     "ads_txt_verified_publishers": 59
   },
@@ -82,9 +82,9 @@
     },
     {
       "vendor": "Spreaker / iHeart",
-      "pull_count": 24,
+      "pull_count": 26,
       "show_count": 10,
-      "share_pct": 3.0
+      "share_pct": 3.2
     },
     {
       "vendor": "PRX / Dovetail",
@@ -114,7 +114,7 @@
   "tracker_breakdown": [
     {
       "tracker": "Podtrac",
-      "pull_count": 319
+      "pull_count": 321
     },
     {
       "tracker": "Podscribe",
@@ -12119,6 +12119,56 @@
       "dynamic_splice_confirmed": false,
       "audio_clip_path": "audio/podcasts/a4b35d070c1d031d4f90aff368d34fe820f648681d0318f48cde60e91e261773.mp3",
       "audio_clip_sha256": "a4b35d070c1d031d4f90aff368d34fe820f648681d0318f48cde60e91e261773",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_e04129416288e2",
+      "observed_utc": "2026-12-20T19:23:08Z",
+      "show_id": "apple:1714672018",
+      "show_name": "Snuggle: Kids bedtime stories",
+      "artist": "Slumber Studios",
+      "audience_tier": "direct_kids",
+      "apple_chart_rank": 101,
+      "primary_genre": "Stories for Kids",
+      "episode_title": "The Badgers are Coming for Bread Pudding 🦡 Bedtime Story for Kids",
+      "slot": "pre_roll",
+      "start_s": 30,
+      "end_s": 60,
+      "advertiser": "The Zebra",
+      "product_or_service": "Auto insurance comparison service",
+      "ad_type": "dai_commercial",
+      "category": "finance_banking",
+      "category_label": "Banking & Investing",
+      "child_appropriateness": "adult_general",
+      "appropriateness_label": "Parent / Adult Sponsor (Non-Restricted)",
+      "promo_code": "",
+      "url_mentioned": "thezebra.com",
+      "confidence": 0.95,
+      "evidence_quote": "At the Zebra, we save you money on auto insurance. Like Jessica, who saved hundreds.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip"
+      ],
+      "dai_vendors": [
+        "Spreaker / iHeart"
+      ],
+      "tracker_vendors": [
+        "Podtrac"
+      ],
+      "hop_hosts": [
+        "dts.podtrac.com",
+        "api.spreaker.com",
+        "d1bxy2pveef3fq.cloudfront.net",
+        "d1bxy2pveef3fq.cloudfront.net"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/ca97db36366a1b0b4c61217963409e33d83cbfb197998be19506e729f3c8b376.mp3",
+      "audio_clip_sha256": "ca97db36366a1b0b4c61217963409e33d83cbfb197998be19506e729f3c8b376",
       "audio_clip_duration_s": 30,
       "egress_geo": "Colorado residential"
     },
@@ -37234,6 +37284,210 @@
       "audio_clip_sha256": "51721d92b3f024d5a421549f85711a3783abcf12f9d368e6d565a2d8b3ec3d14",
       "audio_clip_duration_s": 30,
       "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_5d223bb105b27f",
+      "observed_utc": "2026-12-20T19:23:08Z",
+      "show_id": "apple:1714672018",
+      "show_name": "Snuggle: Kids bedtime stories",
+      "artist": "Slumber Studios",
+      "audience_tier": "direct_kids",
+      "apple_chart_rank": 101,
+      "primary_genre": "Stories for Kids",
+      "episode_title": "The Badgers are Coming for Bread Pudding 🦡 Bedtime Story for Kids",
+      "slot": "mid_roll",
+      "start_s": 90,
+      "end_s": 120,
+      "advertiser": "Valley Subaru",
+      "product_or_service": "Automobile dealership services and charitable contributions",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "ValleySubaru.com",
+      "confidence": 0.95,
+      "evidence_quote": "Visit ValleySubaru.com or stop by Subaru and Longmont today.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip"
+      ],
+      "dai_vendors": [
+        "Spreaker / iHeart"
+      ],
+      "tracker_vendors": [
+        "Podtrac"
+      ],
+      "hop_hosts": [
+        "dts.podtrac.com",
+        "api.spreaker.com",
+        "d1bxy2pveef3fq.cloudfront.net",
+        "d1bxy2pveef3fq.cloudfront.net"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/99db757154628ed7309015035de30b784bc5f3363243be377e022076ba4f9c71.mp3",
+      "audio_clip_sha256": "99db757154628ed7309015035de30b784bc5f3363243be377e022076ba4f9c71",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_564ed7a570b90b",
+      "observed_utc": "2026-12-20T19:23:08Z",
+      "show_id": "apple:1714672018",
+      "show_name": "Snuggle: Kids bedtime stories",
+      "artist": "Slumber Studios",
+      "audience_tier": "direct_kids",
+      "apple_chart_rank": 101,
+      "primary_genre": "Stories for Kids",
+      "episode_title": "The Badgers are Coming for Bread Pudding 🦡 Bedtime Story for Kids",
+      "slot": "pre_roll",
+      "start_s": 0,
+      "end_s": 30,
+      "advertiser": "McDonald Mazda",
+      "product_or_service": "Mazda vehicles (CX50, CX5, CX90) and dealership services",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "",
+      "confidence": 0.95,
+      "evidence_quote": "Steve Powers here with McDonald Mazda. Colorado, when it comes to your family safety, why settle for anything less than the best?",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip"
+      ],
+      "dai_vendors": [
+        "Spreaker / iHeart"
+      ],
+      "tracker_vendors": [
+        "Podtrac"
+      ],
+      "hop_hosts": [
+        "dts.podtrac.com",
+        "api.spreaker.com",
+        "d1bxy2pveef3fq.cloudfront.net",
+        "d1bxy2pveef3fq.cloudfront.net"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/ef3acae68b3ad422beabb1ce58776154f7fc37795f2a514e7eda7284aa241fd4.mp3",
+      "audio_clip_sha256": "ef3acae68b3ad422beabb1ce58776154f7fc37795f2a514e7eda7284aa241fd4",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_87e977dfa6373a",
+      "observed_utc": "2026-12-20T19:23:12Z",
+      "show_id": "apple:1652255830",
+      "show_name": "Dad’s Bedtime Stories",
+      "artist": "Stories for Kids",
+      "audience_tier": "direct_kids",
+      "apple_chart_rank": 85,
+      "primary_genre": "Kids & Family",
+      "episode_title": "Shelfie the Elf and the Mischievous Ninja Elf",
+      "slot": "mid_roll",
+      "start_s": 90,
+      "end_s": 120,
+      "advertiser": "Denver Mattress",
+      "product_or_service": "Doctor's Choice mattress",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "",
+      "confidence": 0.95,
+      "evidence_quote": "With Doctor's Choice from Denver Mattress, you'll find the perfect combination of body cradling comfort",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Spreaker / iHeart"
+      ],
+      "tracker_vendors": [
+        "Podtrac"
+      ],
+      "hop_hosts": [
+        "dts.podtrac.com",
+        "api.spreaker.com",
+        "d1bxy2pveef3fq.cloudfront.net",
+        "d1bxy2pveef3fq.cloudfront.net"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/0cfcfbef5426f8673852d70fbb0e863ad19561dd85c2ef9d550af731dceec360.mp3",
+      "audio_clip_sha256": "0cfcfbef5426f8673852d70fbb0e863ad19561dd85c2ef9d550af731dceec360",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_cbb144d0f7b5fb",
+      "observed_utc": "2026-12-20T19:23:12Z",
+      "show_id": "apple:1652255830",
+      "show_name": "Dad’s Bedtime Stories",
+      "artist": "Stories for Kids",
+      "audience_tier": "direct_kids",
+      "apple_chart_rank": 85,
+      "primary_genre": "Kids & Family",
+      "episode_title": "Shelfie the Elf and the Mischievous Ninja Elf",
+      "slot": "pre_roll",
+      "start_s": 30,
+      "end_s": 60,
+      "advertiser": "Toyota",
+      "product_or_service": "Automobiles (Tundras, Camries, BZs, RAV4s) and sales event",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "",
+      "confidence": 0.95,
+      "evidence_quote": "Toyota Thone ends January 4th. See your participating Toyota dealer for details. Toyota.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Spreaker / iHeart"
+      ],
+      "tracker_vendors": [
+        "Podtrac"
+      ],
+      "hop_hosts": [
+        "dts.podtrac.com",
+        "api.spreaker.com",
+        "d1bxy2pveef3fq.cloudfront.net",
+        "d1bxy2pveef3fq.cloudfront.net"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/95542c1473471fc42f1c4f13801adeb59b4cd3136a21f25444f3521f4e2d57c2.mp3",
+      "audio_clip_sha256": "95542c1473471fc42f1c4f13801adeb59b4cd3136a21f25444f3521f4e2d57c2",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
     }
   ],
   "shows_ledger": [
@@ -37822,6 +38076,30 @@
       "status": "audited"
     },
     {
+      "show_id": "apple:1714672018",
+      "apple_chart_rank": 101,
+      "name": "Snuggle: Kids bedtime stories",
+      "artist": "Slumber Studios",
+      "audience_tier": "direct_kids",
+      "primary_genre": "Stories for Kids",
+      "feed_host": "www.spreaker.com",
+      "pulls_count": 3,
+      "episodes_transcribed": 3,
+      "dai_vendors": [
+        "Spreaker / iHeart"
+      ],
+      "tracker_vendors": [
+        "Podtrac"
+      ],
+      "hop_count_max": 4,
+      "dynamic_splice_confirmed": false,
+      "ads_txt_found": false,
+      "ads_verified_count": 9,
+      "high_harm_count": 0,
+      "last_pulled_utc": "2026-12-20T19:23:08Z",
+      "status": "audited"
+    },
+    {
       "show_id": "apple:1506063411",
       "apple_chart_rank": null,
       "name": "The Jesse Kelly Show",
@@ -37870,6 +38148,30 @@
       "ads_verified_count": 8,
       "high_harm_count": 0,
       "last_pulled_utc": "2026-12-19T22:07:32Z",
+      "status": "audited"
+    },
+    {
+      "show_id": "apple:1652255830",
+      "apple_chart_rank": 85,
+      "name": "Dad’s Bedtime Stories",
+      "artist": "Stories for Kids",
+      "audience_tier": "direct_kids",
+      "primary_genre": "Kids & Family",
+      "feed_host": "www.spreaker.com",
+      "pulls_count": 3,
+      "episodes_transcribed": 3,
+      "dai_vendors": [
+        "Spreaker / iHeart"
+      ],
+      "tracker_vendors": [
+        "Podtrac"
+      ],
+      "hop_count_max": 4,
+      "dynamic_splice_confirmed": false,
+      "ads_txt_found": true,
+      "ads_verified_count": 8,
+      "high_harm_count": 0,
+      "last_pulled_utc": "2026-12-20T19:23:12Z",
       "status": "audited"
     },
     {
@@ -38069,54 +38371,6 @@
       "ads_verified_count": 6,
       "high_harm_count": 0,
       "last_pulled_utc": "2026-12-19T03:47:31Z",
-      "status": "audited"
-    },
-    {
-      "show_id": "apple:1652255830",
-      "apple_chart_rank": 85,
-      "name": "Dad’s Bedtime Stories",
-      "artist": "Stories for Kids",
-      "audience_tier": "direct_kids",
-      "primary_genre": "Kids & Family",
-      "feed_host": "www.spreaker.com",
-      "pulls_count": 2,
-      "episodes_transcribed": 2,
-      "dai_vendors": [
-        "Spreaker / iHeart"
-      ],
-      "tracker_vendors": [
-        "Podtrac"
-      ],
-      "hop_count_max": 4,
-      "dynamic_splice_confirmed": false,
-      "ads_txt_found": true,
-      "ads_verified_count": 6,
-      "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-18T19:43:43Z",
-      "status": "audited"
-    },
-    {
-      "show_id": "apple:1714672018",
-      "apple_chart_rank": 101,
-      "name": "Snuggle: Kids bedtime stories",
-      "artist": "Slumber Studios",
-      "audience_tier": "direct_kids",
-      "primary_genre": "Stories for Kids",
-      "feed_host": "www.spreaker.com",
-      "pulls_count": 2,
-      "episodes_transcribed": 2,
-      "dai_vendors": [
-        "Spreaker / iHeart"
-      ],
-      "tracker_vendors": [
-        "Podtrac"
-      ],
-      "hop_count_max": 4,
-      "dynamic_splice_confirmed": false,
-      "ads_txt_found": false,
-      "ads_verified_count": 6,
-      "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-18T19:43:47Z",
       "status": "audited"
     },
     {
@@ -46528,9 +46782,9 @@
     "scope_note": "KidAdLens audits ranked US Kids & Family podcasts as a strictly isolated third measurement plane. Episodes are pulled over Colorado residential egress, tracing every HTTP redirect hop, DAI server, measurement prefix tracker, and publisher ads.txt file. Audio is transcribed on CPU (Parakeet TDT) and verified on open-weights Dual-GPU models. Nothing here mixes with mobile kids’ app seals or 13+ social captures.",
     "chart_eyebrow": "Podcast Ad-Tech Supply Chain",
     "chart_title": "Dynamic Ad Insertion (DAI) & hosting servers observed across kids’ podcast pulls",
-    "chart_sub": "Share of 804 Colorado episode pulls routed through each DAI or hosting vendor. 49 episodes showed cryptographic byte differences on immediate paired re-pulls, proving server-side dynamic ad insertion.",
+    "chart_sub": "Share of 806 Colorado episode pulls routed through each DAI or hosting vendor. 49 episodes showed cryptographic byte differences on immediate paired re-pulls, proving server-side dynamic ad insertion.",
     "chart_footer": "Source: KidAdLens CU Boulder Kids’ Podcasts DAI Audit (Colorado residential egress). Observed HTTP redirect hops & audio pulls only — no individual listener data.",
-    "cards_empty": "No corroborated commercial audio ad clips have cleared the >=2-plane gate across 383 audited shows and 804 Colorado residential episode pulls (804 transcribed) yet. DAI vendor chains, redirect hops, and paired dynamic-splice proofs are published in the ledger below.",
+    "cards_empty": "No corroborated commercial audio ad clips have cleared the >=2-plane gate across 383 audited shows and 806 Colorado residential episode pulls (806 transcribed) yet. DAI vendor chains, redirect hops, and paired dynamic-splice proofs are published in the ledger below.",
     "zeros_note": "Measured zeros are published explicitly with exact denominators. DAI rotates creatives dynamically across time and geography."
   }
 }
