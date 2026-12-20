@@ -52,20 +52,19 @@
         Number(hm.total_real_bids_analyzed || 0).toLocaleString("en-US") + " real bids (" +
         Number(hm.static_waterfall_floors_excluded || 0).toLocaleString("en-US") + " static floors excluded)";
       document.getElementById("ec-safe-cpm").textContent = usd(hm.child_safe_superawesome_avg_cpm_usd);
-      document.getElementById("ec-gamb-cpm").textContent = "$7.27";
+      document.getElementById("ec-gamb-cpm").textContent = "$6.82";
       document.getElementById("ec-ratio").textContent = Number(hm.rewarded_vs_banner_ratio || 0).toFixed(0) + "\u00d7";
       var safeCpm = Number(hm.child_safe_superawesome_avg_cpm_usd || 0);
       var gambCpm = Number(hm.gambling_advertiser_avg_cpm_usd || 0);
       var heroTitle = document.getElementById("ec-hero-title");
       if (heroTitle) {
-        heroTitle.textContent = "Contextual kid-safe ad networks earn competitive rates (0.98\u00d7, 95% CI 0.88\u00d7\u20131.09\u00d7) without tracking kids.";
+        heroTitle.textContent = "SuperAwesome (kid-safe contextual) clears at 0.98\u00d7 (95% CI 0.88\u20131.09\u00d7) in our 1,030-bid mobile sample.";
       }
 
       document.getElementById("ec-paradox-copy").innerHTML =
-        "Controlling for app scale and ad format across <strong>" + Number(hm.total_real_bids_analyzed || 0).toLocaleString("en-US") + "</strong> real auction bids (91.9% from <em>Subway Surfers</em>), " +
-        "<strong>SuperAwesome</strong> — a kid-safe contextual network that does not track children — clears at <strong>0.98\u00d7 (95% bootstrap CI 0.88\u00d7\u20131.09\u00d7, p = 0.655)</strong> vs. major tracking brokers in unpenalized log(CPM) OLS (unadjusted mean " +
-        "<strong>" + usd(hm.child_safe_superawesome_avg_cpm_usd) + "</strong> vs. " + usd(hm.gambling_advertiser_avg_cpm_usd) + " across n=15 discount open-exchange gambling bids; full 350+-finding gambling ledger mean is $7.27, open-exchange puzzle subsample $0.76 across n=15 bids, excl. 4 Sezzle loan bids). " +
-        "Note: the separate 1,434-bid mobile fixed-effects panel (35 apps, mean $0.79, median $0.37) uses a broader non-Subway-Surfers sample.";
+        "Controlling for app scale and ad format across <strong>" + Number(hm.total_real_bids_analyzed || 0).toLocaleString("en-US") + "</strong> real bids (14 apps; 91.9% <em>Subway Surfers</em>; observation-level bootstrap), " +
+        "<strong>SuperAwesome</strong> (zero child tracking) clears at <strong>0.98\u00d7 (95% CI 0.88\u20131.09\u00d7, p = 0.655)</strong> vs. behavioral peers in unpenalized log(CPM) OLS (unadjusted mean <strong>" + usd(hm.child_safe_superawesome_avg_cpm_usd) + "</strong>, median $13.87; verified gambling ledger averages <strong>$6.82</strong> across n=382 priced findings, median $1.24; discount open-exchange puzzle slots average $0.76 across n=15, excl. 4 Sezzle loan bids). " +
+        "Our separate 1,434-bid OpenRTB wire FE panel (35 apps, mean $0.79) reflects a broader banner-heavy mix; see both OLS sensitivity fits and FE estimates below.";
 
       document.getElementById("ec-model-meta").textContent =
         "Fitted on " + Number(mod.training_observations || 0).toLocaleString("en-US") +
@@ -158,7 +157,7 @@
         fetch("datasets/kidadlens_economy_model_coefficients.json", { cache: "no-store" })
           .then(function (r2) { return r2.json(); })
           .then(function (cdoc) {
-            var rows = (cdoc.rows || []).filter(function (x) { return String(x.model_id || "").indexOf("within_target_fe_") === 0; });
+            var rows = (cdoc.rows || []).filter(function (x) { var mid = String(x.model_id || ""); return mid.indexOf("within_target_fe_") === 0 || mid.indexOf("leave_subway") >= 0 || mid.indexOf("subway_surfers_only") >= 0; });
             if (!rows.length) return;
             feBody.innerHTML = rows.map(function (r) {
               var pStr = r.p_value === "" || r.p_value == null ? "\u2014" : (Number(r.p_value) < 0.001 ? "&lt;0.001" : Number(r.p_value).toFixed(3));

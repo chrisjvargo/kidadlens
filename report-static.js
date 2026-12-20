@@ -112,7 +112,7 @@
   var SEARCH_CACHE = null;
   fetch("data/app_search_index.json", { cache: "no-store" })
     .then(function (r) { return r.json(); })
-    .then(function (j) { SEARCH_CACHE = (j && Array.isArray(j.entries)) ? j.entries : (Array.isArray(j) ? j : []); })
+    .then(function (j) { SEARCH_CACHE = (j && Array.isArray(j.apps)) ? j.apps : ((j && Array.isArray(j.entries)) ? j.entries : (Array.isArray(j) ? j : [])); })
     .catch(function () {});
 
   form.addEventListener("submit", function (ev) {
@@ -162,12 +162,23 @@
         '<h2 style="margin:0.25rem 0 0.5rem;">Send Your Pre-Filled Report to CU Boulder</h2>' +
         (function () {
           if (!SEARCH_CACHE || !appName) return '';
-          var lowQ = appName.toLowerCase();
-          var hit = SEARCH_CACHE.find(function (e) { var nm = String(e.n || e.title || '').toLowerCase(); return nm && (nm.indexOf(lowQ) >= 0 || lowQ.indexOf(nm) >= 0) && (e.bad > 0 || e.sc != null); });
-          if (!hit) return '';
-          return '<div style="margin:0 0 0.75rem;padding:0.55rem 0.75rem;background:#fef2f2;border:1px solid #fecaca;border-radius:6px;font-size:0.86rem;color:#991b1b;"><strong>Already audited by CU Boulder:</strong> <a href="app-stores.html?app=' + encodeURIComponent((hit.p || 'ios') + ':' + (hit.id || '')) + '" style="color:#991b1b;font-weight:700;">' + esc(hit.n || hit.title) + '</a>' + (hit.bad > 0 ? (' — ' + hit.bad + ' verified harmful ads already on record') : (' — safety score ' + hit.sc + '/100')) + '.</div>';
+          var parts = appName.split(/\s*(?:&|,|\band\b)\s*/i).map(function (s) { return s.trim().toLowerCase(); }).filter(function (s) { return s.length >= 3; });
+          if (!parts.length) parts = [appName.toLowerCase()];
+          var hits = [];
+          parts.forEach(function (qPart) {
+            var h = SEARCH_CACHE.find(function (e) {
+              var nm = String(e.n || e.title || '').toLowerCase();
+              return nm && (nm.indexOf(qPart) >= 0 || qPart.indexOf(nm) >= 0) && (e.bad > 0 || e.sc != null);
+            });
+            if (h && hits.indexOf(h) < 0) hits.push(h);
+          });
+          if (!hits.length) return '';
+          return '<div style="margin:0 0 0.75rem;padding:0.55rem 0.75rem;background:#fef2f2;border:1px solid #fecaca;border-radius:6px;font-size:0.86rem;color:#991b1b;"><strong>Already audited by CU Boulder:</strong> ' +
+            hits.map(function (hit) {
+              return '<a href="app-stores.html?app=' + encodeURIComponent((hit.p || 'ios') + ':' + (hit.id || '')) + '" style="color:#991b1b;font-weight:700;">' + esc(hit.n || hit.title) + '</a>' + (hit.bad > 0 ? (' (' + hit.bad + ' verified harmful ads)') : (' (score ' + hit.sc + '/100)'));
+            }).join(' · ') + '.</div>';
         })() +
-        '<p style="font-size:0.84rem;color:#334155;margin:0 0 0.65rem;"><strong>What happens next:</strong> Our CU Boulder lab reviews parent tips within 3–5 business days. Screenshots stay on your device—attach the scrubbed image below to the email you send.</p>' +
+        '<p style="font-size:0.84rem;color:#334155;margin:0 0 0.65rem;"><strong>What happens next:</strong> Click below to open this report in your email app (our CU Boulder lab reviews parent tips within 3–5 business days).' + (scrubbedBlobUrl ? ' Screenshots stay on your device—download and attach the scrubbed PNG below.' : '') + '</p>' +
         '<p style="color:var(--ink-muted);margin:0 0 0.85rem;">' +
         (scrubbedBlobUrl
           ? '<strong>2 quick steps:</strong> (1) Download your privacy-scrubbed PNG below (EXIF &amp; GPS stripped in your browser), then (2) click <em>Open Pre-Filled Email</em> and attach that PNG — email apps do not auto-attach files.'

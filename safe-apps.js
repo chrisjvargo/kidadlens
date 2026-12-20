@@ -219,6 +219,7 @@
             renderIcon(entry, manifest) +
             '<div class="kl-safe-app-meta">' +
               '<h3 class="kl-safe-app-name">' + esc(entry.name || entry.store_id) + "</h3>" +
+              (entry.developer ? '<div class="kl-safe-app-dev" style="font-size:0.84rem;font-weight:700;color:#065f46;margin-top:0.15rem;">by ' + esc(entry.developer) + '</div>' : "") +
               '<div class="kl-safe-app-sub">' + esc(platformLabel(entry.platform)) + "</div>" +
               '<div class="kl-safe-app-tags">' +
                 '<span class="kl-safe-tag kl-safe-tag-age">' + esc(ageBand) + "</span>" +

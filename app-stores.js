@@ -25,9 +25,17 @@
     return a.p + ":" + a.id;
   }
 
+  function isUnderReview(a) {
+    return !!(a && a.cr_sc === 54 && !(a.bad > 0));
+  }
+  function isPrivacyOnly(a) {
+    return !!(a && a.cr_sc == null && a.sc != null && !a.safe);
+  }
+
   function activeScore(a) {
-    if (STATE.metric === "creatives") return a.cr_sc;
+    if (STATE.metric === "creatives") return isUnderReview(a) ? null : a.cr_sc;
     if (STATE.metric === "coppa") return a.cp_sc;
+    if (isUnderReview(a)) return a.cp_sc != null ? a.cp_sc : null;
     return a.sc;
   }
 
@@ -307,6 +315,11 @@
       var a = r.item;
       var tId = activeTier(a);
       var tObj = TIER_MAP[tId] || TIER_MAP.unscored;
+      if (STATE.metric === "overall" && isPrivacyOnly(a) && (tId === "clean_so_far" || tId === "verified_safe")) {
+        tObj = { label: "Privacy Checked · Ads Pending", fill: "#475569", border: "#334155", text: "#ffffff", accent: "#334155" };
+      } else if ((STATE.metric === "overall" || STATE.metric === "creatives") && isUnderReview(a)) {
+        tObj = { label: "Ads Under Review", fill: "#b45309", border: "#92400e", text: "#ffffff", accent: "#92400e" };
+      }
       var sc = activeScore(a);
 
       var gap = (r.w >= 26 && r.h >= 26) ? 2 : (r.w >= 10 && r.h >= 10 ? 1 : 0);
@@ -615,13 +628,13 @@
       '<div class="as-dr-score-grid">' +
         '<div class="as-dr-score-tile">' +
           '<span>Combined</span>' +
-          '<strong style="color:' + esc(tObj.accent) + ';">' + (a.sc != null ? esc(a.sc) : "—") + '</strong>' +
-          '<small>' + (a.sc != null ? "out of 100" : "Not yet scored") + '</small>' +
+          '<strong style="color:' + esc(tObj.accent) + ';">' + (isUnderReview(a) ? (a.cp_sc != null ? esc(a.cp_sc) + "*" : "Review") : (isPrivacyOnly(a) ? esc(a.sc) + "*" : (a.sc != null ? esc(a.sc) : "—"))) + '</strong>' +
+          '<small>' + (isUnderReview(a) ? "Privacy-only (ads under review)" : (isPrivacyOnly(a) ? "Privacy-only (ads pending)" : (a.sc != null ? "out of 100" : "Not yet scored"))) + '</small>' +
         '</div>' +
         '<div class="as-dr-score-tile">' +
           '<span>Ad Safety (0–100)</span>' +
-          '<strong>' + (a.cr_sc != null ? esc(a.cr_sc) : "—") + '</strong>' +
-          '<small>' + (a.rev > 0 ? esc(a.rev.toLocaleString("en-US") + " ads checked") : (a.bad > 0 ? esc(a.bad + " verified bad") : "Pending")) + '</small>' +
+          '<strong>' + (isUnderReview(a) ? "Review" : (a.cr_sc != null ? esc(a.cr_sc) : "Pending")) + '</strong>' +
+          '<small>' + (isUnderReview(a) ? esc((a.rev > 0 ? a.rev.toLocaleString("en-US") + " checked · " : "") + "flagged ads awaiting review") : (a.rev > 0 ? esc(a.rev.toLocaleString("en-US") + " ads checked") : (a.bad > 0 ? esc(a.bad + " verified bad") : "Pending"))) + '</small>' +
         '</div>' +
         '<div class="as-dr-score-tile">' +
           '<span>COPPA Privacy</span>' +
@@ -862,6 +875,33 @@
     if (pAnd) pAnd.hidden = STATE.store === "ios";
     if (pIos) pIos.hidden = STATE.store === "android";
 
+    var qTrim = String(STATE.query || "").trim();
+    var scBox = document.getElementById("as-scorecards");
+    var instBox = document.getElementById("as-search-instant");
+    if (scBox) scBox.hidden = Boolean(qTrim);
+    if (instBox) {
+      if (qTrim) {
+        var hits = (DATA.apps || []).filter(matchesFilter).slice(0, 8);
+        instBox.hidden = false;
+        instBox.innerHTML = hits.length
+          ? ('<strong>' + hits.length + (hits.length === 8 ? '+' : '') + ' matching audited app' + (hits.length === 1 ? '' : 's') + ':</strong> ' +
+              hits.map(function (h) {
+                var pLbl = h.p === "ios" ? "iOS" : "Android";
+                var scLbl = isUnderReview(h) ? "Under review" : (h.sc != null ? (h.sc + "/100") : "Queued");
+                return '<button type="button" class="as-inst-chip" data-open-uid="' + esc(appUid(h)) + '">' + esc(h.n) + ' (' + pLbl + ' · ' + scLbl + ')</button>';
+              }).join(" "))
+          : '<span>No audited apps match “' + esc(qTrim) + '” — <a href="report.html?mode=request&app=' + encodeURIComponent(qTrim) + '">request a free CU Boulder audit →</a></span>';
+        instBox.querySelectorAll("[data-open-uid]").forEach(function (b) {
+          b.addEventListener("click", function () {
+            var aObj = APP_BY_UID[b.getAttribute("data-open-uid")];
+            if (aObj) openDrawer(aObj);
+          });
+        });
+      } else {
+        instBox.hidden = true;
+        instBox.innerHTML = "";
+      }
+    }
     if (STATE.store !== "ios") renderStoreTreemap("as-map-android", "as-count-android", "android");
     if (STATE.store !== "android") renderStoreTreemap("as-map-ios", "as-count-ios", "ios");
     renderDirectory();

@@ -7088,7 +7088,7 @@
       "mean_cpm_usd": null,
       "plane": "in_app_mobile",
       "priced_bids": 0,
-      "scans": 51019,
+      "scans": 51106,
       "vantage_geo": "US-CO"
     },
     {
@@ -7191,7 +7191,7 @@
           "unity_ads",
           "vungle"
         ],
-        "verified_events": 3382
+        "verified_events": 3397
       },
       {
         "event_label": "Invisible full-viewport click shield",
@@ -7231,7 +7231,7 @@
           "applovin",
           "unknown"
         ],
-        "verified_events": 194
+        "verified_events": 196
       },
       {
         "event_label": "1x1 pixel-stuffed ad iframe",
@@ -7446,7 +7446,7 @@
         "distinct_targets": 200,
         "event_label": "Stacked overlapping ad frames (occluded layer)",
         "event_type": "ad_stacking_overlap",
-        "events_count": 2637,
+        "events_count": 2650,
         "evidence_tier": "dom_geometry_verified",
         "evidence_tier_label": "Rendered DOM / view-tree verified",
         "plane": "in_app_mobile",
@@ -7479,7 +7479,7 @@
         "distinct_targets": 69,
         "event_label": "Stacked overlapping ad frames (occluded layer)",
         "event_type": "ad_stacking_overlap",
-        "events_count": 394,
+        "events_count": 396,
         "evidence_tier": "dom_geometry_verified",
         "evidence_tier_label": "Rendered DOM / view-tree verified",
         "plane": "in_app_mobile",
@@ -7523,7 +7523,7 @@
         "distinct_targets": 31,
         "event_label": "Microscopic (<24dp) or off-screen close button",
         "event_type": "microscopic_or_hidden_close",
-        "events_count": 151,
+        "events_count": 153,
         "evidence_tier": "dom_geometry_verified",
         "evidence_tier_label": "Rendered DOM / view-tree verified",
         "plane": "in_app_mobile",
@@ -7673,17 +7673,6 @@
         "plane_label": "In-App Mobile (Kids’ Apps)"
       },
       {
-        "ad_sdk": "unknown",
-        "distinct_targets": 1,
-        "event_label": "Microscopic (<24dp) or off-screen close button",
-        "event_type": "microscopic_or_hidden_close",
-        "events_count": 6,
-        "evidence_tier": "dom_geometry_verified",
-        "evidence_tier_label": "Rendered DOM / view-tree verified",
-        "plane": "in_app_mobile",
-        "plane_label": "In-App Mobile (Kids’ Apps)"
-      },
-      {
         "ad_sdk": "google-ads",
         "distinct_targets": 2,
         "event_label": "1x1 pixel-stuffed ad iframe",
@@ -7697,11 +7686,33 @@
       {
         "ad_sdk": "unknown",
         "distinct_targets": 1,
+        "event_label": "Microscopic (<24dp) or off-screen close button",
+        "event_type": "microscopic_or_hidden_close",
+        "events_count": 6,
+        "evidence_tier": "dom_geometry_verified",
+        "evidence_tier_label": "Rendered DOM / view-tree verified",
+        "plane": "in_app_mobile",
+        "plane_label": "In-App Mobile (Kids’ Apps)"
+      },
+      {
+        "ad_sdk": "unknown",
+        "distinct_targets": 1,
         "event_label": "1x1 pixel-stuffed ad iframe",
         "event_type": "pixel_stuffing_ad_iframe",
         "events_count": 5,
         "evidence_tier": "dom_geometry_verified",
         "evidence_tier_label": "Rendered DOM / view-tree verified",
+        "plane": "web_companion",
+        "plane_label": "Kids’ Web & App Companion Sites"
+      },
+      {
+        "ad_sdk": "unknown",
+        "distinct_targets": 1,
+        "event_label": "Pop-under window / focus hijack",
+        "event_type": "popunder_window_blur",
+        "events_count": 5,
+        "evidence_tier": "runtime_causal_verified",
+        "evidence_tier_label": "Runtime causally verified",
         "plane": "web_companion",
         "plane_label": "Kids’ Web & App Companion Sites"
       },
@@ -7715,17 +7726,6 @@
         "evidence_tier_label": "Rendered DOM / view-tree verified",
         "plane": "in_app_mobile",
         "plane_label": "In-App Mobile (Kids’ Apps)"
-      },
-      {
-        "ad_sdk": "unknown",
-        "distinct_targets": 1,
-        "event_label": "Pop-under window / focus hijack",
-        "event_type": "popunder_window_blur",
-        "events_count": 5,
-        "evidence_tier": "runtime_causal_verified",
-        "evidence_tier_label": "Runtime causally verified",
-        "plane": "web_companion",
-        "plane_label": "Kids’ Web & App Companion Sites"
       },
       {
         "ad_sdk": "ironsource",
@@ -7750,17 +7750,6 @@
         "plane_label": "In-App Mobile (Kids’ Apps)"
       },
       {
-        "ad_sdk": "unknown",
-        "distinct_targets": 1,
-        "event_label": "Pop-under window / focus hijack",
-        "event_type": "popunder_window_blur",
-        "events_count": 3,
-        "evidence_tier": "runtime_causal_verified",
-        "evidence_tier_label": "Runtime causally verified",
-        "plane": "web_benchmark",
-        "plane_label": "US Ad-Supported Web Benchmark"
-      },
-      {
         "ad_sdk": "applovin",
         "distinct_targets": 2,
         "event_label": "Back-stack store or ad pop-under underneath ad",
@@ -7770,6 +7759,17 @@
         "evidence_tier_label": "Runtime causally verified",
         "plane": "in_app_mobile",
         "plane_label": "In-App Mobile (Kids’ Apps)"
+      },
+      {
+        "ad_sdk": "unknown",
+        "distinct_targets": 1,
+        "event_label": "Pop-under window / focus hijack",
+        "event_type": "popunder_window_blur",
+        "events_count": 3,
+        "evidence_tier": "runtime_causal_verified",
+        "evidence_tier_label": "Runtime causally verified",
+        "plane": "web_benchmark",
+        "plane_label": "US Ad-Supported Web Benchmark"
       },
       {
         "ad_sdk": "google-ads",
@@ -7796,8 +7796,8 @@
       {
         "ad_sdk": "unknown",
         "distinct_targets": 1,
-        "event_label": "Zero-gesture automatic store or web redirect",
-        "event_type": "zero_gesture_redirect",
+        "event_label": "MRAID custom close without close handler",
+        "event_type": "mraid_custom_close_trap",
         "events_count": 1,
         "evidence_tier": "static_indicator",
         "evidence_tier_label": "Wire / SDK config indicator",
@@ -7818,8 +7818,8 @@
       {
         "ad_sdk": "unknown",
         "distinct_targets": 1,
-        "event_label": "MRAID custom close without close handler",
-        "event_type": "mraid_custom_close_trap",
+        "event_label": "Zero-gesture automatic store or web redirect",
+        "event_type": "zero_gesture_redirect",
         "events_count": 1,
         "evidence_tier": "static_indicator",
         "evidence_tier_label": "Wire / SDK config indicator",
@@ -7842,7 +7842,7 @@
       "in_app_mobile": {
         "click_shield_layers": 0,
         "distinct_targets": 236,
-        "layers_inspected": 9123,
+        "layers_inspected": 9158,
         "median_overlap_iou": null,
         "pixel_stuffed_layers": 0,
         "plane_label": "In-App Mobile (Kids’ Apps)",
@@ -7880,13 +7880,13 @@
       "active_tap_audits": 0,
       "backstack_popunder_count": 4,
       "closed_cleanly": 0,
-      "distinct_apps": 159,
+      "distinct_apps": 160,
       "hijack_rate_pct": 0.0,
       "hijacked_to_store_or_browser": 0,
       "median_close_hitbox_dp": 30.0,
       "median_dismissal_hops": null,
       "microscopic_close_under_24dp": 54,
-      "total_audits": 1944
+      "total_audits": 1954
     },
     "sdk_ux_configs": [
       {
@@ -7907,19 +7907,19 @@
       },
       {
         "ad_sdk": "applovin",
+        "config_key": "ad_load_failure_refresh_ms",
+        "distinct_apps": 706,
+        "median_value": 30000.0,
+        "observations": 2973,
+        "true_count": 0
+      },
+      {
+        "ad_sdk": "applovin",
         "config_key": "refresh_ad_view_timer_responds_to_background",
         "distinct_apps": 706,
         "median_value": 1.0,
         "observations": 2973,
         "true_count": 2973
-      },
-      {
-        "ad_sdk": "applovin",
-        "config_key": "fullscreen_display_delay_ms",
-        "distinct_apps": 706,
-        "median_value": 0.0,
-        "observations": 2973,
-        "true_count": 0
       },
       {
         "ad_sdk": "applovin",
@@ -7939,9 +7939,9 @@
       },
       {
         "ad_sdk": "applovin",
-        "config_key": "ad_load_failure_refresh_ms",
+        "config_key": "fullscreen_display_delay_ms",
         "distinct_apps": 706,
-        "median_value": 30000.0,
+        "median_value": 0.0,
         "observations": 2973,
         "true_count": 0
       },
@@ -8051,19 +8051,19 @@
       },
       {
         "ad_sdk": "applovin",
-        "config_key": "show_storekit_vc_enabled",
-        "distinct_apps": 12,
-        "median_value": 0.0,
-        "observations": 45,
-        "true_count": 10
-      },
-      {
-        "ad_sdk": "applovin",
         "config_key": "storekit_overlay_config",
         "distinct_apps": 12,
         "median_value": null,
         "observations": 45,
         "true_count": 0
+      },
+      {
+        "ad_sdk": "applovin",
+        "config_key": "show_storekit_vc_enabled",
+        "distinct_apps": 12,
+        "median_value": 0.0,
+        "observations": 45,
+        "true_count": 10
       },
       {
         "ad_sdk": "applovin",
@@ -8107,14 +8107,6 @@
       },
       {
         "ad_sdk": "unknown",
-        "config_key": "sdk_autostorekit",
-        "distinct_apps": 8,
-        "median_value": 0.0,
-        "observations": 13,
-        "true_count": 0
-      },
-      {
-        "ad_sdk": "unknown",
         "config_key": "pc_sdk_autostorekit",
         "distinct_apps": 8,
         "median_value": 1.0,
@@ -8128,11 +8120,19 @@
         "median_value": 1.0,
         "observations": 13,
         "true_count": 13
+      },
+      {
+        "ad_sdk": "unknown",
+        "config_key": "autostorekitoverridewithclick",
+        "distinct_apps": 8,
+        "median_value": 1.0,
+        "observations": 13,
+        "true_count": 13
       }
     ],
     "static_indicator_events": 2152,
-    "total_events": 6281,
-    "verified_events": 4129,
+    "total_events": 6298,
+    "verified_events": 4146,
     "web_active_click_probes": 2636,
     "web_coverage_by_plane": {
       "web_benchmark": {
@@ -8156,7 +8156,7 @@
     },
     "web_sites_audited": 53
   },
-  "generated_utc": "2026-12-20T08:24:57Z",
+  "generated_utc": "2026-12-20T09:04:03Z",
   "identity_assertions_expansion": {
     "by_plane_atype_mm": [
       {
@@ -8533,17 +8533,6 @@
       },
       {
         "atype": "person_level",
-        "distinct_ids": 186,
-        "inserter": "optable.co",
-        "matcher": "mediawallah.com",
-        "mm": "inference",
-        "occurrences": 382,
-        "plane": "web_companion",
-        "plane_label": "Kids’ Web & App Companion Sites",
-        "source": "criteo-hemapi.com"
-      },
-      {
-        "atype": "person_level",
         "distinct_ids": 189,
         "inserter": "optable.co",
         "matcher": "mediawallah.com",
@@ -8552,6 +8541,17 @@
         "plane": "web_companion",
         "plane_label": "Kids’ Web & App Companion Sites",
         "source": "uidapi.com"
+      },
+      {
+        "atype": "person_level",
+        "distinct_ids": 186,
+        "inserter": "optable.co",
+        "matcher": "mediawallah.com",
+        "mm": "inference",
+        "occurrences": 382,
+        "plane": "web_companion",
+        "plane_label": "Kids’ Web & App Companion Sites",
+        "source": "criteo-hemapi.com"
       },
       {
         "atype": "person_level",
@@ -8582,15 +8582,15 @@
     "verified_end_to_end_chains_count": 1323
   },
   "lakehouse_totals": {
-    "ad_layer_geometry": 41997,
-    "close_button_audits": 1944,
+    "ad_layer_geometry": 42032,
+    "close_button_audits": 1954,
     "consent_hops": 3939857,
-    "deceptive_ux_events": 295698,
+    "deceptive_ux_events": 295715,
     "hashed_emails": 0,
     "openrtb_eids": 231982,
     "priced_bids": 18804,
     "provenance_chains": 1323,
-    "scans": 77260,
+    "scans": 77347,
     "sdk_ux_configs": 136055,
     "storage_and_globals": 723347,
     "transactions": 5935648
@@ -8598,7 +8598,7 @@
   "privacy_boundary": "No individual impression records, raw session logs, device IDs, RampIDs, UID2 tokens, hashed emails, or salted identifier hashes are released. All figures are verified aggregate measurements computed at CU Boulder.",
   "schema": "kidadlens-frontier-public-aggregates/1",
   "scope_note": "Expansion telemetry complements KidAdLens's core in-app children's mobile audit. In-app mobile findings are always reported strictly separately from web companion and benchmark browser probes.",
-  "source_report_utc": "2026-12-20T08:07:26Z",
+  "source_report_utc": "2026-12-20T08:37:41Z",
   "validity_boundary": "Measurements come from first-party automated, cookieless, never-authenticated probes (mobile in-app Android/iOS + self-hosted headless Chromium web panels) over disclosed first-party Colorado vantages verified offline via local GeoLite2/IP2Location databases. Mobile in-app deliveries are reported strictly separately from web/companion/offerwall observations. Directed panel scans measure technical mechanisms under stated conditions, not population-weighted traffic prevalence.",
   "visualization_thresholds": {
     "colorado_gpc_ab": {
@@ -8612,10 +8612,10 @@
       "ready": true
     },
     "deceptive_ux_and_popunders": {
-      "current_mobile_close_audits": 1944,
+      "current_mobile_close_audits": 1954,
       "current_sdk_config_keys": 30,
       "current_static_events": 2152,
-      "current_verified_events": 4129,
+      "current_verified_events": 4146,
       "current_web_sites_audited": 53,
       "min_web_sites_or_events": 5,
       "ready": true

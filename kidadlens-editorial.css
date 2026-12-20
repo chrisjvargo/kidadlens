@@ -8876,3 +8876,72 @@ main.kl-page-main {
 .as-adv-options-body { margin-top: 0.4rem; }
 .kl-fe-summary { cursor: pointer; font-weight: 750; font-size: 0.98rem; }
 .kl-fe-table { font-size: 0.84rem; }
+
+
+@media (max-width: 768px) {
+  .kl-ralphie-spot, .kl-ralphie-medallion, .kl-hero-art {
+    display: none !important;
+  }
+  .ucb-unit-banner {
+    display: none !important;
+  }
+  .ucb-brand-bar {
+    padding: 0.22rem 0.65rem !important;
+    min-height: 28px !important;
+  }
+  .ucb-brand-bar-inner {
+    min-height: 24px !important;
+    padding: 0 !important;
+  }
+  .ucb-brand-bar img {
+    height: 18px !important;
+    width: auto !important;
+  }
+  .ucb-nav-bar {
+    padding: 0.25rem 0.65rem !important;
+  }
+  .ucb-nav-bar-inner {
+    min-height: 44px !important;
+    padding: 0.15rem 0 !important;
+    gap: 0.35rem !important;
+  }
+}
+
+.kl-story-parent-mode .kl-story-sec-copy {
+  display: none !important;
+}
+.kl-story-parent-mode .kl-story-section > h2 {
+  display: none !important;
+}
+
+#social-cards-grid img, .kl-social-grid-4 img {
+  object-fit: contain !important;
+  background: #f8fafc !important;
+  max-height: 360px !important;
+  width: 100% !important;
+}
+
+.as-search-instant {
+  margin: 0 0 0.9rem;
+  padding: 0.65rem 0.85rem;
+  background: #1c1e22;
+  border: 1px solid #cfb87c;
+  border-radius: 8px;
+  color: #f8fafc;
+  font-size: 0.88rem;
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.45rem;
+}
+.as-search-instant[hidden] { display: none !important; }
+.as-inst-chip {
+  background: #cfb87c;
+  color: #111214;
+  border: 0;
+  border-radius: 999px;
+  padding: 0.25rem 0.7rem;
+  font-weight: 700;
+  font-size: 0.82rem;
+  cursor: pointer;
+}

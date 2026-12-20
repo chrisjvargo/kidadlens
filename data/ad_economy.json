@@ -299,7 +299,7 @@
       "network": "Mintegral"
     }
   ],
-  "generated_utc": "2026-12-20T07:57:06Z",
+  "generated_utc": "2026-12-20T08:54:43Z",
   "headline_metrics": {
     "child_safe_superawesome_avg_cpm_usd": 10.72,
     "distinct_apps_with_cpm": 14,
@@ -725,6 +725,7 @@
   ],
   "predictive_model": {
     "baseline_banner_cpm_usd": 0.06,
+    "bootstrap_unit": "observation-level nonparametric bootstrap (B=1,000, seed=42); leave-Subway-Surfers-out sensitivity included",
     "coefficient_details": {
       "intercept": {
         "beta_log_cpm": -2.79267,
@@ -919,6 +920,92 @@
     "model_family": "Unpenalized OLS Log-Linear Regression on log(CPM) (HC3 Robust SEs, 1,000-Draw Bootstrap 95% CIs, 5-Fold CV)",
     "ok": true,
     "ridge_alpha": 0.0,
+    "sensitivity_models": {
+      "leave_subway_surfers_out": {
+        "distinct_apps": 13,
+        "n_obs": 83,
+        "terms": {
+          "intercept": {
+            "beta_log_cpm": -2.7779,
+            "multiplier": 0.06,
+            "p_value": 0.0,
+            "pct_effect": -93.8,
+            "se_hc3": 0.24467,
+            "t_stat": -11.354
+          },
+          "is_gambling_or_finance_advertiser": {
+            "beta_log_cpm": 0.06951,
+            "multiplier": 1.07,
+            "p_value": 0.826656,
+            "pct_effect": 7.2,
+            "se_hc3": 0.31743,
+            "t_stat": 0.219
+          },
+          "is_interstitial": {
+            "beta_log_cpm": 1.91276,
+            "multiplier": 6.77,
+            "p_value": 2e-06,
+            "pct_effect": 577.2,
+            "se_hc3": 0.40243,
+            "t_stat": 4.753
+          },
+          "is_rewarded": {
+            "beta_log_cpm": 2.23191,
+            "multiplier": 9.32,
+            "p_value": 0.0,
+            "pct_effect": 831.8,
+            "se_hc3": 0.38931,
+            "t_stat": 5.733
+          }
+        }
+      },
+      "subway_surfers_only": {
+        "distinct_apps": 1,
+        "n_obs": 947,
+        "terms": {
+          "intercept": {
+            "beta_log_cpm": 0.56254,
+            "multiplier": 1.76,
+            "p_value": 0.0,
+            "pct_effect": 75.5,
+            "se_hc3": 0.02337,
+            "t_stat": 24.074
+          },
+          "is_child_safe_contextual": {
+            "beta_log_cpm": -0.03252,
+            "multiplier": 0.97,
+            "p_value": 0.533976,
+            "pct_effect": -3.2,
+            "se_hc3": 0.05229,
+            "t_stat": -0.622
+          },
+          "is_interstitial": {
+            "beta_log_cpm": 0.51328,
+            "multiplier": 1.67,
+            "p_value": 0.0,
+            "pct_effect": 67.1,
+            "se_hc3": 0.01848,
+            "t_stat": 27.78
+          },
+          "is_rewarded": {
+            "beta_log_cpm": 0.04926,
+            "multiplier": 1.05,
+            "p_value": 0.053327,
+            "pct_effect": 5.0,
+            "se_hc3": 0.02549,
+            "t_stat": 1.932
+          },
+          "is_tier1_broker": {
+            "beta_log_cpm": 1.5448,
+            "multiplier": 4.69,
+            "p_value": 0.0,
+            "pct_effect": 368.7,
+            "se_hc3": 0.05768,
+            "t_stat": 26.783
+          }
+        }
+      }
+    },
     "training_observations": 1030
   },
   "schema": "kidadlens-ad-economy/1"

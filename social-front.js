@@ -67,7 +67,7 @@
     if (h1 && s.ads_seen > 0) {
       var harmN = Number(s.flagged_harm_ads || 0);
       h1.textContent = harmN > 0
-        ? "Our adult (21+) Instagram lab account saw " + fmt(harmN) + " beer Story " + (harmN === 1 ? "ad" : "ads") + "; TikTok feed not yet observed."
+        ? "Instagram and TikTok are 13+. Under 13? Keep them off. Sharing your feed? Our adult test account saw " + fmt(harmN) + " beer Story " + (harmN === 1 ? "ad" : "ads") + "."
         : "Our adult (21+) Instagram lab account saw " + fmt(s.ads_seen) + " ads; TikTok feed not yet observed.";
     }
   }

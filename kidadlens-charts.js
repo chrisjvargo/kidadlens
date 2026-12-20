@@ -326,7 +326,7 @@
     var items = [
       { label: "Kid-Safe Contextual (SuperAwesome)", sub: "Zero child tracking · n=" + fmtNum(saBids) + " (med $13.87)", value: safe, color: "#065f46" },
       { label: "All Kids’ Game Bids (Mean CPM)", sub: fmtNum(totalBids) + " bids · med " + fmtUsd(median) + " · 91.9% Subway Surfers", value: overall, color: "#111111" },
-      { label: "Verified Gambling Ledger (Mean)", sub: "n=353 priced gambling bids (med $1.24)", value: 7.27, color: "#b45309" },
+      { label: "Verified Gambling Ledger (Mean)", sub: "n=382 priced gambling bids (med $1.24)", value: 6.82, color: "#b45309" },
       { label: "Gambling Open-Exchange Subsample", sub: "n=15 open-exchange bids (excl. 4 Sezzle loan bids)", value: gamb, color: "#b71c1c" },
     ];
     var built = buildHorizontalBarsSvg(items, Math.max(safe, overall) * 1.15, function (v) {
@@ -335,7 +335,7 @@
     renderChartCard(el, {
       id: "chart-cpm-paradox",
       eyebrow: "The Kids’ Ad Economy · Real Auction Telemetry",
-      title: "SuperAwesome contextual bids ($10.72; 0.98× OLS, 95% CI 0.88–1.09×) vs. $6.27 all-bid & $7.27 gambling means",
+      title: "Kid-safe SuperAwesome bids ($10.72) vs. $6.27 all-bid & $6.82 gambling averages",
       subtitle: "Average winning auction bid (USD CPM) across " + fmtNum(totalBids) + " real bids (" + fmtNum(floors) + " static floors excluded; Subway Surfers = 91.9% of all bids). SuperAwesome contextual bids (n=" + fmtNum(saBids) + ") achieve ~0.98× format- and scale-adjusted parity vs. behavioral tracking; $0.76 reflects the n=15 open-exchange gambling/loan subsample.",
       innerSvg: built.svg,
       svgHeight: built.height,
@@ -995,7 +995,7 @@
       id: "chart-frontier-deceptive-ux",
       eyebrow: "Deceptive Ad Behavior · Strictly Separated by Plane",
       title: "Verified deceptive ad layouts, click traps, and pop-unders",
-      subtitle: "Red = In-App Mobile Kids’ Games (stacked ad frames, tiny close buttons, back-stack pop-unders); Blue = Web Developer & Companion Sites (invisible click shields, 1×1 pixel iframes). Never pooled across planes.",
+      subtitle: "Red = In-App Mobile Kids’ Games (stacked ad frames, tiny close buttons, back-stack pop-unders); Blue = Web Developer & Companion Sites (invisible click shields, 1×1 pixel iframes). Apps and websites measured separately.",
       innerSvg: parts.join(""),
       svgHeight: svgH,
       csvHeaders: ["pattern", "plane_and_tier", "events"],
