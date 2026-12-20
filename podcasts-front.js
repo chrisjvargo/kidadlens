@@ -265,7 +265,7 @@
     var coPulls = (d.shows_ledger || []).filter(function (r) { return r.audience_tier !== "direct_kids"; }).reduce(function (a, r) { return a + Number(r.pulls_count || 0); }, 0);
     var totPulls = dkPulls + coPulls;
     var cTitle = "Dynamic Ad Insertion (DAI) & hosting servers across Kids’ & Co-Listen pulls (n = " + fmtNum(totPulls) + ")";
-    var cSub = "Combined episode pulls across both podcast automated lab review (" + fmtNum(dkPulls) + " Direct Kids + " + fmtNum(coPulls) + " Co-Listen; excludes unmapped/direct-host residual pulls).";
+    var cSub = "Combined episode pulls across both podcast groups (" + fmtNum(dkPulls) + " Direct Kids + " + fmtNum(coPulls) + " Co-Listen; excludes unmapped/direct-host residual pulls).";
     head.appendChild(el("h2", "kl-chart-title", cTitle));
     head.appendChild(el("p", "kl-chart-sub", cSub));
     card.appendChild(head);
@@ -391,7 +391,7 @@
       var badgeCls = c.child_appropriateness === "high_harm_adult" ? "kl-badge kl-badge--harm" : "kl-badge kl-badge--neutral";
       topRow.appendChild(el("span", badgeCls, c.appropriateness_label));
       topRow.appendChild(el("span", "kl-badge", c.category_label));
-      if (c.dynamic_splice_confirmed) {
+      if (c.dynamic_splice_confirmed === true) {
         topRow.appendChild(el("span", "kl-badge", "Live Ad Swap Confirmed"));
       }
       art.appendChild(topRow);

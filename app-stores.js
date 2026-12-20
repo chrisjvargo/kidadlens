@@ -509,7 +509,7 @@
         raw: s
       };
     }
-    if (low.indexOf("tracking classifier criteria") >= 0) {
+    if (low.indexOf("tracking prompt") >= 0) {
       return {
         title: "Asks permission to track across apps (IDFA)",
         explain: "The app includes iOS cross-app tracking code that should not be used to profile children.",
@@ -736,7 +736,7 @@
           var safeSameP = DATA.apps.filter(function (x) { return !(x.id === a.id && x.p === a.p) && x.safe && x.p === a.p; });
           safeSameP.sort(function (u, v) { return (kwScore(v) - kwScore(u)) || ((v.sc || 0) - (u.sc || 0)); });
           var kwClean = DATA.apps.filter(function (x) {
-            return !(x.id === a.id && x.p === a.p) && !x.safe && x.p === a.p && x.tier === "clean_so_far" && (x.sc || 0) >= 70 && kwScore(x) > 0;
+            return !(x.id === a.id && x.p === a.p) && !x.safe && !isUnderReview(x) && x.p === a.p && x.tier === "clean_so_far" && (x.sc || 0) >= 70 && kwScore(x) > 0;
           });
           kwClean.sort(function (u, v) { return (kwScore(v) - kwScore(u)) || ((v.sc || 0) - (u.sc || 0)); });
           var topAlts = [];
@@ -746,7 +746,7 @@
           if (kwClean.length > 1 && topAlts.length < 3) topAlts.push(kwClean[1]);
           if (topAlts.length < 3) {
             var fallback = DATA.apps.filter(function (x) {
-              return !(x.id === a.id && x.p === a.p) && x.p === a.p && (x.safe || (x.tier === "clean_so_far" && (x.sc || 0) >= 70)) && topAlts.indexOf(x) < 0;
+              return !(x.id === a.id && x.p === a.p) && x.p === a.p && (x.safe || (!isUnderReview(x) && x.tier === "clean_so_far" && (x.sc || 0) >= 70)) && topAlts.indexOf(x) < 0;
             });
             fallback.sort(function (u, v) {
               var uG = (sameGenre && String(u.genre || "").toLowerCase() === sameGenre) ? 0 : 1;
