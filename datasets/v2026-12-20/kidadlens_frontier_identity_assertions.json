@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-public-dataset/kidadlens_frontier_identity_assertions/1",
-  "generated_utc": "2026-12-20T09:06:39Z",
+  "generated_utc": "2026-12-20T09:37:38Z",
   "privacy_boundary": "No individual impression data are released. Like Pew Research Center's public-use files, KidAdLens withholds raw impression logs, device traces, and personally identifiable records—publishing only verified aggregate app-, creative-, network-, and auction-level datasets ready for independent replication.",
   "source": "KidAdLens — University of Colorado Boulder (CMDI / APRD)",
   "license": "CC BY 4.0 (Creative Commons Attribution 4.0 International)",
@@ -22,8 +22,8 @@
       "direction": "bid_request",
       "atype": "browser_device",
       "match_method_mm": "unknown",
-      "occurrences": 89984,
-      "distinct_ids_aggregate": 3617
+      "occurrences": 91305,
+      "distinct_ids_aggregate": 3664
     },
     {
       "plane": "web_benchmark",
@@ -31,8 +31,8 @@
       "direction": "bid_request",
       "atype": "browser_device",
       "match_method_mm": "deterministic",
-      "occurrences": 38055,
-      "distinct_ids_aggregate": 929
+      "occurrences": 38662,
+      "distinct_ids_aggregate": 941
     },
     {
       "plane": "web_benchmark",
@@ -40,8 +40,8 @@
       "direction": "bid_request",
       "atype": "person_level",
       "match_method_mm": "inference",
-      "occurrences": 35978,
-      "distinct_ids_aggregate": 493
+      "occurrences": 36289,
+      "distinct_ids_aggregate": 498
     },
     {
       "plane": "in_app_mobile",
@@ -67,8 +67,8 @@
       "direction": "bid_request",
       "atype": "person_level",
       "match_method_mm": "unknown",
-      "occurrences": 12832,
-      "distinct_ids_aggregate": 232
+      "occurrences": 12995,
+      "distinct_ids_aggregate": 235
     },
     {
       "plane": "web_benchmark",
@@ -76,8 +76,8 @@
       "direction": "win_notice",
       "atype": "browser_device",
       "match_method_mm": "unknown",
-      "occurrences": 4218,
-      "distinct_ids_aggregate": 107
+      "occurrences": 4311,
+      "distinct_ids_aggregate": 109
     },
     {
       "plane": "web_benchmark",
@@ -85,7 +85,7 @@
       "direction": "bid_request",
       "atype": "in_app_device",
       "match_method_mm": "unknown",
-      "occurrences": 2422,
+      "occurrences": 2465,
       "distinct_ids_aggregate": 2
     },
     {
@@ -103,8 +103,8 @@
       "direction": "identity_reply",
       "atype": "person_level",
       "match_method_mm": "inference",
-      "occurrences": 1178,
-      "distinct_ids_aggregate": 533
+      "occurrences": 1188,
+      "distinct_ids_aggregate": 538
     },
     {
       "plane": "web_companion",
@@ -202,7 +202,7 @@
       "direction": "win_notice",
       "atype": "person_level",
       "match_method_mm": "unknown",
-      "occurrences": 99,
+      "occurrences": 108,
       "distinct_ids_aggregate": 3
     },
     {
@@ -264,7 +264,7 @@
       "plane_label": "US Ad-Supported Web Benchmark",
       "direction": "bid_request",
       "atype": "undeclared",
-      "match_method_mm": "inference",
+      "match_method_mm": "authenticated",
       "occurrences": 2,
       "distinct_ids_aggregate": 1
     },
@@ -273,7 +273,7 @@
       "plane_label": "US Ad-Supported Web Benchmark",
       "direction": "bid_request",
       "atype": "undeclared",
-      "match_method_mm": "authenticated",
+      "match_method_mm": "inference",
       "occurrences": 2,
       "distinct_ids_aggregate": 1
     }

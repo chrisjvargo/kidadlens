@@ -26,10 +26,10 @@
   }
 
   function isUnderReview(a) {
-    return !!(a && a.cr_sc === 54 && !(a.bad > 0));
+    return !!(a && (a.cr_rev || a.cr_sc === 54) && !(a.bad > 0));
   }
   function isPrivacyOnly(a) {
-    return !!(a && a.cr_sc == null && a.sc != null && !a.safe);
+    return !!(a && a.cr_sc == null && a.sc != null && !a.safe && !isUnderReview(a));
   }
 
   function activeScore(a) {
@@ -220,6 +220,7 @@
         '<span><strong>' + esc(scoredCt) + ' / ' + esc(sub.length) + '</strong> apps scored (' + Math.round((100 * scoredAud) / totalAud) + '% of reach)</span>' +
         '<span>' + esc(sub.length - scoredCt) + ' unscored (grey)</span>' +
       '</div>' +
+      (STATE.metric === "overall" && st.dual_lane_reach_pct != null ? '<div class="as-bar-meta" style="font-size:0.76rem;color:#475569;margin-top:0.15rem;"><span>Dual-lane (ads + privacy): <strong>' + esc(Math.round(st.dual_lane_reach_pct)) + '%</strong> of scored reach' + (st.dual_lane_weighted_score != null ? ' (' + esc(st.dual_lane_weighted_score) + '/100)' : '') + '</span><span>Privacy-only*: <strong>' + esc(Math.round(st.privacy_only_reach_pct || 0)) + '%</strong></span></div>' : '') +
       '<div class="as-health-bar" role="img" aria-label="' + esc(st.label) + ' audience-weighted score breakdown">' + segsHtml + '</div>' +
       '<div class="as-sc-kpis">' +
         '<div><a href="safe-apps.html" class="as-kpi-link" title="View all Safe Apps"><span class="as-kpi-val is-green">' + esc(tierCounts.verified_safe || 0) + '</span><span class="as-kpi-lbl">Safe Apps ↗</span></a></div>' +
@@ -254,6 +255,7 @@
         '</button>'
       );
     });
+    html.push('<span class="as-legend-note" style="font-size:0.78rem;color:#475569;margin-left:0.35rem;">* Privacy-only (ad tests pending or under review)</span>');
     wrap.innerHTML = html.join("");
     wrap.querySelectorAll(".kl-pill[data-tier]").forEach(function (btn) {
       btn.addEventListener("click", function () {
@@ -334,6 +336,10 @@
       var isConfirmedBad = a.bad > 0 && STATE.metric !== "coppa";
 
       var scoreBg = scoreBadgeBg(tId, tObj, isConfirmedBad);
+      var scDisp = sc != null ? (String(sc) + (STATE.metric === "overall" && (isPrivacyOnly(a) || isUnderReview(a)) ? "*" : "")) : "—";
+      var tileTag = a.bad > 0
+        ? (' · ' + a.bad + ' bad ad' + (a.bad > 1 ? 's' : ''))
+        : (STATE.metric === "overall" && isUnderReview(a) ? ' · Ads under review' : (STATE.metric === "overall" && isPrivacyOnly(a) ? ' · Privacy-only*' : ''));
       if (tw >= 104 && th >= 68) {
         sizeCls = "is-lg";
         var icoHtml = showIcon
@@ -342,10 +348,10 @@
         inner =
           '<div class="as-tile-top">' +
             icoHtml +
-            '<span class="as-tile-score" style="background:' + scoreBg + ';">' + (sc != null ? esc(sc) : "—") + '</span>' +
+            '<span class="as-tile-score" style="background:' + scoreBg + ';">' + esc(scDisp) + '</span>' +
           '</div>' +
           '<div class="as-tile-name">' + esc(a.n) + '</div>' +
-          '<div class="as-tile-meta">' + esc(a.aud_s) + (a.bad > 0 ? ' · ' + a.bad + ' bad ad' + (a.bad > 1 ? 's' : '') : '') + '</div>';
+          '<div class="as-tile-meta">' + esc(a.aud_s) + tileTag + '</div>';
       } else if (tw >= 54 && th >= 40) {
         sizeCls = "is-md";
         var icoMd = showIcon
@@ -354,7 +360,7 @@
         inner =
           '<div class="as-tile-top">' +
             icoMd +
-            (sc != null ? '<span class="as-tile-score is-compact" style="background:' + scoreBg + ';">' + esc(sc) + '</span>' : '') +
+            (sc != null ? '<span class="as-tile-score is-compact" style="background:' + scoreBg + ';">' + esc(scDisp) + '</span>' : '') +
           '</div>' +
           (th >= 40 ? '<div class="as-tile-name" style="font-size:10px;line-height:1.15;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">' + esc(a.n) + '</div>' : '') +
           (th >= 84 ? '<div class="as-tile-meta">' + esc(a.aud_s) + '</div>' : '');
@@ -422,11 +428,11 @@
           '<div class="as-hc-title">' + esc(a.n) + '</div>' +
           '<div class="as-hc-sub">' + esc(a.dev || (a.p === "android" ? "Google Play" : "Apple App Store")) + ' · ' + esc(a.age) + ' · Rank #' + esc(a.rk) + '</div>' +
         '</div>' +
-        '<span class="as-hc-pill" style="background:' + scoreBadgeBg(tId, tObj, a.bad > 0 && STATE.metric !== "coppa") + ';">' + (sc != null ? esc(sc) : "—") + '</span>' +
+        '<span class="as-hc-pill" style="background:' + scoreBadgeBg(tId, tObj, a.bad > 0 && STATE.metric !== "coppa") + ';">' + (sc != null ? esc(String(sc) + (STATE.metric === "overall" && (isPrivacyOnly(a) || isUnderReview(a)) ? "*" : "")) : "—") + '</span>' +
       '</div>' +
       '<div class="as-hc-metrics">' +
         '<div><span>Audience</span><strong>' + esc(a.aud_s) + '</strong></div>' +
-        '<div><span>Ad Safety</span><strong>' + (a.cr_sc != null ? esc(a.cr_sc + "/100") : "Unscored") + '</strong></div>' +
+        '<div><span>Ad Safety</span><strong>' + (isUnderReview(a) ? "Under review" : (a.cr_sc != null ? esc(a.cr_sc + "/100") : "Pending")) + '</strong></div>' +
         '<div><span>COPPA</span><strong>' + (a.cp_sc != null ? esc(a.cp_sc + "/100") : "Unscored") + '</strong></div>' +
       '</div>' +
       findingsBit +
@@ -664,18 +670,20 @@
           var sPlat = a.sib.p === "android" ? "Android (Google Play)" : "iOS (App Store)";
           sibWarn = '<div style="margin-top:0.55rem;padding:0.55rem 0.7rem;background:#fef2f2;border:1px solid #fecaca;border-radius:6px;font-size:0.84rem;color:#991b1b;"><strong>Cross-platform warning:</strong> The ' + esc(sPlat) + ' version of this app scored <strong>' + esc(a.sib.sc) + '/100</strong>' + (a.sib.bad > 0 ? ' with <strong>' + esc(a.sib.bad) + ' verified harmful ad' + (a.sib.bad === 1 ? '' : 's') + '</strong>' : '') + ' — treat with caution until both platforms finish full ad checks.</div>';
         }
-        var crExplain = a.cr_sc == null
-          ? 'pending'
-          : (a.bad > 0
-            ? (esc(a.cr_sc) + '/100 — ' + a.bad + ' verified adult ad' + (a.bad > 1 ? 's' : '') + ' cap this score')
-            : (a.cr_sc === 54
-              ? 'Under lab review — flagged ads awaiting verification, not yet cleared clean'
+        var crExplain = isUnderReview(a)
+          ? 'under human lab review (omitted from combined score)'
+          : (a.cr_sc == null
+            ? 'pending'
+            : (a.bad > 0
+              ? (esc(a.cr_sc) + '/100 — ' + a.bad + ' verified adult ad' + (a.bad > 1 ? 's' : '') + ' cap this score')
               : (esc(a.cr_sc) + '/100 — 0 harmful ads caught')));
         var cpExplain = a.cp_sc == null
           ? 'pending'
           : (esc(a.cp_sc) + '/100' + (Array.isArray(a.coppa) && a.coppa.length ? (' — ' + a.coppa.length + ' verified COPPA privacy failure' + (a.coppa.length > 1 ? 's' : '')) : ''));
         var whyScore = a.sc != null
-          ? '<div style="margin-top:0.45rem;font-size:0.82rem;color:#334155;"><strong>Why ' + esc(a.sc) + '/100?</strong> 55% Ad Safety (' + crExplain + ') + 45% Kids’ Privacy / COPPA (' + cpExplain + ').</div>'
+          ? ((isUnderReview(a) || isPrivacyOnly(a))
+            ? '<div style="margin-top:0.45rem;font-size:0.82rem;color:#334155;"><strong>Why ' + esc(a.sc) + '*/100 (Privacy-only)?</strong> Ad Safety is ' + crExplain + '; score reflects Kids’ Privacy / COPPA (' + cpExplain + ').</div>'
+            : '<div style="margin-top:0.45rem;font-size:0.82rem;color:#334155;"><strong>Why ' + esc(a.sc) + '/100?</strong> 55% Ad Safety (' + crExplain + ') + 45% Kids’ Privacy / COPPA (' + cpExplain + ').</div>')
           : '';
         var fireNote = (a.p === "ios" && (!a.sib || a.sib.sc == null))
           ? '<div style="margin-top:0.45rem;font-size:0.8rem;color:#92400e;background:#fffbeb;padding:0.4rem 0.55rem;border-radius:5px;border:1px solid #fde68a;"><strong>Using an Amazon Fire Tablet?</strong> No Android/Fire test exists yet—because this iOS version ' + (a.bad > 0 || (a.sc != null && a.sc < 50) ? 'failed safety checks, treat it as unsafe on Fire Tablets until tested.' : 'is still under review, monitor carefully in <em>Amazon Parent Dashboard</em>.') + '</div>'
@@ -843,8 +851,8 @@
           '</td>' +
           '<td><span class="as-store-tag is-' + esc(a.p) + '">' + (a.p === "android" ? "Google Play" : "App Store") + '</span></td>' +
           '<td class="kl-num">' + esc(a.aud_s) + '</td>' +
-          '<td>' + (a.cr_sc == null && a.sc != null ? '<span class="as-dir-chip kl-as-score-pending" style="background:#e2e8f0;color:#1e293b;border-color:#94a3b8;" title="Privacy-only score (ad checks pending)">Privacy-only (' + esc(a.sc) + '*)</span>' : ((a.cr_sc === 54 && !(a.bad > 0)) ? '<span class="as-dir-chip" style="background:#fef3c7;color:#92400e;border-color:#fde68a;">Under review</span>' : scoreChip(a.sc, a.tier))) + '</td>' +
-          '<td>' + ((a.cr_sc === 54 && !(a.bad > 0)) ? '<span class="as-dir-chip" style="background:#fef3c7;color:#92400e;border-color:#fde68a;" title="Flagged ads awaiting human lab verification">Under review</span>' : (a.cr_sc == null ? '<span class="as-dir-chip" style="background:#e2e8f0;color:#334155;" title="Ad tests not yet complete">Ads pending</span>' : scoreChip(a.cr_sc, a.cr_tier))) + '</td>' +
+          '<td>' + (isUnderReview(a) ? '<span class="as-dir-chip" style="background:#fef3c7;color:#92400e;border-color:#fde68a;" title="Privacy-only score while flagged ads await human verification">' + (a.sc != null ? esc(a.sc) + '* (Rev)' : 'Under review') + '</span>' : (isPrivacyOnly(a) ? '<span class="as-dir-chip kl-as-score-pending" style="background:#e2e8f0;color:#1e293b;border-color:#94a3b8;" title="Privacy-only score (ad checks pending)">' + esc(a.sc) + '* (Privacy)</span>' : scoreChip(a.sc, a.tier))) + '</td>' +
+          '<td>' + (isUnderReview(a) ? '<span class="as-dir-chip" style="background:#fef3c7;color:#92400e;border-color:#fde68a;" title="Flagged ads awaiting human lab verification">Under review</span>' : (a.cr_sc == null ? '<span class="as-dir-chip" style="background:#e2e8f0;color:#334155;" title="Ad tests not yet complete">Ads pending</span>' : scoreChip(a.cr_sc, a.cr_tier))) + '</td>' +
           '<td>' + scoreChip(a.cp_sc, a.cp_tier) + '</td>' +
           '<td style="font-size:0.84rem;color:var(--ink-muted);">' + esc(a.st) + '</td>' +
         '</tr>'

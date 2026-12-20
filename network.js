@@ -1381,7 +1381,7 @@
 
     el.innerHTML =
       "So far, we have caught <strong>" + nApps + " kids’ apps</strong> delivering <strong>" + nCards +
-      " verified age-inappropriate ads (" + (function(){ var sc = 0; (TRACE.cards || []).forEach(function(c){ if (String(c.category_label || "").toLowerCase().indexOf("social") >= 0) sc++; }); return Math.max(0, nCards - sc) + " adult-restricted + " + sc + " 13+ social promos"; })() + ")</strong> across <strong>" + nOcc.toLocaleString("en-US") +
+      " verified age-inappropriate ads (" + (function(){ var seen = {}, sc = 0; (TRACE.chains || []).forEach(function(ch){ var cid = ch.card_id || ch.id; if (!cid || seen[cid]) return; seen[cid] = 1; var cat = String(ch.category_label || ch.harm_category || "").toLowerCase(); if (cat.indexOf("social") >= 0) sc++; }); return Math.max(0, nCards - sc) + " adult-restricted + " + sc + " 13+ social promos"; })() + ")</strong> across <strong>" + nOcc.toLocaleString("en-US") +
       " lab-reproduced &amp; in-game fills</strong> (not real child screen impressions). <strong>" + nOff + " apps</strong>" +
       (offNames ? " (" + esc(offNames) + ")" : "") +
       " left the kids’ safety flag turned off, while <strong>" + nIgn + " Android &amp; iOS games</strong> (47 Android, 11 iOS) ship <strong>AppLovin SDK v13</strong>, " +

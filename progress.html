@@ -118,21 +118,21 @@
     <div class="kl-container">
       <div class="kl-hero kl-mb-2">
         <span class="kl-eyebrow">Live Colorado Audit Reach</span>
-        <h1>We audit an estimated 87.0% of modeled Colorado kids’-game reach—live.</h1>
+        <h1 id="pr-hero-h1">We audit an estimated 86.7% of modeled Colorado kids’-game reach—live.</h1>
         <p class="kl-lead">
           One clean count across Android and iPhone, ranked by Colorado child reach (<a href="methods.html#colorado-coverage">see our method →</a>).
         </p>
       </div>
       <div class="kl-progress-head kl-mb-1">
         <h2 class="kl-mb-0">Colorado Kids’ App Exposure Coverage</h2>
-        <strong id="pr-pct" class="kl-progress-pct">86.69%</strong>
+        <strong id="pr-pct" class="kl-progress-pct">86.74%</strong>
       </div>
       <div class="prog-bar-outer"><div class="prog-bar-inner kl-bar-init-94" id="pr-bar"></div></div>
       <p id="pr-sub" class="kl-small kl-mt-1 kl-mb-2">Continuous Colorado 3-tier monitoring across Android and iOS kids’ apps.</p>
 
       <div class="kl-stat-row kl-mt-0 kl-mb-0" aria-label="Core Colorado mission KPIs">
         <div class="kl-stat-card">
-          <span class="kl-stat-num" id="pr-co-cov">86.69%</span>
+          <span class="kl-stat-num" id="pr-co-cov">86.74%</span>
           <span class="kl-stat-label">CO Kid App Coverage</span>
           <span class="kl-stat-sub" id="pr-co-cov-sub">Weighted by Colorado child installs</span>
         </div>
@@ -147,7 +147,7 @@
           <span class="kl-stat-sub" id="pr-pos-sub">Inside kids’ games · <a href="index.html#gallery">evidence →</a></span>
         </div>
         <div class="kl-stat-card kl-stat-card--blue">
-          <span class="kl-stat-num" id="pr-coppa-cnt" title="All-corpus count across 6,744 evaluated apps">1,370</span>
+          <span class="kl-stat-num" id="pr-coppa-cnt" title="All-corpus count across 6,744 evaluated apps">1,381</span>
           <span class="kl-stat-label">COPPA Code Audits</span>
           <span class="kl-stat-sub" id="pr-coppa-sub">Deep binary &amp; wire privacy audits</span>
         </div>
@@ -203,12 +203,12 @@
               <span class="kl-ops-sub" id="pr-done-cnt">Updating live rate…</span>
             </div>
             <div class="kl-ops-card">
-              <span class="kl-ops-val" id="pr-parity-num">1,293</span>
+              <span class="kl-ops-val" id="pr-parity-num">1,291</span>
               <span class="kl-ops-label">Byte-Verified Apps</span>
               <span class="kl-ops-sub" id="pr-parity-cnt">100% request &amp; response parity</span>
             </div>
             <div class="kl-ops-card">
-              <span class="kl-ops-val kl-text-safe" id="pr-health-status">10/12 WARN</span>
+              <span class="kl-ops-val kl-text-safe" id="pr-health-status">11/12 WARN</span>
               <span class="kl-ops-label">Automated Lab Health</span>
               <span class="kl-ops-sub" id="pr-health-sub">Checking live audit &amp; portal status…</span>
             </div>
@@ -306,6 +306,8 @@
         var cc = d.co_coverage || {};
         var sh = d.system_health || {};
         var covPct = Number(k.co_kid_app_coverage_pct != null ? k.co_kid_app_coverage_pct : (o.overall_pct || 0));
+        var h1El = document.getElementById("pr-hero-h1");
+        if (h1El && covPct > 0) h1El.textContent = "We audit an estimated " + covPct.toFixed(1) + "% of modeled Colorado kids’-game reach—live.";
         document.getElementById("pr-pct").textContent = covPct.toFixed(2) + "%";
         document.getElementById("pr-bar").style.width = Math.min(100, covPct) + "%";
         document.getElementById("pr-sub").textContent =
@@ -341,7 +343,7 @@
         if (cc.tier1_monthly_target) document.getElementById("pr-co-t1").textContent = Number(cc.tier1_monthly_target).toLocaleString("en-US");
         if (cc.tier2_quarterly_update_target) document.getElementById("pr-co-t2").textContent = Number(cc.tier2_quarterly_update_target).toLocaleString("en-US");
         if (cc.tier3_rotating_annual_apps) document.getElementById("pr-co-t3").textContent = Number(cc.tier3_rotating_annual_apps).toLocaleString("en-US") + "/yr";
-        if (cc.active_tier1_count) document.getElementById("pr-co-t1-sub").textContent = Number(cc.active_tier1_count).toLocaleString("en-US") + " Tier 1 + " + Number(cc.active_tier1b_overflow_count || 350).toLocaleString("en-US") + " Tier 1b overflow (= " + (Number(cc.active_tier1_count) + Number(cc.active_tier1b_overflow_count || 350)).toLocaleString("en-US") + " of 3,000)";
+        if (cc.active_tier1_count) document.getElementById("pr-co-t1-sub").textContent = Number(cc.active_tier1_count).toLocaleString("en-US") + " Tier 1 + " + Number(cc.active_tier1b_overflow_count || 350).toLocaleString("en-US") + " Tier 1b overflow (= " + (Number(cc.active_tier1_count) + Number(cc.active_tier1b_overflow_count || 350)).toLocaleString("en-US") + " of " + Number(cc.active_co_eligible_apps || k.co_apps_eligible || 3127).toLocaleString("en-US") + ")";
         if (cc.active_tier2_count) document.getElementById("pr-co-t2-sub").textContent = Number(cc.active_tier2_count).toLocaleString("en-US") + " active corpus apps · quarterly + on update";
         if (cc.active_tier3_count != null) document.getElementById("pr-co-t3-sub").textContent = Number(cc.tier3_rotating_monthly_sample || 200).toLocaleString("en-US") + "/mo sample · " + Number(cc.active_tier3_count).toLocaleString("en-US") + " active Tier 3 apps";
         document.getElementById("pr-updated").textContent = "Last updated: " + (d.generated_utc || "now");

@@ -413,14 +413,14 @@
       },
       {
         label: "Google Play — Safety Score",
-        sub: fmtNum(gp.coppa_flagged_apps || 189) + " privacy flags · " + fmtNum(gp.confirmed_harmful_apps || 22) + " confirmed harmful",
-        value: Number(gp.audience_weighted_score || 53),
+        sub: (gp.dual_lane_reach_pct != null ? Math.round(gp.dual_lane_reach_pct) + "% dual-lane · " : "") + fmtNum(gp.coppa_flagged_apps || 189) + " privacy flags · " + fmtNum(gp.confirmed_harmful_apps || 22) + " harmful",
+        value: Number(gp.audience_weighted_score || 55),
         unit: "score",
         color: "#8d7334",
       },
       {
         label: "Apple App Store — Safety Score",
-        sub: fmtNum(ap.coppa_flagged_apps || 97) + " privacy flags · " + fmtNum(ap.confirmed_harmful_apps || 11) + " confirmed harmful",
+        sub: (ap.dual_lane_reach_pct != null ? Math.round(ap.dual_lane_reach_pct) + "% dual-lane" + (ap.dual_lane_weighted_score != null ? " (" + ap.dual_lane_weighted_score + "/100)" : "") + " · " + Math.round(ap.privacy_only_reach_pct || 0) + "% privacy-only" : fmtNum(ap.coppa_flagged_apps || 97) + " privacy flags"),
         value: Number(ap.audience_weighted_score || 61),
         unit: "score",
         color: "#b71c1c",
@@ -453,7 +453,11 @@
     var items = [
       {
         label: "CO Install-Weighted Exposure Covered",
-        sub: "Install-weighted share (" + fmtNum(kp.co_apps_audited || ov.co_apps_audited || 1213) + " / " + fmtNum(kp.co_apps_eligible || ov.co_apps_eligible || 3000) + " = 40.4% of eligible apps)",
+        sub: (function () {
+          var _aud = Number(kp.co_apps_audited || ov.co_apps_audited || 1224);
+          var _el = Math.max(1, Number(kp.co_apps_eligible || ov.co_apps_eligible || 3127));
+          return "Install-weighted share (" + fmtNum(_aud) + " / " + fmtNum(_el) + " = " + ((100 * _aud) / _el).toFixed(1) + "% of eligible apps)";
+        })(),
         value: Math.min(100, covPct),
         color: "#065f46",
       },

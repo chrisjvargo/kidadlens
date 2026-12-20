@@ -52,13 +52,13 @@
         Number(hm.total_real_bids_analyzed || 0).toLocaleString("en-US") + " real bids (" +
         Number(hm.static_waterfall_floors_excluded || 0).toLocaleString("en-US") + " static floors excluded)";
       document.getElementById("ec-safe-cpm").textContent = usd(hm.child_safe_superawesome_avg_cpm_usd);
-      document.getElementById("ec-gamb-cpm").textContent = "$6.82";
+      document.getElementById("ec-gamb-cpm").textContent = usd(hm.verified_gambling_ledger_avg_cpm_usd || 6.82);
       document.getElementById("ec-ratio").textContent = Number(hm.rewarded_vs_banner_ratio || 0).toFixed(0) + "\u00d7";
       var safeCpm = Number(hm.child_safe_superawesome_avg_cpm_usd || 0);
       var gambCpm = Number(hm.gambling_advertiser_avg_cpm_usd || 0);
       var heroTitle = document.getElementById("ec-hero-title");
       if (heroTitle) {
-        heroTitle.textContent = "SuperAwesome (kid-safe contextual) clears at 0.98\u00d7 (95% CI 0.88\u20131.09\u00d7) in our 1,030-bid mobile sample.";
+        heroTitle.textContent = "SuperAwesome (kid-safe contextual) clears at 0.98\u00d7 (95% CI 0.88\u20131.09\u00d7) in our single-app Subway Surfers benchmark.";
       }
 
       document.getElementById("ec-paradox-copy").innerHTML =

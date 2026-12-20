@@ -303,10 +303,19 @@
     var issWrap = document.getElementById("issue-pills");
     if (issWrap) {
       var issBtns = ['<button class="kl-seg' + (STATE.issue === "all" ? " is-active" : "") + '" data-issue="all">All Issues</button>'];
+      var ISSUE_PLAIN = {
+        "KI-001": "AppLovin Switch",
+        "KI-002": "Unity Routing",
+        "KI-003": "Google AdMob",
+        "KI-004": "Big-3 Buyers",
+        "KI-005": "Loophole Ads",
+        "KI-006": "Dark UX"
+      };
       (TAXONOMY.known_issues || []).forEach(function (ki) {
+        var lbl = ISSUE_PLAIN[ki.id] || ki.id;
         issBtns.push(
-          '<button class="kl-seg' + (STATE.issue === ki.id ? " is-active" : "") + '" data-issue="' + esc(ki.id) + '" title="' + esc(ki.label) + '">' +
-            esc(ki.id) + ' (' + esc(ki.count) + ')' +
+          '<button class="kl-seg' + (STATE.issue === ki.id ? " is-active" : "") + '" data-issue="' + esc(ki.id) + '" title="' + esc(ki.id + ": " + (ki.label || lbl)) + '">' +
+            esc(lbl) + ' (' + esc(ki.count) + ')' +
           '</button>'
         );
       });
@@ -486,13 +495,9 @@
       elApps.textContent = Number(prog.kpis.apps_scored).toLocaleString("en-US");
     }
 
-    var elCpm = document.getElementById("stat-cpm");
-    var elCpmSub = document.getElementById("stat-cpm-sub");
-    if (elCpm && econ && econ.headline_metrics) {
-      elCpm.textContent = "$" + Number(econ.headline_metrics.overall_avg_cpm_usd || 0).toFixed(2);
-      if (elCpmSub) {
-        elCpmSub.textContent = "Across " + Number(econ.headline_metrics.total_real_bids_analyzed || 0).toLocaleString("en-US") + " real auction bids";
-      }
+    var elSafe = document.getElementById("stat-safe-apps");
+    if (elSafe && prog && prog.kpis && prog.kpis.verified_safe_apps != null) {
+      elSafe.textContent = Number(prog.kpis.verified_safe_apps).toLocaleString("en-US");
     }
 
     var elAuditNote = document.getElementById("verify-note");

@@ -64,7 +64,7 @@
       "pod-shows-audited": fmtNum(s.shows_audited),
       "pod-shows-cataloged": fmtNum(dkAud) + " Direct Kids + " + fmtNum(s.co_listen_shows_audited || s.family_co_listen_shows) + " Co-Listen audited (" + fmtNum(s.shows_cataloged) + " cataloged)",
       "pod-episodes-pulled": fmtNum(dkAud),
-      "pod-episodes-transcribed": fmtNum(dkHH) + " high-harm adult ads across " + fmtNum(dkAds) + " clips (" + fmtNum(Math.max(0, (s.direct_kids_shows || dkAud) - dkAud)) + " awaiting pull shows awaiting pull)",
+      "pod-episodes-transcribed": fmtNum(dkHH) + " high-harm adult ads across " + fmtNum(dkAds) + " clips (" + fmtNum(Math.max(0, (s.direct_kids_shows || dkAud) - dkAud)) + " cataloged shows pending test)",
       "pod-splices-confirmed": fmtNum(swShows),
       "pod-splices-sub": fmtNum(s.direct_kids_splices_confirmed || 0) + " Direct Kids + " + fmtNum(s.co_listen_splices_confirmed || 0) + " Co-Listen (" + fmtNum(s.paired_splices_confirmed) + " episodes)",
       "pod-ads-verified": fmtNum(s.ads_verified),

@@ -319,6 +319,59 @@
     }).join("");
   }
 
+  var PARENT_TAKEAWAYS = {
+    1: {
+      what: "Popular 4+ kids’ games served real 21+ gambling, crypto, and loan ads even with iPhone tracking turned off.",
+      why: "AppLovin’s ad system has a working child-safety switch on its servers—but removed the software button developers needed to flip it in SDK v13.",
+      act: "Check the games table below, pause flagged titles, or swap in a Verified Safe game."
+    },
+    2: {
+      what: "Top family games using Unity LevelPlay routed sportsbook and social-casino ads into kids’ screens.",
+      why: "Even when child flags were expected, mediation overrides routed ad slots to open-market bidders without child age gates.",
+      act: "Check your child’s device against the audited games below and report bad ads you see."
+    },
+    3: {
+      what: "Toddler and preschool apps served adult and 13+ ads through Google AdMob.",
+      why: "The apps left Google’s required child-directed privacy switch turned off in live ad requests.",
+      act: "Check the audited toddler games below and switch to Verified Safe preschool apps."
+    },
+    4: {
+      what: "Just three ad-buying brokers accounted for 78% of all verified inappropriate ads caught in kids’ games.",
+      why: "Open-auction ad buyers bid on child-rated app slots without blocking adult campaigns.",
+      act: "Use the two-minute FTC or Colorado AG reporting links below to push platform-level blocks."
+    },
+    5: {
+      what: "Sweepstakes casinos, sportsbooks, crypto apps, and cannabis/THC brands slipped past app-store age ratings.",
+      why: "Advertisers used loophole categories and unreviewed ad networks to reach 4+ kids’ games.",
+      act: "Browse the verified examples below so you recognize disguised cash-lure and gambling ads."
+    },
+    6: {
+      what: "Kids’ games and companion sites used hidden tracking IDs, ignored Colorado opt-out signals, and showed hard-to-close ads.",
+      why: "Ad SDKs and deceptive layouts kept click shields, tiny close buttons, and tracking active on child sessions.",
+      act: "Turn on iPhone/Android parental limits on the Report an Ad page and pick Verified Safe games."
+    }
+  };
+  function renderParentTakeaway(story) {
+    var box = document.getElementById("story-parent-takeaway");
+    var fig = document.getElementById("story-lead-figure");
+    if (!fig || !fig.parentNode) return;
+    if (!box) {
+      box = document.createElement("section");
+      box.id = "story-parent-takeaway";
+      box.className = "kl-parent-only kl-parent-takeaway kl-mt-2";
+      box.setAttribute("aria-label", "Plain-English parent summary");
+      fig.parentNode.insertBefore(box, fig);
+    }
+    var pt = PARENT_TAKEAWAYS[story.story_number] || PARENT_TAKEAWAYS[1];
+    box.innerHTML =
+      '<div class="kl-parent-takeaway-kicker">Plain-English Parent Summary</div>' +
+      '<ul class="kl-parent-takeaway-list">' +
+        '<li><strong>What happened:</strong> ' + esc(pt.what) + '</li>' +
+        '<li><strong>Why it happened:</strong> ' + esc(pt.why) + '</li>' +
+        '<li><strong>What to do now:</strong> ' + esc(pt.act) + '</li>' +
+      '</ul>';
+  }
+
   function renderKeyFindings(story) {
     var host = document.getElementById("story-key-findings");
     if (!host || !Array.isArray(story.key_finding_cards)) return;
@@ -1030,6 +1083,7 @@
     });
 
     renderLeadIllustration(story);
+    renderParentTakeaway(story);
     renderKeyFindings(story);
     renderNarrativeSections(story);
     renderAppLineupMosaic(story);
