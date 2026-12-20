@@ -413,7 +413,7 @@
       '</div>' +
       '<div class="as-hc-metrics">' +
         '<div><span>Audience</span><strong>' + esc(a.aud_s) + '</strong></div>' +
-        '<div><span>Creatives</span><strong>' + (a.cr_sc != null ? esc(a.cr_sc + "/100") : "Unscored") + '</strong></div>' +
+        '<div><span>Ad Safety</span><strong>' + (a.cr_sc != null ? esc(a.cr_sc + "/100") : "Unscored") + '</strong></div>' +
         '<div><span>COPPA</span><strong>' + (a.cp_sc != null ? esc(a.cp_sc + "/100") : "Unscored") + '</strong></div>' +
       '</div>' +
       findingsBit +
@@ -646,7 +646,7 @@
           : (a.bad > 0
             ? (esc(a.cr_sc) + '/100 — ' + a.bad + ' verified adult ad' + (a.bad > 1 ? 's' : '') + ' cap this score')
             : (a.cr_sc === 54
-              ? '54/100 — flagged ads pending human lab review (not yet cleared as clean)'
+              ? '54/100 — flagged ads pending lab review, not yet cleared clean'
               : (esc(a.cr_sc) + '/100 — 0 harmful ads caught')));
         var cpExplain = a.cp_sc == null
           ? 'pending'
@@ -694,7 +694,7 @@
           if (topAlts.length) {
             saferAltsHtml = '<div style="margin-top:0.55rem;padding:0.55rem 0.7rem;background:#f0fdf4;border:1px solid #bbf7d0;border-radius:6px;font-size:0.82rem;color:#14532d;"><strong>Closest safer options (' + (a.p === "ios" ? "iPhone/iPad — clean so far, iOS certification underway" : "Android") + '):</strong> ' +
               topAlts.map(function (x) {
-                var lbl = x.safe ? "Verified Safe" : ("Clean so far · " + x.sc + "/100 (in testing)");
+                var lbl = x.safe ? "Verified Safe" : ("Clean so far · " + x.sc + "/100 · in testing");
                 return '<a href="app-stores.html?app=' + encodeURIComponent(x.id) + '" style="color:#065f46;font-weight:700;">' + esc(x.n) + '</a> <span style="color:#475569;">(' + esc(lbl) + ')</span>';
               }).join(" · ") + '</div>';
           }

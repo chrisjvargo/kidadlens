@@ -121,7 +121,7 @@
         <span class="kl-eyebrow">Real-Time Mobile Auction Telemetry</span>
         <h1 id="ec-hero-title">Contextual kid-safe ad networks earn competitive rates (~0.98× adjusted parity) without tracking kids.</h1>
         <p class="kl-lead" id="ec-paradox-copy">
-          Across <strong>1,030</strong> real auction bids, <strong>SuperAwesome</strong> — a kid-safe contextual network that does not track children — averaged <strong>$10.72 per 1,000 views</strong>. Meanwhile, sportsbooks and online casinos won unguarded slots inside casual kids’ games for just <strong>$0.76 per 1,000 views</strong>. Turning off child protection isn’t a financial necessity — it’s an unguarded door.
+          Across <strong>1,030</strong> real auction bids (91.9% Subway Surfers), <strong>SuperAwesome</strong> (a contextual network with zero behavioral child tracking, n=155) averaged <strong>$10.72 CPM</strong> (~0.98× format-adjusted parity). Meanwhile, unguarded open-exchange gambling bids cleared at <strong>$0.76 CPM</strong> (n=15 subsample; full verified gambling ledger averages $7.27 across n=353 priced bids).
         </p>
       </div>
       <div class="kl-stat-row kl-mt-0 kl-mb-0" aria-label="Economy summary">
@@ -137,8 +137,8 @@
         </div>
         <div class="kl-stat-card kl-stat-card--harm">
           <span class="kl-stat-num kl-text-harm" id="ec-gamb-cpm">$0.76</span>
-          <span class="kl-stat-label">Gambling &amp; loan avg bid</span>
-          <span class="kl-stat-sub">n=15 open-exchange bids (full ledger: $7.27 mean)</span>
+          <span class="kl-stat-label">Gambling open-exchange avg bid</span>
+          <span class="kl-stat-sub">n=15 bids (full gambling ledger: $7.27, n=353)</span>
         </div>
         <div class="kl-stat-card kl-stat-card--blue">
           <span class="kl-stat-num" id="ec-ratio">36×</span>
@@ -155,7 +155,7 @@
 
       <div class="kl-section-head kl-mb-1">
         <h2>Simulate a live kids’ game ad auction</h2>
-        <p id="ec-model-meta">Toggle format, game scale, ad broker, and advertiser category to see how real auction prices move.</p>
+        <p id="ec-model-meta">Toggle format, scale, broker, and category to see how clearing bids move.</p>
       </div>
       <div class="kl-two-col">
         <div class="kl-panel">
@@ -257,7 +257,7 @@
             or identifiers are published.
           </p>
           <div data-kl-chart="frontier-cpm-signals"></div>
-          <p class="kl-muted kl-small kl-mt-1"><strong>Model replication:</strong> Ridge coefficients (L2 &lambda;=1.0, CV R&sup2;=0.554, MAE=$3.09) &amp; web FE notes (<em>G</em>=8 clusters; wild-cluster bootstrap caveat; 0 UID2/RampID bids): <a href="datasets/kidadlens_economy_model_coefficients.csv">coefficients CSV</a>.</p>
+          <p class="kl-muted kl-small kl-mt-1"><strong>Model replication:</strong> Mobile Ridge (<em>expm1</em> CPMs; 91.9% Subway Surfers) + fitted within-target FE log(CPM) estimates (SE, <em>p</em>, 95% CI across mobile, companion &amp; web benchmark; <em>G</em>&lt;20 bootstrap note): <a href="datasets/kidadlens_economy_model_coefficients.csv">coefficients CSV</a>.</p>
           <div data-kl-chart="frontier-eid-premium" class="kl-mt-1"></div>
         </div>
       </details>

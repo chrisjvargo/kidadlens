@@ -78,13 +78,32 @@
     if (dkBtn) dkBtn.textContent = "Direct Kids’ Shows (" + fmtNum(dkAds) + " ads · " + fmtNum(dkHH) + " high-harm adult)";
     var coBtn = document.querySelector('#pod-exhibit-tabs [data-stratum="family_co_listen"]');
     if (coBtn) coBtn.textContent = "Co-Listen & Adult Benchmark (" + fmtNum(s.co_listen_ads_verified || 0) + " ads · " + fmtNum(coHH) + " adult high-harm)";
+    var h1 = document.getElementById("pod-hero-title");
+    if (h1) h1.textContent = "Direct kids’ podcasts had 0 high-harm adult ads; co-listen shows had " + fmtNum(coHH);
+    var lead = document.querySelector(".kl-hero .kl-lead");
+    if (lead) lead.textContent = "We tested " + fmtNum(dkAud) + " of " + fmtNum(s.direct_kids_shows || 152) + " direct kids’ shows apart from " + fmtNum(s.co_listen_shows_audited || 198) + " co-listen shows in Colorado. Direct kids’ shows had 0 high-harm adult ads. All " + fmtNum(coHH) + " high-harm adult ads ran on co-listen news and crime shows.";
+    var pc1 = document.querySelector("#pod-parent-guide .kl-parent-action-card p");
+    if (pc1) {
+      var dkt = s.direct_kids_by_tier || {};
+      var nFam = dkt.child_or_family != null ? dkt.child_or_family : Math.max(0, dkAds - 31);
+      var nAdu = dkt.routine_adult != null ? dkt.routine_adult : Math.max(0, dkAds - nFam);
+      pc1.innerHTML = "Across " + fmtNum(dkAud) + " audited Direct Kids’ podcasts (" + fmtNum(dkAds) + " clips verified), we caught <strong>0 high-harm adult ads</strong> (" + fmtNum(nFam) + " were kids/family/general sponsors; " + fmtNum(nAdu) + " were routine adult/parent services like insurance or healthcare, clearly tagged below). Keep adult news, politics, and true-crime shows off family car playlists.";
+    }
   }
 
   function renderScopeNote(d) {
     var host = document.getElementById("pod-scope-note");
     if (!host) return;
     host.textContent = "";
-    host.appendChild(el("p", "kl-pod-scope", "We downloaded kids’ and co-listen podcast episodes from Colorado and checked every audio ad inserted into the stream. Dedicated kids’ shows had 0 high-harm adult ads; all 26 high-harm adult ads (9 gambling/sportsbooks, 8 Rx pharma/telehealth, 8 alcohol, 1 mature) ran on family co-listen shows (True Crime, Politics, Daily News, and 1 co-listen parenting show)."));
+    var s = d.summary || {};
+    var coHH = s.co_listen_high_harm_ads != null ? s.co_listen_high_harm_ads : (s.high_harm_ads || 0);
+    var cat = s.high_harm_by_category || {};
+    var catParts = [];
+    if (cat.gambling) catParts.push(cat.gambling + " gambling/sportsbooks");
+    if (cat.pharma) catParts.push(cat.pharma + " Rx pharma/telehealth");
+    if (cat.alcohol) catParts.push(cat.alcohol + " alcohol");
+    if (cat.mature) catParts.push(cat.mature + " mature");
+    host.appendChild(el("p", "kl-pod-scope", "We downloaded kids’ and co-listen podcast episodes from Colorado and checked every audio ad inserted into the stream. Dedicated kids’ shows had 0 high-harm adult ads; all " + fmtNum(coHH) + " high-harm adult ads (" + (catParts.join(", ") || "gambling, Rx pharma, alcohol") + ") ran on family co-listen shows (True Crime, Politics, Daily News, and 1 co-listen parenting show)."));
     var det = document.createElement("details");
     det.className = "kl-mt-1";
     var sum = document.createElement("summary");
@@ -287,7 +306,7 @@
     });
     if (activeStratum === "family_co_listen") {
       var note = el("p", "kl-device-note kl-mb-1",
-        "Separate benchmark stratum: These shows are general-audience / co-listen news, politics, and true-crime podcasts — NOT direct kids’ podcasts. All 26 high-harm adult ads (alcohol, gambling, nicotine, adult pharma) appeared in this benchmark stratum, while Direct Kids’ Shows had 0.");
+        "Separate benchmark stratum: These shows are general-audience / co-listen news, politics, and true-crime podcasts — NOT direct kids’ podcasts. All " + fmtNum((d.summary && (d.summary.co_listen_high_harm_ads != null ? d.summary.co_listen_high_harm_ads : d.summary.high_harm_ads)) || 0) + " high-harm adult ads (gambling, Rx pharma, alcohol, mature) appeared in this benchmark stratum, while Direct Kids’ Shows had 0.");
       host.appendChild(note);
     } else {
       var goodNote = el("p", "kl-device-note kl-mb-1",

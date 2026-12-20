@@ -542,7 +542,7 @@
           var _srLbl = resolveApiBase() ? "App Store &amp; Google Play" : "Apple App Store (iOS)";
           html.push('<div class="kl-sr-sec-head"><span>' + _srLbl + '</span><span class="kl-sr-sec-count">Checking…</span></div>');
         } else if (storeMatches && storeMatches.length) {
-          html.push('<div class="kl-sr-sec-head"><span>Not Yet Audited — 1-Click Queue</span><span class="kl-sr-sec-count">' + esc(storeMatches.length) + " found</span></div>");
+          html.push('<div class="kl-sr-sec-head"><span>' + (resolveApiBase() ? "Not Yet Audited — 1-Click Queue" : "Not Yet Audited — Request an Audit (No Login)") + '</span><span class="kl-sr-sec-count">' + esc(storeMatches.length) + " found</span></div>");
           html.push('<ul class="kl-sr-list">');
           for (var j = 0; j < storeMatches.length; j++) {
             var m = storeMatches[j];

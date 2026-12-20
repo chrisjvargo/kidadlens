@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-social-feed/1",
-  "generated_utc": "2026-12-20T06:27:00Z",
+  "generated_utc": "2026-12-20T07:08:39Z",
   "platforms": [
     {
       "id": "tiktok",
@@ -18,9 +18,9 @@
     }
   ],
   "summary": {
-    "ads_seen": 3,
+    "ads_seen": 4,
     "replay_fills": 0,
-    "unique_advertisers": 3,
+    "unique_advertisers": 4,
     "categories": 2,
     "code_findings": 2
   },
@@ -36,6 +36,21 @@
       "image_path": "img/social/e764244cca312c9f245218ade6534ae86a7e9ff4b664d021407899f5421b1b48.jpg",
       "tier": "social:account-natural",
       "seen_at": "2026-12-20T00:36:07+00:00",
+      "apps": [
+        "Instagram"
+      ]
+    },
+    {
+      "card_id": "soccard_d8f37d6e783e4d",
+      "platform": "instagram",
+      "brand": "gileadsciences",
+      "display_brand": "gileadsciences",
+      "caption": "General-audience biopharma corporate baseline ad (not harmful) observed on the same adult (21+) Instagram lab account.",
+      "category_id": "other",
+      "is_harm_restricted": false,
+      "image_path": "img/social/d8f37d6e783e4d5482909154b6845fa2c41d6542878ba496ab2362ff854446ca.jpg",
+      "tier": "social:account-natural",
+      "seen_at": "2026-12-20T04:41:01+00:00",
       "apps": [
         "Instagram"
       ]
@@ -100,7 +115,7 @@
     {
       "platform": "both",
       "surface": "reproduced ad calls",
-      "statement": "No duplicated ad calls have been reproduced yet from 24 lab-account sessions and 4,499 network flows scanned so far. Any future row will read 'reproduced request, not a child impression'."
+      "statement": "No duplicated ad calls have been reproduced yet from 25 lab-account sessions and 4,744 network flows scanned so far. Any future row will read 'reproduced request, not a child impression'."
     }
   ],
   "labels": {
@@ -109,7 +124,7 @@
     "status_in_progress": "instrumentation in progress",
     "account_label": "CU Boulder lab research account",
     "tiers": {
-      "social:account-natural": "observed on the lab research account feed",
+      "social:account-natural": "observed on the adult (21+) Instagram lab account feed",
       "stimulated:social-replay": "reproduced request, not a child impression",
       "static_codebase": "found in the app's code"
     },
@@ -123,11 +138,11 @@
     },
     "platforms_heading": "Platforms under lab study",
     "chart_eyebrow": "Aggregate only",
-    "chart_title": "Ad categories observed on the lab research account",
-    "chart_headline": "1 age-restricted ad (Alcohol) and 2 general-audience baseline ads observed on our 13+ Instagram lab account (n = 3; small-sample descriptive snapshot, not population-representative).",
+    "chart_title": "Ad categories observed on the adult (21+) Instagram lab account",
+    "chart_headline": "1 age-restricted ad (Alcohol) and 3 general-audience baseline ads observed on our adult (21+) lab account on Instagram (a 13+ app) (n = 4; small-sample descriptive snapshot, not population-representative).",
     "chart_source": "Source: KidAdLens, University of Colorado Boulder (CMDI / APRD) · Lab research account observations.",
     "chart_footer": "Source: KidAdLens, University of Colorado Boulder (CMDI / APRD) · Observation window: Dec 2026 · Adult-registered (21+) lab account on 13+ Instagram · No individual impression data.",
-    "cards_heading": "Ads observed on the lab research account",
+    "cards_heading": "Ads observed on the adult (21+) Instagram lab account",
     "cards_empty": "No verified ad creatives published yet. When an ad is confirmed by two evidence planes it appears here, image byte-verified, with its observation label.",
     "findings_heading": "COPPA-relevant code findings",
     "findings_empty": "No COPPA code findings published yet for these platforms — the binary code audit of their ad code paths is still in progress.",
@@ -138,12 +153,12 @@
   },
   "sources": {
     "coverage": {
-      "sessions": 24,
-      "flows_scanned": 4499,
-      "frames_captured": 329,
-      "frames_vlm_screened": 254,
-      "clips_captured": 19,
-      "tls_pinned_rejects": 1102,
+      "sessions": 25,
+      "flows_scanned": 4744,
+      "frames_captured": 357,
+      "frames_vlm_screened": 283,
+      "clips_captured": 21,
+      "tls_pinned_rejects": 1106,
       "ui_sponsored_cues": 3,
       "by_platform": {
         "tiktok": {
@@ -156,12 +171,12 @@
           "ui_sponsored_cues": 0
         },
         "instagram": {
-          "sessions": 24,
-          "flows_scanned": 4499,
-          "frames_captured": 329,
-          "frames_vlm_screened": 254,
-          "clips_captured": 19,
-          "tls_pinned_rejects": 1102,
+          "sessions": 25,
+          "flows_scanned": 4744,
+          "frames_captured": 357,
+          "frames_vlm_screened": 283,
+          "clips_captured": 21,
+          "tls_pinned_rejects": 1106,
           "ui_sponsored_cues": 3
         }
       }

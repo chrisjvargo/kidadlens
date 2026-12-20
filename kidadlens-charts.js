@@ -324,10 +324,10 @@
     var totalBids = Number(hm.total_real_bids_analyzed || 1030);
     var floors = Number(hm.static_waterfall_floors_excluded || 3555);
     var items = [
-      { label: "Kid-Safe Contextual (SuperAwesome)", sub: "COPPA-safe · n=" + fmtNum(saBids) + " bids (median $13.87)", value: safe, color: "#065f46" },
-      { label: "All Kids’ Game Bids (Mean)", sub: fmtNum(totalBids) + " real bids (" + fmtNum(floors) + " static floors excluded)", value: overall, color: "#111111" },
-      { label: "All Kids’ Game Bids (Median)", sub: "Typical clearing price · 91.9% Subway Surfers", value: median, color: "#565a5c" },
-      { label: "Gambling & Loan Remnant Bids", sub: "n=15 open-exchange bids (full ledger: n=347 gambling, $7.27 mean)", value: gamb, color: "#b71c1c" },
+      { label: "Kid-Safe Contextual (SuperAwesome)", sub: "Zero child tracking · n=" + fmtNum(saBids) + " (med $13.87)", value: safe, color: "#065f46" },
+      { label: "All Kids’ Game Bids (Mean CPM)", sub: fmtNum(totalBids) + " bids · med " + fmtUsd(median) + " · 91.9% Subway Surfers", value: overall, color: "#111111" },
+      { label: "Verified Gambling Ledger (Mean)", sub: "n=353 priced gambling bids (med $1.24)", value: 7.27, color: "#b45309" },
+      { label: "Gambling Open-Exchange Subsample", sub: "n=15 open-exchange bids (excl. 4 loan bids)", value: gamb, color: "#b71c1c" },
     ];
     var built = buildHorizontalBarsSvg(items, Math.max(safe, overall) * 1.15, function (v) {
       return fmtUsd(v) + " CPM";
@@ -335,7 +335,7 @@
     renderChartCard(el, {
       id: "chart-cpm-paradox",
       eyebrow: "The Kids’ Ad Economy · Real Auction Telemetry",
-      title: "Contextual kid-safe bids (~0.98× adjusted parity) outpay $0.76 gambling remnant fills",
+      title: "SuperAwesome contextual bids ($10.72, ~0.98× parity) vs. $6.27 all-bid and $7.27 gambling means",
       subtitle: "Average winning auction bid (USD CPM) across " + fmtNum(totalBids) + " real bids (" + fmtNum(floors) + " static floors excluded; Subway Surfers = 91.9% of all bids). SuperAwesome contextual bids (n=" + fmtNum(saBids) + ") achieve ~0.98× format- and scale-adjusted parity vs. behavioral tracking; $0.76 reflects the n=15 open-exchange gambling/loan subsample.",
       innerSvg: built.svg,
       svgHeight: built.height,
@@ -465,13 +465,13 @@
       },
       {
         label: "CO Install-Weighted Byte-Parity",
-        sub: "CO-eligible install share @ 100% wire parity (" + fmtNum(ov.apps_byte_verified_exhaustive || 1291) + " all-corpus apps byte-verified)",
+        sub: "CO install share @ wire parity (" + fmtNum(ov.apps_byte_verified_exhaustive || 1291) + " corpus)",
         value: Math.min(100, Number((prog && prog.co_coverage && prog.co_coverage.co_exposure_byte_parity_pct) || 63.5)),
         color: "#111111",
       },
       {
         label: "All-Corpus Deep COPPA Binary Audits",
-        sub: fmtNum(coppaDone) + " of " + fmtNum((prog && prog.co_coverage && prog.co_coverage.active_corpus_evaluated) || 6744) + " total evaluated apps (static SDK & flag audits)",
+        sub: fmtNum(coppaDone) + " of " + fmtNum((prog && prog.co_coverage && prog.co_coverage.active_corpus_evaluated) || 6744) + " evaluated apps (SDK audits)",
         value: Math.min(100, Math.round((coppaDone / Number((prog && prog.co_coverage && prog.co_coverage.active_corpus_evaluated) || 6744)) * 1000) / 10),
         color: "#8d7334",
       },

@@ -575,7 +575,8 @@
     var shownLimit = Math.min(cards.length, initialLimit);
     function renderEvSlice(lim) {
       var slice = cards.slice(0, lim);
-      var isParentMode = document.body.classList.contains("kl-parent-summary");
+      var _artEl = document.querySelector(".kl-story-article") || document.querySelector("main article");
+      var isParentMode = _artEl ? _artEl.classList.contains("kl-story-parent-mode") : (typeof currentViewMode !== "undefined" ? currentViewMode === "parent" : true);
       var displaySlice = slice;
       if (isParentMode && lim <= 12 && cards.length > lim) {
         var picked = [], seenPair = {}, seenApp = {};
@@ -983,7 +984,8 @@
         cachedStoriesDoc.stories.forEach(function (st) {
           var opt = document.createElement("option");
           opt.value = st.slug;
-          opt.textContent = "Story #" + st.story_number + " of " + cachedStoriesDoc.stories.length + ": " + (st.tab_label || st.headline || "").slice(0, 44);
+          var _shortT = ["", "AppLovin Switch", "Unity Flag Override", "AdMob Toddler Flags", "Big-3 Ad Buyers", "Gambling & Crypto", "Tracking & Dark UX"][st.story_number] || (st.tab_label || st.headline || "").slice(0, 26);
+          opt.textContent = "Story #" + st.story_number + ": " + _shortT;
           mobSel.appendChild(opt);
         });
         mobSel.addEventListener("change", function () { selectStoryBySlug(mobSel.value, false); });

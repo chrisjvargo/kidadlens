@@ -8603,8 +8603,8 @@ main.kl-page-main {
   font-size: 0.8rem;
   color: #475569;
 }
-body.kl-parent-summary #story-apps-table .kl-app-chip-pub code,
-body.kl-parent-summary .kl-parent-hide {
+.kl-story-parent-mode #story-apps-table .kl-app-chip-pub code,
+.kl-story-parent-mode .kl-parent-hide {
   display: none !important;
 }
 .kl-story-mobile-select-wrap {
@@ -8789,4 +8789,33 @@ body.kl-parent-summary .kl-parent-hide {
     max-width: 100% !important;
     overflow-x: hidden !important;
   }
+}
+
+
+.kl-parent-mode-banner, #story-parent-banner, .kl-story-summary-note {
+  display: none !important;
+}
+.kl-story-parent-mode .kl-exhibit-meta,
+.kl-story-parent-mode .kl-exhibit-trace {
+  display: none !important;
+}
+@media (max-width: 640px) {
+  .kl-story-overview-details, .kl-story-glance-bar {
+    display: none !important;
+  }
+  .kl-story-hero {
+    padding-top: 0.35rem !important;
+    padding-bottom: 0.45rem !important;
+  }
+  .kl-story-switcher-band {
+    padding: 0.25rem 0 !important;
+  }
+}
+
+.kl-methods-protocol-grid code,
+.kl-methods-protocol-grid a,
+.kl-methods-protocol-grid p,
+.kl-methods-protocol-grid li {
+  overflow-wrap: anywhere;
+  word-break: break-word;
 }

@@ -66452,6 +66452,16 @@
           "store_age_rating": "Everyone",
           "store_id": "com.udonistemple.magicalmixing",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Elevate - Brain Training Games",
+          "icon": "img/apps/store1k/android__com.wonder.webp",
+          "platform": "android",
+          "publisher": "The Mind Company",
+          "receipt_file": "android_com.wonder.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.wonder",
+          "verified_chains": 23
         }
       ],
       "blame_owner": "AppLovin Exchange & Google AdMob (shared with SDK v13 app)",
@@ -66497,7 +66507,7 @@
         "type_id": "social_shopping",
         "type_label": "Social & Shopping"
       },
-      "headline": "TikTok Shop (13+ Social & Shopping) in Find N Seek: Spy Hidden Object and Mystical Mixing",
+      "headline": "TikTok Shop (13+ Social & Shopping) in Find N Seek: Spy Hidden Object, Mystical Mixing, and 1 more",
       "image_path": "img/creatives/260c4903cbf27261788cfb6bba453a1723c51a7dc536ddbdf50d3d1dfe234b11.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -66515,17 +66525,17 @@
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
         "ad_format": "interstitial_mb",
-        "ad_unit_id": "ca-app-pub-6381704506941825/5578758330",
+        "ad_unit_id": "ca-app-pub-2373727518773651/1464229363",
         "cdn_host": "tpc.googlesyndication.com",
         "creative_id": "x",
         "creative_sha256": "260c4903cbf27261788cfb6bba453a1723c51a7dc536ddbdf50d3d1dfe234b11",
         "network_name": "GOOGLE_ADMOB_GMA",
-        "reproduced_utc": "2026-12-15T20:54:33Z",
-        "response_sha256": "7c1bee53da6e04491c22ed2ad4aacc8cbd1457277d45bf2d8401cfb6a62e4c3e",
+        "reproduced_utc": "2026-12-20T06:49:29Z",
+        "response_sha256": "e1bb2923180126fcaec968e422906d8c2f6b6b13d999704b7cdaea94a49dc93b",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Find N Seek: Spy Hidden Object and Mystical Mixing ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: Find N Seek: Spy Hidden Object and Mystical Mixing (CrazyLabs LTD, Joymaster Puzzle Game Studio; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "whats_broken": "Find N Seek: Spy Hidden Object, Mystical Mixing, and 1 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: Find N Seek: Spy Hidden Object, Mystical Mixing, and 1 more (CrazyLabs LTD, Joymaster Puzzle Game Studio; AppLovin SDK v13) · Advertiser: TikTok Shop",
       "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Google AdMob won TikTok Shop."
     },
     {
@@ -68519,7 +68529,7 @@
       "why_it_happened": "Decrypted traffic shows Subway Surfers, City Firefighter Heroes 3D, and 2 more routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
     }
   ],
-  "generated_utc": "2026-12-20T06:26:59Z",
+  "generated_utc": "2026-12-20T07:07:01Z",
   "policy": "verify_it_or_out_byte_for_byte",
   "schema": "kidadlens-reconciled-public-cards/2",
   "summary": {

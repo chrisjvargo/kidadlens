@@ -122,14 +122,7 @@
       if (receipt) {
         receipt.hidden = false;
         receipt.innerHTML = '<div class="kl-receipt-eyebrow" style="color:#b71c1c;">Almost Ready</div><p style="margin:0.3rem 0 0;">Please ' + esc(errs.join("; ")) + '.</p>';
-        var editBtn = document.getElementById("kl-edit-static-tip");
-      if (editBtn) {
-        editBtn.onclick = function () {
-          receipt.hidden = true;
-          form.scrollIntoView({ behavior: "smooth", block: "start" });
-        };
-      }
-      receipt.scrollIntoView({ behavior: "smooth", block: "nearest" });
+        receipt.scrollIntoView({ behavior: "smooth", block: "nearest" });
       }
       return;
     }
@@ -171,6 +164,14 @@
               copyBtn.textContent = "Copied! Paste into Gmail or Outlook";
             });
           }
+        };
+      }
+      var editBtn = document.getElementById("kl-edit-static-tip");
+      if (editBtn) {
+        editBtn.onclick = function () {
+          receipt.hidden = true;
+          form.reset();
+          form.scrollIntoView({ behavior: "smooth", block: "start" });
         };
       }
       receipt.scrollIntoView({ behavior: "smooth", block: "nearest" });
