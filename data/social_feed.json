@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-social-feed/1",
-  "generated_utc": "2026-12-19T22:19:32Z",
+  "generated_utc": "2026-12-20T00:39:14Z",
   "platforms": [
     {
       "id": "tiktok",
@@ -14,17 +14,90 @@
       "label": "Instagram",
       "age_band": "13+",
       "account_label": "CU Boulder lab research account",
-      "status": "code observations published; feed observation pending"
+      "status": "observations published"
     }
   ],
   "summary": {
-    "ads_seen": 0,
+    "ads_seen": 6,
     "replay_fills": 0,
-    "unique_advertisers": 0,
-    "categories": 0,
+    "unique_advertisers": 3,
+    "categories": 2,
     "code_findings": 2
   },
-  "cards": [],
+  "cards": [
+    {
+      "card_id": "soccard_fc1ea06acf5f82",
+      "platform": "instagram",
+      "brand": "modelousa",
+      "category_id": "alcohol",
+      "image_path": "img/social/fc1ea06acf5f82ee4231573da8f9689efdc9dde01117a4bd8359c586dcafcfa1.jpg",
+      "tier": "social:account-natural",
+      "seen_at": "2026-12-20T00:36:07+00:00",
+      "apps": [
+        "Instagram"
+      ]
+    },
+    {
+      "card_id": "soccard_ba26e90bc5d766",
+      "platform": "instagram",
+      "brand": "modelousa",
+      "category_id": "other",
+      "image_path": "img/social/ba26e90bc5d766f42c13e4f9bfd2f410f8eac376430f6ab04c33983234fa8e1e.jpg",
+      "tier": "social:account-natural",
+      "seen_at": "2026-12-20T00:36:14+00:00",
+      "apps": [
+        "Instagram"
+      ]
+    },
+    {
+      "card_id": "soccard_ca01acaafe7b2e",
+      "platform": "instagram",
+      "brand": "modelousa",
+      "category_id": "other",
+      "image_path": "img/social/ca01acaafe7b2eaaebd3d1f5334687c2cab7027fd268ba858df63833dbe41669.jpg",
+      "tier": "social:account-natural",
+      "seen_at": "2026-12-20T00:36:14+00:00",
+      "apps": [
+        "Instagram"
+      ]
+    },
+    {
+      "card_id": "soccard_e764244cca312c",
+      "platform": "instagram",
+      "brand": "modelousa",
+      "category_id": "other",
+      "image_path": "img/social/e764244cca312c9f245218ade6534ae86a7e9ff4b664d021407899f5421b1b48.jpg",
+      "tier": "social:account-natural",
+      "seen_at": "2026-12-20T00:36:07+00:00",
+      "apps": [
+        "Instagram"
+      ]
+    },
+    {
+      "card_id": "soccard_99bc7aa1f6200f",
+      "platform": "instagram",
+      "brand": "natgeo",
+      "category_id": "other",
+      "image_path": "img/social/99bc7aa1f6200f74a9ac9a43945e9c0f2c5445759b0e0268d49b904505c0e935.jpg",
+      "tier": "social:account-natural",
+      "seen_at": "2026-12-20T00:36:14+00:00",
+      "apps": [
+        "Instagram"
+      ]
+    },
+    {
+      "card_id": "soccard_2a98b8f4b61e12",
+      "platform": "instagram",
+      "brand": "target",
+      "category_id": "other",
+      "image_path": "img/social/2a98b8f4b61e123a63e400305f9e2e115695d0f134931303fc9643cf386526d7.jpg",
+      "tier": "social:account-natural",
+      "seen_at": "2026-12-20T00:36:14+00:00",
+      "apps": [
+        "Instagram"
+      ]
+    }
+  ],
   "code_findings": [
     {
       "cls": "FP_KI004_META_AN_NO_CHILD_FLAG",
@@ -47,17 +120,12 @@
     {
       "platform": "tiktok",
       "surface": "in-feed ad creatives",
-      "statement": "No verified ad creatives observed inside TikTok on the CU Boulder lab research account — a measured zero from 19 lab-account sessions and 3576 ad-call rows scanned so far. A zero is evidence, not a clean verdict."
-    },
-    {
-      "platform": "instagram",
-      "surface": "in-feed ad creatives",
-      "statement": "No verified ad creatives observed inside Instagram on the CU Boulder lab research account — a measured zero from 19 lab-account sessions and 3576 ad-call rows scanned so far. A zero is evidence, not a clean verdict."
+      "statement": "No verified ad creatives observed inside TikTok on the CU Boulder lab research account — a measured zero from 22 lab-account sessions and 4140 ad-call rows scanned so far. A zero is evidence, not a clean verdict."
     },
     {
       "platform": "both",
       "surface": "reproduced ad calls",
-      "statement": "No duplicated ad calls have been reproduced yet from 19 lab-account sessions and 3576 ad-call rows scanned so far. Any future row will read 'reproduced request, not a child impression'."
+      "statement": "No duplicated ad calls have been reproduced yet from 22 lab-account sessions and 4140 ad-call rows scanned so far. Any future row will read 'reproduced request, not a child impression'."
     }
   ],
   "labels": {
@@ -81,7 +149,7 @@
     "platforms_heading": "Platforms under lab study",
     "chart_eyebrow": "Aggregate only",
     "chart_title": "Ad categories observed on the lab research account",
-    "chart_headline": "No ad categories observed yet — every count below is a measured zero, not a clean verdict.",
+    "chart_headline": "Other flagged ads lead: 5 of 6 ads observed on the lab research account fall in that category.",
     "chart_source": "Source: KidAdLens, University of Colorado Boulder (CMDI / APRD) · Lab research account observations.",
     "chart_footer": "Source: KidAdLens, University of Colorado Boulder (CMDI / APRD) · No individual impression data.",
     "cards_heading": "Ads observed on the lab research account",
@@ -95,16 +163,16 @@
   },
   "sources": {
     "coverage": {
-      "sessions": 19,
-      "flows_scanned": 3576,
-      "frames_captured": 123,
-      "frames_vlm_screened": 64,
-      "clips_captured": 8,
-      "tls_pinned_rejects": 1097,
-      "ui_sponsored_cues": 0
+      "sessions": 22,
+      "flows_scanned": 4140,
+      "frames_captured": 281,
+      "frames_vlm_screened": 235,
+      "clips_captured": 16,
+      "tls_pinned_rejects": 1102,
+      "ui_sponsored_cues": 2
     },
     "inputs_present": {
-      "social_creative_cards": false,
+      "social_creative_cards": true,
       "social_corroborated_positives": true,
       "deep_coppa_code_findings": true,
       "social_capture_ledger": true
