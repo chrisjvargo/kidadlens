@@ -84,7 +84,7 @@
     var host = document.getElementById("pod-scope-note");
     if (!host) return;
     host.textContent = "";
-    host.appendChild(el("p", "kl-pod-scope", "We downloaded kids’ and co-listen podcast episodes from Colorado and checked every audio ad inserted into the stream. Dedicated kids’ shows had 0 high-harm adult ads; all 26 alcohol, gambling, and nicotine ads ran on co-listen news and true-crime shows."));
+    host.appendChild(el("p", "kl-pod-scope", "We downloaded kids’ and co-listen podcast episodes from Colorado and checked every audio ad inserted into the stream. Dedicated kids’ shows had 0 high-harm adult ads; all 26 high-harm adult ads (9 gambling/sportsbooks, 8 Rx pharma/telehealth, 8 alcohol, 1 mature) ran on family co-listen shows (True Crime, Politics, Daily News, and 1 co-listen parenting show)."));
     var det = document.createElement("details");
     det.className = "kl-mt-1";
     var sum = document.createElement("summary");
@@ -410,7 +410,7 @@
       tr.appendChild(el("td", null, vendors.length ? vendors.join(", ") : (r.feed_host || "—")));
       tr.appendChild(el("td", null, fmtNum(r.pulls_count)));
       tr.appendChild(el("td", null, r.hop_count_max > 0 ? String(r.hop_count_max) : "—"));
-      tr.appendChild(el("td", null, r.dynamic_splice_confirmed ? "Confirmed" : (r.pulls_count > 0 ? "Static / Same bytes" : "Pending")));
+      tr.appendChild(el("td", null, r.dynamic_splice_confirmed ? "Confirmed" : (r.pulls_count > 0 ? "Same Audio Across Downloads" : "Pending")));
       tr.appendChild(el("td", null, r.pulls_count > 0 ? fmtNum(r.ads_verified_count) : "Pending"));
       tbody.appendChild(tr);
     });

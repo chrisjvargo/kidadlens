@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-public-dataset/kidadlens_social_observations/1",
-  "generated_utc": "2026-12-20T03:47:28Z",
+  "generated_utc": "2026-12-20T04:50:23Z",
   "privacy_boundary": "No individual impression data are released. Like Pew Research Center's public-use files, KidAdLens withholds raw impression logs, device traces, and personally identifiable records—publishing only verified aggregate app-, creative-, network-, and auction-level datasets ready for independent replication.",
   "source": "KidAdLens — University of Colorado Boulder (CMDI / APRD)",
   "license": "CC BY 4.0 (Creative Commons Attribution 4.0 International)",
@@ -13,6 +13,9 @@
     "status",
     "verified_ads_observed",
     "code_findings_count",
+    "platform_sessions",
+    "platform_flows_scanned",
+    "platform_frames_screened",
     "lab_sessions_corpus_total",
     "network_flows_logged_corpus_total",
     "frames_vlm_screened_corpus_total",
@@ -26,10 +29,13 @@
       "status": "code observations published; feed observation pending",
       "verified_ads_observed": 0,
       "code_findings_count": 1,
-      "lab_sessions_corpus_total": 23,
-      "network_flows_logged_corpus_total": 4329,
-      "frames_vlm_screened_corpus_total": 235,
-      "generated_utc": "2026-12-20T03:27:44Z"
+      "platform_sessions": 0,
+      "platform_flows_scanned": 0,
+      "platform_frames_screened": 0,
+      "lab_sessions_corpus_total": 24,
+      "network_flows_logged_corpus_total": 4499,
+      "frames_vlm_screened_corpus_total": 254,
+      "generated_utc": "2026-12-20T04:40:58Z"
     },
     {
       "platform": "instagram",
@@ -38,10 +44,13 @@
       "status": "observations published",
       "verified_ads_observed": 3,
       "code_findings_count": 1,
-      "lab_sessions_corpus_total": 23,
-      "network_flows_logged_corpus_total": 4329,
-      "frames_vlm_screened_corpus_total": 235,
-      "generated_utc": "2026-12-20T03:27:44Z"
+      "platform_sessions": 24,
+      "platform_flows_scanned": 4499,
+      "platform_frames_screened": 254,
+      "lab_sessions_corpus_total": 24,
+      "network_flows_logged_corpus_total": 4499,
+      "frames_vlm_screened_corpus_total": 254,
+      "generated_utc": "2026-12-20T04:40:58Z"
     }
   ]
 }

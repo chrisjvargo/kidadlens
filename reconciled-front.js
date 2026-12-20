@@ -198,22 +198,22 @@
 
           '<dl class="kl-spec-grid">' +
             '<div class="kl-spec-row is-fault">' +
-              '<dt>Broken</dt>' +
+              '<dt>What failed</dt>' +
               '<dd><span class="kl-fault-dot" aria-hidden="true"></span>' + esc(fail.short_label) + '</dd>' +
             '</div>' +
             '<div class="kl-spec-row">' +
-              '<dt>Blame</dt>' +
+              '<dt>Who served it</dt>' +
               '<dd>' + esc(fail.responsible_short) + '</dd>' +
             '</div>' +
             '<div class="kl-spec-row">' +
-              '<dt>Route</dt>' +
+              '<dt>Ad path</dt>' +
               '<dd class="kl-route-chain">' + routeHtml + '</dd>' +
             '</div>' +
           '</dl>' +
 
           '<div class="kl-card-actions">' +
             '<a class="kl-action-link is-trace" href="network.html?card=' + encodeURIComponent(c.card_id) + '">Trace chain \u2192</a>' +
-            (fail.story_slug ? '<a class="kl-action-link is-story" href="' + issueHref + '">Story #1 \u2192</a>' : '') +
+            (fail.story_slug ? '<a class="kl-action-link is-story" href="' + issueHref + '">Story #' + (String(fail.known_issue_id || '').replace(/^KI-0*/i, '') || '1') + ' \u2192</a>' : '') +
             '<button type="button" class="kl-share-toggle" data-share-card="' + esc(c.card_id) + '" data-share-url="' + esc(cardShareUrl) + '" data-share-title="' + esc(c.headline || adv.brand) + '">Share</button>' +
           '</div>' +
           '<div class="kl-card-share-slot" id="share-slot-' + esc(c.card_id) + '" hidden></div>' +

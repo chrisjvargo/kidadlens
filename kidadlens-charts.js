@@ -253,8 +253,8 @@
   function buildHorizontalBarsSvg(items, maxVal, formatVal) {
     var font = "'Roboto', 'Helvetica Neue', Helvetica, Arial, sans-serif";
     var labelX = 28;
-    var barX = 278;
-    var barMaxW = 425;
+    var barX = 335;
+    var barMaxW = 365;
     var rowH = 44;
     var topPad = 14;
     var parts = [];
@@ -314,25 +314,29 @@
 
   function renderCpmParadox(el, econ) {
     var hm = (econ && econ.headline_metrics) || {};
-    var safe = Number(hm.child_safe_superawesome_avg_cpm_usd || 10.72);
+    var nets = (econ && econ.by_network) || [];
+    var saNet = nets.find(function (n) { return String(n.network || "").toLowerCase().indexOf("superawesome") >= 0; }) || {};
+    var saBids = Number(saNet.bid_count || 155);
+    var safe = Number(hm.child_safe_superawesome_avg_cpm_usd || saNet.avg_cpm_usd || 10.72);
     var overall = Number(hm.overall_avg_cpm_usd || 6.27);
     var median = Number(hm.overall_median_cpm_usd || 4.55);
     var gamb = Number(hm.gambling_advertiser_avg_cpm_usd || 0.76);
-    var mult = gamb > 0 ? Math.max(1, Math.round(safe / gamb)) : 14;
+    var totalBids = Number(hm.total_real_bids_analyzed || 1030);
+    var floors = Number(hm.static_waterfall_floors_excluded || 3555);
     var items = [
-      { label: "Kid-Safe Contextual (SuperAwesome)", sub: "COPPA-safe · n=15 bids (91.9% Subway Surfers)", value: safe, color: "#065f46" },
-      { label: "All Measured Kids’ Game Bids (Avg)", sub: fmtNum(hm.total_real_bids_analyzed || 1030) + " real bids · waterfall floors excluded", value: overall, color: "#111111" },
-      { label: "All Measured Kids’ Game Bids (Median)", sub: "Typical clearing price per 1,000 views", value: median, color: "#565a5c" },
-      { label: "Gambling & Loan Ads in Kids’ Games", sub: "n=353 bids · unguarded remnant slots", value: gamb, color: "#b71c1c" },
+      { label: "Kid-Safe Contextual (SuperAwesome)", sub: "COPPA-safe · n=" + fmtNum(saBids) + " bids (median $13.87)", value: safe, color: "#065f46" },
+      { label: "All Kids’ Game Bids (Mean)", sub: fmtNum(totalBids) + " real bids (" + fmtNum(floors) + " static floors excluded)", value: overall, color: "#111111" },
+      { label: "All Kids’ Game Bids (Median)", sub: "Typical clearing price · 91.9% Subway Surfers", value: median, color: "#565a5c" },
+      { label: "Gambling & Loan Remnant Bids", sub: "n=15 open-exchange bids (vs. 350+ gambling cards)", value: gamb, color: "#b71c1c" },
     ];
-    var built = buildHorizontalBarsSvg(items, Math.max(safe, overall) * 1.12, function (v) {
+    var built = buildHorizontalBarsSvg(items, Math.max(safe, overall) * 1.15, function (v) {
       return fmtUsd(v) + " CPM";
     });
     renderChartCard(el, {
       id: "chart-cpm-paradox",
       eyebrow: "The Kids’ Ad Economy · Real Auction Telemetry",
-      title: "Contextual kid-safe bids (~0.98× adjusted parity) outpay $0.76 gambling fills",
-      subtitle: "Average winning auction bid (USD CPM) across 1,030 real kids’ game bids (3,555 static waterfall floors excluded). SuperAwesome contextual sample is small (n=15; 91.9% Subway Surfers); format-adjusted parity vs. behavioral tracking is ~0.98×.",
+      title: "Contextual kid-safe bids (~0.98× adjusted parity) outpay $0.76 gambling remnant fills",
+      subtitle: "Average winning auction bid (USD CPM) across " + fmtNum(totalBids) + " real bids (" + fmtNum(floors) + " static floors excluded; Subway Surfers = 91.9% of all bids). SuperAwesome contextual bids (n=" + fmtNum(saBids) + ") achieve ~0.98× format- and scale-adjusted parity vs. behavioral tracking; $0.76 reflects the n=15 open-exchange gambling/loan subsample.",
       innerSvg: built.svg,
       svgHeight: built.height,
       csvHeaders: ["segment", "detail", "cpm_usd"],
@@ -371,19 +375,19 @@
       },
     ];
     var built = buildHorizontalBarsSvg(items, Math.max(ignored, override, appOff) * 1.15, function (v) {
-      return v + " paths (" + Math.round((v / total) * 100) + "%)";
+      return fmtNum(v) + " paths (" + ((v / total) * 100).toFixed(1) + "%)";
     });
     var ignPct = Math.round((ignored / total) * 100);
     renderChartCard(el, {
       id: "chart-failure-modes",
       eyebrow: "COPPA Signal Forensics · Verified Fault Breakdown",
       title: "AppLovin’s missing child-safety switch drives " + ignPct + "% of verified bad-ad paths",
-      subtitle: "Verified ad delivery paths (" + total + " total) grouped by where child protection broke.",
+      subtitle: "Verified ad delivery paths (" + fmtNum(total) + " total) grouped by where child protection broke.",
       innerSvg: built.svg,
       svgHeight: built.height,
       csvHeaders: ["failure_mechanism", "context", "verified_paths", "share_pct"],
       csvRows: items.map(function (i) {
-        return [i.label, i.sub, i.value, Math.round((i.value / total) * 100)];
+        return [i.label, i.sub, i.value, Number(((i.value / total) * 100).toFixed(1))];
       }),
     });
   }
@@ -394,43 +398,47 @@
     var ap = st.apple_app_store || {};
     var items = [
       {
-        label: "Google Play — Install-Weighted Share Scored",
-        sub: fmtNum(gp.apps_scored || 150) + " of " + fmtNum(gp.apps_total || 494) + " core Android games scored",
-        value: Number(gp.scored_audience_pct || 86.2),
+        label: "Google Play — Reach Share Scored",
+        sub: fmtNum(gp.apps_scored || 427) + " of " + fmtNum(gp.apps_total || 490) + " core Android games (install-weighted)",
+        value: Number(gp.scored_audience_pct || 99.2),
+        unit: "pct",
         color: "#111111",
       },
       {
-        label: "Apple App Store — Rating-Weighted Share Scored",
-        sub: fmtNum(ap.apps_scored || 196) + " of " + fmtNum(ap.apps_total || 324) + " core iOS games scored",
-        value: Number(ap.scored_audience_pct || 78.1),
+        label: "Apple App Store — Reach Share Scored",
+        sub: fmtNum(ap.apps_scored || 140) + " of " + fmtNum(ap.apps_total || 305) + " core iOS games (rating-weighted)",
+        value: Number(ap.scored_audience_pct || 86.0),
+        unit: "pct",
         color: "#565a5c",
       },
       {
-        label: "Google Play — Weighted Safety Score",
-        sub: fmtNum(gp.coppa_flagged_apps || 117) + " apps with privacy flags · " + fmtNum(gp.confirmed_harmful_apps || 3) + " confirmed harmful",
-        value: Number(gp.audience_weighted_score || 44),
+        label: "Google Play — Safety Score",
+        sub: fmtNum(gp.coppa_flagged_apps || 189) + " privacy flags · " + fmtNum(gp.confirmed_harmful_apps || 22) + " confirmed harmful",
+        value: Number(gp.audience_weighted_score || 53),
+        unit: "score",
         color: "#8d7334",
       },
       {
-        label: "Apple App Store — Weighted Safety Score",
-        sub: fmtNum(ap.coppa_flagged_apps || 195) + " apps with privacy flags · " + fmtNum(ap.confirmed_harmful_apps || 8) + " confirmed harmful",
-        value: Number(ap.audience_weighted_score || 49),
-        color: "#0277bd",
+        label: "Apple App Store — Safety Score",
+        sub: fmtNum(ap.coppa_flagged_apps || 97) + " privacy flags · " + fmtNum(ap.confirmed_harmful_apps || 11) + " confirmed harmful",
+        value: Number(ap.audience_weighted_score || 61),
+        unit: "score",
+        color: "#b71c1c",
       },
     ];
     var built = buildHorizontalBarsSvg(items, 100, function (v, it) {
-      return it.label.indexOf("Score") >= 0 ? v + " / 100" : v.toFixed(1) + "%";
+      return it.unit === "score" ? (Math.round(v) + " / 100") : (v.toFixed(1) + "%");
     });
     renderChartCard(el, {
       id: "chart-store-comparison",
-      eyebrow: "App Store Ecosystem Health · Google Play vs. Apple",
-      title: "Audited kids’ app safety scores: Google Play " + Number(gp.audience_weighted_score || 53) + "/100 (weighted) · Apple " + Number(ap.audience_weighted_score || 61) + "/100 (weighted)",
-      subtitle: "Share of kids-eligible apps scored so far (17 adult 17+ titles excluded). Weighting units differ by store: Google Play installs est. vs. Apple rating counts.",
+      eyebrow: "App Store Ecosystem Health · Reach-Weighted Scores",
+      title: "Google Play (" + Math.round(Number(gp.audience_weighted_score || 53)) + "/100) vs. Apple App Store (" + Math.round(Number(ap.audience_weighted_score || 61)) + "/100)",
+      subtitle: "Reach-weighted safety scores (0–100) and share of store audience reach scored (%). Android uses install estimates; iOS uses public rating counts (never pooled raw).",
       innerSvg: built.svg,
       svgHeight: built.height,
-      csvHeaders: ["metric", "detail", "value"],
+      csvHeaders: ["store_metric", "detail", "value", "unit"],
       csvRows: items.map(function (i) {
-        return [i.label, i.sub, i.value];
+        return [i.label, i.sub, i.unit === "score" ? Math.round(i.value) : Number(i.value.toFixed(1)), i.unit === "score" ? "score_0_100" : "percent"];
       }),
     });
   }
@@ -907,34 +915,41 @@
   }
 
   function renderFrontierDeceptiveUx(el, fr) {
-    if (!fr || !fr.deceptive_ad_ux) return;
-    var ux = fr.deceptive_ad_ux;
-    var rows = ux.by_event_type || ux.rows || [];
+    var ux = fr && (fr.deceptive_ux_expansion || fr.deceptive_ad_ux);
+    if (!ux) return;
+    var rows = ux.detail_rows || ux.by_event_type || ux.rows || [];
     if (!rows.length) return;
     var plainMap = {
       ad_stacking_overlap: "Stacked overlapping ad frames",
       invisible_click_shield: "Invisible click-trap overlay",
+      microscopic_or_hidden_close: "Tiny (<24dp) or hidden close button",
       tiny_close_target: "Tiny (<24dp) or hidden close button",
-      background_ad_timer: "Hidden background ad timer",
-      popunder_tabunder: "Hidden pop-under or tab-under",
-      forced_redirect: "Forced app-store redirect",
-      pixel_stuffed_iframe: "Hidden 1×1 ad frame",
-      auto_refresh_loop: "Rapid auto-refresh ad loop",
-      fullscreen_unclosable: "Unclosable full-screen ad",
+      pixel_stuffing_ad_iframe: "Hidden 1×1 pixel ad iframe",
+      popunder_window_blur: "Pop-under window / focus hijack",
+      backstack_activity_popunder: "Back-stack ad pop-under",
+      hidden_background_webview: "Hidden background ad WebView",
+      zero_gesture_redirect: "Auto app-store redirect (no tap)",
+      obscured_skip_button: "Obscured video Skip control",
+      mraid_custom_close_trap: "MRAID custom close trap",
+      wasm_evasion_in_ad: "WebAssembly ad-loader evasion",
     };
     var grouped = {};
     var order = [];
     rows.forEach(function (r) {
-      var plane = String(r.plane || "unknown");
+      var planeRaw = String(r.plane || (Array.isArray(r.planes) && r.planes.length === 1 ? r.planes[0] : (Array.isArray(r.planes) && r.planes.every(function (p) { return p.indexOf("web") >= 0; }) ? "web_all" : (Array.isArray(r.planes) && r.planes.indexOf("web_kids_developer") >= 0 ? "web_all" : "mixed"))));
+      var tierRaw = String(r.evidence_tier || r.verification_tier || (Number(r.verified_events || 0) > 0 ? "verified" : "static"));
+      if (tierRaw === "static_indicator" && ux.detail_rows && ux.detail_rows.length) {
+        if (Number(r.events_count || r.count || 0) < 5) return;
+      }
       var et = String(r.event_type || r.label || "other");
-      var key = plane + "::" + et;
-      var cnt = Number(r.count || r.events || r.verified_count || 0);
+      var cnt = Number(r.events_count != null ? r.events_count : (r.verified_events != null ? r.verified_events : (r.count || r.events || 0)));
       if (cnt <= 0) return;
+      var pGroup = planeRaw === "in_app_mobile" ? "In-App Kids’ Games" : (planeRaw.indexOf("web") >= 0 ? "Web Companion / Developer Sites" : "Web & Mobile Probes");
+      var key = pGroup + "::" + et;
       if (!grouped[key]) {
-        var pShort = plane.indexOf("mobile") >= 0 ? "In-App Kids’ Games" : (plane.indexOf("kids") >= 0 ? "Kids’ Web Companion" : "Web Benchmark");
         var lbl = plainMap[et] || String(r.event_label || et).replace(/_/g, " ");
-        if (lbl.length > 34) lbl = lbl.slice(0, 31).replace(/\s+\S*$/, "") + "…";
-        grouped[key] = { label: lbl, plane: pShort, tier: String(r.verification_tier || "runtime"), value: 0 };
+        if (lbl.length > 36) lbl = lbl.slice(0, 33).replace(/\s+\S*$/, "") + "…";
+        grouped[key] = { label: lbl, plane: pGroup, tier: tierRaw, value: 0 };
         order.push(key);
       }
       grouped[key].value += cnt;
@@ -943,14 +958,14 @@
       var g = grouped[k];
       return {
         label: g.label,
-        sub: g.plane + (g.tier.indexOf("static") >= 0 ? " · static check" : " · runtime verified"),
+        sub: g.plane + (g.tier.indexOf("static") >= 0 ? " · static check" : " · runtime / DOM verified"),
         value: g.value,
         color: g.plane === "In-App Kids’ Games" ? "#b42318" : "#0277bd",
       };
-    }).sort(function (a, b) { return b.value - a.value; }).slice(0, 8);
+    }).sort(function (a, b) { return b.value - a.value; }).slice(0, 7);
     if (!items.length) return;
     var maxV = Math.max.apply(null, items.map(function (i) { return i.value; }).concat([1]));
-    var rowH = 52, topPad = 18, barX = 305, barMaxW = 390;
+    var rowH = 52, topPad = 18, barX = 335, barMaxW = 355;
     var svgH = topPad + items.length * rowH + 14;
     var parts = [];
     items.forEach(function (it, idx) {
@@ -966,7 +981,7 @@
       id: "chart-frontier-deceptive-ux",
       eyebrow: "Deceptive Ad Behavior · Strictly Separated by Plane",
       title: "Verified deceptive ad layouts, click traps, and pop-unders",
-      subtitle: "Red = In-App Kids’ Games; Blue = Web Benchmark / Companion probes (never pooled across planes).",
+      subtitle: "Red = In-App Mobile Kids’ Games (stacked ad frames, tiny close buttons, back-stack pop-unders); Blue = Web Developer & Companion Sites (invisible click shields, 1×1 pixel iframes). Never pooled across planes.",
       innerSvg: parts.join(""),
       svgHeight: svgH,
       csvHeaders: ["pattern", "plane_and_tier", "events"],

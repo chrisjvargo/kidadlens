@@ -88,45 +88,66 @@
     });
   }
 
+  function selectedLabel(id, fallback) {
+    var el = document.getElementById(id);
+    if (!el) return fallback || "(unspecified)";
+    var val = (el.value || "").trim();
+    if (!val) return "";
+    if (el.options && el.selectedIndex >= 0) {
+      return (el.options[el.selectedIndex].text || val).trim();
+    }
+    return val;
+  }
+
   form.addEventListener("submit", function (ev) {
     ev.preventDefault();
     var appName = ((document.getElementById("tip-app-name") || {}).value || "").trim();
-    var platform = ((document.getElementById("tip-platform") || {}).value || "").trim();
-    var harm = ((document.getElementById("tip-category") || document.getElementById("tip-harm") || {}).value || "").trim();
+    var platformRaw = ((document.getElementById("tip-platform") || {}).value || "").trim();
+    var platform = selectedLabel("tip-platform", platformRaw);
+    var catEl = document.getElementById("tip-category") || document.getElementById("tip-harm");
+    var harmRaw = ((catEl || {}).value || "").trim();
+    var harm = catEl && catEl.options && catEl.selectedIndex >= 0 ? (catEl.options[catEl.selectedIndex].text || harmRaw).trim() : harmRaw;
     var adv = ((document.getElementById("tip-advertiser") || {}).value || "").trim();
     var desc = ((document.getElementById("tip-description") || {}).value || "").trim();
     var email = ((document.getElementById("tip-email") || {}).value || "").trim();
+    var hasFile = !!(scrubbedBlobUrl || (fileInput && fileInput.files && fileInput.files.length > 0));
     var screenOk = (document.getElementById("tip-screen-only") || {}).checked;
-    if (!screenOk) {
+    var errs = [];
+    if (!appName) errs.push("enter the app or game name");
+    if (!platformRaw) errs.push("choose a device or platform");
+    if (!harmRaw) errs.push("pick the type of ad you saw");
+    if (desc.length < 5) errs.push("add a short description of what happened");
+    if (hasFile && !screenOk) errs.push("check the box confirming your screenshot shows only a device screen and no photos of children");
+    if (errs.length) {
       if (receipt) {
         receipt.hidden = false;
-        receipt.innerHTML = '<div class="kl-receipt-eyebrow" style="color:#b71c1c;">Confirmation Needed</div><p style="margin:0.3rem 0 0;">Please check the confirmation box above to verify your screenshot shows only a device screen and no photos of children.</p>';
+        receipt.innerHTML = '<div class="kl-receipt-eyebrow" style="color:#b71c1c;">Almost Ready</div><p style="margin:0.3rem 0 0;">Please ' + esc(errs.join("; ")) + '.</p>';
         receipt.scrollIntoView({ behavior: "smooth", block: "nearest" });
       }
-      var chk = document.getElementById("tip-screen-only");
-      if (chk) chk.focus();
       return;
     }
-    var subj = "KidAdLens Parent Report: " + (appName || "Kids App Ad");
+    var subj = "KidAdLens Parent Report: " + appName;
     var lines = [
-      "App / Game Name: " + (appName || "(unspecified)"),
+      "App / Game Name: " + appName,
       "Device / Platform: " + (platform || "(unspecified)"),
       "Ad Category: " + (harm || "(unspecified)"),
       "Advertiser / Brand Seen: " + (adv || "(unspecified)"),
       "Reporter Contact (optional): " + (email || "Anonymous (or reply-to from email)"),
     ];
-    if (scrubbedName) lines.push("EXIF-Scrubbed Screenshot Ready to Attach: " + scrubbedName);
-    lines.push("", "What Happened:", desc || "(add details here)");
-    lines.push("", "Note: Attach device screenshots ONLY (never photos of children).");
+    if (scrubbedName) lines.push("EXIF-Scrubbed Screenshot to Attach: " + scrubbedName);
+    lines.push("", "What Happened:", desc);
+    lines.push("", "Reminder: Please attach device screenshots ONLY (never photos of children).");
     var body = lines.join("\n");
     var mailHref = "mailto:kidadlens@colorado.edu?subject=" + encodeURIComponent(subj) + "&body=" + encodeURIComponent(body);
     if (receipt) {
       receipt.hidden = false;
       receipt.innerHTML =
-        '<div class="kl-receipt-eyebrow" style="color:var(--accent-green);">Ready to Send · Zero Account or GitHub Login Needed</div>' +
+        '<div class="kl-receipt-eyebrow" style="color:var(--accent-green);">Ready to Send · Zero Account Required</div>' +
         '<h2 style="margin:0.25rem 0 0.5rem;">Send Your Pre-Filled Report to CU Boulder</h2>' +
-        '<p style="color:var(--ink-muted);margin:0 0 0.85rem;">Because this public mirror is static, submitting creates a ready-to-send email draft to <strong>kidadlens@colorado.edu</strong>. ' +
-        (scrubbedBlobUrl ? 'Your screenshot has been <strong>EXIF/GPS-scrubbed right in your browser</strong> — download the clean PNG below and attach it to your email.' : 'No account required.') + '</p>' +
+        '<p style="color:var(--ink-muted);margin:0 0 0.85rem;">' +
+        (scrubbedBlobUrl
+          ? '<strong>2 quick steps:</strong> (1) Download your privacy-scrubbed PNG below (EXIF &amp; GPS stripped in your browser), then (2) click <em>Open Pre-Filled Email</em> and attach that PNG — email apps do not auto-attach files.'
+          : 'Your report is formatted and ready to email directly to <strong>kidadlens@colorado.edu</strong> — no account or login required.') + '</p>' +
         '<pre id="kl-static-tip-preview" style="white-space:pre-wrap;background:#f7f6f2;border:1px solid #ddd;padding:0.75rem;border-radius:4px;font-size:0.82rem;margin:0 0 0.9rem;">' + esc(body) + '</pre>' +
         '<div style="display:flex;flex-wrap:wrap;gap:0.6rem;">' +
           '<a class="kl-btn-primary" href="' + esc(mailHref) + '">Open Pre-Filled Email to kidadlens@colorado.edu →</a>' +

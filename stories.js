@@ -1054,7 +1054,7 @@
     try {
       var qs = new URLSearchParams(window.location.search);
       var h = (window.location.hash || "").toLowerCase();
-      if (qs.get("view") === "full" || h === "#researcher-addendum") {
+      if (qs.get("view") === "full" || qs.get("view") === "proof" || h === "#researcher-addendum") {
         applyViewMode("full");
       } else {
         applyViewMode("parent");

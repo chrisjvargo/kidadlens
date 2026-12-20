@@ -133,16 +133,20 @@
           <p class="kl-muted">Snapshot version: <strong id="ds-version-tag">v2026-12-20</strong> · Full 64-character SHA-256 digests in <a href="datasets/manifest.json"><code>datasets/manifest.json</code></a> · Complete column dictionary in <a href="datasets/kidadlens_codebook.md"><code>kidadlens_codebook.md</code></a>.</p>
         </div>
         <p class="kl-citation-apa"><strong>APA 7:</strong> Vargo, C. J., &amp; Rahman, M. S. (2026). <em>KidAdLens Public Children’s Advertising &amp; COPPA Audit Datasets</em> (Version 2026-12-20) [Data set]. University of Colorado Boulder, College of Communication, Media, Design and Information. https://chrisjvargo.com/kidadlens/datasets.html (CC BY 4.0)</p>
-        <pre class="kl-code-block">@misc{vargo_rahman_2026_kidadlens,
-  author    = {Vargo, Christopher J. and Rahman, Md Shahedur},
-  title     = {KidAdLens Public Children's Advertising and COPPA Audit Datasets},
-  year      = {2026},
-  version   = {v2026-12-20},
-  publisher = {University of Colorado Boulder, CMDI / APRD},
-  license   = {CC-BY-4.0},
-  howpublished = {\url{https://chrisjvargo.com/kidadlens/datasets.html}},
-  note      = {Full 64-char SHA-256 digests published at datasets/manifest.json}
+        <pre class="kl-code-block" id="kl-bibtex-text">@misc{vargo_rahman_2026_kidadlens,
+  author       = {Vargo, Christopher J. and Rahman, Md Shahed},
+  title        = {KidAdLens Public Children's Advertising and COPPA Audit Datasets},
+  howpublished = {University of Colorado Boulder, College of Communication, Media, Design and Information},
+  year         = {2026},
+  version      = {v2026-12-20},
+  license      = {CC-BY-4.0},
+  url          = {https://chrisjvargo.com/kidadlens/datasets.html},
+  note         = {Snapshot 2026-12-20; CC BY 4.0; aggregate public audit datasets}
 }</pre>
+        <div class="kl-btn-row kl-mt-1">
+          <button type="button" id="btn-copy-bibtex" class="kl-btn-ghost">Copy BibTeX</button>
+          <a class="kl-btn-ghost" href="datasets/kidadlens_citation.bib" download>Download .bib ↓</a>
+        </div>
       </div>
     </div>
   </section>
@@ -380,6 +384,18 @@
 </footer>
 <script>
 (function(){
+  var bibBtn = document.getElementById("btn-copy-bibtex");
+  var bibTxt = document.getElementById("kl-bibtex-text");
+  if (bibBtn && bibTxt) {
+    bibBtn.addEventListener("click", function () {
+      if (navigator.clipboard && navigator.clipboard.writeText) {
+        navigator.clipboard.writeText(bibTxt.textContent.trim()).then(function () {
+          bibBtn.textContent = "Copied BibTeX ✓";
+          setTimeout(function () { bibBtn.textContent = "Copy BibTeX"; }, 2200);
+        });
+      }
+    });
+  }
   var btn = document.getElementById("btn-copy-apa");
   var txt = document.getElementById("kl-apa-text");
   if(btn && txt){

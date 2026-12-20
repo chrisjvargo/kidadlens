@@ -87,22 +87,34 @@
     return INDEX_PROMISE;
   }
 
+  function hasWordPrefix(text, tok) {
+    if (!tok) return false;
+    var escTok = tok.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
+    return new RegExp("(^|[^a-z0-9])" + escTok).test(text);
+  }
+
   function scoreMatch(app, qLow, tokens) {
     var name = String(app.n || "").toLowerCase();
     var sid = String(app.id || "").toLowerCase();
     var tid = String(app.tid || "").toLowerCase();
     var dev = String(app.dev || "").toLowerCase();
-    var hay = name + " " + dev + " " + sid + " " + tid;
     if (qLow === sid || qLow === tid || qLow === name) return 0;
     if (name.indexOf(qLow) === 0 || sid.indexOf(qLow) === 0) return 1;
-    if (name.indexOf(qLow) >= 0) return 2;
-    if (sid.indexOf(qLow) >= 0 || dev.indexOf(qLow) >= 0) return 3;
+    if (hasWordPrefix(name, qLow)) return 2;
+    if (name.indexOf(qLow) >= 0 && qLow.length >= 4) return 2;
     if (tokens.length) {
+      var allInNameBoundary = true;
       for (var i = 0; i < tokens.length; i++) {
-        if (hay.indexOf(tokens[i]) < 0) return null;
+        if (!hasWordPrefix(name, tokens[i])) { allInNameBoundary = false; break; }
       }
-      return 4;
+      if (allInNameBoundary) return 2;
+      var allInDevBoundary = tokens.length >= 1;
+      for (var j = 0; j < tokens.length; j++) {
+        if (!hasWordPrefix(dev, tokens[j])) { allInDevBoundary = false; break; }
+      }
+      if (allInDevBoundary && qLow.length >= 4) return 3;
     }
+    if (sid.indexOf(qLow) >= 0 && qLow.length >= 5) return 3;
     return null;
   }
 

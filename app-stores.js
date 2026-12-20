@@ -288,6 +288,13 @@
       return { item: a, weight: areaWeight(a) };
     });
     items.sort(function (u, v) { return v.weight - u.weight; });
+    var MAX_TILES = 45;
+    if (items.length > MAX_TILES) {
+      items = items.slice(0, MAX_TILES);
+      if (countEl) {
+        countEl.textContent = "Top " + MAX_TILES + " of " + pool.length + " (all below)";
+      }
+    }
 
     var rects = squarifyLayout(items, 0, 0, W, H);
     var parts = [];
@@ -596,7 +603,7 @@
           '<small>' + (a.sc != null ? "out of 100" : "Not yet scored") + '</small>' +
         '</div>' +
         '<div class="as-dr-score-tile">' +
-          '<span>Ad Creatives</span>' +
+          '<span>Ads Tested</span>' +
           '<strong>' + (a.cr_sc != null ? esc(a.cr_sc) : "—") + '</strong>' +
           '<small>' + (a.rev > 0 ? esc(a.rev.toLocaleString("en-US") + " reviewed") : (a.bad > 0 ? esc(a.bad + " verified bad") : "Pending")) + '</small>' +
         '</div>' +
@@ -635,18 +642,39 @@
         var saferAltsHtml = "";
         if (!a.safe && DATA && Array.isArray(DATA.apps)) {
           var sameGenre = String(a.genre || "").toLowerCase();
-          var alts = DATA.apps.filter(function (x) {
-            if (x.id === a.id && x.p === a.p) return false;
-            return x.safe || x.tier === "verified_safe" || (x.tier === "clean_so_far" && x.p === a.p && (x.sc || 0) >= 70);
+          var stopW = { kids: 1, kid: 1, game: 1, games: 1, free: 1, fun: 1, for: 1, the: 1, and: 1, app: 1, baby: 1, play: 1 };
+          var titleWords = String(a.n || "").toLowerCase().split(/[^a-z0-9]+/).filter(function (w) { return w.length >= 4 && !stopW[w]; });
+          function kwScore(x) {
+            var xn = String(x.n || "").toLowerCase();
+            var hits = 0;
+            for (var k = 0; k < titleWords.length; k++) {
+              if (xn.indexOf(titleWords[k]) >= 0) hits++;
+            }
+            if (sameGenre === "music" && /piano|music|xylo|song|drum|melod|lullab|sing/.test(xn)) hits += 2;
+            return hits;
+          }
+          var safeSameP = DATA.apps.filter(function (x) { return !(x.id === a.id && x.p === a.p) && x.safe && x.p === a.p; });
+          safeSameP.sort(function (u, v) { return (kwScore(v) - kwScore(u)) || ((v.sc || 0) - (u.sc || 0)); });
+          var kwClean = DATA.apps.filter(function (x) {
+            return !(x.id === a.id && x.p === a.p) && !x.safe && x.p === a.p && x.tier === "clean_so_far" && (x.sc || 0) >= 70 && kwScore(x) > 0;
           });
-          alts.sort(function (u, v) {
-            var uSameP = u.p === a.p ? 0 : 1, vSameP = v.p === a.p ? 0 : 1;
-            var uSameG = (sameGenre && String(u.genre || "").toLowerCase() === sameGenre) ? 0 : 1;
-            var vSameG = (sameGenre && String(v.genre || "").toLowerCase() === sameGenre) ? 0 : 1;
-            var uSafe = u.safe ? 0 : 1, vSafe = v.safe ? 0 : 1;
-            return (uSameP - vSameP) || (uSameG - vSameG) || (uSafe - vSafe) || ((v.sc || 0) - (u.sc || 0));
-          });
-          var topAlts = alts.slice(0, 3);
+          kwClean.sort(function (u, v) { return (kwScore(v) - kwScore(u)) || ((v.sc || 0) - (u.sc || 0)); });
+          var topAlts = [];
+          if (safeSameP.length) topAlts.push(safeSameP[0]);
+          if (kwClean.length) topAlts.push(kwClean[0]);
+          if (safeSameP.length > 1 && topAlts.length < 3) topAlts.push(safeSameP[1]);
+          if (kwClean.length > 1 && topAlts.length < 3) topAlts.push(kwClean[1]);
+          if (topAlts.length < 3) {
+            var fallback = DATA.apps.filter(function (x) {
+              return !(x.id === a.id && x.p === a.p) && x.p === a.p && (x.safe || (x.tier === "clean_so_far" && (x.sc || 0) >= 70)) && topAlts.indexOf(x) < 0;
+            });
+            fallback.sort(function (u, v) {
+              var uG = (sameGenre && String(u.genre || "").toLowerCase() === sameGenre) ? 0 : 1;
+              var vG = (sameGenre && String(v.genre || "").toLowerCase() === sameGenre) ? 0 : 1;
+              return (uG - vG) || ((v.sc || 0) - (u.sc || 0));
+            });
+            while (topAlts.length < 3 && fallback.length) topAlts.push(fallback.shift());
+          }
           if (topAlts.length) {
             saferAltsHtml = '<div style="margin-top:0.55rem;padding:0.55rem 0.7rem;background:#f0fdf4;border:1px solid #bbf7d0;border-radius:6px;font-size:0.82rem;color:#14532d;"><strong>Closest safer options (' + (a.p === "ios" ? "iPhone/iPad — clean so far, iOS certification underway" : "Android") + '):</strong> ' +
               topAlts.map(function (x) {
@@ -934,7 +962,9 @@
           STATE.query = qParam.toLowerCase();
           var sEl = document.getElementById("as-search");
           if (sEl) sEl.value = qParam;
-        }
+        
+            setTimeout(function () { var dir = document.getElementById("as-directory") || document.getElementById("as-dir-tbody"); if (dir) dir.scrollIntoView({ behavior: "smooth", block: "start" }); }, 250);
+          }
         renderAll();
         if (appParam) {
           var targetApp = APP_BY_UID[appParam] || (doc.apps || []).find(function (x) {

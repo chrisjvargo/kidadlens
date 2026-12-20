@@ -162,52 +162,14 @@
   function buildCoppaChecksHtml(reviewedStr, storeId, appName) {
     var hay = (String(storeId || "") + " " + String(appName || "")).toLowerCase();
     var isAdFreeScreenAudit = hay.indexOf("khan") >= 0;
-    var items = [
-      {
-        title: (isAdFreeScreenAudit ? ("0 third-party ads shown across " + reviewedStr + " clean screen checks") : (reviewedStr + " clean in-app ad & screen checks completed (0 adult ads)")),
-        detail: "Zero gambling, casino, payday-loan, alcohol, cannabis, or mature ads served."
-      },
-      {
-        title: "Doesn’t share data with 3rd-party behavioral trackers",
-        detail: "No unauthorized behavioral ad-broker profiling or cross-app data sharing found."
-      },
-      {
-        title: "No persistent user tracking",
-        detail: "Zero unconsented Advertising IDs (GAID / IDFA) sent on live wire captures."
-      },
-      {
-        title: "COPPA child-safety flag honored",
-        detail: "Ad requests keep child-directed protections ON without network overrides."
-      },
-      {
-        title: "No hidden WebView offerwalls or covert scripts",
-        detail: "Passed embedded WebView and binary SDK child-privacy conduct review."
-      },
-      {
-        title: "Clean under federal COPPA & Colorado SB 24-041",
-        detail: "Zero open privacy conduct flags; re-checked monthly and on every app update."
-      }
-    ];
+    var headline = isAdFreeScreenAudit
+      ? ("0 third-party ads shown across " + reviewedStr + " clean screen checks")
+      : (reviewedStr + " clean in-app ad & screen checks completed (0 adult ads)");
     return (
-      '<div class="kl-safe-coppa-box">' +
-        '<div class="kl-safe-seal-badge">' +
-          CHECK_SVG +
-          '<span>COPPA &amp; Colorado Privacy Review — All 6 Checks Passed</span>' +
-        "</div>" +
-        '<ul class="kl-safe-check-list">' +
-          items.map(function (it) {
-            return (
-              '<li class="kl-safe-check-item">' +
-                CHECK_SVG +
-                '<div class="kl-safe-check-copy">' +
-                  "<strong>" + esc(it.title) + "</strong>" +
-                  "<span>" + esc(it.detail) + "</span>" +
-                "</div>" +
-              "</li>"
-            );
-          }).join("") +
-        "</ul>" +
-      "</div>"
+      '<div class="kl-safe-card-compact-checks">' +
+        '<div><strong style="color:#065f46;">&#10003; ' + esc(headline) + '</strong></div>' +
+        '<div style="color:#475569;margin-top:0.2rem;">Passed all 6 CU Boulder COPPA &amp; Colorado privacy checks · 0 tracking flags · Re-checked monthly.</div>' +
+      '</div>'
     );
   }
 

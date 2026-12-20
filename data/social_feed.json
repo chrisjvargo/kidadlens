@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-social-feed/1",
-  "generated_utc": "2026-12-20T03:27:44Z",
+  "generated_utc": "2026-12-20T04:40:58Z",
   "platforms": [
     {
       "id": "tiktok",
@@ -71,6 +71,7 @@
       "platform": "instagram",
       "title": "Ad network initialized with the child-directed flag left off",
       "plain_language": "The app's code starts Meta Audience Network advertising without ever setting its child-directed switch.",
+      "parent_impact": "Why it matters: If a younger child uses Instagram on a family device, the built-in ad SDK does not default to child-safe ad filtering.",
       "evidence_tier": "static_codebase",
       "statute_hook": "FTC COPPA Rule, 16 CFR Part 312 (COPPA Rule — child-directed ad & tracking safeguards)"
     },
@@ -79,6 +80,7 @@
       "platform": "tiktok",
       "title": "Telemetry endpoints sit next to teen-account markers",
       "plain_language": "Device-telemetry endpoints are wired alongside teen-account flags in the same advertising code path.",
+      "parent_impact": "Why it matters: Device identifiers sit next to teen-account logic in TikTok's ad stack, raising tracking risk for under-18 users.",
       "evidence_tier": "static_codebase",
       "statute_hook": "FTC COPPA Rule, 16 CFR Part 312 · state UDAP"
     }
@@ -87,12 +89,12 @@
     {
       "platform": "tiktok",
       "surface": "in-feed ad creatives",
-      "statement": "No verified ad creatives observed inside TikTok on the CU Boulder lab research account — a measured zero from 23 lab-account sessions and 4329 ad-call rows scanned so far. A zero is evidence, not a clean verdict."
+      "statement": "0 live TikTok feed sessions completed yet (0 TikTok network flows scanned; 1 static APK COPPA code finding published below). Live feed capture is queued — 0 observed ads is a pending baseline, not a clean verdict."
     },
     {
       "platform": "both",
       "surface": "reproduced ad calls",
-      "statement": "No duplicated ad calls have been reproduced yet from 23 lab-account sessions and 4329 ad-call rows scanned so far. Any future row will read 'reproduced request, not a child impression'."
+      "statement": "No duplicated ad calls have been reproduced yet from 24 lab-account sessions and 4,499 network flows scanned so far. Any future row will read 'reproduced request, not a child impression'."
     }
   ],
   "labels": {
@@ -130,13 +132,33 @@
   },
   "sources": {
     "coverage": {
-      "sessions": 23,
-      "flows_scanned": 4329,
-      "frames_captured": 300,
-      "frames_vlm_screened": 235,
-      "clips_captured": 17,
+      "sessions": 24,
+      "flows_scanned": 4499,
+      "frames_captured": 329,
+      "frames_vlm_screened": 254,
+      "clips_captured": 19,
       "tls_pinned_rejects": 1102,
-      "ui_sponsored_cues": 2
+      "ui_sponsored_cues": 3,
+      "by_platform": {
+        "tiktok": {
+          "sessions": 0,
+          "flows_scanned": 0,
+          "frames_captured": 0,
+          "frames_vlm_screened": 0,
+          "clips_captured": 0,
+          "tls_pinned_rejects": 0,
+          "ui_sponsored_cues": 0
+        },
+        "instagram": {
+          "sessions": 24,
+          "flows_scanned": 4499,
+          "frames_captured": 329,
+          "frames_vlm_screened": 254,
+          "clips_captured": 19,
+          "tls_pinned_rejects": 1102,
+          "ui_sponsored_cues": 3
+        }
+      }
     },
     "inputs_present": {
       "social_creative_cards": true,
