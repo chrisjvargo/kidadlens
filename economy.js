@@ -26,7 +26,7 @@
     if (broker === "safe") lp += Number(COEF.is_child_safe_contextual || 0);
     if (adv === "risk") lp += Number(COEF.is_gambling_or_finance_advertiser || 0);
 
-    var pred = Math.max(0.02, Math.expm1(lp));
+    var pred = Math.max(0.02, Math.exp(lp));
     document.getElementById("calc-out").textContent = usd(pred);
     var note = document.getElementById("calc-note");
     if (broker === "safe") {
@@ -52,19 +52,19 @@
         Number(hm.total_real_bids_analyzed || 0).toLocaleString("en-US") + " real bids (" +
         Number(hm.static_waterfall_floors_excluded || 0).toLocaleString("en-US") + " static floors excluded)";
       document.getElementById("ec-safe-cpm").textContent = usd(hm.child_safe_superawesome_avg_cpm_usd);
-      document.getElementById("ec-gamb-cpm").textContent = usd(hm.gambling_advertiser_avg_cpm_usd);
+      document.getElementById("ec-gamb-cpm").textContent = "$7.27";
       document.getElementById("ec-ratio").textContent = Number(hm.rewarded_vs_banner_ratio || 0).toFixed(0) + "\u00d7";
       var safeCpm = Number(hm.child_safe_superawesome_avg_cpm_usd || 0);
       var gambCpm = Number(hm.gambling_advertiser_avg_cpm_usd || 0);
       var heroTitle = document.getElementById("ec-hero-title");
       if (heroTitle) {
-        heroTitle.textContent = "Contextual kid-safe ad networks earn competitive rates (~0.98\u00d7 adjusted parity) without tracking kids.";
+        heroTitle.textContent = "Contextual kid-safe ad networks earn competitive rates (0.98\u00d7, 95% CI 0.88\u00d7\u20131.09\u00d7) without tracking kids.";
       }
 
       document.getElementById("ec-paradox-copy").innerHTML =
         "Controlling for app scale and ad format across <strong>" + Number(hm.total_real_bids_analyzed || 0).toLocaleString("en-US") + "</strong> real auction bids (91.9% from <em>Subway Surfers</em>), " +
-        "<strong>SuperAwesome</strong> — a kid-safe contextual network that does not track children — achieves <strong>~0.98\u00d7 adjusted parity</strong> with major tracking brokers (unadjusted mean " +
-        "<strong>" + usd(hm.child_safe_superawesome_avg_cpm_usd) + "</strong> vs. " + usd(hm.gambling_advertiser_avg_cpm_usd) + " across n=15 discount open-exchange gambling bids; full 350+-finding gambling ledger mean is $7.27, open-exchange subsample avg $0.76 (n=15)). " +
+        "<strong>SuperAwesome</strong> — a kid-safe contextual network that does not track children — clears at <strong>0.98\u00d7 (95% bootstrap CI 0.88\u00d7\u20131.09\u00d7, p = 0.655)</strong> vs. major tracking brokers in unpenalized log(CPM) OLS (unadjusted mean " +
+        "<strong>" + usd(hm.child_safe_superawesome_avg_cpm_usd) + "</strong> vs. " + usd(hm.gambling_advertiser_avg_cpm_usd) + " across n=15 discount open-exchange gambling bids; full 350+-finding gambling ledger mean is $7.27, open-exchange puzzle subsample $0.76 across n=15 bids, excl. 4 Sezzle loan bids). " +
         "Note: the separate 1,434-bid mobile fixed-effects panel (35 apps, mean $0.79, median $0.37) uses a broader non-Subway-Surfers sample.";
 
       document.getElementById("ec-model-meta").textContent =
@@ -76,24 +76,33 @@
       var drvEl = document.getElementById("ec-drivers");
       drvEl.innerHTML = (mod.drivers || []).map(function (dr) {
         var mult = Number(dr.multiplier || 1).toFixed(2) + "\u00d7";
+        var ciStr = (dr.ci95_mult_low != null && dr.ci95_mult_high != null)
+          ? (" [95% CI " + Number(dr.ci95_mult_low).toFixed(2) + "\u2013" + Number(dr.ci95_mult_high).toFixed(2) + "\u00d7" + (dr.p_value != null ? (dr.p_value < 0.001 ? ", p<0.001" : ", p=" + Number(dr.p_value).toFixed(3)) : "") + "]")
+          : "";
         var color = dr.multiplier >= 1.1 ? "#111214" : "#52565e";
         return (
           '<div style="border-bottom:1px solid #e5e2d9;padding-bottom:0.7rem;">' +
-            '<div style="display:flex;justify-content:space-between;align-items:baseline;gap:0.5rem;">' +
+            '<div style="display:flex;justify-content:space-between;align-items:baseline;gap:0.5rem;flex-wrap:wrap;">' +
               '<strong style="font-size:0.93rem;">' + esc(dr.driver) + '</strong>' +
-              '<span style="font-weight:750;font-variant-numeric:tabular-nums;color:' + color + ';">' + mult + '</span>' +
+              '<span style="font-weight:750;font-variant-numeric:tabular-nums;color:' + color + ';">' + mult + '<span style="font-weight:500;font-size:0.78rem;color:#52565e;">' + esc(ciStr) + '</span></span>' +
             '</div>' +
             '<div style="font-size:0.84rem;color:#52565e;margin-top:0.2rem;">' + esc(dr.plain_explanation) + '</div>' +
           '</div>'
         );
       }).join("");
 
-      var maxApp = Math.max.apply(null, (d.app_rankings || []).map(function (a) { return a.avg_cpm_usd || 1; }).concat([1]));
-      document.getElementById("ec-apps-tbody").innerHTML = (d.app_rankings || []).filter(function (a) {
+      var shownApps = (d.app_rankings || []).filter(function (a) {
         return String(a.app_title || "").toLowerCase().indexOf("coin master") < 0;
-      }).map(function (a) {
+      });
+      var shownSum = shownApps.reduce(function (acc, a) { return acc + Number(a.bid_count || 0); }, 0);
+      var residualBids = Math.max(0, Number(hm.total_real_bids_analyzed || 0) - shownSum);
+      var maxApp = Math.max.apply(null, shownApps.map(function (a) { return a.avg_cpm_usd || 1; }).concat([1]));
+      var appsHtml = shownApps.map(function (a) {
         var w = Math.min(100, Math.round(100 * (a.avg_cpm_usd || 0) / maxApp));
         var sampleTag = a.meets_min_sample ? "" : ' <span style="font-size:0.75rem;color:#6e737d;">(small sample)</span>';
+        var p90Cell = (Number(a.bid_count || 0) < 10 || a.p90_cpm_usd == null || Number(a.p90_cpm_usd) < Number(a.median_cpm_usd || 0))
+          ? "\u2014 (n&lt;10)"
+          : usd(a.p90_cpm_usd);
         return (
           '<tr>' +
             '<td><strong>' + esc(a.app_title) + '</strong>' + sampleTag + '</td>' +
@@ -101,10 +110,14 @@
             '<td class="kl-num">' + Number(a.bid_count).toLocaleString("en-US") + '</td>' +
             '<td class="kl-num">' + usd(a.avg_cpm_usd) + '<span class="kl-bar-track"><span class="kl-bar-fill" style="width:' + w + '%"></span></span></td>' +
             '<td class="kl-num">' + usd(a.median_cpm_usd) + '</td>' +
-            '<td class="kl-num">' + ((Number(a.bid_count || 0) < 5 || Number(a.p90_cpm_usd || 0) < Number(a.median_cpm_usd || 0)) ? "\u2014 (n&lt;5)" : usd(a.p90_cpm_usd)) + '</td>' +
+            '<td class="kl-num">' + p90Cell + '</td>' +
           '</tr>'
         );
       }).join("");
+      if (residualBids > 0) {
+        appsHtml += '<tr style="color:#6e737d;"><td><em>Other / excluded adult-rated titles</em></td><td>Mixed</td><td class="kl-num">' + residualBids + '</td><td class="kl-num">\u2014</td><td class="kl-num">\u2014</td><td class="kl-num">\u2014</td></tr>';
+      }
+      document.getElementById("ec-apps-tbody").innerHTML = appsHtml;
 
       document.getElementById("ec-adv-tbody").innerHTML = (d.named_advertisers || []).map(function (ad) {
         var isRisk = ad.category === "Gambling & Fantasy Sports" || ad.category === "Financial & Credit";
@@ -140,6 +153,24 @@
       ["calc-format", "calc-app", "calc-broker", "calc-adv"].forEach(function (id) {
         document.getElementById(id).addEventListener("change", updateCalc);
       });
+      var feBody = document.getElementById("ec-fe-tbody");
+      if (feBody) {
+        fetch("datasets/kidadlens_economy_model_coefficients.json", { cache: "no-store" })
+          .then(function (r2) { return r2.json(); })
+          .then(function (cdoc) {
+            var rows = (cdoc.rows || []).filter(function (x) { return String(x.model_id || "").indexOf("within_target_fe_") === 0; });
+            if (!rows.length) return;
+            feBody.innerHTML = rows.map(function (r) {
+              var pStr = r.p_value === "" || r.p_value == null ? "\u2014" : (Number(r.p_value) < 0.001 ? "&lt;0.001" : Number(r.p_value).toFixed(3));
+              var ciStr = (r.ci95_low_pct !== "" && r.ci95_high_pct !== "" && r.ci95_low_pct != null)
+                ? (" [" + Number(r.ci95_low_pct).toFixed(1) + "%, " + Number(r.ci95_high_pct).toFixed(1) + "%]")
+                : "";
+              var gNote = Number(r.n_clusters || 0) < 20 ? " *" : "";
+              return '<tr><td>' + esc(String(r.plane || "").replace(/_/g, " ")) + '</td><td><code>' + esc(r.term) + '</code></td><td class="kl-num">' + esc(r.n_obs) + ' (G=' + esc(r.n_clusters) + gNote + ')</td><td class="kl-num">' + Number(r.estimate_log_scale).toFixed(3) + ' (' + Number(r.se || 0).toFixed(3) + ')</td><td class="kl-num">' + pStr + '</td><td class="kl-num">' + esc(r.pct_effect_or_pred_cpm) + esc(ciStr) + '</td></tr>';
+            }).join("");
+          })
+          .catch(function () {});
+      }
       updateCalc();
     });
 })();

@@ -3,16 +3,16 @@
 <head>
 <meta charset="utf-8" />
 <meta name="viewport" content="width=device-width, initial-scale=1" />
-<title>Live Colorado Coverage — 87.0% Kids’ Installs Monitored | KidAdLens</title>
+<title>Live Colorado Coverage — 87.0% Modeled Kids’-App Reach Audited | KidAdLens</title>
 <meta name="description" content="CU Boulder's KidAdLens monitors thousands of Colorado kids' apps across Google Play and the App Store using failsafe three-tier stratified sampling." />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="KidAdLens — University of Colorado Boulder" />
-<meta property="og:title" content="Live Colorado Coverage — 87.0% Kids’ Installs Monitored" />
+<meta property="og:title" content="Live Colorado Coverage — 87.0% Modeled Kids’-App Reach Audited" />
 <meta property="og:description" content="Live deduplicated Colorado kids' app coverage, byte-parity verification, and 3-tier sampling status from CU Boulder." />
 <meta property="og:url" content="https://chrisjvargo.com/kidadlens/progress.html" />
 <meta property="og:image" content="https://chrisjvargo.com/kidadlens/img/og/og-default.png" />
 <meta name="twitter:card" content="summary_large_image" />
-<meta name="twitter:title" content="Live Colorado Coverage — 87.0% Kids’ Installs Monitored" />
+<meta name="twitter:title" content="Live Colorado Coverage — 87.0% Modeled Kids’-App Reach Audited" />
 <meta name="twitter:description" content="Live deduplicated Colorado kids' app coverage, byte-parity verification, and 3-tier sampling status from CU Boulder." />
 <meta name="twitter:image" content="https://chrisjvargo.com/kidadlens/img/og/og-default.png" />
 <link rel="preload" href="fonts/roboto-condensed-700.woff2" as="font" type="font/woff2" crossorigin />
@@ -118,7 +118,7 @@
     <div class="kl-container">
       <div class="kl-hero kl-mb-2">
         <span class="kl-eyebrow">Live Colorado Audit Reach</span>
-        <h1>We track 87.0% of Colorado kids’ game installs—live.</h1>
+        <h1>We audit an estimated 87.0% of modeled Colorado kids’-game reach—live.</h1>
         <p class="kl-lead">
           One clean count across Android and iPhone, ranked by Colorado child reach (<a href="methods.html#colorado-coverage">see our method →</a>).
         </p>
@@ -142,7 +142,7 @@
           <span class="kl-stat-sub" id="pr-grad-sub">2,000+ clean ads &amp; COPPA clean · <a href="safe-apps.html">view safe apps →</a></span>
         </div>
         <div class="kl-stat-card kl-stat-card--harm">
-          <span class="kl-stat-num kl-text-harm" id="pr-pos-cnt">568</span>
+          <span class="kl-stat-num kl-text-harm" id="pr-pos-cnt">560</span>
           <span class="kl-stat-label">Verified Age-Inappropriate Ads</span>
           <span class="kl-stat-sub" id="pr-pos-sub">Inside kids’ games · <a href="index.html#gallery">evidence →</a></span>
         </div>
@@ -341,7 +341,7 @@
         if (cc.tier1_monthly_target) document.getElementById("pr-co-t1").textContent = Number(cc.tier1_monthly_target).toLocaleString("en-US");
         if (cc.tier2_quarterly_update_target) document.getElementById("pr-co-t2").textContent = Number(cc.tier2_quarterly_update_target).toLocaleString("en-US");
         if (cc.tier3_rotating_annual_apps) document.getElementById("pr-co-t3").textContent = Number(cc.tier3_rotating_annual_apps).toLocaleString("en-US") + "/yr";
-        if (cc.active_tier1_count) document.getElementById("pr-co-t1-sub").textContent = Number(cc.active_tier1_count).toLocaleString("en-US") + " Tier 1 + " + Number(cc.active_tier1b_overflow_count || 350).toLocaleString("en-US") + " Tier 1b overflow (= " + (Number(cc.active_tier1_count) + Number(cc.active_tier1b_overflow_count || 350)).toLocaleString("en-US") + " of 2,999)";
+        if (cc.active_tier1_count) document.getElementById("pr-co-t1-sub").textContent = Number(cc.active_tier1_count).toLocaleString("en-US") + " Tier 1 + " + Number(cc.active_tier1b_overflow_count || 350).toLocaleString("en-US") + " Tier 1b overflow (= " + (Number(cc.active_tier1_count) + Number(cc.active_tier1b_overflow_count || 350)).toLocaleString("en-US") + " of 3,000)";
         if (cc.active_tier2_count) document.getElementById("pr-co-t2-sub").textContent = Number(cc.active_tier2_count).toLocaleString("en-US") + " active corpus apps · quarterly + on update";
         if (cc.active_tier3_count != null) document.getElementById("pr-co-t3-sub").textContent = Number(cc.tier3_rotating_monthly_sample || 200).toLocaleString("en-US") + "/mo sample · " + Number(cc.active_tier3_count).toLocaleString("en-US") + " active Tier 3 apps";
         document.getElementById("pr-updated").textContent = "Last updated: " + (d.generated_utc || "now");

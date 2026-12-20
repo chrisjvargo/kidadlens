@@ -119,7 +119,7 @@
         <div class="kl-hero kl-mb-0">
           <span class="kl-eyebrow">Parent Email Alerts · Zero Tracking</span>
           <h1>Get alerted when we catch a new violation—or certify a safe game.</h1>
-          <p class="kl-lead">Occasional plain-English emails from <code>kidadlens@colorado.edu</code>. No passwords, no tracking pixels, Reply unsubscribe anytime.</p>
+          <p class="kl-lead">Occasional plain-English emails from <code>kidadlens@colorado.edu</code>. No passwords, no tracking pixels—reply “unsubscribe” anytime.</p>
         </div>
         <div class="kl-ralphie-spot">
           <img class="kl-ralphie-img" src="img/ralphie/ralphie-helper.webp" alt="Illustrated cartoon Ralphie the CU Boulder buffalo ringing a gold alert bell and holding a green-checkmark envelope" width="204" height="204" />
@@ -134,7 +134,7 @@
 
       <section id="alerts-signed-out" class="kl-alerts-layout">
         <div class="kl-alerts-panel kl-panel">
-          <h2>Subscribe or sign in with a 15-minute link</h2>
+          <h2>Subscribe to Free KidAdLens Parent Alerts (No Account Needed)</h2>
           <div id="login-sent-panel" class="kl-sent-panel" hidden aria-live="polite">
             <div class="kl-eyebrow kl-text-safe">Check Your Inbox</div>
             <h3 id="login-sent-msg">If that email is valid, a sign-in link has been sent.</h3>
@@ -210,85 +210,7 @@
         </aside>
       </section>
 
-      <section id="alerts-signed-in" hidden>
-        <div id="alerts-welcome-banner" class="kl-inline-msg is-success kl-mb-1" hidden>Signed in to your KidAdLens alerts.</div>
-        <div class="kl-account-bar kl-panel">
-          <div>
-            <div class="kl-account-badge">Signed In</div>
-            <div class="kl-account-email" id="me-email">—</div>
-            <div class="kl-account-meta" id="me-meta">—</div>
-          </div>
-          <div class="kl-account-actions">
-            <a class="kl-btn-ghost" href="report.html">Report an Ad</a>
-            <button type="button" id="me-logout-btn" class="kl-btn-ghost">Sign Out</button>
-          </div>
-        </div>
-
-        <div class="kl-alerts-layout kl-mt-2">
-          <form id="alerts-prefs-form" class="kl-alerts-panel kl-panel" novalidate>
-            <h2>Alert Preferences</h2>
-            <div id="pref-status" class="kl-inline-msg" role="status" aria-live="polite" hidden></div>
-            <div class="kl-field kl-max-w-380">
-              <label for="pref-display-name">Display Name</label>
-              <input type="text" id="pref-display-name" maxlength="120" placeholder="Your name" />
-            </div>
-            <fieldset class="kl-toggle-group kl-mt-1">
-              <legend>Alert Streams</legend>
-              <label class="kl-switch-row" for="pref-stories">
-                <span class="kl-switch-copy"><strong>New Investigations</strong><span>Verified ad-safety breakdowns.</span></span>
-                <span class="kl-switch"><input type="checkbox" id="pref-stories" /><span class="kl-switch-track" aria-hidden="true"></span></span>
-              </label>
-              <label class="kl-switch-row" for="pref-safe-apps">
-                <span class="kl-switch-copy"><strong>Verified Safe Games</strong><span>Apps clearing 2,000+ clean ads &amp; COPPA checks.</span></span>
-                <span class="kl-switch"><input type="checkbox" id="pref-safe-apps" /><span class="kl-switch-track" aria-hidden="true"></span></span>
-              </label>
-            </fieldset>
-            <div class="kl-field kl-mt-1">
-              <label for="pref-watched-input">Watched Games (up to 50)</label>
-              <div class="kl-watched-input-row">
-                <input type="text" id="pref-watched-input" maxlength="120" placeholder="Add an app name" />
-                <button type="button" id="pref-watched-add" class="kl-btn-ghost">Add</button>
-              </div>
-              <div id="pref-watched-tags" class="kl-watched-tags" aria-live="polite"></div>
-              <div class="kl-watched-suggest-wrap">
-                <span class="kl-field-hint">Quick add:</span>
-                <div id="pref-watched-suggestions" class="kl-watched-suggestions"></div>
-              </div>
-            </div>
-            <fieldset class="kl-cadence-group kl-mt-1">
-              <legend>Pace</legend>
-              <div class="kl-cadence-grid">
-                <label class="kl-cadence-card"><input type="radio" name="pref-cadence" value="immediate" /><span><strong>Immediate</strong></span></label>
-                <label class="kl-cadence-card"><input type="radio" name="pref-cadence" value="weekly_digest" /><span><strong>Weekly Digest</strong></span></label>
-              </div>
-            </fieldset>
-            <div class="kl-form-actions"><button type="submit" id="pref-save-btn" class="kl-btn-blue">Save Preferences</button></div>
-          </form>
-
-          <aside class="kl-alerts-sidebar">
-            <div class="kl-panel">
-              <h3>Your Submitted Tips</h3>
-              <div id="me-tips-list"></div>
-            </div>
-            <div class="kl-panel kl-danger-panel kl-mt-1">
-              <h3>Delete Account &amp; Data</h3>
-              <p class="kl-muted kl-small">Permanently delete your email and alert preferences under the Colorado Privacy Act.</p>
-              <div id="me-delete-error" class="kl-inline-msg is-error" role="alert" hidden></div>
-              <button type="button" id="me-delete-trigger" class="kl-btn-danger-outline">Delete My Account</button>
-              <div id="me-delete-confirm-box" class="kl-delete-confirm" hidden>
-                <p class="kl-text-harm kl-small"><strong>Permanently erase your account?</strong></p>
-                <div class="kl-btn-gap">
-                  <button type="button" id="me-delete-confirm-btn" class="kl-btn-danger">Yes, Delete</button>
-                  <button type="button" id="me-delete-cancel-btn" class="kl-btn-ghost">Cancel</button>
-                </div>
-              </div>
-            </div>
-          </aside>
-        </div>
-      </section>
-    </div>
-  </section>
-</main>
+      </main>
 <footer class="kl-footer ucb-footer">
   <div class="ucb-footer-utility">
     <div class="ucb-footer-utility-inner">

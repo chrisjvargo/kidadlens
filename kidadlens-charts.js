@@ -3,7 +3,7 @@
   "use strict";
 
   var PRIVACY_FOOT =
-    "Source: KidAdLens, University of Colorado Boulder (CMDI / APRD) · No individual impression data released.";
+    "Source: KidAdLens, University of Colorado Boulder (CMDI / APRD) · Snapshot v2026-12-20 (Nov 2025–Dec 2026) · No individual impression data released.";
 
   var APA_CITE =
     "Vargo, C. J., & Rahman, M. S. (2026). KidAdLens Public Children’s Advertising & COPPA Audit Datasets (Version 2026-12-20) [Data set]. University of Colorado Boulder, College of Communication, Media, Design and Information. https://chrisjvargo.com/kidadlens/datasets.html (CC BY 4.0)";
@@ -327,7 +327,7 @@
       { label: "Kid-Safe Contextual (SuperAwesome)", sub: "Zero child tracking · n=" + fmtNum(saBids) + " (med $13.87)", value: safe, color: "#065f46" },
       { label: "All Kids’ Game Bids (Mean CPM)", sub: fmtNum(totalBids) + " bids · med " + fmtUsd(median) + " · 91.9% Subway Surfers", value: overall, color: "#111111" },
       { label: "Verified Gambling Ledger (Mean)", sub: "n=353 priced gambling bids (med $1.24)", value: 7.27, color: "#b45309" },
-      { label: "Gambling Open-Exchange Subsample", sub: "n=15 open-exchange bids (excl. 4 loan bids)", value: gamb, color: "#b71c1c" },
+      { label: "Gambling Open-Exchange Subsample", sub: "n=15 open-exchange bids (excl. 4 Sezzle loan bids)", value: gamb, color: "#b71c1c" },
     ];
     var built = buildHorizontalBarsSvg(items, Math.max(safe, overall) * 1.15, function (v) {
       return fmtUsd(v) + " CPM";
@@ -335,7 +335,7 @@
     renderChartCard(el, {
       id: "chart-cpm-paradox",
       eyebrow: "The Kids’ Ad Economy · Real Auction Telemetry",
-      title: "SuperAwesome contextual bids ($10.72, ~0.98× parity) vs. $6.27 all-bid and $7.27 gambling means",
+      title: "SuperAwesome contextual bids ($10.72; 0.98× OLS, 95% CI 0.88–1.09×) vs. $6.27 all-bid & $7.27 gambling means",
       subtitle: "Average winning auction bid (USD CPM) across " + fmtNum(totalBids) + " real bids (" + fmtNum(floors) + " static floors excluded; Subway Surfers = 91.9% of all bids). SuperAwesome contextual bids (n=" + fmtNum(saBids) + ") achieve ~0.98× format- and scale-adjusted parity vs. behavioral tracking; $0.76 reflects the n=15 open-exchange gambling/loan subsample.",
       innerSvg: built.svg,
       svgHeight: built.height,
@@ -453,7 +453,7 @@
     var items = [
       {
         label: "CO Install-Weighted Exposure Covered",
-        sub: "Install-weighted share (" + fmtNum(kp.co_apps_audited || ov.co_apps_audited || 1213) + " / " + fmtNum(kp.co_apps_eligible || ov.co_apps_eligible || 2999) + " = 40.5% of eligible apps)",
+        sub: "Install-weighted share (" + fmtNum(kp.co_apps_audited || ov.co_apps_audited || 1213) + " / " + fmtNum(kp.co_apps_eligible || ov.co_apps_eligible || 3000) + " = 40.4% of eligible apps)",
         value: Math.min(100, covPct),
         color: "#065f46",
       },

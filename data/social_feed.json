@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-social-feed/1",
-  "generated_utc": "2026-12-20T07:08:39Z",
+  "generated_utc": "2026-12-20T07:57:23Z",
   "platforms": [
     {
       "id": "tiktok",
@@ -44,8 +44,8 @@
       "card_id": "soccard_d8f37d6e783e4d",
       "platform": "instagram",
       "brand": "gileadsciences",
-      "display_brand": "gileadsciences",
-      "caption": "General-audience biopharma corporate baseline ad (not harmful) observed on the same adult (21+) Instagram lab account.",
+      "display_brand": "Gilead Sciences",
+      "caption": "General-audience corporate sponsorship ad (@natgeo paid partnership with Gilead Sciences, not age-restricted) observed on the same adult (21+) Instagram lab account.",
       "category_id": "other",
       "is_harm_restricted": false,
       "image_path": "img/social/d8f37d6e783e4d5482909154b6845fa2c41d6542878ba496ab2362ff854446ca.jpg",
@@ -88,7 +88,7 @@
   ],
   "code_findings": [
     {
-      "cls": "FP_KI004_META_AN_NO_CHILD_FLAG",
+      "cls": "SOC_001_META_AN_NO_CHILD_FLAG",
       "platform": "instagram",
       "title": "Ad network initialized with the child-directed flag left off",
       "plain_language": "The app's code starts Meta Audience Network advertising without ever setting its child-directed switch.",
@@ -97,7 +97,7 @@
       "statute_hook": "FTC COPPA Rule, 16 CFR Part 312 (COPPA Rule — child-directed ad & tracking safeguards)"
     },
     {
-      "cls": "FP_KI005_TIKTOK_MINOR_TELEMETRY",
+      "cls": "SOC_002_TIKTOK_MINOR_TELEMETRY",
       "platform": "tiktok",
       "title": "Telemetry endpoints sit next to teen-account markers",
       "plain_language": "Device-telemetry endpoints are wired alongside teen-account flags in the same advertising code path.",
@@ -120,7 +120,7 @@
   ],
   "labels": {
     "eyebrow": "Social Platform Ad Safety · Lab Research Account",
-    "account_note": "Observed on one adult-registered (21+) CU Boulder researcher account on Instagram (a 13+ platform) — showing what paid alcohol promotions look like inside mainstream sports Stories if a child shares a parent’s feed or enters an adult birth year. No child account or device was used, encrypted traffic hid most ad payloads (limiting readable captures to n = 3), and nothing here joins the kids’ app exhibits.",
+    "account_note": "Observed on one adult-registered (21+) CU Boulder researcher account on Instagram (a 13+ platform) — showing what paid alcohol promotions look like inside mainstream sports Stories if a child shares a parent’s feed or enters an adult birth year. No child account or device was used, encrypted app traffic hid most ad payloads (limiting readable captures to n = 4), and nothing here joins the kids’ app exhibits.",
     "status_in_progress": "instrumentation in progress",
     "account_label": "CU Boulder lab research account",
     "tiers": {

@@ -189,7 +189,7 @@
               '<span class="kl-age-gate">' + esc(h.age_gate) + '</span>' +
               '<span class="kl-harm-tag">' + esc(h.type_label) + '</span>' +
             '</span>' +
-            '<div class="kl-tax-right">' + cpmTag + issueTag + '</div>' +
+            '<div class="kl-tax-right">' + '<span class="kl-cpm-tag">' + esc(c.capture_channel === "virtualized" ? "Seen in game" : "Lab verified") + '</span>' + '</div>' +
           '</div>' +
 
           '<div class="kl-brand-block">' +
@@ -200,28 +200,25 @@
           '<dl class="kl-spec-grid">' +
             '<div class="kl-spec-row is-fault">' +
               '<dt>What failed</dt>' +
-              '<dd><span class="kl-fault-dot" aria-hidden="true"></span>' + esc(fail.short_label) + '</dd>' +
+              '<dd><span class="kl-fault-dot" aria-hidden="true"></span>' + esc(String(fail.short_label || '').replace(/SDK v13 removed child switch/i, 'Ad software removed kids’ safety switch').replace(/Mediation adult-key override/i, 'Ad gateway treated game as adult').replace(/App sent child flag OFF/i, 'App left kids’ safety switch OFF')) + '</dd>' +
             '</div>' +
             '<div class="kl-spec-row">' +
               '<dt>Who served it</dt>' +
               '<dd>' + esc(fail.responsible_short) + '</dd>' +
             '</div>' +
-            '<div class="kl-spec-row">' +
-              '<dt>Ad path</dt>' +
-              '<dd class="kl-route-chain">' + routeHtml + '</dd>' +
-            '</div>' +
+
           '</dl>' +
 
           '<div class="kl-card-actions">' +
-            '<a class="kl-action-link is-trace" href="network.html?card=' + encodeURIComponent(c.card_id) + '">Trace chain \u2192</a>' +
-            (fail.story_slug ? '<a class="kl-action-link is-story" href="' + issueHref + '">Story #' + (String(fail.known_issue_id || '').replace(/^KI-0*/i, '') || '1') + ' \u2192</a>' : '') +
+            (fail.story_slug ? '<a class="kl-action-link is-story" href="' + issueHref + '">What happened &amp; what to do \u2192</a>' : '<a class="kl-action-link is-story" href="stories.html">What to do \u2192</a>') +
             '<button type="button" class="kl-share-toggle" data-share-card="' + esc(c.card_id) + '" data-share-url="' + esc(cardShareUrl) + '" data-share-title="' + esc(c.headline || adv.brand) + '">Share</button>' +
           '</div>' +
           '<div class="kl-card-share-slot" id="share-slot-' + esc(c.card_id) + '" hidden></div>' +
 
           '<details class="kl-proof">' +
-            '<summary>Evidence &amp; proof</summary>' +
+            '<summary>Evidence details &amp; ad-tech path</summary>' +
             '<div class="kl-proof-grid">' +
+              '<div><strong>Ad path:</strong> ' + routeHtml + (cpmTag ? ' · ' + cpmTag : '') + (issueTag ? ' · ' + issueTag : '') + ' · <a href="network.html?card=' + encodeURIComponent(c.card_id) + '">Trace chain \u2192</a></div>' +
               '<div><strong>What’s broken:</strong> ' + esc(c.whats_broken) + '</div>' +
               '<div><strong>Who is responsible:</strong> ' + esc(c.who_is_responsible) + '</div>' +
               '<div><strong>Why it happened:</strong> ' + esc(c.why_it_happened) + '</div>' +
@@ -481,7 +478,7 @@
     if (elHeroCards) elHeroCards.textContent = cardTotalNum.toLocaleString("en-US");
     if (elSub) {
       elSub.textContent = (s.virtualized_in_game_cards || 0) + " in-game captures \u00b7 " +
-        (s.programmatic_byte_verified_cards || 0) + " verified scale matches";
+        (s.programmatic_byte_verified_cards || 0) + " lab-reproduced matches";
     }
 
     var elApps = document.getElementById("stat-apps");

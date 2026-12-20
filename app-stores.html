@@ -30,7 +30,7 @@
 <link rel="sitemap" type="application/xml" href="https://chrisjvargo.com/kidadlens/sitemap.xml" />
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebSite", "name": "KidAdLens — Independent Kids’ App Ad Safety Monitor", "url": "https://chrisjvargo.com/kidadlens/", "description": "Independent University of Colorado Boulder investigation exposing gambling, alcohol, cannabis, loan, and explicit ads inside 4+ and Everyone-rated kids’ games — with verified network proof and safe app alternatives.", "publisher": {"@type": "EducationalOrganization", "name": "KidAdLens — University of Colorado Boulder (CMDI / APRD)", "url": "https://chrisjvargo.com/kidadlens/", "email": "mailto:kidadlens@colorado.edu", "parentOrganization": {"@type": "CollegeOrUniversity", "name": "University of Colorado Boulder", "url": "https://www.colorado.edu/"}}, "inLanguage": "en-US"}</script>
 <script type="application/ld+json">{"@context": "https://schema.org", "@type": "BreadcrumbList", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "KidAdLens Home", "item": "https://chrisjvargo.com/kidadlens/"}, {"@type": "ListItem", "position": 2, "name": "Kids’ App Store Health Map", "item": "https://chrisjvargo.com/kidadlens/app-stores.html"}]}</script>
-<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "Kids’ App Store Health Map — Google Play vs. Apple App Store Audit | KidAdLens", "description": "Compare child ad safety across 1,000+ top Google Play and Apple App Store kids’ games, scored by verified ad creatives and COPPA child-privacy protection.", "url": "https://chrisjvargo.com/kidadlens/app-stores.html", "creator": {"@type": "EducationalOrganization", "name": "KidAdLens — University of Colorado Boulder (CMDI / APRD)", "url": "https://chrisjvargo.com/kidadlens/", "email": "mailto:kidadlens@colorado.edu", "parentOrganization": {"@type": "CollegeOrUniversity", "name": "University of Colorado Boulder", "url": "https://www.colorado.edu/"}}, "spatialCoverage": {"@type": "Place", "name": "Colorado, United States"}, "variableMeasured": ["568 byte-verified inappropriate in-app ad captures", "COPPA child-directed wire signal compliance", "Mobile ad auction CPM clearing prices"], "isAccessibleForFree": true, "distribution": {"@type": "DataDownload", "encodingFormat": "text/html", "contentUrl": "https://chrisjvargo.com/kidadlens/api.html"}}</script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "Dataset", "name": "Kids’ App Store Health Map — Google Play vs. Apple App Store Audit | KidAdLens", "description": "Compare child ad safety across 1,000+ top Google Play and Apple App Store kids’ games, scored by verified ad creatives and COPPA child-privacy protection.", "url": "https://chrisjvargo.com/kidadlens/app-stores.html", "creator": {"@type": "EducationalOrganization", "name": "KidAdLens — University of Colorado Boulder (CMDI / APRD)", "url": "https://chrisjvargo.com/kidadlens/", "email": "mailto:kidadlens@colorado.edu", "parentOrganization": {"@type": "CollegeOrUniversity", "name": "University of Colorado Boulder", "url": "https://www.colorado.edu/"}}, "spatialCoverage": {"@type": "Place", "name": "Colorado, United States"}, "variableMeasured": ["560 byte-verified inappropriate in-app ad captures", "COPPA child-directed wire signal compliance", "Mobile ad auction CPM clearing prices"], "isAccessibleForFree": true, "distribution": {"@type": "DataDownload", "encodingFormat": "text/html", "contentUrl": "https://chrisjvargo.com/kidadlens/api.html"}}</script>
 </head>
 <body class="kl-editorial">
 <a class="ucb-skip-link" href="#main-content">Skip to main content</a>
@@ -120,8 +120,12 @@
         <span class="kl-eyebrow">Ecosystem Health Map · 795 Kids-Eligible Apps (567 Scored)</span>
         <h1>Most audited kids’ games on Google Play and Apple’s App Store fail basic child-privacy checks.</h1>
         <p class="kl-lead kl-lead-wide">
-          <strong>Tile size</strong> shows audience reach. <strong>Red</strong> means verified harmful ads or wire-proven tracking; <strong>green</strong> means 2,000+ clean ads and zero COPPA flags; <strong>grey</strong> is not yet scored.
+          <strong>Tile size</strong> shows audience reach. <strong>Red</strong> = harmful ads or verified hidden child tracking; <strong>orange</strong> = caution/under review; <strong>green</strong> = 2,000+ clean ads &amp; 0 COPPA flags; <strong>slate-blue</strong> = privacy checked, ads still testing; <strong>grey</strong> = not yet tested.
         </p>
+      </div>
+      <div class="as-top-lookup">
+        <input type="search" id="as-search" class="kl-net-search" placeholder="Check a kids’ app (e.g., Piano Kids, Block Out!, Smash Fest!)…" aria-label="Search audited kids apps" />
+        <span class="as-top-lookup-hint">Type any app name to filter the map &amp; table below.</span>
       </div>
       <section class="as-scorecards" id="as-scorecards" aria-label="Google Play vs Apple App Store health summary">
         <div class="as-store-card" id="as-card-android">
@@ -154,14 +158,17 @@
               <button type="button" class="kl-seg" data-store="ios" id="as-pill-ios">Apple App Store (305)</button>
             </div>
           </div>
-          <div class="as-ctrl-group">
-            <span class="kl-net-group-label">Area scale</span>
-            <div class="kl-seg-group" id="as-scale-pills" role="group" aria-label="Audience area scale">
-              <button type="button" class="kl-seg is-active" data-scale="sqrt">Balanced Reach</button>
-              <button type="button" class="kl-seg" data-scale="linear">True Linear</button>
+          <details class="as-ctrl-group as-adv-options">
+            <summary class="as-adv-options-summary">Advanced map options ▾</summary>
+            <div class="as-adv-options-body">
+              <span class="kl-net-group-label">Area scale</span>
+              <div class="kl-seg-group" id="as-scale-pills" role="group" aria-label="Audience area scale">
+                <button type="button" class="kl-seg is-active" data-scale="sqrt">Balanced Reach</button>
+                <button type="button" class="kl-seg" data-scale="linear">True Linear</button>
+              </div>
             </div>
-          </div>
-          <input type="search" id="as-search" class="kl-net-search" placeholder="Search audited apps…" aria-label="Search audited kids apps" />
+          </details>
+          
         </div>
         <div class="as-legend-row" id="as-tier-pills" role="group" aria-label="Filter by safety score tier"></div>
       </section>

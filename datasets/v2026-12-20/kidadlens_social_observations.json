@@ -1,0 +1,47 @@
+{
+  "schema": "kidadlens-public-dataset/kidadlens_social_observations/1",
+  "generated_utc": "2026-12-20T08:18:31Z",
+  "privacy_boundary": "No individual impression data are released. Like Pew Research Center's public-use files, KidAdLens withholds raw impression logs, device traces, and personally identifiable records—publishing only verified aggregate app-, creative-, network-, and auction-level datasets ready for independent replication.",
+  "source": "KidAdLens — University of Colorado Boulder (CMDI / APRD)",
+  "license": "CC BY 4.0 (Creative Commons Attribution 4.0 International)",
+  "ethical_use_note": "Attribution required; non-binding academic norm: do not use for child profiling or ad targeting.",
+  "row_count": 2,
+  "fields": [
+    "platform",
+    "label",
+    "age_band",
+    "status",
+    "verified_ads_observed",
+    "code_findings_count",
+    "platform_sessions",
+    "platform_flows_scanned",
+    "platform_frames_screened",
+    "generated_utc"
+  ],
+  "rows": [
+    {
+      "platform": "tiktok",
+      "label": "TikTok",
+      "age_band": "13+",
+      "status": "code observations published; feed observation pending",
+      "verified_ads_observed": 0,
+      "code_findings_count": 1,
+      "platform_sessions": 0,
+      "platform_flows_scanned": 0,
+      "platform_frames_screened": 0,
+      "generated_utc": "2026-12-20T07:57:23Z"
+    },
+    {
+      "platform": "instagram",
+      "label": "Instagram",
+      "age_band": "13+",
+      "status": "observations published",
+      "verified_ads_observed": 4,
+      "code_findings_count": 1,
+      "platform_sessions": 25,
+      "platform_flows_scanned": 4744,
+      "platform_frames_screened": 283,
+      "generated_utc": "2026-12-20T07:57:23Z"
+    }
+  ]
+}

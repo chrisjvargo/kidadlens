@@ -12,7 +12,7 @@
       "max_cpm_usd": 23.23,
       "median_cpm_usd": 0.99,
       "meets_min_sample": true,
-      "p90_cpm_usd": 21.48,
+      "p90_cpm_usd": null,
       "platform": "ios",
       "store_id": "com.nebula.mahjongtile.ios"
     },
@@ -42,7 +42,7 @@
       "max_cpm_usd": 7.56,
       "median_cpm_usd": 5.4,
       "meets_min_sample": true,
-      "p90_cpm_usd": 5.4,
+      "p90_cpm_usd": null,
       "platform": "ios",
       "store_id": "gen.tech.impulse"
     },
@@ -57,7 +57,7 @@
       "max_cpm_usd": 3.38,
       "median_cpm_usd": 1.77,
       "meets_min_sample": true,
-      "p90_cpm_usd": 2.92,
+      "p90_cpm_usd": null,
       "platform": "ios",
       "store_id": "com.momwillbeproud.artworkout.v3"
     },
@@ -73,7 +73,7 @@
       "max_cpm_usd": 1.03,
       "median_cpm_usd": 0.62,
       "meets_min_sample": true,
-      "p90_cpm_usd": 0.79,
+      "p90_cpm_usd": null,
       "platform": "ios",
       "store_id": "com.flow.cannon-ball"
     },
@@ -88,7 +88,7 @@
       "max_cpm_usd": 3.6,
       "median_cpm_usd": 0.07,
       "meets_min_sample": true,
-      "p90_cpm_usd": 0.19,
+      "p90_cpm_usd": null,
       "platform": "ios",
       "store_id": "com.blockpuzzle.us.ios"
     },
@@ -135,7 +135,7 @@
       "max_cpm_usd": 30.62,
       "median_cpm_usd": 9.67,
       "meets_min_sample": false,
-      "p90_cpm_usd": 9.76,
+      "p90_cpm_usd": null,
       "platform": "ios",
       "store_id": "com.oakever.jigsawcard"
     },
@@ -151,7 +151,7 @@
       "max_cpm_usd": 0.65,
       "median_cpm_usd": 0.28,
       "meets_min_sample": false,
-      "p90_cpm_usd": 0.45,
+      "p90_cpm_usd": null,
       "platform": "ios",
       "store_id": "com.grandgames.magicsort"
     },
@@ -166,7 +166,7 @@
       "max_cpm_usd": 0.36,
       "median_cpm_usd": 0.23,
       "meets_min_sample": false,
-      "p90_cpm_usd": 0.1,
+      "p90_cpm_usd": null,
       "platform": "ios",
       "store_id": "com.grandgames.catblockjam"
     },
@@ -180,7 +180,7 @@
       "max_cpm_usd": 0.1,
       "median_cpm_usd": 0.06,
       "meets_min_sample": false,
-      "p90_cpm_usd": 0.01,
+      "p90_cpm_usd": null,
       "platform": "ios",
       "store_id": "com.vitastudio.mahjong"
     },
@@ -194,7 +194,7 @@
       "max_cpm_usd": 0.1,
       "median_cpm_usd": 0.03,
       "meets_min_sample": false,
-      "p90_cpm_usd": 0.03,
+      "p90_cpm_usd": null,
       "platform": "ios",
       "store_id": "com.easybrain.sudoku"
     }
@@ -299,7 +299,7 @@
       "network": "Mintegral"
     }
   ],
-  "generated_utc": "2026-12-20T07:06:45Z",
+  "generated_utc": "2026-12-20T07:57:06Z",
   "headline_metrics": {
     "child_safe_superawesome_avg_cpm_usd": 10.72,
     "distinct_apps_with_cpm": 14,
@@ -724,71 +724,201 @@
     }
   ],
   "predictive_model": {
-    "baseline_banner_cpm_usd": 0.22,
-    "coefficients": {
-      "intercept": 0.2027,
-      "is_child_safe_contextual": -0.02293,
-      "is_gambling_or_finance_advertiser": -0.11722,
-      "is_interstitial": 0.63239,
-      "is_mega_reach_app": 0.60847,
-      "is_rewarded": 0.33221,
-      "is_tier1_broker": 1.16076
+    "baseline_banner_cpm_usd": 0.06,
+    "coefficient_details": {
+      "intercept": {
+        "beta_log_cpm": -2.79267,
+        "ci95_mult_high": 0.1,
+        "ci95_mult_low": 0.04,
+        "ci95_pct_high": -90.4,
+        "ci95_pct_low": -96.1,
+        "multiplier": 0.06,
+        "p_value": 0.0,
+        "pct_effect": -93.9,
+        "predicted_marginal_usd": 0.06,
+        "se_hc3": 0.24661,
+        "t_stat": -11.324
+      },
+      "is_child_safe_contextual": {
+        "beta_log_cpm": -0.02388,
+        "ci95_mult_high": 1.09,
+        "ci95_mult_low": 0.88,
+        "ci95_pct_high": 9.1,
+        "ci95_pct_low": -11.8,
+        "multiplier": 0.98,
+        "p_value": 0.655426,
+        "pct_effect": -2.4,
+        "predicted_marginal_usd": 0.06,
+        "se_hc3": 0.05352,
+        "t_stat": -0.446
+      },
+      "is_gambling_or_finance_advertiser": {
+        "beta_log_cpm": 0.11873,
+        "ci95_mult_high": 2.16,
+        "ci95_mult_low": 0.64,
+        "ci95_pct_high": 115.8,
+        "ci95_pct_low": -36.4,
+        "multiplier": 1.13,
+        "p_value": 0.718731,
+        "pct_effect": 12.6,
+        "predicted_marginal_usd": 0.07,
+        "se_hc3": 0.32967,
+        "t_stat": 0.36
+      },
+      "is_interstitial": {
+        "beta_log_cpm": 2.24113,
+        "ci95_mult_high": 17.2,
+        "ci95_mult_low": 4.86,
+        "ci95_pct_high": 1620.0,
+        "ci95_pct_low": 385.8,
+        "multiplier": 9.4,
+        "p_value": 0.0,
+        "pct_effect": 840.4,
+        "predicted_marginal_usd": 0.58,
+        "se_hc3": 0.33371,
+        "t_stat": 6.716
+      },
+      "is_mega_reach_app": {
+        "beta_log_cpm": 1.56024,
+        "ci95_mult_high": 8.11,
+        "ci95_mult_low": 2.86,
+        "ci95_pct_high": 711.3,
+        "ci95_pct_low": 185.7,
+        "multiplier": 4.76,
+        "p_value": 0.0,
+        "pct_effect": 376.0,
+        "predicted_marginal_usd": 0.29,
+        "se_hc3": 0.26629,
+        "t_stat": 5.859
+      },
+      "is_rewarded": {
+        "beta_log_cpm": 1.85694,
+        "ci95_mult_high": 11.42,
+        "ci95_mult_low": 3.35,
+        "ci95_pct_high": 1042.0,
+        "ci95_pct_low": 234.6,
+        "multiplier": 6.4,
+        "p_value": 0.0,
+        "pct_effect": 540.4,
+        "predicted_marginal_usd": 0.39,
+        "se_hc3": 0.33061,
+        "t_stat": 5.617
+      },
+      "is_tier1_broker": {
+        "beta_log_cpm": 1.54509,
+        "ci95_mult_high": 5.25,
+        "ci95_mult_low": 4.2,
+        "ci95_pct_high": 425.5,
+        "ci95_pct_low": 319.5,
+        "multiplier": 4.69,
+        "p_value": 0.0,
+        "pct_effect": 368.8,
+        "predicted_marginal_usd": 0.29,
+        "se_hc3": 0.0579,
+        "t_stat": 26.686
+      }
     },
-    "cv_mae_usd": 3.09,
-    "cv_r2_log_cpm": 0.554,
+    "coefficients": {
+      "intercept": -2.79267,
+      "is_child_safe_contextual": -0.02388,
+      "is_gambling_or_finance_advertiser": 0.11873,
+      "is_interstitial": 2.24113,
+      "is_mega_reach_app": 1.56024,
+      "is_rewarded": 1.85694,
+      "is_tier1_broker": 1.54509
+    },
+    "cv_mae_usd": 3.01,
+    "cv_r2_log_cpm": 0.565,
+    "distinct_apps": 14,
     "drivers": [
       {
-        "driver": "Major Brand Ad Broker (AdMob, InMobi, Liftoff, SuperAwesome)",
-        "feature": "is_tier1_broker",
-        "log_coef": 1.1608,
-        "multiplier": 3.19,
-        "pct_effect": 219.0,
-        "plain_explanation": "Large, high-demand brokers compete aggressively for kids' screen time and bid dramatically higher than bargain long-tail exchanges."
-      },
-      {
+        "ci95_mult_high": 17.2,
+        "ci95_mult_low": 4.86,
+        "ci95_pct_high": 1620.0,
+        "ci95_pct_low": 385.8,
         "driver": "Full-Screen Interstitial Break vs. Small Strip Banner",
         "feature": "is_interstitial",
-        "log_coef": 0.6324,
-        "multiplier": 1.88,
-        "pct_effect": 88.0,
-        "plain_explanation": "Covering the entire phone screen between game levels sells for far more than a narrow 320×50 banner strip."
+        "log_coef": 2.2411,
+        "multiplier": 9.4,
+        "p_value": 0.0,
+        "pct_effect": 840.4,
+        "plain_explanation": "Covering the entire phone screen between game levels commands a 9.40× exact log-linear CPM premium over a narrow 320×50 banner strip.",
+        "se_hc3": 0.3337
       },
       {
-        "driver": "Blockbuster Audience Scale (e.g., Subway Surfers)",
-        "feature": "is_mega_reach_app",
-        "log_coef": 0.6085,
-        "multiplier": 1.84,
-        "pct_effect": 84.0,
-        "plain_explanation": "Household-name games with tens of millions of monthly players command significantly higher bids than smaller casual puzzles."
-      },
-      {
+        "ci95_mult_high": 11.42,
+        "ci95_mult_low": 3.35,
+        "ci95_pct_high": 1042.0,
+        "ci95_pct_low": 234.6,
         "driver": "Full-Screen Rewarded Video vs. Small Strip Banner",
         "feature": "is_rewarded",
-        "log_coef": 0.3322,
-        "multiplier": 1.39,
-        "pct_effect": 39.0,
-        "plain_explanation": "Making a child watch a full 15–30 second video to keep playing guarantees undivided attention and commands a strong premium."
+        "log_coef": 1.8569,
+        "multiplier": 6.4,
+        "p_value": 0.0,
+        "pct_effect": 540.4,
+        "plain_explanation": "Making a child watch a full 15–30 second video to keep playing guarantees undivided attention and earns 6.40× banner pricing.",
+        "se_hc3": 0.3306
       },
       {
+        "ci95_mult_high": 8.11,
+        "ci95_mult_low": 2.86,
+        "ci95_pct_high": 711.3,
+        "ci95_pct_low": 185.7,
+        "driver": "Blockbuster Audience Scale (Subway Surfers)",
+        "feature": "is_mega_reach_app",
+        "log_coef": 1.5602,
+        "multiplier": 4.76,
+        "p_value": 0.0,
+        "pct_effect": 376.0,
+        "plain_explanation": "Household-name games with tens of millions of monthly players command 4.76× higher bids than smaller casual puzzle titles (note: 91.9% of the 1,030-bid mediation sample is Subway Surfers).",
+        "se_hc3": 0.2663
+      },
+      {
+        "ci95_mult_high": 5.25,
+        "ci95_mult_low": 4.2,
+        "ci95_pct_high": 425.5,
+        "ci95_pct_low": 319.5,
+        "driver": "Major Brand Ad Networks (Meta, Google, AppLovin, SuperAwesome)",
+        "feature": "is_tier1_broker",
+        "log_coef": 1.5451,
+        "multiplier": 4.69,
+        "p_value": 0.0,
+        "pct_effect": 368.8,
+        "plain_explanation": "Top-tier ad platforms bid 4.69× higher than bargain long-tail exchanges across comparable formats.",
+        "se_hc3": 0.0579
+      },
+      {
+        "ci95_mult_high": 2.16,
+        "ci95_mult_low": 0.64,
+        "ci95_pct_high": 115.8,
+        "ci95_pct_low": -36.4,
         "driver": "Gambling & Credit Advertisers in Discount Slots",
         "feature": "is_gambling_or_finance_advertiser",
-        "log_coef": -0.1172,
-        "multiplier": 0.89,
-        "pct_effect": -11.0,
-        "plain_explanation": "Sportsbooks, casinos, and loan apps don't have to pay luxury prices to reach kids — on open puzzle apps they win impressions at $0.76 avg CPM in the n=15 open-exchange subsample (full verified gambling ledger: $7.27 avg across n=353)."
+        "log_coef": 0.1187,
+        "multiplier": 1.13,
+        "p_value": 0.718731,
+        "pct_effect": 12.6,
+        "plain_explanation": "Once format, app reach, and broker tier are controlled, gambling/finance bids show no statistically significant premium (1.13×, 95% CI 0.64×–2.16×, p = 0.719); full verified gambling ledger averages $7.27 (median $1.24, n=353), with open-exchange puzzle slots at $0.76 (n=15, excl. 4 Sezzle loan bids).",
+        "se_hc3": 0.3297
       },
       {
+        "ci95_mult_high": 1.09,
+        "ci95_mult_low": 0.88,
+        "ci95_pct_high": 9.1,
+        "ci95_pct_low": -11.8,
         "driver": "Kid-Safe Contextual Network (SuperAwesome)",
         "feature": "is_child_safe_contextual",
-        "log_coef": -0.0229,
+        "log_coef": -0.0239,
         "multiplier": 0.98,
-        "pct_effect": -2.0,
-        "plain_explanation": "Independent child-safe contextual network SuperAwesome achieves competitive parity (~0.98× format- and scale-adjusted; $10.72 unadjusted mean, $13.87 median across n=155 bids) — suggesting competitive format-adjusted rates without behavioral child tracking (corpus 91.9% Subway Surfers)."
+        "p_value": 0.655426,
+        "pct_effect": -2.4,
+        "plain_explanation": "In our observational log(CPM) model (91.9% Subway Surfers), kid-safe contextual network SuperAwesome clears at 0.98× (95% bootstrap CI 0.88×–1.09×, p = 0.655; unadjusted $10.72 mean, $13.87 median, n=155)—statistically indistinguishable from behavioral peers on comparable slots.",
+        "se_hc3": 0.0535
       }
     ],
-    "model_family": "Regularized Log-Linear Ridge Regression on log1p(CPM) (L2 lambda=1.0, unpenalized intercept, 5-Fold CV)",
+    "model_family": "Unpenalized OLS Log-Linear Regression on log(CPM) (HC3 Robust SEs, 1,000-Draw Bootstrap 95% CIs, 5-Fold CV)",
     "ok": true,
-    "ridge_alpha": 1.0,
+    "ridge_alpha": 0.0,
     "training_observations": 1030
   },
   "schema": "kidadlens-ad-economy/1"

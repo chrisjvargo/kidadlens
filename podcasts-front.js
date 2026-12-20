@@ -64,7 +64,7 @@
       "pod-shows-audited": fmtNum(s.shows_audited),
       "pod-shows-cataloged": fmtNum(dkAud) + " Direct Kids + " + fmtNum(s.co_listen_shows_audited || s.family_co_listen_shows) + " Co-Listen audited (" + fmtNum(s.shows_cataloged) + " cataloged)",
       "pod-episodes-pulled": fmtNum(dkAud),
-      "pod-episodes-transcribed": fmtNum(dkHH) + " high-harm adult ads across " + fmtNum(dkAds) + " clips (3 shows pending)",
+      "pod-episodes-transcribed": fmtNum(dkHH) + " high-harm adult ads across " + fmtNum(dkAds) + " clips (" + fmtNum(Math.max(0, (s.direct_kids_shows || dkAud) - dkAud)) + " awaiting pull; 95% upper bound ≤ " + (dkAds > 0 ? (300 / dkAds).toFixed(1) : "0") + "%)",
       "pod-splices-confirmed": fmtNum(swShows),
       "pod-splices-sub": fmtNum(s.direct_kids_splices_confirmed || 0) + " Direct Kids + " + fmtNum(s.co_listen_splices_confirmed || 0) + " Co-Listen (" + fmtNum(s.paired_splices_confirmed) + " episodes)",
       "pod-ads-verified": fmtNum(s.ads_verified),
@@ -306,18 +306,29 @@
     });
     if (activeStratum === "family_co_listen") {
       var note = el("p", "kl-device-note kl-mb-1",
-        "Separate benchmark stratum: These shows are general-audience / co-listen news, politics, and true-crime podcasts — NOT direct kids’ podcasts. All " + fmtNum((d.summary && (d.summary.co_listen_high_harm_ads != null ? d.summary.co_listen_high_harm_ads : d.summary.high_harm_ads)) || 0) + " high-harm adult ads (gambling, Rx pharma, alcohol, mature) appeared in this benchmark stratum, while Direct Kids’ Shows had 0.");
+        "General-audience / co-listen benchmark: These shows are general-audience / co-listen news, politics, and true-crime podcasts — NOT direct kids’ podcasts. All " + fmtNum((d.summary && (d.summary.co_listen_high_harm_ads != null ? d.summary.co_listen_high_harm_ads : d.summary.high_harm_ads)) || 0) + " high-harm adult ads (gambling, Rx pharma, alcohol, mature) appeared in this benchmark stratum, while Direct Kids’ Shows had 0.");
       host.appendChild(note);
     } else {
       var goodNote = el("p", "kl-device-note kl-mb-1",
-        "Direct Kids’ Shows stratum: Showing verified commercial and sponsor ads observed inside dedicated children’s podcasts (0 high-harm adult ads observed across " + fmtNum(filtered.length) + " verified clips).");
+        "Direct Kids’ Shows: Showing verified commercial and sponsor ads observed inside dedicated children’s podcasts (0 high-harm adult ads observed across " + fmtNum(filtered.length) + " verified clips).");
       host.appendChild(goodNote);
     }
     if (!filtered.length) {
       host.appendChild(el("p", "kl-empty-state", "No audio exhibits in this stratum yet."));
       return;
     }
-    var shown = filtered.slice(0, visibleCardLimit);
+    var ordered = filtered;
+    if (activeStratum === "direct_kids") {
+      var kidsFirst = filtered.filter(function (c) { return c.child_appropriateness !== "adult_general" && c.child_appropriateness !== "high_harm_adult"; });
+      var parentRest = filtered.filter(function (c) { return c.child_appropriateness === "adult_general" || c.child_appropriateness === "high_harm_adult"; });
+      var deduped = [], seenSB = {}, dupTail = [];
+      kidsFirst.concat(parentRest).forEach(function (c) {
+        var sb = String(c.show_id || c.show_name || "").toLowerCase() + "::" + String(c.advertiser || "").toLowerCase();
+        if (!seenSB[sb]) { seenSB[sb] = 1; deduped.push(c); } else { dupTail.push(c); }
+      });
+      ordered = deduped.concat(dupTail);
+    }
+    var shown = ordered.slice(0, visibleCardLimit);
     var grid = el("div", "kl-card-grid");
     shown.forEach(function (c) {
       var art = el("article", "kl-card");

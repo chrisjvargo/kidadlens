@@ -98,6 +98,20 @@
     if (cred) cred.textContent = lead.credit || "Editorial illustration · KidAdLens / CU Boulder CMDI";
   }
 
+  function plainParentAd(txt) {
+    var s = String(txt || "");
+    s = s.replace(/\s+via\s+[a-z0-9._-]+/gi, "");
+    s = s.replace(/\s*\(\$[0-9.,]+(?:[–-]\$[0-9.,]+)?\s*CPM[^)]*\)/gi, "");
+    s = s.replace(/\s*at\s+\$[0-9.,]+\s*CPM/gi, "");
+    s = s.replace(/\s*\(including under iOS ATT-denied\)/gi, " (even with tracking off)");
+    s = s.replace(/\s*\(SDK v13[^)]*\)/gi, "");
+    s = s.replace(/\s*\(Verified Scale Match[^)]*\)/gi, "");
+    s = s.replace(/\bSDK\s*v[0-9.]+\b/gi, "ad software");
+    s = s.replace(/\bATT-denied\b/gi, "tracking off");
+    s = s.replace(/\bSHA-256\s*receipt\b/gi, "verified capture");
+    return s.replace(/\s{2,}/g, " ").trim();
+  }
+
   function buildFairUseExhibitsHtml(exhibits) {
     if (!exhibits || !Array.isArray(exhibits.items) || !exhibits.items.length) return "";
     var cardsHtml = exhibits.items.map(function (it) {
@@ -122,7 +136,7 @@
               '<span class="kl-exhibit-harm">' + esc(it.harm_badge || "Adult Ad") + "</span>" +
               (it.meta_badge ? '<span class="kl-exhibit-meta kl-parent-hide">' + esc(it.meta_badge) + "</span>" : "") +
             "</div>" +
-            '<p class="kl-exhibit-cap">' + esc(it.caption || "") + "</p>" +
+            '<p class="kl-exhibit-cap"><span class="kl-parent-only">' + esc(plainParentAd(it.caption || "")) + '</span><span class="kl-parent-hide">' + esc(it.caption || "") + "</span></p>" +
             '<a class="kl-exhibit-trace kl-parent-hide" href="' + esc(it.trace_href || "network.html") + '">Trace exact wire chain →</a>' +
           "</div>" +
         "</div>"
@@ -296,6 +310,9 @@
       }).join("");
       var figHtml = inlineAfter[idx] || "";
       return (
+        '<section class="kl-story-section" id="' + esc(sid) + '">' +
+          '<h2>' + esc(sec.heading || "") + "</h2>" +
+          '<div class="kl-story-sec-copy">' + paras + "</div>" +
           figHtml +
         "</section>"
       );
@@ -348,7 +365,7 @@
           ? '<img class="kl-app-icon" src="' + esc(app.icon) + '" alt="" width="34" height="34" />'
           : '<span class="kl-app-icon kl-app-icon-fallback" aria-hidden="true">' + esc((app.title || "?").charAt(0).toUpperCase()) + "</span>";
         var adsHtml = (app.verified_high_risk_ads || []).slice(0, 3).map(function (ad) {
-          return "<li>" + esc(ad) + "</li>";
+          return '<li><span class="kl-parent-only">' + esc(plainParentAd(ad)) + '</span><span class="kl-parent-hide">' + esc(ad) + "</span></li>";
         }).join("");
         return (
           "<tr>" +
@@ -356,7 +373,7 @@
               iconHtml +
               '<div class="kl-app-chip-text">' +
                 '<span class="kl-app-chip-name">' + esc(app.title) + "</span>" +
-                '<span class="kl-app-chip-pub">' + esc(app.publisher) + " · <code>" + esc(app.bundle_id) + "</code></span>" +
+                '<span class="kl-app-chip-pub">' + esc(app.publisher) + '<span class="kl-parent-hide"> · <code>' + esc(app.bundle_id) + "</code></span></span>" +
               "</div>" +
             "</div></td>" +
             '<td><span class="kl-age-pill ' + ratingClass + '">' + esc(app.age_rating_display || "") + "</span>" +
@@ -396,7 +413,7 @@
           ? '<img class="kl-app-icon" src="' + esc(app.icon) + '" alt="" width="34" height="34" />'
           : '<span class="kl-app-icon kl-app-icon-fallback" aria-hidden="true">' + esc((app.title || "?").charAt(0).toUpperCase()) + "</span>";
         var adsHtml = (app.verified_high_risk_ads || []).slice(0, 3).map(function (ad) {
-          return "<li>" + esc(ad) + "</li>";
+          return '<li><span class="kl-parent-only">' + esc(plainParentAd(ad)) + '</span><span class="kl-parent-hide">' + esc(ad) + "</span></li>";
         }).join("");
         return (
           "<tr>" +
@@ -404,7 +421,7 @@
               iconHtml +
               '<div class="kl-app-chip-text">' +
                 '<span class="kl-app-chip-name">' + esc(app.title) + "</span>" +
-                '<span class="kl-app-chip-pub">' + esc(app.publisher) + " · <code>" + esc(app.bundle_id) + "</code></span>" +
+                '<span class="kl-app-chip-pub">' + esc(app.publisher) + '<span class="kl-parent-hide"> · <code>' + esc(app.bundle_id) + "</code></span></span>" +
               "</div>" +
             "</div></td>" +
             '<td><span class="kl-age-pill ' + ratingClass + '">' + esc(app.age_rating_display || "") + "</span>" +
@@ -463,7 +480,7 @@
           ? '<img class="kl-app-icon" src="' + esc(app.icon) + '" alt="" width="34" height="34" />'
           : '<span class="kl-app-icon kl-app-icon-fallback" aria-hidden="true">' + esc((app.title || "?").charAt(0).toUpperCase()) + "</span>";
         var adsHtml = (app.verified_high_risk_ads || []).slice(0, 3).map(function (ad) {
-          return "<li>" + esc(ad) + "</li>";
+          return '<li><span class="kl-parent-only">' + esc(plainParentAd(ad)) + '</span><span class="kl-parent-hide">' + esc(ad) + "</span></li>";
         }).join("");
         return (
           "<tr>" +
@@ -471,7 +488,7 @@
               iconHtml +
               '<div class="kl-app-chip-text">' +
                 '<span class="kl-app-chip-name">' + esc(app.title) + "</span>" +
-                '<span class="kl-app-chip-pub">' + esc(app.publisher) + " · <code>" + esc(app.bundle_id) + "</code></span>" +
+                '<span class="kl-app-chip-pub">' + esc(app.publisher) + '<span class="kl-parent-hide"> · <code>' + esc(app.bundle_id) + "</code></span></span>" +
               "</div>" +
             "</div></td>" +
             '<td><span class="kl-age-pill ' + ratingClass + '">' + esc(app.age_rating_display || app.apple_age_rating || "") + "</span></td>" +
@@ -507,7 +524,7 @@
         ? '<img class="kl-app-icon" src="' + esc(app.icon) + '" alt="" width="34" height="34" />'
         : '<span class="kl-app-icon kl-app-icon-fallback" aria-hidden="true">' + esc((app.title || "?").charAt(0).toUpperCase()) + "</span>";
       var adsHtml = (app.verified_high_risk_ads || []).slice(0, 3).map(function (ad) {
-        return "<li>" + esc(ad) + "</li>";
+        return '<li><span class="kl-parent-only">' + esc(plainParentAd(ad)) + '</span><span class="kl-parent-hide">' + esc(ad) + "</span></li>";
       }).join("");
       var orphanNote = app.orphaned_set_aru_selector
         ? '<div style="font-size:0.74rem;color:var(--ink-subtle);margin-top:0.2rem;">Contains orphaned dead-no-op <code>setIsAgeRestrictedUser:</code> selector</div>'
@@ -518,7 +535,7 @@
             iconHtml +
             '<div class="kl-app-chip-text">' +
               '<span class="kl-app-chip-name">' + esc(app.title) + "</span>" +
-              '<span class="kl-app-chip-pub">' + esc(app.publisher) + " · <code>" + esc(app.bundle_id) + "</code></span>" +
+              '<span class="kl-app-chip-pub">' + esc(app.publisher) + '<span class="kl-parent-hide"> · <code>' + esc(app.bundle_id) + "</code></span></span>" +
             "</div>" +
           "</div></td>" +
           '<td><span class="kl-age-pill ' + ratingClass + '">' + storePrefix + esc(app.apple_age_rating) + "</span>" +
@@ -579,18 +596,24 @@
       var isParentMode = _artEl ? _artEl.classList.contains("kl-story-parent-mode") : (typeof currentViewMode !== "undefined" ? currentViewMode === "parent" : true);
       var displaySlice = slice;
       if (isParentMode && lim <= 12 && cards.length > lim) {
-        var picked = [], seenPair = {}, seenApp = {};
+        var picked = [], seenPair = {}, seenApp = {}, brandCnt = {};
         for (var pi = 0; pi < cards.length && picked.length < lim; pi++) {
           var pc = cards[pi];
           var pa = ((pc.apps && pc.apps[0] && pc.apps[0].app_title) || "").toLowerCase();
-          var pk = pa + "::" + String(pc.brand || "").toLowerCase();
-          if (!seenApp[pa] && !seenPair[pk]) { picked.push(pc); seenApp[pa] = 1; seenPair[pk] = 1; }
+          var pb = String(pc.brand || "").toLowerCase();
+          var pk = pa + "::" + pb;
+          if (!seenApp[pa] && !seenPair[pk] && (brandCnt[pb] || 0) < 1) {
+            picked.push(pc); seenApp[pa] = 1; seenPair[pk] = 1; brandCnt[pb] = (brandCnt[pb] || 0) + 1;
+          }
         }
         for (var pj = 0; pj < cards.length && picked.length < lim; pj++) {
           var qc = cards[pj];
           var qa = ((qc.apps && qc.apps[0] && qc.apps[0].app_title) || "").toLowerCase();
-          var qk = qa + "::" + String(qc.brand || "").toLowerCase();
-          if (!seenPair[qk]) { picked.push(qc); seenPair[qk] = 1; }
+          var qb = String(qc.brand || "").toLowerCase();
+          var qk = qa + "::" + qb;
+          if (!seenPair[qk] && (brandCnt[qb] || 0) < 2) {
+            picked.push(qc); seenPair[qk] = 1; brandCnt[qb] = (brandCnt[qb] || 0) + 1;
+          }
         }
         for (var pk2 = 0; pk2 < cards.length && picked.length < lim; pk2++) {
           if (picked.indexOf(cards[pk2]) === -1) picked.push(cards[pk2]);
@@ -950,9 +973,13 @@
     var sNum = Number(story.story_number) || 1;
     var blkPrefix = sNum === 1 ? "story" : ("story-" + sNum);
     if (titleEl && story.headline) {
+      titleEl.setAttribute("data-edit-block", sNum === 1 ? "story-001-title" : (blkPrefix + "-title"));
+      titleEl.removeAttribute("data-edit-modified");
       titleEl.textContent = story.headline;
     }
     if (dekEl && story.dek) {
+      dekEl.setAttribute("data-edit-block", blkPrefix + "-dek");
+      dekEl.removeAttribute("data-edit-modified");
       dekEl.textContent = story.dek;
     }
     if (bylineEl && story.byline) bylineEl.textContent = story.byline;
@@ -960,6 +987,8 @@
       datelineEl.textContent = "Published " + story.published_display + " · Independent Investigation";
     }
     if (openingEl && story.opening_release_statement) {
+      openingEl.setAttribute("data-edit-block", sNum === 1 ? "story-opening-statement" : (blkPrefix + "-opening"));
+      openingEl.removeAttribute("data-edit-modified");
       openingEl.textContent = story.opening_release_statement;
     }
     if (story.verbatim_server_quote) {
@@ -971,6 +1000,8 @@
         quoteEl.textContent = "“" + story.verbatim_server_quote.quote + "”";
       }
       if (quoteCtxEl && story.verbatim_server_quote.context) {
+        quoteCtxEl.setAttribute("data-edit-block", blkPrefix + "-verbatim-context");
+        quoteCtxEl.removeAttribute("data-edit-modified");
         quoteCtxEl.textContent = story.verbatim_server_quote.context;
       }
     }

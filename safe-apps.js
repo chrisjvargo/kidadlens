@@ -174,7 +174,7 @@
     return (
       '<div class="kl-safe-card-compact-checks">' +
         '<div><strong style="color:#065f46;">&#10003; ' + esc(headline) + '</strong></div>' +
-        '<div style="color:#475569;margin-top:0.2rem;">Passed all 6 CU Boulder COPPA &amp; Colorado privacy checks · 0 tracking flags · Re-checked monthly.</div>' +
+        '<div style="color:#475569;margin-top:0.2rem;font-size:0.82rem;">Android certified · Check same publisher inside Amazon Kids+ · iPad version not yet certified.</div>' +
       '</div>'
     );
   }
@@ -234,7 +234,7 @@
           "</dl>" +
           '<div class="kl-safe-app-foot">' +
             storeCta +
-            '<a class="kl-safe-alert-link" href="alerts.html">Get alerts for new safe apps →</a>' +
+            '<a class="kl-safe-alert-link" href="app-stores.html?app=android:' + encodeURIComponent(entry.store_id || entry.id || '') + '">View audit sheet →</a>' +
           "</div>" +
         "</article>"
       );

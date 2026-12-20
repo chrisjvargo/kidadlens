@@ -67,8 +67,8 @@
     if (h1 && s.ads_seen > 0) {
       var harmN = Number(s.flagged_harm_ads || 0);
       h1.textContent = harmN > 0
-        ? "Instagram showed our 13+ test account " + fmt(harmN) + " alcohol " + (harmN === 1 ? "ad" : "ads") + " (TikTok: 0 observed yet)"
-        : "Ads observed on Instagram (13+ platform) via our lab account";
+        ? "Our adult (21+) Instagram lab account saw " + fmt(harmN) + " beer Story " + (harmN === 1 ? "ad" : "ads") + "; TikTok feed not yet observed."
+        : "Our adult (21+) Instagram lab account saw " + fmt(s.ads_seen) + " ads; TikTok feed not yet observed.";
     }
   }
 
@@ -322,7 +322,8 @@
       host.appendChild(el("p", "kl-empty-state", d.labels.cards_empty));
       return;
     }
-    var grid = el("div", "kl-card-grid");
+    var grid = el("div", "kl-card-grid" + (d.cards.length === 4 ? " kl-social-grid-4" : ""));
+    grid.id = "social-cards-grid";
     d.cards.forEach(function (c) {
       var art = el("article", "kl-card");
       var img = el("img", "kl-creative-img soc-card-media");

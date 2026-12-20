@@ -379,7 +379,7 @@
           '<div style="line-height:1.45;">' +
             '<strong>Request an audit for ' + esc(payload.title) + ' (no account required):</strong>' +
             '<div style="display:flex;flex-wrap:wrap;gap:0.45rem;margin-top:0.45rem;">' +
-              '<a class="kl-sr-req-btn" style="text-decoration:none;" href="' + esc(mailUrl) + '">Email Lab (1 Click) →</a>' +
+              '<a class="kl-sr-req-btn" style="text-decoration:none;" href="' + esc(mailUrl) + '">Email Lab (1 Click) →</a><button type="button" class="kl-sr-plat-btn" onclick="navigator.clipboard&&navigator.clipboard.writeText(decodeURIComponent(this.dataset.body));this.textContent=this.dataset.done" data-done="Copied!" data-body="' + encodeURIComponent(mailSubj + "\n\n" + mailBody) + '">Copy Email</button>' +
               '<a class="kl-sr-req-btn" style="text-decoration:none;background:#f3f1ea;color:#111;border:1px solid #d4cbb0;" href="' + esc(reportUrl) + '">Add Screenshot / Details →</a>' +
             '</div>' +
             '<div style="margin-top:0.4rem;font-size:0.75rem;color:#666;">' +
@@ -473,6 +473,7 @@
     if (!form || !input || !panel) return;
 
     var customPlatform = "android";
+  var STATE_PLAT_USER_SET = false;
 
     function openPanel() {
       panel.hidden = false;
@@ -570,12 +571,13 @@
           html.push("</ul>");
         }
 
-        var customId = /^[a-z0-9_]+(\.[a-z0-9_-]+)+$/i.test(q) ? q : "";
+        if (typeof matches !== "undefined" && matches.length && (matches[0].p === "ios" || matches[0].p === "android") && !STATE_PLAT_USER_SET) { customPlatform = matches[0].p; }
+      var customId = /^[a-z0-9_]+(\.[a-z0-9_-]+)+$/i.test(q) ? q : "";
         html.push(
           '<div class="kl-sr-custom-req">' +
             '<div class="kl-sr-custom-copy">' +
               '<strong>Don’t see “' + esc(q) + '”?</strong>' +
-              '<span>Add it directly to our automated lab capture queue:</span>' +
+              '<span>Request a free CU Boulder lab audit by email or quick form (no login):</span>' +
             "</div>" +
             '<div class="kl-sr-custom-actions">' +
               '<div class="kl-sr-plat-toggle" role="group" aria-label="Select app store platform">' +

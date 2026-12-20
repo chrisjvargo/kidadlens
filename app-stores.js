@@ -452,10 +452,17 @@
   function translateCoppaFinding(raw) {
     var s = String(raw || "");
     var low = s.toLowerCase();
-    if (low.indexOf("child-safety flag") >= 0 || low.indexOf("flag missing") >= 0) {
+    if (low.indexOf("child-safety flag") >= 0 || low.indexOf("child-safety switch") >= 0 || low.indexOf("age-restricted") >= 0 || low.indexOf("flag missing") >= 0) {
       return {
         title: "Child-safety switch was turned OFF",
         explain: "When this app requested ads, it did not tell ad networks that a child was playing—allowing adult-targeted ads through.",
+        raw: s
+      };
+    }
+    if (low.indexOf("tracking classifier criteria") >= 0) {
+      return {
+        title: "Asks permission to track across apps (IDFA)",
+        explain: "The app includes iOS cross-app tracking code that should not be used to profile children.",
         raw: s
       };
     }
@@ -526,28 +533,31 @@
 
     var cardsHtml = "";
     if (a.cards && a.cards.length) {
+      var renderCardItem = function (c) {
+        return (
+          '<div class="as-dr-bad-item">' +
+            '<div style="display:flex;gap:0.65rem;align-items:flex-start;">' +
+              (c.img ? '<img src="' + esc(c.img) + '" alt="' + esc(c.brand) + ' ad screenshot" style="width:58px;height:58px;object-fit:cover;border-radius:6px;flex-shrink:0;border:1px solid #e2e8f0;" />' : '') +
+              '<div>' +
+                '<div><strong>' + esc(c.brand) + '</strong> <span class="as-dr-tag">' + esc((c.age_gate ? c.age_gate + ' ' : '') + (c.harm_type || '')) + '</span></div>' +
+                (c.subtitle ? '<div style="font-size:0.82rem;color:#475569;margin-top:2px;">' + esc(c.subtitle) + '</div>' : '') +
+                '<div class="as-dr-links" style="margin-top:4px;">' +
+                  '<a href="index.html#card-' + encodeURIComponent(c.card_id) + '">See full ad screenshot \u2192</a>' +
+                  '<a href="network.html?card=' + encodeURIComponent(c.card_id) + '">See ad middlemen \u2192</a>' +
+                '</div>' +
+              '</div>' +
+            '</div>' +
+          '</div>'
+        );
+      };
+      var firstSix = a.cards.slice(0, 6).map(renderCardItem).join("");
+      var restCards = a.cards.length > 6
+        ? '<details style="margin-top:0.55rem;"><summary style="cursor:pointer;font-weight:700;color:#0b5cab;font-size:0.86rem;">Show all ' + a.cards.length + ' verified harmful ads (' + (a.cards.length - 6) + ' more) ▾</summary><div class="as-dr-card-list" style="margin-top:0.5rem;">' + a.cards.slice(6).map(renderCardItem).join("") + '</div></details>'
+        : '';
       cardsHtml =
         '<div class="as-dr-section">' +
           '<h4>Confirmed Harmful Ads Shown in This App (' + a.cards.length + ')</h4>' +
-          '<div class="as-dr-card-list">' +
-            a.cards.map(function (c) {
-              return (
-                '<div class="as-dr-bad-item">' +
-                  '<div style="display:flex;gap:0.65rem;align-items:flex-start;">' +
-                    (c.img ? '<img src="' + esc(c.img) + '" alt="' + esc(c.brand) + ' ad screenshot" style="width:58px;height:58px;object-fit:cover;border-radius:6px;flex-shrink:0;border:1px solid #e2e8f0;" />' : '') +
-                    '<div>' +
-                      '<div><strong>' + esc(c.brand) + '</strong> <span class="as-dr-tag">' + esc((c.age_gate ? c.age_gate + ' ' : '') + (c.harm_type || '')) + '</span></div>' +
-                      (c.subtitle ? '<div style="font-size:0.82rem;color:#475569;margin-top:2px;">' + esc(c.subtitle) + '</div>' : '') +
-                      '<div class="as-dr-links" style="margin-top:4px;">' +
-                        '<a href="index.html#card-' + encodeURIComponent(c.card_id) + '">See full ad screenshot \u2192</a>' +
-                        '<a href="network.html?card=' + encodeURIComponent(c.card_id) + '">See ad middlemen \u2192</a>' +
-                      '</div>' +
-                    '</div>' +
-                  '</div>' +
-                '</div>'
-              );
-            }).join("") +
-          '</div>' +
+          '<div class="as-dr-card-list">' + firstSix + '</div>' + restCards +
         '</div>';
     }
 
@@ -637,16 +647,16 @@
           vCopy = "No harmful ads caught yet, but still below our 2,000-ad check threshold for full Safe certification.";
         }
         var sibWarn = "";
-        if (a.sc == null && a.sib && a.sib.sc != null) {
+        if (a.sib && a.sib.sc != null && (a.sc == null || (a.sib.bad > 0 && !(a.bad > 0)) || (a.sib.sc < 45 && (a.sc == null || a.sc >= 70)))) {
           var sPlat = a.sib.p === "android" ? "Android (Google Play)" : "iOS (App Store)";
-          sibWarn = '<div style="margin-top:0.55rem;padding:0.55rem 0.7rem;background:#fef2f2;border:1px solid #fecaca;border-radius:6px;font-size:0.84rem;color:#991b1b;"><strong>Cross-platform warning:</strong> The ' + esc(sPlat) + ' version of this app scored <strong>' + esc(a.sib.sc) + '/100</strong>' + (a.sib.bad > 0 ? ' with <strong>' + esc(a.sib.bad) + ' harmful ad' + (a.sib.bad === 1 ? '' : 's') + ' caught</strong>' : '') + '.</div>';
+          sibWarn = '<div style="margin-top:0.55rem;padding:0.55rem 0.7rem;background:#fef2f2;border:1px solid #fecaca;border-radius:6px;font-size:0.84rem;color:#991b1b;"><strong>Cross-platform warning:</strong> The ' + esc(sPlat) + ' version of this app scored <strong>' + esc(a.sib.sc) + '/100</strong>' + (a.sib.bad > 0 ? ' with <strong>' + esc(a.sib.bad) + ' verified harmful ad' + (a.sib.bad === 1 ? '' : 's') + '</strong>' : '') + ' — treat with caution until both platforms finish full ad checks.</div>';
         }
         var crExplain = a.cr_sc == null
           ? 'pending'
           : (a.bad > 0
             ? (esc(a.cr_sc) + '/100 — ' + a.bad + ' verified adult ad' + (a.bad > 1 ? 's' : '') + ' cap this score')
             : (a.cr_sc === 54
-              ? '54/100 — flagged ads pending lab review, not yet cleared clean'
+              ? 'Under lab review — flagged ads awaiting verification, not yet cleared clean'
               : (esc(a.cr_sc) + '/100 — 0 harmful ads caught')));
         var cpExplain = a.cp_sc == null
           ? 'pending'
@@ -654,7 +664,9 @@
         var whyScore = a.sc != null
           ? '<div style="margin-top:0.45rem;font-size:0.82rem;color:#334155;"><strong>Why ' + esc(a.sc) + '/100?</strong> 55% Ad Safety (' + crExplain + ') + 45% Kids’ Privacy / COPPA (' + cpExplain + ').</div>'
           : '';
-        var fireNote = '<div style="margin-top:0.45rem;font-size:0.8rem;color:#475569;"><strong>Using an Amazon Fire Tablet?</strong> Fire OS runs Android-based apps; check the Android score as an early warning and manage access in <em>Amazon Parent Dashboard</em>.</div>';
+        var fireNote = (a.p === "ios" && (!a.sib || a.sib.sc == null))
+          ? '<div style="margin-top:0.45rem;font-size:0.8rem;color:#92400e;background:#fffbeb;padding:0.4rem 0.55rem;border-radius:5px;border:1px solid #fde68a;"><strong>Using an Amazon Fire Tablet?</strong> No Android/Fire test exists yet—because this iOS version ' + (a.bad > 0 || (a.sc != null && a.sc < 50) ? 'failed safety checks, treat it as unsafe on Fire Tablets until tested.' : 'is still under review, monitor carefully in <em>Amazon Parent Dashboard</em>.') + '</div>'
+          : '<div style="margin-top:0.45rem;font-size:0.8rem;color:#475569;"><strong>Using an Amazon Fire Tablet?</strong> Fire OS runs Android-based apps; check the Android score as an early warning and manage access in <em>Amazon Parent Dashboard</em>.</div>';
         var saferAltsHtml = "";
         if (!a.safe && DATA && Array.isArray(DATA.apps)) {
           var sameGenre = String(a.genre || "").toLowerCase();
@@ -691,12 +703,17 @@
             });
             while (topAlts.length < 3 && fallback.length) topAlts.push(fallback.shift());
           }
-          if (topAlts.length) {
-            saferAltsHtml = '<div style="margin-top:0.55rem;padding:0.55rem 0.7rem;background:#f0fdf4;border:1px solid #bbf7d0;border-radius:6px;font-size:0.82rem;color:#14532d;"><strong>Closest safer options (' + (a.p === "ios" ? "iPhone/iPad — clean so far, iOS certification underway" : "Android") + '):</strong> ' +
-              topAlts.map(function (x) {
-                var lbl = x.safe ? "Verified Safe" : ("Clean so far · " + x.sc + "/100 · in testing");
-                return '<a href="app-stores.html?app=' + encodeURIComponent(x.id) + '" style="color:#065f46;font-weight:700;">' + esc(x.n) + '</a> <span style="color:#475569;">(' + esc(lbl) + ')</span>';
-              }).join(" · ") + '</div>';
+          var certList = topAlts.filter(function (x) { return x.safe; });
+          var cleanList = topAlts.filter(function (x) { return !x.safe; });
+          var fmtAlt = function (x) {
+            var devBit = x.dev ? (" by " + x.dev) : "";
+            return '<a href="app-stores.html?app=' + encodeURIComponent(x.p + ":" + x.id) + '" style="color:#065f46;font-weight:700;">' + esc(x.n) + '</a> <span style="color:#475569;">(' + esc((x.safe ? "Verified Safe" : "Clean so far, not yet certified") + devBit) + ')</span>';
+          };
+          if (certList.length || cleanList.length) {
+            saferAltsHtml = '<div style="margin-top:0.55rem;padding:0.55rem 0.7rem;background:#f0fdf4;border:1px solid #bbf7d0;border-radius:6px;font-size:0.82rem;color:#14532d;">' +
+              (certList.length ? '<div><strong>Verified Safe options (' + (a.p === "ios" ? "iOS" : "Android") + '):</strong> ' + certList.map(fmtAlt).join(" · ") + '</div>' : '<div><strong>No certified ' + (a.p === "ios" ? "iPhone/iPad" : "Android") + ' Safe Apps yet in this slot.</strong></div>') +
+              (cleanList.length ? '<div style="margin-top:0.25rem;color:#334155;"><strong>Clean so far (not yet certified):</strong> ' + cleanList.map(fmtAlt).join(" · ") + '</div>' : '') +
+              '</div>';
           }
         }
         var topCtas = (!a.safe)
@@ -716,7 +733,7 @@
         '<dl class="as-dr-kv">' +
           '<div><dt>Audience Reach</dt><dd>' + esc(a.aud_f) + '</dd></div>' +
           '<div><dt>Store ID</dt><dd><code>' + esc(a.id) + '</code></dd></div>' +
-          '<div><dt>Ad &amp; Tracking Tools</dt><dd>' + esc(a.sdks) + ' third-party ad &amp; tracking tools built into this app <small style="color:var(--ink-muted,#666);">(SDKs)</small></dd></div>' +
+          '<div><dt>Ad &amp; Tracking Tools</dt><dd>' + esc(a.sdks) + ' third-party ad &amp; tracking tools built in</dd></div>' +
         '</dl>' +
       '</div>' +
       cardsHtml +
@@ -813,8 +830,8 @@
           '</td>' +
           '<td><span class="as-store-tag is-' + esc(a.p) + '">' + (a.p === "android" ? "Google Play" : "App Store") + '</span></td>' +
           '<td class="kl-num">' + esc(a.aud_s) + '</td>' +
-          '<td>' + (a.cr_sc == null && a.sc != null && a.tier === "clean_so_far" ? '<span class="as-dir-chip kl-as-score-pending" title="Privacy check only; ads still testing">' + esc(a.sc) + '*</span>' : scoreChip(a.sc, a.tier)) + '</td>' +
-          '<td>' + scoreChip(a.cr_sc, a.cr_tier) + '</td>' +
+          '<td>' + (a.cr_sc == null && a.sc != null ? '<span class="as-dir-chip kl-as-score-pending" style="background:#e2e8f0;color:#1e293b;border-color:#94a3b8;" title="Privacy-only score (ad checks pending)">Privacy-only (' + esc(a.sc) + '*)</span>' : ((a.cr_sc === 54 && !(a.bad > 0)) ? '<span class="as-dir-chip" style="background:#fef3c7;color:#92400e;border-color:#fde68a;">Under review</span>' : scoreChip(a.sc, a.tier))) + '</td>' +
+          '<td>' + ((a.cr_sc === 54 && !(a.bad > 0)) ? '<span class="as-dir-chip" style="background:#fef3c7;color:#92400e;border-color:#fde68a;" title="Flagged ads awaiting human lab verification">Under review</span>' : (a.cr_sc == null ? '<span class="as-dir-chip" style="background:#e2e8f0;color:#334155;" title="Ad tests not yet complete">Ads pending</span>' : scoreChip(a.cr_sc, a.cr_tier))) + '</td>' +
           '<td>' + scoreChip(a.cp_sc, a.cp_tier) + '</td>' +
           '<td style="font-size:0.84rem;color:var(--ink-muted);">' + esc(a.st) + '</td>' +
         '</tr>'
@@ -976,16 +993,16 @@
         var tierParam = (qs.get("tier") || "").trim().toLowerCase();
         if (storeParam === "ios" || storeParam === "android") {
           STATE.store = storeParam;
-          document.querySelectorAll("[data-as-store]").forEach(function (b) {
-            var act = b.getAttribute("data-as-store") === storeParam;
+          document.querySelectorAll("[data-store]").forEach(function (b) {
+            var act = b.getAttribute("data-store") === storeParam;
             b.classList.toggle("is-active", act);
             b.setAttribute("aria-pressed", act ? "true" : "false");
           });
         }
         if (tierParam && TIER_MAP[tierParam]) {
           STATE.tier = tierParam;
-          document.querySelectorAll("[data-as-tier]").forEach(function (b) {
-            var act = b.getAttribute("data-as-tier") === tierParam;
+          document.querySelectorAll("[data-tier]").forEach(function (b) {
+            var act = b.getAttribute("data-tier") === tierParam;
             b.classList.toggle("is-active", act);
             b.setAttribute("aria-pressed", act ? "true" : "false");
           });
