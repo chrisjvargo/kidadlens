@@ -12,6 +12,12 @@
   var searchQuery = "";
   var feedData = null;
 
+  function esc(s) {
+    return String(s == null ? "" : s).replace(/[&<>"']/g, function (c) {
+      return { "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c];
+    });
+  }
+
   function el(tag, cls, text) {
     var n = document.createElement(tag);
     if (cls) n.className = cls;
@@ -81,7 +87,7 @@
     var h1 = document.getElementById("pod-hero-title");
     if (h1) h1.textContent = "Direct kids’ podcasts had 0 high-harm adult ads; co-listen shows had " + fmtNum(coHH);
     var lead = document.querySelector(".kl-hero .kl-lead");
-    if (lead) lead.textContent = "We tested " + fmtNum(dkAud) + " of " + fmtNum(s.direct_kids_shows || 152) + " direct kids’ shows apart from " + fmtNum(s.co_listen_shows_audited || 198) + " co-listen shows in Colorado. Direct kids’ shows had 0 high-harm adult ads. All " + fmtNum(coHH) + " high-harm adult ads ran on co-listen news and crime shows.";
+    if (lead) lead.textContent = "We tested " + fmtNum(dkAud) + " of " + fmtNum(s.direct_kids_shows || 164) + " direct kids’ shows apart from " + fmtNum(s.co_listen_shows_audited || 222) + " co-listen shows in Colorado. Direct kids’ shows had 0 high-harm adult ads. All " + fmtNum(coHH) + " high-harm adult ads ran on co-listen shows (news, politics, true crime, and 1 parenting show listed in Apple’s Kids & Family genre).";
     var pGuide = document.getElementById("pod-parent-guide");
     if (pGuide && !document.getElementById("pod-parent-show-search")) {
       var sBox = document.createElement("div");
@@ -106,6 +112,10 @@
           }
           outEl.innerHTML = hits.map(function (r) {
             var tierLbl = r.audience_tier === "direct_kids" ? "Direct Kids’ Show" : "Co-Listen / General Show";
+            var pulls = Number(r.pulls_count || 0);
+            if (pulls <= 0) {
+              return '<div style="padding:0.3rem 0;border-bottom:1px solid #e5e7eb;"><strong>' + esc(r.name) + '</strong> (' + esc(tierLbl) + ') · <strong style="color:#475569;">Cataloged — pending Colorado audit</strong></div>';
+            }
             var hh = Number(r.high_harm_count || 0);
             var badge = hh > 0
               ? '<strong style="color:#b42318;">' + hh + ' high-harm adult ad' + (hh === 1 ? '' : 's') + ' caught</strong>'
@@ -251,8 +261,13 @@
 
     var head = el("div", "kl-chart-head");
     head.appendChild(el("span", "kl-eyebrow", d.labels.chart_eyebrow));
-    head.appendChild(el("h2", "kl-chart-title", d.labels.chart_title));
-    head.appendChild(el("p", "kl-chart-sub", d.labels.chart_sub));
+    var dkPulls = (d.shows_ledger || []).filter(function (r) { return r.audience_tier === "direct_kids"; }).reduce(function (a, r) { return a + Number(r.pulls_count || 0); }, 0);
+    var coPulls = (d.shows_ledger || []).filter(function (r) { return r.audience_tier !== "direct_kids"; }).reduce(function (a, r) { return a + Number(r.pulls_count || 0); }, 0);
+    var totPulls = dkPulls + coPulls;
+    var cTitle = "Dynamic Ad Insertion (DAI) & hosting servers across Kids’ & Co-Listen pulls (n = " + fmtNum(totPulls) + ")";
+    var cSub = "Combined episode pulls across both podcast automated lab review (" + fmtNum(dkPulls) + " Direct Kids + " + fmtNum(coPulls) + " Co-Listen; excludes unmapped/direct-host residual pulls).";
+    head.appendChild(el("h2", "kl-chart-title", cTitle));
+    head.appendChild(el("p", "kl-chart-sub", cSub));
     card.appendChild(head);
 
     var body = el("div", "kl-chart-body");

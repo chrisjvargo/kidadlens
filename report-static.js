@@ -206,7 +206,7 @@
       if (regBtn) {
         regBtn.onclick = function () {
           var regTxt = "Consumer Complaint — Inappropriate Ad in Child-Rated App\n" +
-            "App Name: " + appName + "\nPlatform: " + platform + "\nAd Category: " + cat + "\n" +
+            "App Name: " + appName + "\nPlatform: " + platform + "\nAd Category: " + (harm || "(unspecified)") + "\n" +
             "Details: " + desc + "\n" +
             "Requested Action: Please investigate COPPA / child-directed advertising compliance and age-gating controls for this app and its ad network.";
           if (navigator.clipboard && navigator.clipboard.writeText) {

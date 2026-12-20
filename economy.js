@@ -10,6 +10,7 @@
   function usd(n) { return "$" + Number(n || 0).toFixed(2); }
 
   var COEF = null;
+  var CELL_COUNTS = {};
 
   function updateCalc() {
     if (!COEF) return;
@@ -27,22 +28,19 @@
     if (adv === "risk") lp += Number(COEF.is_gambling_or_finance_advertiser || 0);
 
     var pred = Math.max(0.02, Math.exp(lp));
-    var outOfSupport = (
-      (app === "mega" && (fmt === "banner" || adv === "risk")) ||
-      (app === "mid" && (broker === "safe" || broker === "tier1"))
-    );
+    var cellKey = app + "|" + fmt + "|" + broker + "|" + adv;
+    var cellN = Number(CELL_COUNTS[cellKey] || 0);
+    var outOfSupport = cellN <= 0;
     document.getElementById("calc-out").textContent = outOfSupport ? (usd(pred) + "*") : usd(pred);
     var note = document.getElementById("calc-note");
     if (outOfSupport) {
-      note.innerHTML = '<strong style="color:#92400e;">Out-of-sample extrapolation (n = 0 observed bids in this cell):</strong> In our 1,024-bid sample, all SuperAwesome (n=155) and Tier-1 (n=413) bids occur on Subway Surfers full-screen slots, while all banners (n=20) and gambling/finance bids (n=19) occur on the 12 iOS puzzle apps.';
+      note.innerHTML = '<strong style="color:#92400e;">Out-of-sample extrapolation (n = 0 observed bids in this exact cell):</strong> All SuperAwesome (n=155) and Tier-1 (n=413) bids occur on Subway Surfers Android/Unity full-screen slots, while all banners (n=20) and gambling/finance bids (n=19) occur on the 12 iOS/AppLovin apps.';
     } else if (broker === "safe") {
-      note.textContent = "Observed cell (n=155 SuperAwesome bids in Subway Surfers): clears at 0.98× (95% CI 0.88–1.08×) vs. behavioral peers without tracking children.";
-    } else if (fmt === "banner") {
-      note.textContent = "Observed cell (n=20 iOS banner bids): small strip banners clear for pennies—an easy entry point for discount cash-lure & loan ads.";
-    } else if (adv === "risk") {
-      note.textContent = "Observed cell (n=19 iOS gambling/finance bids): unguarded open-exchange slots clear at low CPMs relative to customer acquisition value.";
+      note.textContent = "Observed cell (exact n = " + cellN + " bids in Subway Surfers " + fmt + "): SuperAwesome clears at 0.98× (95% CI 0.88–1.08×) vs. behavioral peers without child tracking.";
+    } else if (app === "mid") {
+      note.textContent = "Observed cell (exact n = " + cellN + " iOS/AppLovin bids in this format/category): reflects the 12-app iOS open-exchange panel.";
     } else {
-      note.textContent = "Observed cell: full-screen placements on high-reach titles draw the highest competition from major ad brokers.";
+      note.textContent = "Observed cell (exact n = " + cellN + " Android/Unity bids in Subway Surfers for this format/broker).";
     }
   }
 
@@ -52,11 +50,11 @@
       var hm = d.headline_metrics || {};
       var mod = d.predictive_model || {};
       COEF = mod.coefficients || {};
+      CELL_COUNTS = mod.cell_counts || {};
 
       document.getElementById("ec-avg-cpm").textContent = usd(hm.overall_avg_cpm_usd);
       document.getElementById("ec-bid-count").textContent =
-        Number(hm.total_real_bids_analyzed || 0).toLocaleString("en-US") + " real bids (" +
-        Number(hm.static_waterfall_floors_excluded || 0).toLocaleString("en-US") + " static floors excluded)";
+        Number(hm.total_real_bids_analyzed || 0).toLocaleString("en-US") + " real bids (92.5% Subway Surfers · 35-app wire panel mean $0.79)";
       document.getElementById("ec-safe-cpm").textContent = usd(hm.child_safe_superawesome_avg_cpm_usd);
       document.getElementById("ec-gamb-cpm").textContent = usd(hm.verified_gambling_ledger_avg_cpm_usd || 6.82);
       document.getElementById("ec-ratio").textContent = Number(hm.rewarded_vs_banner_ratio || 0).toFixed(0) + "\u00d7";

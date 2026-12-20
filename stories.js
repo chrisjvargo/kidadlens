@@ -106,19 +106,22 @@
     s = s.replace(/\s*\(including under iOS ATT-denied\)/gi, " (even with tracking off)");
     s = s.replace(/\s*\(SDK v13[^)]*\)/gi, "");
     s = s.replace(/\s*\(Verified Scale Match[^)]*\)/gi, "");
-    s = s.replace(/\bSDK\s*v[0-9.]+\b/gi, "ad software");
-    s = s.replace(/\bdeveloper API\b/gi, "app safety setting");
-    s = s.replace(/\bApple ATT\b/gi, "iPhone Ask App Not to Track");
+    s = s.replace(/\bopen-exchange adult demand\b/gi, "unvetted adult advertisers");
+    s = s.replace(/\bopen-exchange retail and direct AppLovin Exchange fills\b/gi, "unvetted retail and adult ads from AppLovin’s network");
+    s = s.replace(/\bopen-exchange\b/gi, "unvetted");
+    s = s.replace(/\bApple ATT tracking\b/gi, "iPhone’s Ask App Not to Track");
+    s = s.replace(/\bApple ATT\b/gi, "iPhone’s Ask App Not to Track");
     s = s.replace(/\bATT-denied\b/gi, "tracking off");
-    s = s.replace(/\bSHA-256\s*receipt\b/gi, "verified capture");
+    s = s.replace(/\bdeveloper API\b/gi, "app safety setting");
+    s = s.replace(/\bbyte-identical\b/gi, "exact");
+    s = s.replace(/\bSHA-256\s*receipt\b/gi, "tamper-evident lab timestamp");
     s = s.replace(/\bSHA-256\b/gi, "verified");
     s = s.replace(/\bDSP buyers?\b/gi, "ad buyers");
     s = s.replace(/\bByte-verified\b/gi, "Lab-verified");
     s = s.replace(/\bCOPPA-reachable\b/gi, "under-13 reachable");
-    s = s.replace(/\bopen-exchange\b/gi, "unvetted ad");
-    s = s.replace(/\s*\(10M\+ installs; iOS 12\+ SDK v[0-9.]+\)/gi, " (10M+ installs)");
-    s = s.replace(/\biOS 12\+ SDK v[0-9.]+\b/gi, "iOS 12+");
-    return s.replace(/\s{2,}/g, " ").trim();
+    s = s.replace(/;?\s*(?:iOS\s+\d+\+\s*)?SDK\s*v[0-9.]+/gi, "");
+    s = s.replace(/\s+Exchange\b/g, "");
+    return s.replace(/\s{2,}/g, " ").replace(/\s+\)/g, ")").trim();
   }
 
   function buildFairUseExhibitsHtml(exhibits) {
@@ -601,7 +604,7 @@
             "</div>" +
           "</div></td>" +
           '<td><span class="kl-age-pill ' + ratingClass + '">' + storePrefix + esc(app.apple_age_rating) + "</span>" +
-            '<div style="font-size:0.74rem;color:var(--ink-subtle);margin-top:0.2rem;"><span class="kl-parent-only">' + esc(String(app.coppa_scope || "").replace(/Under-13 COPPA-reachable \(Apple App Store 12\+\)/gi, "Kids under 13 can still download (Apple 12+)").replace(/COPPA-covered child-directed/gi, "Made for kids under 13")) + '</span><span class="kl-parent-hide">' + esc(app.coppa_scope) + "</span></div></td>" +
+            '<div style="font-size:0.74rem;color:var(--ink-subtle);margin-top:0.2rem;"><span class="kl-parent-only">' + esc(plainParentAd(String(app.coppa_scope || "").replace(/Under-13 COPPA-reachable \(Apple App Store 12\+\)/gi, "Kids under 13 can still download (Apple 12+)").replace(/COPPA-covered child-directed/gi, "Made for kids under 13"))) + '</span><span class="kl-parent-hide">' + esc(app.coppa_scope) + "</span></div></td>" +
           '<td><span class="kl-parent-only" style="font-size:0.8rem;color:var(--accent-red);font-weight:650;">Safety switch removed</span><span class="kl-parent-hide"><span class="kl-num">v' + esc(app.applovin_sdk_version) + "</span>" +
             '<div style="font-size:0.74rem;color:var(--accent-red);font-weight:650;">No <code>setIsAgeRestrictedUser:</code></div>' +
             '<div style="font-size:0.74rem;color:var(--ink-subtle);">' + (app.platform === "android" ? "Android Google Play" : ("ATT IDFA classifier criteria · " + esc(app.skadnetwork_items_count) + " SKAN IDs")) + "</div>" +

@@ -968,7 +968,7 @@
       var pGroup = planeRaw === "in_app_mobile" ? "In-App Kids’ Games" : (planeRaw === "web_benchmark" ? "US Web Benchmark (separate plane)" : ((planeRaw === "web_companion" || planeRaw === "web_kids_developer") ? "Kids’ Web & Developer Sites" : "Web Probes"));
       var key = pGroup + "::" + et;
       if (!grouped[key]) {
-        var rawLbl = plainMap[et] || ((et.indexOf("sdk_ad_refresh") >= 0 || String(r.event_label || "").toLowerCase().indexOf("ad-refresh") >= 0 || String(r.event_label || "").toLowerCase().indexOf("refresh") >= 0) ? "Background SDK ad-refresh timer" : String(r.event_label || et).replace(/_/g, " "));
+        var rawLbl = plainMap[et] || ((et.indexOf("sdk_ad_refresh") >= 0 || String(r.event_label || "").toLowerCase().indexOf("ad-refresh") >= 0 || String(r.event_label || "").toLowerCase().indexOf("refresh") >= 0) ? "Hidden background ad timer" : String(r.event_label || et).replace(/_/g, " "));
         var lbl = rawLbl.charAt(0).toUpperCase() + rawLbl.slice(1);
         if (lbl.length > 40) lbl = lbl.slice(0, 38).replace(/\s+\S*$/, "");
         grouped[key] = { label: lbl, plane: pGroup, tier: tierRaw, value: 0 };
@@ -980,7 +980,7 @@
       var g = grouped[k];
       return {
         label: g.label,
-        sub: g.plane + (g.tier.indexOf("static") >= 0 ? " · static SDK check" : " · verified live"),
+        sub: g.plane + (g.tier.indexOf("static") >= 0 ? " · app code check" : " · verified live"),
         value: g.value,
         color: g.plane === "In-App Kids’ Games" ? "#b42318" : (g.plane.indexOf("Benchmark") >= 0 ? "#475569" : "#0277bd"),
       };
@@ -1001,7 +1001,7 @@
     });
     renderChartCard(el, {
       id: "chart-frontier-deceptive-ux",
-      eyebrow: "Deceptive Ad Behavior · Strictly Separated by Plane",
+      eyebrow: "Deceptive Ad Behavior · Apps & Websites Tested Separately",
       title: "Verified deceptive ad layouts, click traps, and pop-unders",
       subtitle: "Red = In-App Mobile Kids’ Games (stacked ad frames, tiny close buttons, back-stack pop-unders); Blue = Web Developer & Companion Sites (invisible click shields, 1×1 pixel iframes). Apps and websites measured separately.",
       innerSvg: parts.join(""),

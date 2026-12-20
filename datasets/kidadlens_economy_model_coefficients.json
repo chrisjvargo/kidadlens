@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-public-dataset/kidadlens_economy_model_coefficients/1",
-  "generated_utc": "2026-12-20T10:37:33Z",
+  "generated_utc": "2026-12-20T11:05:07Z",
   "privacy_boundary": "No individual impression data are released. Like Pew Research Center's public-use files, KidAdLens withholds raw impression logs, device traces, and personally identifiable records—publishing only verified aggregate app-, creative-, network-, and auction-level datasets ready for independent replication.",
   "source": "KidAdLens — University of Colorado Boulder (CMDI / APRD)",
   "license": "CC BY 4.0 (Creative Commons Attribution 4.0 International)",
@@ -147,9 +147,9 @@
       "t_stat": -11.254,
       "p_value": 0.0,
       "pct_effect_or_pred_cpm": "-93.7% (0.06x CPM ratio)",
-      "ci95_low_pct": "",
-      "ci95_high_pct": "",
-      "model_notes": "Sensitivity OLS on log(CPM) (leave subway surfers out; n=77, 12 apps, HC3 SEs)."
+      "ci95_low_pct": -96.1,
+      "ci95_high_pct": -89.8,
+      "model_notes": "Sensitivity OLS on log(CPM) (leave subway surfers out; n=77, 12 apps, HC3 95% CIs)."
     },
     {
       "model_id": "mobile_log_ols_leave_subway_surfers_out_v1",
@@ -163,9 +163,9 @@
       "t_stat": 0.102,
       "p_value": 0.918554,
       "pct_effect_or_pred_cpm": "+3.5% (1.03x CPM ratio)",
-      "ci95_low_pct": "",
-      "ci95_high_pct": "",
-      "model_notes": "Sensitivity OLS on log(CPM) (leave subway surfers out; n=77, 12 apps, HC3 SEs)."
+      "ci95_low_pct": -46.4,
+      "ci95_high_pct": 99.8,
+      "model_notes": "Sensitivity OLS on log(CPM) (leave subway surfers out; n=77, 12 apps, HC3 95% CIs)."
     },
     {
       "model_id": "mobile_log_ols_leave_subway_surfers_out_v1",
@@ -179,9 +179,9 @@
       "t_stat": 4.511,
       "p_value": 6e-06,
       "pct_effect_or_pred_cpm": "+594.1% (6.94x CPM ratio)",
-      "ci95_low_pct": "",
-      "ci95_high_pct": "",
-      "model_notes": "Sensitivity OLS on log(CPM) (leave subway surfers out; n=77, 12 apps, HC3 SEs)."
+      "ci95_low_pct": 199.1,
+      "ci95_high_pct": 1510.6,
+      "model_notes": "Sensitivity OLS on log(CPM) (leave subway surfers out; n=77, 12 apps, HC3 95% CIs)."
     },
     {
       "model_id": "mobile_log_ols_leave_subway_surfers_out_v1",
@@ -195,9 +195,9 @@
       "t_stat": 5.443,
       "p_value": 0.0,
       "pct_effect_or_pred_cpm": "+875.4% (9.75x CPM ratio)",
-      "ci95_low_pct": "",
-      "ci95_high_pct": "",
-      "model_notes": "Sensitivity OLS on log(CPM) (leave subway surfers out; n=77, 12 apps, HC3 SEs)."
+      "ci95_low_pct": 329.5,
+      "ci95_high_pct": 2114.9,
+      "model_notes": "Sensitivity OLS on log(CPM) (leave subway surfers out; n=77, 12 apps, HC3 95% CIs)."
     },
     {
       "model_id": "mobile_log_ols_subway_surfers_only_v1",
@@ -211,9 +211,9 @@
       "t_stat": 13.511,
       "p_value": 0.0,
       "pct_effect_or_pred_cpm": "+84.4% (1.84x CPM ratio)",
-      "ci95_low_pct": "",
-      "ci95_high_pct": "",
-      "model_notes": "Sensitivity OLS on log(CPM) (subway surfers only; n=947, 1 apps, HC3 SEs)."
+      "ci95_low_pct": 68.7,
+      "ci95_high_pct": 101.5,
+      "model_notes": "Sensitivity OLS on log(CPM) (subway surfers only; n=947, 1 apps, HC3 95% CIs)."
     },
     {
       "model_id": "mobile_log_ols_subway_surfers_only_v1",
@@ -227,9 +227,9 @@
       "t_stat": -0.622,
       "p_value": 0.533976,
       "pct_effect_or_pred_cpm": "-3.2% (0.97x CPM ratio)",
-      "ci95_low_pct": "",
-      "ci95_high_pct": "",
-      "model_notes": "Sensitivity OLS on log(CPM) (subway surfers only; n=947, 1 apps, HC3 SEs)."
+      "ci95_low_pct": -12.6,
+      "ci95_high_pct": 7.2,
+      "model_notes": "Sensitivity OLS on log(CPM) (subway surfers only; n=947, 1 apps, HC3 95% CIs)."
     },
     {
       "model_id": "mobile_log_ols_subway_surfers_only_v1",
@@ -243,9 +243,9 @@
       "t_stat": 12.243,
       "p_value": 0.0,
       "pct_effect_or_pred_cpm": "+59.0% (1.59x CPM ratio)",
-      "ci95_low_pct": "",
-      "ci95_high_pct": "",
-      "model_notes": "Sensitivity OLS on log(CPM) (subway surfers only; n=947, 1 apps, HC3 SEs)."
+      "ci95_low_pct": 47.7,
+      "ci95_high_pct": 71.3,
+      "model_notes": "Sensitivity OLS on log(CPM) (subway surfers only; n=947, 1 apps, HC3 95% CIs)."
     },
     {
       "model_id": "mobile_log_ols_subway_surfers_only_v1",
@@ -259,9 +259,9 @@
       "t_stat": 26.783,
       "p_value": 0.0,
       "pct_effect_or_pred_cpm": "+368.7% (4.69x CPM ratio)",
-      "ci95_low_pct": "",
-      "ci95_high_pct": "",
-      "model_notes": "Sensitivity OLS on log(CPM) (subway surfers only; n=947, 1 apps, HC3 SEs)."
+      "ci95_low_pct": 318.6,
+      "ci95_high_pct": 424.8,
+      "model_notes": "Sensitivity OLS on log(CPM) (subway surfers only; n=947, 1 apps, HC3 95% CIs)."
     },
     {
       "model_id": "within_target_fe_in_app_mobile_v1",
