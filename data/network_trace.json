@@ -6044,10 +6044,10 @@
           "stage": 2,
           "status": "painpoint",
           "wire_evidence": [
-            "Cleared 1907 confirmed TikTok Shop fill(s) with zero server-side App Store Child-directed gating",
+            "Cleared 2063 confirmed TikTok Shop fill(s) with zero server-side App Store Child-directed gating",
             "Controlled counterfactual (304 live probes): aru=true -> 0/117 fills (p=7.00e-11) with verbatim AppLovin code 2061: 'APPLOVIN_EXCHANGE: Adnetwork removed from waterfall because request is ARU and network does not follow age rules'",
             "app-ads.txt authorized: DIRECT seller_id=86ab32b48e8ff9773d29b9bf17987563",
-            "Winning Buyer: liftoff.io (seat #81665) @ $1.54 CPM"
+            "Winning Buyer: liftoff.io (seat #81665) @ $1.51 CPM"
           ],
           "wire_hosts": [
             "ms.applovin.com",
@@ -6060,11 +6060,11 @@
           "painpoint_badge": "BOUGHT KIDS’ SLOT",
           "painpoint_reason": "liftoff.io bid into an ungated kids’ game slot inside Rising Super Chef - Cook Fast and delivered a Social & Shopping ad (TikTok Shop).",
           "signal_in": "Ungated kids’ game slot inside Rising Super Chef - Cook Fast",
-          "signal_out": "Bid & served TikTok Shop (Social & Shopping) at $1.54 per 1k views",
+          "signal_out": "Bid & served TikTok Shop (Social & Shopping) at $1.51 per 1k views",
           "stage": 3,
           "status": "painpoint",
           "wire_evidence": [
-            "Buyer liftoff.io (seat #81665) won 1907 confirmed fill(s) for TikTok Shop (tiktok.com)",
+            "Buyer liftoff.io (seat #81665) won 2063 confirmed fill(s) for TikTok Shop (tiktok.com)",
             "Creative CDN: cdn.liftoff-creatives.io"
           ],
           "wire_hosts": [
@@ -6099,8 +6099,8 @@
         "dsp:liftoff.io",
         "cr:prog_b0fc19e9ade7"
       ],
-      "observed_cpm_usd": 1.5365,
-      "occurrences": 1907,
+      "observed_cpm_usd": 1.5127,
+      "occurrences": 2063,
       "provenance_label": "Verified Scale Match",
       "sha256": "b0fc19e9ade707de0c7dfa085144e49b639bb17244d503a2034e7d1b848c6565",
       "supply_chain": {
@@ -6113,7 +6113,7 @@
           "cdn_hosts": [
             "cdn.liftoff-creatives.io"
           ],
-          "clearing_cpm_usd": 1.5365,
+          "clearing_cpm_usd": 1.5127,
           "creative_id": "2220118",
           "dsp_seat_id": "81665",
           "network_name": "APPLOVIN_EXCHANGE",
@@ -6154,7 +6154,7 @@
           },
           {
             "asi": "liftoff.io",
-            "clearing_cpm_usd": 1.5365,
+            "clearing_cpm_usd": 1.5127,
             "domain": "liftoff.io",
             "hop": 3,
             "hp": 1,
@@ -521774,7 +521774,7 @@
       "label": "Toddler App Sent Kids’ Flag OFF"
     }
   ],
-  "generated_utc": "2026-12-20T08:18:30Z",
+  "generated_utc": "2026-12-20T08:27:30Z",
   "graph": {
     "edges": [
       {
@@ -526218,7 +526218,7 @@
         ]
       },
       {
-        "avg_cpm_usd": 1.404,
+        "avg_cpm_usd": 1.4034,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -526325,7 +526325,7 @@
         ],
         "id": "e:app:android:com.ministone.game.risingsuperchef2__med:applovin_max",
         "is_painpoint": false,
-        "occurrences": 2044,
+        "occurrences": 2200,
         "painpoint_reasons": [],
         "receipts": [
           "android_com.ministone.game.risingsuperchef2.json",
@@ -532262,7 +532262,7 @@
         ],
         "id": "e:med:applovin_max__ex:applovin_exchange",
         "is_painpoint": true,
-        "occurrences": 221205,
+        "occurrences": 221361,
         "painpoint_reasons": [
           "AppLovin SDK v13 removed setIsAgeRestrictedUser and AppLovin Exchange performed zero server-side Everyone gating, clearing BetMGM bids.",
           "AppLovin SDK v13 removed setIsAgeRestrictedUser and AppLovin Exchange performed zero server-side Child-directed gating, clearing DraftKings bids.",
@@ -534092,7 +534092,7 @@
         ],
         "id": "e:ex:applovin_exchange__dsp:liftoff.io",
         "is_painpoint": true,
-        "occurrences": 132967,
+        "occurrences": 133123,
         "painpoint_reasons": [
           "liftoff.io bid into an ungated kids’ game slot and won Novig (Sports Betting).",
           "liftoff.io bid into an ungated kids’ game slot and won Club Vegas (Online Casino).",
@@ -536698,7 +536698,7 @@
         ]
       },
       {
-        "avg_cpm_usd": 2.3929,
+        "avg_cpm_usd": 2.3921,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -536746,7 +536746,7 @@
         ],
         "id": "e:dsp:liftoff.io__cr:prog_b0fc19e9ade7",
         "is_painpoint": false,
-        "occurrences": 129080,
+        "occurrences": 129236,
         "painpoint_reasons": [],
         "receipts": [
           "android_brain.training.games.puzzle.iq.test.logic.memory.json",
@@ -574388,7 +574388,7 @@
       {
         "app_ads_txt_entries": 839,
         "app_ads_txt_url": "https://ministonegames.com/app-ads.txt",
-        "avg_cpm_usd": 1.404,
+        "avg_cpm_usd": 1.4034,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -574498,7 +574498,7 @@
         "id": "app:android:com.ministone.game.risingsuperchef2",
         "is_painpoint": false,
         "label": "Rising Super Chef - Cook Fast",
-        "occurrences": 2044,
+        "occurrences": 2200,
         "painpoint_badge": "",
         "painpoint_reasons": [],
         "platform": "android",
@@ -580710,7 +580710,7 @@
         "id": "med:applovin_max",
         "is_painpoint": true,
         "label": "AppLovin MAX",
-        "occurrences": 221205,
+        "occurrences": 221361,
         "painpoint_badge": "SDK v13 SWITCH REMOVED",
         "painpoint_reasons": [
           "AppLovin SDK v13 (found in 34/34 audited iOS apps including BrainGain - Brain Training) deleted the setIsAgeRestrictedUser setter, preventing apps from sending aru=true.",
@@ -583607,7 +583607,7 @@
         "id": "ex:applovin_exchange",
         "is_painpoint": true,
         "label": "AppLovin Exchange",
-        "occurrences": 221205,
+        "occurrences": 221361,
         "painpoint_badge": "NO 4+ / <13 GATING",
         "painpoint_reasons": [
           "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned BrainGain - Brain Training to Moloco DSP (moloco.com) for BetMGM (Sports Betting).",
@@ -585549,7 +585549,7 @@
         "id": "dsp:liftoff.io",
         "is_painpoint": true,
         "label": "liftoff.io",
-        "occurrences": 132967,
+        "occurrences": 133123,
         "painpoint_badge": "BOUGHT KIDS’ SLOT",
         "painpoint_reasons": [
           "liftoff.io bid into an ungated kids’ game slot inside Dream Family - Match 3 Games and delivered a Sports Betting ad (Novig).",
@@ -586123,7 +586123,7 @@
           "Bid & served TikTok (Social & Shopping) at $8.94 per 1k views",
           "Bid & served TikTok (Social & Shopping) at $9.17 per 1k views",
           "Bid & served TikTok Shop (Social & Shopping) at $0.48 per 1k views",
-          "Bid & served TikTok Shop (Social & Shopping) at $1.54 per 1k views",
+          "Bid & served TikTok Shop (Social & Shopping) at $1.51 per 1k views",
           "Bid & served TikTok Shop (Social & Shopping) at $1.58 per 1k views",
           "Bid & served TikTok Shop (Social & Shopping) at $1.60 per 1k views",
           "Bid & served TikTok Shop (Social & Shopping) at $1.72 per 1k views",
@@ -589737,7 +589737,7 @@
       },
       {
         "adomain": "tiktok.com",
-        "avg_cpm_usd": 2.3929,
+        "avg_cpm_usd": 2.3921,
         "brand": "TikTok Shop",
         "capture_channel": "programmatic_byte_verified",
         "capture_channels": [
@@ -589795,7 +589795,7 @@
         "image_path": "img/creatives/b0fc19e9ade707de0c7dfa085144e49b639bb17244d503a2034e7d1b848c6565.jpg",
         "is_painpoint": false,
         "label": "TikTok Shop",
-        "occurrences": 129080,
+        "occurrences": 129236,
         "painpoint_badge": "",
         "painpoint_reasons": [],
         "provenance_label": "Verified Scale Match",
@@ -631507,7 +631507,7 @@
     "occurrences_by_fault": {
       "false_flag_and_mediation_override": 235,
       "false_or_missing_flag_by_app": 22,
-      "ignored_by_exchange_dsp": 221205
+      "ignored_by_exchange_dsp": 221361
     },
     "painpoint_edges": 26,
     "painpoint_nodes": 25,
@@ -631569,7 +631569,7 @@
     },
     "total_edges": 653,
     "total_nodes": 651,
-    "total_occurrences": 221462
+    "total_occurrences": 221618
   },
   "supply_chain_schema": "kidadlens-ad-schain/1"
 }
