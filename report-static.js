@@ -98,7 +98,13 @@
     var email = ((document.getElementById("tip-email") || {}).value || "").trim();
     var screenOk = (document.getElementById("tip-screen-only") || {}).checked;
     if (!screenOk) {
-      alert("Please confirm the screenshot shows only a device screen and no photos of children.");
+      if (receipt) {
+        receipt.hidden = false;
+        receipt.innerHTML = '<div class="kl-receipt-eyebrow" style="color:#b71c1c;">Confirmation Needed</div><p style="margin:0.3rem 0 0;">Please check the confirmation box above to verify your screenshot shows only a device screen and no photos of children.</p>';
+        receipt.scrollIntoView({ behavior: "smooth", block: "nearest" });
+      }
+      var chk = document.getElementById("tip-screen-only");
+      if (chk) chk.focus();
       return;
     }
     var subj = "KidAdLens Parent Report: " + (appName || "Kids App Ad");

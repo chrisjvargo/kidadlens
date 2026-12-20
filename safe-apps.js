@@ -159,10 +159,12 @@
     });
   }
 
-  function buildCoppaChecksHtml(reviewedStr, storeId) {
+  function buildCoppaChecksHtml(reviewedStr, storeId, appName) {
+    var hay = (String(storeId || "") + " " + String(appName || "")).toLowerCase();
+    var isAdFreeScreenAudit = hay.indexOf("khan") >= 0;
     var items = [
       {
-        title: (String(storeId || "").indexOf("khanacademy") >= 0 ? ("0 third-party ads shown across " + reviewedStr + " clean screen checks") : (reviewedStr + " clean in-app ad & screen checks completed (0 adult ads)")),
+        title: (isAdFreeScreenAudit ? ("0 third-party ads shown across " + reviewedStr + " clean screen checks") : (reviewedStr + " clean in-app ad & screen checks completed (0 adult ads)")),
         detail: "Zero gambling, casino, payday-loan, alcohol, cannabis, or mature ads served."
       },
       {
@@ -255,7 +257,7 @@
               "</div>" +
             "</div>" +
           "</div>" +
-          buildCoppaChecksHtml(reviewed) +
+          buildCoppaChecksHtml(reviewed, entry.store_id, entry.name) +
           '<dl class="kl-safe-metrics">' +
             '<div><dt>Clean Ad & Screen Checks</dt><dd>' + esc(reviewed) + ' <span class="kl-safe-zero">(0 harmful)</span></dd></div>' +
             '<div><dt>Audit Standard</dt><dd>' + Number(threshold || 2000).toLocaleString("en-US") + '+ creatives · Conduct clean</dd></div>' +

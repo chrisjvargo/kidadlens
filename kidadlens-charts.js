@@ -320,10 +320,10 @@
     var gamb = Number(hm.gambling_advertiser_avg_cpm_usd || 0.76);
     var mult = gamb > 0 ? Math.max(1, Math.round(safe / gamb)) : 14;
     var items = [
-      { label: "Kid-Safe Contextual (SuperAwesome)", sub: "COPPA-safe · zero behavioral tracking", value: safe, color: "#065f46" },
+      { label: "Kid-Safe Contextual (SuperAwesome)", sub: "COPPA-safe · n=15 bids (91.9% Subway Surfers)", value: safe, color: "#065f46" },
       { label: "All Measured Kids’ Game Bids (Avg)", sub: fmtNum(hm.total_real_bids_analyzed || 1030) + " real bids · waterfall floors excluded", value: overall, color: "#111111" },
       { label: "All Measured Kids’ Game Bids (Median)", sub: "Typical clearing price per 1,000 views", value: median, color: "#565a5c" },
-      { label: "Gambling & Loan Ads in Kids’ Games", sub: "Winning unguarded slots for pennies", value: gamb, color: "#b71c1c" },
+      { label: "Gambling & Loan Ads in Kids’ Games", sub: "n=353 bids · unguarded remnant slots", value: gamb, color: "#b71c1c" },
     ];
     var built = buildHorizontalBarsSvg(items, Math.max(safe, overall) * 1.12, function (v) {
       return fmtUsd(v) + " CPM";
@@ -331,8 +331,8 @@
     renderChartCard(el, {
       id: "chart-cpm-paradox",
       eyebrow: "The Kids’ Ad Economy · Real Auction Telemetry",
-      title: "Kid-safe ads pay " + mult + "× more than adult gambling and loan ads",
-      subtitle: "Average winning auction bid per 1,000 views (USD CPM) across verified kids’ game auctions.",
+      title: "Contextual kid-safe bids (~0.98× adjusted parity) outpay $0.76 gambling fills",
+      subtitle: "Average winning auction bid (USD CPM) across 1,030 real kids’ game bids (3,555 static waterfall floors excluded). SuperAwesome contextual sample is small (n=15; 91.9% Subway Surfers); format-adjusted parity vs. behavioral tracking is ~0.98×.",
       innerSvg: built.svg,
       svgHeight: built.height,
       csvHeaders: ["segment", "detail", "cpm_usd"],
