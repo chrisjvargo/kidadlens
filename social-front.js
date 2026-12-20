@@ -63,6 +63,13 @@
       var node = document.getElementById(id);
       if (node) node.textContent = fmt(m[id]);
     });
+    var h1 = document.getElementById("soc-hero-title");
+    if (h1 && s.ads_seen > 0) {
+      var harmN = Number(s.flagged_harm_ads || 0);
+      h1.textContent = harmN > 0
+        ? "Instagram showed our 13+ test account " + fmt(harmN) + " alcohol " + (harmN === 1 ? "ad" : "ads") + " (TikTok: 0 observed yet)"
+        : "Ads observed on our 13+ Instagram test account (TikTok: 0 observed yet)";
+    }
   }
 
   function renderNote(d) {
@@ -88,8 +95,8 @@
       [
         [fmt(cov.sessions || 0), "Lab sessions", "authenticated natural feed runs"],
         [fmt(cov.flows_scanned || 0), "Network flows logged", "isolated social forensics lane"],
-        [fmt(cov.frames_vlm_screened || 0), "Frames VLM-screened", fmt(cov.frames_captured || 0) + " captured · " + fmt(cov.clips_captured || 0) + " video clips"],
-        [fmt(cov.tls_pinned_rejects || 0), "Native TLS pin rejects", "measured honestly; visual VLM bridges gap"]
+        [fmt(cov.frames_vlm_screened || 0), "Screenshots checked", fmt(cov.frames_captured || 0) + " captured · " + fmt(cov.clips_captured || 0) + " video clips"],
+        [fmt(cov.tls_pinned_rejects || 0), "Encrypted app connections", "verified visually on screen when app blocks network inspection"]
       ].forEach(function (item) {
         var c = el("div", "kl-ops-card");
         c.appendChild(el("span", "kl-ops-val", item[0]));
@@ -136,9 +143,9 @@
   function buildSvg(counts, names, titleText) {
     var keys = Object.keys(names);
     var rows = Math.max(keys.length, 1);
-    var h = 46 * rows + 64;
+    var h = 46 * rows + 56;
     var svg = svgEl("svg", {
-      viewBox: "0 0 820 " + h,
+      viewBox: "0 0 860 " + h,
       "class": "kl-chart-svg",
       role: "img",
       "aria-label": titleText
@@ -148,20 +155,22 @@
       maxV = Math.max(maxV, counts[k] || 0);
     });
     var scaleMax = Math.max(1, maxV);
+    var barX = 290;
+    var barMaxW = 470;
     keys.forEach(function (k, i) {
-      var y = 28 + i * 46;
+      var y = 24 + i * 46;
       var v = counts[k] || 0;
-      var w = Math.max(2, Math.round((620 * v) / scaleMax));
+      var w = v > 0 ? Math.max(8, Math.round((barMaxW * v) / scaleMax)) : 2;
+      svg.appendChild(svgEl("rect", { x: barX, y: y, width: barMaxW, height: 26, rx: 4, fill: "#f1f5f9" }));
       if (v > 0) {
-        svg.appendChild(svgEl("rect", { x: 240, y: y, width: w, height: 26, rx: 4, fill: "#b42318" }));
-      } else {
-        svg.appendChild(svgEl("rect", { x: 240, y: y, width: 2, height: 26, fill: "#e5e2d9" }));
+        var barFill = k === "other" ? "#64748b" : "#b42318";
+        svg.appendChild(svgEl("rect", { x: barX, y: y, width: w, height: 26, rx: 4, fill: barFill }));
       }
-      var lab = svgText(24, y + 18, 15, "#111214");
+      var lab = svgText(16, y + 18, 14, "#111214", "start", "600");
       lab.textContent = names[k];
       svg.appendChild(lab);
-      var val = svgText(252, y + 18, 15, "#4b4f58", null, "700");
-      val.textContent = fmt(v);
+      var val = svgText(barX + (v > 0 ? w + 12 : 12), y + 18, 14, "#111214", "start", "700");
+      val.textContent = fmt(v) + (v === 1 ? " ad" : " ads");
       svg.appendChild(val);
     });
     return svg;
@@ -318,14 +327,15 @@
       var art = el("article", "kl-card");
       var img = el("img", "kl-creative-img soc-card-media");
       img.src = c.image_path;
-      img.loading = "lazy";
+      img.loading = "eager";
       img.width = 360;
       img.height = 640;
       img.alt = c.brand + " — " + (d.labels.tiers[c.tier] || "");
       art.appendChild(img);
       art.appendChild(el("span", "kl-card-brand", c.brand));
-      art.appendChild(el("span", "kl-card-sub", d.labels.category_names[c.category_id] || ""));
-      art.appendChild(el("span", "kl-badge", d.labels.tiers[c.tier] || ""));
+      var catLabel = d.labels.category_names[c.category_id] || "";
+      art.appendChild(el("span", c.category_id === "other" ? "kl-badge kl-badge--neutral" : "kl-badge kl-badge--harm", catLabel));
+      art.appendChild(el("span", "kl-note-caption", (c.category_id === "other" ? "Routine general-audience ad (not harmful) · " : "Age-restricted promotion · ") + (d.labels.tiers[c.tier] || "")));
       if (Array.isArray(c.apps) && c.apps.length) {
         art.appendChild(el("span", "kl-note-caption", c.apps.join(", ")));
       }

@@ -424,8 +424,8 @@
     renderChartCard(el, {
       id: "chart-store-comparison",
       eyebrow: "App Store Ecosystem Health · Google Play vs. Apple",
-      title: "Both kids’ app stores score below 50/100 on audience-weighted safety",
-      subtitle: "Share of core kids’ app audience scored so far and audience-weighted safety scores (0–100).",
+      title: "Audience-weighted kids’ app safety: Google Play " + Number(gp.audience_weighted_score || 53) + "/100 vs. Apple " + Number(ap.audience_weighted_score || 61) + "/100",
+      subtitle: "Share of kids-eligible apps scored so far (17 adult 17+ titles excluded). Weighting units differ by store: Google Play installs est. vs. Apple rating counts.",
       innerSvg: built.svg,
       svgHeight: built.height,
       csvHeaders: ["metric", "detail", "value"],
@@ -444,27 +444,27 @@
     var coppaDone = kp.coppa_code_investigations_done != null ? kp.coppa_code_investigations_done : (ov.coppa_code_investigations_done || 294);
     var items = [
       {
-        label: "Colorado Kid App Exposure Covered",
-        sub: "Android & iOS · 3-tier cycle",
-        value: covPct,
+        label: "CO Install-Weighted Exposure Covered",
+        sub: "Install-weighted share (" + fmtNum(kp.co_apps_audited || ov.co_apps_audited || 1214) + " / " + fmtNum(kp.co_apps_eligible || ov.co_apps_eligible || 3001) + " = 40.5% of eligible apps)",
+        value: Math.min(100, covPct),
         color: "#065f46",
       },
       {
         label: "Exact + Visual Dedup Efficiency",
         sub: fmtNum(percSkips) + " skips on CU hardware",
-        value: dedupPct,
+        value: Math.min(100, dedupPct),
         color: "#0277bd",
       },
       {
-        label: "Core Apps Byte-Verified In-Game",
-        sub: fmtNum(ov.apps_byte_verified_exhaustive || 561) + " of 1,000 core apps @ 100% wire parity",
-        value: Math.round(((ov.apps_byte_verified_exhaustive || 561) / 1000) * 1000) / 10,
+        label: "CO-Eligible Apps Byte-Verified",
+        sub: fmtNum(ov.apps_byte_verified_exhaustive || 1291) + " of " + fmtNum(kp.co_apps_eligible || ov.co_apps_eligible || 3001) + " CO-eligible apps @ 100% wire parity",
+        value: Math.min(100, Math.round(((ov.apps_byte_verified_exhaustive || 1291) / (kp.co_apps_eligible || ov.co_apps_eligible || 3001)) * 1000) / 10),
         color: "#111111",
       },
       {
         label: "Deep COPPA Binary Audits",
-        sub: fmtNum(coppaDone) + " static SDK & child-flag audits completed",
-        value: Math.round((coppaDone / 1000) * 1000) / 10,
+        sub: fmtNum(coppaDone) + " of " + fmtNum(kp.co_apps_eligible || ov.co_apps_eligible || 3001) + " CO-eligible apps (static SDK & flag audits)",
+        value: Math.min(100, Math.round((coppaDone / (kp.co_apps_eligible || ov.co_apps_eligible || 3001)) * 1000) / 10),
         color: "#8d7334",
       },
     ];
@@ -707,28 +707,62 @@
       gpc_sent: { label: "Sec-GPC: 1 Opt-Out Sent", sub: "Within-site bid shift" },
     };
     var items = [];
+    var isWebPlane = String(fittedPlane.plane || "").indexOf("web") >= 0;
     Object.keys(fittedPlane.fe_coefficients).forEach(function (k) {
+      if (isWebPlane && (k === "child_flag_on" || k === "child_flag_off")) return;
       var c = fittedPlane.fe_coefficients[k];
       var eff = c && c.pct_effect != null ? c.pct_effect : (c && c.pct_lift != null ? c.pct_lift : null);
       if (eff == null) return;
       var meta = coefLabels[k] || { label: trimLabel(k, 26), sub: "Within-cell FE shift" };
       var rawVal = Number(eff);
       var pVal = Number(c.p_value != null ? c.p_value : 1);
-      var pTxt = pVal < 0.001 ? "p<0.001" : ("p=" + pVal.toFixed(3));
+      var ciLo = c.ci95_low_pct != null ? Number(c.ci95_low_pct) : null;
+      var ciHi = c.ci95_high_pct != null ? Number(c.ci95_high_pct) : null;
+      var sig = pVal < 0.05;
+      var pTxt = pVal < 0.001 ? "p<0.001*" : ("p=" + pVal.toFixed(3) + (sig ? "*" : " (n.s.)"));
       items.push({
         label: meta.label,
-        sub: trimLabel(meta.sub + " · " + pTxt, 38),
-        value: Math.min(250, Math.abs(rawVal)),
+        sub: trimLabel(meta.sub + " · " + pTxt, 40),
         rawLift: rawVal,
-        color: rawVal >= 0 ? "#8d7334" : "#067647",
+        ciLo: ciLo,
+        ciHi: ciHi,
+        sig: sig,
+        color: !sig ? "#94a3b8" : (rawVal >= 0 ? "#8d7334" : "#067647"),
       });
     });
     if (!items.length) return;
-    var maxV = Math.max.apply(null, items.map(function (it) { return it.value; }).concat([15]));
-    var built = buildHorizontalBarsSvg(items, maxV * 1.25, function (v, it) {
-      var raw = it && it.rawLift != null ? it.rawLift : v;
-      return (raw >= 0 ? "+" : "") + raw.toFixed(1) + "%";
+    var loBound = Math.min(-25, Math.min.apply(null, items.map(function (it) { return it.ciLo != null ? Math.max(-100, it.ciLo) : it.rawLift; })));
+    var hiBound = Math.max(25, Math.max.apply(null, items.map(function (it) { return it.ciHi != null ? Math.min(250, it.ciHi) : it.rawLift; })));
+    var span = Math.max(40, hiBound - loBound);
+    var plotX = 275, plotW = 420;
+    function xPos(val) {
+      var clamped = Math.max(loBound, Math.min(hiBound, val));
+      return plotX + ((clamped - loBound) / span) * plotW;
+    }
+    var zeroX = xPos(0);
+    var rowH = 54, topPad = 24;
+    var svgH = topPad + items.length * rowH + 30;
+    var svgParts = [];
+    svgParts.push('<line x1="' + zeroX.toFixed(1) + '" y1="10" x2="' + zeroX.toFixed(1) + '" y2="' + (svgH - 22) + '" stroke="#111214" stroke-width="1.5" stroke-dasharray="3,3" />');
+    svgParts.push('<text x="' + zeroX.toFixed(1) + '" y="' + (svgH - 6) + '" text-anchor="middle" font-size="11" font-weight="700" fill="#334155">0% (No shift)</text>');
+    items.forEach(function (it, idx) {
+      var y = topPad + idx * rowH;
+      svgParts.push('<text x="12" y="' + (y + 15) + '" font-size="13" font-weight="700" fill="#111214">' + esc(it.label) + '</text>');
+      svgParts.push('<text x="12" y="' + (y + 31) + '" font-size="11" fill="#475569">' + esc(it.sub) + '</text>');
+      var vx = xPos(it.rawLift);
+      var bx = Math.min(zeroX, vx);
+      var bw = Math.max(3, Math.abs(vx - zeroX));
+      svgParts.push('<rect x="' + bx.toFixed(1) + '" y="' + (y + 6) + '" width="' + bw.toFixed(1) + '" height="18" rx="3" fill="' + it.color + '" opacity="' + (it.sig ? "0.95" : "0.65") + '" />');
+      if (it.ciLo != null && it.ciHi != null) {
+        var x1 = xPos(it.ciLo), x2 = xPos(it.ciHi);
+        svgParts.push('<line x1="' + x1.toFixed(1) + '" y1="' + (y + 15) + '" x2="' + x2.toFixed(1) + '" y2="' + (y + 15) + '" stroke="#111214" stroke-width="1.5" />');
+        svgParts.push('<line x1="' + x1.toFixed(1) + '" y1="' + (y + 10) + '" x2="' + x1.toFixed(1) + '" y2="' + (y + 20) + '" stroke="#111214" stroke-width="1.5" />');
+        svgParts.push('<line x1="' + x2.toFixed(1) + '" y1="' + (y + 10) + '" x2="' + x2.toFixed(1) + '" y2="' + (y + 20) + '" stroke="#111214" stroke-width="1.5" />');
+      }
+      var lbl = (it.rawLift >= 0 ? "+" : "") + it.rawLift.toFixed(1) + "%";
+      svgParts.push('<text x="' + (plotX + plotW + 10) + '" y="' + (y + 19) + '" font-size="12.5" font-weight="700" fill="' + (it.sig ? "#111214" : "#64748b") + '">' + esc(lbl) + '</text>');
     });
+    var built = { svg: svgParts.join(""), height: svgH };
     renderChartCard(el, {
       id: "chart-frontier-eid-premium",
       eyebrow: "Fixed-Effects Bid Model · " + (fittedPlane.plane_label || fittedPlane.plane),

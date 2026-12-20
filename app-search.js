@@ -124,6 +124,35 @@
       var s = scoreMatch(apps[j], qLow, tokens);
       if (s !== null) scored.push([s, apps[j]]);
     }
+    if (!scored.length && /[&,/+]|and/i.test(qLow)) {
+      var parts = qLow.split(/\s*(?:&|,|\/|\+|and)\s*/i).map(function (x) { return x.trim(); }).filter(function (x) { return x.length >= 2; });
+      var seenPartKeys = {};
+      parts.forEach(function (part) {
+        var pTokens = part.split(/[^a-z0-9]+/).filter(Boolean);
+        for (var k = 0; k < apps.length; k++) {
+          var ps = scoreMatch(apps[k], part, pTokens);
+          if (ps !== null) {
+            var pk = apps[k].p + ":" + apps[k].id;
+            if (!seenPartKeys[pk] || ps < seenPartKeys[pk][0]) {
+              seenPartKeys[pk] = [ps, apps[k]];
+            }
+          }
+        }
+      });
+      Object.keys(seenPartKeys).forEach(function (pk) { scored.push(seenPartKeys[pk]); });
+    }
+    if (!scored.length && tokens.length >= 2) {
+      for (var m = 0; m < apps.length; m++) {
+        var nm = String(apps[m].n || "").toLowerCase();
+        var hits = 0;
+        for (var t = 0; t < tokens.length; t++) {
+          if (tokens[t].length >= 3 && nm.indexOf(tokens[t]) >= 0) hits++;
+        }
+        if (hits >= Math.min(2, tokens.length) && (apps[m].sc != null || apps[m].bad > 0 || apps[m].safe)) {
+          scored.push([6 - hits, apps[m]]);
+        }
+      }
+    }
     scored.sort(function (a, b) {
       if (a[0] !== b[0]) return a[0] - b[0];
       var aSig = (a[1].bad > 0 || a[1].safe || a[1].sc != null) ? 0 : 1;
@@ -249,6 +278,11 @@
   }
 
   function statusTextFor(app, localReq) {
+    
+    if (app && app.sc == null && app.sib && app.sib.sc != null) {
+      var sPlat = app.sib.p === "android" ? "Android" : "iOS";
+      return "Not yet scored here · " + sPlat + " scored " + app.sib.sc + "/100" + (app.sib.bad > 0 ? " (" + app.sib.bad + " harmful ad" + (app.sib.bad === 1 ? "" : "s") + ")" : "");
+    }
     if (localReq) {
       return localReq.pos ? ("Queued #" + localReq.pos) : (localReq.label || "Queued for Audit");
     }
@@ -533,6 +567,7 @@
               '<div class="kl-sr-plat-toggle" role="group" aria-label="Select app store platform">' +
                 '<button type="button" class="kl-sr-plat-btn' + (customPlatform === "android" ? " is-active" : "") + '" data-custom-plat="android">Android</button>' +
                 '<button type="button" class="kl-sr-plat-btn' + (customPlatform === "ios" ? " is-active" : "") + '" data-custom-plat="ios">iOS</button>' +
+                '<button type="button" class="kl-sr-plat-btn' + (customPlatform === "fire" ? " is-active" : "") + '" data-custom-plat="fire">Fire Tablet</button>' +
               "</div>" +
               '<button type="button" class="kl-sr-req-btn" data-req-custom="1" data-custom-id="' + esc(customId) + '">Request This App</button>' +
             "</div>" +
@@ -541,7 +576,7 @@
       } else {
         html.push(
           '<div class="kl-sr-foot">' +
-            '<span>Type any kids’ app name, developer, or package ID to search or request an audit.</span>' +
+            '<span>Search iPhone, iPad, Android, or Fire Tablet apps (Fire OS uses Android-based apps — check the Android score as an early warning).</span>' +
             '<a href="app-stores.html">Browse all apps →</a>' +
           "</div>"
         );

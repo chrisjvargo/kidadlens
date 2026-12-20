@@ -29,6 +29,32 @@
     sync();
   }
 
+
+  function initMobileNav() {
+    var inner = document.querySelector(".ucb-nav-bar-inner");
+    var nav = inner ? inner.querySelector(".kl-nav") : null;
+    if (!inner || !nav || inner.querySelector(".kl-mobile-menu-btn")) return;
+    var btn = document.createElement("button");
+    btn.type = "button";
+    btn.className = "kl-mobile-menu-btn";
+    btn.setAttribute("aria-expanded", "false");
+    btn.setAttribute("aria-label", "Toggle navigation menu");
+    btn.textContent = "Menu";
+    inner.insertBefore(btn, nav);
+    btn.addEventListener("click", function () {
+      var open = inner.classList.toggle("is-mobile-open");
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+      btn.textContent = open ? "Close" : "Menu";
+    });
+    document.addEventListener("keydown", function (ev) {
+      if (ev.key === "Escape" && inner.classList.contains("is-mobile-open")) {
+        inner.classList.remove("is-mobile-open");
+        btn.setAttribute("aria-expanded", "false");
+        btn.textContent = "Menu";
+      }
+    });
+  }
+
   function initDropdownClose() {
     document.addEventListener("click", function (ev) {
       document.querySelectorAll("details.kl-nav-drop[open]").forEach(function (det) {
@@ -87,6 +113,7 @@
   if (document.readyState === "loading") {
     document.addEventListener("DOMContentLoaded", function () {
       initStickyNav();
+      initMobileNav();
       initDropdownClose();
       initTabs();
       initAuctionDiagram();

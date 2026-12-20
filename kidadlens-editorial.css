@@ -8165,3 +8165,212 @@ main.kl-page-main {
   line-height: 1.45;
   margin: 0.5rem 0 0.75rem 0;
 }
+
+
+
+.kl-preview-box[hidden],
+[hidden] {
+  display: none !important;
+}
+
+.kl-mobile-menu-btn {
+  display: none;
+  appearance: none;
+  background: #111214;
+  color: #ffffff;
+  border: 1px solid rgba(255, 255, 255, 0.35);
+  border-radius: 6px;
+  padding: 0.42rem 0.78rem;
+  font-size: 0.85rem;
+  font-weight: 700;
+  cursor: pointer;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+.kl-mobile-menu-btn:focus-visible {
+  outline: 2px solid var(--gold);
+  outline-offset: 2px;
+}
+
+
+.as-controls-row .kl-net-search,
+#as-search {
+  min-width: 260px !important;
+  max-width: 440px !important;
+  width: 100%;
+  padding-right: 2.25rem !important;
+}
+
+
+.kl-parent-action-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+  gap: 0.9rem;
+  margin: 1rem 0 1.25rem;
+}
+.kl-parent-action-card {
+  background: #ffffff;
+  border: 1px solid var(--border);
+  border-top: 3px solid var(--gold);
+  border-radius: var(--radius-sm);
+  padding: 0.95rem 1.05rem;
+}
+.kl-parent-action-card h3 {
+  margin: 0 0 0.35rem;
+  font-size: 0.98rem;
+}
+.kl-parent-action-card p,
+.kl-parent-action-card li {
+  font-size: 0.88rem;
+  line-height: 1.48;
+}
+.kl-device-note {
+  margin-top: 0.6rem;
+  font-size: 0.86rem;
+  color: #4b5563;
+  background: #f8f7f3;
+  border-left: 3px solid var(--gold);
+  padding: 0.55rem 0.85rem;
+  border-radius: 0 6px 6px 0;
+}
+.kl-band--black .kl-device-note {
+  background: rgba(255, 255, 255, 0.08);
+  color: #e5e7eb;
+}
+.kl-stratum-tabs {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin: 0.5rem 0 1rem;
+}
+.kl-stratum-btn {
+  appearance: none;
+  background: #ffffff;
+  color: #111214;
+  border: 1.5px solid #cbd5e1;
+  border-radius: 999px;
+  padding: 0.5rem 1rem;
+  font-size: 0.88rem;
+  font-weight: 700;
+  cursor: pointer;
+}
+.kl-stratum-btn.is-active {
+  background: #111214;
+  color: #ffffff;
+  border-color: #111214;
+}
+.kl-badge--kids {
+  background: #ecfdf3;
+  color: #065f46;
+  border: 1px solid #a7f3d0;
+}
+.kl-badge--colisten {
+  background: #fffbeb;
+  color: #92400e;
+  border: 1px solid #fde68a;
+}
+.kl-badge--neutral {
+  background: #f1f5f9;
+  color: #334155;
+  border: 1px solid #cbd5e1;
+}
+
+@media (max-width: 768px) {
+  .ucb-brand-bar {
+    padding: 0.35rem 0 !important;
+  }
+  .ucb-brand-sub,
+  .ucb-brand-tagline {
+    display: none !important;
+  }
+  .ucb-nav-bar-inner {
+    flex-wrap: wrap !important;
+    gap: 0.45rem !important;
+    padding-top: 0.4rem !important;
+    padding-bottom: 0.4rem !important;
+  }
+  .kl-mobile-menu-btn {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    order: 2;
+  }
+  .kl-nav-search-wrap {
+    flex: 1 1 0 !important;
+    min-width: 140px !important;
+    order: 1;
+  }
+  .kl-nav {
+    display: none !important;
+    width: 100%;
+    order: 3;
+    flex-direction: column;
+    align-items: stretch;
+    padding: 0.45rem 0 0.25rem;
+    gap: 0.2rem;
+  }
+  .ucb-nav-bar-inner.is-mobile-open .kl-nav {
+    display: flex !important;
+  }
+  .kl-nav > a,
+  .kl-nav > details.kl-nav-drop > summary {
+    padding: 0.5rem 0.75rem !important;
+    width: 100%;
+  }
+  
+  .st-switcher,
+  .kl-story-tabs,
+  .story-switcher-list {
+    display: flex !important;
+    flex-wrap: nowrap !important;
+    overflow-x: auto !important;
+    -webkit-overflow-scrolling: touch;
+    gap: 0.4rem !important;
+    padding-bottom: 0.35rem !important;
+  }
+  .st-switcher > *,
+  .kl-story-tabs > *,
+  .story-switcher-list > * {
+    flex: 0 0 auto !important;
+    white-space: nowrap !important;
+  }
+  
+  .kl-hero-mascot,
+  .kl-ralphie-medallion,
+  .kl-report-mascot {
+    max-width: 84px !important;
+    max-height: 84px !important;
+  }
+}
+
+.kl-gold-link {
+  color: #cfb87c;
+  font-weight: 700;
+}
+.kl-gold-link--spaced {
+  margin-left: 0.4rem;
+}
+.kl-nowrap {
+  white-space: nowrap;
+}
+.kl-citation-box {
+  max-width: 100%;
+  overflow-wrap: anywhere;
+}
+.kl-citation-apa {
+  font-size: 0.9rem;
+  margin: 0 0 0.75rem;
+}
+.kl-code-block {
+  background: #f8f7f3;
+  border: 1px solid #d9d6cc;
+  border-radius: 6px;
+  padding: 0.75rem 0.9rem;
+  font-size: 0.78rem;
+  overflow-x: auto;
+  max-width: 100%;
+  box-sizing: border-box;
+  white-space: pre-wrap;
+  word-break: break-word;
+  margin: 0.65rem 0 0;
+}

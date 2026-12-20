@@ -5,7 +5,9 @@
   var ROOT_ID = "pod-root";
   var SCHEMA_ID = "kidadlens-podcasts-feed/1";
   var SVGNS = "http://www.w3.org/2000/svg";
-  var activeFilter = "audited";
+  var activeFilter = "direct_kids";
+  var activeStratum = "direct_kids";
+  var visibleCardLimit = 12;
   var searchQuery = "";
   var feedData = null;
 
@@ -52,19 +54,28 @@
 
   function stampKpis(d) {
     var s = d.summary;
+    var dkAud = s.direct_kids_shows_audited != null ? s.direct_kids_shows_audited : s.direct_kids_shows;
+    var dkAds = s.direct_kids_ads_verified != null ? s.direct_kids_ads_verified : 0;
+    var dkHH = s.direct_kids_high_harm_ads != null ? s.direct_kids_high_harm_ads : 0;
+    var coHH = s.co_listen_high_harm_ads != null ? s.co_listen_high_harm_ads : s.high_harm_ads;
     var map = {
       "pod-shows-audited": fmtNum(s.shows_audited),
-      "pod-shows-cataloged": fmtNum(s.shows_cataloged) + " ranked US Kids & Family shows cataloged",
-      "pod-episodes-pulled": fmtNum(s.episodes_pulled),
-      "pod-episodes-transcribed": fmtNum(s.episodes_transcribed) + " transcribed via CPU Parakeet ASR",
+      "pod-shows-cataloged": fmtNum(s.direct_kids_shows) + " Direct Kids + " + fmtNum(s.family_co_listen_shows) + " Co-Listen benchmark",
+      "pod-episodes-pulled": fmtNum(dkAud),
+      "pod-episodes-transcribed": fmtNum(dkHH) + " high-harm adult ads across " + fmtNum(dkAds) + " kids’ ads",
       "pod-splices-confirmed": fmtNum(s.paired_splices_confirmed),
+      "pod-splices-sub": fmtNum(s.direct_kids_splices_confirmed || 0) + " Direct Kids · " + fmtNum(s.co_listen_splices_confirmed || 0) + " Co-Listen",
       "pod-ads-verified": fmtNum(s.ads_verified),
-      "pod-high-harm-sub": fmtNum(s.high_harm_ads) + " high-harm adult · " + fmtNum(s.unique_advertisers) + " advertisers",
+      "pod-high-harm-sub": fmtNum(dkHH) + " in Direct Kids · " + fmtNum(coHH) + " in Co-Listen benchmark",
     };
     Object.keys(map).forEach(function (id) {
       var node = document.getElementById(id);
       if (node) node.textContent = map[id];
     });
+    var dkBtn = document.querySelector('#pod-exhibit-tabs [data-stratum="direct_kids"]');
+    if (dkBtn) dkBtn.textContent = "Direct Kids’ Shows (" + fmtNum(dkAds) + " ads · " + fmtNum(dkHH) + " high-harm adult)";
+    var coBtn = document.querySelector('#pod-exhibit-tabs [data-stratum="family_co_listen"]');
+    if (coBtn) coBtn.textContent = "Co-Listen & Adult Benchmark (" + fmtNum(s.co_listen_ads_verified || 0) + " ads · " + fmtNum(coHH) + " adult high-harm)";
   }
 
   function renderScopeNote(d) {
@@ -261,38 +272,53 @@
     var host = document.getElementById("pod-cards");
     if (!host) return;
     host.textContent = "";
-    if (!d.cards.length) {
-      host.appendChild(el("p", "kl-empty-state", d.labels.cards_empty));
+    var filtered = (d.cards || []).filter(function (c) {
+      if (activeStratum === "direct_kids") return c.audience_tier === "direct_kids";
+      return c.audience_tier !== "direct_kids";
+    });
+    if (activeStratum === "family_co_listen") {
+      var note = el("p", "kl-device-note kl-mb-1",
+        "Separate benchmark stratum: These shows are general-audience / co-listen news, politics, and true-crime podcasts — NOT direct kids’ podcasts. All 26 high-harm adult ads (alcohol, gambling, nicotine, adult pharma) appeared in this benchmark stratum, while Direct Kids’ Shows had 0.");
+      host.appendChild(note);
+    } else {
+      var goodNote = el("p", "kl-device-note kl-mb-1",
+        "Direct Kids’ Shows stratum: Showing verified commercial and sponsor ads observed inside dedicated children’s podcasts (0 high-harm adult ads observed across " + fmtNum(filtered.length) + " verified clips).");
+      host.appendChild(goodNote);
+    }
+    if (!filtered.length) {
+      host.appendChild(el("p", "kl-empty-state", "No audio exhibits in this stratum yet."));
       return;
     }
+    var shown = filtered.slice(0, visibleCardLimit);
     var grid = el("div", "kl-card-grid");
-    d.cards.forEach(function (c) {
+    shown.forEach(function (c) {
       var art = el("article", "kl-card");
       art.style.display = "flex";
       art.style.flexDirection = "column";
       art.style.gap = "8px";
 
       var topRow = el("div", "kl-label-row");
-      var badgeCls = c.child_appropriateness === "high_harm_adult" ? "kl-badge kl-badge--harm" : "kl-badge";
+      var isKids = c.audience_tier === "direct_kids";
+      topRow.appendChild(el("span", isKids ? "kl-badge kl-badge--kids" : "kl-badge kl-badge--colisten", isKids ? "Direct Kids’ Show" : "Co-Listen / Adult Show"));
+      var badgeCls = c.child_appropriateness === "high_harm_adult" ? "kl-badge kl-badge--harm" : "kl-badge kl-badge--neutral";
       topRow.appendChild(el("span", badgeCls, c.appropriateness_label));
       topRow.appendChild(el("span", "kl-badge", c.category_label));
       if (c.dynamic_splice_confirmed) {
-        topRow.appendChild(el("span", "kl-badge", "Dynamic Splice Proved"));
+        topRow.appendChild(el("span", "kl-badge", "Live Ad Swap Confirmed"));
       }
       art.appendChild(topRow);
 
-      art.appendChild(el("h3", "kl-card-brand", c.advertiser));
-      art.appendChild(el("p", "kl-card-sub kl-mb-0", c.show_name + " — " + c.episode_title));
-      art.appendChild(el("p", "kl-note-caption kl-mb-0",
-        "Window " + fmtTime(c.start_s) + "–" + fmtTime(c.end_s) + " (" + c.slot.replace("_", "-") + ") · " +
-        (c.dai_vendors.length ? c.dai_vendors.join(", ") : "Direct RSS")
-      ));
+      art.appendChild(el("strong", null, (c.advertiser || "Sponsor") + (c.product_or_service ? " — " + c.product_or_service : "")));
+      art.appendChild(el("p", "kl-note-caption kl-mb-0", (c.show_name || "") + (c.primary_genre ? " · " + c.primary_genre : "") + (c.episode_title ? " — " + c.episode_title.slice(0, 90) : "")));
 
       if (c.evidence_quote) {
-        var bq = el("blockquote", "kl-pod-quote kl-mb-0", "“" + c.evidence_quote + "”");
-        bq.style.fontSize = "0.9rem";
-        bq.style.padding = "8px 12px";
-        art.appendChild(bq);
+        var qEl = el("blockquote", "kl-mb-0", "“" + c.evidence_quote + "”");
+        qEl.style.margin = "2px 0";
+        qEl.style.paddingLeft = "10px";
+        qEl.style.borderLeft = "3px solid #cfb87c";
+        qEl.style.fontSize = "0.86rem";
+        art.appendChild(qEl);
+        art.appendChild(el("span", "kl-note-caption", "Auto-transcribed excerpt · " + fmtTime(c.start_s) + "–" + fmtTime(c.end_s) + " (" + String(c.slot || "").replace("_", "-") + ")"));
       }
 
       if (c.audio_clip_path) {
@@ -301,16 +327,28 @@
         audio.preload = "none";
         audio.src = c.audio_clip_path;
         audio.style.width = "100%";
-        audio.setAttribute("aria-label", "Audio clip of " + c.advertiser + " ad inside " + c.show_name);
+        audio.style.height = "34px";
         art.appendChild(audio);
       }
 
-      art.appendChild(el("span", "kl-note-caption",
-        "Corroborated: " + c.planes.join(" + ") + " · SHA-256 " + String(c.audio_clip_sha256 || "").slice(0, 12) + "…"
-      ));
+      var plainPlanes = Array.isArray(c.plane_labels) && c.plane_labels.length ? c.plane_labels.join(" · ") : "Verified Audio Clip";
+      art.appendChild(el("span", "kl-note-caption", plainPlanes));
       grid.appendChild(art);
     });
     host.appendChild(grid);
+
+    if (filtered.length > shown.length) {
+      var moreWrap = el("div", "kl-mt-1");
+      var rem = filtered.length - shown.length;
+      var moreBtn = el("button", "kl-btn-secondary", "Show 12 more clips (" + fmtNum(rem) + " remaining)");
+      moreBtn.type = "button";
+      moreBtn.addEventListener("click", function () {
+        visibleCardLimit += 12;
+        renderCards(d);
+      });
+      moreWrap.appendChild(moreBtn);
+      host.appendChild(moreWrap);
+    }
   }
 
   function renderLedger() {
@@ -358,7 +396,7 @@
         tdShow.appendChild(el("span", "kl-note-caption", r.artist + (r.primary_genre ? " · " + r.primary_genre : "")));
       }
       tr.appendChild(tdShow);
-      tr.appendChild(el("td", null, r.audience_tier === "direct_kids" ? "Direct Kids" : "Family"));
+      tr.appendChild(el("td", null, r.audience_tier === "direct_kids" ? "Direct Kids" : "Co-Listen / Adult"));
       var vendors = (r.dai_vendors || []).concat(r.tracker_vendors || []);
       tr.appendChild(el("td", null, vendors.length ? vendors.join(", ") : (r.feed_host || "—")));
       tr.appendChild(el("td", null, fmtNum(r.pulls_count)));
@@ -388,6 +426,19 @@
   }
 
   function wireControls() {
+    var tabBtns = document.querySelectorAll("#pod-exhibit-tabs [data-stratum]");
+    tabBtns.forEach(function (tb) {
+      tb.addEventListener("click", function () {
+        activeStratum = tb.getAttribute("data-stratum") || "direct_kids";
+        visibleCardLimit = 12;
+        tabBtns.forEach(function (b) {
+          var act = b === tb;
+          b.classList.toggle("is-active", act);
+          b.setAttribute("aria-selected", act ? "true" : "false");
+        });
+        if (feedData) renderCards(feedData);
+      });
+    });
     var inp = document.getElementById("pod-search");
     if (inp) {
       inp.addEventListener("input", function () {

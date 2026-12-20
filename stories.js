@@ -102,7 +102,7 @@
     if (!exhibits || !Array.isArray(exhibits.items) || !exhibits.items.length) return "";
     var cardsHtml = exhibits.items.map(function (it) {
       var icoHtml = it.app_icon
-        ? '<img class="kl-exhibit-app-ico" src="' + esc(it.app_icon) + '" alt="" width="40" height="40" loading="lazy" />'
+        ? '<img class="kl-exhibit-app-ico" src="' + esc(it.app_icon) + '" alt="" width="40" height="40" loading="eager" />'
         : "";
       return (
         '<div class="kl-exhibit-card">' +
@@ -115,7 +115,7 @@
             '<span class="kl-exhibit-age">' + esc(it.age_rating || "Kids") + "</span>" +
           "</div>" +
           '<div class="kl-exhibit-stage">' +
-            '<img class="kl-exhibit-img" src="' + esc(it.image_path) + '" alt="' + esc((it.brand || "Ad") + " captured inside " + (it.app_title || "kids’ game")) + '" loading="lazy" />' +
+            '<img class="kl-exhibit-img" src="' + esc(it.image_path) + '" alt="' + esc((it.brand || "Ad") + " captured inside " + (it.app_title || "kids’ game")) + '" loading="eager" />' +
           "</div>" +
           '<div class="kl-exhibit-foot">' +
             '<div class="kl-exhibit-badges">' +
@@ -207,7 +207,7 @@
       var st = n.status || "fault";
       var badge = statusLabels[st] || "Wire Hop";
       var iconHtml = n.icon
-        ? '<img class="kl-wire-hop-ico" src="' + esc(n.icon) + '" alt="" width="40" height="40" loading="lazy" />'
+        ? '<img class="kl-wire-hop-ico" src="' + esc(n.icon) + '" alt="" width="40" height="40" loading="eager" />'
         : "";
       var arrow = idx < diag.nodes.length - 1
         ? '<div class="kl-wire-arrow" aria-hidden="true">→</div>'
@@ -258,7 +258,7 @@
         : ((app.platform === "android" ? "Play " : "Apple ") + (app.apple_age_rating || "Kids"));
       var isChild = app.age_pill_tone === "4plus" || app.apple_age_rating === "4+" || app.apple_age_rating === "Everyone";
       var iconHtml = app.icon
-        ? '<img class="kl-mosaic-ico" src="' + esc(app.icon) + '" alt="' + esc(app.title || "App") + ' icon" width="56" height="56" loading="lazy" />'
+        ? '<img class="kl-mosaic-ico" src="' + esc(app.icon) + '" alt="' + esc(app.title || "App") + ' icon" width="56" height="56" loading="eager" />'
         : '<span class="kl-mosaic-ico kl-app-icon-fallback" aria-hidden="true">' + esc((app.title || "?").charAt(0).toUpperCase()) + "</span>";
       return (
         '<div class="kl-mosaic-tile">' +

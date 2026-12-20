@@ -1,9 +1,10 @@
 {
   "schema": "kidadlens-public-dataset/kidadlens_ad_economy_summary/1",
-  "generated_utc": "2026-12-20T00:43:30Z",
+  "generated_utc": "2026-12-20T02:02:24Z",
   "privacy_boundary": "No individual impression data are released. Like Pew Research Center's public-use files, KidAdLens withholds raw impression logs, device traces, and personally identifiable records—publishing only verified aggregate app-, creative-, network-, and auction-level datasets ready for independent replication.",
   "source": "KidAdLens — University of Colorado Boulder (CMDI / APRD)",
-  "license": "CC BY 4.0 (attribution required; zero commercial ad-targeting resale)",
+  "license": "CC BY 4.0 (Creative Commons Attribution 4.0 International)",
+  "ethical_use_note": "Attribution required; non-binding academic norm: do not use for child profiling or ad targeting.",
   "row_count": 14,
   "fields": [
     "dimension",
@@ -134,9 +135,9 @@
     },
     {
       "dimension": "benchmark_summary",
-      "group_label": "Gambling & Betting Advertisers Observed in Kids' Games",
+      "group_label": "Gambling & Betting Advertisers Observed in Kids' Games (open-exchange subsample; see verified_findings for full n=353)",
       "child_safe_network": false,
-      "real_bids_analyzed": "",
+      "real_bids_analyzed": 15,
       "avg_cpm_usd": 0.76,
       "median_cpm_usd": "",
       "max_cpm_usd": ""

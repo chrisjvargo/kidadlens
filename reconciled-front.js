@@ -5,6 +5,7 @@
   var PUBLIC_BASE = "https://chrisjvargo.com/kidadlens";
   var ALL_CARDS = [];
   var TAXONOMY = { harm_domains: [], known_issues: [] };
+  var VISIBLE_LIMIT = 12;
   var STATE = {
     domain: "all",
     channel: "all",
@@ -23,7 +24,7 @@
     return {
       domain_id: "social",
       domain_label: "13+ Social & Media",
-      domain_short_label: "13+ Social",
+      domain_short_label: "13+ Social App Promos",
       type_label: c.category_label || "Inappropriate Ad",
       age_gate: "13+",
       tone: "blue",
@@ -363,6 +364,31 @@
     var grid = document.getElementById("reconciled-grid");
     if (!grid) return;
     var filtered = ALL_CARDS.filter(matchesState);
+    if (STATE.domain === "all" && STATE.channel === "all" && STATE.issue === "all" && !STATE.query) {
+      var buckets = {};
+      var order = [];
+      filtered.forEach(function (c) {
+        var a0 = (c.apps && c.apps[0] && (c.apps[0].app_title || c.apps[0].store_id)) || "other";
+        var key = a0 + "|" + (cardAdv(c).brand || "");
+        if (!buckets[key]) { buckets[key] = []; order.push(key); }
+        buckets[key].push(c);
+      });
+      var interleaved = [];
+      var more = true;
+      var roundIdx = 0;
+      while (more) {
+        more = false;
+        for (var oi = 0; oi < order.length; oi++) {
+          var arr = buckets[order[oi]];
+          if (roundIdx < arr.length) {
+            interleaved.push(arr[roundIdx]);
+            more = true;
+          }
+        }
+        roundIdx++;
+      }
+      filtered = interleaved;
+    }
 
     var countEl = document.getElementById("gallery-count");
     if (countEl) {
@@ -382,7 +408,26 @@
       return;
     }
 
-    grid.innerHTML = filtered.map(renderCard).join("");
+    var pageSlice = filtered.slice(0, VISIBLE_LIMIT);
+    grid.innerHTML = pageSlice.map(renderCard).join("");
+    var oldMore = document.getElementById("kl-gallery-more-wrap");
+    if (oldMore && oldMore.parentNode) oldMore.parentNode.removeChild(oldMore);
+    if (filtered.length > pageSlice.length) {
+      var wrapMore = document.createElement("div");
+      wrapMore.id = "kl-gallery-more-wrap";
+      wrapMore.className = "kl-mt-1";
+      wrapMore.style.textAlign = "center";
+      var btnMore = document.createElement("button");
+      btnMore.type = "button";
+      btnMore.className = "kl-btn-secondary";
+      btnMore.textContent = "Show 12 more verified ads (" + (filtered.length - pageSlice.length) + " remaining of " + filtered.length + ")";
+      btnMore.addEventListener("click", function () {
+        VISIBLE_LIMIT += 12;
+        renderGallery();
+      });
+      wrapMore.appendChild(btnMore);
+      if (grid.parentNode) grid.parentNode.insertBefore(wrapMore, grid.nextSibling);
+    }
 
     grid.querySelectorAll("[data-zoom-card]").forEach(function (btn) {
       btn.addEventListener("click", function () {

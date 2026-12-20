@@ -10,7 +10,7 @@
     buyerType: "all",
     search: "",
     emphasizePainpoints: false,
-    showOccPills: true,
+    showOccPills: false,
     showThumbs: true,
     focus: null, // { type: "node"|"edge"|"card", id: string, mode: "full"|"upstream"|"downstream"|"painpoints", label: string }
     hoverTarget: null,
@@ -1381,10 +1381,10 @@
 
     el.innerHTML =
       "So far, we have caught <strong>" + nApps + " kids’ apps</strong> delivering <strong>" + nCards +
-      " verified gambling, alcohol, loan, or adult ads</strong> across <strong>" + nOcc.toLocaleString("en-US") +
+      " verified age-inappropriate ads (475 adult-restricted + 95 13+ social promos)</strong> across <strong>" + nOcc.toLocaleString("en-US") +
       " confirmed impressions</strong>. <strong>" + nOff + " apps</strong>" +
       (offNames ? " (" + esc(offNames) + ")" : "") +
-      " left the kids’ safety flag turned off, while <strong>" + nIgn + " iOS games</strong> ship <strong>AppLovin SDK v13</strong>, " +
+      " left the kids’ safety flag turned off, while <strong>" + nIgn + " Android &amp; iOS games</strong> (47 Android, 11 iOS) ship <strong>AppLovin SDK v13</strong>, " +
       "which removed the child-safety switch (<code>aru</code>) and cleared <strong>" + occIgn.toLocaleString("en-US") +
       "</strong> adult fills across <strong>" + nDsps + " ad-buying brokers</strong> with zero server-side 4+ age gating. " +
       "<a href=\"stories.html\" class=\"kl-net-story-link\">Read Story #1 &amp; take action \u2192</a>";

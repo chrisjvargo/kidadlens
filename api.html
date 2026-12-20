@@ -126,6 +126,29 @@
 
   <section class="kl-band kl-band--white" aria-label="Indexing and partnership rules">
     <div class="kl-container">
+      <div class="kl-panel kl-mb-2" id="public-json-endpoints">
+        <h2>Public Read-Only JSON &amp; CSV Endpoints (No Key Required)</h2>
+        <p class="kl-muted">All aggregate KidAdLens feeds are published as static read-only JSON &amp; CSV under <strong>CC BY 4.0</strong> (refreshed daily; polite rate limit &le; 1 req/sec; zero personal or child impression data).</p>
+        <div class="kl-table-wrap">
+          <table class="kl-data-table">
+            <thead><tr><th>Endpoint</th><th>Format</th><th>Contents &amp; Plane</th><th>Cadence</th></tr></thead>
+            <tbody>
+              <tr><td><a href="datasets/manifest.json"><code>datasets/manifest.json</code></a></td><td>JSON</td><td>Master catalog of all 12 CC BY 4.0 datasets with row counts &amp; full 64-char SHA-256 checksums</td><td>Daily</td></tr>
+              <tr><td><a href="datasets/kidadlens_codebook.md"><code>datasets/kidadlens_codebook.md</code></a></td><td>Markdown</td><td>Complete column-level codebook, equations, and isolation boundaries across all 12 datasets</td><td>Daily</td></tr>
+              <tr><td><a href="data/app_stores.json"><code>data/app_stores.json</code></a></td><td>JSON</td><td>795 kids-eligible Google Play &amp; Apple App Store scorecards (567 scored; 17 adult 17+ excluded)</td><td>Daily</td></tr>
+              <tr><td><a href="data/reconciled_cards.json"><code>data/reconciled_cards.json</code></a></td><td>JSON</td><td>570 byte-verified age-inappropriate mobile ad findings (32 in-game + 538 wire replays)</td><td>Daily</td></tr>
+              <tr><td><a href="data/network_trace.json"><code>data/network_trace.json</code></a></td><td>JSON</td><td>1,994 COPPA signal &amp; reconstructed IAB supply-chain paths across mediation, exchanges, and DSPs</td><td>Daily</td></tr>
+              <tr><td><a href="data/ad_economy.json"><code>data/ad_economy.json</code></a></td><td>JSON</td><td>In-app auction CPM distributions, format ratios, and fixed-effects regression summaries</td><td>Daily</td></tr>
+              <tr><td><a href="data/social_feed.json"><code>data/social_feed.json</code></a></td><td>JSON</td><td>Isolated 13+ Instagram &amp; TikTok research-account ads, coverage telemetry, and static COPPA code findings</td><td>Daily</td></tr>
+              <tr><td><a href="data/podcasts_feed.json"><code>data/podcasts_feed.json</code></a></td><td>JSON</td><td>Stratified Direct Kids (152) vs. Co-Listen (198) podcast DAI hops, dynamic splices, and verified ad clips</td><td>Daily</td></tr>
+              <tr><td><a href="data/project_progress.json"><code>data/project_progress.json</code></a></td><td>JSON</td><td>Live Colorado install-weighted coverage, app audit funnel, and byte-parity telemetry</td><td>Daily</td></tr>
+              <tr><td><a href="llms.txt"><code>llms.txt</code></a> / <a href="llms-full.txt"><code>llms-full.txt</code></a></td><td>Plain Text</td><td>Machine-readable site index &amp; full investigative summary for search/GEO indexing</td><td>Daily</td></tr>
+            </tbody>
+          </table>
+        </div>
+        <pre class="kl-code-block"># Example: fetch manifest and verify 64-char SHA-256 dataset checksums
+curl -s https://chrisjvargo.com/kidadlens/datasets/manifest.json | jq '.datasets[] | {id, row_count, csv_sha256}'</pre>
+      </div>
       <div class="kl-two-col">
         <article class="kl-panel">
           <span class="kl-eyebrow">Search &amp; AI Discovery</span>
@@ -200,7 +223,7 @@ Hello KidAdLens Research Team (CU Boulder CMDI),
       </address>
     </div>
     <div class="ucb-footer-campus">
-      <img class="ucb-be-boulder-img" src="img/be-boulder-white.svg" alt="Be Boulder." width="175" height="31" loading="lazy" />
+      <img class="ucb-be-boulder-img" src="img/be-boulder-white.svg" alt="Be Boulder." width="175" height="31" loading="eager" />
       <div class="ucb-footer-cu-name">University of Colorado Boulder</div>
       <div class="ucb-footer-legal">
         &copy; Regents of the University of Colorado<br />

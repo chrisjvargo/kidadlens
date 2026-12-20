@@ -133,7 +133,7 @@
     }
     return (
       '<div class="kl-safe-app-icon-wrap">' +
-        '<img class="kl-safe-app-icon" src="' + esc(primary) + '" alt="' + esc(entry.name || "App") + ' icon" width="280" height="280" loading="lazy"' +
+        '<img class="kl-safe-app-icon" src="' + esc(primary) + '" alt="' + esc(entry.name || "App") + ' icon" width="72" height="72" loading="eager" style="width:72px;height:72px;border-radius:16px;object-fit:cover;"' +
           (fallback ? ' data-fallback-src="' + esc(fallback) + '"' : "") +
           ' data-initial="' + initial + '" />' +
       "</div>"
@@ -162,7 +162,7 @@
   function buildCoppaChecksHtml(reviewedStr) {
     var items = [
       {
-        title: reviewedStr + " clean in-app ads checked (0 adult ads)",
+        title: reviewedStr + " clean in-app ad &amp; screen checks completed (0 adult ads)",
         detail: "Zero gambling, casino, payday-loan, alcohol, cannabis, or mature ads served."
       },
       {

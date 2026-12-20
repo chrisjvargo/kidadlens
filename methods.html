@@ -166,7 +166,7 @@
   <section class="kl-band kl-band--gray" aria-label="Verify-It-or-Out evidentiary rules">
     <div class="kl-container">
       <div class="kl-section-head kl-mb-1">
-        <h2>Four evidentiary rules behind every number</h2>
+        <h2>Five evidentiary rules behind every number</h2>
       </div>
       <div class="kl-two-col">
         <div class="kl-panel">
@@ -289,6 +289,51 @@
         <div class="kl-card">
           <h3>13+ Social Feeds</h3>
           <p>Isolated adult lab accounts audit Instagram and TikTok with ≥2-plane corroboration; phone walls and CAPTCHAs are never bypassed. <a href="social.html">Social Audit →</a></p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+
+  <section class="kl-band kl-band--white" id="technical-protocol" aria-label="Technical protocol, statistical definitions, and threats to validity">
+    <div class="kl-container">
+      <div class="kl-section-head kl-mb-1">
+        <span class="kl-eyebrow">Scholarly Protocol · Reproducibility &amp; Limitations</span>
+        <h2>Technical specification, statistical criteria, and threats to validity</h2>
+        <p class="kl-lead">Exact operational definitions, scoring formulas, capture architecture, and boundaries for peer review and regulatory citation.</p>
+      </div>
+
+      <div class="kl-parent-action-grid">
+        <div class="kl-parent-action-card">
+          <h3>1. Capture Stack &amp; Residential Egress</h3>
+          <p><strong>Mobile Apps:</strong> Physical &amp; isolated emulated Android/iOS test handsets routed strictly through Colorado residential egress (AS393552, Longmont/Boulder, CO) with logged MITM capture. No real child accounts or user devices are instrumented.</p>
+          <p><strong>13+ Social Plane:</strong> Strictly isolated adult research persona with SNI passthrough for pinned Meta/TikTok domains plus on-device visual corroboration (never mixed into kids’ app seals).</p>
+          <p><strong>Kids’ Podcasts (DAI):</strong> Paired fresh-connection HTTP pulls from Colorado residential IP to verify dynamic audio ad splices via byte diffs, strictly stratified into <code>direct_kids</code> (152 shows) vs. <code>family_co_listen</code> (198 shows).</p>
+        </div>
+
+        <div class="kl-parent-action-card">
+          <h3>2. Evidence Tiers &amp; Multi-Plane Corroboration</h3>
+          <p><strong>In-Game Capture (n = 32):</strong> Harmful creative captured directly inside a live kids’ game render + wire trace.</p>
+          <p><strong>Verified Scale Match (n = 538):</strong> Byte-exact (SHA-256) reproduction of an observed ad-request payload returned by the same auction route; reported strictly as <em>lab-reproduced fills</em>, never conflated with real children’s screen impressions.</p>
+          <p><strong>Pipeline &amp; review:</strong> Open-weights VLM/OCR screening (local automated lab review Ada + remote GPU5 vLLM FP4; CPU Parakeet ASR for audio) followed by deterministic multi-plane corroboration (wire + creative bytes + visual/audio) and manual lab review before any public card is admitted.</p>
+        </div>
+
+        <div class="kl-parent-action-card">
+          <h3>3. Statistical Safe Seal &amp; 0–100 Scoring Equations</h3>
+          <p><strong>Verified Safe (Graduated):</strong> Requires <code>n ≥ 2,000</code> clean ad checks with <code>0</code> confirmed harmful creatives (Rule-of-Three 95% upper confidence bound on violation rate: <code>p &lt; 3 / 2,000 = 0.15%</code>) and zero violations across all 14 automated COPPA-hold privacy rules.</p>
+          <p><strong>App Score (0–100):</strong> <code>Score = round(0.55 × Ad_Subscore + 0.45 × Privacy_Subscore)</code>, subject to hard safety ceilings (any confirmed harmful adult creative caps <code>Ad_Subscore ≤ 20</code> and overall tier at <code>Critical</code> so high privacy scores never mask harmful ads).</p>
+          <p><strong>Colorado Coverage (87.0%):</strong> Install-weighted coverage share across the <code>3,001</code> CO-eligible kids’ app catalog (<code>1,214 / 3,001 = 40.5%</code> unweighted app count; <code>795</code> kids-eligible core titles after excluding <code>17</code> explicit 17+ adult apps; <code>567</code> scored so far).</p>
+        </div>
+
+        <div class="kl-parent-action-card">
+          <h3>4. Explicit Limitations &amp; Threats to Validity</h3>
+          <ul>
+            <li><strong>Geographic scope:</strong> All measurements originate from Colorado residential egress; ad fill mixes can vary by state/DMA.</li>
+            <li><strong>Replay vs. live impression distinction:</strong> Byte-verified scale matches prove an exchange returns adult ads on a game’s live bid route, not the exact count of human child views.</li>
+            <li><strong>CPM concentration:</strong> Unadjusted in-app auction bids are dominated by <em>Subway Surfers</em> (91.9% of 1,030 bids); causal claims rely strictly on within-app/format fixed-effects regressions.</li>
+            <li><strong>Small-sample social &amp; podcast caveats:</strong> Social findings reflect a single 13+ lab account (descriptive snapshot, <code>n = 4</code> unique ads); podcast exhibits use automated ASR transcripts (flagged accordingly) and strictly separate Direct Kids shows (0 high-harm) from Co-Listen adult shows.</li>
+            <li><strong>Store metadata units:</strong> Google Play audience weights use install brackets; Apple App Store weights use public rating counts (never pooled raw).</li>
+          </ul>
         </div>
       </div>
     </div>
