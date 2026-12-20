@@ -58,11 +58,11 @@ if __name__ == '__main__':
     w_ss, *_ = np.linalg.lstsq(X_ss, y_ss, rcond=None)
     print('1b. Subway-Surfers-only sensitivity (n=', len(ss_bids), ', ref=Rewarded): SuperAwesome mult=', round(math.exp(float(w_ss[3])), 2))
 
-    # 1c. Sensitivity (b): Leave-Subway-Surfers-Out (13 other apps, Banner ref, full rank 4/4)
+    # 1c. Sensitivity (b): Leave-Subway-Surfers-Out (other kids-eligible iOS/AppLovin apps, Banner ref, full rank 4/4)
     lso_bids = [r for r in bids if r.get('is_mega_reach_app') == '0']
     lso_cols = ['is_interstitial', 'is_rewarded', 'is_gambling_or_finance_advertiser']
     X_lso = np.array([[1.0] + [float(r[c]) for c in lso_cols] for r in lso_bids], dtype=np.float64)
     y_lso = np.log(np.array([float(r['cpm_usd']) for r in lso_bids], dtype=np.float64))
     w_lso, *_ = np.linalg.lstsq(X_lso, y_lso, rcond=None)
-    print('1c. Leave-Subway-Surfers-Out (n=', len(lso_bids), ', 13 apps): Interstitial mult=', round(math.exp(float(w_lso[1])), 2), 'Gambling/Fin mult=', round(math.exp(float(w_lso[3])), 2))
+    print('1c. Leave-Subway-Surfers-Out (n=', len(lso_bids), ', 12 apps): Interstitial mult=', round(math.exp(float(w_lso[1])), 2), 'Gambling/Fin mult=', round(math.exp(float(w_lso[3])), 2))
 ```

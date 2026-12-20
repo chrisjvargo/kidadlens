@@ -58,13 +58,19 @@
       var gambCpm = Number(hm.gambling_advertiser_avg_cpm_usd || 0);
       var heroTitle = document.getElementById("ec-hero-title");
       if (heroTitle) {
-        heroTitle.textContent = "SuperAwesome (kid-safe contextual) clears at 0.98\u00d7 (95% CI 0.88\u20131.09\u00d7) in our single-app Subway Surfers benchmark.";
+        heroTitle.textContent = "SuperAwesome (kid-safe contextual) clears at 0.98\u00d7 (95% CI 0.88\u20131.08\u00d7) in our single-app Subway Surfers benchmark.";
       }
 
+      var nBids = Number(hm.total_real_bids_analyzed || 1024);
+      var nApps = Number(hm.distinct_apps_with_cpm || 13);
+      var ssShare = ((100 * 947) / Math.max(1, nBids)).toFixed(1);
+      var vgAvg = usd(hm.verified_gambling_ledger_avg_cpm_usd || 6.82);
+      var vgMed = usd(hm.verified_gambling_ledger_median_cpm_usd || 1.24);
+      var vgN = Number(hm.verified_gambling_ledger_n || 382);
       document.getElementById("ec-paradox-copy").innerHTML =
-        "Controlling for app scale and ad format across <strong>" + Number(hm.total_real_bids_analyzed || 0).toLocaleString("en-US") + "</strong> real bids (14 apps; 91.9% <em>Subway Surfers</em>; observation-level bootstrap), " +
-        "<strong>SuperAwesome</strong> (zero child tracking) clears at <strong>0.98\u00d7 (95% CI 0.88\u20131.09\u00d7, p = 0.655)</strong> vs. behavioral peers in unpenalized log(CPM) OLS (unadjusted mean <strong>" + usd(hm.child_safe_superawesome_avg_cpm_usd) + "</strong>, median $13.87; verified gambling ledger averages <strong>$6.82</strong> across n=382 priced findings, median $1.24; discount open-exchange puzzle slots average $0.76 across n=15, excl. 4 Sezzle loan bids). " +
-        "Our separate 1,434-bid OpenRTB wire FE panel (35 apps, mean $0.79) reflects a broader banner-heavy mix; see both OLS sensitivity fits and FE estimates below.";
+        "Across <strong>" + nBids.toLocaleString("en-US") + "</strong> real bids (" + nApps + " strictly kids-eligible apps; " + ssShare + "% <em>Subway Surfers</em> Android/Unity vs. " + (nApps - 1) + " iOS/AppLovin apps; observation-level bootstrap), " +
+        "<strong>SuperAwesome</strong> (all 155 bids inside <em>Subway Surfers</em>) clears at <strong>0.98\u00d7 (95% CI 0.88\u20131.08\u00d7, p = 0.648)</strong> vs. behavioral peers in unpenalized log(CPM) OLS (unadjusted mean <strong>" + usd(hm.child_safe_superawesome_avg_cpm_usd) + "</strong>, median $13.87; verified gambling ledger averages <strong>" + vgAvg + "</strong> across n=" + vgN + " priced findings, median " + vgMed + "; discount open-exchange puzzle slots average $0.76 across n=15, excl. 4 Sezzle loan bids). " +
+        "See covariate support, sensitivity fits, and our separate 1,434-bid OpenRTB wire FE panel (35 apps, mean $0.79) below.";
 
       document.getElementById("ec-model-meta").textContent =
         "Fitted on " + Number(mod.training_observations || 0).toLocaleString("en-US") +
@@ -152,6 +158,24 @@
       ["calc-format", "calc-app", "calc-broker", "calc-adv"].forEach(function (id) {
         document.getElementById(id).addEventListener("change", updateCalc);
       });
+      var supWrap = document.getElementById("ec-support-table");
+      if (!supWrap && document.getElementById("ec-fe-tbody")) {
+        var feDet = document.getElementById("ec-fe-tbody").closest("details");
+        if (feDet && Array.isArray(mod.covariate_support) && mod.covariate_support.length) {
+          supWrap = document.createElement("div");
+          supWrap.id = "ec-support-table";
+          supWrap.className = "kl-table-wrap kl-mt-1 kl-mb-1";
+          supWrap.innerHTML =
+            '<p class="kl-muted kl-small kl-mb-0"><strong>Identification &amp; Covariate Support (100% OS/Mediation Separation):</strong> All Android/Unity, Tier-1, and SuperAwesome bids come from <em>Subway Surfers</em> (<code>app_01</code>); all iOS/AppLovin, banner, and gambling/finance bids come from the other ' + (nApps - 1) + ' kids’ apps.</p>' +
+            '<table class="kl-table kl-fe-table kl-mt-1"><thead><tr><th>Stratum</th><th class="kl-num">Bids</th><th class="kl-num">Android / iOS</th><th class="kl-num">Banner / Inter / Rew</th><th class="kl-num">Tier-1 / SuperAwesome</th><th class="kl-num">Gambling / Fin</th></tr></thead><tbody>' +
+            mod.covariate_support.map(function (s) {
+              return '<tr><td><strong>' + esc(s.stratum) + '</strong></td><td class="kl-num">' + esc(s.n_bids) + '</td><td class="kl-num">' + esc(s.android_bids + ' / ' + s.ios_bids) + '</td><td class="kl-num">' + esc(s.banner_bids + ' / ' + s.interstitial_bids + ' / ' + s.rewarded_bids) + '</td><td class="kl-num">' + esc(s.tier1_bids + ' / ' + s.superawesome_bids) + '</td><td class="kl-num">' + esc(s.gambling_finance_bids) + '</td></tr>';
+            }).join("") +
+            '</tbody></table>';
+          var pFirst = feDet.querySelector("p");
+          if (pFirst) feDet.insertBefore(supWrap, pFirst);
+        }
+      }
       var feBody = document.getElementById("ec-fe-tbody");
       if (feBody) {
         fetch("datasets/kidadlens_economy_model_coefficients.json", { cache: "no-store" })

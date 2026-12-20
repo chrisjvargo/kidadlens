@@ -199,11 +199,14 @@
         esc(t.label + ": " + tierCounts[t.id] + " apps (" + pct.toFixed(1) + "% of reach)") + '"></div>';
     }).join("");
 
+    var mostlyPrivOnly = STATE.metric === "overall" && Number(st.privacy_only_reach_pct || 0) >= 50;
     var metricCaption = STATE.metric === "creatives"
-      ? "Ad creatives score (audience-weighted)"
+      ? "Ad safety score (weighted by popularity)"
       : STATE.metric === "coppa"
-      ? "COPPA privacy score (audience-weighted)"
-      : "Ecosystem score across scored apps";
+      ? "Kids’ privacy score (weighted by popularity)"
+      : (mostlyPrivOnly
+        ? "Mostly privacy-only* (ads untested on " + Math.round(st.privacy_only_reach_pct || 0) + "%)"
+        : "Combined score across tested apps");
 
     el.innerHTML =
       '<div class="as-sc-top">' +
@@ -212,15 +215,15 @@
           '<h2 class="as-sc-title">' + esc(st.label) + '</h2>' +
         '</div>' +
         '<div class="as-sc-score-box">' +
-          '<span class="as-sc-score" style="color:' + esc(awColor) + ';">' + (awScore != null ? esc(awScore) : "—") + '<small>/100</small></span>' +
+          '<span class="as-sc-score" style="color:' + esc(mostlyPrivOnly ? "#475569" : awColor) + ';">' + (awScore != null ? esc(awScore) + (mostlyPrivOnly ? "*" : "") : "—") + '<small>/100</small></span>' +
           '<span class="as-sc-score-cap">' + esc(metricCaption) + '</span>' +
         '</div>' +
       '</div>' +
       '<div class="as-bar-meta">' +
-        '<span><strong>' + esc(scoredCt) + ' / ' + esc(sub.length) + '</strong> apps scored (' + Math.round((100 * scoredAud) / totalAud) + '% of reach)</span>' +
+        '<span><strong>' + esc(scoredCt) + ' / ' + esc(sub.length) + '</strong> apps scored (' + Math.round((100 * scoredAud) / totalAud) + '% of popular installs/ratings)</span>' +
         '<span>' + esc(sub.length - scoredCt) + ' unscored (grey)</span>' +
       '</div>' +
-      (STATE.metric === "overall" && st.dual_lane_reach_pct != null ? '<div class="as-bar-meta" style="font-size:0.76rem;color:#475569;margin-top:0.15rem;"><span>Dual-lane (ads + privacy): <strong>' + esc(Math.round(st.dual_lane_reach_pct)) + '%</strong> of scored reach' + (st.dual_lane_weighted_score != null ? ' (' + esc(st.dual_lane_weighted_score) + '/100)' : '') + '</span><span>Privacy-only*: <strong>' + esc(Math.round(st.privacy_only_reach_pct || 0)) + '%</strong></span></div>' : '') +
+      (STATE.metric === "overall" && st.dual_lane_reach_pct != null ? '<div class="as-bar-meta" style="font-size:0.76rem;color:' + (mostlyPrivOnly ? "#92400e" : "#475569") + ';margin-top:0.15rem;"><span>Both ads &amp; privacy tested: <strong>' + esc(Math.round(st.dual_lane_reach_pct)) + '%</strong>' + (st.dual_lane_weighted_score != null ? ' (score <strong>' + esc(st.dual_lane_weighted_score) + '/100</strong>)' : '') + '</span><span>Privacy-only*: <strong>' + esc(Math.round(st.privacy_only_reach_pct || 0)) + '%</strong></span></div>' : '') +
       '<div class="as-health-bar" role="img" aria-label="' + esc(st.label) + ' audience-weighted score breakdown">' + segsHtml + '</div>' +
       '<div class="as-sc-kpis">' +
         '<div><a href="safe-apps.html" class="as-kpi-link" title="View all Safe Apps"><span class="as-kpi-val is-green">' + esc(tierCounts.verified_safe || 0) + '</span><span class="as-kpi-lbl">Safe Apps ↗</span></a></div>' +
@@ -255,7 +258,7 @@
         '</button>'
       );
     });
-    html.push('<span class="as-legend-note" style="font-size:0.78rem;color:#475569;margin-left:0.35rem;">* Privacy-only (ad tests pending or under review)</span>');
+    html.push('<span class="as-legend-note" style="font-size:0.78rem;color:#475569;margin-left:0.35rem;">P:XX / * = Privacy score only (slate = ads pending; amber = flagged ads under review)</span>');
     wrap.innerHTML = html.join("");
     wrap.querySelectorAll(".kl-pill[data-tier]").forEach(function (btn) {
       btn.addEventListener("click", function () {
@@ -291,7 +294,7 @@
     }
     if (parentCard) { parentCard.style.display = ""; }
 
-    var W = Math.max(300, Math.floor(box.clientWidth || 620));
+    var W = Math.max(240, Math.floor(box.clientWidth || 620));
     var H = STATE.store === "both"
       ? (W < 460 ? 520 : 620)
       : (W < 460 ? 560 : 700);
@@ -317,7 +320,7 @@
       var a = r.item;
       var tId = activeTier(a);
       var tObj = TIER_MAP[tId] || TIER_MAP.unscored;
-      if (STATE.metric === "overall" && isPrivacyOnly(a) && (tId === "clean_so_far" || tId === "verified_safe")) {
+      if (STATE.metric === "overall" && isPrivacyOnly(a)) {
         tObj = { label: "Privacy Checked · Ads Pending", fill: "#475569", border: "#334155", text: "#ffffff", accent: "#334155" };
       } else if ((STATE.metric === "overall" || STATE.metric === "creatives") && isUnderReview(a)) {
         tObj = { label: "Ads Under Review", fill: "#b45309", border: "#92400e", text: "#ffffff", accent: "#92400e" };
@@ -335,11 +338,20 @@
       var showIcon = a.ico && tw >= 24 && th >= 22;
       var isConfirmedBad = a.bad > 0 && STATE.metric !== "coppa";
 
-      var scoreBg = scoreBadgeBg(tId, tObj, isConfirmedBad);
-      var scDisp = sc != null ? (String(sc) + (STATE.metric === "overall" && (isPrivacyOnly(a) || isUnderReview(a)) ? "*" : "")) : "—";
+      var scoreBg = (STATE.metric === "overall" && (isPrivacyOnly(a) || isUnderReview(a)))
+        ? (isUnderReview(a) ? "#92400e" : "#334155")
+        : scoreBadgeBg(tId, tObj, isConfirmedBad);
+      var scDisp = sc != null
+        ? (STATE.metric === "overall" && isUnderReview(a)
+          ? ("P:" + sc + " · Rev")
+          : (STATE.metric === "overall" && isPrivacyOnly(a) ? ("P:" + sc) : String(sc)))
+        : "—";
+      var scDispCompact = sc != null
+        ? (STATE.metric === "overall" && (isUnderReview(a) || isPrivacyOnly(a)) ? ("P:" + sc) : String(sc))
+        : "—";
       var tileTag = a.bad > 0
         ? (' · ' + a.bad + ' bad ad' + (a.bad > 1 ? 's' : ''))
-        : (STATE.metric === "overall" && isUnderReview(a) ? ' · Ads under review' : (STATE.metric === "overall" && isPrivacyOnly(a) ? ' · Privacy-only*' : ''));
+        : (STATE.metric === "overall" && isUnderReview(a) ? ' · Privacy only · ads under review' : (STATE.metric === "overall" && isPrivacyOnly(a) ? ' · Privacy only · ads pending' : ''));
       if (tw >= 104 && th >= 68) {
         sizeCls = "is-lg";
         var icoHtml = showIcon
@@ -360,7 +372,7 @@
         inner =
           '<div class="as-tile-top">' +
             icoMd +
-            (sc != null ? '<span class="as-tile-score is-compact" style="background:' + scoreBg + ';">' + esc(scDisp) + '</span>' : '') +
+            (sc != null ? '<span class="as-tile-score is-compact" style="background:' + scoreBg + ';">' + esc(scDispCompact) + '</span>' : '') +
           '</div>' +
           (th >= 40 ? '<div class="as-tile-name" style="font-size:10px;line-height:1.15;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;">' + esc(a.n) + '</div>' : '') +
           (th >= 84 ? '<div class="as-tile-meta">' + esc(a.aud_s) + '</div>' : '');

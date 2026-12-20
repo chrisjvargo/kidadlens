@@ -381,8 +381,8 @@
     renderChartCard(el, {
       id: "chart-failure-modes",
       eyebrow: "COPPA Signal Forensics · Verified Fault Breakdown",
-      title: "AppLovin’s missing child-safety switch drives " + ignPct + "% of verified bad-ad paths",
-      subtitle: "Verified ad delivery paths (" + fmtNum(total) + " total) grouped by where child protection broke.",
+      title: "Where child protection broke across " + fmtNum(total) + " verified paths (replay coverage concentrated on AppLovin)",
+      subtitle: "536/560 replay cards come from AppLovin MAX instrumentation—shares reflect lab replay coverage, not equal network exposure rates.",
       innerSvg: built.svg,
       svgHeight: built.height,
       csvHeaders: ["failure_mechanism", "context", "verified_paths", "share_pct"],

@@ -12,7 +12,7 @@
   var scrubbedName = "";
 
   if (previewBox) previewBox.hidden = true;
-  if (submitBtn) submitBtn.textContent = "Prepare Email Report (No Login Required)";
+  if (submitBtn) submitBtn.textContent = "Preview Email & Scrub Screenshot (No Login)";
 
   // Pre-fill app/platform from query string (e.g., from app drawer or search)
   try {

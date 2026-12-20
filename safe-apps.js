@@ -174,7 +174,10 @@
     return (
       '<div class="kl-safe-card-compact-checks">' +
         '<div><strong style="color:#065f46;">&#10003; ' + esc(headline) + '</strong></div>' +
-        '<div style="color:#475569;margin-top:0.2rem;font-size:0.82rem;">Android certified · Check same publisher inside Amazon Kids+ · iPad version not yet certified.</div>' +
+        '<div style="color:#475569;margin-top:0.2rem;font-size:0.82rem;">Android certified · On Fire: search this exact title in Amazon Appstore (other apps by this maker are NOT certified) · iPad not yet certified.</div>' +
+        (hay.indexOf("rvappstudios") >= 0
+          ? '<div style="color:#92400e;background:#fffbeb;border:1px solid #fde68a;border-radius:5px;padding:0.25rem 0.45rem;margin-top:0.35rem;font-size:0.78rem;"><strong>Check exact title:</strong> RV AppStudios’ separate app “Preschool Learning Games Kids” failed our ad audit.</div>'
+          : '') +
       '</div>'
     );
   }

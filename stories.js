@@ -94,7 +94,7 @@
     img.alt = lead.alt || (story.headline || "Investigation editorial illustration");
     if (lead.width) img.width = lead.width;
     if (lead.height) img.height = lead.height;
-    if (cap) cap.textContent = lead.caption || "";
+    if (cap) cap.innerHTML = '<span class="kl-parent-only">' + esc(plainParentAd(lead.caption || "")) + '</span><span class="kl-parent-hide">' + esc(lead.caption || "") + '</span>';
     if (cred) cred.textContent = lead.credit || "Editorial illustration · KidAdLens / CU Boulder CMDI";
   }
 
@@ -107,8 +107,15 @@
     s = s.replace(/\s*\(SDK v13[^)]*\)/gi, "");
     s = s.replace(/\s*\(Verified Scale Match[^)]*\)/gi, "");
     s = s.replace(/\bSDK\s*v[0-9.]+\b/gi, "ad software");
+    s = s.replace(/\bdeveloper API\b/gi, "app safety setting");
+    s = s.replace(/\bApple ATT\b/gi, "iPhone Ask App Not to Track");
     s = s.replace(/\bATT-denied\b/gi, "tracking off");
     s = s.replace(/\bSHA-256\s*receipt\b/gi, "verified capture");
+    s = s.replace(/\bSHA-256\b/gi, "verified");
+    s = s.replace(/\bDSP buyers?\b/gi, "ad buyers");
+    s = s.replace(/\bByte-verified\b/gi, "Lab-verified");
+    s = s.replace(/\bCOPPA-reachable\b/gi, "under-13 reachable");
+    s = s.replace(/\bopen-exchange\b/gi, "unfiltered ad-auction");
     return s.replace(/\s{2,}/g, " ").trim();
   }
 
@@ -147,7 +154,7 @@
         '<div class="kl-story-fig-head">' +
           '<span class="kl-story-fig-kicker">' + esc(exhibits.figure_num || "Exhibit A") + " · Fair-Use Evidence</span>" +
           "<h3>" + esc(exhibits.title || "") + "</h3>" +
-          (exhibits.subtitle ? '<p class="kl-story-fig-sub">' + esc(exhibits.subtitle) + "</p>" : "") +
+          (exhibits.subtitle ? '<p class="kl-story-fig-sub"><span class="kl-parent-only">' + esc(plainParentAd(exhibits.subtitle)) + '</span><span class="kl-parent-hide">' + esc(exhibits.subtitle) + "</span></p>" : "") +
         "</div>" +
         '<div class="kl-exhibit-grid">' + cardsHtml + "</div>" +
         '<figcaption class="kl-story-fig-source">' + esc(exhibits.fair_use_note || "Fair-use journalistic exhibits · CU Boulder KidAdLens Lab") + "</figcaption>" +
@@ -321,8 +328,8 @@
 
   var PARENT_TAKEAWAYS = {
     1: {
-      what: "Popular 4+ kids’ games served real 21+ gambling, crypto, and loan ads even with iPhone tracking turned off.",
-      why: "AppLovin’s ad system has a working child-safety switch on its servers—but removed the software button developers needed to flip it in SDK v13.",
+      what: "AppLovin’s ad system returned real 21+ gambling, crypto, and loan ads to our lab replays of popular 4+ kids’ games—even with iPhone tracking turned off (reproduced in our lab, not captured on a child’s screen).",
+      why: "AppLovin has a working child-safety switch on its servers, but version 13 of its ad software removed the setting game makers needed to turn it on.",
       act: "Check the games table below, pause flagged titles, or swap in a Verified Safe game."
     },
     2: {
@@ -613,7 +620,7 @@
     var intro = document.getElementById("story-evidence-intro");
     if (!grid) return;
 
-    if (heading) heading.textContent = "Verified Ad Captures (Known Issue " + (story.issue_id || "KI-001") + ")";
+    if (heading) heading.innerHTML = '<span class="kl-parent-only">Verified Ad Examples</span><span class="kl-parent-hide">Verified Ad Captures (Known Issue ' + esc(story.issue_id || "KI-001") + ')</span>';
     if (intro) {
       if (story.issue_id === "KI-002") {
         intro.innerHTML =
@@ -1022,7 +1029,7 @@
     var quoteEl = document.getElementById("story-verbatim-quote");
     var quoteCtxEl = document.getElementById("story-verbatim-context");
 
-    if (pillEl) pillEl.textContent = "Story #" + (story.story_number || 1) + " · Known Issue " + (story.issue_id || "KI-001");
+    if (pillEl) pillEl.innerHTML = '<span class="kl-parent-only">Story #' + esc(story.story_number || 1) + '</span><span class="kl-parent-hide">Story #' + esc(story.story_number || 1) + ' · Known Issue ' + esc(story.issue_id || "KI-001") + '</span>';
     var sNum = Number(story.story_number) || 1;
     var blkPrefix = sNum === 1 ? "story" : ("story-" + sNum);
     if (titleEl && story.headline) {

@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-known-issues/1",
-  "generated_utc": "2026-12-20T09:37:37Z",
+  "generated_utc": "2026-12-20T10:09:55Z",
   "public_base_url": "https://chrisjvargo.com/kidadlens",
   "source_schemas": {
     "vendor_forensics": "kidadlens-vendor-forensics-public/1",
@@ -4675,6 +4675,7 @@
     "ch:prog_696b3e5ea17a:brain.training.games.puzzle.iq.test.logic.memory": "KI-001",
     "ch:prog_696b3e5ea17a:com.ministone.game.risingsuperchef2": "KI-001",
     "ch:prog_f601df7e67bf:com.gismart.realdrum2free": "KI-001",
+    "ch:prog_1615a9bd03aa:com.agavegames.findemall": "KI-001",
     "ch:prog_a91224bab40d:free.puzzle.game.spot.the.difference": "KI-001",
     "ch:prog_b0fc19e9ade7:easy.sudoku.puzzle.solver.free": "KI-001",
     "ch:prog_70ff15f28f9d:easy.sudoku.puzzle.solver.free": "KI-001",
@@ -4684,7 +4685,6 @@
     "ch:prog_10ab6b0369cd:brain.training.games.puzzle.iq.test.logic.memory": "KI-001",
     "ch:prog_db00327bec4d:com.JindoBlu.OfflineGames": "KI-001",
     "ch:prog_c47ff947ee8a:easy.sudoku.puzzle.solver.free": "KI-001",
-    "ch:prog_1615a9bd03aa:com.agavegames.findemall": "KI-001",
     "ch:prog_75f0e7a9ab66:brain.training.games.puzzle.iq.test.logic.memory": "KI-001",
     "ch:prog_f33f7983081f:com.JindoBlu.Antistress": "KI-001",
     "ch:prog_c60156b7e6f3:com.wonder": "KI-001",
@@ -7489,6 +7489,7 @@
         "ch:prog_696b3e5ea17a:brain.training.games.puzzle.iq.test.logic.memory",
         "ch:prog_696b3e5ea17a:com.ministone.game.risingsuperchef2",
         "ch:prog_f601df7e67bf:com.gismart.realdrum2free",
+        "ch:prog_1615a9bd03aa:com.agavegames.findemall",
         "ch:prog_a91224bab40d:free.puzzle.game.spot.the.difference",
         "ch:prog_b0fc19e9ade7:easy.sudoku.puzzle.solver.free",
         "ch:prog_70ff15f28f9d:easy.sudoku.puzzle.solver.free",
@@ -7498,7 +7499,6 @@
         "ch:prog_10ab6b0369cd:brain.training.games.puzzle.iq.test.logic.memory",
         "ch:prog_db00327bec4d:com.JindoBlu.OfflineGames",
         "ch:prog_c47ff947ee8a:easy.sudoku.puzzle.solver.free",
-        "ch:prog_1615a9bd03aa:com.agavegames.findemall",
         "ch:prog_75f0e7a9ab66:brain.training.games.puzzle.iq.test.logic.memory",
         "ch:prog_f33f7983081f:com.JindoBlu.Antistress",
         "ch:prog_c60156b7e6f3:com.wonder",
@@ -40422,7 +40422,7 @@
       "scope": "deep_frontier_lakehouse_telemetry",
       "scope_label": "Deep Frontier Lakehouse · Identity, CPA GPC & Dark-Pattern UX",
       "title": "Inside the Shadow Ad Stack: Fake Identity IDs, Ignored Opt-Outs, and Dark Patterns",
-      "short_summary": "Across 5,973,388 network transactions (77,503 probes, keeping mobile in-app strictly separate from web), KidAdLens measured 52,452 unauthenticated person-level EIDs, 166 of 464 paired sites ignoring Colorado Privacy Act GPC opt-outs, 3,400 stacked in-app ad frames, and 209,866 offshore transactions across 46 countries.",
+      "short_summary": "Across 5,973,388 network transactions (77,580 probes, keeping mobile in-app strictly separate from web), KidAdLens measured 52,452 unauthenticated person-level EIDs, 166 of 464 paired sites ignoring Colorado Privacy Act GPC opt-outs, 3,406 stacked in-app ad frames, and 209,866 offshore transactions across 46 countries.",
       "primary_vendor": "Shadow Identity Graph (Optable/MediaWallah/UID2) · AdTech SDKs",
       "buyer_dsps": [
         "yahoo.com",
@@ -40525,10 +40525,10 @@
         }
       ],
       "key_metrics": {
-        "lakehouse_transactions": "5,973,388 across 77,503 scans",
+        "lakehouse_transactions": "5,973,388 across 77,580 scans",
         "person_level_eids": "52,452 hits (39,551 inferred mm=5)",
         "colorado_gpc_defiance": "166/464 ignored (Wilcoxon p < 1e-10)",
-        "in_app_stacked_ads": "3,400 verified frames · 1,956 close-button audits",
+        "in_app_stacked_ads": "3,406 verified frames · 1,957 close-button audits",
         "offshore_transactions": "209,866 (3.52%) across 46 countries"
       },
       "card_count": 12,

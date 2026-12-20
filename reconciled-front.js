@@ -189,7 +189,7 @@
               '<span class="kl-age-gate">' + esc(h.age_gate) + '</span>' +
               '<span class="kl-harm-tag">' + esc(h.type_label) + '</span>' +
             '</span>' +
-            '<div class="kl-tax-right">' + '<span class="kl-cpm-tag">' + esc(c.capture_channel === "virtualized" ? "Seen in game" : "Lab verified") + '</span>' + '</div>' +
+            '<div class="kl-tax-right">' + '<span class="kl-cpm-tag">' + esc(c.capture_channel === "virtualized_in_game" ? "Seen in game" : "Reproduced in lab") + '</span>' + '</div>' +
           '</div>' +
 
           '<div class="kl-brand-block">' +

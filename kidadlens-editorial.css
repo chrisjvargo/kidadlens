@@ -3717,6 +3717,7 @@ div.kl-spec-grid {
   font-size: 1.32rem;
   font-weight: 760;
   letter-spacing: -0.02em;
+  color: #111111 !important;
 }
 .as-sc-score-box {
   text-align: right;
@@ -3742,8 +3743,13 @@ div.kl-spec-grid {
   font-size: 0.72rem;
   color: var(--ink-subtle);
 }
+.as-sc-top { flex-wrap: wrap; gap: 0.35rem 0.75rem; }
+.as-sc-score-box { min-width: 0; max-width: 100%; }
+.as-sc-score-cap { white-space: normal !important; max-width: 100%; }
 .as-bar-meta {
   display: flex;
+  flex-wrap: wrap;
+  gap: 0.2rem 0.55rem;
   justify-content: space-between;
   align-items: center;
   flex-wrap: wrap;
@@ -8918,9 +8924,10 @@ main.kl-page-main {
     font-size: 1.02rem !important;
     font-weight: 800 !important;
     letter-spacing: -0.01em !important;
-    color: #cfb87c !important;
+    color: #111111 !important;
+    border-bottom: 2px solid #8d7334 !important;
     text-decoration: none !important;
-    padding: 0.2rem 0.25rem 0.2rem 0 !important;
+    padding: 0.15rem 0.2rem 0.1rem 0 !important;
   }
   .ucb-sticky-brand img {
     display: none !important;
