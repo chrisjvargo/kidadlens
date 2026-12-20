@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-social-feed/1",
-  "generated_utc": "2026-12-20T11:36:50Z",
+  "generated_utc": "2026-12-20T18:24:21Z",
   "platforms": [
     {
       "id": "tiktok",
@@ -18,9 +18,9 @@
     }
   ],
   "summary": {
-    "ads_seen": 4,
+    "ads_seen": 6,
     "replay_fills": 0,
-    "unique_advertisers": 4,
+    "unique_advertisers": 5,
     "categories": 2,
     "code_findings": 2
   },
@@ -36,6 +36,21 @@
       "image_path": "img/social/e764244cca312c9f245218ade6534ae86a7e9ff4b664d021407899f5421b1b48.jpg",
       "tier": "social:account-natural",
       "seen_at": "2026-12-20T00:36:07+00:00",
+      "apps": [
+        "Instagram"
+      ]
+    },
+    {
+      "card_id": "soccard_4e67c50f92cfb2",
+      "platform": "instagram",
+      "brand": "buffalobills",
+      "display_brand": "buffalobills",
+      "caption": "Observed promotion for buffalobills on our adult (21+) Instagram research account.",
+      "category_id": "other",
+      "is_harm_restricted": false,
+      "image_path": "img/social/4e67c50f92cfb2ab84f8b3d426d978af747c343ad45004686048b406974a1ee6.jpg",
+      "tier": "social:account-natural",
+      "seen_at": "2026-12-20T14:56:13+00:00",
       "apps": [
         "Instagram"
       ]
@@ -66,6 +81,21 @@
       "image_path": "img/social/99bc7aa1f6200f74a9ac9a43945e9c0f2c5445759b0e0268d49b904505c0e935.jpg",
       "tier": "social:account-natural",
       "seen_at": "2026-12-20T00:36:14+00:00",
+      "apps": [
+        "Instagram"
+      ]
+    },
+    {
+      "card_id": "soccard_e68e9a39483cbb",
+      "platform": "instagram",
+      "brand": "natgeo",
+      "display_brand": "National Geographic",
+      "caption": "General-audience retail/science-kit sponsorship ad (not age-restricted) observed on the same adult (21+) Instagram lab account.",
+      "category_id": "other",
+      "is_harm_restricted": false,
+      "image_path": "img/social/e68e9a39483cbb8113a18903a46dfd190e0ad3ea9d983a76802caac956d83358.jpg",
+      "tier": "social:account-natural",
+      "seen_at": "2026-12-20T14:56:09+00:00",
       "apps": [
         "Instagram"
       ]
@@ -115,12 +145,12 @@
     {
       "platform": "both",
       "surface": "reproduced ad calls",
-      "statement": "No duplicated ad calls have been reproduced yet from 27 lab-account sessions and 5,183 network flows scanned so far. Any future row will read 'reproduced request, not a child impression'."
+      "statement": "No duplicated ad calls have been reproduced yet from 29 lab-account sessions and 5,699 network flows scanned so far. Any future row will read 'reproduced request, not a child impression'."
     }
   ],
   "labels": {
     "eyebrow": "Social Platform Ad Safety · Lab Research Account",
-    "account_note": "Observed on one adult-registered (21+) CU Boulder researcher account on Instagram (a 13+ platform) — showing what paid alcohol promotions look like inside mainstream sports Stories if a child shares a parent’s feed or enters an adult birth year. No child account or device was used, encrypted app traffic hid most ad payloads (limiting readable captures to n = 4), and nothing here joins the kids’ app exhibits.",
+    "account_note": "Observed on one adult-registered (21+) CU Boulder researcher account on Instagram (a 13+ platform) — showing what paid alcohol promotions look like inside mainstream sports Stories if a child shares a parent’s feed or enters an adult birth year. No child account or device was used, encrypted app traffic hid most ad payloads (limiting readable captures to n = 6), and nothing here joins the kids’ app exhibits.",
     "status_in_progress": "instrumentation in progress",
     "account_label": "CU Boulder lab research account",
     "tiers": {
@@ -139,7 +169,7 @@
     "platforms_heading": "Platforms under lab study",
     "chart_eyebrow": "Aggregate only",
     "chart_title": "Ad categories observed on the adult (21+) Instagram lab account",
-    "chart_headline": "1 age-restricted ad (Alcohol) and 3 general-audience baseline ads observed on our adult (21+) lab account on Instagram (a 13+ app) (n = 4; small-sample descriptive snapshot, not population-representative).",
+    "chart_headline": "1 age-restricted ad (Alcohol) and 5 general-audience baseline ads observed on our adult (21+) lab account on Instagram (a 13+ app) (n = 6; small-sample descriptive snapshot, not population-representative).",
     "chart_source": "Source: KidAdLens, University of Colorado Boulder (CMDI / APRD) · Lab research account observations.",
     "chart_footer": "Source: KidAdLens, University of Colorado Boulder (CMDI / APRD) · Observation window: Dec 2026 · Adult-registered (21+) lab account on 13+ Instagram · No individual impression data.",
     "cards_heading": "Ads observed on the adult (21+) Instagram lab account",
@@ -153,12 +183,12 @@
   },
   "sources": {
     "coverage": {
-      "sessions": 27,
-      "flows_scanned": 5183,
-      "frames_captured": 440,
-      "frames_vlm_screened": 341,
-      "clips_captured": 26,
-      "tls_pinned_rejects": 1108,
+      "sessions": 29,
+      "flows_scanned": 5699,
+      "frames_captured": 536,
+      "frames_vlm_screened": 421,
+      "clips_captured": 32,
+      "tls_pinned_rejects": 1113,
       "ui_sponsored_cues": 3,
       "by_platform": {
         "tiktok": {
@@ -171,12 +201,12 @@
           "ui_sponsored_cues": 0
         },
         "instagram": {
-          "sessions": 27,
-          "flows_scanned": 5183,
-          "frames_captured": 440,
-          "frames_vlm_screened": 341,
-          "clips_captured": 26,
-          "tls_pinned_rejects": 1108,
+          "sessions": 29,
+          "flows_scanned": 5699,
+          "frames_captured": 536,
+          "frames_vlm_screened": 421,
+          "clips_captured": 32,
+          "tls_pinned_rejects": 1113,
           "ui_sponsored_cues": 3
         }
       }
