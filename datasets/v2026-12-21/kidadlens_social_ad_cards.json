@@ -1,11 +1,11 @@
 {
   "schema": "kidadlens-public-dataset/kidadlens_social_ad_cards/1",
-  "generated_utc": "2026-12-21T06:35:16Z",
+  "generated_utc": "2026-12-21T08:02:55Z",
   "privacy_boundary": "No individual impression data are released. Like Pew Research Center's public-use files, KidAdLens withholds raw impression logs, device traces, and personally identifiable records—publishing only verified aggregate app-, creative-, network-, and auction-level datasets ready for independent replication.",
   "source": "KidAdLens — University of Colorado Boulder (CMDI / APRD)",
   "license": "CC BY 4.0 (Creative Commons Attribution 4.0 International)",
   "ethical_use_note": "Attribution required; non-binding academic norm: do not use for child profiling or ad targeting.",
-  "row_count": 13,
+  "row_count": 14,
   "fields": [
     "record_type",
     "is_ad",
@@ -150,6 +150,18 @@
       "evidence_tier": "social:account-natural",
       "seen_at_utc": "2026-12-20T00:36:14+00:00",
       "image_path": "img/social/2a98b8f4b61e123a63e400305f9e2e115695d0f134931303fc9643cf386526d7.jpg"
+    },
+    {
+      "record_type": "observed_ad_card",
+      "record_id": "soccard_639a40f8f1a0d1",
+      "is_ad": true,
+      "platform": "instagram",
+      "brand_or_rule": "target",
+      "category_id": "other",
+      "is_harm_restricted": false,
+      "evidence_tier": "social:account-natural",
+      "seen_at_utc": "2026-12-21T05:14:26+00:00",
+      "image_path": "img/social/639a40f8f1a0d17a1c19963bf2a1d87fb8110ebe7841b5d4675696fb0d4423f1.jpg"
     },
     {
       "record_type": "static_code_finding",
