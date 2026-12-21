@@ -68583,6 +68583,16 @@
           "store_age_rating": "Everyone",
           "store_id": "com.udonistemple.magicalmixing",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Ball Sort - Color Sorting Game",
+          "icon": "img/apps/store1k/android__ball.sort.water.color.hoop.stack.puzzle.webp",
+          "platform": "android",
+          "publisher": "Puzzle Casual Games",
+          "receipt_file": "android_ball.sort.water.color.hoop.stack.puzzle.json",
+          "store_age_rating": "Everyone",
+          "store_id": "ball.sort.water.color.hoop.stack.puzzle",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & Google AdMob (shared with SDK v13 app)",
@@ -68628,7 +68638,7 @@
         "type_id": "social_shopping",
         "type_label": "Social & Shopping"
       },
-      "headline": "TikTok Shop (13+ Social & Shopping) in Sensory Fidget Games, Elevate - Brain Training Games, and 3 more",
+      "headline": "TikTok Shop (13+ Social & Shopping) in Sensory Fidget Games, Elevate - Brain Training Games, and 4 more",
       "image_path": "img/creatives/8f8a65353249a60b52df73652e01b149b1b4543ae75d262a218268bd2c70898b.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -68646,17 +68656,17 @@
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
         "ad_format": "interstitial_mb",
-        "ad_unit_id": "ca-app-pub-6381704506941825/5578758330",
+        "ad_unit_id": "ca-app-pub-2159211877050990/4197239387",
         "cdn_host": "tpc.googlesyndication.com",
         "creative_id": "x",
         "creative_sha256": "8f8a65353249a60b52df73652e01b149b1b4543ae75d262a218268bd2c70898b",
         "network_name": "GOOGLE_ADMOB_GMA",
-        "reproduced_utc": "2026-12-19T19:44:21Z",
-        "response_sha256": "ed64bcdeea4c8417840c18c9bebd49df4ab50ee78b71644dda8cd51670417db0",
+        "reproduced_utc": "2026-12-21T19:59:25Z",
+        "response_sha256": "8ce6948012a5cd9d0ac9edbd5c5ba13b49d68a3a14f40ae0afe89ef507b26e5c",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Sensory Fidget Games, Elevate - Brain Training Games, and 3 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: Sensory Fidget Games, Elevate - Brain Training Games, and 3 more (CrazyLabs LTD, Oddly Satisfying Games; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "whats_broken": "Sensory Fidget Games, Elevate - Brain Training Games, and 4 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: Sensory Fidget Games, Elevate - Brain Training Games, and 4 more (CrazyLabs LTD, Oddly Satisfying Games; AppLovin SDK v13) · Advertiser: TikTok Shop",
       "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Google AdMob won TikTok Shop."
     },
     {
@@ -69490,7 +69500,7 @@
       "why_it_happened": "Decrypted traffic shows Subway Surfers, City Firefighter Heroes 3D, and 2 more routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
     }
   ],
-  "generated_utc": "2026-12-21T19:48:47Z",
+  "generated_utc": "2026-12-21T21:48:45Z",
   "policy": "verify_it_or_out_byte_for_byte",
   "schema": "kidadlens-reconciled-public-cards/2",
   "summary": {
