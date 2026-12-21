@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-public-dataset/kidadlens_frontier_deceptive_ux/1",
-  "generated_utc": "2026-12-20T22:29:42Z",
+  "generated_utc": "2026-12-20T23:56:12Z",
   "privacy_boundary": "No individual impression data are released. Like Pew Research Center's public-use files, KidAdLens withholds raw impression logs, device traces, and personally identifiable records—publishing only verified aggregate app-, creative-, network-, and auction-level datasets ready for independent replication.",
   "source": "KidAdLens — University of Colorado Boulder (CMDI / APRD)",
   "license": "CC BY 4.0 (Creative Commons Attribution 4.0 International)",
@@ -26,7 +26,7 @@
       "event_type": "ad_stacking_overlap",
       "event_label": "Stacked / Overlapping Ad Frames",
       "ad_sdk": "unknown",
-      "events_count": 2758,
+      "events_count": 2773,
       "distinct_targets": 210
     },
     {
@@ -37,7 +37,7 @@
       "event_type": "webview_universal_file_access",
       "event_label": "WebView Universal File Access Enabled (Static SDK Config)",
       "ad_sdk": "applovin",
-      "events_count": 860,
+      "events_count": 861,
       "distinct_targets": 22
     },
     {
@@ -48,7 +48,7 @@
       "event_type": "close_button_lockout_delay",
       "event_label": "Close-Button Lockout Delay (Forced Wait)",
       "ad_sdk": "applovin",
-      "events_count": 825,
+      "events_count": 826,
       "distinct_targets": 29
     },
     {
@@ -81,7 +81,7 @@
       "event_type": "background_or_store_refresh_timer",
       "event_label": "SDK ad-refresh ignores background/StoreKit pause or <15s timer",
       "ad_sdk": "applovin",
-      "events_count": 340,
+      "events_count": 341,
       "distinct_targets": 17
     },
     {
@@ -103,7 +103,7 @@
       "event_type": "microscopic_or_hidden_close",
       "event_label": "Microscopic (<24dp) or off-screen close button",
       "ad_sdk": "google_admob",
-      "events_count": 156,
+      "events_count": 157,
       "distinct_targets": 31
     },
     {
@@ -250,17 +250,6 @@
       "distinct_targets": 2
     },
     {
-      "plane": "in_app_mobile",
-      "plane_label": "In-App Mobile (Kids’ Apps)",
-      "evidence_tier": "dom_geometry_verified",
-      "evidence_tier_label": "Rendered DOM / view-tree verified",
-      "event_type": "microscopic_or_hidden_close",
-      "event_label": "Microscopic (<24dp) or off-screen close button",
-      "ad_sdk": "unknown",
-      "events_count": 6,
-      "distinct_targets": 1
-    },
-    {
       "plane": "web_benchmark",
       "plane_label": "US Ad-Supported Web Benchmark",
       "evidence_tier": "dom_geometry_verified",
@@ -270,6 +259,17 @@
       "ad_sdk": "google-ads",
       "events_count": 6,
       "distinct_targets": 2
+    },
+    {
+      "plane": "in_app_mobile",
+      "plane_label": "In-App Mobile (Kids’ Apps)",
+      "evidence_tier": "dom_geometry_verified",
+      "evidence_tier_label": "Rendered DOM / view-tree verified",
+      "event_type": "microscopic_or_hidden_close",
+      "event_label": "Microscopic (<24dp) or off-screen close button",
+      "ad_sdk": "unknown",
+      "events_count": 6,
+      "distinct_targets": 1
     },
     {
       "plane": "web_companion",
@@ -375,9 +375,9 @@
       "plane_label": "In-App Mobile (Kids’ Apps)",
       "evidence_tier": "static_indicator",
       "evidence_tier_label": "Wire / SDK config indicator",
-      "event_type": "invisible_click_shield",
-      "event_label": "Invisible full-viewport click shield",
-      "ad_sdk": "google-ads",
+      "event_type": "zero_gesture_redirect",
+      "event_label": "Zero-gesture automatic store or web redirect",
+      "ad_sdk": "unknown",
       "events_count": 1,
       "distinct_targets": 1
     },
@@ -408,9 +408,9 @@
       "plane_label": "In-App Mobile (Kids’ Apps)",
       "evidence_tier": "static_indicator",
       "evidence_tier_label": "Wire / SDK config indicator",
-      "event_type": "zero_gesture_redirect",
-      "event_label": "Zero-gesture automatic store or web redirect",
-      "ad_sdk": "unknown",
+      "event_type": "invisible_click_shield",
+      "event_label": "Invisible full-viewport click shield",
+      "ad_sdk": "google-ads",
       "events_count": 1,
       "distinct_targets": 1
     }
