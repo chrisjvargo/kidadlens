@@ -63576,6 +63576,101 @@
       "ad_network": "AppLovin Exchange",
       "adomain": "",
       "advertiser": {
+        "brand": "TikTok",
+        "domain": null,
+        "raw_brand": "TikTok",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Word Search Explorer®",
+          "icon": "img/apps/store1k/ios__in.playsimple.wordsearch.webp",
+          "platform": "ios",
+          "publisher": "PlaySimple Games Pte Ltd",
+          "receipt_file": "ios_in.playsimple.wordsearch.json",
+          "store_age_rating": "4+",
+          "store_id": "in.playsimple.wordsearch",
+          "verified_chains": 2
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & Google AdMob (shared with SDK v13 app)",
+      "brand": "TikTok",
+      "buyer_dsp": "Google AdMob",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_88c63a498fb1",
+      "category_id": "A9_inappropriate_media",
+      "category_label": "Social & Shopping",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "Google AdMob",
+        "cpm_usd": null,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "Google AdMob"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + Google AdMob",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "13+",
+        "category_id": "A9_inappropriate_media",
+        "domain_id": "social",
+        "domain_label": "13+ Social & Teen Media",
+        "domain_short_label": "13+ Social & Teen Promos",
+        "severity": "elevated",
+        "tone": "blue",
+        "type_id": "social_shopping",
+        "type_label": "Social & Shopping"
+      },
+      "headline": "TikTok (13+ Social & Shopping) in Word Search Explorer®",
+      "image_path": "img/creatives/88c63a498fb159a99e471c59c093d712b22e7bf7414694a7a01d657d7ced85a6.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 1.0,
+        "height": 1080,
+        "shape": "square",
+        "width": 1080
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": null,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "TikTok",
+      "sha256": "88c63a498fb159a99e471c59c093d712b22e7bf7414694a7a01d657d7ced85a6",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "interstitial_mb",
+        "ad_unit_id": "ca-app-pub-1028832266258400/8040145267",
+        "cdn_host": "tpc.googlesyndication.com",
+        "creative_id": "x",
+        "creative_sha256": "88c63a498fb159a99e471c59c093d712b22e7bf7414694a7a01d657d7ced85a6",
+        "network_name": "GOOGLE_ADMOB_GMA",
+        "reproduced_utc": "2026-12-22T02:27:28Z",
+        "response_sha256": "5998d51696832c693ebb3ebdb990c949cf0077688bde49e4feeb4850b9434ac6",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Word Search Explorer® ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for TikTok.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: Word Search Explorer® (PlaySimple Games Pte Ltd; AppLovin SDK v13) · Advertiser: TikTok",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Google AdMob won TikTok."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "",
+      "advertiser": {
         "brand": "TikTok Shop",
         "domain": null,
         "raw_brand": "TikTok Shop",
@@ -67467,6 +67562,16 @@
           "store_age_rating": "Everyone",
           "store_id": "ball.sort.water.color.hoop.stack.puzzle",
           "verified_chains": 25
+        },
+        {
+          "app_title": "AMAZE!",
+          "icon": "img/apps/store1k/android__com.crazylabs.amaze.game.webp",
+          "platform": "android",
+          "publisher": "CrazyLabs LTD",
+          "receipt_file": "android_com.crazylabs.amaze.game.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.crazylabs.amaze.game",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & Google AdMob (shared with SDK v13 app)",
@@ -67512,7 +67617,7 @@
         "type_id": "social_shopping",
         "type_label": "Social & Shopping"
       },
-      "headline": "TikTok Shop (13+ Social & Shopping) in Word Search Explorer® and Ball Sort - Color Sorting Game",
+      "headline": "TikTok Shop (13+ Social & Shopping) in Word Search Explorer®, Ball Sort - Color Sorting Game, and 1 more",
       "image_path": "img/creatives/941ce734e51ce2122c3d363e204308f857ddb2379b95d881a7f218a9cfd8c3dc.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -67530,17 +67635,17 @@
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
         "ad_format": "interstitial_mb",
-        "ad_unit_id": "ca-app-pub-2159211877050990/4197239387",
+        "ad_unit_id": "ca-app-pub-6381704506941825/2926838407",
         "cdn_host": "tpc.googlesyndication.com",
         "creative_id": "x",
         "creative_sha256": "941ce734e51ce2122c3d363e204308f857ddb2379b95d881a7f218a9cfd8c3dc",
         "network_name": "GOOGLE_ADMOB_GMA",
-        "reproduced_utc": "2026-12-17T17:51:27Z",
-        "response_sha256": "1fcdd4b04f1edeb841c54c42958cc3a78096d0bcff28f2680bfb6a2b03ef0cde",
+        "reproduced_utc": "2026-12-22T02:19:48Z",
+        "response_sha256": "fcf86b21a3fd00990fa08506cab95cb650a4b36ef4cd955e694783144fcc0681",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Word Search Explorer® and Ball Sort - Color Sorting Game ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: Word Search Explorer® and Ball Sort - Color Sorting Game (PlaySimple Games Pte Ltd, Puzzle Casual Games; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "whats_broken": "Word Search Explorer®, Ball Sort - Color Sorting Game, and 1 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: Word Search Explorer®, Ball Sort - Color Sorting Game, and 1 more (CrazyLabs LTD, PlaySimple Games Pte Ltd; AppLovin SDK v13) · Advertiser: TikTok Shop",
       "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Google AdMob won TikTok Shop."
     },
     {
@@ -68593,6 +68698,16 @@
           "store_age_rating": "Everyone",
           "store_id": "ball.sort.water.color.hoop.stack.puzzle",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Word Search Explorer®",
+          "icon": "img/apps/store1k/ios__in.playsimple.wordsearch.webp",
+          "platform": "ios",
+          "publisher": "PlaySimple Games Pte Ltd",
+          "receipt_file": "ios_in.playsimple.wordsearch.json",
+          "store_age_rating": "4+",
+          "store_id": "in.playsimple.wordsearch",
+          "verified_chains": 2
         }
       ],
       "blame_owner": "AppLovin Exchange & Google AdMob (shared with SDK v13 app)",
@@ -68638,7 +68753,7 @@
         "type_id": "social_shopping",
         "type_label": "Social & Shopping"
       },
-      "headline": "TikTok Shop (13+ Social & Shopping) in Sensory Fidget Games, Elevate - Brain Training Games, and 4 more",
+      "headline": "TikTok Shop (13+ Social & Shopping) in Sensory Fidget Games, Elevate - Brain Training Games, and 5 more",
       "image_path": "img/creatives/8f8a65353249a60b52df73652e01b149b1b4543ae75d262a218268bd2c70898b.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -68656,17 +68771,17 @@
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
         "ad_format": "interstitial_mb",
-        "ad_unit_id": "ca-app-pub-2159211877050990/4197239387",
+        "ad_unit_id": "ca-app-pub-1028832266258400/3369010420",
         "cdn_host": "tpc.googlesyndication.com",
         "creative_id": "x",
         "creative_sha256": "8f8a65353249a60b52df73652e01b149b1b4543ae75d262a218268bd2c70898b",
         "network_name": "GOOGLE_ADMOB_GMA",
-        "reproduced_utc": "2026-12-21T19:59:25Z",
-        "response_sha256": "8ce6948012a5cd9d0ac9edbd5c5ba13b49d68a3a14f40ae0afe89ef507b26e5c",
+        "reproduced_utc": "2026-12-22T02:41:02Z",
+        "response_sha256": "55834b568409e885cdc9452b18e140850954ed7e6ca982a39ae2858cd0dfd832",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Sensory Fidget Games, Elevate - Brain Training Games, and 4 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: Sensory Fidget Games, Elevate - Brain Training Games, and 4 more (CrazyLabs LTD, Oddly Satisfying Games; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "whats_broken": "Sensory Fidget Games, Elevate - Brain Training Games, and 5 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: Sensory Fidget Games, Elevate - Brain Training Games, and 5 more (CrazyLabs LTD, Oddly Satisfying Games; AppLovin SDK v13) · Advertiser: TikTok Shop",
       "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Google AdMob won TikTok Shop."
     },
     {
@@ -69500,15 +69615,15 @@
       "why_it_happened": "Decrypted traffic shows Subway Surfers, City Firefighter Heroes 3D, and 2 more routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
     }
   ],
-  "generated_utc": "2026-12-22T01:49:25Z",
+  "generated_utc": "2026-12-22T03:26:44Z",
   "policy": "verify_it_or_out_byte_for_byte",
   "schema": "kidadlens-reconciled-public-cards/2",
   "summary": {
     "distinct_apps_affected": 68,
-    "newly_caught_stage2_cards": 536,
-    "programmatic_byte_verified_cards": 539,
+    "newly_caught_stage2_cards": 537,
+    "programmatic_byte_verified_cards": 540,
     "quarantined_unverified_cards": 84,
-    "total_published_cards": 575,
+    "total_published_cards": 576,
     "virtualized_in_game_cards": 36
   },
   "taxonomy": {
@@ -69542,7 +69657,7 @@
         "tone": "plum"
       },
       {
-        "count": 96,
+        "count": 97,
         "id": "social",
         "label": "13+ Social & Teen Media",
         "short_label": "13+ Social & Teen Promos",
@@ -69551,7 +69666,7 @@
     ],
     "known_issues": [
       {
-        "count": 539,
+        "count": 540,
         "id": "KI-001",
         "label": "SDK v13 removed child switch",
         "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
