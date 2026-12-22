@@ -1,11 +1,11 @@
 {
   "schema": "kidadlens-public-dataset/kidadlens_frontier_colorado_gpc/1",
-  "generated_utc": "2026-12-22T12:22:52Z",
+  "generated_utc": "2026-12-22T14:25:42Z",
   "privacy_boundary": "No individual impression data are released. Like Pew Research Center's public-use files, KidAdLens withholds raw impression logs, device traces, and personally identifiable records—publishing only verified aggregate app-, creative-, network-, and auction-level datasets ready for independent replication.",
   "source": "KidAdLens — University of Colorado Boulder (CMDI / APRD)",
   "license": "CC BY 4.0 (Creative Commons Attribution 4.0 International)",
   "ethical_use_note": "Attribution required; non-binding academic norm: do not use for child profiling or ad targeting.",
-  "row_count": 465,
+  "row_count": 466,
   "fields": [
     "plane",
     "plane_label",
@@ -1765,9 +1765,9 @@
       "domain": "duolingo.com",
       "vantage_geo": "US-CO",
       "outcome": "tracking_reduced_without_explicit_usp",
-      "adtech_reqs_gpc_off": 9.24,
+      "adtech_reqs_gpc_off": 9.2,
       "adtech_reqs_gpc_on": 1.02,
-      "persistent_id_cookies_gpc_off": 3.41,
+      "persistent_id_cookies_gpc_off": 3.4,
       "persistent_id_cookies_gpc_on": 1.0,
       "opt_out_recorded_gpc_on": false
     },
@@ -2031,6 +2031,18 @@
       "outcome": "no_adtech_observed",
       "adtech_reqs_gpc_off": 0.0,
       "adtech_reqs_gpc_on": 0.0,
+      "persistent_id_cookies_gpc_off": 0.0,
+      "persistent_id_cookies_gpc_on": 0.0,
+      "opt_out_recorded_gpc_on": false
+    },
+    {
+      "plane": "web_kids_developer",
+      "plane_label": "Kids’ App Developer Websites",
+      "domain": "fingersoft.com",
+      "vantage_geo": "US-CO",
+      "outcome": "opt_out_ignored",
+      "adtech_reqs_gpc_off": 3.0,
+      "adtech_reqs_gpc_on": 2.0,
       "persistent_id_cookies_gpc_off": 0.0,
       "persistent_id_cookies_gpc_on": 0.0,
       "opt_out_recorded_gpc_on": false
@@ -2701,8 +2713,8 @@
       "domain": "hungrystudio.com",
       "vantage_geo": "US-CO",
       "outcome": "opt_out_ignored",
-      "adtech_reqs_gpc_off": 5.17,
-      "adtech_reqs_gpc_on": 4.93,
+      "adtech_reqs_gpc_off": 5.16,
+      "adtech_reqs_gpc_on": 4.94,
       "persistent_id_cookies_gpc_off": 1.98,
       "persistent_id_cookies_gpc_on": 1.98,
       "opt_out_recorded_gpc_on": false
