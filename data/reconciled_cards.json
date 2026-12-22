@@ -68708,6 +68708,16 @@
           "store_age_rating": "4+",
           "store_id": "in.playsimple.wordsearch",
           "verified_chains": 2
+        },
+        {
+          "app_title": "Rising Super Chef - Cook Fast",
+          "icon": "img/apps/store1k/android__com.ministone.game.risingsuperchef2.webp",
+          "platform": "android",
+          "publisher": "Mini Stone Games - Chef & Restaurant Cooking Games",
+          "receipt_file": "android_com.ministone.game.risingsuperchef2.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.ministone.game.risingsuperchef2",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & Google AdMob (shared with SDK v13 app)",
@@ -68753,7 +68763,7 @@
         "type_id": "social_shopping",
         "type_label": "Social & Shopping"
       },
-      "headline": "TikTok Shop (13+ Social & Shopping) in Sensory Fidget Games, Elevate - Brain Training Games, and 5 more",
+      "headline": "TikTok Shop (13+ Social & Shopping) in Sensory Fidget Games, Elevate - Brain Training Games, and 6 more",
       "image_path": "img/creatives/8f8a65353249a60b52df73652e01b149b1b4543ae75d262a218268bd2c70898b.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -68771,17 +68781,17 @@
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
         "ad_format": "interstitial_mb",
-        "ad_unit_id": "ca-app-pub-1028832266258400/3369010420",
+        "ad_unit_id": "ca-app-pub-6268843646154456/7253155728",
         "cdn_host": "tpc.googlesyndication.com",
         "creative_id": "x",
         "creative_sha256": "8f8a65353249a60b52df73652e01b149b1b4543ae75d262a218268bd2c70898b",
         "network_name": "GOOGLE_ADMOB_GMA",
-        "reproduced_utc": "2026-12-22T02:41:02Z",
-        "response_sha256": "55834b568409e885cdc9452b18e140850954ed7e6ca982a39ae2858cd0dfd832",
+        "reproduced_utc": "2026-12-22T04:28:53Z",
+        "response_sha256": "f8c7271ac8fad85c26e8a34e54c6a5f5b345450329aec566b8411ad3b2432f12",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Sensory Fidget Games, Elevate - Brain Training Games, and 5 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: Sensory Fidget Games, Elevate - Brain Training Games, and 5 more (CrazyLabs LTD, Oddly Satisfying Games; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "whats_broken": "Sensory Fidget Games, Elevate - Brain Training Games, and 6 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: Sensory Fidget Games, Elevate - Brain Training Games, and 6 more (CrazyLabs LTD, Mini Stone Games - Chef & Restaurant Cooking Games; AppLovin SDK v13) · Advertiser: TikTok Shop",
       "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Google AdMob won TikTok Shop."
     },
     {
@@ -69615,7 +69625,7 @@
       "why_it_happened": "Decrypted traffic shows Subway Surfers, City Firefighter Heroes 3D, and 2 more routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
     }
   ],
-  "generated_utc": "2026-12-22T03:26:44Z",
+  "generated_utc": "2026-12-22T05:49:48Z",
   "policy": "verify_it_or_out_byte_for_byte",
   "schema": "kidadlens-reconciled-public-cards/2",
   "summary": {
