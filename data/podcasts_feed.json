@@ -1,7 +1,7 @@
 {
   "schema": "kidadlens-podcasts-feed/1",
   "isolation": "kids_podcasts_dai_only",
-  "generated_utc": "2026-12-21T22:10:32Z",
+  "generated_utc": "2026-12-22T00:10:12Z",
   "summary": {
     "shows_cataloged": 386,
     "direct_kids_shows": 164,
@@ -16,8 +16,8 @@
     "co_listen_splices_confirmed": 35,
     "shows_with_splices": 47,
     "shows_audited": 383,
-    "episodes_pulled": 821,
-    "episodes_transcribed": 821,
+    "episodes_pulled": 824,
+    "episodes_transcribed": 824,
     "dai_vendors_seen": 23,
     "tracker_vendors_seen": 9,
     "paired_splices_confirmed": 49,
@@ -40,15 +40,15 @@
   "dai_breakdown": [
     {
       "vendor": "Megaphone (Spotify)",
-      "pull_count": 256,
+      "pull_count": 258,
       "show_count": 122,
-      "share_pct": 31.2
+      "share_pct": 31.3
     },
     {
       "vendor": "Simplecast (SiriusXM)",
       "pull_count": 114,
       "show_count": 56,
-      "share_pct": 13.9
+      "share_pct": 13.8
     },
     {
       "vendor": "Anchor / Spotify",
@@ -58,9 +58,9 @@
     },
     {
       "vendor": "ART19 (Amazon/Wondery)",
-      "pull_count": 84,
+      "pull_count": 85,
       "show_count": 35,
-      "share_pct": 10.2
+      "share_pct": 10.3
     },
     {
       "vendor": "Omny / Triton Digital",
@@ -72,7 +72,7 @@
       "vendor": "Libsyn / AdvertiseCast",
       "pull_count": 35,
       "show_count": 15,
-      "share_pct": 4.3
+      "share_pct": 4.2
     },
     {
       "vendor": "Audioboom",
@@ -118,11 +118,11 @@
     },
     {
       "tracker": "Podscribe",
-      "pull_count": 281
+      "pull_count": 282
     },
     {
       "tracker": "Magellan AI",
-      "pull_count": 219
+      "pull_count": 220
     },
     {
       "tracker": "Podsights (Spotify)",
@@ -130,7 +130,7 @@
     },
     {
       "tracker": "Swap.fm",
-      "pull_count": 103
+      "pull_count": 104
     },
     {
       "tracker": "Claritas",
@@ -38579,8 +38579,8 @@
       "audience_tier": "direct_kids",
       "primary_genre": "Education for Kids",
       "feed_host": "feeds.megaphone.fm",
-      "pulls_count": 3,
-      "episodes_transcribed": 3,
+      "pulls_count": 4,
+      "episodes_transcribed": 4,
       "dai_vendors": [
         "Megaphone (Spotify)"
       ],
@@ -38590,7 +38590,7 @@
       "ads_txt_found": true,
       "ads_verified_count": 5,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-18T19:33:18Z",
+      "last_pulled_utc": "2026-12-21T22:23:10Z",
       "status": "audited"
     },
     {
@@ -42125,8 +42125,8 @@
       "audience_tier": "direct_kids",
       "primary_genre": "Stories for Kids",
       "feed_host": "rss.art19.com",
-      "pulls_count": 4,
-      "episodes_transcribed": 4,
+      "pulls_count": 5,
+      "episodes_transcribed": 5,
       "dai_vendors": [
         "ART19 (Amazon/Wondery)"
       ],
@@ -42140,7 +42140,7 @@
       "ads_txt_found": true,
       "ads_verified_count": 1,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-18T19:38:20Z",
+      "last_pulled_utc": "2026-12-21T22:23:23Z",
       "status": "audited"
     },
     {
@@ -43915,8 +43915,8 @@
       "audience_tier": "direct_kids",
       "primary_genre": "Stories for Kids",
       "feed_host": "feeds.megaphone.fm",
-      "pulls_count": 4,
-      "episodes_transcribed": 4,
+      "pulls_count": 5,
+      "episodes_transcribed": 5,
       "dai_vendors": [
         "Megaphone (Spotify)"
       ],
@@ -43926,7 +43926,7 @@
       "ads_txt_found": false,
       "ads_verified_count": 0,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-18T19:42:09Z",
+      "last_pulled_utc": "2026-12-21T22:23:42Z",
       "status": "audited"
     },
     {
@@ -46831,9 +46831,9 @@
     "scope_note": "KidAdLens audits ranked US Kids & Family podcasts as a strictly isolated third measurement plane. Episodes are pulled over Colorado residential egress, tracing every HTTP redirect hop, DAI server, measurement prefix tracker, and publisher ads.txt file. Audio is transcribed on CPU (Parakeet TDT) and verified on open-weights Dual-GPU models. Nothing here mixes with mobile kids’ app seals or 13+ social captures.",
     "chart_eyebrow": "Podcast Ad-Tech Supply Chain",
     "chart_title": "Dynamic Ad Insertion (DAI) & hosting servers observed across kids’ podcast pulls",
-    "chart_sub": "Share of 821 Colorado episode pulls routed through each DAI or hosting vendor. 49 episodes showed cryptographic byte differences on immediate paired re-pulls, proving server-side dynamic ad insertion.",
+    "chart_sub": "Share of 824 Colorado episode pulls routed through each DAI or hosting vendor. 49 episodes showed cryptographic byte differences on immediate paired re-pulls, proving server-side dynamic ad insertion.",
     "chart_footer": "Source: KidAdLens CU Boulder Kids’ Podcasts DAI Audit (Colorado residential egress). Observed HTTP redirect hops & audio pulls only — no individual listener data.",
-    "cards_empty": "No corroborated commercial audio ad clips have cleared the >=2-plane gate across 383 audited shows and 821 Colorado residential episode pulls (821 transcribed) yet. DAI vendor chains, redirect hops, and paired dynamic-splice proofs are published in the ledger below.",
+    "cards_empty": "No corroborated commercial audio ad clips have cleared the >=2-plane gate across 383 audited shows and 824 Colorado residential episode pulls (824 transcribed) yet. DAI vendor chains, redirect hops, and paired dynamic-splice proofs are published in the ledger below.",
     "zeros_note": "Measured zeros are published explicitly with exact denominators. DAI rotates creatives dynamically across time and geography."
   }
 }
