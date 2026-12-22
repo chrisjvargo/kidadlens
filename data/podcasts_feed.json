@@ -1,12 +1,12 @@
 {
   "schema": "kidadlens-podcasts-feed/1",
   "isolation": "kids_podcasts_dai_only",
-  "generated_utc": "2026-12-22T16:10:06Z",
+  "generated_utc": "2026-12-22T18:10:54Z",
   "summary": {
     "shows_cataloged": 386,
     "direct_kids_shows": 164,
     "direct_kids_shows_audited": 161,
-    "direct_kids_ads_verified": 167,
+    "direct_kids_ads_verified": 168,
     "direct_kids_high_harm_ads": 0,
     "direct_kids_splices_confirmed": 12,
     "family_co_listen_shows": 222,
@@ -16,12 +16,12 @@
     "co_listen_splices_confirmed": 35,
     "shows_with_splices": 47,
     "shows_audited": 383,
-    "episodes_pulled": 831,
-    "episodes_transcribed": 831,
+    "episodes_pulled": 835,
+    "episodes_transcribed": 835,
     "dai_vendors_seen": 23,
     "tracker_vendors_seen": 9,
     "paired_splices_confirmed": 49,
-    "ads_verified": 718,
+    "ads_verified": 719,
     "high_harm_ads": 26,
     "unique_advertisers": 356,
     "high_harm_by_category": {
@@ -32,7 +32,7 @@
       "mature": 1
     },
     "direct_kids_by_tier": {
-      "child_or_family": 135,
+      "child_or_family": 136,
       "routine_adult": 32
     },
     "ads_txt_verified_publishers": 59
@@ -40,7 +40,7 @@
   "dai_breakdown": [
     {
       "vendor": "Megaphone (Spotify)",
-      "pull_count": 262,
+      "pull_count": 263,
       "show_count": 122,
       "share_pct": 31.5
     },
@@ -78,7 +78,7 @@
       "vendor": "Audioboom",
       "pull_count": 32,
       "show_count": 16,
-      "share_pct": 3.9
+      "share_pct": 3.8
     },
     {
       "vendor": "Spreaker / iHeart",
@@ -99,22 +99,22 @@
       "share_pct": 2.6
     },
     {
+      "vendor": "RedCircle",
+      "pull_count": 17,
+      "show_count": 6,
+      "share_pct": 2.0
+    },
+    {
       "vendor": "Acast",
       "pull_count": 17,
       "show_count": 9,
       "share_pct": 2.0
-    },
-    {
-      "vendor": "RedCircle",
-      "pull_count": 15,
-      "show_count": 6,
-      "share_pct": 1.8
     }
   ],
   "tracker_breakdown": [
     {
       "tracker": "Podtrac",
-      "pull_count": 321
+      "pull_count": 324
     },
     {
       "tracker": "Podscribe",
@@ -138,7 +138,7 @@
     },
     {
       "tracker": "OP3",
-      "pull_count": 5
+      "pull_count": 6
     },
     {
       "tracker": "Prefix.up",
@@ -37859,6 +37859,52 @@
       "audio_clip_sha256": "4aa86ec047dd16f7cd67475de83cbfa31538122c798ead2f30e92b4bd5cea4de",
       "audio_clip_duration_s": 30,
       "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_8acd90bd6f32bc",
+      "observed_utc": "2026-12-22T16:25:15Z",
+      "show_id": "apple:1578590306",
+      "show_name": "Story Train: Magical Bedtime Stories for Kids",
+      "artist": "GoKidGo: Great Stories for Kids",
+      "audience_tier": "direct_kids",
+      "apple_chart_rank": 151,
+      "primary_genre": "Stories for Kids",
+      "episode_title": "Holiday Potions",
+      "slot": "pre_roll",
+      "start_s": 0,
+      "end_s": 30,
+      "advertiser": "Go Kid Go Club",
+      "product_or_service": "Ad-free subscription membership for children's stories and podcasts",
+      "ad_type": "dai_commercial",
+      "category": "kids_family_brand",
+      "category_label": "Kids & Family Brands",
+      "child_appropriateness": "child_directed",
+      "appropriateness_label": "Child-Directed",
+      "promo_code": "",
+      "url_mentioned": "",
+      "confidence": 0.95,
+      "evidence_quote": "The Go Kid Go Club lets your little dreamer enjoy all their favorite stories completely ad-free.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip"
+      ],
+      "dai_vendors": [
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [],
+      "hop_hosts": [
+        "traffic.megaphone.fm",
+        "dcs-cached.megaphone.fm"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/37ee75b49a6a1749d5f1d7562d3188a8ee64f9e5e03a72e0cc124bdbd9f859b8.mp3",
+      "audio_clip_sha256": "37ee75b49a6a1749d5f1d7562d3188a8ee64f9e5e03a72e0cc124bdbd9f859b8",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
     }
   ],
   "shows_ledger": [
@@ -42728,6 +42774,28 @@
       "status": "audited"
     },
     {
+      "show_id": "apple:1578590306",
+      "apple_chart_rank": 151,
+      "name": "Story Train: Magical Bedtime Stories for Kids",
+      "artist": "GoKidGo: Great Stories for Kids",
+      "audience_tier": "direct_kids",
+      "primary_genre": "Stories for Kids",
+      "feed_host": "feeds.megaphone.fm",
+      "pulls_count": 3,
+      "episodes_transcribed": 3,
+      "dai_vendors": [
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [],
+      "hop_count_max": 2,
+      "dynamic_splice_confirmed": false,
+      "ads_txt_found": false,
+      "ads_verified_count": 1,
+      "high_harm_count": 0,
+      "last_pulled_utc": "2026-12-22T16:25:15Z",
+      "status": "audited"
+    },
+    {
       "show_id": "apple:1503502564",
       "apple_chart_rank": 154,
       "name": "Fairy Tales with Granny MacDuff",
@@ -44702,8 +44770,8 @@
       "audience_tier": "direct_kids",
       "primary_genre": "Stories for Kids",
       "feed_host": "feeds.redcircle.com",
-      "pulls_count": 2,
-      "episodes_transcribed": 2,
+      "pulls_count": 4,
+      "episodes_transcribed": 4,
       "dai_vendors": [
         "RedCircle"
       ],
@@ -44715,7 +44783,7 @@
       "ads_txt_found": true,
       "ads_verified_count": 0,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-18T22:09:09Z",
+      "last_pulled_utc": "2026-12-22T16:26:17Z",
       "status": "audited"
     },
     {
@@ -45197,28 +45265,6 @@
       "status": "audited"
     },
     {
-      "show_id": "apple:1578590306",
-      "apple_chart_rank": 151,
-      "name": "Story Train: Magical Bedtime Stories for Kids",
-      "artist": "GoKidGo: Great Stories for Kids",
-      "audience_tier": "direct_kids",
-      "primary_genre": "Stories for Kids",
-      "feed_host": "feeds.megaphone.fm",
-      "pulls_count": 2,
-      "episodes_transcribed": 2,
-      "dai_vendors": [
-        "Megaphone (Spotify)"
-      ],
-      "tracker_vendors": [],
-      "hop_count_max": 2,
-      "dynamic_splice_confirmed": false,
-      "ads_txt_found": false,
-      "ads_verified_count": 0,
-      "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-18T22:10:19Z",
-      "status": "audited"
-    },
-    {
       "show_id": "apple:1540647495",
       "apple_chart_rank": 152,
       "name": "Little Stories Everywhere",
@@ -45312,8 +45358,8 @@
       "audience_tier": "direct_kids",
       "primary_genre": "Stories for Kids",
       "feed_host": "feeds.transistor.fm",
-      "pulls_count": 1,
-      "episodes_transcribed": 1,
+      "pulls_count": 2,
+      "episodes_transcribed": 2,
       "dai_vendors": [
         "Transistor"
       ],
@@ -45326,7 +45372,7 @@
       "ads_txt_found": false,
       "ads_verified_count": 0,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-18T22:10:12Z",
+      "last_pulled_utc": "2026-12-22T16:25:18Z",
       "status": "audited"
     },
     {
@@ -47145,7 +47191,7 @@
   "measured_zeros": [
     {
       "surface": "Shows with zero verified ads in current Colorado pulls",
-      "statement": "161 of 383 audited shows had 0 verified commercial ads inserted during these Colorado residential pulls. Public radio and subscription-backed shows frequently serve sponsor-free audio or house promos; DAI-enabled feeds may serve different ads on subsequent pulls."
+      "statement": "160 of 383 audited shows had 0 verified commercial ads inserted during these Colorado residential pulls. Public radio and subscription-backed shows frequently serve sponsor-free audio or house promos; DAI-enabled feeds may serve different ads on subsequent pulls."
     }
   ],
   "labels": {
@@ -47153,9 +47199,9 @@
     "scope_note": "KidAdLens audits ranked US Kids & Family podcasts as a strictly isolated third measurement plane. Episodes are pulled over Colorado residential egress, tracing every HTTP redirect hop, DAI server, measurement prefix tracker, and publisher ads.txt file. Audio is transcribed on CPU (Parakeet TDT) and verified on open-weights Dual-GPU models. Nothing here mixes with mobile kids’ app seals or 13+ social captures.",
     "chart_eyebrow": "Podcast Ad-Tech Supply Chain",
     "chart_title": "Dynamic Ad Insertion (DAI) & hosting servers observed across kids’ podcast pulls",
-    "chart_sub": "Share of 831 Colorado episode pulls routed through each DAI or hosting vendor. 49 episodes showed cryptographic byte differences on immediate paired re-pulls, proving server-side dynamic ad insertion.",
+    "chart_sub": "Share of 835 Colorado episode pulls routed through each DAI or hosting vendor. 49 episodes showed cryptographic byte differences on immediate paired re-pulls, proving server-side dynamic ad insertion.",
     "chart_footer": "Source: KidAdLens CU Boulder Kids’ Podcasts DAI Audit (Colorado residential egress). Observed HTTP redirect hops & audio pulls only — no individual listener data.",
-    "cards_empty": "No corroborated commercial audio ad clips have cleared the >=2-plane gate across 383 audited shows and 831 Colorado residential episode pulls (831 transcribed) yet. DAI vendor chains, redirect hops, and paired dynamic-splice proofs are published in the ledger below.",
+    "cards_empty": "No corroborated commercial audio ad clips have cleared the >=2-plane gate across 383 audited shows and 835 Colorado residential episode pulls (835 transcribed) yet. DAI vendor chains, redirect hops, and paired dynamic-splice proofs are published in the ledger below.",
     "zeros_note": "Measured zeros are published explicitly with exact denominators. DAI rotates creatives dynamically across time and geography."
   }
 }
