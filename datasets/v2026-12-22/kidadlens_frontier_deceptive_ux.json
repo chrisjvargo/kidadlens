@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-public-dataset/kidadlens_frontier_deceptive_ux/1",
-  "generated_utc": "2026-12-22T22:30:24Z",
+  "generated_utc": "2026-12-22T23:48:33Z",
   "privacy_boundary": "No individual impression data are released. Like Pew Research Center's public-use files, KidAdLens withholds raw impression logs, device traces, and personally identifiable records—publishing only verified aggregate app-, creative-, network-, and auction-level datasets ready for independent replication.",
   "source": "KidAdLens — University of Colorado Boulder (CMDI / APRD)",
   "license": "CC BY 4.0 (Creative Commons Attribution 4.0 International)",
@@ -338,17 +338,6 @@
       "distinct_targets": 3
     },
     {
-      "plane": "web_benchmark",
-      "plane_label": "US Ad-Supported Web Benchmark",
-      "evidence_tier": "runtime_causal_verified",
-      "evidence_tier_label": "Runtime causally verified",
-      "event_type": "popunder_window_blur",
-      "event_label": "Pop-under window / focus hijack",
-      "ad_sdk": "unknown",
-      "events_count": 3,
-      "distinct_targets": 1
-    },
-    {
       "plane": "in_app_mobile",
       "plane_label": "In-App Mobile (Kids’ Apps)",
       "evidence_tier": "runtime_causal_verified",
@@ -358,6 +347,17 @@
       "ad_sdk": "applovin",
       "events_count": 3,
       "distinct_targets": 2
+    },
+    {
+      "plane": "web_benchmark",
+      "plane_label": "US Ad-Supported Web Benchmark",
+      "evidence_tier": "runtime_causal_verified",
+      "evidence_tier_label": "Runtime causally verified",
+      "event_type": "popunder_window_blur",
+      "event_label": "Pop-under window / focus hijack",
+      "ad_sdk": "unknown",
+      "events_count": 3,
+      "distinct_targets": 1
     },
     {
       "plane": "in_app_mobile",
@@ -386,8 +386,8 @@
       "plane_label": "In-App Mobile (Kids’ Apps)",
       "evidence_tier": "static_indicator",
       "evidence_tier_label": "Wire / SDK config indicator",
-      "event_type": "mraid_custom_close_trap",
-      "event_label": "MRAID custom close without close handler",
+      "event_type": "zero_gesture_redirect",
+      "event_label": "Zero-gesture automatic store or web redirect",
       "ad_sdk": "unknown",
       "events_count": 1,
       "distinct_targets": 1
@@ -397,8 +397,8 @@
       "plane_label": "In-App Mobile (Kids’ Apps)",
       "evidence_tier": "static_indicator",
       "evidence_tier_label": "Wire / SDK config indicator",
-      "event_type": "zero_gesture_redirect",
-      "event_label": "Zero-gesture automatic store or web redirect",
+      "event_type": "mraid_custom_close_trap",
+      "event_label": "MRAID custom close without close handler",
       "ad_sdk": "unknown",
       "events_count": 1,
       "distinct_targets": 1
