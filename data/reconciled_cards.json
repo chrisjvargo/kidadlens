@@ -19271,10 +19271,10 @@
     },
     {
       "ad_network": "AppLovin Exchange",
-      "adomain": "",
+      "adomain": "playstudios.com",
       "advertiser": {
         "brand": "POP! Slots",
-        "domain": null,
+        "domain": "playstudios.com",
         "raw_brand": "Pop! Slots",
         "subtitle": null
       },
@@ -19418,11 +19418,21 @@
           "store_age_rating": "Everyone",
           "store_id": "com.gamovation.sudoku",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Thorn And Balloons: Bounce pop",
+          "icon": "img/apps/store1k/android__com.funspace.balloonbounce.webp",
+          "platform": "android",
+          "publisher": "FunSpace",
+          "receipt_file": "android_com.funspace.balloonbounce.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.funspace.balloonbounce",
+          "verified_chains": 25
         }
       ],
-      "blame_owner": "AppLovin Exchange & Verve (verve.com) (shared with SDK v13 app)",
+      "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
       "brand": "POP! Slots",
-      "buyer_dsp": "verve.com",
+      "buyer_dsp": "moloco.com",
       "byte_verified": true,
       "capture_channel": "programmatic_byte_verified",
       "card_id": "prog_696b3e5ea17a",
@@ -19431,15 +19441,15 @@
       "coppa_fault_class": "ignored_by_exchange_dsp",
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
-        "buyer_dsp": "verve.com",
-        "cpm_usd": 3.619,
+        "buyer_dsp": "moloco.com",
+        "cpm_usd": 1.0117,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
         "route_tokens": [
           "MAX v13",
           "AppLovin",
-          "Verve"
+          "moloco.com"
         ]
       },
       "failure": {
@@ -19447,7 +19457,7 @@
         "fault_class": "ignored_by_exchange_dsp",
         "known_issue_id": "KI-001",
         "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
-        "responsible_short": "AppLovin + Verve",
+        "responsible_short": "AppLovin + moloco.com",
         "short_label": "SDK v13 removed child switch",
         "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
         "wire_fact": "aru omitted · code 2061 bypassed"
@@ -19463,7 +19473,7 @@
         "type_id": "online_casino",
         "type_label": "Online Casino"
       },
-      "headline": "POP! Slots (21+ Online Casino) in ArtWorkout: Learn How to Draw, Amaze GO!™, and 12 more",
+      "headline": "POP! Slots (21+ Online Casino) in ArtWorkout: Learn How to Draw, Amaze GO!™, and 13 more",
       "image_path": "img/creatives/696b3e5ea17ac19ec774b6eede47d9cb6f5ed52213acc5fdb8dedc75214d5cc1.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -19474,25 +19484,26 @@
         "width": 1080
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 3.619,
+      "observed_cpm_usd": 1.0117,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Pop! Slots",
       "sha256": "696b3e5ea17ac19ec774b6eede47d9cb6f5ed52213acc5fdb8dedc75214d5cc1",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "inter",
-        "ad_unit_id": "7daf906a7fc7e538",
+        "ad_format": "rv",
+        "ad_unit_id": "1688a0924f7cee68",
         "cdn_host": "cdn-f.adsmoloco.com",
-        "creative_id": "408880",
+        "creative_id": "ybxEDJDMB8lB3jQW:a:o6A41b5LHLT5eJN4",
         "creative_sha256": "696b3e5ea17ac19ec774b6eede47d9cb6f5ed52213acc5fdb8dedc75214d5cc1",
-        "network_name": "Verve",
-        "reproduced_utc": "2026-12-18T14:20:37Z",
-        "response_sha256": "546b53bb40e6242d5ff6283d76ad60c5241bcc2f8c134d710540b352fa34a551",
+        "dsp_id": "111434",
+        "network_name": "APPLOVIN_EXCHANGE",
+        "reproduced_utc": "2026-12-23T01:26:58Z",
+        "response_sha256": "a28c3848a32f3d217bac181674d764aed7891c1c052e9aca549bdd79b8fbf2a6",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "ArtWorkout: Learn How to Draw, Amaze GO!™, and 12 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Verve (verve.com) buy the slot for POP! Slots.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & Verve (verve.com) · Host App: ArtWorkout: Learn How to Draw, Amaze GO!™, and 12 more (AIBY Inc., CrazyLabs LTD; AppLovin SDK v13) · Advertiser: POP! Slots",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Verve (verve.com) won POP! Slots (~$3.62 CPM)."
+      "whats_broken": "ArtWorkout: Learn How to Draw, Amaze GO!™, and 13 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for POP! Slots.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: ArtWorkout: Learn How to Draw, Amaze GO!™, and 13 more (AIBY Inc., CrazyLabs LTD; AppLovin SDK v13) · Advertiser: POP! Slots",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won POP! Slots (~$1.01 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -19593,6 +19604,16 @@
           "store_age_rating": "Everyone",
           "store_id": "brain.training.games.puzzle.iq.test.logic.memory",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Thorn And Balloons: Bounce pop",
+          "icon": "img/apps/store1k/android__com.funspace.balloonbounce.webp",
+          "platform": "android",
+          "publisher": "FunSpace",
+          "receipt_file": "android_com.funspace.balloonbounce.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.funspace.balloonbounce",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
@@ -19607,7 +19628,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "moloco.com",
-        "cpm_usd": 0.1785,
+        "cpm_usd": 1.065,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -19638,7 +19659,7 @@
         "type_id": "online_casino",
         "type_label": "Online Casino"
       },
-      "headline": "POP! Slots (21+ Online Casino) in Tile Club - Match Puzzle Games, Spot 5 Differences: Find them!, and 7 more",
+      "headline": "POP! Slots (21+ Online Casino) in Tile Club - Match Puzzle Games, Spot 5 Differences: Find them!, and 8 more",
       "image_path": "img/creatives/6f6fe7e4998900780c60b8bccaea392e41b9044e27622fa9144e34b2e7864122.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -19649,26 +19670,26 @@
         "width": 720
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.1785,
+      "observed_cpm_usd": 1.065,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "POP! Slots",
       "sha256": "6f6fe7e4998900780c60b8bccaea392e41b9044e27622fa9144e34b2e7864122",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
-        "ad_format": "inter",
-        "ad_unit_id": "a3c0bf57639446f6",
+        "ad_format": "rv",
+        "ad_unit_id": "1688a0924f7cee68",
         "cdn_host": "cdn-f.adsmoloco.com",
         "creative_id": "ybxEDJDMB8lB3jQW:a:ntjaGOKyG3rEAxTD",
         "creative_sha256": "6f6fe7e4998900780c60b8bccaea392e41b9044e27622fa9144e34b2e7864122",
         "dsp_id": "111434",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-17T03:27:51Z",
-        "response_sha256": "1d9d51d6a2776b4e171e998701a5fb8ae366a27dd57fd22ec8ef62c9a8cc66ae",
+        "reproduced_utc": "2026-12-23T00:37:16Z",
+        "response_sha256": "71b06a1b0d5645b296bfe58e4be4f812af3092d7eabe227ce6046acd20e1eb03",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Tile Club - Match Puzzle Games, Spot 5 Differences: Find them!, and 7 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for POP! Slots.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Tile Club - Match Puzzle Games, Spot 5 Differences: Find them!, and 7 more (AIBY Inc., CrazyLabs LTD; AppLovin SDK v13) · Advertiser: POP! Slots",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won POP! Slots (~$0.18 CPM)."
+      "whats_broken": "Tile Club - Match Puzzle Games, Spot 5 Differences: Find them!, and 8 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for POP! Slots.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Tile Club - Match Puzzle Games, Spot 5 Differences: Find them!, and 8 more (AIBY Inc., CrazyLabs LTD; AppLovin SDK v13) · Advertiser: POP! Slots",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won POP! Slots (~$1.06 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -21552,6 +21573,16 @@
           "store_age_rating": "Everyone",
           "store_id": "com.robtopx.geometrydashworld",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Thorn And Balloons: Bounce pop",
+          "icon": "img/apps/store1k/android__com.funspace.balloonbounce.webp",
+          "platform": "android",
+          "publisher": "FunSpace",
+          "receipt_file": "android_com.funspace.balloonbounce.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.funspace.balloonbounce",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
@@ -21566,7 +21597,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "moloco.com",
-        "cpm_usd": 1.662,
+        "cpm_usd": 1.02,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -21597,7 +21628,7 @@
         "type_id": "online_casino",
         "type_label": "Online Casino"
       },
-      "headline": "POP! Slots (21+ Online Casino) in Spot 5 Differences: Find them!, Baking Games: Cooking Games, and 6 more",
+      "headline": "POP! Slots (21+ Online Casino) in Spot 5 Differences: Find them!, Baking Games: Cooking Games, and 7 more",
       "image_path": "img/creatives/fce3b8e4133bba74837ae2beb766543071697621f799c91f52949212d70292fd.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -21608,26 +21639,26 @@
         "width": 480
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 1.662,
+      "observed_cpm_usd": 1.02,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "POP! Slots",
       "sha256": "fce3b8e4133bba74837ae2beb766543071697621f799c91f52949212d70292fd",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
         "ad_format": "banner",
-        "ad_unit_id": "9a12f132f48ab41f",
+        "ad_unit_id": "1688a0924f7cee68",
         "cdn_host": "cdn-f.adsmoloco.com",
-        "creative_id": "ybxEDJDMB8lB3jQW:a:SlvSc2y8IyrqyqI0",
+        "creative_id": "ybxEDJDMB8lB3jQW:a:t9W9dNKdaWLz9QwM",
         "creative_sha256": "fce3b8e4133bba74837ae2beb766543071697621f799c91f52949212d70292fd",
         "dsp_id": "111434",
         "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-16T09:56:16Z",
-        "response_sha256": "ad0827c352c7459d6ff73952f4306eef450059688c99b640a86f25167c60c3c9",
+        "reproduced_utc": "2026-12-23T01:48:06Z",
+        "response_sha256": "d1ce42fe926e9dcbaa9f2c7e2c7d0d12fb5baa9d4e71dbd80b8a2bcf85fe62cd",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Spot 5 Differences: Find them!, Baking Games: Cooking Games, and 6 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for POP! Slots.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Spot 5 Differences: Find them!, Baking Games: Cooking Games, and 6 more (CrazyLabs LTD, Famobi Plus; AppLovin SDK v13) · Advertiser: POP! Slots",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won POP! Slots (~$1.66 CPM)."
+      "whats_broken": "Spot 5 Differences: Find them!, Baking Games: Cooking Games, and 7 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for POP! Slots.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Spot 5 Differences: Find them!, Baking Games: Cooking Games, and 7 more (CrazyLabs LTD, Famobi Plus; AppLovin SDK v13) · Advertiser: POP! Slots",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won POP! Slots (~$1.02 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -71211,7 +71242,7 @@
       "why_it_happened": "Decrypted traffic shows Subway Surfers, City Firefighter Heroes 3D, and 2 more routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
     }
   ],
-  "generated_utc": "2026-12-23T00:24:11Z",
+  "generated_utc": "2026-12-23T02:23:27Z",
   "policy": "verify_it_or_out_byte_for_byte",
   "schema": "kidadlens-reconciled-public-cards/2",
   "summary": {

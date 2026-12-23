@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-public-dataset/kidadlens_frontier_identity_assertions/1",
-  "generated_utc": "2026-12-23T00:32:45Z",
+  "generated_utc": "2026-12-23T02:33:44Z",
   "privacy_boundary": "No individual impression data are released. Like Pew Research Center's public-use files, KidAdLens withholds raw impression logs, device traces, and personally identifiable records—publishing only verified aggregate app-, creative-, network-, and auction-level datasets ready for independent replication.",
   "source": "KidAdLens — University of Colorado Boulder (CMDI / APRD)",
   "license": "CC BY 4.0 (Creative Commons Attribution 4.0 International)",
@@ -58,8 +58,8 @@
       "direction": "bid_request",
       "atype": "browser_device",
       "match_method_mm": "unknown",
-      "occurrences": 19380,
-      "distinct_ids_aggregate": 2236
+      "occurrences": 19391,
+      "distinct_ids_aggregate": 2241
     },
     {
       "plane": "web_benchmark",
@@ -112,8 +112,8 @@
       "direction": "bid_request",
       "atype": "browser_device",
       "match_method_mm": "deterministic",
-      "occurrences": 870,
-      "distinct_ids_aggregate": 296
+      "occurrences": 872,
+      "distinct_ids_aggregate": 298
     },
     {
       "plane": "web_companion",
@@ -121,7 +121,7 @@
       "direction": "bid_request",
       "atype": "in_app_device",
       "match_method_mm": "unknown",
-      "occurrences": 815,
+      "occurrences": 826,
       "distinct_ids_aggregate": 2
     },
     {
@@ -202,8 +202,8 @@
       "direction": "bid_request",
       "atype": "undeclared",
       "match_method_mm": "unknown",
-      "occurrences": 143,
-      "distinct_ids_aggregate": 88
+      "occurrences": 144,
+      "distinct_ids_aggregate": 89
     },
     {
       "plane": "web_benchmark",
@@ -264,7 +264,7 @@
       "plane_label": "US Ad-Supported Web Benchmark",
       "direction": "bid_request",
       "atype": "undeclared",
-      "match_method_mm": "authenticated",
+      "match_method_mm": "inference",
       "occurrences": 2,
       "distinct_ids_aggregate": 1
     },
@@ -273,7 +273,7 @@
       "plane_label": "US Ad-Supported Web Benchmark",
       "direction": "bid_request",
       "atype": "undeclared",
-      "match_method_mm": "inference",
+      "match_method_mm": "authenticated",
       "occurrences": 2,
       "distinct_ids_aggregate": 1
     }
