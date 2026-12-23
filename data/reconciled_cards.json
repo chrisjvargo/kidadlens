@@ -70652,6 +70652,196 @@
       "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Google AdMob won TikTok Shop."
     },
     {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "business.tiktokshop.com",
+      "advertiser": {
+        "brand": "TikTok Shop",
+        "domain": "business.tiktokshop.com",
+        "raw_brand": "TikTok Shop",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Smash Master !",
+          "icon": "img/apps/store1k/ios__com.sgames.roacher.webp",
+          "platform": "ios",
+          "publisher": "Kidemy CJSC",
+          "receipt_file": "ios_com.sgames.roacher.json",
+          "store_age_rating": "4+",
+          "store_id": "com.sgames.roacher",
+          "verified_chains": 1
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & Google AdMob (shared with SDK v13 app)",
+      "brand": "TikTok Shop",
+      "buyer_dsp": "Google AdMob",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_5aa3cb703658",
+      "category_id": "A9_inappropriate_media",
+      "category_label": "Social & Shopping",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "Google AdMob",
+        "cpm_usd": null,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "Google AdMob"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + Google AdMob",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "13+",
+        "category_id": "A9_inappropriate_media",
+        "domain_id": "social",
+        "domain_label": "13+ Social & Teen Media",
+        "domain_short_label": "13+ Social & Teen Promos",
+        "severity": "elevated",
+        "tone": "blue",
+        "type_id": "social_shopping",
+        "type_label": "Social & Shopping"
+      },
+      "headline": "TikTok Shop (13+ Social & Shopping) in Smash Master !",
+      "image_path": "img/creatives/5aa3cb7036588a1a3a0027829adec4a91ae32337ea43be6bf8c946142aed7d0f.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 1.91,
+        "height": 209,
+        "shape": "landscape",
+        "width": 400
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": null,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "TikTok Shop",
+      "sha256": "5aa3cb7036588a1a3a0027829adec4a91ae32337ea43be6bf8c946142aed7d0f",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "interstitial_mb",
+        "ad_unit_id": "ca-app-pub-2459777106885826/2268903280",
+        "cdn_host": "tpc.googlesyndication.com",
+        "creative_id": "x",
+        "creative_sha256": "5aa3cb7036588a1a3a0027829adec4a91ae32337ea43be6bf8c946142aed7d0f",
+        "network_name": "GOOGLE_ADMOB_GMA",
+        "reproduced_utc": "2026-12-23T15:17:01Z",
+        "response_sha256": "edf39a4beb6f94f2964d29d6b5bf7694e34cf171cf08ad7d8da11baf7cdde6e5",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Smash Master ! ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: Smash Master ! (Kidemy CJSC; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Google AdMob won TikTok Shop."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "business.tiktokshop.com",
+      "advertiser": {
+        "brand": "TikTok Shop",
+        "domain": "business.tiktokshop.com",
+        "raw_brand": "TikTok Shop",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Smash Master !",
+          "icon": "img/apps/store1k/ios__com.sgames.roacher.webp",
+          "platform": "ios",
+          "publisher": "Kidemy CJSC",
+          "receipt_file": "ios_com.sgames.roacher.json",
+          "store_age_rating": "4+",
+          "store_id": "com.sgames.roacher",
+          "verified_chains": 1
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & Google AdMob (shared with SDK v13 app)",
+      "brand": "TikTok Shop",
+      "buyer_dsp": "Google AdMob",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_e6ff0945608a",
+      "category_id": "A9_inappropriate_media",
+      "category_label": "Social & Shopping",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "Google AdMob",
+        "cpm_usd": null,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "Google AdMob"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + Google AdMob",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "13+",
+        "category_id": "A9_inappropriate_media",
+        "domain_id": "social",
+        "domain_label": "13+ Social & Teen Media",
+        "domain_short_label": "13+ Social & Teen Promos",
+        "severity": "elevated",
+        "tone": "blue",
+        "type_id": "social_shopping",
+        "type_label": "Social & Shopping"
+      },
+      "headline": "TikTok Shop (13+ Social & Shopping) in Smash Master !",
+      "image_path": "img/creatives/e6ff0945608a3aae40043493c574ebf49188b33ce6b7e19e3c092e9bc89fe9cd.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 1.91,
+        "height": 954,
+        "shape": "landscape",
+        "width": 1825
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": null,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "TikTok Shop",
+      "sha256": "e6ff0945608a3aae40043493c574ebf49188b33ce6b7e19e3c092e9bc89fe9cd",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "interstitial_mb",
+        "ad_unit_id": "ca-app-pub-2459777106885826/2268903280",
+        "cdn_host": "tpc.googlesyndication.com",
+        "creative_id": "x",
+        "creative_sha256": "e6ff0945608a3aae40043493c574ebf49188b33ce6b7e19e3c092e9bc89fe9cd",
+        "network_name": "GOOGLE_ADMOB_GMA",
+        "reproduced_utc": "2026-12-23T15:17:01Z",
+        "response_sha256": "edf39a4beb6f94f2964d29d6b5bf7694e34cf171cf08ad7d8da11baf7cdde6e5",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Smash Master ! ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: Smash Master ! (Kidemy CJSC; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Google AdMob won TikTok Shop."
+    },
+    {
       "ad_network": "Google",
       "advertiser": {
         "brand": "Facebook",
@@ -71242,15 +71432,15 @@
       "why_it_happened": "Decrypted traffic shows Subway Surfers, City Firefighter Heroes 3D, and 2 more routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
     }
   ],
-  "generated_utc": "2026-12-23T13:49:32Z",
+  "generated_utc": "2026-12-23T15:48:31Z",
   "policy": "verify_it_or_out_byte_for_byte",
   "schema": "kidadlens-reconciled-public-cards/2",
   "summary": {
-    "distinct_apps_affected": 70,
-    "newly_caught_stage2_cards": 538,
-    "programmatic_byte_verified_cards": 541,
+    "distinct_apps_affected": 71,
+    "newly_caught_stage2_cards": 540,
+    "programmatic_byte_verified_cards": 543,
     "quarantined_unverified_cards": 84,
-    "total_published_cards": 591,
+    "total_published_cards": 593,
     "virtualized_in_game_cards": 50
   },
   "taxonomy": {
@@ -71284,7 +71474,7 @@
         "tone": "plum"
       },
       {
-        "count": 98,
+        "count": 100,
         "id": "social",
         "label": "13+ Social & Teen Media",
         "short_label": "13+ Social & Teen Promos",
@@ -71293,7 +71483,7 @@
     ],
     "known_issues": [
       {
-        "count": 541,
+        "count": 543,
         "id": "KI-001",
         "label": "SDK v13 removed child switch",
         "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
