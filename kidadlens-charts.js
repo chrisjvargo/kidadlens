@@ -3,10 +3,10 @@
   "use strict";
 
   var PRIVACY_FOOT =
-    "Source: KidAdLens, University of Colorado Boulder (CMDI / APRD) · Snapshot v2026-12-20 (Nov 2025–Dec 2026) · No individual impression data released.";
+    "Source: KidAdLens, University of Colorado Boulder (CMDI / APRD) · Snapshot v2026-12-23 (Nov 2025–Dec 2026) · No individual impression data released.";
 
   var APA_CITE =
-    "Vargo, C. J., & Rahman, M. S. (2026). KidAdLens Public Children’s Advertising & COPPA Audit Datasets (Version 2026-12-20) [Data set]. University of Colorado Boulder, College of Communication, Media, Design and Information. https://chrisjvargo.com/kidadlens/datasets.html (CC BY 4.0)";
+    "Vargo, C. J., & Rahman, M. S. (2026). KidAdLens Public Children’s Advertising & COPPA Audit Datasets (Version 2026-12-23) [Data set]. University of Colorado Boulder, College of Communication, Media, Design and Information. https://chrisjvargo.com/kidadlens/datasets.html (CC BY 4.0)";
 
   function esc(s) {
     return String(s == null ? "" : s)

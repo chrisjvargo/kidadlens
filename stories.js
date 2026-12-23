@@ -348,7 +348,7 @@
       act: "Check the audited toddler games below and switch to Verified Safe preschool apps."
     },
     4: {
-      what: "Just three ad-buying brokers accounted for 78% of all verified inappropriate ads caught in kids’ games.",
+      what: "Just three ad-buying brokers accounted for 74.8% of all verified inappropriate ads caught in kids’ games.",
       why: "Open-auction ad buyers bid on child-rated app slots without blocking adult campaigns.",
       act: "Use the two-minute FTC or Colorado AG reporting links below to push platform-level blocks."
     },
