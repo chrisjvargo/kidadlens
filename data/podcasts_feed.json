@@ -1,7 +1,7 @@
 {
   "schema": "kidadlens-podcasts-feed/1",
   "isolation": "kids_podcasts_dai_only",
-  "generated_utc": "2026-12-24T04:10:17Z",
+  "generated_utc": "2026-12-24T06:10:57Z",
   "summary": {
     "shows_cataloged": 386,
     "direct_kids_shows": 164,
@@ -16,8 +16,8 @@
     "co_listen_splices_confirmed": 35,
     "shows_with_splices": 47,
     "shows_audited": 383,
-    "episodes_pulled": 860,
-    "episodes_transcribed": 860,
+    "episodes_pulled": 861,
+    "episodes_transcribed": 861,
     "dai_vendors_seen": 23,
     "tracker_vendors_seen": 9,
     "paired_splices_confirmed": 49,
@@ -40,9 +40,9 @@
   "dai_breakdown": [
     {
       "vendor": "Megaphone (Spotify)",
-      "pull_count": 272,
+      "pull_count": 273,
       "show_count": 122,
-      "share_pct": 31.6
+      "share_pct": 31.7
     },
     {
       "vendor": "Simplecast (SiriusXM)",
@@ -114,15 +114,15 @@
   "tracker_breakdown": [
     {
       "tracker": "Podtrac",
-      "pull_count": 329
+      "pull_count": 330
     },
     {
       "tracker": "Podscribe",
-      "pull_count": 286
+      "pull_count": 287
     },
     {
       "tracker": "Magellan AI",
-      "pull_count": 223
+      "pull_count": 224
     },
     {
       "tracker": "Podsights (Spotify)",
@@ -130,11 +130,11 @@
     },
     {
       "tracker": "Swap.fm",
-      "pull_count": 107
+      "pull_count": 108
     },
     {
       "tracker": "Claritas",
-      "pull_count": 68
+      "pull_count": 69
     },
     {
       "tracker": "OP3",
@@ -142,7 +142,7 @@
     },
     {
       "tracker": "Prefix.up",
-      "pull_count": 4
+      "pull_count": 5
     },
     {
       "tracker": "Trackable / Chrt",
@@ -41024,8 +41024,8 @@
       "audience_tier": "direct_kids",
       "primary_genre": "Stories for Kids",
       "feed_host": "feeds.megaphone.fm",
-      "pulls_count": 2,
-      "episodes_transcribed": 2,
+      "pulls_count": 3,
+      "episodes_transcribed": 3,
       "dai_vendors": [
         "Megaphone (Spotify)"
       ],
@@ -41042,7 +41042,7 @@
       "ads_txt_found": false,
       "ads_verified_count": 3,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-18T22:17:18Z",
+      "last_pulled_utc": "2026-12-24T04:23:15Z",
       "status": "audited"
     },
     {
@@ -47590,9 +47590,9 @@
     "scope_note": "KidAdLens audits ranked US Kids & Family podcasts as a strictly isolated third measurement plane. Episodes are pulled over Colorado residential egress, tracing every HTTP redirect hop, DAI server, measurement prefix tracker, and publisher ads.txt file. Audio is transcribed on CPU (Parakeet TDT) and verified on open-weights Dual-GPU models. Nothing here mixes with mobile kids’ app seals or 13+ social captures.",
     "chart_eyebrow": "Podcast Ad-Tech Supply Chain",
     "chart_title": "Dynamic Ad Insertion (DAI) & hosting servers observed across kids’ podcast pulls",
-    "chart_sub": "Share of 860 Colorado episode pulls routed through each DAI or hosting vendor. 49 episodes showed cryptographic byte differences on immediate paired re-pulls, proving server-side dynamic ad insertion.",
+    "chart_sub": "Share of 861 Colorado episode pulls routed through each DAI or hosting vendor. 49 episodes showed cryptographic byte differences on immediate paired re-pulls, proving server-side dynamic ad insertion.",
     "chart_footer": "Source: KidAdLens CU Boulder Kids’ Podcasts DAI Audit (Colorado residential egress). Observed HTTP redirect hops & audio pulls only — no individual listener data.",
-    "cards_empty": "No corroborated commercial audio ad clips have cleared the >=2-plane gate across 383 audited shows and 860 Colorado residential episode pulls (860 transcribed) yet. DAI vendor chains, redirect hops, and paired dynamic-splice proofs are published in the ledger below.",
+    "cards_empty": "No corroborated commercial audio ad clips have cleared the >=2-plane gate across 383 audited shows and 861 Colorado residential episode pulls (861 transcribed) yet. DAI vendor chains, redirect hops, and paired dynamic-splice proofs are published in the ledger below.",
     "zeros_note": "Measured zeros are published explicitly with exact denominators. DAI rotates creatives dynamically across time and geography."
   }
 }
