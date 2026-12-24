@@ -26088,6 +26088,91 @@
       "why_it_happened": "An automated ad auction delivered Slot Machine (online casino) inside School Teacher Simulator Game."
     },
     {
+      "ad_network": "Liftoff",
+      "advertiser": {
+        "brand": "SuperAce Deluxe",
+        "domain": null,
+        "raw_brand": "SuperAce Deluxe",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "School Teacher Simulator Game",
+          "icon": "img/apps/store1k/android__cm.gsmarena.school.minigames.teacher.simulator.webp",
+          "platform": "android",
+          "publisher": "GSM ARENA GAMES",
+          "receipt_file": "android_cm.gsmarena.school.minigames.teacher.simulator.json",
+          "store_age_rating": "Everyone",
+          "store_id": "cm.gsmarena.school.minigames.teacher.simulator",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "School Teacher Simulator Game & Liftoff",
+      "brand": "SuperAce Deluxe",
+      "buyer_dsp": null,
+      "byte_verified": true,
+      "capture_channel": "virtualized_in_game",
+      "card_id": "virt_f7ce520dc47d",
+      "category_id": "A2_casino_gaming",
+      "category_label": "Online Casino",
+      "coppa_fault_class": "false_or_missing_flag_by_app",
+      "coppa_signal_badge": "Safety Guardrail Broken",
+      "delivery": {
+        "buyer_dsp": null,
+        "cpm_usd": null,
+        "exchange": "Liftoff",
+        "exchange_short": "Liftoff",
+        "mediation": null,
+        "route_tokens": [
+          "Liftoff"
+        ]
+      },
+      "failure": {
+        "code": "GUARDRAIL_BROKEN",
+        "fault_class": "false_or_missing_flag_by_app",
+        "known_issue_id": "KI-003",
+        "known_issue_label": "Known Issue #3 · Google AdMob Child Flags & Tracker Leaks",
+        "responsible_short": "GSM ARENA GAMES + Liftoff",
+        "short_label": "Child-safety flag missing",
+        "story_slug": "story-003-toddler-apps-google-admob-child-flags",
+        "wire_fact": "No child-directed flag on wire"
+      },
+      "harm": {
+        "age_gate": "21+",
+        "category_id": "A2_casino_gaming",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "online_casino",
+        "type_label": "Online Casino"
+      },
+      "headline": "SuperAce Deluxe (21+ Online Casino) in School Teacher Simulator Game",
+      "image_path": "img/creatives/f7ce520dc47d605e9b276ff6455cc6ad9177401517ad403835c6ec831da278dd.jpg",
+      "known_issue_id": "KI-003",
+      "known_issue_label": "Known Issue #3 · Google AdMob Child Flags & Tracker Leaks",
+      "media": {
+        "aspect_ratio": 1.91,
+        "height": 627,
+        "shape": "landscape",
+        "width": 1200
+      },
+      "observed_cpm_usd": null,
+      "provenance_label": "In-Game Capture",
+      "raw_brand": "SuperAce Deluxe",
+      "sha256": "f7ce520dc47d605e9b276ff6455cc6ad9177401517ad403835c6ec831da278dd",
+      "story_slug": "story-003-toddler-apps-google-admob-child-flags",
+      "technical_proof": {
+        "creative_sha256": "f7ce520dc47d605e9b276ff6455cc6ad9177401517ad403835c6ec831da278dd",
+        "verification_method": "Virtualized device screen capture + Stage 1/2 byte-identical pipe receipt",
+        "verified_chains_count": 25
+      },
+      "whats_broken": "School Teacher Simulator Game did not enforce a working kids’ safety flag on its Liftoff ad slot.",
+      "who_is_responsible": "App: School Teacher Simulator Game (GSM ARENA GAMES) · Ad Broker: Liftoff · Advertiser: SuperAce Deluxe",
+      "why_it_happened": "An automated ad auction delivered SuperAce Deluxe (online casino) inside School Teacher Simulator Game."
+    },
+    {
       "ad_network": "Google",
       "advertiser": {
         "brand": "Zynga Poker",
@@ -71008,6 +71093,16 @@
           "store_age_rating": "Everyone",
           "store_id": "com.crazylabs.tie.dye.art",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Word Search Explorer®",
+          "icon": "img/apps/store1k/ios__in.playsimple.wordsearch.webp",
+          "platform": "ios",
+          "publisher": "PlaySimple Games Pte Ltd",
+          "receipt_file": "ios_in.playsimple.wordsearch.json",
+          "store_age_rating": "4+",
+          "store_id": "in.playsimple.wordsearch",
+          "verified_chains": 2
         }
       ],
       "blame_owner": "AppLovin Exchange & Google AdMob (shared with SDK v13 app)",
@@ -71053,7 +71148,7 @@
         "type_id": "social_shopping",
         "type_label": "Social & Shopping"
       },
-      "headline": "TikTok Shop (13+ Social & Shopping) in Tie Dye",
+      "headline": "TikTok Shop (13+ Social & Shopping) in Tie Dye and Word Search Explorer®",
       "image_path": "img/creatives/5260965c43473465501998d19b769142add872f6887060979cae34ff4e477197.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -71071,17 +71166,17 @@
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
         "ad_format": "interstitial_mb",
-        "ad_unit_id": "ca-app-pub-6381704506941825/8650416910",
+        "ad_unit_id": "ca-app-pub-1028832266258400/8040145267",
         "cdn_host": "tpc.googlesyndication.com",
         "creative_id": "x",
         "creative_sha256": "5260965c43473465501998d19b769142add872f6887060979cae34ff4e477197",
         "network_name": "GOOGLE_ADMOB_GMA",
-        "reproduced_utc": "2026-12-23T15:48:34Z",
-        "response_sha256": "e6e84edd809812fed5b6e4d28ac817315d0b009f3967ef37abb03198d53eeea6",
+        "reproduced_utc": "2026-12-24T18:50:29Z",
+        "response_sha256": "e2c864388018a92daca75db1c8c86326109030a24e35b8371923057df47bf4f0",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Tie Dye ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: Tie Dye (CrazyLabs LTD; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "whats_broken": "Tie Dye and Word Search Explorer® ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: Tie Dye and Word Search Explorer® (CrazyLabs LTD, PlaySimple Games Pte Ltd; AppLovin SDK v13) · Advertiser: TikTok Shop",
       "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Google AdMob won TikTok Shop."
     },
     {
@@ -71113,6 +71208,16 @@
           "store_age_rating": "Everyone",
           "store_id": "com.crazylabs.tie.dye.art",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Word Search Explorer®",
+          "icon": "img/apps/store1k/ios__in.playsimple.wordsearch.webp",
+          "platform": "ios",
+          "publisher": "PlaySimple Games Pte Ltd",
+          "receipt_file": "ios_in.playsimple.wordsearch.json",
+          "store_age_rating": "4+",
+          "store_id": "in.playsimple.wordsearch",
+          "verified_chains": 2
         }
       ],
       "blame_owner": "AppLovin Exchange & Google AdMob (shared with SDK v13 app)",
@@ -71158,7 +71263,7 @@
         "type_id": "social_shopping",
         "type_label": "Social & Shopping"
       },
-      "headline": "TikTok Shop (13+ Social & Shopping) in Smash Master ! and Tie Dye",
+      "headline": "TikTok Shop (13+ Social & Shopping) in Smash Master !, Tie Dye, and 1 more",
       "image_path": "img/creatives/e6ff0945608a3aae40043493c574ebf49188b33ce6b7e19e3c092e9bc89fe9cd.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -71176,17 +71281,17 @@
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
         "ad_format": "interstitial_mb",
-        "ad_unit_id": "ca-app-pub-6381704506941825/8650416910",
+        "ad_unit_id": "ca-app-pub-1028832266258400/8040145267",
         "cdn_host": "tpc.googlesyndication.com",
         "creative_id": "x",
         "creative_sha256": "e6ff0945608a3aae40043493c574ebf49188b33ce6b7e19e3c092e9bc89fe9cd",
         "network_name": "GOOGLE_ADMOB_GMA",
-        "reproduced_utc": "2026-12-23T15:48:34Z",
-        "response_sha256": "e6e84edd809812fed5b6e4d28ac817315d0b009f3967ef37abb03198d53eeea6",
+        "reproduced_utc": "2026-12-24T18:50:29Z",
+        "response_sha256": "e2c864388018a92daca75db1c8c86326109030a24e35b8371923057df47bf4f0",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Smash Master ! and Tie Dye ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: Smash Master ! and Tie Dye (CrazyLabs LTD, Kidemy CJSC; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "whats_broken": "Smash Master !, Tie Dye, and 1 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: Smash Master !, Tie Dye, and 1 more (CrazyLabs LTD, Kidemy CJSC; AppLovin SDK v13) · Advertiser: TikTok Shop",
       "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Google AdMob won TikTok Shop."
     },
     {
@@ -71780,7 +71885,7 @@
       "why_it_happened": "Decrypted traffic shows Subway Surfers, City Firefighter Heroes 3D, and 2 more routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
     }
   ],
-  "generated_utc": "2026-12-24T17:51:44Z",
+  "generated_utc": "2026-12-24T19:51:02Z",
   "policy": "verify_it_or_out_byte_for_byte",
   "schema": "kidadlens-reconciled-public-cards/2",
   "summary": {
@@ -71788,13 +71893,13 @@
     "newly_caught_stage2_cards": 542,
     "programmatic_byte_verified_cards": 545,
     "quarantined_unverified_cards": 84,
-    "total_published_cards": 595,
-    "virtualized_in_game_cards": 50
+    "total_published_cards": 596,
+    "virtualized_in_game_cards": 51
   },
   "taxonomy": {
     "harm_domains": [
       {
-        "count": 397,
+        "count": 398,
         "id": "gambling",
         "label": "Gambling & Casinos",
         "short_label": "Gambling",
@@ -71843,7 +71948,7 @@
         "story_slug": "story-002-unity-levelplay-non-coppa-routing"
       },
       {
-        "count": 34,
+        "count": 35,
         "id": "KI-003",
         "label": "Child-safety flag missing",
         "story_slug": "story-003-toddler-apps-google-admob-child-flags"

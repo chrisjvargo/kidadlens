@@ -1,12 +1,12 @@
 {
   "schema": "kidadlens-podcasts-feed/1",
   "isolation": "kids_podcasts_dai_only",
-  "generated_utc": "2026-12-24T18:10:46Z",
+  "generated_utc": "2026-12-24T20:11:03Z",
   "summary": {
     "shows_cataloged": 386,
     "direct_kids_shows": 164,
     "direct_kids_shows_audited": 161,
-    "direct_kids_ads_verified": 190,
+    "direct_kids_ads_verified": 191,
     "direct_kids_high_harm_ads": 1,
     "direct_kids_splices_confirmed": 13,
     "family_co_listen_shows": 222,
@@ -16,12 +16,12 @@
     "co_listen_splices_confirmed": 35,
     "shows_with_splices": 48,
     "shows_audited": 383,
-    "episodes_pulled": 886,
-    "episodes_transcribed": 886,
+    "episodes_pulled": 888,
+    "episodes_transcribed": 888,
     "dai_vendors_seen": 23,
     "tracker_vendors_seen": 9,
     "paired_splices_confirmed": 52,
-    "ads_verified": 741,
+    "ads_verified": 742,
     "high_harm_ads": 27,
     "unique_advertisers": 362,
     "high_harm_by_category": {
@@ -32,7 +32,7 @@
       "mature": 1
     },
     "direct_kids_by_tier": {
-      "child_or_family": 151,
+      "child_or_family": 152,
       "routine_adult": 39
     },
     "ads_txt_verified_publishers": 59
@@ -40,9 +40,9 @@
   "dai_breakdown": [
     {
       "vendor": "Megaphone (Spotify)",
-      "pull_count": 281,
+      "pull_count": 282,
       "show_count": 122,
-      "share_pct": 31.7
+      "share_pct": 31.8
     },
     {
       "vendor": "Simplecast (SiriusXM)",
@@ -54,7 +54,7 @@
       "vendor": "Anchor / Spotify",
       "pull_count": 99,
       "show_count": 46,
-      "share_pct": 11.2
+      "share_pct": 11.1
     },
     {
       "vendor": "ART19 (Amazon/Wondery)",
@@ -114,19 +114,19 @@
   "tracker_breakdown": [
     {
       "tracker": "Podtrac",
-      "pull_count": 340
+      "pull_count": 341
     },
     {
       "tracker": "Podscribe",
-      "pull_count": 289
+      "pull_count": 290
     },
     {
       "tracker": "Magellan AI",
-      "pull_count": 231
+      "pull_count": 232
     },
     {
       "tracker": "Podsights (Spotify)",
-      "pull_count": 155
+      "pull_count": 156
     },
     {
       "tracker": "Swap.fm",
@@ -134,7 +134,7 @@
     },
     {
       "tracker": "Claritas",
-      "pull_count": 70
+      "pull_count": 71
     },
     {
       "tracker": "OP3",
@@ -39028,6 +39028,62 @@
       "audio_clip_sha256": "29dce527153602b6c40191fbaf940a1c69f7e5a9307bb62563d88ecb0da0ed1d",
       "audio_clip_duration_s": 30,
       "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_bfe2afa0cd3c50",
+      "observed_utc": "2026-12-24T19:22:55Z",
+      "show_id": "apple:1440083927",
+      "show_name": "Forever Ago",
+      "artist": "Brains On Universe",
+      "audience_tier": "direct_kids",
+      "apple_chart_rank": null,
+      "primary_genre": "History",
+      "episode_title": "Sneak Peek: A Smarty Party!",
+      "slot": "pre_roll",
+      "start_s": 0,
+      "end_s": 30,
+      "advertiser": "SmartyPass",
+      "product_or_service": "Virtual party subscription service",
+      "ad_type": "host_read_sponsor",
+      "category": "kids_family_brand",
+      "category_label": "Kids & Family Brands",
+      "child_appropriateness": "child_directed",
+      "appropriateness_label": "Child-Directed",
+      "promo_code": "",
+      "url_mentioned": "smartypass.org",
+      "confidence": 0.95,
+      "evidence_quote": "If you're interested in becoming a SmartyPal too, head to smartypass.org to learn more.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip"
+      ],
+      "dai_vendors": [
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Podtrac",
+        "Podsights (Spotify)",
+        "Claritas",
+        "Podscribe",
+        "Magellan AI"
+      ],
+      "hop_hosts": [
+        "www.podtrac.com",
+        "pdst.fm",
+        "claritaspod.com",
+        "pscrb.fm",
+        "mgln.ai",
+        "traffic.megaphone.fm"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/06d3623b8873a3bbe1ed3e589af37b590a501c56d75c7280b79fe2fb086b6351.mp3",
+      "audio_clip_sha256": "06d3623b8873a3bbe1ed3e589af37b590a501c56d75c7280b79fe2fb086b6351",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
     }
   ],
   "shows_ledger": [
@@ -42879,6 +42935,34 @@
       "status": "audited"
     },
     {
+      "show_id": "apple:1440083927",
+      "apple_chart_rank": null,
+      "name": "Forever Ago",
+      "artist": "Brains On Universe",
+      "audience_tier": "direct_kids",
+      "primary_genre": "History",
+      "feed_host": "feeds.megaphone.fm",
+      "pulls_count": 3,
+      "episodes_transcribed": 3,
+      "dai_vendors": [
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Podtrac",
+        "Podsights (Spotify)",
+        "Claritas",
+        "Podscribe",
+        "Magellan AI"
+      ],
+      "hop_count_max": 7,
+      "dynamic_splice_confirmed": false,
+      "ads_txt_found": false,
+      "ads_verified_count": 2,
+      "high_harm_count": 0,
+      "last_pulled_utc": "2026-12-24T19:22:55Z",
+      "status": "audited"
+    },
+    {
       "show_id": "apple:1557367493",
       "apple_chart_rank": null,
       "name": "Just Creepy: Scary Stories",
@@ -44177,34 +44261,6 @@
       "ads_verified_count": 1,
       "high_harm_count": 0,
       "last_pulled_utc": "2026-12-19T04:38:42Z",
-      "status": "audited"
-    },
-    {
-      "show_id": "apple:1440083927",
-      "apple_chart_rank": null,
-      "name": "Forever Ago",
-      "artist": "Brains On Universe",
-      "audience_tier": "direct_kids",
-      "primary_genre": "History",
-      "feed_host": "feeds.megaphone.fm",
-      "pulls_count": 2,
-      "episodes_transcribed": 2,
-      "dai_vendors": [
-        "Megaphone (Spotify)"
-      ],
-      "tracker_vendors": [
-        "Podtrac",
-        "Podsights (Spotify)",
-        "Claritas",
-        "Podscribe",
-        "Magellan AI"
-      ],
-      "hop_count_max": 7,
-      "dynamic_splice_confirmed": false,
-      "ads_txt_found": false,
-      "ads_verified_count": 1,
-      "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-18T22:22:20Z",
       "status": "audited"
     },
     {
@@ -47466,8 +47522,8 @@
       "audience_tier": "direct_kids",
       "primary_genre": "Stories for Kids",
       "feed_host": "fenekie.com",
-      "pulls_count": 2,
-      "episodes_transcribed": 2,
+      "pulls_count": 3,
+      "episodes_transcribed": 3,
       "dai_vendors": [],
       "tracker_vendors": [],
       "hop_count_max": 1,
@@ -47475,7 +47531,7 @@
       "ads_txt_found": false,
       "ads_verified_count": 0,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-19T01:22:12Z",
+      "last_pulled_utc": "2026-12-24T19:22:56Z",
       "status": "audited"
     },
     {
@@ -48322,9 +48378,9 @@
     "scope_note": "KidAdLens audits ranked US Kids & Family podcasts as a strictly isolated third measurement plane. Episodes are pulled over Colorado residential egress, tracing every HTTP redirect hop, DAI server, measurement prefix tracker, and publisher ads.txt file. Audio is transcribed on CPU (Parakeet TDT) and verified on open-weights Dual-GPU models. Nothing here mixes with mobile kids’ app seals or 13+ social captures.",
     "chart_eyebrow": "Podcast Ad-Tech Supply Chain",
     "chart_title": "Dynamic Ad Insertion (DAI) & hosting servers observed across kids’ podcast pulls",
-    "chart_sub": "Share of 886 Colorado episode pulls routed through each DAI or hosting vendor. 52 episodes showed cryptographic byte differences on immediate paired re-pulls, proving server-side dynamic ad insertion.",
+    "chart_sub": "Share of 888 Colorado episode pulls routed through each DAI or hosting vendor. 52 episodes showed cryptographic byte differences on immediate paired re-pulls, proving server-side dynamic ad insertion.",
     "chart_footer": "Source: KidAdLens CU Boulder Kids’ Podcasts DAI Audit (Colorado residential egress). Observed HTTP redirect hops & audio pulls only — no individual listener data.",
-    "cards_empty": "No corroborated commercial audio ad clips have cleared the >=2-plane gate across 383 audited shows and 886 Colorado residential episode pulls (886 transcribed) yet. DAI vendor chains, redirect hops, and paired dynamic-splice proofs are published in the ledger below.",
+    "cards_empty": "No corroborated commercial audio ad clips have cleared the >=2-plane gate across 383 audited shows and 888 Colorado residential episode pulls (888 transcribed) yet. DAI vendor chains, redirect hops, and paired dynamic-splice proofs are published in the ledger below.",
     "zeros_note": "Measured zeros are published explicitly with exact denominators. DAI rotates creatives dynamically across time and geography."
   }
 }
