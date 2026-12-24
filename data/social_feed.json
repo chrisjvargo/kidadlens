@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-social-feed/1",
-  "generated_utc": "2026-12-24T19:15:03Z",
+  "generated_utc": "2026-12-24T21:15:54Z",
   "platforms": [
     {
       "id": "tiktok",
@@ -18,10 +18,10 @@
     }
   ],
   "summary": {
-    "ads_seen": 25,
+    "ads_seen": 26,
     "replay_fills": 0,
-    "unique_advertisers": 18,
-    "categories": 2,
+    "unique_advertisers": 19,
+    "categories": 3,
     "code_findings": 2
   },
   "cards": [
@@ -66,6 +66,21 @@
       "image_path": "img/social/e764244cca312c9f245218ade6534ae86a7e9ff4b664d021407899f5421b1b48.jpg",
       "tier": "social:account-natural",
       "seen_at": "2026-12-20T00:36:07+00:00",
+      "apps": [
+        "Instagram"
+      ]
+    },
+    {
+      "card_id": "soccard_f374b582f81c7b",
+      "platform": "instagram",
+      "brand": "tdbank_us",
+      "display_brand": "tdbank_us",
+      "caption": "Observed promotion for tdbank_us on our adult (21+) Instagram research account.",
+      "category_id": "loan",
+      "is_harm_restricted": true,
+      "image_path": "img/social/f374b582f81c7b95300e3ca7625d7fa97e9aab5f819d815f78da5e2c1fe72b0a.jpg",
+      "tier": "social:account-natural",
+      "seen_at": "2026-12-24T19:15:04+00:00",
       "apps": [
         "Instagram"
       ]
@@ -430,12 +445,12 @@
     {
       "platform": "both",
       "surface": "reproduced ad calls",
-      "statement": "No duplicated ad calls have been reproduced yet from 77 lab-account sessions and 16,197 network flows scanned so far. Any future row will read 'reproduced request, not a child impression'."
+      "statement": "No duplicated ad calls have been reproduced yet from 78 lab-account sessions and 16,486 network flows scanned so far. Any future row will read 'reproduced request, not a child impression'."
     }
   ],
   "labels": {
     "eyebrow": "Social Platform Ad Safety · Lab Research Account",
-    "account_note": "Observed on one adult-registered (21+) CU Boulder researcher account on Instagram (a 13+ platform) — showing what paid alcohol promotions look like inside mainstream sports Stories if a child shares a parent’s feed or enters an adult birth year. No child account or device was used, encrypted app traffic hid most ad payloads (limiting readable captures to n = 25), and nothing here joins the kids’ app exhibits.",
+    "account_note": "Observed on one adult-registered (21+) CU Boulder researcher account on Instagram (a 13+ platform) — showing what paid alcohol promotions look like inside mainstream sports Stories if a child shares a parent’s feed or enters an adult birth year. No child account or device was used, encrypted app traffic hid most ad payloads (limiting readable captures to n = 26), and nothing here joins the kids’ app exhibits.",
     "status_in_progress": "instrumentation in progress",
     "account_label": "CU Boulder lab research account",
     "tiers": {
@@ -454,7 +469,7 @@
     "platforms_heading": "Platforms under lab study",
     "chart_eyebrow": "Aggregate only",
     "chart_title": "Ad categories observed on the adult (21+) Instagram lab account",
-    "chart_headline": "3 age-restricted ads (Alcohol) and 22 general-audience baseline ads observed on our adult (21+) lab account on Instagram (a 13+ app) (n = 25; small-sample descriptive snapshot, not population-representative).",
+    "chart_headline": "4 age-restricted ads (Alcohol) and 22 general-audience baseline ads observed on our adult (21+) lab account on Instagram (a 13+ app) (n = 26; small-sample descriptive snapshot, not population-representative).",
     "chart_source": "Source: KidAdLens, University of Colorado Boulder (CMDI / APRD) · Lab research account observations.",
     "chart_footer": "Source: KidAdLens, University of Colorado Boulder (CMDI / APRD) · Observation window: Dec 2026 · Adult-registered (21+) lab account on 13+ Instagram · No individual impression data.",
     "cards_heading": "Ads observed on the adult (21+) Instagram lab account",
@@ -468,12 +483,12 @@
   },
   "sources": {
     "coverage": {
-      "sessions": 77,
-      "flows_scanned": 16197,
-      "frames_captured": 2293,
-      "frames_vlm_screened": 2142,
-      "clips_captured": 134,
-      "tls_pinned_rejects": 1195,
+      "sessions": 78,
+      "flows_scanned": 16486,
+      "frames_captured": 2340,
+      "frames_vlm_screened": 2161,
+      "clips_captured": 137,
+      "tls_pinned_rejects": 1199,
       "ui_sponsored_cues": 28,
       "by_platform": {
         "tiktok": {
@@ -486,12 +501,12 @@
           "ui_sponsored_cues": 0
         },
         "instagram": {
-          "sessions": 77,
-          "flows_scanned": 16197,
-          "frames_captured": 2293,
-          "frames_vlm_screened": 2142,
-          "clips_captured": 134,
-          "tls_pinned_rejects": 1195,
+          "sessions": 78,
+          "flows_scanned": 16486,
+          "frames_captured": 2340,
+          "frames_vlm_screened": 2161,
+          "clips_captured": 137,
+          "tls_pinned_rejects": 1199,
           "ui_sponsored_cues": 28
         }
       }
