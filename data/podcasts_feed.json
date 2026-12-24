@@ -1,52 +1,52 @@
 {
   "schema": "kidadlens-podcasts-feed/1",
   "isolation": "kids_podcasts_dai_only",
-  "generated_utc": "2026-12-24T10:10:14Z",
+  "generated_utc": "2026-12-24T12:11:01Z",
   "summary": {
     "shows_cataloged": 386,
     "direct_kids_shows": 164,
     "direct_kids_shows_audited": 161,
-    "direct_kids_ads_verified": 180,
-    "direct_kids_high_harm_ads": 0,
-    "direct_kids_splices_confirmed": 12,
+    "direct_kids_ads_verified": 183,
+    "direct_kids_high_harm_ads": 1,
+    "direct_kids_splices_confirmed": 13,
     "family_co_listen_shows": 222,
     "co_listen_shows_audited": 222,
     "co_listen_ads_verified": 551,
     "co_listen_high_harm_ads": 26,
     "co_listen_splices_confirmed": 35,
-    "shows_with_splices": 47,
+    "shows_with_splices": 48,
     "shows_audited": 383,
-    "episodes_pulled": 865,
-    "episodes_transcribed": 865,
+    "episodes_pulled": 872,
+    "episodes_transcribed": 872,
     "dai_vendors_seen": 23,
     "tracker_vendors_seen": 9,
-    "paired_splices_confirmed": 50,
-    "ads_verified": 731,
-    "high_harm_ads": 26,
-    "unique_advertisers": 359,
+    "paired_splices_confirmed": 52,
+    "ads_verified": 734,
+    "high_harm_ads": 27,
+    "unique_advertisers": 360,
     "high_harm_by_category": {
       "gambling": 10,
-      "pharma": 8,
+      "pharma": 9,
       "alcohol": 5,
       "tobacco_nicotine": 2,
       "mature": 1
     },
     "direct_kids_by_tier": {
-      "child_or_family": 145,
-      "routine_adult": 35
+      "child_or_family": 147,
+      "routine_adult": 36
     },
     "ads_txt_verified_publishers": 59
   },
   "dai_breakdown": [
     {
       "vendor": "Megaphone (Spotify)",
-      "pull_count": 275,
+      "pull_count": 276,
       "show_count": 122,
-      "share_pct": 31.8
+      "share_pct": 31.7
     },
     {
       "vendor": "Simplecast (SiriusXM)",
-      "pull_count": 115,
+      "pull_count": 116,
       "show_count": 56,
       "share_pct": 13.3
     },
@@ -54,11 +54,11 @@
       "vendor": "Anchor / Spotify",
       "pull_count": 98,
       "show_count": 46,
-      "share_pct": 11.3
+      "share_pct": 11.2
     },
     {
       "vendor": "ART19 (Amazon/Wondery)",
-      "pull_count": 87,
+      "pull_count": 88,
       "show_count": 35,
       "share_pct": 10.1
     },
@@ -66,13 +66,13 @@
       "vendor": "Omny / Triton Digital",
       "pull_count": 50,
       "show_count": 26,
-      "share_pct": 5.8
+      "share_pct": 5.7
     },
     {
       "vendor": "Libsyn / AdvertiseCast",
       "pull_count": 36,
       "show_count": 15,
-      "share_pct": 4.2
+      "share_pct": 4.1
     },
     {
       "vendor": "Audioboom",
@@ -84,13 +84,13 @@
       "vendor": "Spreaker / iHeart",
       "pull_count": 29,
       "show_count": 10,
-      "share_pct": 3.4
+      "share_pct": 3.3
     },
     {
       "vendor": "Buzzsprout",
-      "pull_count": 26,
+      "pull_count": 28,
       "show_count": 11,
-      "share_pct": 3.0
+      "share_pct": 3.2
     },
     {
       "vendor": "PRX / Dovetail",
@@ -108,25 +108,25 @@
       "vendor": "Acast",
       "pull_count": 17,
       "show_count": 9,
-      "share_pct": 2.0
+      "share_pct": 1.9
     }
   ],
   "tracker_breakdown": [
     {
       "tracker": "Podtrac",
-      "pull_count": 332
+      "pull_count": 334
     },
     {
       "tracker": "Podscribe",
-      "pull_count": 287
+      "pull_count": 288
     },
     {
       "tracker": "Magellan AI",
-      "pull_count": 226
+      "pull_count": 227
     },
     {
       "tracker": "Podsights (Spotify)",
-      "pull_count": 149
+      "pull_count": 150
     },
     {
       "tracker": "Swap.fm",
@@ -134,7 +134,7 @@
     },
     {
       "tracker": "Claritas",
-      "pull_count": 69
+      "pull_count": 70
     },
     {
       "tracker": "OP3",
@@ -1548,6 +1548,59 @@
       "dynamic_splice_confirmed": false,
       "audio_clip_path": "audio/podcasts/076b8a0cada5f9ae8a7be60e3c65c0b3e8ddaad40ac2df5b5fbae8b4861aa8fe.mp3",
       "audio_clip_sha256": "076b8a0cada5f9ae8a7be60e3c65c0b3e8ddaad40ac2df5b5fbae8b4861aa8fe",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_3f64e2b16fea6e",
+      "observed_utc": "2026-12-24T10:20:35Z",
+      "show_id": "apple:1746567248",
+      "show_name": "Smologies with Alie Ward",
+      "artist": "Alie Ward",
+      "audience_tier": "direct_kids",
+      "apple_chart_rank": 68,
+      "primary_genre": "Education for Kids",
+      "episode_title": "CHEESE with Kyra James",
+      "slot": "pre_roll",
+      "start_s": 30,
+      "end_s": 60,
+      "advertiser": "Addy",
+      "product_or_service": "Prescription medicine for women with hypoactive low sexual desire disorder",
+      "ad_type": "dai_commercial",
+      "category": "pharma_telehealth",
+      "category_label": "Pharma & Telehealth",
+      "child_appropriateness": "high_harm_adult",
+      "appropriateness_label": "High-Harm Adult Product",
+      "promo_code": "",
+      "url_mentioned": "",
+      "confidence": 1.0,
+      "evidence_quote": "Addy is a prescription medicine for women under 65 with hypoactive low sexual desire disorder",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "paired_splice_diff",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Paired Splice Diff",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Simplecast (SiriusXM)"
+      ],
+      "tracker_vendors": [
+        "Podtrac"
+      ],
+      "hop_hosts": [
+        "dts.podtrac.com",
+        "stitcher.simplecastaudio.com",
+        "stitcher.simplecastaudio.com"
+      ],
+      "dynamic_splice_confirmed": true,
+      "audio_clip_path": "audio/podcasts/f2b42d80215e7f45f39295be41b17f820b1ba89c87d81ed1aa127b5f15d2bee4.mp3",
+      "audio_clip_sha256": "f2b42d80215e7f45f39295be41b17f820b1ba89c87d81ed1aa127b5f15d2bee4",
       "audio_clip_duration_s": 30,
       "egress_geo": "Colorado residential"
     },
@@ -12319,6 +12372,59 @@
       "dynamic_splice_confirmed": false,
       "audio_clip_path": "audio/podcasts/7ddd8c54a370cbbc9a5e438ee52c03b296d1e3112e4a584ee8ea266e4a011527.mp3",
       "audio_clip_sha256": "7ddd8c54a370cbbc9a5e438ee52c03b296d1e3112e4a584ee8ea266e4a011527",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_24d7106548ccf1",
+      "observed_utc": "2026-12-24T10:20:35Z",
+      "show_id": "apple:1746567248",
+      "show_name": "Smologies with Alie Ward",
+      "artist": "Alie Ward",
+      "audience_tier": "direct_kids",
+      "apple_chart_rank": 68,
+      "primary_genre": "Education for Kids",
+      "episode_title": "CHEESE with Kyra James",
+      "slot": "pre_roll",
+      "start_s": 0,
+      "end_s": 30,
+      "advertiser": "USAA",
+      "product_or_service": "Auto Insurance",
+      "ad_type": "dai_commercial",
+      "category": "finance_banking",
+      "category_label": "Banking & Investing",
+      "child_appropriateness": "adult_general",
+      "appropriateness_label": "Parent / Adult Sponsor (Non-Restricted)",
+      "promo_code": "",
+      "url_mentioned": "USAA.com/autoquote",
+      "confidence": 1.0,
+      "evidence_quote": "Members who switched to USAA Auto Insurance saved an average of $80 a month.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "paired_splice_diff",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Paired Splice Diff",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Simplecast (SiriusXM)"
+      ],
+      "tracker_vendors": [
+        "Podtrac"
+      ],
+      "hop_hosts": [
+        "dts.podtrac.com",
+        "stitcher.simplecastaudio.com",
+        "stitcher.simplecastaudio.com"
+      ],
+      "dynamic_splice_confirmed": true,
+      "audio_clip_path": "audio/podcasts/2a892c90997638734fb586dc0341f364320e39856e41d33302a7e008a673be21.mp3",
+      "audio_clip_sha256": "2a892c90997638734fb586dc0341f364320e39856e41d33302a7e008a673be21",
       "audio_clip_duration_s": 30,
       "egress_geo": "Colorado residential"
     },
@@ -38504,6 +38610,64 @@
       "audio_clip_sha256": "b0afc10aaf2bf12b25f846ec7f76d0e4735ec8d089c887a3cdb9bf6508765d57",
       "audio_clip_duration_s": 30,
       "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_4a50dc7c02fcc3",
+      "observed_utc": "2026-12-24T10:20:25Z",
+      "show_id": "apple:719585944",
+      "show_name": "Story Pirates",
+      "artist": "Story Pirates",
+      "audience_tier": "direct_kids",
+      "apple_chart_rank": 6,
+      "primary_genre": "Kids & Family",
+      "episode_title": "Contagious",
+      "slot": "mid_roll",
+      "start_s": 150,
+      "end_s": 180,
+      "advertiser": "Ernesta",
+      "product_or_service": "Custom sized rugs",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "ernesta.com",
+      "confidence": 0.95,
+      "evidence_quote": "Visit Ernesta dot com to explore Ernesta's full range of custom sized rugs",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "paired_splice_diff"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Paired Splice Diff"
+      ],
+      "dai_vendors": [
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Podtrac",
+        "Podsights (Spotify)",
+        "Claritas",
+        "Podscribe",
+        "Magellan AI"
+      ],
+      "hop_hosts": [
+        "www.podtrac.com",
+        "pdst.fm",
+        "claritaspod.com",
+        "pscrb.fm",
+        "mgln.ai",
+        "traffic.megaphone.fm"
+      ],
+      "dynamic_splice_confirmed": true,
+      "audio_clip_path": "audio/podcasts/302dcafbd45a8d7e691669589e841092907616c7c4d8a28a2cf11005a5b03c11.mp3",
+      "audio_clip_sha256": "302dcafbd45a8d7e691669589e841092907616c7c4d8a28a2cf11005a5b03c11",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
     }
   ],
   "shows_ledger": [
@@ -38679,6 +38843,30 @@
       "ads_verified_count": 9,
       "high_harm_count": 1,
       "last_pulled_utc": "2026-12-19T04:05:19Z",
+      "status": "audited"
+    },
+    {
+      "show_id": "apple:1746567248",
+      "apple_chart_rank": 68,
+      "name": "Smologies with Alie Ward",
+      "artist": "Alie Ward",
+      "audience_tier": "direct_kids",
+      "primary_genre": "Education for Kids",
+      "feed_host": "feeds.simplecast.com",
+      "pulls_count": 5,
+      "episodes_transcribed": 5,
+      "dai_vendors": [
+        "Simplecast (SiriusXM)"
+      ],
+      "tracker_vendors": [
+        "Podtrac"
+      ],
+      "hop_count_max": 3,
+      "dynamic_splice_confirmed": true,
+      "ads_txt_found": true,
+      "ads_verified_count": 7,
+      "high_harm_count": 1,
+      "last_pulled_utc": "2026-12-24T10:20:35Z",
       "status": "audited"
     },
     {
@@ -39563,6 +39751,34 @@
       "status": "audited"
     },
     {
+      "show_id": "apple:719585944",
+      "apple_chart_rank": 6,
+      "name": "Story Pirates",
+      "artist": "Story Pirates",
+      "audience_tier": "direct_kids",
+      "primary_genre": "Kids & Family",
+      "feed_host": "feeds.megaphone.fm",
+      "pulls_count": 4,
+      "episodes_transcribed": 4,
+      "dai_vendors": [
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Podtrac",
+        "Podsights (Spotify)",
+        "Claritas",
+        "Podscribe",
+        "Magellan AI"
+      ],
+      "hop_count_max": 7,
+      "dynamic_splice_confirmed": true,
+      "ads_txt_found": false,
+      "ads_verified_count": 5,
+      "high_harm_count": 0,
+      "last_pulled_utc": "2026-12-24T10:20:25Z",
+      "status": "audited"
+    },
+    {
       "show_id": "apple:1481239682",
       "apple_chart_rank": 21,
       "name": "12 Hour Sound Machines for Sleep (no loops or fades)",
@@ -39604,30 +39820,6 @@
       "ads_verified_count": 5,
       "high_harm_count": 0,
       "last_pulled_utc": "2026-12-19T01:25:39Z",
-      "status": "audited"
-    },
-    {
-      "show_id": "apple:1746567248",
-      "apple_chart_rank": 68,
-      "name": "Smologies with Alie Ward",
-      "artist": "Alie Ward",
-      "audience_tier": "direct_kids",
-      "primary_genre": "Education for Kids",
-      "feed_host": "feeds.simplecast.com",
-      "pulls_count": 4,
-      "episodes_transcribed": 4,
-      "dai_vendors": [
-        "Simplecast (SiriusXM)"
-      ],
-      "tracker_vendors": [
-        "Podtrac"
-      ],
-      "hop_count_max": 3,
-      "dynamic_splice_confirmed": false,
-      "ads_txt_found": true,
-      "ads_verified_count": 5,
-      "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-18T19:42:36Z",
       "status": "audited"
     },
     {
@@ -39979,34 +40171,6 @@
       "ads_verified_count": 5,
       "high_harm_count": 0,
       "last_pulled_utc": "2026-12-20T07:33:59Z",
-      "status": "audited"
-    },
-    {
-      "show_id": "apple:719585944",
-      "apple_chart_rank": 6,
-      "name": "Story Pirates",
-      "artist": "Story Pirates",
-      "audience_tier": "direct_kids",
-      "primary_genre": "Kids & Family",
-      "feed_host": "feeds.megaphone.fm",
-      "pulls_count": 3,
-      "episodes_transcribed": 3,
-      "dai_vendors": [
-        "Megaphone (Spotify)"
-      ],
-      "tracker_vendors": [
-        "Podtrac",
-        "Podsights (Spotify)",
-        "Claritas",
-        "Podscribe",
-        "Magellan AI"
-      ],
-      "hop_count_max": 7,
-      "dynamic_splice_confirmed": true,
-      "ads_txt_found": false,
-      "ads_verified_count": 4,
-      "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-18T19:26:48Z",
       "status": "audited"
     },
     {
@@ -46004,8 +46168,8 @@
       "audience_tier": "direct_kids",
       "primary_genre": "Education for Kids",
       "feed_host": "rss.art19.com",
-      "pulls_count": 2,
-      "episodes_transcribed": 2,
+      "pulls_count": 3,
+      "episodes_transcribed": 3,
       "dai_vendors": [
         "ART19 (Amazon/Wondery)"
       ],
@@ -46015,7 +46179,7 @@
       "ads_txt_found": true,
       "ads_verified_count": 0,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-18T22:13:26Z",
+      "last_pulled_utc": "2026-12-24T10:20:53Z",
       "status": "audited"
     },
     {
@@ -46134,8 +46298,8 @@
       "audience_tier": "direct_kids",
       "primary_genre": "Stories for Kids",
       "feed_host": "feeds.transistor.fm",
-      "pulls_count": 2,
-      "episodes_transcribed": 2,
+      "pulls_count": 4,
+      "episodes_transcribed": 4,
       "dai_vendors": [
         "Transistor"
       ],
@@ -46145,7 +46309,7 @@
       "ads_txt_found": false,
       "ads_verified_count": 0,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-18T22:17:57Z",
+      "last_pulled_utc": "2026-12-24T10:21:51Z",
       "status": "audited"
     },
     {
@@ -46314,8 +46478,8 @@
       "audience_tier": "direct_kids",
       "primary_genre": "Kids & Family",
       "feed_host": "rss.buzzsprout.com",
-      "pulls_count": 2,
-      "episodes_transcribed": 2,
+      "pulls_count": 4,
+      "episodes_transcribed": 4,
       "dai_vendors": [
         "Buzzsprout"
       ],
@@ -46325,7 +46489,7 @@
       "ads_txt_found": false,
       "ads_verified_count": 0,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-18T22:17:58Z",
+      "last_pulled_utc": "2026-12-24T10:21:55Z",
       "status": "audited"
     },
     {
@@ -47798,9 +47962,9 @@
     "scope_note": "KidAdLens audits ranked US Kids & Family podcasts as a strictly isolated third measurement plane. Episodes are pulled over Colorado residential egress, tracing every HTTP redirect hop, DAI server, measurement prefix tracker, and publisher ads.txt file. Audio is transcribed on CPU (Parakeet TDT) and verified on open-weights Dual-GPU models. Nothing here mixes with mobile kids’ app seals or 13+ social captures.",
     "chart_eyebrow": "Podcast Ad-Tech Supply Chain",
     "chart_title": "Dynamic Ad Insertion (DAI) & hosting servers observed across kids’ podcast pulls",
-    "chart_sub": "Share of 865 Colorado episode pulls routed through each DAI or hosting vendor. 50 episodes showed cryptographic byte differences on immediate paired re-pulls, proving server-side dynamic ad insertion.",
+    "chart_sub": "Share of 872 Colorado episode pulls routed through each DAI or hosting vendor. 52 episodes showed cryptographic byte differences on immediate paired re-pulls, proving server-side dynamic ad insertion.",
     "chart_footer": "Source: KidAdLens CU Boulder Kids’ Podcasts DAI Audit (Colorado residential egress). Observed HTTP redirect hops & audio pulls only — no individual listener data.",
-    "cards_empty": "No corroborated commercial audio ad clips have cleared the >=2-plane gate across 383 audited shows and 865 Colorado residential episode pulls (865 transcribed) yet. DAI vendor chains, redirect hops, and paired dynamic-splice proofs are published in the ledger below.",
+    "cards_empty": "No corroborated commercial audio ad clips have cleared the >=2-plane gate across 383 audited shows and 872 Colorado residential episode pulls (872 transcribed) yet. DAI vendor chains, redirect hops, and paired dynamic-splice proofs are published in the ledger below.",
     "zeros_note": "Measured zeros are published explicitly with exact denominators. DAI rotates creatives dynamically across time and geography."
   }
 }
