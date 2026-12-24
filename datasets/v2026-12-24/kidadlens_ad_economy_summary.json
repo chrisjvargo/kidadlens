@@ -1,0 +1,155 @@
+{
+  "schema": "kidadlens-public-dataset/kidadlens_ad_economy_summary/1",
+  "generated_utc": "2026-12-24T00:17:56Z",
+  "privacy_boundary": "No individual impression data are released. Like Pew Research Center's public-use files, KidAdLens withholds raw impression logs, device traces, and personally identifiable records—publishing only verified aggregate app-, creative-, network-, and auction-level datasets ready for independent replication.",
+  "source": "KidAdLens — University of Colorado Boulder (CMDI / APRD)",
+  "license": "CC BY 4.0 (Creative Commons Attribution 4.0 International)",
+  "ethical_use_note": "Attribution required; non-binding academic norm: do not use for child profiling or ad targeting.",
+  "row_count": 15,
+  "fields": [
+    "dimension",
+    "group_label",
+    "child_safe_network",
+    "real_bids_analyzed",
+    "avg_cpm_usd",
+    "median_cpm_usd",
+    "max_cpm_usd"
+  ],
+  "rows": [
+    {
+      "dimension": "ad_network",
+      "group_label": "AdMob",
+      "child_safe_network": false,
+      "real_bids_analyzed": 19,
+      "avg_cpm_usd": 27.97,
+      "median_cpm_usd": 6.98,
+      "max_cpm_usd": 80.07
+    },
+    {
+      "dimension": "ad_network",
+      "group_label": "InMobi",
+      "child_safe_network": false,
+      "real_bids_analyzed": 80,
+      "avg_cpm_usd": 12.05,
+      "median_cpm_usd": 12.05,
+      "max_cpm_usd": 19.68
+    },
+    {
+      "dimension": "ad_network",
+      "group_label": "SuperAwesome",
+      "child_safe_network": true,
+      "real_bids_analyzed": 155,
+      "avg_cpm_usd": 10.72,
+      "median_cpm_usd": 13.87,
+      "max_cpm_usd": 17.33
+    },
+    {
+      "dimension": "ad_network",
+      "group_label": "Liftoff (Vungle)",
+      "child_safe_network": false,
+      "real_bids_analyzed": 158,
+      "avg_cpm_usd": 9.98,
+      "median_cpm_usd": 9.27,
+      "max_cpm_usd": 21.02
+    },
+    {
+      "dimension": "ad_network",
+      "group_label": "Fyber",
+      "child_safe_network": false,
+      "real_bids_analyzed": 103,
+      "avg_cpm_usd": 5.35,
+      "median_cpm_usd": 5.19,
+      "max_cpm_usd": 8.23
+    },
+    {
+      "dimension": "ad_network",
+      "group_label": "UnityAds",
+      "child_safe_network": false,
+      "real_bids_analyzed": 203,
+      "avg_cpm_usd": 3.84,
+      "median_cpm_usd": 2.9,
+      "max_cpm_usd": 9.38
+    },
+    {
+      "dimension": "ad_network",
+      "group_label": "AppLovin Exchange",
+      "child_safe_network": false,
+      "real_bids_analyzed": 77,
+      "avg_cpm_usd": 1.94,
+      "median_cpm_usd": 0.3,
+      "max_cpm_usd": 30.62
+    },
+    {
+      "dimension": "ad_network",
+      "group_label": "BidMachine",
+      "child_safe_network": false,
+      "real_bids_analyzed": 109,
+      "avg_cpm_usd": 1.13,
+      "median_cpm_usd": 0.84,
+      "max_cpm_usd": 15.06
+    },
+    {
+      "dimension": "ad_network",
+      "group_label": "Mintegral",
+      "child_safe_network": false,
+      "real_bids_analyzed": 118,
+      "avg_cpm_usd": 0.88,
+      "median_cpm_usd": 0.69,
+      "max_cpm_usd": 1.69
+    },
+    {
+      "dimension": "ad_network",
+      "group_label": "Other / Small-Sample Networks (<3 bids)",
+      "child_safe_network": false,
+      "real_bids_analyzed": 2,
+      "avg_cpm_usd": "",
+      "median_cpm_usd": "",
+      "max_cpm_usd": ""
+    },
+    {
+      "dimension": "ad_format",
+      "group_label": "Between-Level Full-Screen Break",
+      "child_safe_network": "",
+      "real_bids_analyzed": 200,
+      "avg_cpm_usd": 8.85,
+      "median_cpm_usd": 2.53,
+      "max_cpm_usd": 23.23
+    },
+    {
+      "dimension": "ad_format",
+      "group_label": "Full-Screen Rewarded Video",
+      "child_safe_network": "",
+      "real_bids_analyzed": 804,
+      "avg_cpm_usd": 5.82,
+      "median_cpm_usd": 4.95,
+      "max_cpm_usd": 80.07
+    },
+    {
+      "dimension": "ad_format",
+      "group_label": "Small Strip Banner (320×50)",
+      "child_safe_network": "",
+      "real_bids_analyzed": 20,
+      "avg_cpm_usd": 0.16,
+      "median_cpm_usd": 0.05,
+      "max_cpm_usd": 1.68
+    },
+    {
+      "dimension": "benchmark_summary",
+      "group_label": "Overall Measured Real Bids (Waterfall Floors Excluded)",
+      "child_safe_network": "",
+      "real_bids_analyzed": 1024,
+      "avg_cpm_usd": 6.3,
+      "median_cpm_usd": 4.57,
+      "max_cpm_usd": ""
+    },
+    {
+      "dimension": "benchmark_summary",
+      "group_label": "Gambling Open-Exchange Subsample (n=15; excl. n=4 Sezzle loan bids; full verified gambling ledger: n=383 priced bids, $6.82 mean / $1.24 median)",
+      "child_safe_network": false,
+      "real_bids_analyzed": 15,
+      "avg_cpm_usd": 0.76,
+      "median_cpm_usd": "",
+      "max_cpm_usd": ""
+    }
+  ]
+}

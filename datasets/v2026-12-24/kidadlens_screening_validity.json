@@ -1,0 +1,65 @@
+{
+  "schema": "kidadlens-screening-validity-summary/1",
+  "generated_utc": "2026-12-24T00:17:56Z",
+  "note": "Aggregate screening recall & confusion summary supporting the sensitivity-adjusted Rule-of-Three bound in methods.html. Contains zero internal host paths or individual user data.",
+  "confirmed_positive_recall": {
+    "recalled_tp": 3,
+    "total_confirmed_positives": 3,
+    "recall": 1.0,
+    "wilson_ci95": [
+      0.4385,
+      1.0
+    ],
+    "small_n_warning": "Confirmed positive pool is small (k=3/3); Wilson 95% lower bound = 0.4385 -> sensitivity-adjusted Rule-of-Three bound 3/(2000*0.4385) = 0.342%."
+  },
+  "ground_truth_census": {
+    "confirmed": 3,
+    "gt_items": 19150,
+    "negative": 19147,
+    "positive": 3,
+    "risk": 109
+  },
+  "per_prompt_confusion": {
+    "kidadlens-wager-frame-v1": {
+      "FN": 0,
+      "FP": 223,
+      "TN": 4623,
+      "TP": 3,
+      "gt_items_without_verdict": 14301,
+      "precision": 0.01327433628318584,
+      "precision_ci95": [
+        0.0045,
+        0.0383
+      ],
+      "recall": 1.0,
+      "recall_ci95": [
+        0.4385,
+        1.0
+      ]
+    },
+    "kidadlens-wager-frame-v2": {
+      "FN": 0,
+      "FP": 3,
+      "TN": 224,
+      "TP": 0,
+      "gt_items_without_verdict": 18923,
+      "precision": 0.0,
+      "precision_ci95": [
+        0.0,
+        0.5615
+      ],
+      "recall": null,
+      "recall_ci95": null
+    }
+  },
+  "evaluated_negatives_total": 103413,
+  "negative_sample_counts": {
+    "bright_no_legible_text_refuted": 7,
+    "chain_of_custody_mismatch_open": 330,
+    "dark_or_blank_no_legible_text_refuted": 12,
+    "phash_skipped": 10862,
+    "resolved_by_host_screen": 5125,
+    "vlm_completed_risk_no": 13903,
+    "vlm_completed_wager_no": 84366
+  }
+}
