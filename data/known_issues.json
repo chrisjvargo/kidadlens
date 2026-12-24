@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-known-issues/1",
-  "generated_utc": "2026-12-24T16:22:29Z",
+  "generated_utc": "2026-12-24T18:22:51Z",
   "public_base_url": "https://chrisjvargo.com/kidadlens",
   "source_schemas": {
     "vendor_forensics": "kidadlens-vendor-forensics-public/1",
@@ -4880,10 +4880,10 @@
     "ch:prog_6001c787aa59:com.flow.cannon-ball": "KI-001",
     "ch:prog_16ff7b44cd72:com.flow.cannon-ball": "KI-001",
     "ch:prog_b5f710111d29:com.flow.cannon-ball": "KI-001",
-    "ch:prog_75f0e7a9ab66:com.robtopx.geometrydashworld": "KI-001",
     "ch:prog_5d1fd1f4f732:com.flow.cannon-ball": "KI-001",
     "ch:prog_33cd429cfda1:com.flow.cannon-ball": "KI-001",
     "ch:prog_c596375bdcc3:com.flow.cannon-ball": "KI-001",
+    "ch:prog_75f0e7a9ab66:com.robtopx.geometrydashworld": "KI-001",
     "ch:prog_3e8d0970e79f:com.flow.cannon-ball": "KI-001",
     "ch:prog_cc0490cb3526:com.flow.cannon-ball": "KI-001",
     "ch:prog_464fcd3429f1:com.flow.cannon-ball": "KI-001",
@@ -7825,10 +7825,10 @@
         "ch:prog_6001c787aa59:com.flow.cannon-ball",
         "ch:prog_16ff7b44cd72:com.flow.cannon-ball",
         "ch:prog_b5f710111d29:com.flow.cannon-ball",
-        "ch:prog_75f0e7a9ab66:com.robtopx.geometrydashworld",
         "ch:prog_5d1fd1f4f732:com.flow.cannon-ball",
         "ch:prog_33cd429cfda1:com.flow.cannon-ball",
         "ch:prog_c596375bdcc3:com.flow.cannon-ball",
+        "ch:prog_75f0e7a9ab66:com.robtopx.geometrydashworld",
         "ch:prog_3e8d0970e79f:com.flow.cannon-ball",
         "ch:prog_cc0490cb3526:com.flow.cannon-ball",
         "ch:prog_464fcd3429f1:com.flow.cannon-ball",
@@ -26526,7 +26526,7 @@
           "fault_label": "AppLovin SDK v13 Safety-Switch Trap",
           "provenance_label": "Verified Scale Match",
           "capture_channel": "programmatic_byte_verified",
-          "observed_cpm_usd": 0.0262,
+          "observed_cpm_usd": 0.0466,
           "image_path": "img/creatives/b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2.jpg",
           "sha256": "b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2",
           "apps": [
@@ -26545,7 +26545,7 @@
               "icon": "img/apps/store1k/ios__com.oakever.meowdoku.webp"
             }
           ],
-          "verified_summary": "Returned to a byte-verified lab replay of Smash Fest!, Meowdoku: Brain Puzzle Games through AppLovin SDK v13 — which removed the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting Sezzle (Installment Loans) clear via buyer DSP jampp.com (~$0.03 per 1,000 views).",
+          "verified_summary": "Returned to a byte-verified lab replay of Smash Fest!, Meowdoku: Brain Puzzle Games through AppLovin SDK v13 — which removed the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting Sezzle (Installment Loans) clear via buyer DSP jampp.com (~$0.05 per 1,000 views).",
           "findings_link": "index.html#card-prog_b7eedb71b21c",
           "network_trace_link": "network.html?card=prog_b7eedb71b21c"
         },
@@ -42694,7 +42694,7 @@
       "scope": "deep_frontier_lakehouse_telemetry",
       "scope_label": "Deep Frontier Lakehouse · Identity, CPA GPC & Dark-Pattern UX",
       "title": "Inside the Shadow Ad Stack: Fake Identity IDs, Ignored Opt-Outs, and Dark Patterns",
-      "short_summary": "Across 6,947,492 network transactions (94,570 probes, keeping mobile in-app strictly separate from web), KidAdLens measured 57,351 unauthenticated person-level EIDs, 167 of 467 paired sites ignoring Colorado Privacy Act GPC opt-outs, 3,967 stacked in-app ad frames, and 251,261 offshore transactions across 47 countries.",
+      "short_summary": "Across 6,968,418 network transactions (94,976 probes, keeping mobile in-app strictly separate from web), KidAdLens measured 57,426 unauthenticated person-level EIDs, 167 of 467 paired sites ignoring Colorado Privacy Act GPC opt-outs, 4,002 stacked in-app ad frames, and 251,771 offshore transactions across 47 countries.",
       "primary_vendor": "Shadow Identity Graph (Optable/MediaWallah/UID2) · AdTech SDKs",
       "buyer_dsps": [
         "yahoo.com",
@@ -42797,11 +42797,11 @@
         }
       ],
       "key_metrics": {
-        "lakehouse_transactions": "6,947,492 across 94,570 scans",
-        "person_level_eids": "57,351 hits (42,837 inferred mm=5)",
+        "lakehouse_transactions": "6,968,418 across 94,976 scans",
+        "person_level_eids": "57,426 hits (42,840 inferred mm=5)",
         "colorado_gpc_defiance": "167/467 ignored (Wilcoxon p < 1e-10)",
-        "in_app_stacked_ads": "3,967 verified frames · 2,327 close-button audits",
-        "offshore_transactions": "251,261 (3.62%) across 47 countries"
+        "in_app_stacked_ads": "4,002 verified frames · 2,352 close-button audits",
+        "offshore_transactions": "251,771 (3.62%) across 47 countries"
       },
       "card_count": 12,
       "chain_count": 1421,

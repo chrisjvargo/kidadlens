@@ -1,12 +1,12 @@
 {
   "schema": "kidadlens-podcasts-feed/1",
   "isolation": "kids_podcasts_dai_only",
-  "generated_utc": "2026-12-24T16:11:02Z",
+  "generated_utc": "2026-12-24T18:10:46Z",
   "summary": {
     "shows_cataloged": 386,
     "direct_kids_shows": 164,
     "direct_kids_shows_audited": 161,
-    "direct_kids_ads_verified": 185,
+    "direct_kids_ads_verified": 190,
     "direct_kids_high_harm_ads": 1,
     "direct_kids_splices_confirmed": 13,
     "family_co_listen_shows": 222,
@@ -16,14 +16,14 @@
     "co_listen_splices_confirmed": 35,
     "shows_with_splices": 48,
     "shows_audited": 383,
-    "episodes_pulled": 879,
-    "episodes_transcribed": 879,
+    "episodes_pulled": 886,
+    "episodes_transcribed": 886,
     "dai_vendors_seen": 23,
     "tracker_vendors_seen": 9,
     "paired_splices_confirmed": 52,
-    "ads_verified": 736,
+    "ads_verified": 741,
     "high_harm_ads": 27,
-    "unique_advertisers": 360,
+    "unique_advertisers": 362,
     "high_harm_by_category": {
       "gambling": 10,
       "pharma": 9,
@@ -32,41 +32,41 @@
       "mature": 1
     },
     "direct_kids_by_tier": {
-      "child_or_family": 147,
-      "routine_adult": 38
+      "child_or_family": 151,
+      "routine_adult": 39
     },
     "ads_txt_verified_publishers": 59
   },
   "dai_breakdown": [
     {
       "vendor": "Megaphone (Spotify)",
-      "pull_count": 277,
+      "pull_count": 281,
       "show_count": 122,
-      "share_pct": 31.5
+      "share_pct": 31.7
     },
     {
       "vendor": "Simplecast (SiriusXM)",
       "pull_count": 118,
       "show_count": 56,
-      "share_pct": 13.4
+      "share_pct": 13.3
     },
     {
       "vendor": "Anchor / Spotify",
-      "pull_count": 98,
+      "pull_count": 99,
       "show_count": 46,
-      "share_pct": 11.1
+      "share_pct": 11.2
     },
     {
       "vendor": "ART19 (Amazon/Wondery)",
       "pull_count": 88,
       "show_count": 35,
-      "share_pct": 10.0
+      "share_pct": 9.9
     },
     {
       "vendor": "Omny / Triton Digital",
       "pull_count": 50,
       "show_count": 26,
-      "share_pct": 5.7
+      "share_pct": 5.6
     },
     {
       "vendor": "Libsyn / AdvertiseCast",
@@ -81,16 +81,16 @@
       "share_pct": 3.6
     },
     {
+      "vendor": "Spreaker / iHeart",
+      "pull_count": 31,
+      "show_count": 10,
+      "share_pct": 3.5
+    },
+    {
       "vendor": "Buzzsprout",
       "pull_count": 30,
       "show_count": 11,
       "share_pct": 3.4
-    },
-    {
-      "vendor": "Spreaker / iHeart",
-      "pull_count": 29,
-      "show_count": 10,
-      "share_pct": 3.3
     },
     {
       "vendor": "PRX / Dovetail",
@@ -114,7 +114,7 @@
   "tracker_breakdown": [
     {
       "tracker": "Podtrac",
-      "pull_count": 337
+      "pull_count": 340
     },
     {
       "tracker": "Podscribe",
@@ -122,15 +122,15 @@
     },
     {
       "tracker": "Magellan AI",
-      "pull_count": 230
+      "pull_count": 231
     },
     {
       "tracker": "Podsights (Spotify)",
-      "pull_count": 152
+      "pull_count": 155
     },
     {
       "tracker": "Swap.fm",
-      "pull_count": 112
+      "pull_count": 113
     },
     {
       "tracker": "Claritas",
@@ -12531,6 +12531,58 @@
       "dynamic_splice_confirmed": false,
       "audio_clip_path": "audio/podcasts/60d5a09c5a945ff6816c2681e9144a2eb5770c0e45aa877a90c9714a2e25482f.mp3",
       "audio_clip_sha256": "60d5a09c5a945ff6816c2681e9144a2eb5770c0e45aa877a90c9714a2e25482f",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_2e26a214de31c2",
+      "observed_utc": "2026-12-24T16:21:42Z",
+      "show_id": "apple:1896805104",
+      "show_name": "Bobbsey Twins on the Deep Blue Sea",
+      "artist": "Laura Lee Hope",
+      "audience_tier": "direct_kids",
+      "apple_chart_rank": null,
+      "primary_genre": "Books",
+      "episode_title": "Dutch Twins - Lucy Fitch Perkins",
+      "slot": "mid_roll",
+      "start_s": 60,
+      "end_s": 90,
+      "advertiser": "McDonald Mazza",
+      "product_or_service": "Legal services",
+      "ad_type": "dai_commercial",
+      "category": "finance_banking",
+      "category_label": "Banking & Investing",
+      "child_appropriateness": "adult_general",
+      "appropriateness_label": "Parent / Adult Sponsor (Non-Restricted)",
+      "promo_code": "",
+      "url_mentioned": "",
+      "confidence": 0.95,
+      "evidence_quote": "Convenient locations in Littleton, Longmont, and Lakewood, we're committed to delivering exceptional experience from start to finish.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Spreaker / iHeart"
+      ],
+      "tracker_vendors": [
+        "Podtrac"
+      ],
+      "hop_hosts": [
+        "dts.podtrac.com",
+        "api.spreaker.com",
+        "d1bxy2pveef3fq.cloudfront.net",
+        "d1bxy2pveef3fq.cloudfront.net"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/bc8594040e1ee855c39d747d5b9d3a7ca504a0f781e24a6bec6529e6840f3ed4.mp3",
+      "audio_clip_sha256": "bc8594040e1ee855c39d747d5b9d3a7ca504a0f781e24a6bec6529e6840f3ed4",
       "audio_clip_duration_s": 30,
       "egress_geo": "Colorado residential"
     },
@@ -38774,6 +38826,208 @@
       "audio_clip_sha256": "302dcafbd45a8d7e691669589e841092907616c7c4d8a28a2cf11005a5b03c11",
       "audio_clip_duration_s": 30,
       "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_0467ebaae62ac8",
+      "observed_utc": "2026-12-24T16:21:08Z",
+      "show_id": "apple:1533072212",
+      "show_name": "Super Great Kids' Stories",
+      "artist": "Wardour Studios",
+      "audience_tier": "direct_kids",
+      "apple_chart_rank": 26,
+      "primary_genre": "Stories for Kids",
+      "episode_title": "Moonlight Magic",
+      "slot": "mid_roll",
+      "start_s": 60,
+      "end_s": 90,
+      "advertiser": "Super Great Kids' Stories",
+      "product_or_service": "Super Great Kids' Stories book",
+      "ad_type": "host_read_sponsor",
+      "category": "kids_family_brand",
+      "category_label": "Kids & Family Brands",
+      "child_appropriateness": "child_directed",
+      "appropriateness_label": "Child-Directed",
+      "promo_code": "",
+      "url_mentioned": "",
+      "confidence": 0.95,
+      "evidence_quote": "Or it's available online and in bookshops. Happy reading.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip"
+      ],
+      "dai_vendors": [
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Podsights (Spotify)"
+      ],
+      "hop_hosts": [
+        "pdst.fm",
+        "traffic.megaphone.fm",
+        "dcs-cached.megaphone.fm"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/f673ac3fa4b0b4d13cfce1bbbf60a715a6a7b3f7bcfec0f5e5dea5c2dbe0f408.mp3",
+      "audio_clip_sha256": "f673ac3fa4b0b4d13cfce1bbbf60a715a6a7b3f7bcfec0f5e5dea5c2dbe0f408",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_e8592248c43967",
+      "observed_utc": "2026-12-24T16:21:08Z",
+      "show_id": "apple:1533072212",
+      "show_name": "Super Great Kids' Stories",
+      "artist": "Wardour Studios",
+      "audience_tier": "direct_kids",
+      "apple_chart_rank": 26,
+      "primary_genre": "Stories for Kids",
+      "episode_title": "Moonlight Magic",
+      "slot": "pre_roll",
+      "start_s": 30,
+      "end_s": 60,
+      "advertiser": "Super Great Kids Stories",
+      "product_or_service": "Super Great Kids Stories book",
+      "ad_type": "host_read_sponsor",
+      "category": "kids_family_brand",
+      "category_label": "Kids & Family Brands",
+      "child_appropriateness": "child_directed",
+      "appropriateness_label": "Child-Directed",
+      "promo_code": "",
+      "url_mentioned": "supergreatkidsstories.com",
+      "confidence": 0.95,
+      "evidence_quote": "Then buy our super great kids stories book. Book open. Story jump. Out.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip"
+      ],
+      "dai_vendors": [
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Podsights (Spotify)"
+      ],
+      "hop_hosts": [
+        "pdst.fm",
+        "traffic.megaphone.fm",
+        "dcs-cached.megaphone.fm"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/e18d07e8220b60277d9014fb2da20679c6a830d3d9046d2b09031d47a3f62d3b.mp3",
+      "audio_clip_sha256": "e18d07e8220b60277d9014fb2da20679c6a830d3d9046d2b09031d47a3f62d3b",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_0b57f9b4161556",
+      "observed_utc": "2026-12-24T16:21:42Z",
+      "show_id": "apple:1896805104",
+      "show_name": "Bobbsey Twins on the Deep Blue Sea",
+      "artist": "Laura Lee Hope",
+      "audience_tier": "direct_kids",
+      "apple_chart_rank": null,
+      "primary_genre": "Books",
+      "episode_title": "Dutch Twins - Lucy Fitch Perkins",
+      "slot": "pre_roll",
+      "start_s": 30,
+      "end_s": 60,
+      "advertiser": "McDonald Mazda",
+      "product_or_service": "Automobiles (CX-50, CX-5, CX-90)",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "",
+      "confidence": 0.95,
+      "evidence_quote": "T Powers here with McDonald Mazda. Colorado, when it comes to your family safety",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Spreaker / iHeart"
+      ],
+      "tracker_vendors": [
+        "Podtrac"
+      ],
+      "hop_hosts": [
+        "dts.podtrac.com",
+        "api.spreaker.com",
+        "d1bxy2pveef3fq.cloudfront.net",
+        "d1bxy2pveef3fq.cloudfront.net"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/4c8a51fa677bd3ada99f8cbfd14dbc0885f2127e6fec845f8d07f3ad87652eff.mp3",
+      "audio_clip_sha256": "4c8a51fa677bd3ada99f8cbfd14dbc0885f2127e6fec845f8d07f3ad87652eff",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_1a54db15d47615",
+      "observed_utc": "2026-12-24T16:22:21Z",
+      "show_id": "apple:1896805104",
+      "show_name": "Bobbsey Twins on the Deep Blue Sea",
+      "artist": "Laura Lee Hope",
+      "audience_tier": "direct_kids",
+      "apple_chart_rank": null,
+      "primary_genre": "Books",
+      "episode_title": "Bobbsey Twins at Cedar Camp-Laura Lee Hope",
+      "slot": "pre_roll",
+      "start_s": 0,
+      "end_s": 30,
+      "advertiser": "CollegeInvest",
+      "product_or_service": "College savings account with matching funds",
+      "ad_type": "dai_commercial",
+      "category": "finance_banking",
+      "category_label": "Banking & Investing",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "Colorado First Step.org",
+      "confidence": 0.95,
+      "evidence_quote": "First Step by CollegeInvest gives every Colorado child a free $121 gift to their College Invest savings account",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Spreaker / iHeart"
+      ],
+      "tracker_vendors": [
+        "Podtrac"
+      ],
+      "hop_hosts": [
+        "dts.podtrac.com",
+        "api.spreaker.com",
+        "d1bxy2pveef3fq.cloudfront.net",
+        "d1bxy2pveef3fq.cloudfront.net"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/29dce527153602b6c40191fbaf940a1c69f7e5a9307bb62563d88ecb0da0ed1d.mp3",
+      "audio_clip_sha256": "29dce527153602b6c40191fbaf940a1c69f7e5a9307bb62563d88ecb0da0ed1d",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
     }
   ],
   "shows_ledger": [
@@ -39510,6 +39764,30 @@
       "status": "audited"
     },
     {
+      "show_id": "apple:1896805104",
+      "apple_chart_rank": null,
+      "name": "Bobbsey Twins on the Deep Blue Sea",
+      "artist": "Laura Lee Hope",
+      "audience_tier": "direct_kids",
+      "primary_genre": "Books",
+      "feed_host": "www.spreaker.com",
+      "pulls_count": 4,
+      "episodes_transcribed": 4,
+      "dai_vendors": [
+        "Spreaker / iHeart"
+      ],
+      "tracker_vendors": [
+        "Podtrac"
+      ],
+      "hop_count_max": 4,
+      "dynamic_splice_confirmed": false,
+      "ads_txt_found": true,
+      "ads_verified_count": 8,
+      "high_harm_count": 0,
+      "last_pulled_utc": "2026-12-24T16:22:21Z",
+      "status": "audited"
+    },
+    {
       "show_id": "apple:1156592336",
       "apple_chart_rank": null,
       "name": "The Chuck ToddCast",
@@ -39999,30 +40277,6 @@
       "ads_verified_count": 5,
       "high_harm_count": 0,
       "last_pulled_utc": "2026-12-23T16:23:08Z",
-      "status": "audited"
-    },
-    {
-      "show_id": "apple:1896805104",
-      "apple_chart_rank": null,
-      "name": "Bobbsey Twins on the Deep Blue Sea",
-      "artist": "Laura Lee Hope",
-      "audience_tier": "direct_kids",
-      "primary_genre": "Books",
-      "feed_host": "www.spreaker.com",
-      "pulls_count": 2,
-      "episodes_transcribed": 2,
-      "dai_vendors": [
-        "Spreaker / iHeart"
-      ],
-      "tracker_vendors": [
-        "Podtrac"
-      ],
-      "hop_count_max": 4,
-      "dynamic_splice_confirmed": false,
-      "ads_txt_found": true,
-      "ads_verified_count": 5,
-      "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-18T22:21:23Z",
       "status": "audited"
     },
     {
@@ -40548,6 +40802,30 @@
       "ads_verified_count": 4,
       "high_harm_count": 0,
       "last_pulled_utc": "2026-12-22T13:25:17Z",
+      "status": "audited"
+    },
+    {
+      "show_id": "apple:1533072212",
+      "apple_chart_rank": 26,
+      "name": "Super Great Kids' Stories",
+      "artist": "Wardour Studios",
+      "audience_tier": "direct_kids",
+      "primary_genre": "Stories for Kids",
+      "feed_host": "feeds.megaphone.fm",
+      "pulls_count": 5,
+      "episodes_transcribed": 5,
+      "dai_vendors": [
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Podsights (Spotify)"
+      ],
+      "hop_count_max": 3,
+      "dynamic_splice_confirmed": false,
+      "ads_txt_found": false,
+      "ads_verified_count": 4,
+      "high_harm_count": 0,
+      "last_pulled_utc": "2026-12-24T16:22:04Z",
       "status": "audited"
     },
     {
@@ -42205,30 +42483,6 @@
       "ads_verified_count": 2,
       "high_harm_count": 0,
       "last_pulled_utc": "2026-12-24T13:22:31Z",
-      "status": "audited"
-    },
-    {
-      "show_id": "apple:1533072212",
-      "apple_chart_rank": 26,
-      "name": "Super Great Kids' Stories",
-      "artist": "Wardour Studios",
-      "audience_tier": "direct_kids",
-      "primary_genre": "Stories for Kids",
-      "feed_host": "feeds.megaphone.fm",
-      "pulls_count": 3,
-      "episodes_transcribed": 3,
-      "dai_vendors": [
-        "Megaphone (Spotify)"
-      ],
-      "tracker_vendors": [
-        "Podsights (Spotify)"
-      ],
-      "hop_count_max": 3,
-      "dynamic_splice_confirmed": false,
-      "ads_txt_found": false,
-      "ads_verified_count": 2,
-      "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-18T19:37:53Z",
       "status": "audited"
     },
     {
@@ -45690,8 +45944,8 @@
       "audience_tier": "direct_kids",
       "primary_genre": "Stories for Kids",
       "feed_host": "anchor.fm",
-      "pulls_count": 2,
-      "episodes_transcribed": 2,
+      "pulls_count": 3,
+      "episodes_transcribed": 3,
       "dai_vendors": [
         "Anchor / Spotify"
       ],
@@ -45701,7 +45955,7 @@
       "ads_txt_found": false,
       "ads_verified_count": 0,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-18T22:10:45Z",
+      "last_pulled_utc": "2026-12-24T16:21:20Z",
       "status": "audited"
     },
     {
@@ -46651,8 +46905,8 @@
       "audience_tier": "direct_kids",
       "primary_genre": "Stories for Kids",
       "feed_host": "feeds.megaphone.fm",
-      "pulls_count": 1,
-      "episodes_transcribed": 1,
+      "pulls_count": 2,
+      "episodes_transcribed": 2,
       "dai_vendors": [
         "Megaphone (Spotify)"
       ],
@@ -46662,7 +46916,7 @@
       "ads_txt_found": false,
       "ads_verified_count": 0,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-18T22:21:35Z",
+      "last_pulled_utc": "2026-12-24T16:21:44Z",
       "status": "audited"
     },
     {
@@ -47425,8 +47679,8 @@
       "audience_tier": "direct_kids",
       "primary_genre": "Education for Kids",
       "feed_host": "feeds.megaphone.fm",
-      "pulls_count": 1,
-      "episodes_transcribed": 1,
+      "pulls_count": 2,
+      "episodes_transcribed": 2,
       "dai_vendors": [
         "Megaphone (Spotify)"
       ],
@@ -47441,7 +47695,7 @@
       "ads_txt_found": false,
       "ads_verified_count": 0,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-18T22:22:12Z",
+      "last_pulled_utc": "2026-12-24T16:21:49Z",
       "status": "audited"
     },
     {
@@ -48068,9 +48322,9 @@
     "scope_note": "KidAdLens audits ranked US Kids & Family podcasts as a strictly isolated third measurement plane. Episodes are pulled over Colorado residential egress, tracing every HTTP redirect hop, DAI server, measurement prefix tracker, and publisher ads.txt file. Audio is transcribed on CPU (Parakeet TDT) and verified on open-weights Dual-GPU models. Nothing here mixes with mobile kids’ app seals or 13+ social captures.",
     "chart_eyebrow": "Podcast Ad-Tech Supply Chain",
     "chart_title": "Dynamic Ad Insertion (DAI) & hosting servers observed across kids’ podcast pulls",
-    "chart_sub": "Share of 879 Colorado episode pulls routed through each DAI or hosting vendor. 52 episodes showed cryptographic byte differences on immediate paired re-pulls, proving server-side dynamic ad insertion.",
+    "chart_sub": "Share of 886 Colorado episode pulls routed through each DAI or hosting vendor. 52 episodes showed cryptographic byte differences on immediate paired re-pulls, proving server-side dynamic ad insertion.",
     "chart_footer": "Source: KidAdLens CU Boulder Kids’ Podcasts DAI Audit (Colorado residential egress). Observed HTTP redirect hops & audio pulls only — no individual listener data.",
-    "cards_empty": "No corroborated commercial audio ad clips have cleared the >=2-plane gate across 383 audited shows and 879 Colorado residential episode pulls (879 transcribed) yet. DAI vendor chains, redirect hops, and paired dynamic-splice proofs are published in the ledger below.",
+    "cards_empty": "No corroborated commercial audio ad clips have cleared the >=2-plane gate across 383 audited shows and 886 Colorado residential episode pulls (886 transcribed) yet. DAI vendor chains, redirect hops, and paired dynamic-splice proofs are published in the ledger below.",
     "zeros_note": "Measured zeros are published explicitly with exact denominators. DAI rotates creatives dynamically across time and geography."
   }
 }
