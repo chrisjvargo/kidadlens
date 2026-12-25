@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-known-issues/1",
-  "generated_utc": "2026-12-25T20:45:14Z",
+  "generated_utc": "2026-12-25T22:46:31Z",
   "public_base_url": "https://chrisjvargo.com/kidadlens",
   "source_schemas": {
     "vendor_forensics": "kidadlens-vendor-forensics-public/1",
@@ -5323,6 +5323,7 @@
     "ch:prog_c844dc1ae63c:in.playsimple.wordsearch": "KI-001",
     "ch:prog_955b11b64b26:br.com.rodrigokolb.classicdrum": "KI-001",
     "ch:prog_d5f0bc548e78:br.com.rodrigokolb.classicdrum": "KI-001",
+    "ch:prog_c60156b7e6f3:in.playsimple.wordsearch": "KI-001",
     "ch:prog_23b182b71c1e:bubble.shooter.pop.marble.cannon.match.color.three.puzzle.game": "KI-001",
     "ch:prog_7965517d0762:brain.training.games.puzzle.iq.test.logic.memory": "KI-001",
     "ch:prog_8affa1cd162d:brain.training.games.puzzle.iq.test.logic.memory": "KI-001",
@@ -5383,7 +5384,6 @@
     "ch:prog_955b11b64b26:ball.sort.water.color.hoop.stack.puzzle": "KI-001",
     "ch:prog_d5f0bc548e78:in.playsimple.wordsearch": "KI-001",
     "ch:prog_6881a3117718:br.com.rodrigokolb.realdrum": "KI-001",
-    "ch:prog_c60156b7e6f3:in.playsimple.wordsearch": "KI-001",
     "ch:prog_c60156b7e6f3:com.crazylabs.amaze.game": "KI-001",
     "ch:prog_fce90c870ae8:br.com.rodrigokolb.classicdrum": "KI-001",
     "ch:prog_4ca44c2ce0c8:com.crazylabs.diy.make.up": "KI-001",
@@ -8223,6 +8223,7 @@
         "ch:prog_c844dc1ae63c:in.playsimple.wordsearch",
         "ch:prog_955b11b64b26:br.com.rodrigokolb.classicdrum",
         "ch:prog_d5f0bc548e78:br.com.rodrigokolb.classicdrum",
+        "ch:prog_c60156b7e6f3:in.playsimple.wordsearch",
         "ch:prog_23b182b71c1e:bubble.shooter.pop.marble.cannon.match.color.three.puzzle.game",
         "ch:prog_7965517d0762:brain.training.games.puzzle.iq.test.logic.memory",
         "ch:prog_8affa1cd162d:brain.training.games.puzzle.iq.test.logic.memory",
@@ -8282,7 +8283,6 @@
         "ch:prog_955b11b64b26:ball.sort.water.color.hoop.stack.puzzle",
         "ch:prog_d5f0bc548e78:in.playsimple.wordsearch",
         "ch:prog_6881a3117718:br.com.rodrigokolb.realdrum",
-        "ch:prog_c60156b7e6f3:in.playsimple.wordsearch",
         "ch:prog_c60156b7e6f3:com.crazylabs.amaze.game",
         "ch:prog_fce90c870ae8:br.com.rodrigokolb.classicdrum",
         "ch:prog_4ca44c2ce0c8:com.crazylabs.diy.make.up",
@@ -42735,7 +42735,7 @@
       "scope": "deep_frontier_lakehouse_telemetry",
       "scope_label": "Deep Frontier Lakehouse · Identity, CPA GPC & Dark-Pattern UX",
       "title": "Inside the Shadow Ad Stack: Fake Identity IDs, Ignored Opt-Outs, and Dark Patterns",
-      "short_summary": "Across 7,250,695 network transactions (100,200 probes, keeping mobile in-app strictly separate from web), KidAdLens measured 58,116 unauthenticated person-level EIDs, 166 of 467 paired sites ignoring Colorado Privacy Act GPC opt-outs, 4,276 stacked in-app ad frames, and 260,344 offshore transactions across 47 countries.",
+      "short_summary": "Across 7,267,804 network transactions (100,597 probes, keeping mobile in-app strictly separate from web), KidAdLens measured 58,357 unauthenticated person-level EIDs, 166 of 467 paired sites ignoring Colorado Privacy Act GPC opt-outs, 4,288 stacked in-app ad frames, and 260,731 offshore transactions across 47 countries.",
       "primary_vendor": "Shadow Identity Graph (Optable/MediaWallah/UID2) · AdTech SDKs",
       "buyer_dsps": [
         "yahoo.com",
@@ -42838,11 +42838,11 @@
         }
       ],
       "key_metrics": {
-        "lakehouse_transactions": "7,250,695 across 100,200 scans",
-        "person_level_eids": "58,116 hits (43,334 inferred mm=5)",
+        "lakehouse_transactions": "7,267,804 across 100,597 scans",
+        "person_level_eids": "58,357 hits (43,503 inferred mm=5)",
         "colorado_gpc_defiance": "166/467 ignored (Wilcoxon p < 1e-10)",
-        "in_app_stacked_ads": "4,276 verified frames · 2,514 close-button audits",
-        "offshore_transactions": "260,344 (3.6%) across 47 countries"
+        "in_app_stacked_ads": "4,288 verified frames · 2,522 close-button audits",
+        "offshore_transactions": "260,731 (3.59%) across 47 countries"
       },
       "card_count": 12,
       "chain_count": 1426,
