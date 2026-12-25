@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-known-issues/1",
-  "generated_utc": "2026-12-25T14:41:15Z",
+  "generated_utc": "2026-12-25T16:42:38Z",
   "public_base_url": "https://chrisjvargo.com/kidadlens",
   "source_schemas": {
     "vendor_forensics": "kidadlens-vendor-forensics-public/1",
@@ -26357,7 +26357,7 @@
           "fault_label": "AppLovin SDK v13 Safety-Switch Trap",
           "provenance_label": "Verified Scale Match",
           "capture_channel": "programmatic_byte_verified",
-          "observed_cpm_usd": 0.0608,
+          "observed_cpm_usd": 0.0569,
           "image_path": "img/creatives/b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2.jpg",
           "sha256": "b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2",
           "apps": [
@@ -42735,7 +42735,7 @@
       "scope": "deep_frontier_lakehouse_telemetry",
       "scope_label": "Deep Frontier Lakehouse · Identity, CPA GPC & Dark-Pattern UX",
       "title": "Inside the Shadow Ad Stack: Fake Identity IDs, Ignored Opt-Outs, and Dark Patterns",
-      "short_summary": "Across 7,197,154 network transactions (99,067 probes, keeping mobile in-app strictly separate from web), KidAdLens measured 58,112 unauthenticated person-level EIDs, 166 of 467 paired sites ignoring Colorado Privacy Act GPC opt-outs, 4,187 stacked in-app ad frames, and 259,030 offshore transactions across 47 countries.",
+      "short_summary": "Across 7,215,427 network transactions (99,458 probes, keeping mobile in-app strictly separate from web), KidAdLens measured 58,112 unauthenticated person-level EIDs, 166 of 467 paired sites ignoring Colorado Privacy Act GPC opt-outs, 4,226 stacked in-app ad frames, and 259,428 offshore transactions across 47 countries.",
       "primary_vendor": "Shadow Identity Graph (Optable/MediaWallah/UID2) · AdTech SDKs",
       "buyer_dsps": [
         "yahoo.com",
@@ -42838,11 +42838,11 @@
         }
       ],
       "key_metrics": {
-        "lakehouse_transactions": "7,197,154 across 99,067 scans",
+        "lakehouse_transactions": "7,215,427 across 99,458 scans",
         "person_level_eids": "58,112 hits (43,330 inferred mm=5)",
         "colorado_gpc_defiance": "166/467 ignored (Wilcoxon p < 1e-10)",
-        "in_app_stacked_ads": "4,187 verified frames · 2,466 close-button audits",
-        "offshore_transactions": "259,030 (3.6%) across 47 countries"
+        "in_app_stacked_ads": "4,226 verified frames · 2,491 close-button audits",
+        "offshore_transactions": "259,428 (3.6%) across 47 countries"
       },
       "card_count": 12,
       "chain_count": 1426,
