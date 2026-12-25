@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-stories/1",
-  "generated_utc": "2026-12-25T18:42:36Z",
+  "generated_utc": "2026-12-25T20:45:14Z",
   "public_base_url": "https://chrisjvargo.com/kidadlens",
   "lead_story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
   "stories": [
@@ -33904,29 +33904,29 @@
       "byline": "KidAdLens Research Team · Department of Advertising, Public Relations and Design (APRD), CU Boulder",
       "eyebrow": "Investigative Release · Story #6 · Known Issue KI-006",
       "headline": "Inside the Shadow Ad Stack: Fake Identity IDs, Ignored Opt-Outs, and Dark Patterns",
-      "dek": "Across 7.23 million transactions, cookieless probes uncover manufactured identity graphs, ignored Colorado GPC opt-outs, and stacked in-app ads.",
+      "dek": "Across 7.25 million transactions, cookieless probes uncover manufactured identity graphs, ignored Colorado GPC opt-outs, and stacked in-app ads.",
       "canonical_url": "https://chrisjvargo.com/kidadlens/stories.html#story-006-manufactured-identity-gpc-defiance-dark-patterns",
       "og_image": "img/og/og-story-006.png",
       "og_image_url": "https://chrisjvargo.com/kidadlens/img/og/og-story-006.png",
-      "share_text": "CU Boulder KidAdLens Deep Frontier audit (7,232,281 tx): 58,112 unauthenticated person-level EIDs, 166/467 sites ignoring Colorado GPC, and 4,240 stacked in-app ad frames.",
+      "share_text": "CU Boulder KidAdLens Deep Frontier audit (7,250,695 tx): 58,116 unauthenticated person-level EIDs, 166/467 sites ignoring Colorado GPC, and 4,276 stacked in-app ad frames.",
       "share_hashtags": [
         "KidAdLens",
         "ColoradoPrivacyAct",
         "GPC",
         "DarkPatterns"
       ],
-      "opening_release_statement": "Our CU Boulder lab findings show: In studying 7,232,281 network transactions across 99,852 cookieless, never-authenticated mobile and web probes (strictly separating in-app kids’ games from web companion sites), we have noticed that adtech stacks manufacture 58,112 person-level identity assertions without login, 166 of 467 paired sites ignore Colorado’s Global Privacy Control opt-out, and mobile SDKs stack 4,240 overlapping in-app ad layers. As a result we are asking you to turn on GPC, notify Colorado’s Attorney General, and submit device screenshots only, never photos of kids.",
+      "opening_release_statement": "Our CU Boulder lab findings show: In studying 7,250,695 network transactions across 100,200 cookieless, never-authenticated mobile and web probes (strictly separating in-app kids’ games from web companion sites), we have noticed that adtech stacks manufacture 58,116 person-level identity assertions without login, 166 of 467 paired sites ignore Colorado’s Global Privacy Control opt-out, and mobile SDKs stack 4,276 overlapping in-app ad layers. As a result we are asking you to turn on GPC, notify Colorado’s Attorney General, and submit device screenshots only, never photos of kids.",
       "verbatim_server_quote": {
-        "code": "FRONTIER-7.23M",
+        "code": "FRONTIER-7.25M",
         "source_label": "Cookieless Colorado Vantage Lakehouse · Mobile In-App vs. Web Strictly Separated",
-        "quote": "58,112 unauthenticated person-level EIDs · 166/467 paired sites ignored GPC (Wilcoxon p < 1e-10) · 4,240 stacked in-app ad frames",
+        "quote": "58,116 unauthenticated person-level EIDs · 166/467 paired sites ignored GPC (Wilcoxon p < 1e-10) · 4,276 stacked in-app ad frames",
         "context": "Directed cookieless probes from disclosed CU Boulder Colorado vantages measure technical mechanisms under stated conditions, not population-weighted prevalence."
       },
       "key_finding_cards": [
         {
-          "number": "58,112",
+          "number": "58,116",
           "label": "Manufactured Person EIDs",
-          "detail": "Out of 267,149 total EIDs (43,330 mm=5 inferred & 46,724 mm=3 deterministic across all atypes).",
+          "detail": "Out of 267,355 total EIDs (43,334 mm=5 inferred & 46,724 mm=3 deterministic across all atypes).",
           "tone": "crimson"
         },
         {
@@ -33936,13 +33936,13 @@
           "tone": "crimson"
         },
         {
-          "number": "4,240",
+          "number": "4,276",
           "label": "Stacked Mobile Ad Frames",
-          "detail": "Plus 236 tiny close buttons (2,500 audits); separately 552 web click shields.",
+          "detail": "Plus 237 tiny close buttons (2,514 audits); separately 552 web click shields.",
           "tone": "amber"
         },
         {
-          "number": "259,726",
+          "number": "260,344",
           "label": "Offshore Ad Transactions",
           "detail": "3.6% routed outside the US across 47 countries and 245 ASNs.",
           "tone": "gold"
@@ -33953,7 +33953,7 @@
           "id": "manufactured-identity",
           "heading": "Identity Graphs Fabricated Without a Login",
           "paragraphs": [
-            "Even when our lab browsers and devices start completely blank—zero accounts, zero cookies, zero emails—adtech intermediaries inject 267,149 total OpenRTB extended identity assertions across 1,426 end-to-end chains: 58,112 person-level (atype=3) assertions, 43,330 probabilistically inferred matches (mm=5, across all atypes), and 46,724 declared non-inferred matches (39,083 deterministic mm=3 + 2 authenticated, primarily browser-device IDs).",
+            "Even when our lab browsers and devices start completely blank—zero accounts, zero cookies, zero emails—adtech intermediaries inject 267,355 total OpenRTB extended identity assertions across 1,426 end-to-end chains: 58,116 person-level (atype=3) assertions, 43,334 probabilistically inferred matches (mm=5, across all atypes), and 46,724 declared non-inferred matches (39,083 deterministic mm=3 + 2 authenticated, primarily browser-device IDs).",
             "Top web-benchmark asserters include yahoo.com, uidapi.com (inserted via optable.co and matched by mediawallah.com and truedata.co), and criteo-hemapi.com. Crucially, our audit recorded zero hashed emails and zero unearned TCF consent bits on blank probes—proving we report measured zeros alongside violations."
           ]
         },
@@ -33968,7 +33968,7 @@
           "id": "in-app-dark-ux-and-offshore",
           "heading": "In-App Dark-Pattern UX and Offshore Telemetry",
           "paragraphs": [
-            "Inside mobile kids’ apps (reported strictly separately from web probes), KidAdLens verified 4,240 overlapping stacked ad layers across Google AdMob, AppLovin, Unity Ads, and Vungle, 236 microscopic or off-screen close buttons (2,500 mobile close-button audits), and 4 runtime back-stack pop-unders. Separately on web planes (kids’ developer sites, companion sites, and web benchmark), KidAdLens verified 552 invisible full-viewport click shields (with only 1 static indicator in mobile). Across all 7,232,281 transactions, 259,726 (3.6%) traversed 47 non-US countries."
+            "Inside mobile kids’ apps (reported strictly separately from web probes), KidAdLens verified 4,276 overlapping stacked ad layers across Google AdMob, AppLovin, Unity Ads, and Vungle, 237 microscopic or off-screen close buttons (2,514 mobile close-button audits), and 4 runtime back-stack pop-unders. Separately on web planes (kids’ developer sites, companion sites, and web benchmark), KidAdLens verified 552 invisible full-viewport click shields (with only 1 static indicator in mobile). Across all 7,250,695 transactions, 260,344 (3.6%) traversed 47 non-US countries."
           ]
         }
       ],
@@ -33979,7 +33979,7 @@
           "width": 1200,
           "height": 675,
           "alt": "Editorial illustration of a child's tablet beside a broken emerald privacy shield while mechanical arms siphon golden fingerprint tags and cookies into an offshore globe near an elusive close button.",
-          "caption": "Across 7.23 million transactions, cookieless probes reveal fabricated identity tokens, ignored Colorado GPC signals, and stacked in-app dark patterns.",
+          "caption": "Across 7.25 million transactions, cookieless probes reveal fabricated identity tokens, ignored Colorado GPC signals, and stacked in-app dark patterns.",
           "credit": "Editorial illustration · KidAdLens / CU Boulder CMDI"
         },
         "fair_use_exhibits": {
@@ -33996,8 +33996,8 @@
               "app_icon": "img/apps/store1k/android__brain.training.games.puzzle.iq.test.logic.memory.webp",
               "age_rating": "Everyone",
               "image_path": "img/creatives/a5588001bef4be00fe58330617b8a2c06953e0e32b3f62d2b375dc0ecdf905f0.jpg",
-              "meta_badge": "4,240 stacked ad layers",
-              "caption": "Mobile in-app deliveries are measured strictly separately from companion-web probes; KidAdLens audited 2,500 mobile close buttons, 236 microscopic/hidden close controls, and 4,240 stacked in-app ad overlaps.",
+              "meta_badge": "4,276 stacked ad layers",
+              "caption": "Mobile in-app deliveries are measured strictly separately from companion-web probes; KidAdLens audited 2,514 mobile close buttons, 237 microscopic/hidden close controls, and 4,276 stacked in-app ad overlaps.",
               "trace_href": "network.html"
             },
             {
@@ -34009,7 +34009,7 @@
               "age_rating": "Everyone",
               "image_path": "img/creatives/b4b507cafc06d463430db5c0b3b7b5fddf95b6c860d34d00f9d5b29b1c5a8ecc.jpg",
               "meta_badge": "47 countries · 245 ASNs",
-              "caption": "Across 7,232,281 network transactions, 259,726 (3.6%) routed outside the United States across 47 countries.",
+              "caption": "Across 7,250,695 network transactions, 260,344 (3.6%) routed outside the United States across 47 countries.",
               "trace_href": "network.html"
             }
           ]
@@ -34017,8 +34017,8 @@
         "data_figure": {
           "figure_num": "Figure 1",
           "title": "Deep Frontier audit: GPC defiance, manufactured identity, and dark-pattern UX",
-          "subtitle": "Verified counts across 7,232,281 transactions and 99,852 probes (mobile in-app vs. web strictly separated).",
-          "source": "Source: CU Boulder KidAdLens Deep Frontier Lakehouse (7,232,281 tx, 99,852 scans).",
+          "subtitle": "Verified counts across 7,250,695 transactions and 100,200 probes (mobile in-app vs. web strictly separated).",
+          "source": "Source: CU Boulder KidAdLens Deep Frontier Lakehouse (7,250,695 tx, 100,200 scans).",
           "bars": [
             {
               "label": "Kids’ Developer & Web Sites Ignoring Colorado GPC",
@@ -34036,16 +34036,16 @@
             },
             {
               "label": "In-App Mobile Stacked Ad Overlaps (Share of Verified UX)",
-              "sub": "4,240 stacked ad layers out of 5,167 deduped verified UX events",
-              "pct": 82.1,
-              "value_label": "4,240 (82.1%)",
+              "sub": "4,276 stacked ad layers out of 5,204 deduped verified UX events",
+              "pct": 82.2,
+              "value_label": "4,276 (82.2%)",
               "tone": "amber"
             },
             {
               "label": "Non-US Offshore Ad Infrastructure Share",
-              "sub": "259,726 transactions across 47 countries & 245 ASNs",
+              "sub": "260,344 transactions across 47 countries & 245 ASNs",
               "pct": 3.8,
-              "value_label": "3.6% (259,726)",
+              "value_label": "3.6% (260,344)",
               "tone": "gold"
             }
           ]
@@ -34076,17 +34076,17 @@
               "step": 3,
               "status": "fault",
               "role": "Shadow ID & Offshore Hop",
-              "name": "58,112 Person-Level EIDs",
+              "name": "58,116 Person-Level EIDs",
               "icon": "img/partners/yahoo.png",
-              "note": "Across 267,149 total EIDs, intermediaries assert 58,112 person-level (atype=3) tokens and route 259,726 transactions offshore."
+              "note": "Across 267,355 total EIDs, intermediaries assert 58,116 person-level (atype=3) tokens and route 260,344 transactions offshore."
             },
             {
               "step": 4,
               "status": "harm",
               "role": "In-App Dark-Pattern UX",
-              "name": "4,240 Stacked Mobile Ad Layers",
+              "name": "4,276 Stacked Mobile Ad Layers",
               "icon": "img/partners/unity.png",
-              "note": "Mobile SDKs stacked 4,240 overlapping ad frames and 236 microscopic close buttons (separate from 552 web click shields)."
+              "note": "Mobile SDKs stacked 4,276 overlapping ad frames and 237 microscopic close buttons (separate from 552 web click shields)."
             }
           ]
         }
@@ -34575,7 +34575,7 @@
           "secondary_portal_url": "https://reportfraud.ftc.gov",
           "secondary_portal_label": "FTC ReportFraud ↗",
           "subject": "Colorado Privacy Act Notice: Universal GPC Opt-Out Defiance & Manufactured Identity (KI-006)",
-          "body": "To the Colorado Attorney General’s Office (CPA Enforcement),\n\nKidAdLens at CU Boulder (Known Issue KI-006) tested 467 paired sites from Colorado vantages with Global Privacy Control (GPC=1) enabled. 166 sites—including 153 children’s app developer websites—ignored the universal opt-out signal, while only 10 halted auctions (paired Wilcoxon p < 1e-10). Cookieless probes also documented 58,112 unauthenticated person-level OpenRTB EIDs and 4,240 stacked in-app mobile ad overlaps.\n\nPlease prioritize CPA enforcement of universal opt-out mechanisms across youth-facing publishers.\n\nSincerely,\nA Colorado Parent"
+          "body": "To the Colorado Attorney General’s Office (CPA Enforcement),\n\nKidAdLens at CU Boulder (Known Issue KI-006) tested 467 paired sites from Colorado vantages with Global Privacy Control (GPC=1) enabled. 166 sites—including 153 children’s app developer websites—ignored the universal opt-out signal, while only 10 halted auctions (paired Wilcoxon p < 1e-10). Cookieless probes also documented 58,116 unauthenticated person-level OpenRTB EIDs and 4,276 stacked in-app mobile ad overlaps.\n\nPlease prioritize CPA enforcement of universal opt-out mechanisms across youth-facing publishers.\n\nSincerely,\nA Colorado Parent"
         },
         "developer_template": {
           "title": "2. Demand Identity Brokers Stop Fabricating Unauthenticated EIDs",
@@ -34593,11 +34593,11 @@
             },
             {
               "title": "FTC — Deceptive Dark-Pattern Ad UX",
-              "publisher": "4,240 stacked in-app ad frames",
+              "publisher": "4,276 stacked in-app ad frames",
               "apple_age_rating": "Federal Regulator",
               "email": "",
               "custom_subject": "Deceptive In-App Ad Stacking & Invisible Click Shields in Kids’ Games (KI-006)",
-              "custom_body": "CU Boulder KidAdLens KI-006 summary: 4,240 verified in-app overlapping stacked ad frames, 236 microscopic/hidden mobile close buttons (2,500 audits), plus 552 web invisible full-viewport click shields (reported strictly by plane)."
+              "custom_body": "CU Boulder KidAdLens KI-006 summary: 4,276 verified in-app overlapping stacked ad frames, 237 microscopic/hidden mobile close buttons (2,514 audits), plus 552 web invisible full-viewport click shields (reported strictly by plane)."
             }
           ]
         },
@@ -34614,7 +34614,7 @@
             "url": "https://coag.gov/resources/colorado-privacy-act/",
             "scope": "Mandatory Colorado Privacy Act Global Privacy Control enforcement"
           },
-          "copy_summary_text": "KidAdLens Investigation KI-006 (CU Boulder): Across 7,232,281 network transactions (99,852 cookieless Colorado probes, mobile in-app strictly separate from web), KidAdLens measured 58,112 unauthenticated person-level EIDs out of 267,149 total EIDs (43,330 mm=5 inferred & 46,724 mm=3 deterministic across all atypes), 166/467 paired sites ignoring CPA GPC=1 (Wilcoxon p < 1e-10), 4,240 in-app stacked ad overlaps, 552 web invisible click shields, and 259,726 offshore tx (47 countries)."
+          "copy_summary_text": "KidAdLens Investigation KI-006 (CU Boulder): Across 7,250,695 network transactions (100,200 cookieless Colorado probes, mobile in-app strictly separate from web), KidAdLens measured 58,116 unauthenticated person-level EIDs out of 267,355 total EIDs (43,334 mm=5 inferred & 46,724 mm=3 deterministic across all atypes), 166/467 paired sites ignoring CPA GPC=1 (Wilcoxon p < 1e-10), 4,276 in-app stacked ad overlaps, 552 web invisible click shields, and 260,344 offshore tx (47 countries)."
         },
         "device_checklist_and_tip": {
           "title": "4. Turn On Global Privacy Control & Report Dark Patterns",
@@ -34636,9 +34636,9 @@
           {
             "label": "Wave 1 Manufactured Identity (Cookieless)",
             "arm": "1,426 end-to-end chains",
-            "fills": 58112,
-            "requests": 267149,
-            "verdict": "43,330 inferred (mm=5), 46,724 declared (mm=3); 0 hashed emails"
+            "fills": 58116,
+            "requests": 267355,
+            "verdict": "43,334 inferred (mm=5), 46,724 declared (mm=3); 0 hashed emails"
           },
           {
             "label": "D3 Colorado Privacy Act GPC Experiment",
@@ -34649,17 +34649,17 @@
           },
           {
             "label": "D9 Deceptive In-App UX (Mobile Plane)",
-            "arm": "2,500 close-button audits",
-            "fills": 4240,
-            "requests": 5167,
-            "verdict": "4,240 stacked ad frames + 552 web invisible click shields"
+            "arm": "2,514 close-button audits",
+            "fills": 4276,
+            "requests": 5204,
+            "verdict": "4,276 stacked ad frames + 552 web invisible click shields"
           },
           {
             "label": "D8 Offshore Ad Infrastructure",
             "arm": "47 countries · 245 ASNs",
-            "fills": 259726,
-            "requests": 7232281,
-            "verdict": "3.6% non-US transaction share across 99,852 scans"
+            "fills": 260344,
+            "requests": 7250695,
+            "verdict": "3.6% non-US transaction share across 100,200 scans"
           }
         ],
         "fisher_tests": [],
