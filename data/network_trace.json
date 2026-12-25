@@ -28604,7 +28604,7 @@
       "fault_label": "App Sent Kids’ Flag OFF · Labeled as Adult",
       "harm_group": "adult",
       "harm_group_label": "Adult & 13+",
-      "headline": "TikTok (13+ Social & Shopping) in Subway Surfers, City Firefighter Heroes 3D, and 3 more",
+      "headline": "TikTok (13+ Social & Shopping) in Subway Surfers, AllCut All in one Video Editor, and 4 more",
       "hops": [
         {
           "label": "Subway Surfers",
@@ -68743,6 +68743,267 @@
     },
     {
       "app": {
+        "app_title": "Killer Sudoku - Sudoku Puzzles",
+        "icon": "",
+        "platform": "android",
+        "publisher": "Oakever Games",
+        "store_age_band": "Child-directed",
+        "store_id": "easy.killer.sudoku.puzzle.solver.free"
+      },
+      "blame_edge_ids": [
+        "e:med:applovin_max__ex:applovin_exchange",
+        "e:ex:applovin_exchange__dsp:verve.com"
+      ],
+      "blame_node_ids": [
+        "med:applovin_max",
+        "ex:applovin_exchange",
+        "dsp:verve.com"
+      ],
+      "brand": "DraftKings",
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_b4b507cafc06",
+      "category_id": "A1_sports_betting",
+      "category_label": "Sports Betting",
+      "chain_id": "ch:prog_b4b507cafc06:easy.killer.sudoku.puzzle.solver.free",
+      "edge_ids": [
+        "e:app:android:easy.killer.sudoku.puzzle.solver.free__med:applovin_max",
+        "e:med:applovin_max__ex:applovin_exchange",
+        "e:ex:applovin_exchange__dsp:verve.com",
+        "e:dsp:verve.com__cr:prog_b4b507cafc06"
+      ],
+      "evidence": {
+        "coppa_finding_classes": [],
+        "findings_anchor": "index.html#card-prog_b4b507cafc06",
+        "run_id": "",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "fault_class": "ignored_by_exchange_dsp",
+      "fault_label": "AppLovin SDK v13 Safety-Switch Trap · Open Exchange Auction",
+      "harm_group": "gambling",
+      "harm_group_label": "Gambling & Casino",
+      "headline": "DraftKings (21+ Sports Betting) in Killer Sudoku - Sudoku Puzzles",
+      "hops": [
+        {
+          "label": "Killer Sudoku - Sudoku Puzzles",
+          "node_id": "app:android:easy.killer.sudoku.puzzle.solver.free",
+          "signal_in": "App Store Child-directed kids’ listing",
+          "signal_out": "Ships AppLovin SDK v13 (child-flag setter deleted)",
+          "stage": 0,
+          "status": "downstream_tainted",
+          "wire_evidence": [
+            "App Store age rating: Child-directed",
+            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
+            "app-ads.txt verified (https://oakevergames.com/app-ads.txt, 14,235 lines)"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com"
+          ]
+        },
+        {
+          "label": "AppLovin MAX",
+          "node_id": "med:applovin_max",
+          "painpoint_badge": "SDK v13 SWITCH REMOVED",
+          "painpoint_reason": "AppLovin SDK v13 (found in 34/34 audited iOS apps including Killer Sudoku - Sudoku Puzzles) deleted the setIsAgeRestrictedUser setter, preventing apps from sending aru=true.",
+          "signal_in": "Kids’ app request from Killer Sudoku - Sudoku Puzzles (Child-directed)",
+          "signal_out": "No aru=true switch in SDK v13 — routed to open auction",
+          "stage": 1,
+          "status": "painpoint",
+          "wire_evidence": [
+            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
+            "Waterfall: Default Waterfall · Ad Unit: 33840b375e9d26d0",
+            "settings.icd=true is a server response constant (304/304 probes incl. 49/49 adult aru=false), not a client COPPA signal"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com/1.0/mediate"
+          ]
+        },
+        {
+          "label": "AppLovin Exchange",
+          "node_id": "ex:applovin_exchange",
+          "painpoint_badge": "NO 4+ / <13 GATING",
+          "painpoint_reason": "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned Killer Sudoku - Sudoku Puzzles to Verve Group (verve.com) for DraftKings (Sports Betting).",
+          "signal_in": "Omitted aru · App Store ID known via StoreKit",
+          "signal_out": "NO 4+/<13 GATING — sold slot to Verve Group (verve.com) for Sports Betting",
+          "stage": 2,
+          "status": "painpoint",
+          "wire_evidence": [
+            "Cleared 11 confirmed DraftKings fill(s) with zero server-side App Store Child-directed gating",
+            "Controlled counterfactual (304 live probes): aru=true -> 0/117 fills (p=7.00e-11) with verbatim AppLovin code 2061: 'APPLOVIN_EXCHANGE: Adnetwork removed from waterfall because request is ARU and network does not follow age rules'",
+            "IAB sellers.json verified: DIRECT seller_id=4f7f6e1482da86889889147fc44b1a3a (OAKEVER GAMES PTE. LTD., PUBLISHER)",
+            "Winning Buyer: Verve Group (verve.com) (seat #111434) @ $0.07 CPM"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com",
+            "a4.applovin.com"
+          ]
+        },
+        {
+          "label": "Verve Group (verve.com)",
+          "node_id": "dsp:verve.com",
+          "painpoint_badge": "BOUGHT KIDS’ SLOT",
+          "painpoint_reason": "Verve Group (verve.com) bid into an ungated kids’ game slot inside Killer Sudoku - Sudoku Puzzles and delivered a Sports Betting ad (DraftKings).",
+          "signal_in": "Ungated kids’ game slot inside Killer Sudoku - Sudoku Puzzles",
+          "signal_out": "Bid & served DraftKings (Sports Betting) at $0.07 per 1k views",
+          "stage": 3,
+          "status": "painpoint",
+          "wire_evidence": [
+            "Buyer Verve Group (verve.com) (seat #111434) won 11 confirmed fill(s) for DraftKings (draftkings.com)",
+            "Creative CDN: cdn-f.adsmoloco.com, img.applovin.com"
+          ],
+          "wire_hosts": [
+            "verve.com",
+            "cdn-f.adsmoloco.com",
+            "img.applovin.com"
+          ]
+        },
+        {
+          "label": "DraftKings",
+          "node_id": "cr:prog_b4b507cafc06",
+          "signal_in": "Delivered by Verve Group (verve.com) via AppLovin Exchange",
+          "signal_out": "Shown inside Killer Sudoku - Sudoku Puzzles (Child-directed)",
+          "stage": 4,
+          "status": "downstream_tainted",
+          "wire_evidence": [
+            "Creative SHA-256: b4b507cafc06d463...",
+            "Creative ID: 227454",
+            "Category: Sports Betting",
+            "Advertiser domain: draftkings.com"
+          ],
+          "wire_hosts": [
+            "cdn-f.adsmoloco.com",
+            "img.applovin.com"
+          ]
+        }
+      ],
+      "image_path": "img/creatives/b4b507cafc06d463430db5c0b3b7b5fddf95b6c860d34d00f9d5b29b1c5a8ecc.jpg",
+      "known_issue_id": "KI-001",
+      "node_ids": [
+        "app:android:easy.killer.sudoku.puzzle.solver.free",
+        "med:applovin_max",
+        "ex:applovin_exchange",
+        "dsp:verve.com",
+        "cr:prog_b4b507cafc06"
+      ],
+      "observed_cpm_usd": 0.0674,
+      "occurrences": 11,
+      "provenance_label": "Verified Scale Match",
+      "sha256": "b4b507cafc06d463430db5c0b3b7b5fddf95b6c860d34d00f9d5b29b1c5a8ecc",
+      "supply_chain": {
+        "chain_id": "ch:prog_b4b507cafc06:easy.killer.sudoku.puzzle.solver.free",
+        "delivery_artifacts": {
+          "ad_format": "banner",
+          "ad_unit_id": "33840b375e9d26d0",
+          "adomain": "draftkings.com",
+          "advertised_store_id": null,
+          "cdn_hosts": [
+            "cdn-f.adsmoloco.com",
+            "img.applovin.com"
+          ],
+          "clearing_cpm_usd": 0.0674,
+          "creative_id": "227454",
+          "dsp_seat_id": "111434",
+          "network_name": "Verve",
+          "skadnetwork_id": null,
+          "tracker_hosts": [],
+          "waterfall": "Default Waterfall"
+        },
+        "hops_detailed": [
+          {
+            "app_ads_txt_entries": 14235,
+            "app_ads_txt_url": "https://oakevergames.com/app-ads.txt",
+            "app_title": "Killer Sudoku - Sudoku Puzzles",
+            "asi": "oakevergames.com",
+            "domain": "oakevergames.com",
+            "hop": 1,
+            "hp": 1,
+            "name": "Oakever Games",
+            "platform": "android",
+            "role": "publisher",
+            "sid": "easy.killer.sudoku.puzzle.solver.free",
+            "verified_via": "app_store+app-ads.txt"
+          },
+          {
+            "ad_unit_id": "33840b375e9d26d0",
+            "asi": "applovin.com",
+            "domain": "learnings.ai",
+            "exchange_label": "AppLovin Exchange",
+            "hop": 2,
+            "hp": 1,
+            "name": "OAKEVER GAMES PTE. LTD.",
+            "relationship": "DIRECT",
+            "role": "mediation_exchange",
+            "seller_type": "PUBLISHER",
+            "sellers_json_verified": true,
+            "sid": "4f7f6e1482da86889889147fc44b1a3a",
+            "verified_via": "wire+app-ads.txt+sellers.json",
+            "waterfall": "Default Waterfall"
+          },
+          {
+            "asi": "verve.com",
+            "clearing_cpm_usd": 0.0674,
+            "domain": "verve.com",
+            "hop": 3,
+            "hp": 1,
+            "name": "Verve Group (verve.com)",
+            "role": "dsp_buyer",
+            "sid": "seat#111434",
+            "verified_via": "wire:bid_response"
+          }
+        ],
+        "schain": {
+          "complete": 0,
+          "nodes": [
+            {
+              "asi": "oakevergames.com",
+              "domain": "oakevergames.com",
+              "hp": 1,
+              "name": "Oakever Games",
+              "sid": "easy.killer.sudoku.puzzle.solver.free"
+            },
+            {
+              "asi": "applovin.com",
+              "domain": "learnings.ai",
+              "hp": 1,
+              "name": "OAKEVER GAMES PTE. LTD.",
+              "sid": "4f7f6e1482da86889889147fc44b1a3a"
+            },
+            {
+              "asi": "verve.com",
+              "domain": "verve.com",
+              "hp": 1,
+              "name": "Verve Group (verve.com)",
+              "sid": "seat#111434"
+            }
+          ],
+          "ver": "1.0"
+        },
+        "schema": "kidadlens-ad-schain/1",
+        "transparency": {
+          "app_ads_txt_total_entries": 14235,
+          "app_ads_txt_url": "https://oakevergames.com/app-ads.txt",
+          "app_ads_txt_verified": true,
+          "buyer_dsp_resolved": true,
+          "buyer_type": "third_party_dsp",
+          "developer_domain": "oakevergames.com",
+          "direct_seller_id": "4f7f6e1482da86889889147fc44b1a3a",
+          "iab_schain_on_wire": false,
+          "legal_seller_name": "OAKEVER GAMES PTE. LTD.",
+          "mediating_ssp_sellers_json_verified": true,
+          "relationship": "DIRECT",
+          "s2s_opacity_boundary": "Client-side wire + IAB app-ads.txt/sellers.json reconstruction (complete=0): winning DSP (verve.com) is verified on the wire, but any intermediate S2S reseller hops between AppLovin Exchange and verve.com are not transmitted to the handset.",
+          "seller_domain": "learnings.ai",
+          "seller_type": "PUBLISHER",
+          "sellers_json_status": "verified_legal_entity",
+          "sellers_json_verified": true,
+          "wire_flows_scanned": 625,
+          "wire_hop_tokens_resolved": false,
+          "wire_replay_bodies_scanned": 0,
+          "wire_schain_scanned": true
+        }
+      }
+    },
+    {
+      "app": {
         "app_title": "Block Out! - Color Sort Puzzle",
         "icon": "img/apps/com.grandgames.catblockjam.webp",
         "platform": "ios",
@@ -95337,267 +95598,6 @@
     },
     {
       "app": {
-        "app_title": "Killer Sudoku - Sudoku Puzzles",
-        "icon": "",
-        "platform": "android",
-        "publisher": "Oakever Games",
-        "store_age_band": "Child-directed",
-        "store_id": "easy.killer.sudoku.puzzle.solver.free"
-      },
-      "blame_edge_ids": [
-        "e:med:applovin_max__ex:applovin_exchange",
-        "e:ex:applovin_exchange__dsp:verve.com"
-      ],
-      "blame_node_ids": [
-        "med:applovin_max",
-        "ex:applovin_exchange",
-        "dsp:verve.com"
-      ],
-      "brand": "DraftKings",
-      "capture_channel": "programmatic_byte_verified",
-      "card_id": "prog_b4b507cafc06",
-      "category_id": "A1_sports_betting",
-      "category_label": "Sports Betting",
-      "chain_id": "ch:prog_b4b507cafc06:easy.killer.sudoku.puzzle.solver.free",
-      "edge_ids": [
-        "e:app:android:easy.killer.sudoku.puzzle.solver.free__med:applovin_max",
-        "e:med:applovin_max__ex:applovin_exchange",
-        "e:ex:applovin_exchange__dsp:verve.com",
-        "e:dsp:verve.com__cr:prog_b4b507cafc06"
-      ],
-      "evidence": {
-        "coppa_finding_classes": [],
-        "findings_anchor": "index.html#card-prog_b4b507cafc06",
-        "run_id": "",
-        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
-      },
-      "fault_class": "ignored_by_exchange_dsp",
-      "fault_label": "AppLovin SDK v13 Safety-Switch Trap · Open Exchange Auction",
-      "harm_group": "gambling",
-      "harm_group_label": "Gambling & Casino",
-      "headline": "DraftKings (21+ Sports Betting) in Killer Sudoku - Sudoku Puzzles",
-      "hops": [
-        {
-          "label": "Killer Sudoku - Sudoku Puzzles",
-          "node_id": "app:android:easy.killer.sudoku.puzzle.solver.free",
-          "signal_in": "App Store Child-directed kids’ listing",
-          "signal_out": "Ships AppLovin SDK v13 (child-flag setter deleted)",
-          "stage": 0,
-          "status": "downstream_tainted",
-          "wire_evidence": [
-            "App Store age rating: Child-directed",
-            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-            "app-ads.txt verified (https://oakevergames.com/app-ads.txt, 14,235 lines)"
-          ],
-          "wire_hosts": [
-            "ms.applovin.com"
-          ]
-        },
-        {
-          "label": "AppLovin MAX",
-          "node_id": "med:applovin_max",
-          "painpoint_badge": "SDK v13 SWITCH REMOVED",
-          "painpoint_reason": "AppLovin SDK v13 (found in 34/34 audited iOS apps including Killer Sudoku - Sudoku Puzzles) deleted the setIsAgeRestrictedUser setter, preventing apps from sending aru=true.",
-          "signal_in": "Kids’ app request from Killer Sudoku - Sudoku Puzzles (Child-directed)",
-          "signal_out": "No aru=true switch in SDK v13 — routed to open auction",
-          "stage": 1,
-          "status": "painpoint",
-          "wire_evidence": [
-            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-            "Waterfall: Default Waterfall · Ad Unit: 33840b375e9d26d0",
-            "settings.icd=true is a server response constant (304/304 probes incl. 49/49 adult aru=false), not a client COPPA signal"
-          ],
-          "wire_hosts": [
-            "ms.applovin.com/1.0/mediate"
-          ]
-        },
-        {
-          "label": "AppLovin Exchange",
-          "node_id": "ex:applovin_exchange",
-          "painpoint_badge": "NO 4+ / <13 GATING",
-          "painpoint_reason": "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned Killer Sudoku - Sudoku Puzzles to Verve Group (verve.com) for DraftKings (Sports Betting).",
-          "signal_in": "Omitted aru · App Store ID known via StoreKit",
-          "signal_out": "NO 4+/<13 GATING — sold slot to Verve Group (verve.com) for Sports Betting",
-          "stage": 2,
-          "status": "painpoint",
-          "wire_evidence": [
-            "Cleared 5 confirmed DraftKings fill(s) with zero server-side App Store Child-directed gating",
-            "Controlled counterfactual (304 live probes): aru=true -> 0/117 fills (p=7.00e-11) with verbatim AppLovin code 2061: 'APPLOVIN_EXCHANGE: Adnetwork removed from waterfall because request is ARU and network does not follow age rules'",
-            "IAB sellers.json verified: DIRECT seller_id=4f7f6e1482da86889889147fc44b1a3a (OAKEVER GAMES PTE. LTD., PUBLISHER)",
-            "Winning Buyer: Verve Group (verve.com) (seat #111434) @ $0.03 CPM"
-          ],
-          "wire_hosts": [
-            "ms.applovin.com",
-            "a4.applovin.com"
-          ]
-        },
-        {
-          "label": "Verve Group (verve.com)",
-          "node_id": "dsp:verve.com",
-          "painpoint_badge": "BOUGHT KIDS’ SLOT",
-          "painpoint_reason": "Verve Group (verve.com) bid into an ungated kids’ game slot inside Killer Sudoku - Sudoku Puzzles and delivered a Sports Betting ad (DraftKings).",
-          "signal_in": "Ungated kids’ game slot inside Killer Sudoku - Sudoku Puzzles",
-          "signal_out": "Bid & served DraftKings (Sports Betting) at $0.03 per 1k views",
-          "stage": 3,
-          "status": "painpoint",
-          "wire_evidence": [
-            "Buyer Verve Group (verve.com) (seat #111434) won 5 confirmed fill(s) for DraftKings (draftkings.com)",
-            "Creative CDN: cdn-f.adsmoloco.com, img.applovin.com"
-          ],
-          "wire_hosts": [
-            "verve.com",
-            "cdn-f.adsmoloco.com",
-            "img.applovin.com"
-          ]
-        },
-        {
-          "label": "DraftKings",
-          "node_id": "cr:prog_b4b507cafc06",
-          "signal_in": "Delivered by Verve Group (verve.com) via AppLovin Exchange",
-          "signal_out": "Shown inside Killer Sudoku - Sudoku Puzzles (Child-directed)",
-          "stage": 4,
-          "status": "downstream_tainted",
-          "wire_evidence": [
-            "Creative SHA-256: b4b507cafc06d463...",
-            "Creative ID: 227454",
-            "Category: Sports Betting",
-            "Advertiser domain: draftkings.com"
-          ],
-          "wire_hosts": [
-            "cdn-f.adsmoloco.com",
-            "img.applovin.com"
-          ]
-        }
-      ],
-      "image_path": "img/creatives/b4b507cafc06d463430db5c0b3b7b5fddf95b6c860d34d00f9d5b29b1c5a8ecc.jpg",
-      "known_issue_id": "KI-001",
-      "node_ids": [
-        "app:android:easy.killer.sudoku.puzzle.solver.free",
-        "med:applovin_max",
-        "ex:applovin_exchange",
-        "dsp:verve.com",
-        "cr:prog_b4b507cafc06"
-      ],
-      "observed_cpm_usd": 0.0322,
-      "occurrences": 5,
-      "provenance_label": "Verified Scale Match",
-      "sha256": "b4b507cafc06d463430db5c0b3b7b5fddf95b6c860d34d00f9d5b29b1c5a8ecc",
-      "supply_chain": {
-        "chain_id": "ch:prog_b4b507cafc06:easy.killer.sudoku.puzzle.solver.free",
-        "delivery_artifacts": {
-          "ad_format": "banner",
-          "ad_unit_id": "33840b375e9d26d0",
-          "adomain": "draftkings.com",
-          "advertised_store_id": null,
-          "cdn_hosts": [
-            "cdn-f.adsmoloco.com",
-            "img.applovin.com"
-          ],
-          "clearing_cpm_usd": 0.0322,
-          "creative_id": "227454",
-          "dsp_seat_id": "111434",
-          "network_name": "Verve",
-          "skadnetwork_id": null,
-          "tracker_hosts": [],
-          "waterfall": "Default Waterfall"
-        },
-        "hops_detailed": [
-          {
-            "app_ads_txt_entries": 14235,
-            "app_ads_txt_url": "https://oakevergames.com/app-ads.txt",
-            "app_title": "Killer Sudoku - Sudoku Puzzles",
-            "asi": "oakevergames.com",
-            "domain": "oakevergames.com",
-            "hop": 1,
-            "hp": 1,
-            "name": "Oakever Games",
-            "platform": "android",
-            "role": "publisher",
-            "sid": "easy.killer.sudoku.puzzle.solver.free",
-            "verified_via": "app_store+app-ads.txt"
-          },
-          {
-            "ad_unit_id": "33840b375e9d26d0",
-            "asi": "applovin.com",
-            "domain": "learnings.ai",
-            "exchange_label": "AppLovin Exchange",
-            "hop": 2,
-            "hp": 1,
-            "name": "OAKEVER GAMES PTE. LTD.",
-            "relationship": "DIRECT",
-            "role": "mediation_exchange",
-            "seller_type": "PUBLISHER",
-            "sellers_json_verified": true,
-            "sid": "4f7f6e1482da86889889147fc44b1a3a",
-            "verified_via": "wire+app-ads.txt+sellers.json",
-            "waterfall": "Default Waterfall"
-          },
-          {
-            "asi": "verve.com",
-            "clearing_cpm_usd": 0.0322,
-            "domain": "verve.com",
-            "hop": 3,
-            "hp": 1,
-            "name": "Verve Group (verve.com)",
-            "role": "dsp_buyer",
-            "sid": "seat#111434",
-            "verified_via": "wire:bid_response"
-          }
-        ],
-        "schain": {
-          "complete": 0,
-          "nodes": [
-            {
-              "asi": "oakevergames.com",
-              "domain": "oakevergames.com",
-              "hp": 1,
-              "name": "Oakever Games",
-              "sid": "easy.killer.sudoku.puzzle.solver.free"
-            },
-            {
-              "asi": "applovin.com",
-              "domain": "learnings.ai",
-              "hp": 1,
-              "name": "OAKEVER GAMES PTE. LTD.",
-              "sid": "4f7f6e1482da86889889147fc44b1a3a"
-            },
-            {
-              "asi": "verve.com",
-              "domain": "verve.com",
-              "hp": 1,
-              "name": "Verve Group (verve.com)",
-              "sid": "seat#111434"
-            }
-          ],
-          "ver": "1.0"
-        },
-        "schema": "kidadlens-ad-schain/1",
-        "transparency": {
-          "app_ads_txt_total_entries": 14235,
-          "app_ads_txt_url": "https://oakevergames.com/app-ads.txt",
-          "app_ads_txt_verified": true,
-          "buyer_dsp_resolved": true,
-          "buyer_type": "third_party_dsp",
-          "developer_domain": "oakevergames.com",
-          "direct_seller_id": "4f7f6e1482da86889889147fc44b1a3a",
-          "iab_schain_on_wire": false,
-          "legal_seller_name": "OAKEVER GAMES PTE. LTD.",
-          "mediating_ssp_sellers_json_verified": true,
-          "relationship": "DIRECT",
-          "s2s_opacity_boundary": "Client-side wire + IAB app-ads.txt/sellers.json reconstruction (complete=0): winning DSP (verve.com) is verified on the wire, but any intermediate S2S reseller hops between AppLovin Exchange and verve.com are not transmitted to the handset.",
-          "seller_domain": "learnings.ai",
-          "seller_type": "PUBLISHER",
-          "sellers_json_status": "verified_legal_entity",
-          "sellers_json_verified": true,
-          "wire_flows_scanned": 625,
-          "wire_hop_tokens_resolved": false,
-          "wire_replay_bodies_scanned": 0,
-          "wire_schain_scanned": true
-        }
-      }
-    },
-    {
-      "app": {
         "app_title": "Amaze GO!™",
         "icon": "img/apps/com.oakever.arrows.webp",
         "platform": "ios",
@@ -112023,262 +112023,6 @@
     },
     {
       "app": {
-        "app_title": "AMAZE!",
-        "icon": "",
-        "platform": "android",
-        "publisher": "CrazyLabs LTD",
-        "store_age_band": "Child-directed",
-        "store_id": "com.crazylabs.amaze.game"
-      },
-      "blame_edge_ids": [
-        "e:med:applovin_max__ex:applovin_exchange",
-        "e:ex:applovin_exchange__dsp:google admob"
-      ],
-      "blame_node_ids": [
-        "med:applovin_max",
-        "ex:applovin_exchange",
-        "dsp:google admob"
-      ],
-      "brand": "TikTok Shop",
-      "capture_channel": "programmatic_byte_verified",
-      "card_id": "prog_c60156b7e6f3",
-      "category_id": "A9_inappropriate_media",
-      "category_label": "Social & Shopping",
-      "chain_id": "ch:prog_c60156b7e6f3:com.crazylabs.amaze.game",
-      "edge_ids": [
-        "e:app:android:com.crazylabs.amaze.game__med:applovin_max",
-        "e:med:applovin_max__ex:applovin_exchange",
-        "e:ex:applovin_exchange__dsp:google admob",
-        "e:dsp:google admob__cr:prog_c60156b7e6f3"
-      ],
-      "evidence": {
-        "coppa_finding_classes": [],
-        "findings_anchor": "index.html#card-prog_c60156b7e6f3",
-        "run_id": "",
-        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
-      },
-      "fault_class": "ignored_by_exchange_dsp",
-      "fault_label": "AppLovin SDK v13 Safety-Switch Trap · Open Exchange Auction",
-      "harm_group": "adult",
-      "harm_group_label": "Adult & 13+",
-      "headline": "TikTok Shop (13+ Social & Shopping) in Real Drum electronic drums set, Sensory Fidget Games, and 15 more",
-      "hops": [
-        {
-          "label": "AMAZE!",
-          "node_id": "app:android:com.crazylabs.amaze.game",
-          "signal_in": "App Store Child-directed kids’ listing",
-          "signal_out": "Ships AppLovin SDK v13 (child-flag setter deleted)",
-          "stage": 0,
-          "status": "downstream_tainted",
-          "wire_evidence": [
-            "App Store age rating: Child-directed",
-            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-            "app-ads.txt verified (https://crazylabs.com/app-ads.txt, 18,264 lines)"
-          ],
-          "wire_hosts": [
-            "ms.applovin.com"
-          ]
-        },
-        {
-          "label": "AppLovin MAX",
-          "node_id": "med:applovin_max",
-          "painpoint_badge": "SDK v13 SWITCH REMOVED",
-          "painpoint_reason": "AppLovin SDK v13 (found in 34/34 audited iOS apps including AMAZE!) deleted the setIsAgeRestrictedUser setter, preventing apps from sending aru=true.",
-          "signal_in": "Kids’ app request from AMAZE! (Child-directed)",
-          "signal_out": "No aru=true switch in SDK v13 — routed to open auction",
-          "stage": 1,
-          "status": "painpoint",
-          "wire_evidence": [
-            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-            "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-2373727518773651/1464229363",
-            "settings.icd=true is a server response constant (304/304 probes incl. 49/49 adult aru=false), not a client COPPA signal"
-          ],
-          "wire_hosts": [
-            "ms.applovin.com/1.0/mediate"
-          ]
-        },
-        {
-          "label": "AppLovin Exchange",
-          "node_id": "ex:applovin_exchange",
-          "painpoint_badge": "NO 4+ / <13 GATING",
-          "painpoint_reason": "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned AMAZE! to google admob for TikTok Shop (Social & Shopping).",
-          "signal_in": "Omitted aru · App Store ID known via StoreKit",
-          "signal_out": "NO 4+/<13 GATING — sold slot to google admob for Social & Shopping",
-          "stage": 2,
-          "status": "painpoint",
-          "wire_evidence": [
-            "Cleared 4 confirmed TikTok Shop fill(s) with zero server-side App Store Child-directed gating",
-            "Controlled counterfactual (304 live probes): aru=true -> 0/117 fills (p=7.00e-11) with verbatim AppLovin code 2061: 'APPLOVIN_EXCHANGE: Adnetwork removed from waterfall because request is ARU and network does not follow age rules'",
-            "IAB sellers.json verified: DIRECT seller_id=46d606be723f41cb136fe3b414af0c0f (CrazyLabs Ltd, PUBLISHER)",
-            "Winning Buyer: google admob"
-          ],
-          "wire_hosts": [
-            "ms.applovin.com",
-            "a4.applovin.com"
-          ]
-        },
-        {
-          "label": "google admob",
-          "node_id": "dsp:google admob",
-          "painpoint_badge": "BOUGHT KIDS’ SLOT",
-          "painpoint_reason": "google admob bid into an ungated kids’ game slot inside AMAZE! and delivered a Social & Shopping ad (TikTok Shop).",
-          "signal_in": "Ungated kids’ game slot inside AMAZE!",
-          "signal_out": "Bid & served TikTok Shop (Social & Shopping)",
-          "stage": 3,
-          "status": "painpoint",
-          "wire_evidence": [
-            "Buyer google admob won 4 confirmed fill(s) for TikTok Shop",
-            "Creative CDN: tpc.googlesyndication.com"
-          ],
-          "wire_hosts": [
-            "applovin.com",
-            "tpc.googlesyndication.com"
-          ]
-        },
-        {
-          "label": "TikTok Shop",
-          "node_id": "cr:prog_c60156b7e6f3",
-          "signal_in": "Delivered by google admob via AppLovin Exchange",
-          "signal_out": "Shown inside AMAZE! (Child-directed)",
-          "stage": 4,
-          "status": "downstream_tainted",
-          "wire_evidence": [
-            "Creative SHA-256: c60156b7e6f3a3d3...",
-            "Creative ID: x",
-            "Category: Social & Shopping"
-          ],
-          "wire_hosts": [
-            "tpc.googlesyndication.com"
-          ]
-        }
-      ],
-      "image_path": "img/creatives/c60156b7e6f3a3d39818dceb87b083175db45e4a83a67c449aa0bef39ad21b2a.jpg",
-      "known_issue_id": "KI-001",
-      "node_ids": [
-        "app:android:com.crazylabs.amaze.game",
-        "med:applovin_max",
-        "ex:applovin_exchange",
-        "dsp:google admob",
-        "cr:prog_c60156b7e6f3"
-      ],
-      "observed_cpm_usd": null,
-      "occurrences": 4,
-      "provenance_label": "Verified Scale Match",
-      "sha256": "c60156b7e6f3a3d39818dceb87b083175db45e4a83a67c449aa0bef39ad21b2a",
-      "supply_chain": {
-        "chain_id": "ch:prog_c60156b7e6f3:com.crazylabs.amaze.game",
-        "delivery_artifacts": {
-          "ad_format": "interstitial_mb",
-          "ad_unit_id": "ca-app-pub-2373727518773651/1464229363",
-          "adomain": null,
-          "advertised_store_id": null,
-          "cdn_hosts": [
-            "tpc.googlesyndication.com"
-          ],
-          "clearing_cpm_usd": null,
-          "creative_id": "x",
-          "dsp_seat_id": null,
-          "network_name": "GOOGLE_ADMOB_GMA",
-          "skadnetwork_id": null,
-          "tracker_hosts": [],
-          "waterfall": "Default Waterfall"
-        },
-        "hops_detailed": [
-          {
-            "app_ads_txt_entries": 18264,
-            "app_ads_txt_url": "https://crazylabs.com/app-ads.txt",
-            "app_title": "AMAZE!",
-            "asi": "crazylabs.com",
-            "domain": "crazylabs.com",
-            "hop": 1,
-            "hp": 1,
-            "name": "CrazyLabs LTD",
-            "platform": "android",
-            "role": "publisher",
-            "sid": "com.crazylabs.amaze.game",
-            "verified_via": "app_store+app-ads.txt"
-          },
-          {
-            "ad_unit_id": "ca-app-pub-2373727518773651/1464229363",
-            "asi": "applovin.com",
-            "domain": "crazylabs.com",
-            "exchange_label": "AppLovin Exchange",
-            "hop": 2,
-            "hp": 1,
-            "name": "CrazyLabs Ltd",
-            "relationship": "DIRECT",
-            "role": "mediation_exchange",
-            "seller_type": "PUBLISHER",
-            "sellers_json_verified": true,
-            "sid": "46d606be723f41cb136fe3b414af0c0f",
-            "verified_via": "wire+app-ads.txt+sellers.json",
-            "waterfall": "Default Waterfall"
-          },
-          {
-            "asi": "google admob",
-            "clearing_cpm_usd": null,
-            "domain": null,
-            "hop": 3,
-            "hp": 1,
-            "name": "google admob",
-            "role": "dsp_buyer",
-            "sid": null,
-            "verified_via": "wire:bid_response"
-          }
-        ],
-        "schain": {
-          "complete": 0,
-          "nodes": [
-            {
-              "asi": "crazylabs.com",
-              "domain": "crazylabs.com",
-              "hp": 1,
-              "name": "CrazyLabs LTD",
-              "sid": "com.crazylabs.amaze.game"
-            },
-            {
-              "asi": "applovin.com",
-              "domain": "crazylabs.com",
-              "hp": 1,
-              "name": "CrazyLabs Ltd",
-              "sid": "46d606be723f41cb136fe3b414af0c0f"
-            },
-            {
-              "asi": "google admob",
-              "hp": 1,
-              "name": "google admob",
-              "sid": ""
-            }
-          ],
-          "ver": "1.0"
-        },
-        "schema": "kidadlens-ad-schain/1",
-        "transparency": {
-          "app_ads_txt_total_entries": 18264,
-          "app_ads_txt_url": "https://crazylabs.com/app-ads.txt",
-          "app_ads_txt_verified": true,
-          "buyer_dsp_resolved": true,
-          "buyer_type": "third_party_dsp",
-          "developer_domain": "crazylabs.com",
-          "direct_seller_id": "46d606be723f41cb136fe3b414af0c0f",
-          "iab_schain_on_wire": false,
-          "legal_seller_name": "CrazyLabs Ltd",
-          "mediating_ssp_sellers_json_verified": true,
-          "relationship": "DIRECT",
-          "s2s_opacity_boundary": "Client-side wire + IAB app-ads.txt/sellers.json reconstruction (complete=0): winning DSP (google admob) is verified on the wire, but any intermediate S2S reseller hops between AppLovin Exchange and google admob are not transmitted to the handset.",
-          "seller_domain": "crazylabs.com",
-          "seller_type": "PUBLISHER",
-          "sellers_json_status": "verified_legal_entity",
-          "sellers_json_verified": true,
-          "wire_flows_scanned": 44,
-          "wire_hop_tokens_resolved": false,
-          "wire_replay_bodies_scanned": 0,
-          "wire_schain_scanned": true
-        }
-      }
-    },
-    {
-      "app": {
         "app_title": "Bubble Shooter - Pop Puzzle",
         "icon": "",
         "platform": "android",
@@ -128393,6 +128137,262 @@
           "wire_flows_scanned": 329,
           "wire_hop_tokens_resolved": false,
           "wire_replay_bodies_scanned": 2,
+          "wire_schain_scanned": true
+        }
+      }
+    },
+    {
+      "app": {
+        "app_title": "AMAZE!",
+        "icon": "",
+        "platform": "android",
+        "publisher": "CrazyLabs LTD",
+        "store_age_band": "Child-directed",
+        "store_id": "com.crazylabs.amaze.game"
+      },
+      "blame_edge_ids": [
+        "e:med:applovin_max__ex:applovin_exchange",
+        "e:ex:applovin_exchange__dsp:google admob"
+      ],
+      "blame_node_ids": [
+        "med:applovin_max",
+        "ex:applovin_exchange",
+        "dsp:google admob"
+      ],
+      "brand": "TikTok Shop",
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_c60156b7e6f3",
+      "category_id": "A9_inappropriate_media",
+      "category_label": "Social & Shopping",
+      "chain_id": "ch:prog_c60156b7e6f3:com.crazylabs.amaze.game",
+      "edge_ids": [
+        "e:app:android:com.crazylabs.amaze.game__med:applovin_max",
+        "e:med:applovin_max__ex:applovin_exchange",
+        "e:ex:applovin_exchange__dsp:google admob",
+        "e:dsp:google admob__cr:prog_c60156b7e6f3"
+      ],
+      "evidence": {
+        "coppa_finding_classes": [],
+        "findings_anchor": "index.html#card-prog_c60156b7e6f3",
+        "run_id": "",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "fault_class": "ignored_by_exchange_dsp",
+      "fault_label": "AppLovin SDK v13 Safety-Switch Trap · Open Exchange Auction",
+      "harm_group": "adult",
+      "harm_group_label": "Adult & 13+",
+      "headline": "TikTok Shop (13+ Social & Shopping) in Real Drum electronic drums set, Sensory Fidget Games, and 15 more",
+      "hops": [
+        {
+          "label": "AMAZE!",
+          "node_id": "app:android:com.crazylabs.amaze.game",
+          "signal_in": "App Store Child-directed kids’ listing",
+          "signal_out": "Ships AppLovin SDK v13 (child-flag setter deleted)",
+          "stage": 0,
+          "status": "downstream_tainted",
+          "wire_evidence": [
+            "App Store age rating: Child-directed",
+            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
+            "app-ads.txt verified (https://crazylabs.com/app-ads.txt, 18,264 lines)"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com"
+          ]
+        },
+        {
+          "label": "AppLovin MAX",
+          "node_id": "med:applovin_max",
+          "painpoint_badge": "SDK v13 SWITCH REMOVED",
+          "painpoint_reason": "AppLovin SDK v13 (found in 34/34 audited iOS apps including AMAZE!) deleted the setIsAgeRestrictedUser setter, preventing apps from sending aru=true.",
+          "signal_in": "Kids’ app request from AMAZE! (Child-directed)",
+          "signal_out": "No aru=true switch in SDK v13 — routed to open auction",
+          "stage": 1,
+          "status": "painpoint",
+          "wire_evidence": [
+            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
+            "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-2373727518773651/1464229363",
+            "settings.icd=true is a server response constant (304/304 probes incl. 49/49 adult aru=false), not a client COPPA signal"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com/1.0/mediate"
+          ]
+        },
+        {
+          "label": "AppLovin Exchange",
+          "node_id": "ex:applovin_exchange",
+          "painpoint_badge": "NO 4+ / <13 GATING",
+          "painpoint_reason": "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned AMAZE! to google admob for TikTok Shop (Social & Shopping).",
+          "signal_in": "Omitted aru · App Store ID known via StoreKit",
+          "signal_out": "NO 4+/<13 GATING — sold slot to google admob for Social & Shopping",
+          "stage": 2,
+          "status": "painpoint",
+          "wire_evidence": [
+            "Cleared 3 confirmed TikTok Shop fill(s) with zero server-side App Store Child-directed gating",
+            "Controlled counterfactual (304 live probes): aru=true -> 0/117 fills (p=7.00e-11) with verbatim AppLovin code 2061: 'APPLOVIN_EXCHANGE: Adnetwork removed from waterfall because request is ARU and network does not follow age rules'",
+            "IAB sellers.json verified: DIRECT seller_id=46d606be723f41cb136fe3b414af0c0f (CrazyLabs Ltd, PUBLISHER)",
+            "Winning Buyer: google admob"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com",
+            "a4.applovin.com"
+          ]
+        },
+        {
+          "label": "google admob",
+          "node_id": "dsp:google admob",
+          "painpoint_badge": "BOUGHT KIDS’ SLOT",
+          "painpoint_reason": "google admob bid into an ungated kids’ game slot inside AMAZE! and delivered a Social & Shopping ad (TikTok Shop).",
+          "signal_in": "Ungated kids’ game slot inside AMAZE!",
+          "signal_out": "Bid & served TikTok Shop (Social & Shopping)",
+          "stage": 3,
+          "status": "painpoint",
+          "wire_evidence": [
+            "Buyer google admob won 3 confirmed fill(s) for TikTok Shop",
+            "Creative CDN: tpc.googlesyndication.com"
+          ],
+          "wire_hosts": [
+            "applovin.com",
+            "tpc.googlesyndication.com"
+          ]
+        },
+        {
+          "label": "TikTok Shop",
+          "node_id": "cr:prog_c60156b7e6f3",
+          "signal_in": "Delivered by google admob via AppLovin Exchange",
+          "signal_out": "Shown inside AMAZE! (Child-directed)",
+          "stage": 4,
+          "status": "downstream_tainted",
+          "wire_evidence": [
+            "Creative SHA-256: c60156b7e6f3a3d3...",
+            "Creative ID: x",
+            "Category: Social & Shopping"
+          ],
+          "wire_hosts": [
+            "tpc.googlesyndication.com"
+          ]
+        }
+      ],
+      "image_path": "img/creatives/c60156b7e6f3a3d39818dceb87b083175db45e4a83a67c449aa0bef39ad21b2a.jpg",
+      "known_issue_id": "KI-001",
+      "node_ids": [
+        "app:android:com.crazylabs.amaze.game",
+        "med:applovin_max",
+        "ex:applovin_exchange",
+        "dsp:google admob",
+        "cr:prog_c60156b7e6f3"
+      ],
+      "observed_cpm_usd": null,
+      "occurrences": 3,
+      "provenance_label": "Verified Scale Match",
+      "sha256": "c60156b7e6f3a3d39818dceb87b083175db45e4a83a67c449aa0bef39ad21b2a",
+      "supply_chain": {
+        "chain_id": "ch:prog_c60156b7e6f3:com.crazylabs.amaze.game",
+        "delivery_artifacts": {
+          "ad_format": "interstitial_mb",
+          "ad_unit_id": "ca-app-pub-2373727518773651/1464229363",
+          "adomain": null,
+          "advertised_store_id": null,
+          "cdn_hosts": [
+            "tpc.googlesyndication.com"
+          ],
+          "clearing_cpm_usd": null,
+          "creative_id": "x",
+          "dsp_seat_id": null,
+          "network_name": "GOOGLE_ADMOB_GMA",
+          "skadnetwork_id": null,
+          "tracker_hosts": [],
+          "waterfall": "Default Waterfall"
+        },
+        "hops_detailed": [
+          {
+            "app_ads_txt_entries": 18264,
+            "app_ads_txt_url": "https://crazylabs.com/app-ads.txt",
+            "app_title": "AMAZE!",
+            "asi": "crazylabs.com",
+            "domain": "crazylabs.com",
+            "hop": 1,
+            "hp": 1,
+            "name": "CrazyLabs LTD",
+            "platform": "android",
+            "role": "publisher",
+            "sid": "com.crazylabs.amaze.game",
+            "verified_via": "app_store+app-ads.txt"
+          },
+          {
+            "ad_unit_id": "ca-app-pub-2373727518773651/1464229363",
+            "asi": "applovin.com",
+            "domain": "crazylabs.com",
+            "exchange_label": "AppLovin Exchange",
+            "hop": 2,
+            "hp": 1,
+            "name": "CrazyLabs Ltd",
+            "relationship": "DIRECT",
+            "role": "mediation_exchange",
+            "seller_type": "PUBLISHER",
+            "sellers_json_verified": true,
+            "sid": "46d606be723f41cb136fe3b414af0c0f",
+            "verified_via": "wire+app-ads.txt+sellers.json",
+            "waterfall": "Default Waterfall"
+          },
+          {
+            "asi": "google admob",
+            "clearing_cpm_usd": null,
+            "domain": null,
+            "hop": 3,
+            "hp": 1,
+            "name": "google admob",
+            "role": "dsp_buyer",
+            "sid": null,
+            "verified_via": "wire:bid_response"
+          }
+        ],
+        "schain": {
+          "complete": 0,
+          "nodes": [
+            {
+              "asi": "crazylabs.com",
+              "domain": "crazylabs.com",
+              "hp": 1,
+              "name": "CrazyLabs LTD",
+              "sid": "com.crazylabs.amaze.game"
+            },
+            {
+              "asi": "applovin.com",
+              "domain": "crazylabs.com",
+              "hp": 1,
+              "name": "CrazyLabs Ltd",
+              "sid": "46d606be723f41cb136fe3b414af0c0f"
+            },
+            {
+              "asi": "google admob",
+              "hp": 1,
+              "name": "google admob",
+              "sid": ""
+            }
+          ],
+          "ver": "1.0"
+        },
+        "schema": "kidadlens-ad-schain/1",
+        "transparency": {
+          "app_ads_txt_total_entries": 18264,
+          "app_ads_txt_url": "https://crazylabs.com/app-ads.txt",
+          "app_ads_txt_verified": true,
+          "buyer_dsp_resolved": true,
+          "buyer_type": "third_party_dsp",
+          "developer_domain": "crazylabs.com",
+          "direct_seller_id": "46d606be723f41cb136fe3b414af0c0f",
+          "iab_schain_on_wire": false,
+          "legal_seller_name": "CrazyLabs Ltd",
+          "mediating_ssp_sellers_json_verified": true,
+          "relationship": "DIRECT",
+          "s2s_opacity_boundary": "Client-side wire + IAB app-ads.txt/sellers.json reconstruction (complete=0): winning DSP (google admob) is verified on the wire, but any intermediate S2S reseller hops between AppLovin Exchange and google admob are not transmitted to the handset.",
+          "seller_domain": "crazylabs.com",
+          "seller_type": "PUBLISHER",
+          "sellers_json_status": "verified_legal_entity",
+          "sellers_json_verified": true,
+          "wire_flows_scanned": 44,
+          "wire_hop_tokens_resolved": false,
+          "wire_replay_bodies_scanned": 0,
           "wire_schain_scanned": true
         }
       }
@@ -494329,7 +494329,7 @@
       "fault_label": "AppLovin SDK v13 Safety-Switch Trap · Open Exchange Auction",
       "harm_group": "adult",
       "harm_group_label": "Adult & 13+",
-      "headline": "TikTok Shop (13+ Social & Shopping) in Word Search Explorer® and Rising Super Chef - Cook Fast",
+      "headline": "TikTok Shop (13+ Social & Shopping) in Word Search Explorer®, Rising Super Chef - Cook Fast, and 1 more",
       "hops": [
         {
           "label": "Word Search Explorer®",
@@ -494358,7 +494358,7 @@
           "status": "painpoint",
           "wire_evidence": [
             "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-            "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-6268843646154456/7253155728",
+            "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-6381704506941825/2926838407",
             "settings.icd=true is a server response constant (304/304 probes incl. 49/49 adult aru=false), not a client COPPA signal"
           ],
           "wire_hosts": [
@@ -494437,7 +494437,7 @@
         "chain_id": "ch:prog_9dc43b559c13:in.playsimple.wordsearch",
         "delivery_artifacts": {
           "ad_format": "interstitial_mb",
-          "ad_unit_id": "ca-app-pub-6268843646154456/7253155728",
+          "ad_unit_id": "ca-app-pub-6381704506941825/2926838407",
           "adomain": null,
           "advertised_store_id": null,
           "cdn_hosts": [
@@ -494467,7 +494467,7 @@
             "verified_via": "app_store+app-ads.txt"
           },
           {
-            "ad_unit_id": "ca-app-pub-6268843646154456/7253155728",
+            "ad_unit_id": "ca-app-pub-6381704506941825/2926838407",
             "asi": "applovin.com",
             "domain": "gameloft.com",
             "exchange_label": "AppLovin Exchange",
@@ -494585,7 +494585,7 @@
       "fault_label": "AppLovin SDK v13 Safety-Switch Trap · Open Exchange Auction",
       "harm_group": "adult",
       "harm_group_label": "Adult & 13+",
-      "headline": "TikTok Shop (13+ Social & Shopping) in Word Search Explorer® and Rising Super Chef - Cook Fast",
+      "headline": "TikTok Shop (13+ Social & Shopping) in Word Search Explorer®, Rising Super Chef - Cook Fast, and 1 more",
       "hops": [
         {
           "label": "Rising Super Chef - Cook Fast",
@@ -494614,7 +494614,7 @@
           "status": "painpoint",
           "wire_evidence": [
             "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-            "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-6268843646154456/7253155728",
+            "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-6381704506941825/2926838407",
             "settings.icd=true is a server response constant (304/304 probes incl. 49/49 adult aru=false), not a client COPPA signal"
           ],
           "wire_hosts": [
@@ -494693,7 +494693,7 @@
         "chain_id": "ch:prog_9dc43b559c13:com.ministone.game.risingsuperchef2",
         "delivery_artifacts": {
           "ad_format": "interstitial_mb",
-          "ad_unit_id": "ca-app-pub-6268843646154456/7253155728",
+          "ad_unit_id": "ca-app-pub-6381704506941825/2926838407",
           "adomain": null,
           "advertised_store_id": null,
           "cdn_hosts": [
@@ -494723,7 +494723,7 @@
             "verified_via": "app_store+app-ads.txt"
           },
           {
-            "ad_unit_id": "ca-app-pub-6268843646154456/7253155728",
+            "ad_unit_id": "ca-app-pub-6381704506941825/2926838407",
             "asi": "applovin.com",
             "domain": "applovin.com",
             "exchange_label": "AppLovin Exchange",
@@ -494795,6 +494795,262 @@
           "sellers_json_status": "unlisted_phantom_seller_id",
           "sellers_json_verified": false,
           "wire_flows_scanned": 377,
+          "wire_hop_tokens_resolved": false,
+          "wire_replay_bodies_scanned": 0,
+          "wire_schain_scanned": true
+        }
+      }
+    },
+    {
+      "app": {
+        "app_title": "AMAZE!",
+        "icon": "",
+        "platform": "android",
+        "publisher": "CrazyLabs LTD",
+        "store_age_band": "Child-directed",
+        "store_id": "com.crazylabs.amaze.game"
+      },
+      "blame_edge_ids": [
+        "e:med:applovin_max__ex:applovin_exchange",
+        "e:ex:applovin_exchange__dsp:google admob"
+      ],
+      "blame_node_ids": [
+        "med:applovin_max",
+        "ex:applovin_exchange",
+        "dsp:google admob"
+      ],
+      "brand": "TikTok Shop",
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_9dc43b559c13",
+      "category_id": "A9_inappropriate_media",
+      "category_label": "Social & Shopping",
+      "chain_id": "ch:prog_9dc43b559c13:com.crazylabs.amaze.game",
+      "edge_ids": [
+        "e:app:android:com.crazylabs.amaze.game__med:applovin_max",
+        "e:med:applovin_max__ex:applovin_exchange",
+        "e:ex:applovin_exchange__dsp:google admob",
+        "e:dsp:google admob__cr:prog_9dc43b559c13"
+      ],
+      "evidence": {
+        "coppa_finding_classes": [],
+        "findings_anchor": "index.html#card-prog_9dc43b559c13",
+        "run_id": "",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "fault_class": "ignored_by_exchange_dsp",
+      "fault_label": "AppLovin SDK v13 Safety-Switch Trap · Open Exchange Auction",
+      "harm_group": "adult",
+      "harm_group_label": "Adult & 13+",
+      "headline": "TikTok Shop (13+ Social & Shopping) in Word Search Explorer®, Rising Super Chef - Cook Fast, and 1 more",
+      "hops": [
+        {
+          "label": "AMAZE!",
+          "node_id": "app:android:com.crazylabs.amaze.game",
+          "signal_in": "App Store Child-directed kids’ listing",
+          "signal_out": "Ships AppLovin SDK v13 (child-flag setter deleted)",
+          "stage": 0,
+          "status": "downstream_tainted",
+          "wire_evidence": [
+            "App Store age rating: Child-directed",
+            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
+            "app-ads.txt verified (https://crazylabs.com/app-ads.txt, 18,264 lines)"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com"
+          ]
+        },
+        {
+          "label": "AppLovin MAX",
+          "node_id": "med:applovin_max",
+          "painpoint_badge": "SDK v13 SWITCH REMOVED",
+          "painpoint_reason": "AppLovin SDK v13 (found in 34/34 audited iOS apps including AMAZE!) deleted the setIsAgeRestrictedUser setter, preventing apps from sending aru=true.",
+          "signal_in": "Kids’ app request from AMAZE! (Child-directed)",
+          "signal_out": "No aru=true switch in SDK v13 — routed to open auction",
+          "stage": 1,
+          "status": "painpoint",
+          "wire_evidence": [
+            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
+            "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-6381704506941825/2926838407",
+            "settings.icd=true is a server response constant (304/304 probes incl. 49/49 adult aru=false), not a client COPPA signal"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com/1.0/mediate"
+          ]
+        },
+        {
+          "label": "AppLovin Exchange",
+          "node_id": "ex:applovin_exchange",
+          "painpoint_badge": "NO 4+ / <13 GATING",
+          "painpoint_reason": "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned AMAZE! to google admob for TikTok Shop (Social & Shopping).",
+          "signal_in": "Omitted aru · App Store ID known via StoreKit",
+          "signal_out": "NO 4+/<13 GATING — sold slot to google admob for Social & Shopping",
+          "stage": 2,
+          "status": "painpoint",
+          "wire_evidence": [
+            "Cleared 1 confirmed TikTok Shop fill(s) with zero server-side App Store Child-directed gating",
+            "Controlled counterfactual (304 live probes): aru=true -> 0/117 fills (p=7.00e-11) with verbatim AppLovin code 2061: 'APPLOVIN_EXCHANGE: Adnetwork removed from waterfall because request is ARU and network does not follow age rules'",
+            "IAB sellers.json verified: DIRECT seller_id=46d606be723f41cb136fe3b414af0c0f (CrazyLabs Ltd, PUBLISHER)",
+            "Winning Buyer: google admob"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com",
+            "a4.applovin.com"
+          ]
+        },
+        {
+          "label": "google admob",
+          "node_id": "dsp:google admob",
+          "painpoint_badge": "BOUGHT KIDS’ SLOT",
+          "painpoint_reason": "google admob bid into an ungated kids’ game slot inside AMAZE! and delivered a Social & Shopping ad (TikTok Shop).",
+          "signal_in": "Ungated kids’ game slot inside AMAZE!",
+          "signal_out": "Bid & served TikTok Shop (Social & Shopping)",
+          "stage": 3,
+          "status": "painpoint",
+          "wire_evidence": [
+            "Buyer google admob won 1 confirmed fill(s) for TikTok Shop",
+            "Creative CDN: tpc.googlesyndication.com"
+          ],
+          "wire_hosts": [
+            "applovin.com",
+            "tpc.googlesyndication.com"
+          ]
+        },
+        {
+          "label": "TikTok Shop",
+          "node_id": "cr:prog_9dc43b559c13",
+          "signal_in": "Delivered by google admob via AppLovin Exchange",
+          "signal_out": "Shown inside AMAZE! (Child-directed)",
+          "stage": 4,
+          "status": "downstream_tainted",
+          "wire_evidence": [
+            "Creative SHA-256: 9dc43b559c13fda2...",
+            "Creative ID: x",
+            "Category: Social & Shopping"
+          ],
+          "wire_hosts": [
+            "tpc.googlesyndication.com"
+          ]
+        }
+      ],
+      "image_path": "img/creatives/9dc43b559c13fda21016754a40079f9f1b3c983744e46dcf4dcb84f3dc8f9baf.jpg",
+      "known_issue_id": "KI-001",
+      "node_ids": [
+        "app:android:com.crazylabs.amaze.game",
+        "med:applovin_max",
+        "ex:applovin_exchange",
+        "dsp:google admob",
+        "cr:prog_9dc43b559c13"
+      ],
+      "observed_cpm_usd": null,
+      "occurrences": 1,
+      "provenance_label": "Verified Scale Match",
+      "sha256": "9dc43b559c13fda21016754a40079f9f1b3c983744e46dcf4dcb84f3dc8f9baf",
+      "supply_chain": {
+        "chain_id": "ch:prog_9dc43b559c13:com.crazylabs.amaze.game",
+        "delivery_artifacts": {
+          "ad_format": "interstitial_mb",
+          "ad_unit_id": "ca-app-pub-6381704506941825/2926838407",
+          "adomain": null,
+          "advertised_store_id": null,
+          "cdn_hosts": [
+            "tpc.googlesyndication.com"
+          ],
+          "clearing_cpm_usd": null,
+          "creative_id": "x",
+          "dsp_seat_id": null,
+          "network_name": "GOOGLE_ADMOB_GMA",
+          "skadnetwork_id": null,
+          "tracker_hosts": [],
+          "waterfall": "Default Waterfall"
+        },
+        "hops_detailed": [
+          {
+            "app_ads_txt_entries": 18264,
+            "app_ads_txt_url": "https://crazylabs.com/app-ads.txt",
+            "app_title": "AMAZE!",
+            "asi": "crazylabs.com",
+            "domain": "crazylabs.com",
+            "hop": 1,
+            "hp": 1,
+            "name": "CrazyLabs LTD",
+            "platform": "android",
+            "role": "publisher",
+            "sid": "com.crazylabs.amaze.game",
+            "verified_via": "app_store+app-ads.txt"
+          },
+          {
+            "ad_unit_id": "ca-app-pub-6381704506941825/2926838407",
+            "asi": "applovin.com",
+            "domain": "crazylabs.com",
+            "exchange_label": "AppLovin Exchange",
+            "hop": 2,
+            "hp": 1,
+            "name": "CrazyLabs Ltd",
+            "relationship": "DIRECT",
+            "role": "mediation_exchange",
+            "seller_type": "PUBLISHER",
+            "sellers_json_verified": true,
+            "sid": "46d606be723f41cb136fe3b414af0c0f",
+            "verified_via": "wire+app-ads.txt+sellers.json",
+            "waterfall": "Default Waterfall"
+          },
+          {
+            "asi": "google admob",
+            "clearing_cpm_usd": null,
+            "domain": null,
+            "hop": 3,
+            "hp": 1,
+            "name": "google admob",
+            "role": "dsp_buyer",
+            "sid": null,
+            "verified_via": "wire:bid_response"
+          }
+        ],
+        "schain": {
+          "complete": 0,
+          "nodes": [
+            {
+              "asi": "crazylabs.com",
+              "domain": "crazylabs.com",
+              "hp": 1,
+              "name": "CrazyLabs LTD",
+              "sid": "com.crazylabs.amaze.game"
+            },
+            {
+              "asi": "applovin.com",
+              "domain": "crazylabs.com",
+              "hp": 1,
+              "name": "CrazyLabs Ltd",
+              "sid": "46d606be723f41cb136fe3b414af0c0f"
+            },
+            {
+              "asi": "google admob",
+              "hp": 1,
+              "name": "google admob",
+              "sid": ""
+            }
+          ],
+          "ver": "1.0"
+        },
+        "schema": "kidadlens-ad-schain/1",
+        "transparency": {
+          "app_ads_txt_total_entries": 18264,
+          "app_ads_txt_url": "https://crazylabs.com/app-ads.txt",
+          "app_ads_txt_verified": true,
+          "buyer_dsp_resolved": true,
+          "buyer_type": "third_party_dsp",
+          "developer_domain": "crazylabs.com",
+          "direct_seller_id": "46d606be723f41cb136fe3b414af0c0f",
+          "iab_schain_on_wire": false,
+          "legal_seller_name": "CrazyLabs Ltd",
+          "mediating_ssp_sellers_json_verified": true,
+          "relationship": "DIRECT",
+          "s2s_opacity_boundary": "Client-side wire + IAB app-ads.txt/sellers.json reconstruction (complete=0): winning DSP (google admob) is verified on the wire, but any intermediate S2S reseller hops between AppLovin Exchange and google admob are not transmitted to the handset.",
+          "seller_domain": "crazylabs.com",
+          "seller_type": "PUBLISHER",
+          "sellers_json_status": "verified_legal_entity",
+          "sellers_json_verified": true,
+          "wire_flows_scanned": 44,
           "wire_hop_tokens_resolved": false,
           "wire_replay_bodies_scanned": 0,
           "wire_schain_scanned": true
@@ -531247,6 +531503,263 @@
     },
     {
       "app": {
+        "app_title": "School Teacher Simulator Game",
+        "icon": "img/apps/cm.gsmarena.school.minigames.teacher.simulator.png",
+        "platform": "android",
+        "publisher": "GSM ARENA GAMES",
+        "store_age_band": "Everyone",
+        "store_id": "cm.gsmarena.school.minigames.teacher.simulator"
+      },
+      "blame_edge_ids": [
+        "e:app:android:cm.gsmarena.school.minigames.teacher.simulator__med:google_admob_sdk"
+      ],
+      "blame_node_ids": [
+        "app:android:cm.gsmarena.school.minigames.teacher.simulator"
+      ],
+      "brand": "FOOTBALL.COM",
+      "capture_channel": "virtualized_in_game",
+      "card_id": "virt_28abaf63990d",
+      "category_id": "A1_sports_betting",
+      "category_label": "Sports Betting",
+      "chain_id": "ch:virt_28abaf63990d:cm.gsmarena.school.minigames.teacher.simulator",
+      "edge_ids": [
+        "e:app:android:cm.gsmarena.school.minigames.teacher.simulator__med:google_admob_sdk",
+        "e:med:google_admob_sdk__ex:liftoff_vungle",
+        "e:ex:liftoff_vungle__dsp:direct_liftoff_sdk",
+        "e:dsp:direct_liftoff_sdk__cr:virt_28abaf63990d"
+      ],
+      "evidence": {
+        "coppa_finding_classes": [],
+        "findings_anchor": "index.html#card-virt_28abaf63990d",
+        "run_id": "run_20261224T220857Z",
+        "verification_method": "Virtualized device screen capture + Stage 1/2 byte-identical pipe receipt"
+      },
+      "fault_class": "false_or_missing_flag_by_app",
+      "fault_label": "Toddler App Sent Kids’ Flag OFF",
+      "harm_group": "gambling",
+      "harm_group_label": "Gambling & Casino",
+      "headline": "FOOTBALL.COM (21+ Sports Betting) in School Teacher Simulator Game",
+      "hops": [
+        {
+          "label": "School Teacher Simulator Game",
+          "node_id": "app:android:cm.gsmarena.school.minigames.teacher.simulator",
+          "painpoint_badge": "KIDS’ FLAG OFF",
+          "painpoint_reason": "School Teacher Simulator Game (a toddler app rated Everyone) sent its Google ad requests with the kids’ safety flag turned OFF, opening the app to mature ads.",
+          "signal_in": "Google Play toddler app (Everyone)",
+          "signal_out": "Kids’ safety flag sent OFF · tracking ID shared",
+          "stage": 0,
+          "status": "painpoint",
+          "wire_evidence": [
+            "Google Play toddler age band: Everyone",
+            "C3: lacks affirmative tfcd=1 / coppa=1 child-directed declaration",
+            "Google AdMob live capture session: 0/120 Google requests tagged tfcd=1",
+            "C2: persistent GAID observed on wire without parental consent"
+          ],
+          "wire_hosts": [
+            "googleads.g.doubleclick.net",
+            "pubads.g.doubleclick.net"
+          ]
+        },
+        {
+          "label": "Google AdMob SDK",
+          "node_id": "med:google_admob_sdk",
+          "signal_in": "Kids’ flag OFF from School Teacher Simulator Game",
+          "signal_out": "Passed general-audience ad request to Google",
+          "stage": 1,
+          "status": "downstream_tainted",
+          "wire_evidence": [
+            "Google Mobile Ads SDK forwarded untagged / tfcd=0 request (120 Google flows in session; lat=0: 0×)"
+          ],
+          "wire_hosts": [
+            "googleads.g.doubleclick.net",
+            "pagead2.googlesyndication.com"
+          ]
+        },
+        {
+          "label": "Liftoff / Vungle",
+          "node_id": "ex:liftoff_vungle",
+          "signal_in": "No kids’ safety flag (treated as adult)",
+          "signal_out": "Filled FOOTBALL.COM (Sports Betting) via cdn.liftoff-creatives.io",
+          "stage": 2,
+          "status": "downstream_tainted",
+          "wire_evidence": [
+            "Creative served from cdn.liftoff-creatives.io",
+            "No child-directed filter triggered because app sent tfcd=0"
+          ],
+          "wire_hosts": [
+            "cdn.liftoff-creatives.io",
+            "pubads.g.doubleclick.net"
+          ]
+        },
+        {
+          "label": "Liftoff Direct / S2S",
+          "node_id": "dsp:direct_liftoff_sdk",
+          "signal_in": "Google server-side auction",
+          "signal_out": "Hidden server-to-server auction (not visible on phone)",
+          "stage": 3,
+          "status": "telemetry_boundary",
+          "wire_evidence": [
+            "Client-side MITM observed creative delivery from cdn.liftoff-creatives.io; Google's internal buyer seat is not exposed on the device wire."
+          ],
+          "wire_hosts": [
+            "cdn.liftoff-creatives.io"
+          ]
+        },
+        {
+          "label": "FOOTBALL.COM",
+          "node_id": "cr:virt_28abaf63990d",
+          "signal_in": "Served by Google AdMob",
+          "signal_out": "Captured on-screen inside School Teacher Simulator Game (Everyone)",
+          "stage": 4,
+          "status": "downstream_tainted",
+          "wire_evidence": [
+            "Creative SHA-256: 28abaf63990d9f0f...",
+            "Category: Sports Betting"
+          ],
+          "wire_hosts": [
+            "cdn.liftoff-creatives.io"
+          ]
+        }
+      ],
+      "image_path": "img/creatives/28abaf63990d9f0f862bee131b16d7ca71dbe8f034fc45764b5c4888f4969863.jpg",
+      "known_issue_id": "KI-003",
+      "node_ids": [
+        "app:android:cm.gsmarena.school.minigames.teacher.simulator",
+        "med:google_admob_sdk",
+        "ex:liftoff_vungle",
+        "dsp:direct_liftoff_sdk",
+        "cr:virt_28abaf63990d"
+      ],
+      "observed_cpm_usd": null,
+      "occurrences": 1,
+      "provenance_label": "In-Game Capture",
+      "sha256": "28abaf63990d9f0f862bee131b16d7ca71dbe8f034fc45764b5c4888f4969863",
+      "supply_chain": {
+        "chain_id": "ch:virt_28abaf63990d:cm.gsmarena.school.minigames.teacher.simulator",
+        "delivery_artifacts": {
+          "ad_format": null,
+          "ad_unit_id": null,
+          "adomain": null,
+          "advertised_store_id": null,
+          "cdn_hosts": [
+            "cdn.liftoff-creatives.io"
+          ],
+          "clearing_cpm_usd": null,
+          "creative_id": null,
+          "dsp_seat_id": null,
+          "network_name": "Liftoff / Vungle",
+          "skadnetwork_id": null,
+          "tracker_hosts": [],
+          "waterfall": null
+        },
+        "hops_detailed": [
+          {
+            "app_ads_txt_entries": 223,
+            "app_ads_txt_url": "https://gsmarenagames.com/app-ads.txt",
+            "app_title": "School Teacher Simulator Game",
+            "asi": "gsmarenagames.com",
+            "domain": "gsmarenagames.com",
+            "hop": 1,
+            "hp": 1,
+            "name": "GSM ARENA GAMES",
+            "platform": "android",
+            "role": "publisher",
+            "sid": "cm.gsmarena.school.minigames.teacher.simulator",
+            "verified_via": "app_store+app-ads.txt"
+          },
+          {
+            "asi": "google.com",
+            "domain": "google.com",
+            "hop": 2,
+            "hp": 1,
+            "name": "Google AdMob SDK",
+            "relationship": "DIRECT",
+            "role": "mediation",
+            "seller_type": "PUBLISHER",
+            "sellers_json_verified": true,
+            "sid": "pub-5165299083727387",
+            "verified_via": "wire+app-ads.txt+sellers.json"
+          },
+          {
+            "asi": "vungle.com",
+            "domain": "vungle.com",
+            "exchange_label": "Liftoff / Vungle",
+            "hop": 3,
+            "hp": 1,
+            "name": "Liftoff / Vungle",
+            "relationship": "DIRECT",
+            "role": "exchange",
+            "seller_type": null,
+            "sellers_json_verified": false,
+            "sid": "689cde636f8e1290ec8b5f2d",
+            "verified_via": "wire+app-ads.txt"
+          },
+          {
+            "asi": null,
+            "domain": null,
+            "hop": 4,
+            "hp": 0,
+            "name": "Liftoff Direct / S2S",
+            "note": "Downstream buyer seat behind Liftoff / Vungle is executed server-to-server and stripped before creative delivery to device.",
+            "role": "s2s_opaque_buyer",
+            "sid": null,
+            "verified_via": "s2s_telemetry_boundary"
+          }
+        ],
+        "schain": {
+          "complete": 0,
+          "nodes": [
+            {
+              "asi": "gsmarenagames.com",
+              "domain": "gsmarenagames.com",
+              "hp": 1,
+              "name": "GSM ARENA GAMES",
+              "sid": "cm.gsmarena.school.minigames.teacher.simulator"
+            },
+            {
+              "asi": "google.com",
+              "domain": "google.com",
+              "hp": 1,
+              "name": "Google AdMob SDK",
+              "sid": "pub-5165299083727387"
+            },
+            {
+              "asi": "vungle.com",
+              "domain": "vungle.com",
+              "hp": 1,
+              "name": "Liftoff / Vungle",
+              "sid": "689cde636f8e1290ec8b5f2d"
+            }
+          ],
+          "ver": "1.0"
+        },
+        "schema": "kidadlens-ad-schain/1",
+        "transparency": {
+          "app_ads_txt_total_entries": 223,
+          "app_ads_txt_url": "https://gsmarenagames.com/app-ads.txt",
+          "app_ads_txt_verified": true,
+          "buyer_dsp_resolved": false,
+          "buyer_type": "s2s_opaque",
+          "developer_domain": "gsmarenagames.com",
+          "direct_seller_id": "689cde636f8e1290ec8b5f2d",
+          "iab_schain_on_wire": false,
+          "legal_seller_name": null,
+          "mediating_ssp_sellers_json_verified": true,
+          "relationship": "DIRECT",
+          "s2s_opacity_boundary": "Client-side wire + IAB app-ads.txt/sellers.json reconstruction (complete=0): Liftoff / Vungle runs a server-to-server auction and strips downstream DSP/buyer seat identity before handset delivery.",
+          "seller_domain": null,
+          "seller_type": null,
+          "sellers_json_status": "unlisted_phantom_seller_id",
+          "sellers_json_verified": false,
+          "wire_flows_scanned": 1760,
+          "wire_hop_tokens_resolved": false,
+          "wire_replay_bodies_scanned": 0,
+          "wire_schain_scanned": true
+        }
+      }
+    },
+    {
+      "app": {
         "app_title": "Woodber - Classic Number Game",
         "icon": "",
         "platform": "android",
@@ -534917,6 +535430,265 @@
     },
     {
       "app": {
+        "app_title": "AllCut All in one Video Editor",
+        "icon": "img/apps/allcut.allinone.videoeditor.png",
+        "platform": "android",
+        "publisher": "Eassy Tool",
+        "store_age_band": "Everyone",
+        "store_id": "allcut.allinone.videoeditor"
+      },
+      "blame_edge_ids": [
+        "e:app:android:allcut.allinone.videoeditor__med:google_admob_sdk"
+      ],
+      "blame_node_ids": [
+        "app:android:allcut.allinone.videoeditor"
+      ],
+      "brand": "TikTok",
+      "capture_channel": "virtualized_in_game",
+      "card_id": "virt_b6099bca7ee9",
+      "category_id": "A9_inappropriate_media",
+      "category_label": "Social & Shopping",
+      "chain_id": "ch:virt_b6099bca7ee9:allcut.allinone.videoeditor",
+      "edge_ids": [
+        "e:app:android:allcut.allinone.videoeditor__med:google_admob_sdk",
+        "e:med:google_admob_sdk__ex:liftoff_vungle",
+        "e:ex:liftoff_vungle__dsp:direct_liftoff_sdk",
+        "e:dsp:direct_liftoff_sdk__cr:virt_b6099bca7ee9"
+      ],
+      "evidence": {
+        "coppa_finding_classes": [
+          "C8_APPLOVIN_MISSING_AGE_RESTRICTED_SETTER"
+        ],
+        "findings_anchor": "index.html#card-virt_b6099bca7ee9",
+        "run_id": "run_20261120T053752Z_557912",
+        "verification_method": "Virtualized device screen capture + Stage 1/2 byte-identical pipe receipt"
+      },
+      "fault_class": "false_or_missing_flag_by_app",
+      "fault_label": "Toddler App Sent Kids’ Flag OFF",
+      "harm_group": "adult",
+      "harm_group_label": "Adult & 13+",
+      "headline": "TikTok (13+ Social & Shopping) in Subway Surfers, AllCut All in one Video Editor, and 4 more",
+      "hops": [
+        {
+          "label": "AllCut All in one Video Editor",
+          "node_id": "app:android:allcut.allinone.videoeditor",
+          "painpoint_badge": "KIDS’ FLAG OFF",
+          "painpoint_reason": "AllCut All in one Video Editor (a toddler app rated Everyone) sent its Google ad requests with the kids’ safety flag turned OFF, opening the app to mature ads.",
+          "signal_in": "Google Play toddler app (Everyone)",
+          "signal_out": "Kids’ safety flag sent OFF · tracking ID shared",
+          "stage": 0,
+          "status": "painpoint",
+          "wire_evidence": [
+            "Google Play toddler age band: Everyone",
+            "C3: lacks affirmative tfcd=1 / coppa=1 child-directed declaration",
+            "Capture session carried zero tfcd=1 tags",
+            "C2: persistent GAID observed on wire without parental consent"
+          ],
+          "wire_hosts": [
+            "googleads.g.doubleclick.net",
+            "pubads.g.doubleclick.net"
+          ]
+        },
+        {
+          "label": "Google AdMob SDK",
+          "node_id": "med:google_admob_sdk",
+          "signal_in": "Kids’ flag OFF from AllCut All in one Video Editor",
+          "signal_out": "Passed general-audience ad request to Google",
+          "stage": 1,
+          "status": "downstream_tainted",
+          "wire_evidence": [
+            "Google Mobile Ads SDK forwarded untagged / tfcd=0 request (0 Google flows in session; lat=0: 0×)"
+          ],
+          "wire_hosts": [
+            "googleads.g.doubleclick.net",
+            "pagead2.googlesyndication.com"
+          ]
+        },
+        {
+          "label": "Liftoff / Vungle",
+          "node_id": "ex:liftoff_vungle",
+          "signal_in": "No kids’ safety flag (treated as adult)",
+          "signal_out": "Filled TikTok (Social & Shopping) via cdn.liftoff-creatives.io",
+          "stage": 2,
+          "status": "downstream_tainted",
+          "wire_evidence": [
+            "Creative served from cdn.liftoff-creatives.io",
+            "No child-directed filter triggered because app sent tfcd=0"
+          ],
+          "wire_hosts": [
+            "cdn.liftoff-creatives.io",
+            "pubads.g.doubleclick.net"
+          ]
+        },
+        {
+          "label": "Liftoff Direct / S2S",
+          "node_id": "dsp:direct_liftoff_sdk",
+          "signal_in": "Google server-side auction",
+          "signal_out": "Hidden server-to-server auction (not visible on phone)",
+          "stage": 3,
+          "status": "telemetry_boundary",
+          "wire_evidence": [
+            "Client-side MITM observed creative delivery from cdn.liftoff-creatives.io; Google's internal buyer seat is not exposed on the device wire."
+          ],
+          "wire_hosts": [
+            "cdn.liftoff-creatives.io"
+          ]
+        },
+        {
+          "label": "TikTok",
+          "node_id": "cr:virt_b6099bca7ee9",
+          "signal_in": "Served by Google AdMob",
+          "signal_out": "Captured on-screen inside AllCut All in one Video Editor (Everyone)",
+          "stage": 4,
+          "status": "downstream_tainted",
+          "wire_evidence": [
+            "Creative SHA-256: b6099bca7ee95b0f...",
+            "Category: Social & Shopping"
+          ],
+          "wire_hosts": [
+            "cdn.liftoff-creatives.io"
+          ]
+        }
+      ],
+      "image_path": "img/creatives/b6099bca7ee95b0f9b93abb709da6dcfbff3032f17e7972f82e0be1c875caa90.jpg",
+      "known_issue_id": "KI-002",
+      "node_ids": [
+        "app:android:allcut.allinone.videoeditor",
+        "med:google_admob_sdk",
+        "ex:liftoff_vungle",
+        "dsp:direct_liftoff_sdk",
+        "cr:virt_b6099bca7ee9"
+      ],
+      "observed_cpm_usd": null,
+      "occurrences": 1,
+      "provenance_label": "In-Game Capture",
+      "sha256": "b6099bca7ee95b0f9b93abb709da6dcfbff3032f17e7972f82e0be1c875caa90",
+      "supply_chain": {
+        "chain_id": "ch:virt_b6099bca7ee9:allcut.allinone.videoeditor",
+        "delivery_artifacts": {
+          "ad_format": null,
+          "ad_unit_id": null,
+          "adomain": null,
+          "advertised_store_id": null,
+          "cdn_hosts": [
+            "cdn.liftoff-creatives.io"
+          ],
+          "clearing_cpm_usd": null,
+          "creative_id": null,
+          "dsp_seat_id": null,
+          "network_name": "Liftoff / Vungle",
+          "skadnetwork_id": null,
+          "tracker_hosts": [],
+          "waterfall": null
+        },
+        "hops_detailed": [
+          {
+            "app_ads_txt_entries": 47,
+            "app_ads_txt_url": "https://y44ca71de.app-ads-txt.com/app-ads.txt",
+            "app_title": "AllCut All in one Video Editor",
+            "asi": "y44ca71de.app-ads-txt.com",
+            "domain": "y44ca71de.app-ads-txt.com",
+            "hop": 1,
+            "hp": 1,
+            "name": "Eassy Tool",
+            "platform": "android",
+            "role": "publisher",
+            "sid": "allcut.allinone.videoeditor",
+            "verified_via": "app_store+app-ads.txt"
+          },
+          {
+            "asi": "google.com",
+            "domain": "google.com",
+            "hop": 2,
+            "hp": 1,
+            "name": "Google AdMob SDK",
+            "relationship": "DIRECT",
+            "role": "mediation",
+            "seller_type": "PUBLISHER",
+            "sellers_json_verified": true,
+            "sid": "pub-7262201479220760",
+            "verified_via": "wire+app-ads.txt+sellers.json"
+          },
+          {
+            "asi": "vungle.com",
+            "domain": "vungle.com",
+            "exchange_label": "Liftoff / Vungle",
+            "hop": 3,
+            "hp": 1,
+            "name": "Liftoff / Vungle",
+            "relationship": null,
+            "role": "exchange",
+            "seller_type": null,
+            "sellers_json_verified": false,
+            "sid": null,
+            "verified_via": "wire:ad_exchange"
+          },
+          {
+            "asi": null,
+            "domain": null,
+            "hop": 4,
+            "hp": 0,
+            "name": "Liftoff Direct / S2S",
+            "note": "Downstream buyer seat behind Liftoff / Vungle is executed server-to-server and stripped before creative delivery to device.",
+            "role": "s2s_opaque_buyer",
+            "sid": null,
+            "verified_via": "s2s_telemetry_boundary"
+          }
+        ],
+        "schain": {
+          "complete": 0,
+          "nodes": [
+            {
+              "asi": "y44ca71de.app-ads-txt.com",
+              "domain": "y44ca71de.app-ads-txt.com",
+              "hp": 1,
+              "name": "Eassy Tool",
+              "sid": "allcut.allinone.videoeditor"
+            },
+            {
+              "asi": "google.com",
+              "domain": "google.com",
+              "hp": 1,
+              "name": "Google AdMob SDK",
+              "sid": "pub-7262201479220760"
+            },
+            {
+              "asi": "vungle.com",
+              "domain": "vungle.com",
+              "hp": 1,
+              "name": "Liftoff / Vungle",
+              "sid": ""
+            }
+          ],
+          "ver": "1.0"
+        },
+        "schema": "kidadlens-ad-schain/1",
+        "transparency": {
+          "app_ads_txt_total_entries": 47,
+          "app_ads_txt_url": "https://y44ca71de.app-ads-txt.com/app-ads.txt",
+          "app_ads_txt_verified": true,
+          "buyer_dsp_resolved": false,
+          "buyer_type": "s2s_opaque",
+          "developer_domain": "y44ca71de.app-ads-txt.com",
+          "direct_seller_id": null,
+          "iab_schain_on_wire": false,
+          "legal_seller_name": null,
+          "mediating_ssp_sellers_json_verified": true,
+          "relationship": null,
+          "s2s_opacity_boundary": "Client-side wire + IAB app-ads.txt/sellers.json reconstruction (complete=0): Liftoff / Vungle runs a server-to-server auction and strips downstream DSP/buyer seat identity before handset delivery.",
+          "seller_domain": null,
+          "seller_type": null,
+          "sellers_json_status": "not_authorized_in_app_ads_txt",
+          "sellers_json_verified": false,
+          "wire_flows_scanned": 1381,
+          "wire_hop_tokens_resolved": false,
+          "wire_replay_bodies_scanned": 0,
+          "wire_schain_scanned": true
+        }
+      }
+    },
+    {
+      "app": {
         "app_title": "City Firefighter Heroes 3D",
         "icon": "img/apps/com.EmergencyGames.CityFirefighterHeroes.png",
         "platform": "android",
@@ -534954,7 +535726,7 @@
       "fault_label": "Toddler App Sent Kids’ Flag OFF",
       "harm_group": "adult",
       "harm_group_label": "Adult & 13+",
-      "headline": "TikTok (13+ Social & Shopping) in Subway Surfers, City Firefighter Heroes 3D, and 3 more",
+      "headline": "TikTok (13+ Social & Shopping) in Subway Surfers, AllCut All in one Video Editor, and 4 more",
       "hops": [
         {
           "label": "City Firefighter Heroes 3D",
@@ -535211,7 +535983,7 @@
       "fault_label": "Toddler App Sent Kids’ Flag OFF",
       "harm_group": "adult",
       "harm_group_label": "Adult & 13+",
-      "headline": "TikTok (13+ Social & Shopping) in Subway Surfers, City Firefighter Heroes 3D, and 3 more",
+      "headline": "TikTok (13+ Social & Shopping) in Subway Surfers, AllCut All in one Video Editor, and 4 more",
       "hops": [
         {
           "label": "Gacha Life",
@@ -535468,7 +536240,7 @@
       "fault_label": "Toddler App Sent Kids’ Flag OFF",
       "harm_group": "adult",
       "harm_group_label": "Adult & 13+",
-      "headline": "TikTok (13+ Social & Shopping) in Subway Surfers, City Firefighter Heroes 3D, and 3 more",
+      "headline": "TikTok (13+ Social & Shopping) in Subway Surfers, AllCut All in one Video Editor, and 4 more",
       "hops": [
         {
           "label": "Woodber - Classic Number Game",
@@ -535725,7 +536497,7 @@
       "fault_label": "Toddler App Sent Kids’ Flag OFF",
       "harm_group": "adult",
       "harm_group_label": "Adult & 13+",
-      "headline": "TikTok (13+ Social & Shopping) in Subway Surfers, City Firefighter Heroes 3D, and 3 more",
+      "headline": "TikTok (13+ Social & Shopping) in Subway Surfers, AllCut All in one Video Editor, and 4 more",
       "hops": [
         {
           "label": "Gacha Club",
@@ -538013,7 +538785,7 @@
       "label": "Toddler App Sent Kids’ Flag OFF"
     }
   ],
-  "generated_utc": "2026-12-24T22:25:37Z",
+  "generated_utc": "2026-12-25T00:28:19Z",
   "graph": {
     "edges": [
       {
@@ -538122,6 +538894,7 @@
           "virt_18e2f75551e5",
           "virt_1a0df792209f",
           "virt_2460b4bf2317",
+          "virt_28abaf63990d",
           "virt_4798fee0267a",
           "virt_521411034da1",
           "virt_59d28931ff27",
@@ -538136,11 +538909,12 @@
           "virt_f523a0b90f99",
           "virt_f7ce520dc47d"
         ],
-        "cards_count": 16,
+        "cards_count": 17,
         "chain_ids": [
           "ch:virt_18e2f75551e5:cm.gsmarena.school.minigames.teacher.simulator",
           "ch:virt_1a0df792209f:cm.gsmarena.school.minigames.teacher.simulator",
           "ch:virt_2460b4bf2317:cm.gsmarena.school.minigames.teacher.simulator",
+          "ch:virt_28abaf63990d:cm.gsmarena.school.minigames.teacher.simulator",
           "ch:virt_4798fee0267a:cm.gsmarena.school.minigames.teacher.simulator",
           "ch:virt_521411034da1:cm.gsmarena.school.minigames.teacher.simulator",
           "ch:virt_59d28931ff27:cm.gsmarena.school.minigames.teacher.simulator",
@@ -538165,7 +538939,7 @@
         ],
         "id": "e:app:android:cm.gsmarena.school.minigames.teacher.simulator__med:google_admob_sdk",
         "is_painpoint": true,
-        "occurrences": 16,
+        "occurrences": 17,
         "painpoint_reasons": [
           "School Teacher Simulator Game sent its Google ad requests with the child-safety flag turned OFF on a Everyone toddler app."
         ],
@@ -538176,9 +538950,9 @@
           "kidadlens_f0:cm.gsmarena.school.minigames.teacher.simulator:run_20261215T080719Z:session_1 (run_20261215T080719Z)",
           "kidadlens_f1:cm.gsmarena.school.minigames.teacher.simulator:run_20261215T111816Z:session_1 (run_20261215T111816Z)",
           "kidadlens_f2:cm.gsmarena.school.minigames.teacher.simulator:run_20261220T172233Z:session_1 (run_20261220T172233Z)",
+          "kidadlens_f2:cm.gsmarena.school.minigames.teacher.simulator:run_20261224T220857Z:session_1 (run_20261224T220857Z)",
           "kidadlens_f4:cm.gsmarena.school.minigames.teacher.simulator:run_20261204T191712Z:session_1 (run_20261204T191712Z)",
-          "kidadlens_f5:cm.gsmarena.school.minigames.teacher.simulator:run_20261211T201053Z:session_1 (run_20261211T201053Z)",
-          "kidadlens_f5:cm.gsmarena.school.minigames.teacher.simulator:run_20261224T171355Z:session_1 (run_20261224T171355Z)"
+          "kidadlens_f5:cm.gsmarena.school.minigames.teacher.simulator:run_20261211T201053Z:session_1 (run_20261211T201053Z)"
         ],
         "share_of_source_pct": 100.0,
         "signal_in": "Toddler app (Everyone)",
@@ -538201,12 +538975,12 @@
         "wire_signals": [
           "Google Play toddler age band: Everyone",
           "C3: lacks affirmative tfcd=1 / coppa=1 child-directed declaration",
+          "Google Mobile Ads SDK forwarded untagged / tfcd=0 request (120 Google flows in session; lat=0: 0×)",
           "Google Mobile Ads SDK forwarded untagged / tfcd=0 request (234 Google flows in session; lat=0: 0×)",
           "Google Mobile Ads SDK forwarded untagged / tfcd=0 request (193 Google flows in session; lat=0: 0×)",
           "Google Mobile Ads SDK forwarded untagged / tfcd=0 request (243 Google flows in session; lat=0: 0×)",
           "Google Mobile Ads SDK forwarded untagged / tfcd=0 request (309 Google flows in session; lat=0: 0×)",
-          "Google Mobile Ads SDK forwarded untagged / tfcd=0 request (88 Google flows in session; lat=0: 0×)",
-          "Google Mobile Ads SDK forwarded untagged / tfcd=0 request (143 Google flows in session; lat=0: 0×)"
+          "Google Mobile Ads SDK forwarded untagged / tfcd=0 request (88 Google flows in session; lat=0: 0×)"
         ]
       },
       {
@@ -538499,6 +539273,61 @@
         ],
         "receipts": [
           "android_air.com.lunime.gachalife.json"
+        ],
+        "sessions": [
+          "kidadlens_du37:com.block.juggle:session_1 (run_20261120T053752Z_557912)"
+        ],
+        "share_of_source_pct": 100.0,
+        "signal_in": "Toddler app (Everyone)",
+        "signal_in_all": [
+          "Toddler app (Everyone)"
+        ],
+        "signal_out": "Kids’ flag sent OFF",
+        "signal_out_all": [
+          "Kids’ flag sent OFF"
+        ],
+        "signal_state": "painpoint",
+        "stage_from": 0,
+        "stage_to": 1,
+        "to": "med:google_admob_sdk",
+        "wire_hosts": [
+          "googleads.g.doubleclick.net",
+          "pagead2.googlesyndication.com",
+          "pubads.g.doubleclick.net"
+        ],
+        "wire_signals": [
+          "Google Play toddler age band: Everyone",
+          "C3: lacks affirmative tfcd=1 / coppa=1 child-directed declaration",
+          "Google Mobile Ads SDK forwarded untagged / tfcd=0 request (0 Google flows in session; lat=0: 0×)"
+        ]
+      },
+      {
+        "avg_cpm_usd": null,
+        "capture_channels": [
+          "virtualized_in_game"
+        ],
+        "card_ids": [
+          "virt_b6099bca7ee9"
+        ],
+        "cards_count": 1,
+        "chain_ids": [
+          "ch:virt_b6099bca7ee9:allcut.allinone.videoeditor"
+        ],
+        "fault_classes": [
+          "false_or_missing_flag_by_app"
+        ],
+        "from": "app:android:allcut.allinone.videoeditor",
+        "harm_groups": [
+          "adult"
+        ],
+        "id": "e:app:android:allcut.allinone.videoeditor__med:google_admob_sdk",
+        "is_painpoint": true,
+        "occurrences": 1,
+        "painpoint_reasons": [
+          "AllCut All in one Video Editor sent its Google ad requests with the child-safety flag turned OFF on a Everyone toddler app."
+        ],
+        "receipts": [
+          "android_allcut.allinone.videoeditor.json"
         ],
         "sessions": [
           "kidadlens_du37:com.block.juggle:session_1 (run_20261120T053752Z_557912)"
@@ -545187,13 +546016,14 @@
           "prog_941ce734e51c",
           "prog_955b11b64b26",
           "prog_9793036af675",
+          "prog_9dc43b559c13",
           "prog_c60156b7e6f3",
           "prog_c844dc1ae63c",
           "prog_d5f0bc548e78",
           "prog_f722fcf8322b",
           "prog_fcceadbe80f5"
         ],
-        "cards_count": 16,
+        "cards_count": 17,
         "chain_ids": [
           "ch:prog_23b182b71c1e:com.crazylabs.amaze.game",
           "ch:prog_3717132b07f8:com.crazylabs.amaze.game",
@@ -545206,6 +546036,7 @@
           "ch:prog_941ce734e51c:com.crazylabs.amaze.game",
           "ch:prog_955b11b64b26:com.crazylabs.amaze.game",
           "ch:prog_9793036af675:com.crazylabs.amaze.game",
+          "ch:prog_9dc43b559c13:com.crazylabs.amaze.game",
           "ch:prog_c60156b7e6f3:com.crazylabs.amaze.game",
           "ch:prog_c844dc1ae63c:com.crazylabs.amaze.game",
           "ch:prog_d5f0bc548e78:com.crazylabs.amaze.game",
@@ -545792,6 +546623,63 @@
         ]
       },
       {
+        "avg_cpm_usd": 0.0628,
+        "capture_channels": [
+          "programmatic_byte_verified"
+        ],
+        "card_ids": [
+          "prog_1615a9bd03aa",
+          "prog_b4b507cafc06"
+        ],
+        "cards_count": 2,
+        "chain_ids": [
+          "ch:prog_1615a9bd03aa:easy.killer.sudoku.puzzle.solver.free",
+          "ch:prog_b4b507cafc06:easy.killer.sudoku.puzzle.solver.free"
+        ],
+        "fault_classes": [
+          "ignored_by_exchange_dsp"
+        ],
+        "from": "app:android:easy.killer.sudoku.puzzle.solver.free",
+        "harm_groups": [
+          "gambling"
+        ],
+        "id": "e:app:android:easy.killer.sudoku.puzzle.solver.free__med:applovin_max",
+        "is_painpoint": false,
+        "occurrences": 14,
+        "painpoint_reasons": [],
+        "receipts": [
+          "android_easy.killer.sudoku.puzzle.solver.free.json",
+          "live_stage2_stimulation_appless.jsonl",
+          "live_stage2_stimulation_appless_20261214T122846Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261220T020837Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261222T021814Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261223T062436Z.jsonl.gz"
+        ],
+        "sessions": [],
+        "share_of_source_pct": 100.0,
+        "signal_in": "Store Child-directed",
+        "signal_in_all": [
+          "Store Child-directed"
+        ],
+        "signal_out": "SDK v13 (no aru setter)",
+        "signal_out_all": [
+          "SDK v13 (no aru setter)"
+        ],
+        "signal_state": "downstream_tainted",
+        "stage_from": 0,
+        "stage_to": 1,
+        "to": "med:applovin_max",
+        "wire_hosts": [
+          "ms.applovin.com",
+          "ms.applovin.com/1.0/mediate"
+        ],
+        "wire_signals": [
+          "App Store age rating: Child-directed",
+          "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
+          "Waterfall: Default Waterfall · Ad Unit: 33840b375e9d26d0"
+        ]
+      },
+      {
         "avg_cpm_usd": null,
         "capture_channels": [
           "programmatic_byte_verified"
@@ -546096,62 +546984,6 @@
           "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-2373727518773651/1464229363",
           "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-6381704506941825/5578758330",
           "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-2159211877050990/4197239387"
-        ]
-      },
-      {
-        "avg_cpm_usd": 0.0452,
-        "capture_channels": [
-          "programmatic_byte_verified"
-        ],
-        "card_ids": [
-          "prog_1615a9bd03aa",
-          "prog_b4b507cafc06"
-        ],
-        "cards_count": 2,
-        "chain_ids": [
-          "ch:prog_1615a9bd03aa:easy.killer.sudoku.puzzle.solver.free",
-          "ch:prog_b4b507cafc06:easy.killer.sudoku.puzzle.solver.free"
-        ],
-        "fault_classes": [
-          "ignored_by_exchange_dsp"
-        ],
-        "from": "app:android:easy.killer.sudoku.puzzle.solver.free",
-        "harm_groups": [
-          "gambling"
-        ],
-        "id": "e:app:android:easy.killer.sudoku.puzzle.solver.free__med:applovin_max",
-        "is_painpoint": false,
-        "occurrences": 8,
-        "painpoint_reasons": [],
-        "receipts": [
-          "android_easy.killer.sudoku.puzzle.solver.free.json",
-          "live_stage2_stimulation_appless_20261214T122846Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261220T020837Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261222T021814Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261223T062436Z.jsonl.gz"
-        ],
-        "sessions": [],
-        "share_of_source_pct": 100.0,
-        "signal_in": "Store Child-directed",
-        "signal_in_all": [
-          "Store Child-directed"
-        ],
-        "signal_out": "SDK v13 (no aru setter)",
-        "signal_out_all": [
-          "SDK v13 (no aru setter)"
-        ],
-        "signal_state": "downstream_tainted",
-        "stage_from": 0,
-        "stage_to": 1,
-        "to": "med:applovin_max",
-        "wire_hosts": [
-          "ms.applovin.com",
-          "ms.applovin.com/1.0/mediate"
-        ],
-        "wire_signals": [
-          "App Store age rating: Child-directed",
-          "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-          "Waterfall: Default Waterfall · Ad Unit: 33840b375e9d26d0"
         ]
       },
       {
@@ -547972,6 +548804,7 @@
           "ch:prog_9b91a115b79f:com.nebula.mahjongtile.ios",
           "ch:prog_9b91a115b79f:com.oakever.arrows",
           "ch:prog_9c67cddedc1d:gen.tech.impulse",
+          "ch:prog_9dc43b559c13:com.crazylabs.amaze.game",
           "ch:prog_9dc43b559c13:com.ministone.game.risingsuperchef2",
           "ch:prog_9dc43b559c13:in.playsimple.wordsearch",
           "ch:prog_9e21b7c1d001:com.cookie.match3.casual",
@@ -548901,7 +549734,7 @@
         ],
         "id": "e:med:applovin_max__ex:applovin_exchange",
         "is_painpoint": true,
-        "occurrences": 220198,
+        "occurrences": 220204,
         "painpoint_reasons": [
           "AppLovin SDK v13 removed setIsAgeRestrictedUser and AppLovin Exchange performed zero server-side Everyone gating, clearing BetMGM bids.",
           "AppLovin SDK v13 removed setIsAgeRestrictedUser and AppLovin Exchange performed zero server-side Child-directed gating, clearing DraftKings bids.",
@@ -549058,7 +549891,7 @@
           "Cleared 2 confirmed BetMGM fill(s) with zero server-side App Store Everyone gating",
           "Controlled counterfactual (304 live probes): aru=true -> 0/117 fills (p=7.00e-11) with verbatim AppLovin code 2061: 'APPLOVIN_EXCHANGE: Adnetwork removed from waterfall because request is ARU and network does not follow age rules'",
           "Waterfall: Default Waterfall · Ad Unit: 33840b375e9d26d0",
-          "Cleared 5 confirmed DraftKings fill(s) with zero server-side App Store Child-directed gating",
+          "Cleared 11 confirmed DraftKings fill(s) with zero server-side App Store Child-directed gating",
           "Waterfall: Default Waterfall · Ad Unit: f90888b65dece9e1",
           "Cleared 1 confirmed Kalshi fill(s) with zero server-side App Store 4+ gating"
         ]
@@ -549266,7 +550099,7 @@
           "kidadlens_f5:cm.gsmarena.school.minigames.teacher.simulator:run_20261211T201053Z:session_1 (run_20261211T201053Z)",
           "kidadlens_f8:cm.gsmarena.school.minigames.teacher.simulator:run_20261207T091223Z:session_1 (run_20261207T091223Z)"
         ],
-        "share_of_source_pct": 25.6,
+        "share_of_source_pct": 24.4,
         "signal_in": "Kids’ flag OFF",
         "signal_in_all": [
           "Kids’ flag OFF",
@@ -549439,6 +550272,7 @@
         ],
         "card_ids": [
           "virt_1a0df792209f",
+          "virt_28abaf63990d",
           "virt_59d28931ff27",
           "virt_81bcb0c009d1",
           "virt_846158faa386",
@@ -549450,9 +550284,10 @@
           "virt_f1442b48c13f",
           "virt_f7ce520dc47d"
         ],
-        "cards_count": 11,
+        "cards_count": 12,
         "chain_ids": [
           "ch:virt_1a0df792209f:cm.gsmarena.school.minigames.teacher.simulator",
+          "ch:virt_28abaf63990d:cm.gsmarena.school.minigames.teacher.simulator",
           "ch:virt_59d28931ff27:cm.gsmarena.school.minigames.teacher.simulator",
           "ch:virt_81bcb0c009d1:ange.apps.origami.aircraft",
           "ch:virt_846158faa386:cm.gsmarena.school.minigames.teacher.simulator",
@@ -549461,6 +550296,7 @@
           "ch:virt_9e4181d97d93:cm.gsmarena.school.minigames.teacher.simulator",
           "ch:virt_b6099bca7ee9:air.com.lunime.gachaclub",
           "ch:virt_b6099bca7ee9:air.com.lunime.gachalife",
+          "ch:virt_b6099bca7ee9:allcut.allinone.videoeditor",
           "ch:virt_b6099bca7ee9:and.lihuhu.woober",
           "ch:virt_b6099bca7ee9:com.EmergencyGames.CityFirefighterHeroes",
           "ch:virt_d401528a8954:cm.gsmarena.school.minigames.teacher.simulator",
@@ -549478,11 +550314,12 @@
         ],
         "id": "e:med:google_admob_sdk__ex:liftoff_vungle",
         "is_painpoint": false,
-        "occurrences": 14,
+        "occurrences": 16,
         "painpoint_reasons": [],
         "receipts": [
           "android_air.com.lunime.gachaclub.json",
           "android_air.com.lunime.gachalife.json",
+          "android_allcut.allinone.videoeditor.json",
           "android_and.lihuhu.woober.json",
           "android_ange.apps.origami.aircraft.json",
           "android_beat.drum.real.easy.drum.set.json",
@@ -549497,7 +550334,7 @@
           "kidadlens_f1:cm.gsmarena.school.minigames.teacher.simulator:run_20261215T111816Z:session_1 (run_20261215T111816Z)",
           "kidadlens_f2:cm.gsmarena.school.minigames.teacher.simulator:run_20261220T172233Z:session_1 (run_20261220T172233Z)"
         ],
-        "share_of_source_pct": 32.6,
+        "share_of_source_pct": 35.6,
         "signal_in": "Kids’ flag OFF",
         "signal_in_all": [
           "Kids’ flag OFF"
@@ -549517,14 +550354,14 @@
           "pubads.g.doubleclick.net"
         ],
         "wire_signals": [
-          "Google Mobile Ads SDK forwarded untagged / tfcd=0 request (243 Google flows in session; lat=0: 0×)",
+          "Google Mobile Ads SDK forwarded untagged / tfcd=0 request (120 Google flows in session; lat=0: 0×)",
           "Creative served from cdn.liftoff-creatives.io",
           "No child-directed filter triggered because app sent tfcd=0",
+          "Google Mobile Ads SDK forwarded untagged / tfcd=0 request (243 Google flows in session; lat=0: 0×)",
           "Google Mobile Ads SDK forwarded untagged / tfcd=0 request (88 Google flows in session; lat=0: 0×)",
           "Google Mobile Ads SDK forwarded untagged / tfcd=0 request (193 Google flows in session; lat=0: 0×)",
           "Google Mobile Ads SDK forwarded untagged / tfcd=0 request (143 Google flows in session; lat=0: 0×)",
-          "Google Mobile Ads SDK forwarded untagged / tfcd=0 request (309 Google flows in session; lat=0: 0×)",
-          "Google Mobile Ads SDK forwarded untagged / tfcd=0 request (234 Google flows in session; lat=0: 0×)"
+          "Google Mobile Ads SDK forwarded untagged / tfcd=0 request (309 Google flows in session; lat=0: 0×)"
         ]
       },
       {
@@ -549585,7 +550422,7 @@
           "kidadlens_f2:ange.apps.origami.aircraft:run_20261222T052356Z:session_1 (run_20261222T052356Z)",
           "kidadlens_f4:and.lihuhu.woober:run_20261204T131847Z:session_1 (run_20261204T131847Z)"
         ],
-        "share_of_source_pct": 32.6,
+        "share_of_source_pct": 31.1,
         "signal_in": "Kids’ flag OFF",
         "signal_in_all": [
           "Kids’ flag OFF"
@@ -549650,7 +550487,7 @@
           "kidadlens_f0:com.kiloo.subwaysurf:session_1 (run_20261123T120716Z)",
           "kidadlens_f1:com.EmergencyGames.CityFirefighterHeroes:run_20261126T081318Z:session_1 (run_20261126T081318Z)"
         ],
-        "share_of_source_pct": 9.3,
+        "share_of_source_pct": 8.9,
         "signal_in": "Kids’ flag OFF",
         "signal_in_all": [
           "Kids’ flag OFF"
@@ -552174,7 +553011,7 @@
         ]
       },
       {
-        "avg_cpm_usd": 1.9807,
+        "avg_cpm_usd": 1.9811,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -552347,7 +553184,7 @@
         ],
         "id": "e:ex:applovin_exchange__dsp:verve.com",
         "is_painpoint": true,
-        "occurrences": 523,
+        "occurrences": 529,
         "painpoint_reasons": [
           "Verve Group (verve.com) bid into an ungated kids’ game slot and won DraftKings (Sports Betting).",
           "Verve Group (verve.com) bid into an ungated kids’ game slot and won Novig (Sports Betting).",
@@ -552394,9 +553231,9 @@
           "verve.com"
         ],
         "wire_signals": [
-          "Cleared 5 confirmed DraftKings fill(s) with zero server-side App Store Child-directed gating",
+          "Cleared 11 confirmed DraftKings fill(s) with zero server-side App Store Child-directed gating",
           "Controlled counterfactual (304 live probes): aru=true -> 0/117 fills (p=7.00e-11) with verbatim AppLovin code 2061: 'APPLOVIN_EXCHANGE: Adnetwork removed from waterfall because request is ARU and network does not follow age rules'",
-          "Buyer Verve Group (verve.com) (seat #111434) won 5 confirmed fill(s) for DraftKings (draftkings.com)",
+          "Buyer Verve Group (verve.com) (seat #111434) won 11 confirmed fill(s) for DraftKings (draftkings.com)",
           "Creative CDN: cdn-f.adsmoloco.com, img.applovin.com",
           "Cleared 2 confirmed Novig fill(s) with zero server-side App Store <=7 gating",
           "Buyer Verve Group (verve.com) (seat #81665) won 2 confirmed fill(s) for Novig (novig.com)",
@@ -552580,6 +553417,7 @@
           "ch:prog_9793036af675:com.ministone.game.risingsuperchef2",
           "ch:prog_9793036af675:com.udonistemple.magicalmixing",
           "ch:prog_9793036af675:in.playsimple.wordsearch",
+          "ch:prog_9dc43b559c13:com.crazylabs.amaze.game",
           "ch:prog_9dc43b559c13:com.ministone.game.risingsuperchef2",
           "ch:prog_9dc43b559c13:in.playsimple.wordsearch",
           "ch:prog_a7b26071d2ff:com.crazylabs.tie.dye.art",
@@ -553194,6 +554032,7 @@
         ],
         "card_ids": [
           "virt_1a0df792209f",
+          "virt_28abaf63990d",
           "virt_59d28931ff27",
           "virt_5a9d1b52053d",
           "virt_7d60537a2136",
@@ -553207,9 +554046,10 @@
           "virt_f1442b48c13f",
           "virt_f7ce520dc47d"
         ],
-        "cards_count": 13,
+        "cards_count": 14,
         "chain_ids": [
           "ch:virt_1a0df792209f:cm.gsmarena.school.minigames.teacher.simulator",
+          "ch:virt_28abaf63990d:cm.gsmarena.school.minigames.teacher.simulator",
           "ch:virt_59d28931ff27:cm.gsmarena.school.minigames.teacher.simulator",
           "ch:virt_5a9d1b52053d:com.kiloo.subwaysurf",
           "ch:virt_7d60537a2136:com.kiloo.subwaysurf",
@@ -553220,6 +554060,7 @@
           "ch:virt_9e4181d97d93:cm.gsmarena.school.minigames.teacher.simulator",
           "ch:virt_b6099bca7ee9:air.com.lunime.gachaclub",
           "ch:virt_b6099bca7ee9:air.com.lunime.gachalife",
+          "ch:virt_b6099bca7ee9:allcut.allinone.videoeditor",
           "ch:virt_b6099bca7ee9:and.lihuhu.woober",
           "ch:virt_b6099bca7ee9:com.EmergencyGames.CityFirefighterHeroes",
           "ch:virt_b6099bca7ee9:com.kiloo.subwaysurf",
@@ -553239,17 +554080,17 @@
         ],
         "id": "e:ex:liftoff_vungle__dsp:direct_liftoff_sdk",
         "is_painpoint": false,
-        "occurrences": 118,
+        "occurrences": 120,
         "painpoint_reasons": [],
         "receipts": [
           "android_air.com.lunime.gachaclub.json",
           "android_air.com.lunime.gachalife.json",
+          "android_allcut.allinone.videoeditor.json",
           "android_and.lihuhu.woober.json",
           "android_ange.apps.origami.aircraft.json",
           "android_beat.drum.real.easy.drum.set.json",
           "android_cm.gsmarena.school.minigames.teacher.simulator.json",
-          "android_com.EmergencyGames.CityFirefighterHeroes.json",
-          "android_com.kiloo.subwaysurf.json"
+          "android_com.EmergencyGames.CityFirefighterHeroes.json"
         ],
         "sessions": [
           "kidadlens_du35:com.kiloo.subwaysurf:session_1 (run_20261116T193425Z_3365467)",
@@ -555530,7 +556371,7 @@
           "android_com.cookie.match3.casual.json"
         ],
         "sessions": [],
-        "share_of_source_pct": 54.9,
+        "share_of_source_pct": 54.3,
         "signal_in": "Winning bid (Verve Group (verve.com))",
         "signal_in_all": [
           "Winning bid (Verve Group (verve.com))"
@@ -556345,6 +557186,71 @@
         ]
       },
       {
+        "avg_cpm_usd": null,
+        "capture_channels": [
+          "virtualized_in_game"
+        ],
+        "card_ids": [
+          "virt_b6099bca7ee9"
+        ],
+        "cards_count": 1,
+        "chain_ids": [
+          "ch:virt_b6099bca7ee9:air.com.lunime.gachaclub",
+          "ch:virt_b6099bca7ee9:air.com.lunime.gachalife",
+          "ch:virt_b6099bca7ee9:allcut.allinone.videoeditor",
+          "ch:virt_b6099bca7ee9:and.lihuhu.woober",
+          "ch:virt_b6099bca7ee9:com.EmergencyGames.CityFirefighterHeroes",
+          "ch:virt_b6099bca7ee9:com.kiloo.subwaysurf"
+        ],
+        "fault_classes": [
+          "false_flag_and_mediation_override",
+          "false_or_missing_flag_by_app"
+        ],
+        "from": "dsp:direct_liftoff_sdk",
+        "harm_groups": [
+          "adult"
+        ],
+        "id": "e:dsp:direct_liftoff_sdk__cr:virt_b6099bca7ee9",
+        "is_painpoint": false,
+        "occurrences": 107,
+        "painpoint_reasons": [],
+        "receipts": [
+          "android_air.com.lunime.gachaclub.json",
+          "android_air.com.lunime.gachalife.json",
+          "android_allcut.allinone.videoeditor.json",
+          "android_and.lihuhu.woober.json",
+          "android_com.EmergencyGames.CityFirefighterHeroes.json",
+          "android_com.kiloo.subwaysurf.json"
+        ],
+        "sessions": [
+          "kidadlens_du37:com.block.juggle:session_1 (run_20261120T053752Z_557912)"
+        ],
+        "share_of_source_pct": 89.2,
+        "signal_in": "Delivered via cdn.liftoff-creatives.io",
+        "signal_in_all": [
+          "Delivered via cdn.liftoff-creatives.io"
+        ],
+        "signal_out": "TikTok shown (102×)",
+        "signal_out_all": [
+          "TikTok shown (102×)",
+          "TikTok shown (1×)"
+        ],
+        "signal_state": "downstream_tainted",
+        "stage_from": 3,
+        "stage_to": 4,
+        "to": "cr:virt_b6099bca7ee9",
+        "wire_hosts": [
+          "cdn.liftoff-creatives.io"
+        ],
+        "wire_signals": [
+          "Client-side MITM observed creative delivery from cdn.liftoff-creatives.io; any downstream server-to-server DSP seat is not exposed on the handset wire.",
+          "Creative SHA-256: b6099bca7ee95b0f...",
+          "Confirmed detections: 102×",
+          "Client-side MITM observed creative delivery from cdn.liftoff-creatives.io; Google's internal buyer seat is not exposed on the device wire.",
+          "Category: Social & Shopping"
+        ]
+      },
+      {
         "avg_cpm_usd": 0.2897,
         "capture_channels": [
           "programmatic_byte_verified"
@@ -556409,69 +557315,6 @@
           "Buyer Moloco DSP (moloco.com) (seat #111434) won 75 confirmed fill(s) for Ocean Rich Slots (vegasscratchfortune.com)",
           "Buyer Moloco DSP (moloco.com) (seat #111434) won 18 confirmed fill(s) for Ocean Rich Slots (vegasscratchfortune.com)",
           "Buyer Moloco DSP (moloco.com) (seat #111434) won 1 confirmed fill(s) for Ocean Rich Slots (vegasscratchfortune.com)"
-        ]
-      },
-      {
-        "avg_cpm_usd": null,
-        "capture_channels": [
-          "virtualized_in_game"
-        ],
-        "card_ids": [
-          "virt_b6099bca7ee9"
-        ],
-        "cards_count": 1,
-        "chain_ids": [
-          "ch:virt_b6099bca7ee9:air.com.lunime.gachaclub",
-          "ch:virt_b6099bca7ee9:air.com.lunime.gachalife",
-          "ch:virt_b6099bca7ee9:and.lihuhu.woober",
-          "ch:virt_b6099bca7ee9:com.EmergencyGames.CityFirefighterHeroes",
-          "ch:virt_b6099bca7ee9:com.kiloo.subwaysurf"
-        ],
-        "fault_classes": [
-          "false_flag_and_mediation_override",
-          "false_or_missing_flag_by_app"
-        ],
-        "from": "dsp:direct_liftoff_sdk",
-        "harm_groups": [
-          "adult"
-        ],
-        "id": "e:dsp:direct_liftoff_sdk__cr:virt_b6099bca7ee9",
-        "is_painpoint": false,
-        "occurrences": 106,
-        "painpoint_reasons": [],
-        "receipts": [
-          "android_air.com.lunime.gachaclub.json",
-          "android_air.com.lunime.gachalife.json",
-          "android_and.lihuhu.woober.json",
-          "android_com.EmergencyGames.CityFirefighterHeroes.json",
-          "android_com.kiloo.subwaysurf.json"
-        ],
-        "sessions": [
-          "kidadlens_du37:com.block.juggle:session_1 (run_20261120T053752Z_557912)"
-        ],
-        "share_of_source_pct": 89.8,
-        "signal_in": "Delivered via cdn.liftoff-creatives.io",
-        "signal_in_all": [
-          "Delivered via cdn.liftoff-creatives.io"
-        ],
-        "signal_out": "TikTok shown (102×)",
-        "signal_out_all": [
-          "TikTok shown (102×)",
-          "TikTok shown (1×)"
-        ],
-        "signal_state": "downstream_tainted",
-        "stage_from": 3,
-        "stage_to": 4,
-        "to": "cr:virt_b6099bca7ee9",
-        "wire_hosts": [
-          "cdn.liftoff-creatives.io"
-        ],
-        "wire_signals": [
-          "Client-side MITM observed creative delivery from cdn.liftoff-creatives.io; any downstream server-to-server DSP seat is not exposed on the handset wire.",
-          "Creative SHA-256: b6099bca7ee95b0f...",
-          "Confirmed detections: 102×",
-          "Client-side MITM observed creative delivery from cdn.liftoff-creatives.io; Google's internal buyer seat is not exposed on the device wire.",
-          "Category: Social & Shopping"
         ]
       },
       {
@@ -556957,7 +557800,7 @@
         ],
         "id": "e:dsp:google admob__cr:prog_c60156b7e6f3",
         "is_painpoint": false,
-        "occurrences": 59,
+        "occurrences": 58,
         "painpoint_reasons": [],
         "receipts": [
           "android_air.origami.diagram.json",
@@ -556970,7 +557813,7 @@
           "android_com.crazylabs.amaze.game.json"
         ],
         "sessions": [],
-        "share_of_source_pct": 17.3,
+        "share_of_source_pct": 17.0,
         "signal_in": "Winning bid (google admob)",
         "signal_in_all": [
           "Winning bid (google admob)"
@@ -556995,7 +557838,7 @@
           "Buyer google admob won 5 confirmed fill(s) for TikTok Shop",
           "Buyer google admob won 3 confirmed fill(s) for TikTok Shop",
           "Buyer google admob won 2 confirmed fill(s) for TikTok Shop",
-          "Buyer google admob won 4 confirmed fill(s) for TikTok Shop"
+          "Buyer google admob won 24 confirmed fill(s) for TikTok Shop"
         ]
       },
       {
@@ -557034,7 +557877,7 @@
           "live_stage2_stimulation_appless_20261209T175603Z.jsonl.gz"
         ],
         "sessions": [],
-        "share_of_source_pct": 10.9,
+        "share_of_source_pct": 10.8,
         "signal_in": "Winning bid (Verve Group (verve.com))",
         "signal_in_all": [
           "Winning bid (Verve Group (verve.com))"
@@ -557620,7 +558463,7 @@
           "android_com.grandgames.magicsort.json"
         ],
         "sessions": [],
-        "share_of_source_pct": 9.0,
+        "share_of_source_pct": 8.9,
         "signal_in": "Winning bid (Verve Group (verve.com))",
         "signal_in_all": [
           "Winning bid (Verve Group (verve.com))"
@@ -557693,7 +558536,7 @@
           "android_com.grandgames.magicsort.json"
         ],
         "sessions": [],
-        "share_of_source_pct": 8.4,
+        "share_of_source_pct": 8.3,
         "signal_in": "Winning bid (Verve Group (verve.com))",
         "signal_in_all": [
           "Winning bid (Verve Group (verve.com))"
@@ -562278,7 +563121,7 @@
           "live_stage2_stimulation_appless_20261220T020837Z.jsonl.gz"
         ],
         "sessions": [],
-        "share_of_source_pct": 3.3,
+        "share_of_source_pct": 3.2,
         "signal_in": "Winning bid (Verve Group (verve.com))",
         "signal_in_all": [
           "Winning bid (Verve Group (verve.com))"
@@ -563309,6 +564152,61 @@
           "Creative SHA-256: fdaf2111424e9c33...",
           "Creative ID: fH0s5ileTls1I5dI:i:HTfgdCUmLXB6Pm2q",
           "Buyer Moloco DSP (moloco.com) (seat #111434) won 9 confirmed fill(s) for TikTok (tiktok.com)"
+        ]
+      },
+      {
+        "avg_cpm_usd": 0.0674,
+        "capture_channels": [
+          "programmatic_byte_verified"
+        ],
+        "card_ids": [
+          "prog_b4b507cafc06"
+        ],
+        "cards_count": 1,
+        "chain_ids": [
+          "ch:prog_b4b507cafc06:easy.killer.sudoku.puzzle.solver.free"
+        ],
+        "fault_classes": [
+          "ignored_by_exchange_dsp"
+        ],
+        "from": "dsp:verve.com",
+        "harm_groups": [
+          "gambling"
+        ],
+        "id": "e:dsp:verve.com__cr:prog_b4b507cafc06",
+        "is_painpoint": false,
+        "occurrences": 11,
+        "painpoint_reasons": [],
+        "receipts": [
+          "android_easy.killer.sudoku.puzzle.solver.free.json",
+          "live_stage2_stimulation_appless.jsonl",
+          "live_stage2_stimulation_appless_20261214T122846Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261220T020837Z.jsonl.gz"
+        ],
+        "sessions": [],
+        "share_of_source_pct": 2.1,
+        "signal_in": "Winning bid (Verve Group (verve.com))",
+        "signal_in_all": [
+          "Winning bid (Verve Group (verve.com))"
+        ],
+        "signal_out": "DraftKings shown (Sports Betting)",
+        "signal_out_all": [
+          "DraftKings shown (Sports Betting)"
+        ],
+        "signal_state": "downstream_tainted",
+        "stage_from": 3,
+        "stage_to": 4,
+        "to": "cr:prog_b4b507cafc06",
+        "wire_hosts": [
+          "cdn-f.adsmoloco.com",
+          "img.applovin.com",
+          "verve.com"
+        ],
+        "wire_signals": [
+          "Buyer Verve Group (verve.com) (seat #111434) won 11 confirmed fill(s) for DraftKings (draftkings.com)",
+          "Creative CDN: cdn-f.adsmoloco.com, img.applovin.com",
+          "Creative SHA-256: b4b507cafc06d463...",
+          "Creative ID: 227454"
         ]
       },
       {
@@ -566508,60 +567406,6 @@
         ]
       },
       {
-        "avg_cpm_usd": 0.0322,
-        "capture_channels": [
-          "programmatic_byte_verified"
-        ],
-        "card_ids": [
-          "prog_b4b507cafc06"
-        ],
-        "cards_count": 1,
-        "chain_ids": [
-          "ch:prog_b4b507cafc06:easy.killer.sudoku.puzzle.solver.free"
-        ],
-        "fault_classes": [
-          "ignored_by_exchange_dsp"
-        ],
-        "from": "dsp:verve.com",
-        "harm_groups": [
-          "gambling"
-        ],
-        "id": "e:dsp:verve.com__cr:prog_b4b507cafc06",
-        "is_painpoint": false,
-        "occurrences": 5,
-        "painpoint_reasons": [],
-        "receipts": [
-          "android_easy.killer.sudoku.puzzle.solver.free.json",
-          "live_stage2_stimulation_appless_20261214T122846Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261220T020837Z.jsonl.gz"
-        ],
-        "sessions": [],
-        "share_of_source_pct": 1.0,
-        "signal_in": "Winning bid (Verve Group (verve.com))",
-        "signal_in_all": [
-          "Winning bid (Verve Group (verve.com))"
-        ],
-        "signal_out": "DraftKings shown (Sports Betting)",
-        "signal_out_all": [
-          "DraftKings shown (Sports Betting)"
-        ],
-        "signal_state": "downstream_tainted",
-        "stage_from": 3,
-        "stage_to": 4,
-        "to": "cr:prog_b4b507cafc06",
-        "wire_hosts": [
-          "cdn-f.adsmoloco.com",
-          "img.applovin.com",
-          "verve.com"
-        ],
-        "wire_signals": [
-          "Buyer Verve Group (verve.com) (seat #111434) won 5 confirmed fill(s) for DraftKings (draftkings.com)",
-          "Creative CDN: cdn-f.adsmoloco.com, img.applovin.com",
-          "Creative SHA-256: b4b507cafc06d463...",
-          "Creative ID: 227454"
-        ]
-      },
-      {
         "avg_cpm_usd": null,
         "capture_channels": [
           "virtualized_in_game"
@@ -568069,6 +568913,64 @@
           "Buyer google admob won 3 confirmed fill(s) for TikTok",
           "Creative CDN: tpc.googlesyndication.com",
           "Creative SHA-256: 7b50ee2374020396...",
+          "Creative ID: x"
+        ]
+      },
+      {
+        "avg_cpm_usd": null,
+        "capture_channels": [
+          "programmatic_byte_verified"
+        ],
+        "card_ids": [
+          "prog_9dc43b559c13"
+        ],
+        "cards_count": 1,
+        "chain_ids": [
+          "ch:prog_9dc43b559c13:com.crazylabs.amaze.game",
+          "ch:prog_9dc43b559c13:com.ministone.game.risingsuperchef2",
+          "ch:prog_9dc43b559c13:in.playsimple.wordsearch"
+        ],
+        "fault_classes": [
+          "ignored_by_exchange_dsp"
+        ],
+        "from": "dsp:google admob",
+        "harm_groups": [
+          "adult"
+        ],
+        "id": "e:dsp:google admob__cr:prog_9dc43b559c13",
+        "is_painpoint": false,
+        "occurrences": 3,
+        "painpoint_reasons": [],
+        "receipts": [
+          "android_com.crazylabs.amaze.game.json",
+          "android_com.ministone.game.risingsuperchef2.json",
+          "ios_in.playsimple.wordsearch.json",
+          "live_stage2_stimulation_appless.jsonl",
+          "live_stage2_stimulation_appless_20261216T043811Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261218T004953Z.jsonl.gz"
+        ],
+        "sessions": [],
+        "share_of_source_pct": 0.9,
+        "signal_in": "Winning bid (google admob)",
+        "signal_in_all": [
+          "Winning bid (google admob)"
+        ],
+        "signal_out": "TikTok Shop shown (Social & Shopping)",
+        "signal_out_all": [
+          "TikTok Shop shown (Social & Shopping)"
+        ],
+        "signal_state": "downstream_tainted",
+        "stage_from": 3,
+        "stage_to": 4,
+        "to": "cr:prog_9dc43b559c13",
+        "wire_hosts": [
+          "applovin.com",
+          "tpc.googlesyndication.com"
+        ],
+        "wire_signals": [
+          "Buyer google admob won 1 confirmed fill(s) for TikTok Shop",
+          "Creative CDN: tpc.googlesyndication.com",
+          "Creative SHA-256: 9dc43b559c13fda2...",
           "Creative ID: x"
         ]
       },
@@ -571058,61 +571960,6 @@
           "Buyer google admob won 1 confirmed fill(s) for TikTok Shop",
           "Creative CDN: tpc.googlesyndication.com",
           "Creative SHA-256: 9780b6ecef0daf71...",
-          "Creative ID: x"
-        ]
-      },
-      {
-        "avg_cpm_usd": null,
-        "capture_channels": [
-          "programmatic_byte_verified"
-        ],
-        "card_ids": [
-          "prog_9dc43b559c13"
-        ],
-        "cards_count": 1,
-        "chain_ids": [
-          "ch:prog_9dc43b559c13:com.ministone.game.risingsuperchef2",
-          "ch:prog_9dc43b559c13:in.playsimple.wordsearch"
-        ],
-        "fault_classes": [
-          "ignored_by_exchange_dsp"
-        ],
-        "from": "dsp:google admob",
-        "harm_groups": [
-          "adult"
-        ],
-        "id": "e:dsp:google admob__cr:prog_9dc43b559c13",
-        "is_painpoint": false,
-        "occurrences": 2,
-        "painpoint_reasons": [],
-        "receipts": [
-          "android_com.ministone.game.risingsuperchef2.json",
-          "ios_in.playsimple.wordsearch.json",
-          "live_stage2_stimulation_appless_20261216T043811Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261218T004953Z.jsonl.gz"
-        ],
-        "sessions": [],
-        "share_of_source_pct": 0.6,
-        "signal_in": "Winning bid (google admob)",
-        "signal_in_all": [
-          "Winning bid (google admob)"
-        ],
-        "signal_out": "TikTok Shop shown (Social & Shopping)",
-        "signal_out_all": [
-          "TikTok Shop shown (Social & Shopping)"
-        ],
-        "signal_state": "downstream_tainted",
-        "stage_from": 3,
-        "stage_to": 4,
-        "to": "cr:prog_9dc43b559c13",
-        "wire_hosts": [
-          "applovin.com",
-          "tpc.googlesyndication.com"
-        ],
-        "wire_signals": [
-          "Buyer google admob won 1 confirmed fill(s) for TikTok Shop",
-          "Creative CDN: tpc.googlesyndication.com",
-          "Creative SHA-256: 9dc43b559c13fda2...",
           "Creative ID: x"
         ]
       },
@@ -575429,6 +576276,57 @@
           "Client-side MITM observed creative delivery from cdn.liftoff-creatives.io; Google's internal buyer seat is not exposed on the device wire.",
           "Creative SHA-256: 1a0df792209fec0c...",
           "Category: Online Casino"
+        ]
+      },
+      {
+        "avg_cpm_usd": null,
+        "capture_channels": [
+          "virtualized_in_game"
+        ],
+        "card_ids": [
+          "virt_28abaf63990d"
+        ],
+        "cards_count": 1,
+        "chain_ids": [
+          "ch:virt_28abaf63990d:cm.gsmarena.school.minigames.teacher.simulator"
+        ],
+        "fault_classes": [
+          "false_or_missing_flag_by_app"
+        ],
+        "from": "dsp:direct_liftoff_sdk",
+        "harm_groups": [
+          "gambling"
+        ],
+        "id": "e:dsp:direct_liftoff_sdk__cr:virt_28abaf63990d",
+        "is_painpoint": false,
+        "occurrences": 1,
+        "painpoint_reasons": [],
+        "receipts": [
+          "android_cm.gsmarena.school.minigames.teacher.simulator.json"
+        ],
+        "sessions": [
+          "kidadlens_f2:cm.gsmarena.school.minigames.teacher.simulator:run_20261224T220857Z:session_1 (run_20261224T220857Z)"
+        ],
+        "share_of_source_pct": 0.8,
+        "signal_in": "Delivered via cdn.liftoff-creatives.io",
+        "signal_in_all": [
+          "Delivered via cdn.liftoff-creatives.io"
+        ],
+        "signal_out": "FOOTBALL.COM shown (1×)",
+        "signal_out_all": [
+          "FOOTBALL.COM shown (1×)"
+        ],
+        "signal_state": "downstream_tainted",
+        "stage_from": 3,
+        "stage_to": 4,
+        "to": "cr:virt_28abaf63990d",
+        "wire_hosts": [
+          "cdn.liftoff-creatives.io"
+        ],
+        "wire_signals": [
+          "Client-side MITM observed creative delivery from cdn.liftoff-creatives.io; Google's internal buyer seat is not exposed on the device wire.",
+          "Creative SHA-256: 28abaf63990d9f0f...",
+          "Category: Sports Betting"
         ]
       },
       {
@@ -588411,6 +589309,7 @@
           "virt_18e2f75551e5",
           "virt_1a0df792209f",
           "virt_2460b4bf2317",
+          "virt_28abaf63990d",
           "virt_4798fee0267a",
           "virt_521411034da1",
           "virt_59d28931ff27",
@@ -588425,11 +589324,12 @@
           "virt_f523a0b90f99",
           "virt_f7ce520dc47d"
         ],
-        "cards_count": 16,
+        "cards_count": 17,
         "chain_ids": [
           "ch:virt_18e2f75551e5:cm.gsmarena.school.minigames.teacher.simulator",
           "ch:virt_1a0df792209f:cm.gsmarena.school.minigames.teacher.simulator",
           "ch:virt_2460b4bf2317:cm.gsmarena.school.minigames.teacher.simulator",
+          "ch:virt_28abaf63990d:cm.gsmarena.school.minigames.teacher.simulator",
           "ch:virt_4798fee0267a:cm.gsmarena.school.minigames.teacher.simulator",
           "ch:virt_521411034da1:cm.gsmarena.school.minigames.teacher.simulator",
           "ch:virt_59d28931ff27:cm.gsmarena.school.minigames.teacher.simulator",
@@ -588457,7 +589357,7 @@
         "id": "app:android:cm.gsmarena.school.minigames.teacher.simulator",
         "is_painpoint": true,
         "label": "School Teacher Simulator Game",
-        "occurrences": 16,
+        "occurrences": 17,
         "painpoint_badge": "KIDS’ FLAG OFF",
         "painpoint_reasons": [
           "School Teacher Simulator Game (a toddler app rated Everyone) sent its Google ad requests with the kids’ safety flag turned OFF, opening the app to mature ads."
@@ -588472,9 +589372,9 @@
           "kidadlens_f0:cm.gsmarena.school.minigames.teacher.simulator:run_20261215T080719Z:session_1 (run_20261215T080719Z)",
           "kidadlens_f1:cm.gsmarena.school.minigames.teacher.simulator:run_20261215T111816Z:session_1 (run_20261215T111816Z)",
           "kidadlens_f2:cm.gsmarena.school.minigames.teacher.simulator:run_20261220T172233Z:session_1 (run_20261220T172233Z)",
+          "kidadlens_f2:cm.gsmarena.school.minigames.teacher.simulator:run_20261224T220857Z:session_1 (run_20261224T220857Z)",
           "kidadlens_f4:cm.gsmarena.school.minigames.teacher.simulator:run_20261204T191712Z:session_1 (run_20261204T191712Z)",
-          "kidadlens_f5:cm.gsmarena.school.minigames.teacher.simulator:run_20261211T201053Z:session_1 (run_20261211T201053Z)",
-          "kidadlens_f5:cm.gsmarena.school.minigames.teacher.simulator:run_20261224T171355Z:session_1 (run_20261224T171355Z)"
+          "kidadlens_f5:cm.gsmarena.school.minigames.teacher.simulator:run_20261211T201053Z:session_1 (run_20261211T201053Z)"
         ],
         "signal_in": "Google Play toddler app (Everyone)",
         "signal_in_all": [
@@ -588499,12 +589399,12 @@
         "wire_signals": [
           "Google Play toddler age band: Everyone",
           "C3: lacks affirmative tfcd=1 / coppa=1 child-directed declaration",
-          "Google AdMob live capture session: 0/234 Google requests tagged tfcd=1",
+          "Google AdMob live capture session: 0/120 Google requests tagged tfcd=1",
           "C2: persistent GAID observed on wire without parental consent",
+          "Google AdMob live capture session: 0/234 Google requests tagged tfcd=1",
           "Google AdMob live capture session: 0/193 Google requests tagged tfcd=1",
           "Google AdMob live capture session: 0/243 Google requests tagged tfcd=1",
-          "Google AdMob live capture session: 0/309 Google requests tagged tfcd=1",
-          "Google AdMob live capture session: 0/88 Google requests tagged tfcd=1"
+          "Google AdMob live capture session: 0/309 Google requests tagged tfcd=1"
         ]
       },
       {
@@ -588771,6 +589671,84 @@
           "Google AdMob live capture session: 0/191 Google requests tagged tfcd=1",
           "C2: persistent GAID observed on wire without parental consent",
           "Capture session carried zero tfcd=1 tags"
+        ]
+      },
+      {
+        "app_ads_txt_entries": 47,
+        "app_ads_txt_url": "https://y44ca71de.app-ads-txt.com/app-ads.txt",
+        "avg_cpm_usd": null,
+        "capture_channels": [
+          "virtualized_in_game"
+        ],
+        "card_ids": [
+          "virt_b6099bca7ee9"
+        ],
+        "cards_count": 1,
+        "chain_ids": [
+          "ch:virt_b6099bca7ee9:allcut.allinone.videoeditor"
+        ],
+        "coppa_findings": [
+          {
+            "class": "C8_APPLOVIN_MISSING_AGE_RESTRICTED_SETTER",
+            "evidence_detail": "Android APK bundles AppLovin MAX with zero setIsAgeRestrictedUser references.",
+            "finding_id": "COPPA_android_allcut.allinone.videoeditor_C8_APPLOVIN_MISSING_AGE_RESTRICTED_SETTER",
+            "identifiers": [],
+            "platform": "android",
+            "statute_hook": "COPPA 16 CFR 312.2/312.5: persistent identifiers (GAID/AAID) are personal information; behavioral advertising to a known child-directed audience requires prior verifiable parental consent",
+            "store_age_band": "Everyone",
+            "tier": "deep_binary_il2cpp_xcprivacy_ast"
+          }
+        ],
+        "developer_domain": "y44ca71de.app-ads-txt.com",
+        "fault_classes": [
+          "false_or_missing_flag_by_app"
+        ],
+        "harm_groups": [
+          "adult"
+        ],
+        "icon": "img/apps/allcut.allinone.videoeditor.png",
+        "id": "app:android:allcut.allinone.videoeditor",
+        "is_painpoint": true,
+        "label": "AllCut All in one Video Editor",
+        "occurrences": 1,
+        "painpoint_badge": "KIDS’ FLAG OFF",
+        "painpoint_reasons": [
+          "AllCut All in one Video Editor (a toddler app rated Everyone) sent its Google ad requests with the kids’ safety flag turned OFF, opening the app to mature ads."
+        ],
+        "platform": "android",
+        "publisher": "Eassy Tool",
+        "receipts": [
+          "android_allcut.allinone.videoeditor.json"
+        ],
+        "role": "Kids’ App (ANDROID · Everyone)",
+        "sessions": [
+          "kidadlens_du37:com.block.juggle:session_1 (run_20261120T053752Z_557912)"
+        ],
+        "signal_in": "Google Play toddler app (Everyone)",
+        "signal_in_all": [
+          "Google Play toddler app (Everyone)"
+        ],
+        "signal_out": "Kids’ safety flag sent OFF · tracking ID shared",
+        "signal_out_all": [
+          "Kids’ safety flag sent OFF · tracking ID shared"
+        ],
+        "signal_state": "painpoint",
+        "stage": 0,
+        "stage_key": "app",
+        "store_age_band": "Everyone",
+        "store_id": "allcut.allinone.videoeditor",
+        "subtitle": "Eassy Tool",
+        "telemetry_boundary": false,
+        "verified_chains": 25,
+        "wire_hosts": [
+          "googleads.g.doubleclick.net",
+          "pubads.g.doubleclick.net"
+        ],
+        "wire_signals": [
+          "Google Play toddler age band: Everyone",
+          "C3: lacks affirmative tfcd=1 / coppa=1 child-directed declaration",
+          "Capture session carried zero tfcd=1 tags",
+          "C2: persistent GAID observed on wire without parental consent"
         ]
       },
       {
@@ -596110,13 +597088,14 @@
           "prog_941ce734e51c",
           "prog_955b11b64b26",
           "prog_9793036af675",
+          "prog_9dc43b559c13",
           "prog_c60156b7e6f3",
           "prog_c844dc1ae63c",
           "prog_d5f0bc548e78",
           "prog_f722fcf8322b",
           "prog_fcceadbe80f5"
         ],
-        "cards_count": 16,
+        "cards_count": 17,
         "chain_ids": [
           "ch:prog_23b182b71c1e:com.crazylabs.amaze.game",
           "ch:prog_3717132b07f8:com.crazylabs.amaze.game",
@@ -596129,6 +597108,7 @@
           "ch:prog_941ce734e51c:com.crazylabs.amaze.game",
           "ch:prog_955b11b64b26:com.crazylabs.amaze.game",
           "ch:prog_9793036af675:com.crazylabs.amaze.game",
+          "ch:prog_9dc43b559c13:com.crazylabs.amaze.game",
           "ch:prog_c60156b7e6f3:com.crazylabs.amaze.game",
           "ch:prog_c844dc1ae63c:com.crazylabs.amaze.game",
           "ch:prog_d5f0bc548e78:com.crazylabs.amaze.game",
@@ -596715,6 +597695,74 @@
         ]
       },
       {
+        "app_ads_txt_entries": 14235,
+        "app_ads_txt_url": "https://oakevergames.com/app-ads.txt",
+        "avg_cpm_usd": 0.0628,
+        "capture_channels": [
+          "programmatic_byte_verified"
+        ],
+        "card_ids": [
+          "prog_1615a9bd03aa",
+          "prog_b4b507cafc06"
+        ],
+        "cards_count": 2,
+        "chain_ids": [
+          "ch:prog_1615a9bd03aa:easy.killer.sudoku.puzzle.solver.free",
+          "ch:prog_b4b507cafc06:easy.killer.sudoku.puzzle.solver.free"
+        ],
+        "coppa_findings": [],
+        "developer_domain": "oakevergames.com",
+        "fault_classes": [
+          "ignored_by_exchange_dsp"
+        ],
+        "harm_groups": [
+          "gambling"
+        ],
+        "icon": "",
+        "id": "app:android:easy.killer.sudoku.puzzle.solver.free",
+        "is_painpoint": false,
+        "label": "Killer Sudoku - Sudoku Puzzles",
+        "occurrences": 14,
+        "painpoint_badge": "",
+        "painpoint_reasons": [],
+        "platform": "android",
+        "publisher": "Oakever Games",
+        "receipts": [
+          "android_easy.killer.sudoku.puzzle.solver.free.json",
+          "live_stage2_stimulation_appless.jsonl",
+          "live_stage2_stimulation_appless_20261214T122846Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261220T020837Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261222T021814Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261223T062436Z.jsonl.gz"
+        ],
+        "role": "Kids’ App (ANDROID · Child-directed)",
+        "sessions": [],
+        "signal_in": "App Store Child-directed kids’ listing",
+        "signal_in_all": [
+          "App Store Child-directed kids’ listing"
+        ],
+        "signal_out": "Ships AppLovin SDK v13 (child-flag setter deleted)",
+        "signal_out_all": [
+          "Ships AppLovin SDK v13 (child-flag setter deleted)"
+        ],
+        "signal_state": "downstream_tainted",
+        "stage": 0,
+        "stage_key": "app",
+        "store_age_band": "Child-directed",
+        "store_id": "easy.killer.sudoku.puzzle.solver.free",
+        "subtitle": "Oakever Games",
+        "telemetry_boundary": false,
+        "verified_chains": 25,
+        "wire_hosts": [
+          "ms.applovin.com"
+        ],
+        "wire_signals": [
+          "App Store age rating: Child-directed",
+          "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
+          "app-ads.txt verified (https://oakevergames.com/app-ads.txt, 14,235 lines)"
+        ]
+      },
+      {
         "app_ads_txt_entries": 2101,
         "app_ads_txt_url": "https://kilikiligames.com/app-ads.txt",
         "avg_cpm_usd": null,
@@ -597115,73 +598163,6 @@
           "App Store age rating: Child-directed",
           "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
           "app-ads.txt verified (https://crazylabs.com/app-ads.txt, 18,264 lines)"
-        ]
-      },
-      {
-        "app_ads_txt_entries": 14235,
-        "app_ads_txt_url": "https://oakevergames.com/app-ads.txt",
-        "avg_cpm_usd": 0.0452,
-        "capture_channels": [
-          "programmatic_byte_verified"
-        ],
-        "card_ids": [
-          "prog_1615a9bd03aa",
-          "prog_b4b507cafc06"
-        ],
-        "cards_count": 2,
-        "chain_ids": [
-          "ch:prog_1615a9bd03aa:easy.killer.sudoku.puzzle.solver.free",
-          "ch:prog_b4b507cafc06:easy.killer.sudoku.puzzle.solver.free"
-        ],
-        "coppa_findings": [],
-        "developer_domain": "oakevergames.com",
-        "fault_classes": [
-          "ignored_by_exchange_dsp"
-        ],
-        "harm_groups": [
-          "gambling"
-        ],
-        "icon": "",
-        "id": "app:android:easy.killer.sudoku.puzzle.solver.free",
-        "is_painpoint": false,
-        "label": "Killer Sudoku - Sudoku Puzzles",
-        "occurrences": 8,
-        "painpoint_badge": "",
-        "painpoint_reasons": [],
-        "platform": "android",
-        "publisher": "Oakever Games",
-        "receipts": [
-          "android_easy.killer.sudoku.puzzle.solver.free.json",
-          "live_stage2_stimulation_appless_20261214T122846Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261220T020837Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261222T021814Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261223T062436Z.jsonl.gz"
-        ],
-        "role": "Kids’ App (ANDROID · Child-directed)",
-        "sessions": [],
-        "signal_in": "App Store Child-directed kids’ listing",
-        "signal_in_all": [
-          "App Store Child-directed kids’ listing"
-        ],
-        "signal_out": "Ships AppLovin SDK v13 (child-flag setter deleted)",
-        "signal_out_all": [
-          "Ships AppLovin SDK v13 (child-flag setter deleted)"
-        ],
-        "signal_state": "downstream_tainted",
-        "stage": 0,
-        "stage_key": "app",
-        "store_age_band": "Child-directed",
-        "store_id": "easy.killer.sudoku.puzzle.solver.free",
-        "subtitle": "Oakever Games",
-        "telemetry_boundary": false,
-        "verified_chains": 25,
-        "wire_hosts": [
-          "ms.applovin.com"
-        ],
-        "wire_signals": [
-          "App Store age rating: Child-directed",
-          "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-          "app-ads.txt verified (https://oakevergames.com/app-ads.txt, 14,235 lines)"
         ]
       },
       {
@@ -598969,6 +599950,7 @@
           "ch:prog_9b91a115b79f:com.nebula.mahjongtile.ios",
           "ch:prog_9b91a115b79f:com.oakever.arrows",
           "ch:prog_9c67cddedc1d:gen.tech.impulse",
+          "ch:prog_9dc43b559c13:com.crazylabs.amaze.game",
           "ch:prog_9dc43b559c13:com.ministone.game.risingsuperchef2",
           "ch:prog_9dc43b559c13:in.playsimple.wordsearch",
           "ch:prog_9e21b7c1d001:com.cookie.match3.casual",
@@ -599898,7 +600880,7 @@
         "id": "med:applovin_max",
         "is_painpoint": true,
         "label": "AppLovin MAX",
-        "occurrences": 220198,
+        "occurrences": 220204,
         "painpoint_badge": "SDK v13 SWITCH REMOVED",
         "painpoint_reasons": [
           "AppLovin SDK v13 (found in 34/34 audited iOS apps including BrainGain - Brain Training) deleted the setIsAgeRestrictedUser setter, preventing apps from sending aru=true.",
@@ -600173,6 +601155,7 @@
           "virt_1a0df792209f",
           "virt_2460b4bf2317",
           "virt_27a5ac32b2fa",
+          "virt_28abaf63990d",
           "virt_292b55af8a48",
           "virt_2c9a41581bfe",
           "virt_32898f5f5cae",
@@ -600205,7 +601188,7 @@
           "virt_f7ce520dc47d",
           "virt_fc7e33c3f9c8"
         ],
-        "cards_count": 37,
+        "cards_count": 38,
         "chain_ids": [
           "ch:virt_078af3afd827:com.EmergencyGames.CityFirefighterHeroes",
           "ch:virt_11a5b2e8e1d4:ange.apps.origami.aircraft",
@@ -600213,6 +601196,7 @@
           "ch:virt_1a0df792209f:cm.gsmarena.school.minigames.teacher.simulator",
           "ch:virt_2460b4bf2317:cm.gsmarena.school.minigames.teacher.simulator",
           "ch:virt_27a5ac32b2fa:com.kiloo.subwaysurf",
+          "ch:virt_28abaf63990d:cm.gsmarena.school.minigames.teacher.simulator",
           "ch:virt_292b55af8a48:ange.apps.origami.aircraft",
           "ch:virt_2c9a41581bfe:ange.apps.origami.aircraft",
           "ch:virt_32898f5f5cae:ange.apps.origami.aircraft",
@@ -600239,6 +601223,7 @@
           "ch:virt_9e4181d97d93:cm.gsmarena.school.minigames.teacher.simulator",
           "ch:virt_b6099bca7ee9:air.com.lunime.gachaclub",
           "ch:virt_b6099bca7ee9:air.com.lunime.gachalife",
+          "ch:virt_b6099bca7ee9:allcut.allinone.videoeditor",
           "ch:virt_b6099bca7ee9:and.lihuhu.woober",
           "ch:virt_b6099bca7ee9:com.EmergencyGames.CityFirefighterHeroes",
           "ch:virt_d1c064b6829e:com.kids.preschool.learning.games",
@@ -600261,7 +601246,7 @@
         "id": "med:google_admob_sdk",
         "is_painpoint": true,
         "label": "Google AdMob SDK",
-        "occurrences": 43,
+        "occurrences": 45,
         "painpoint_badge": "FIREBASE IDs LEAKED",
         "painpoint_reasons": [
           "Google Mobile Ads SDK attached persistent Google segment IDs and Firebase Analytics IDs onto child-flagged (tfcd=1) requests."
@@ -600269,12 +601254,12 @@
         "receipts": [
           "android_air.com.lunime.gachaclub.json",
           "android_air.com.lunime.gachalife.json",
+          "android_allcut.allinone.videoeditor.json",
           "android_and.lihuhu.woober.json",
           "android_ange.apps.origami.aircraft.json",
           "android_ange.apps.origami.weapons.new.json",
           "android_beat.drum.real.easy.drum.set.json",
-          "android_cm.gsmarena.school.minigames.teacher.simulator.json",
-          "android_com.EmergencyGames.CityFirefighterHeroes.json"
+          "android_cm.gsmarena.school.minigames.teacher.simulator.json"
         ],
         "role": "In-App Ad Gatekeeper",
         "sessions": [
@@ -600285,8 +601270,9 @@
           "kidadlens_f1:beat.drum.real.easy.drum.set:run_20261126T030623Z:session_1 (run_20261126T030623Z)",
           "kidadlens_f1:cm.gsmarena.school.minigames.teacher.simulator:run_20261215T111816Z:session_1 (run_20261215T111816Z)"
         ],
-        "signal_in": "Kids’ flag OFF from Beat Drum - Real Easy Drum",
+        "signal_in": "Kids’ flag OFF from AllCut All in one Video Editor",
         "signal_in_all": [
+          "Kids’ flag OFF from AllCut All in one Video Editor",
           "Kids’ flag OFF from Beat Drum - Real Easy Drum",
           "Kids’ flag OFF from City Firefighter Heroes 3D",
           "Kids’ flag OFF from Gacha Club",
@@ -600313,14 +601299,14 @@
           "pagead2.googlesyndication.com"
         ],
         "wire_signals": [
+          "Google Mobile Ads SDK forwarded untagged / tfcd=0 request (120 Google flows in session; lat=0: 0×)",
           "Google Mobile Ads SDK forwarded untagged / tfcd=0 request (234 Google flows in session; lat=0: 0×)",
           "Google Mobile Ads SDK forwarded untagged / tfcd=0 request (193 Google flows in session; lat=0: 0×)",
           "Google Mobile Ads SDK forwarded untagged / tfcd=0 request (243 Google flows in session; lat=0: 0×)",
           "Google Mobile Ads SDK forwarded untagged / tfcd=0 request (309 Google flows in session; lat=0: 0×)",
           "Google Mobile Ads SDK forwarded untagged / tfcd=0 request (88 Google flows in session; lat=0: 0×)",
           "Google Mobile Ads SDK forwarded untagged / tfcd=0 request (143 Google flows in session; lat=0: 0×)",
-          "Google Mobile Ads SDK forwarded untagged / tfcd=0 request (10 Google flows in session; lat=0: 0×)",
-          "Google Mobile Ads SDK forwarded untagged / tfcd=0 request (314 Google flows in session; lat=0: 302×)"
+          "Google Mobile Ads SDK forwarded untagged / tfcd=0 request (10 Google flows in session; lat=0: 0×)"
         ]
       },
       {
@@ -601971,6 +602957,7 @@
           "ch:prog_9b91a115b79f:com.nebula.mahjongtile.ios",
           "ch:prog_9b91a115b79f:com.oakever.arrows",
           "ch:prog_9c67cddedc1d:gen.tech.impulse",
+          "ch:prog_9dc43b559c13:com.crazylabs.amaze.game",
           "ch:prog_9dc43b559c13:com.ministone.game.risingsuperchef2",
           "ch:prog_9dc43b559c13:in.playsimple.wordsearch",
           "ch:prog_9e21b7c1d001:com.cookie.match3.casual",
@@ -602900,7 +603887,7 @@
         "id": "ex:applovin_exchange",
         "is_painpoint": true,
         "label": "AppLovin Exchange",
-        "occurrences": 220198,
+        "occurrences": 220204,
         "painpoint_badge": "NO 4+ / <13 GATING",
         "painpoint_reasons": [
           "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned BrainGain - Brain Training to Moloco DSP (moloco.com) for BetMGM (Sports Betting).",
@@ -603366,9 +604353,9 @@
           "Controlled counterfactual (304 live probes): aru=true -> 0/117 fills (p=7.00e-11) with verbatim AppLovin code 2061: 'APPLOVIN_EXCHANGE: Adnetwork removed from waterfall because request is ARU and network does not follow age rules'",
           "IAB sellers.json verified: DIRECT seller_id=7933fbd5aa10338d6345f56c8c3a4ddd (AIBY Inc, PUBLISHER)",
           "Winning Buyer: Moloco DSP (moloco.com) (seat #111434) @ $0.95 CPM",
-          "Cleared 5 confirmed DraftKings fill(s) with zero server-side App Store Child-directed gating",
+          "Cleared 11 confirmed DraftKings fill(s) with zero server-side App Store Child-directed gating",
           "IAB sellers.json verified: DIRECT seller_id=4f7f6e1482da86889889147fc44b1a3a (OAKEVER GAMES PTE. LTD., PUBLISHER)",
-          "Winning Buyer: Verve Group (verve.com) (seat #111434) @ $0.03 CPM",
+          "Winning Buyer: Verve Group (verve.com) (seat #111434) @ $0.07 CPM",
           "Cleared 1 confirmed Kalshi fill(s) with zero server-side App Store 4+ gating"
         ]
       },
@@ -603588,6 +604575,7 @@
         ],
         "card_ids": [
           "virt_1a0df792209f",
+          "virt_28abaf63990d",
           "virt_59d28931ff27",
           "virt_5a9d1b52053d",
           "virt_7d60537a2136",
@@ -603601,9 +604589,10 @@
           "virt_f1442b48c13f",
           "virt_f7ce520dc47d"
         ],
-        "cards_count": 13,
+        "cards_count": 14,
         "chain_ids": [
           "ch:virt_1a0df792209f:cm.gsmarena.school.minigames.teacher.simulator",
+          "ch:virt_28abaf63990d:cm.gsmarena.school.minigames.teacher.simulator",
           "ch:virt_59d28931ff27:cm.gsmarena.school.minigames.teacher.simulator",
           "ch:virt_5a9d1b52053d:com.kiloo.subwaysurf",
           "ch:virt_7d60537a2136:com.kiloo.subwaysurf",
@@ -603614,6 +604603,7 @@
           "ch:virt_9e4181d97d93:cm.gsmarena.school.minigames.teacher.simulator",
           "ch:virt_b6099bca7ee9:air.com.lunime.gachaclub",
           "ch:virt_b6099bca7ee9:air.com.lunime.gachalife",
+          "ch:virt_b6099bca7ee9:allcut.allinone.videoeditor",
           "ch:virt_b6099bca7ee9:and.lihuhu.woober",
           "ch:virt_b6099bca7ee9:com.EmergencyGames.CityFirefighterHeroes",
           "ch:virt_b6099bca7ee9:com.kiloo.subwaysurf",
@@ -603633,18 +604623,18 @@
         "id": "ex:liftoff_vungle",
         "is_painpoint": false,
         "label": "Liftoff / Vungle",
-        "occurrences": 118,
+        "occurrences": 120,
         "painpoint_badge": "",
         "painpoint_reasons": [],
         "receipts": [
           "android_air.com.lunime.gachaclub.json",
           "android_air.com.lunime.gachalife.json",
+          "android_allcut.allinone.videoeditor.json",
           "android_and.lihuhu.woober.json",
           "android_ange.apps.origami.aircraft.json",
           "android_beat.drum.real.easy.drum.set.json",
           "android_cm.gsmarena.school.minigames.teacher.simulator.json",
-          "android_com.EmergencyGames.CityFirefighterHeroes.json",
-          "android_com.kiloo.subwaysurf.json"
+          "android_com.EmergencyGames.CityFirefighterHeroes.json"
         ],
         "role": "Ad Exchange",
         "sessions": [
@@ -603665,6 +604655,7 @@
           "Filled Binance (Crypto Trading) via cdn.liftoff-creatives.io",
           "Filled Binance.US (Crypto Trading) via cdn.liftoff-creatives.io",
           "Filled Casino Plus SuperAce (Online Casino) via cdn.liftoff-creatives.io",
+          "Filled FOOTBALL.COM (Sports Betting) via cdn.liftoff-creatives.io",
           "Filled KashKick (High-Risk Finance) via cdn.liftoff-creatives.io",
           "Filled Lightning Link Casino (Online Casino) via cdn.liftoff-creatives.io",
           "Filled Short Drama App (Adult Content) via cdn.liftoff-creatives.io",
@@ -607606,7 +608597,7 @@
         ]
       },
       {
-        "avg_cpm_usd": 1.9807,
+        "avg_cpm_usd": 1.9811,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -607783,7 +608774,7 @@
         "id": "dsp:verve.com",
         "is_painpoint": true,
         "label": "Verve Group (verve.com)",
-        "occurrences": 523,
+        "occurrences": 529,
         "painpoint_badge": "BOUGHT KIDS’ SLOT",
         "painpoint_reasons": [
           "Verve Group (verve.com) bid into an ungated kids’ game slot inside Killer Sudoku - Sudoku Puzzles and delivered a Sports Betting ad (DraftKings).",
@@ -607906,7 +608897,7 @@
           "Bid & served Cashman Casino (Online Casino) at $1.19 per 1k views",
           "Bid & served Coin Trio Royal (Online Casino) at $1.48 per 1k views",
           "Bid & served Crypto.com (Crypto Trading) at $0.05 per 1k views",
-          "Bid & served DraftKings (Sports Betting) at $0.03 per 1k views",
+          "Bid & served DraftKings (Sports Betting) at $0.07 per 1k views",
           "Bid & served Novig (Sports Betting) at $1.42 per 1k views",
           "Bid & served Novig (Sports Betting) at $1.50 per 1k views",
           "Bid & served Novig (Sports Betting) at $1.61 per 1k views",
@@ -607979,7 +608970,7 @@
           "verve.com"
         ],
         "wire_signals": [
-          "Buyer Verve Group (verve.com) (seat #111434) won 5 confirmed fill(s) for DraftKings (draftkings.com)",
+          "Buyer Verve Group (verve.com) (seat #111434) won 11 confirmed fill(s) for DraftKings (draftkings.com)",
           "Creative CDN: cdn-f.adsmoloco.com, img.applovin.com",
           "Buyer Verve Group (verve.com) (seat #81665) won 2 confirmed fill(s) for Novig (novig.com)",
           "Creative CDN: cdn.liftoff-creatives.io, img.applovin.com",
@@ -608165,6 +609156,7 @@
           "ch:prog_9793036af675:com.ministone.game.risingsuperchef2",
           "ch:prog_9793036af675:com.udonistemple.magicalmixing",
           "ch:prog_9793036af675:in.playsimple.wordsearch",
+          "ch:prog_9dc43b559c13:com.crazylabs.amaze.game",
           "ch:prog_9dc43b559c13:com.ministone.game.risingsuperchef2",
           "ch:prog_9dc43b559c13:in.playsimple.wordsearch",
           "ch:prog_a7b26071d2ff:com.crazylabs.tie.dye.art",
@@ -608886,6 +609878,7 @@
         ],
         "card_ids": [
           "virt_1a0df792209f",
+          "virt_28abaf63990d",
           "virt_59d28931ff27",
           "virt_5a9d1b52053d",
           "virt_7d60537a2136",
@@ -608899,9 +609892,10 @@
           "virt_f1442b48c13f",
           "virt_f7ce520dc47d"
         ],
-        "cards_count": 13,
+        "cards_count": 14,
         "chain_ids": [
           "ch:virt_1a0df792209f:cm.gsmarena.school.minigames.teacher.simulator",
+          "ch:virt_28abaf63990d:cm.gsmarena.school.minigames.teacher.simulator",
           "ch:virt_59d28931ff27:cm.gsmarena.school.minigames.teacher.simulator",
           "ch:virt_5a9d1b52053d:com.kiloo.subwaysurf",
           "ch:virt_7d60537a2136:com.kiloo.subwaysurf",
@@ -608912,6 +609906,7 @@
           "ch:virt_9e4181d97d93:cm.gsmarena.school.minigames.teacher.simulator",
           "ch:virt_b6099bca7ee9:air.com.lunime.gachaclub",
           "ch:virt_b6099bca7ee9:air.com.lunime.gachalife",
+          "ch:virt_b6099bca7ee9:allcut.allinone.videoeditor",
           "ch:virt_b6099bca7ee9:and.lihuhu.woober",
           "ch:virt_b6099bca7ee9:com.EmergencyGames.CityFirefighterHeroes",
           "ch:virt_b6099bca7ee9:com.kiloo.subwaysurf",
@@ -608931,18 +609926,18 @@
         "id": "dsp:direct_liftoff_sdk",
         "is_painpoint": false,
         "label": "Liftoff Direct / S2S",
-        "occurrences": 118,
+        "occurrences": 120,
         "painpoint_badge": "",
         "painpoint_reasons": [],
         "receipts": [
           "android_air.com.lunime.gachaclub.json",
           "android_air.com.lunime.gachalife.json",
+          "android_allcut.allinone.videoeditor.json",
           "android_and.lihuhu.woober.json",
           "android_ange.apps.origami.aircraft.json",
           "android_beat.drum.real.easy.drum.set.json",
           "android_cm.gsmarena.school.minigames.teacher.simulator.json",
-          "android_com.EmergencyGames.CityFirefighterHeroes.json",
-          "android_com.kiloo.subwaysurf.json"
+          "android_com.EmergencyGames.CityFirefighterHeroes.json"
         ],
         "role": "Hidden Auction (S2S)",
         "sessions": [
@@ -612873,6 +613868,7 @@
         "chain_ids": [
           "ch:virt_b6099bca7ee9:air.com.lunime.gachaclub",
           "ch:virt_b6099bca7ee9:air.com.lunime.gachalife",
+          "ch:virt_b6099bca7ee9:allcut.allinone.videoeditor",
           "ch:virt_b6099bca7ee9:and.lihuhu.woober",
           "ch:virt_b6099bca7ee9:com.EmergencyGames.CityFirefighterHeroes",
           "ch:virt_b6099bca7ee9:com.kiloo.subwaysurf"
@@ -612887,18 +613883,19 @@
         "harm_groups": [
           "adult"
         ],
-        "headline": "TikTok (13+ Social & Shopping) in Subway Surfers, City Firefighter Heroes 3D, and 3 more",
+        "headline": "TikTok (13+ Social & Shopping) in Subway Surfers, AllCut All in one Video Editor, and 4 more",
         "id": "cr:virt_b6099bca7ee9",
         "image_path": "img/creatives/b6099bca7ee95b0f9b93abb709da6dcfbff3032f17e7972f82e0be1c875caa90.jpg",
         "is_painpoint": false,
         "label": "TikTok",
-        "occurrences": 106,
+        "occurrences": 107,
         "painpoint_badge": "",
         "painpoint_reasons": [],
         "provenance_label": "In-Game Capture",
         "receipts": [
           "android_air.com.lunime.gachaclub.json",
           "android_air.com.lunime.gachalife.json",
+          "android_allcut.allinone.videoeditor.json",
           "android_and.lihuhu.woober.json",
           "android_com.EmergencyGames.CityFirefighterHeroes.json",
           "android_com.kiloo.subwaysurf.json"
@@ -612913,8 +613910,9 @@
           "Served by Google AdMob",
           "Served by Liftoff / Vungle into unguarded kids’ slot"
         ],
-        "signal_out": "Captured on-screen inside City Firefighter Heroes 3D (Everyone)",
+        "signal_out": "Captured on-screen inside AllCut All in one Video Editor (Everyone)",
         "signal_out_all": [
+          "Captured on-screen inside AllCut All in one Video Editor (Everyone)",
           "Captured on-screen inside City Firefighter Heroes 3D (Everyone)",
           "Captured on-screen inside Gacha Club (Everyone)",
           "Captured on-screen inside Gacha Life (Everyone)",
@@ -613537,7 +614535,7 @@
         "image_path": "img/creatives/c60156b7e6f3a3d39818dceb87b083175db45e4a83a67c449aa0bef39ad21b2a.jpg",
         "is_painpoint": false,
         "label": "TikTok Shop",
-        "occurrences": 59,
+        "occurrences": 58,
         "painpoint_badge": "",
         "painpoint_reasons": [],
         "provenance_label": "Verified Scale Match",
@@ -621715,6 +622713,75 @@
         ]
       },
       {
+        "adomain": "draftkings.com",
+        "avg_cpm_usd": 0.0674,
+        "brand": "DraftKings",
+        "capture_channel": "programmatic_byte_verified",
+        "capture_channels": [
+          "programmatic_byte_verified"
+        ],
+        "card_id": "prog_b4b507cafc06",
+        "card_ids": [
+          "prog_b4b507cafc06"
+        ],
+        "cards_count": 1,
+        "category_id": "A1_sports_betting",
+        "category_label": "Sports Betting",
+        "chain_ids": [
+          "ch:prog_b4b507cafc06:easy.killer.sudoku.puzzle.solver.free"
+        ],
+        "fault_classes": [
+          "ignored_by_exchange_dsp"
+        ],
+        "findings_anchor": "index.html#card-prog_b4b507cafc06",
+        "harm_group": "gambling",
+        "harm_group_label": "Gambling & Casino",
+        "harm_groups": [
+          "gambling"
+        ],
+        "headline": "DraftKings (21+ Sports Betting) in Killer Sudoku - Sudoku Puzzles",
+        "id": "cr:prog_b4b507cafc06",
+        "image_path": "img/creatives/b4b507cafc06d463430db5c0b3b7b5fddf95b6c860d34d00f9d5b29b1c5a8ecc.jpg",
+        "is_painpoint": false,
+        "label": "DraftKings",
+        "occurrences": 11,
+        "painpoint_badge": "",
+        "painpoint_reasons": [],
+        "provenance_label": "Verified Scale Match",
+        "receipts": [
+          "android_easy.killer.sudoku.puzzle.solver.free.json",
+          "live_stage2_stimulation_appless.jsonl",
+          "live_stage2_stimulation_appless_20261214T122846Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261220T020837Z.jsonl.gz"
+        ],
+        "role": "Sports Betting",
+        "sessions": [],
+        "sha256": "b4b507cafc06d463430db5c0b3b7b5fddf95b6c860d34d00f9d5b29b1c5a8ecc",
+        "signal_in": "Delivered by Verve Group (verve.com) via AppLovin Exchange",
+        "signal_in_all": [
+          "Delivered by Verve Group (verve.com) via AppLovin Exchange"
+        ],
+        "signal_out": "Shown inside Killer Sudoku - Sudoku Puzzles (Child-directed)",
+        "signal_out_all": [
+          "Shown inside Killer Sudoku - Sudoku Puzzles (Child-directed)"
+        ],
+        "signal_state": "downstream_tainted",
+        "stage": 4,
+        "stage_key": "creative",
+        "subtitle": "Verified Scale Match",
+        "telemetry_boundary": false,
+        "wire_hosts": [
+          "cdn-f.adsmoloco.com",
+          "img.applovin.com"
+        ],
+        "wire_signals": [
+          "Creative SHA-256: b4b507cafc06d463...",
+          "Creative ID: 227454",
+          "Category: Sports Betting",
+          "Advertiser domain: draftkings.com"
+        ]
+      },
+      {
         "adomain": "tiktok.com",
         "avg_cpm_usd": 16.6137,
         "brand": "TikTok",
@@ -624649,74 +625716,6 @@
           "Creative ID: hLzm4ph24U7QJqk1:i:JdEqPpae1KvFbjeP",
           "Category: Online Casino",
           "Advertiser domain: crowncoinscasino.com"
-        ]
-      },
-      {
-        "adomain": "draftkings.com",
-        "avg_cpm_usd": 0.0322,
-        "brand": "DraftKings",
-        "capture_channel": "programmatic_byte_verified",
-        "capture_channels": [
-          "programmatic_byte_verified"
-        ],
-        "card_id": "prog_b4b507cafc06",
-        "card_ids": [
-          "prog_b4b507cafc06"
-        ],
-        "cards_count": 1,
-        "category_id": "A1_sports_betting",
-        "category_label": "Sports Betting",
-        "chain_ids": [
-          "ch:prog_b4b507cafc06:easy.killer.sudoku.puzzle.solver.free"
-        ],
-        "fault_classes": [
-          "ignored_by_exchange_dsp"
-        ],
-        "findings_anchor": "index.html#card-prog_b4b507cafc06",
-        "harm_group": "gambling",
-        "harm_group_label": "Gambling & Casino",
-        "harm_groups": [
-          "gambling"
-        ],
-        "headline": "DraftKings (21+ Sports Betting) in Killer Sudoku - Sudoku Puzzles",
-        "id": "cr:prog_b4b507cafc06",
-        "image_path": "img/creatives/b4b507cafc06d463430db5c0b3b7b5fddf95b6c860d34d00f9d5b29b1c5a8ecc.jpg",
-        "is_painpoint": false,
-        "label": "DraftKings",
-        "occurrences": 5,
-        "painpoint_badge": "",
-        "painpoint_reasons": [],
-        "provenance_label": "Verified Scale Match",
-        "receipts": [
-          "android_easy.killer.sudoku.puzzle.solver.free.json",
-          "live_stage2_stimulation_appless_20261214T122846Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261220T020837Z.jsonl.gz"
-        ],
-        "role": "Sports Betting",
-        "sessions": [],
-        "sha256": "b4b507cafc06d463430db5c0b3b7b5fddf95b6c860d34d00f9d5b29b1c5a8ecc",
-        "signal_in": "Delivered by Verve Group (verve.com) via AppLovin Exchange",
-        "signal_in_all": [
-          "Delivered by Verve Group (verve.com) via AppLovin Exchange"
-        ],
-        "signal_out": "Shown inside Killer Sudoku - Sudoku Puzzles (Child-directed)",
-        "signal_out_all": [
-          "Shown inside Killer Sudoku - Sudoku Puzzles (Child-directed)"
-        ],
-        "signal_state": "downstream_tainted",
-        "stage": 4,
-        "stage_key": "creative",
-        "subtitle": "Verified Scale Match",
-        "telemetry_boundary": false,
-        "wire_hosts": [
-          "cdn-f.adsmoloco.com",
-          "img.applovin.com"
-        ],
-        "wire_signals": [
-          "Creative SHA-256: b4b507cafc06d463...",
-          "Creative ID: 227454",
-          "Category: Sports Betting",
-          "Advertiser domain: draftkings.com"
         ]
       },
       {
@@ -630317,6 +631316,79 @@
         "capture_channels": [
           "programmatic_byte_verified"
         ],
+        "card_id": "prog_9dc43b559c13",
+        "card_ids": [
+          "prog_9dc43b559c13"
+        ],
+        "cards_count": 1,
+        "category_id": "A9_inappropriate_media",
+        "category_label": "Social & Shopping",
+        "chain_ids": [
+          "ch:prog_9dc43b559c13:com.crazylabs.amaze.game",
+          "ch:prog_9dc43b559c13:com.ministone.game.risingsuperchef2",
+          "ch:prog_9dc43b559c13:in.playsimple.wordsearch"
+        ],
+        "fault_classes": [
+          "ignored_by_exchange_dsp"
+        ],
+        "findings_anchor": "index.html#card-prog_9dc43b559c13",
+        "harm_group": "adult",
+        "harm_group_label": "Adult & 13+",
+        "harm_groups": [
+          "adult"
+        ],
+        "headline": "TikTok Shop (13+ Social & Shopping) in Word Search Explorer®, Rising Super Chef - Cook Fast, and 1 more",
+        "id": "cr:prog_9dc43b559c13",
+        "image_path": "img/creatives/9dc43b559c13fda21016754a40079f9f1b3c983744e46dcf4dcb84f3dc8f9baf.jpg",
+        "is_painpoint": false,
+        "label": "TikTok Shop",
+        "occurrences": 3,
+        "painpoint_badge": "",
+        "painpoint_reasons": [],
+        "provenance_label": "Verified Scale Match",
+        "receipts": [
+          "android_com.crazylabs.amaze.game.json",
+          "android_com.ministone.game.risingsuperchef2.json",
+          "ios_in.playsimple.wordsearch.json",
+          "live_stage2_stimulation_appless.jsonl",
+          "live_stage2_stimulation_appless_20261216T043811Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261218T004953Z.jsonl.gz"
+        ],
+        "role": "Social & Shopping",
+        "sessions": [],
+        "sha256": "9dc43b559c13fda21016754a40079f9f1b3c983744e46dcf4dcb84f3dc8f9baf",
+        "signal_in": "Delivered by google admob via AppLovin Exchange",
+        "signal_in_all": [
+          "Delivered by google admob via AppLovin Exchange"
+        ],
+        "signal_out": "Shown inside AMAZE! (Child-directed)",
+        "signal_out_all": [
+          "Shown inside AMAZE! (Child-directed)",
+          "Shown inside Rising Super Chef - Cook Fast (Child-directed)",
+          "Shown inside Word Search Explorer® (4+)"
+        ],
+        "signal_state": "downstream_tainted",
+        "stage": 4,
+        "stage_key": "creative",
+        "subtitle": "Verified Scale Match",
+        "telemetry_boundary": false,
+        "wire_hosts": [
+          "tpc.googlesyndication.com"
+        ],
+        "wire_signals": [
+          "Creative SHA-256: 9dc43b559c13fda2...",
+          "Creative ID: x",
+          "Category: Social & Shopping"
+        ]
+      },
+      {
+        "adomain": "",
+        "avg_cpm_usd": null,
+        "brand": "TikTok Shop",
+        "capture_channel": "programmatic_byte_verified",
+        "capture_channels": [
+          "programmatic_byte_verified"
+        ],
         "card_id": "prog_77af5043dd53",
         "card_ids": [
           "prog_77af5043dd53"
@@ -634496,75 +635568,6 @@
         ],
         "wire_signals": [
           "Creative SHA-256: e032ab640e694650...",
-          "Creative ID: x",
-          "Category: Social & Shopping"
-        ]
-      },
-      {
-        "adomain": "",
-        "avg_cpm_usd": null,
-        "brand": "TikTok Shop",
-        "capture_channel": "programmatic_byte_verified",
-        "capture_channels": [
-          "programmatic_byte_verified"
-        ],
-        "card_id": "prog_9dc43b559c13",
-        "card_ids": [
-          "prog_9dc43b559c13"
-        ],
-        "cards_count": 1,
-        "category_id": "A9_inappropriate_media",
-        "category_label": "Social & Shopping",
-        "chain_ids": [
-          "ch:prog_9dc43b559c13:com.ministone.game.risingsuperchef2",
-          "ch:prog_9dc43b559c13:in.playsimple.wordsearch"
-        ],
-        "fault_classes": [
-          "ignored_by_exchange_dsp"
-        ],
-        "findings_anchor": "index.html#card-prog_9dc43b559c13",
-        "harm_group": "adult",
-        "harm_group_label": "Adult & 13+",
-        "harm_groups": [
-          "adult"
-        ],
-        "headline": "TikTok Shop (13+ Social & Shopping) in Word Search Explorer® and Rising Super Chef - Cook Fast",
-        "id": "cr:prog_9dc43b559c13",
-        "image_path": "img/creatives/9dc43b559c13fda21016754a40079f9f1b3c983744e46dcf4dcb84f3dc8f9baf.jpg",
-        "is_painpoint": false,
-        "label": "TikTok Shop",
-        "occurrences": 2,
-        "painpoint_badge": "",
-        "painpoint_reasons": [],
-        "provenance_label": "Verified Scale Match",
-        "receipts": [
-          "android_com.ministone.game.risingsuperchef2.json",
-          "ios_in.playsimple.wordsearch.json",
-          "live_stage2_stimulation_appless_20261216T043811Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261218T004953Z.jsonl.gz"
-        ],
-        "role": "Social & Shopping",
-        "sessions": [],
-        "sha256": "9dc43b559c13fda21016754a40079f9f1b3c983744e46dcf4dcb84f3dc8f9baf",
-        "signal_in": "Delivered by google admob via AppLovin Exchange",
-        "signal_in_all": [
-          "Delivered by google admob via AppLovin Exchange"
-        ],
-        "signal_out": "Shown inside Rising Super Chef - Cook Fast (Child-directed)",
-        "signal_out_all": [
-          "Shown inside Rising Super Chef - Cook Fast (Child-directed)",
-          "Shown inside Word Search Explorer® (4+)"
-        ],
-        "signal_state": "downstream_tainted",
-        "stage": 4,
-        "stage_key": "creative",
-        "subtitle": "Verified Scale Match",
-        "telemetry_boundary": false,
-        "wire_hosts": [
-          "tpc.googlesyndication.com"
-        ],
-        "wire_signals": [
-          "Creative SHA-256: 9dc43b559c13fda2...",
           "Creative ID: x",
           "Category: Social & Shopping"
         ]
@@ -639408,6 +640411,71 @@
         "wire_signals": [
           "Creative SHA-256: 673061e20da46ba2...",
           "Category: Online Casino"
+        ]
+      },
+      {
+        "adomain": "",
+        "avg_cpm_usd": null,
+        "brand": "FOOTBALL.COM",
+        "capture_channel": "virtualized_in_game",
+        "capture_channels": [
+          "virtualized_in_game"
+        ],
+        "card_id": "virt_28abaf63990d",
+        "card_ids": [
+          "virt_28abaf63990d"
+        ],
+        "cards_count": 1,
+        "category_id": "A1_sports_betting",
+        "category_label": "Sports Betting",
+        "chain_ids": [
+          "ch:virt_28abaf63990d:cm.gsmarena.school.minigames.teacher.simulator"
+        ],
+        "fault_classes": [
+          "false_or_missing_flag_by_app"
+        ],
+        "findings_anchor": "index.html#card-virt_28abaf63990d",
+        "harm_group": "gambling",
+        "harm_group_label": "Gambling & Casino",
+        "harm_groups": [
+          "gambling"
+        ],
+        "headline": "FOOTBALL.COM (21+ Sports Betting) in School Teacher Simulator Game",
+        "id": "cr:virt_28abaf63990d",
+        "image_path": "img/creatives/28abaf63990d9f0f862bee131b16d7ca71dbe8f034fc45764b5c4888f4969863.jpg",
+        "is_painpoint": false,
+        "label": "FOOTBALL.COM",
+        "occurrences": 1,
+        "painpoint_badge": "",
+        "painpoint_reasons": [],
+        "provenance_label": "In-Game Capture",
+        "receipts": [
+          "android_cm.gsmarena.school.minigames.teacher.simulator.json"
+        ],
+        "role": "Sports Betting",
+        "sessions": [
+          "kidadlens_f2:cm.gsmarena.school.minigames.teacher.simulator:run_20261224T220857Z:session_1 (run_20261224T220857Z)"
+        ],
+        "sha256": "28abaf63990d9f0f862bee131b16d7ca71dbe8f034fc45764b5c4888f4969863",
+        "signal_in": "Served by Google AdMob",
+        "signal_in_all": [
+          "Served by Google AdMob"
+        ],
+        "signal_out": "Captured on-screen inside School Teacher Simulator Game (Everyone)",
+        "signal_out_all": [
+          "Captured on-screen inside School Teacher Simulator Game (Everyone)"
+        ],
+        "signal_state": "downstream_tainted",
+        "stage": 4,
+        "stage_key": "creative",
+        "subtitle": "In-Game Capture",
+        "telemetry_boundary": false,
+        "wire_hosts": [
+          "cdn.liftoff-creatives.io"
+        ],
+        "wire_signals": [
+          "Creative SHA-256: 28abaf63990d9f0f...",
+          "Category: Sports Betting"
         ]
       },
       {
@@ -653307,6 +654375,7 @@
   "summary": {
     "app_names_by_fault": {
       "any_flag_off_by_app": [
+        "AllCut All in one Video Editor",
         "Beat Drum - Real Easy Drum",
         "City Firefighter Heroes 3D",
         "Gacha Club",
@@ -653322,6 +654391,7 @@
         "Subway Surfers"
       ],
       "false_or_missing_flag_by_app": [
+        "AllCut All in one Video Editor",
         "Beat Drum - Real Easy Drum",
         "City Firefighter Heroes 3D",
         "Gacha Club",
@@ -653398,45 +654468,45 @@
     },
     "applovin_replay_bodies_parsed": 302,
     "apps_by_fault": {
-      "any_flag_off_by_app": 10,
+      "any_flag_off_by_app": 11,
       "false_flag_and_mediation_override": 1,
-      "false_or_missing_flag_by_app": 10,
+      "false_or_missing_flag_by_app": 11,
       "ignored_by_exchange_dsp": 60
     },
     "chains_by_fault": {
       "false_flag_and_mediation_override": 16,
-      "false_or_missing_flag_by_app": 42,
-      "ignored_by_exchange_dsp": 2011
+      "false_or_missing_flag_by_app": 44,
+      "ignored_by_exchange_dsp": 2012
     },
-    "confirmed_cards": 596,
-    "confirmed_chains": 2069,
-    "distinct_apps": 70,
-    "distinct_creatives": 596,
+    "confirmed_cards": 597,
+    "confirmed_chains": 2072,
+    "distinct_apps": 71,
+    "distinct_creatives": 597,
     "distinct_dsps": 13,
     "distinct_exchanges": 5,
     "distinct_mediations": 3,
     "occurrences_by_fault": {
       "false_flag_and_mediation_override": 241,
-      "false_or_missing_flag_by_app": 43,
-      "ignored_by_exchange_dsp": 220198
+      "false_or_missing_flag_by_app": 45,
+      "ignored_by_exchange_dsp": 220204
     },
-    "painpoint_edges": 28,
-    "painpoint_nodes": 27,
+    "painpoint_edges": 29,
+    "painpoint_nodes": 28,
     "supply_chain_summary": {
-      "app_ads_txt_verified_chains": 2068,
-      "direct_authorized_chains": 2054,
+      "app_ads_txt_verified_chains": 2071,
+      "direct_authorized_chains": 2056,
       "dsp_non_ssp_chains": 11,
       "first_party_direct_chains": 76,
       "literal_schain_on_wire_chains": 0,
-      "phantom_seller_chains": 332,
-      "resolved_buyer_chains": 2012,
-      "s2s_opaque_buyer_chains": 57,
-      "sellers_json_verified_chains": 1723,
+      "phantom_seller_chains": 333,
+      "resolved_buyer_chains": 2013,
+      "s2s_opaque_buyer_chains": 59,
+      "sellers_json_verified_chains": 1724,
       "supply_index_apps_total": 1036,
       "supply_index_exchanges_total": 15,
       "supply_index_phantom_anomalies_total": 4245,
-      "third_party_dsp_chains": 1936,
-      "total_chains": 2069,
+      "third_party_dsp_chains": 1937,
+      "total_chains": 2072,
       "unique_cdn_hosts": 23,
       "unique_tracker_hosts": 8,
       "unique_verified_seller_entities": 34,
@@ -653479,11 +654549,11 @@
       "wire_hop_index_flows_scanned": 589968,
       "wire_hop_index_replays_scanned": 550,
       "wire_hop_tokens_resolved_chains": 615,
-      "wire_schain_scanned_chains": 2069
+      "wire_schain_scanned_chains": 2072
     },
-    "total_edges": 693,
-    "total_nodes": 691,
-    "total_occurrences": 220482
+    "total_edges": 695,
+    "total_nodes": 693,
+    "total_occurrences": 220490
   },
   "supply_chain_schema": "kidadlens-ad-schain/1"
 }

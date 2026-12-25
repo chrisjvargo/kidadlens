@@ -1,11 +1,11 @@
 {
   "schema": "kidadlens-public-dataset/kidadlens_frontier_deceptive_ux/1",
-  "generated_utc": "2026-12-24T22:25:38Z",
+  "generated_utc": "2026-12-25T00:28:19Z",
   "privacy_boundary": "No individual impression data are released. Like Pew Research Center's public-use files, KidAdLens withholds raw impression logs, device traces, and personally identifiable records—publishing only verified aggregate app-, creative-, network-, and auction-level datasets ready for independent replication.",
   "source": "KidAdLens — University of Colorado Boulder (CMDI / APRD)",
   "license": "CC BY 4.0 (Creative Commons Attribution 4.0 International)",
   "ethical_use_note": "Attribution required; non-binding academic norm: do not use for child profiling or ad targeting.",
-  "row_count": 36,
+  "row_count": 37,
   "fields": [
     "plane",
     "plane_label",
@@ -26,8 +26,8 @@
       "event_type": "ad_stacking_overlap",
       "event_label": "Stacked / Overlapping Ad Frames",
       "ad_sdk": "unknown",
-      "events_count": 3070,
-      "distinct_targets": 224
+      "events_count": 3090,
+      "distinct_targets": 225
     },
     {
       "plane": "in_app_mobile",
@@ -37,7 +37,7 @@
       "event_type": "webview_universal_file_access",
       "event_label": "WebView Universal File Access Enabled (Static SDK Config)",
       "ad_sdk": "applovin",
-      "events_count": 1003,
+      "events_count": 1009,
       "distinct_targets": 22
     },
     {
@@ -48,7 +48,7 @@
       "event_type": "close_button_lockout_delay",
       "event_label": "Close-Button Lockout Delay (Forced Wait)",
       "ad_sdk": "applovin",
-      "events_count": 968,
+      "events_count": 974,
       "distinct_targets": 29
     },
     {
@@ -59,7 +59,7 @@
       "event_type": "ad_stacking_overlap",
       "event_label": "Stacked / Overlapping Ad Frames",
       "ad_sdk": "google_admob",
-      "events_count": 491,
+      "events_count": 501,
       "distinct_targets": 82
     },
     {
@@ -81,7 +81,7 @@
       "event_type": "background_or_store_refresh_timer",
       "event_label": "SDK ad-refresh ignores background/StoreKit pause or <15s timer",
       "ad_sdk": "applovin",
-      "events_count": 387,
+      "events_count": 389,
       "distinct_targets": 17
     },
     {
@@ -92,7 +92,7 @@
       "event_type": "ad_stacking_overlap",
       "event_label": "Stacked / Overlapping Ad Frames",
       "ad_sdk": "applovin",
-      "events_count": 378,
+      "events_count": 380,
       "distinct_targets": 40
     },
     {
@@ -103,7 +103,7 @@
       "event_type": "microscopic_or_hidden_close",
       "event_label": "Microscopic (<24dp) or off-screen close button",
       "ad_sdk": "google_admob",
-      "events_count": 182,
+      "events_count": 184,
       "distinct_targets": 36
     },
     {
@@ -147,7 +147,7 @@
       "event_type": "invisible_click_shield",
       "event_label": "Invisible full-viewport click shield",
       "ad_sdk": "unknown",
-      "events_count": 50,
+      "events_count": 51,
       "distinct_targets": 1
     },
     {
@@ -191,7 +191,7 @@
       "event_type": "ad_stacking_overlap",
       "event_label": "Stacked / Overlapping Ad Frames",
       "ad_sdk": "vungle",
-      "events_count": 28,
+      "events_count": 31,
       "distinct_targets": 5
     },
     {
@@ -202,8 +202,8 @@
       "event_type": "webview_universal_file_access",
       "event_label": "WebView Universal File Access Enabled (Static SDK Config)",
       "ad_sdk": "adcolony-vungle",
-      "events_count": 21,
-      "distinct_targets": 5
+      "events_count": 23,
+      "distinct_targets": 6
     },
     {
       "plane": "in_app_mobile",
@@ -213,7 +213,7 @@
       "event_type": "microscopic_or_hidden_close",
       "event_label": "Microscopic (<24dp) or off-screen close button",
       "ad_sdk": "vungle",
-      "events_count": 19,
+      "events_count": 22,
       "distinct_targets": 3
     },
     {
@@ -261,17 +261,6 @@
       "distinct_targets": 5
     },
     {
-      "plane": "in_app_mobile",
-      "plane_label": "In-App Mobile (Kids’ Apps)",
-      "evidence_tier": "dom_geometry_verified",
-      "evidence_tier_label": "Rendered DOM / view-tree verified",
-      "event_type": "microscopic_or_hidden_close",
-      "event_label": "Microscopic (<24dp) or off-screen close button",
-      "ad_sdk": "unknown",
-      "events_count": 6,
-      "distinct_targets": 1
-    },
-    {
       "plane": "web_benchmark",
       "plane_label": "US Ad-Supported Web Benchmark",
       "evidence_tier": "dom_geometry_verified",
@@ -283,12 +272,34 @@
       "distinct_targets": 2
     },
     {
+      "plane": "in_app_mobile",
+      "plane_label": "In-App Mobile (Kids’ Apps)",
+      "evidence_tier": "dom_geometry_verified",
+      "evidence_tier_label": "Rendered DOM / view-tree verified",
+      "event_type": "microscopic_or_hidden_close",
+      "event_label": "Microscopic (<24dp) or off-screen close button",
+      "ad_sdk": "unknown",
+      "events_count": 6,
+      "distinct_targets": 1
+    },
+    {
+      "plane": "in_app_mobile",
+      "plane_label": "In-App Mobile (Kids’ Apps)",
+      "evidence_tier": "static_indicator",
+      "evidence_tier_label": "Wire / SDK config indicator",
+      "event_type": "zero_gesture_redirect",
+      "event_label": "Zero-gesture automatic store or web redirect",
+      "ad_sdk": "ironsource",
+      "events_count": 5,
+      "distinct_targets": 4
+    },
+    {
       "plane": "web_companion",
       "plane_label": "Kids’ Web & App Companion Sites",
-      "evidence_tier": "runtime_causal_verified",
-      "evidence_tier_label": "Runtime causally verified",
-      "event_type": "popunder_window_blur",
-      "event_label": "Pop-under window / focus hijack",
+      "evidence_tier": "dom_geometry_verified",
+      "evidence_tier_label": "Rendered DOM / view-tree verified",
+      "event_type": "pixel_stuffing_ad_iframe",
+      "event_label": "1x1 pixel-stuffed ad iframe",
       "ad_sdk": "unknown",
       "events_count": 5,
       "distinct_targets": 1
@@ -307,10 +318,10 @@
     {
       "plane": "web_companion",
       "plane_label": "Kids’ Web & App Companion Sites",
-      "evidence_tier": "dom_geometry_verified",
-      "evidence_tier_label": "Rendered DOM / view-tree verified",
-      "event_type": "pixel_stuffing_ad_iframe",
-      "event_label": "1x1 pixel-stuffed ad iframe",
+      "evidence_tier": "runtime_causal_verified",
+      "evidence_tier_label": "Runtime causally verified",
+      "event_type": "popunder_window_blur",
+      "event_label": "Pop-under window / focus hijack",
       "ad_sdk": "unknown",
       "events_count": 5,
       "distinct_targets": 1
@@ -322,20 +333,20 @@
       "evidence_tier_label": "Wire / SDK config indicator",
       "event_type": "zero_gesture_redirect",
       "event_label": "Zero-gesture automatic store or web redirect",
-      "ad_sdk": "ironsource",
+      "ad_sdk": "vungle",
       "events_count": 4,
       "distinct_targets": 3
     },
     {
       "plane": "in_app_mobile",
       "plane_label": "In-App Mobile (Kids’ Apps)",
-      "evidence_tier": "static_indicator",
-      "evidence_tier_label": "Wire / SDK config indicator",
-      "event_type": "zero_gesture_redirect",
-      "event_label": "Zero-gesture automatic store or web redirect",
-      "ad_sdk": "vungle",
-      "events_count": 4,
-      "distinct_targets": 3
+      "evidence_tier": "runtime_causal_verified",
+      "evidence_tier_label": "Runtime causally verified",
+      "event_type": "backstack_activity_popunder",
+      "event_label": "Back-stack store or ad pop-under underneath ad",
+      "ad_sdk": "applovin",
+      "events_count": 3,
+      "distinct_targets": 2
     },
     {
       "plane": "web_benchmark",
@@ -351,12 +362,12 @@
     {
       "plane": "in_app_mobile",
       "plane_label": "In-App Mobile (Kids’ Apps)",
-      "evidence_tier": "runtime_causal_verified",
-      "evidence_tier_label": "Runtime causally verified",
-      "event_type": "backstack_activity_popunder",
-      "event_label": "Back-stack store or ad pop-under underneath ad",
-      "ad_sdk": "applovin",
-      "events_count": 3,
+      "evidence_tier": "static_indicator",
+      "evidence_tier_label": "Wire / SDK config indicator",
+      "event_type": "zero_gesture_redirect",
+      "event_label": "Zero-gesture automatic store or web redirect",
+      "ad_sdk": "unknown",
+      "events_count": 2,
       "distinct_targets": 2
     },
     {
@@ -386,8 +397,8 @@
       "plane_label": "In-App Mobile (Kids’ Apps)",
       "evidence_tier": "static_indicator",
       "evidence_tier_label": "Wire / SDK config indicator",
-      "event_type": "zero_gesture_redirect",
-      "event_label": "Zero-gesture automatic store or web redirect",
+      "event_type": "mraid_custom_close_trap",
+      "event_label": "MRAID custom close without close handler",
       "ad_sdk": "unknown",
       "events_count": 1,
       "distinct_targets": 1
@@ -399,7 +410,7 @@
       "evidence_tier_label": "Wire / SDK config indicator",
       "event_type": "mraid_custom_close_trap",
       "event_label": "MRAID custom close without close handler",
-      "ad_sdk": "unknown",
+      "ad_sdk": "ironsource",
       "events_count": 1,
       "distinct_targets": 1
     },

@@ -10346,6 +10346,91 @@
       "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, liftoff.io won Novig (~$0.02 CPM)."
     },
     {
+      "ad_network": "Liftoff",
+      "advertiser": {
+        "brand": "FOOTBALL.COM",
+        "domain": null,
+        "raw_brand": "FOOTBALL.COM",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "School Teacher Simulator Game",
+          "icon": "img/apps/store1k/android__cm.gsmarena.school.minigames.teacher.simulator.webp",
+          "platform": "android",
+          "publisher": "GSM ARENA GAMES",
+          "receipt_file": "android_cm.gsmarena.school.minigames.teacher.simulator.json",
+          "store_age_rating": "Everyone",
+          "store_id": "cm.gsmarena.school.minigames.teacher.simulator",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "School Teacher Simulator Game & Liftoff",
+      "brand": "FOOTBALL.COM",
+      "buyer_dsp": null,
+      "byte_verified": true,
+      "capture_channel": "virtualized_in_game",
+      "card_id": "virt_28abaf63990d",
+      "category_id": "A1_sports_betting",
+      "category_label": "Sports Betting",
+      "coppa_fault_class": "false_or_missing_flag_by_app",
+      "coppa_signal_badge": "Safety Guardrail Broken",
+      "delivery": {
+        "buyer_dsp": null,
+        "cpm_usd": null,
+        "exchange": "Liftoff",
+        "exchange_short": "Liftoff",
+        "mediation": null,
+        "route_tokens": [
+          "Liftoff"
+        ]
+      },
+      "failure": {
+        "code": "GUARDRAIL_BROKEN",
+        "fault_class": "false_or_missing_flag_by_app",
+        "known_issue_id": "KI-003",
+        "known_issue_label": "Known Issue #3 · Google AdMob Child Flags & Tracker Leaks",
+        "responsible_short": "GSM ARENA GAMES + Liftoff",
+        "short_label": "Child-safety flag missing",
+        "story_slug": "story-003-toddler-apps-google-admob-child-flags",
+        "wire_fact": "No child-directed flag on wire"
+      },
+      "harm": {
+        "age_gate": "21+",
+        "category_id": "A1_sports_betting",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "sports_betting",
+        "type_label": "Sports Betting"
+      },
+      "headline": "FOOTBALL.COM (21+ Sports Betting) in School Teacher Simulator Game",
+      "image_path": "img/creatives/28abaf63990d9f0f862bee131b16d7ca71dbe8f034fc45764b5c4888f4969863.jpg",
+      "known_issue_id": "KI-003",
+      "known_issue_label": "Known Issue #3 · Google AdMob Child Flags & Tracker Leaks",
+      "media": {
+        "aspect_ratio": 0.67,
+        "height": 480,
+        "shape": "portrait",
+        "width": 320
+      },
+      "observed_cpm_usd": null,
+      "provenance_label": "In-Game Capture",
+      "raw_brand": "FOOTBALL.COM",
+      "sha256": "28abaf63990d9f0f862bee131b16d7ca71dbe8f034fc45764b5c4888f4969863",
+      "story_slug": "story-003-toddler-apps-google-admob-child-flags",
+      "technical_proof": {
+        "creative_sha256": "28abaf63990d9f0f862bee131b16d7ca71dbe8f034fc45764b5c4888f4969863",
+        "verification_method": "Virtualized device screen capture + Stage 1/2 byte-identical pipe receipt",
+        "verified_chains_count": 25
+      },
+      "whats_broken": "School Teacher Simulator Game did not enforce a working kids’ safety flag on its Liftoff ad slot.",
+      "who_is_responsible": "App: School Teacher Simulator Game (GSM ARENA GAMES) · Ad Broker: Liftoff · Advertiser: FOOTBALL.COM",
+      "why_it_happened": "An automated ad auction delivered FOOTBALL.COM (sports betting) inside School Teacher Simulator Game."
+    },
+    {
       "ad_network": "AppLovin Exchange",
       "advertiser": {
         "brand": "Underdog Fantasy",
@@ -68903,6 +68988,16 @@
           "store_age_rating": "Everyone",
           "store_id": "com.ministone.game.risingsuperchef2",
           "verified_chains": 25
+        },
+        {
+          "app_title": "AMAZE!",
+          "icon": "img/apps/store1k/android__com.crazylabs.amaze.game.webp",
+          "platform": "android",
+          "publisher": "CrazyLabs LTD",
+          "receipt_file": "android_com.crazylabs.amaze.game.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.crazylabs.amaze.game",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & Google AdMob (shared with SDK v13 app)",
@@ -68948,7 +69043,7 @@
         "type_id": "social_shopping",
         "type_label": "Social & Shopping"
       },
-      "headline": "TikTok Shop (13+ Social & Shopping) in Word Search Explorer® and Rising Super Chef - Cook Fast",
+      "headline": "TikTok Shop (13+ Social & Shopping) in Word Search Explorer®, Rising Super Chef - Cook Fast, and 1 more",
       "image_path": "img/creatives/9dc43b559c13fda21016754a40079f9f1b3c983744e46dcf4dcb84f3dc8f9baf.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -68966,17 +69061,17 @@
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
         "ad_format": "interstitial_mb",
-        "ad_unit_id": "ca-app-pub-6268843646154456/7253155728",
+        "ad_unit_id": "ca-app-pub-6381704506941825/2926838407",
         "cdn_host": "tpc.googlesyndication.com",
         "creative_id": "x",
         "creative_sha256": "9dc43b559c13fda21016754a40079f9f1b3c983744e46dcf4dcb84f3dc8f9baf",
         "network_name": "GOOGLE_ADMOB_GMA",
-        "reproduced_utc": "2026-12-17T03:40:18Z",
-        "response_sha256": "a3e37eb233b3de9757f2de370f2ad239020b957d955da8346265518649a580d4",
+        "reproduced_utc": "2026-12-24T22:50:55Z",
+        "response_sha256": "46717da78df11899d48554625228f69b21edada2d6abcee1e09afcf8455d434a",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Word Search Explorer® and Rising Super Chef - Cook Fast ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: Word Search Explorer® and Rising Super Chef - Cook Fast (Mini Stone Games - Chef & Restaurant Cooking Games, PlaySimple Games Pte Ltd; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "whats_broken": "Word Search Explorer®, Rising Super Chef - Cook Fast, and 1 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: Word Search Explorer®, Rising Super Chef - Cook Fast, and 1 more (CrazyLabs LTD, Mini Stone Games - Chef & Restaurant Cooking Games; AppLovin SDK v13) · Advertiser: TikTok Shop",
       "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Google AdMob won TikTok Shop."
     },
     {
@@ -70936,6 +71031,16 @@
           "verified_chains": 25
         },
         {
+          "app_title": "AllCut All in one Video Editor",
+          "icon": "img/apps/store1k/android__allcut.allinone.videoeditor.webp",
+          "platform": "android",
+          "publisher": "Eassy Tool",
+          "receipt_file": "android_allcut.allinone.videoeditor.json",
+          "store_age_rating": "Everyone",
+          "store_id": "allcut.allinone.videoeditor",
+          "verified_chains": 25
+        },
+        {
           "app_title": "City Firefighter Heroes 3D",
           "icon": "img/apps/store1k/android__com.EmergencyGames.CityFirefighterHeroes.webp",
           "platform": "android",
@@ -70976,7 +71081,7 @@
           "verified_chains": 25
         }
       ],
-      "blame_owner": "Subway Surfers, City Firefighter Heroes 3D, and 3 more (Emergency Games, LIHUHU PTE. LTD.) & Unity LevelPlay",
+      "blame_owner": "Subway Surfers, AllCut All in one Video Editor, and 4 more (Eassy Tool, Emergency Games) & Unity LevelPlay",
       "brand": "TikTok",
       "buyer_dsp": null,
       "byte_verified": true,
@@ -71002,7 +71107,7 @@
         "fault_class": "false_flag_and_mediation_override",
         "known_issue_id": "KI-002",
         "known_issue_label": "Known Issue #2 · Unity LevelPlay Adult Override",
-        "responsible_short": "Emergency Games, LIHUHU PTE. LTD. + Unity LevelPlay",
+        "responsible_short": "Eassy Tool, Emergency Games + Unity LevelPlay",
         "short_label": "Kids’ flag OFF · routed as adult",
         "story_slug": "story-002-unity-levelplay-non-coppa-routing",
         "wire_fact": "coppa=false · 70/70 NON-COPPA"
@@ -71018,7 +71123,7 @@
         "type_id": "social_shopping",
         "type_label": "Social & Shopping"
       },
-      "headline": "TikTok (13+ Social & Shopping) in Subway Surfers, City Firefighter Heroes 3D, and 3 more",
+      "headline": "TikTok (13+ Social & Shopping) in Subway Surfers, AllCut All in one Video Editor, and 4 more",
       "image_path": "img/creatives/b6099bca7ee95b0f9b93abb709da6dcfbff3032f17e7972f82e0be1c875caa90.jpg",
       "known_issue_id": "KI-002",
       "known_issue_label": "Known Issue #2 · Unity LevelPlay Adult Override",
@@ -71036,11 +71141,11 @@
       "technical_proof": {
         "creative_sha256": "b6099bca7ee95b0f9b93abb709da6dcfbff3032f17e7972f82e0be1c875caa90",
         "verification_method": "Virtualized device screen capture + Stage 1/2 byte-identical pipe receipt",
-        "verified_chains_count": 125
+        "verified_chains_count": 150
       },
-      "whats_broken": "Subway Surfers, City Firefighter Heroes 3D, and 3 more sent the kids’ safety flag OFF and Unity LevelPlay labeled the session adult, letting Liftoff serve TikTok.",
-      "who_is_responsible": "Primary Blame: Subway Surfers, City Firefighter Heroes 3D, and 3 more (Emergency Games, LIHUHU PTE. LTD.) & Unity LevelPlay · Ad Network: Liftoff · Advertiser: TikTok",
-      "why_it_happened": "Decrypted traffic shows Subway Surfers, City Firefighter Heroes 3D, and 3 more routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
+      "whats_broken": "Subway Surfers, AllCut All in one Video Editor, and 4 more sent the kids’ safety flag OFF and Unity LevelPlay labeled the session adult, letting Liftoff serve TikTok.",
+      "who_is_responsible": "Primary Blame: Subway Surfers, AllCut All in one Video Editor, and 4 more (Eassy Tool, Emergency Games) & Unity LevelPlay · Ad Network: Liftoff · Advertiser: TikTok",
+      "why_it_happened": "Decrypted traffic shows Subway Surfers, AllCut All in one Video Editor, and 4 more routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
     },
     {
       "ad_network": "Moloco",
@@ -71245,21 +71350,21 @@
       "why_it_happened": "Decrypted traffic shows Subway Surfers, City Firefighter Heroes 3D, and 2 more routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
     }
   ],
-  "generated_utc": "2026-12-24T21:49:48Z",
+  "generated_utc": "2026-12-24T23:56:09Z",
   "policy": "verify_it_or_out_byte_for_byte",
   "schema": "kidadlens-reconciled-public-cards/2",
   "summary": {
-    "distinct_apps_affected": 70,
+    "distinct_apps_affected": 71,
     "newly_caught_stage2_cards": 542,
     "programmatic_byte_verified_cards": 545,
     "quarantined_unverified_cards": 84,
-    "total_published_cards": 596,
-    "virtualized_in_game_cards": 51
+    "total_published_cards": 597,
+    "virtualized_in_game_cards": 52
   },
   "taxonomy": {
     "harm_domains": [
       {
-        "count": 398,
+        "count": 399,
         "id": "gambling",
         "label": "Gambling & Casinos",
         "short_label": "Gambling",
@@ -71308,7 +71413,7 @@
         "story_slug": "story-002-unity-levelplay-non-coppa-routing"
       },
       {
-        "count": 35,
+        "count": 36,
         "id": "KI-003",
         "label": "Child-safety flag missing",
         "story_slug": "story-003-toddler-apps-google-admob-child-flags"
