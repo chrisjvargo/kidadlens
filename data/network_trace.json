@@ -47616,6 +47616,528 @@
     },
     {
       "app": {
+        "app_title": "Zoo - Happy Animals",
+        "icon": "",
+        "platform": "android",
+        "publisher": "SayGames Ltd",
+        "store_age_band": "Child-directed",
+        "store_id": "su.canoe.zoo.elephant"
+      },
+      "blame_edge_ids": [
+        "e:med:applovin_max__ex:applovin_exchange",
+        "e:ex:applovin_exchange__dsp:verve.com"
+      ],
+      "blame_node_ids": [
+        "med:applovin_max",
+        "ex:applovin_exchange",
+        "dsp:verve.com"
+      ],
+      "brand": "Zeta",
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_aafb89dbb1eb",
+      "category_id": "A6_adult_obscene",
+      "category_label": "Adult AI Chat",
+      "chain_id": "ch:prog_aafb89dbb1eb:su.canoe.zoo.elephant",
+      "edge_ids": [
+        "e:app:android:su.canoe.zoo.elephant__med:applovin_max",
+        "e:med:applovin_max__ex:applovin_exchange",
+        "e:ex:applovin_exchange__dsp:verve.com",
+        "e:dsp:verve.com__cr:prog_aafb89dbb1eb"
+      ],
+      "evidence": {
+        "coppa_finding_classes": [],
+        "findings_anchor": "index.html#card-prog_aafb89dbb1eb",
+        "run_id": "",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "fault_class": "ignored_by_exchange_dsp",
+      "fault_label": "AppLovin SDK v13 Safety-Switch Trap · Open Exchange Auction",
+      "harm_group": "adult",
+      "harm_group_label": "Adult & 13+",
+      "headline": "Zeta (17+ Adult AI Chat) in Geometry Dash World, Magic Sort!, and 9 more",
+      "hops": [
+        {
+          "label": "Zoo - Happy Animals",
+          "node_id": "app:android:su.canoe.zoo.elephant",
+          "signal_in": "App Store Child-directed kids’ listing",
+          "signal_out": "Ships AppLovin SDK v13 (child-flag setter deleted)",
+          "stage": 0,
+          "status": "downstream_tainted",
+          "wire_evidence": [
+            "App Store age rating: Child-directed",
+            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
+            "app-ads.txt verified (https://say.games/app-ads.txt, 13,912 lines)"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com"
+          ]
+        },
+        {
+          "label": "AppLovin MAX",
+          "node_id": "med:applovin_max",
+          "painpoint_badge": "SDK v13 SWITCH REMOVED",
+          "painpoint_reason": "AppLovin SDK v13 (found in 34/34 audited iOS apps including Zoo - Happy Animals) deleted the setIsAgeRestrictedUser setter, preventing apps from sending aru=true.",
+          "signal_in": "Kids’ app request from Zoo - Happy Animals (Child-directed)",
+          "signal_out": "No aru=true switch in SDK v13 — routed to open auction",
+          "stage": 1,
+          "status": "painpoint",
+          "wire_evidence": [
+            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
+            "Waterfall: Default Waterfall · Ad Unit: 817be3a289a0447c",
+            "settings.icd=true is a server response constant (304/304 probes incl. 49/49 adult aru=false), not a client COPPA signal"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com/1.0/mediate"
+          ]
+        },
+        {
+          "label": "AppLovin Exchange",
+          "node_id": "ex:applovin_exchange",
+          "painpoint_badge": "NO 4+ / <13 GATING",
+          "painpoint_reason": "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned Zoo - Happy Animals to Verve Group (verve.com) for Zeta (Adult AI Chat).",
+          "signal_in": "Omitted aru · App Store ID known via StoreKit",
+          "signal_out": "NO 4+/<13 GATING — sold slot to Verve Group (verve.com) for Adult AI Chat",
+          "stage": 2,
+          "status": "painpoint",
+          "wire_evidence": [
+            "Cleared 24 confirmed Zeta fill(s) with zero server-side App Store Child-directed gating",
+            "Controlled counterfactual (304 live probes): aru=true -> 0/117 fills (p=7.00e-11) with verbatim AppLovin code 2061: 'APPLOVIN_EXCHANGE: Adnetwork removed from waterfall because request is ARU and network does not follow age rules'",
+            "IAB sellers.json verified: DIRECT seller_id=f25d4970f9e8b4a0b9429a2a57aa7f62 (Saygames LTD, PUBLISHER)",
+            "Winning Buyer: Verve Group (verve.com) (seat #111434) @ $0.04 CPM"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com",
+            "a4.applovin.com"
+          ]
+        },
+        {
+          "label": "Verve Group (verve.com)",
+          "node_id": "dsp:verve.com",
+          "painpoint_badge": "BOUGHT KIDS’ SLOT",
+          "painpoint_reason": "Verve Group (verve.com) bid into an ungated kids’ game slot inside Zoo - Happy Animals and delivered a Adult AI Chat ad (Zeta).",
+          "signal_in": "Ungated kids’ game slot inside Zoo - Happy Animals",
+          "signal_out": "Bid & served Zeta (Adult AI Chat) at $0.04 per 1k views",
+          "stage": 3,
+          "status": "painpoint",
+          "wire_evidence": [
+            "Buyer Verve Group (verve.com) (seat #111434) won 24 confirmed fill(s) for Zeta (zeta-ai.io)",
+            "Creative CDN: cdn-f.adsmoloco.com, img.applovin.com"
+          ],
+          "wire_hosts": [
+            "verve.com",
+            "cdn-f.adsmoloco.com",
+            "img.applovin.com"
+          ]
+        },
+        {
+          "label": "Zeta",
+          "node_id": "cr:prog_aafb89dbb1eb",
+          "signal_in": "Delivered by Verve Group (verve.com) via AppLovin Exchange",
+          "signal_out": "Shown inside Zoo - Happy Animals (Child-directed)",
+          "stage": 4,
+          "status": "downstream_tainted",
+          "wire_evidence": [
+            "Creative SHA-256: aafb89dbb1eb8247...",
+            "Creative ID: 227454",
+            "Category: Adult AI Chat",
+            "Advertiser domain: zeta-ai.io"
+          ],
+          "wire_hosts": [
+            "cdn-f.adsmoloco.com",
+            "img.applovin.com"
+          ]
+        }
+      ],
+      "image_path": "img/creatives/aafb89dbb1eb82474625e706b9f9b38e85d115ae92d4cdcee1fa0cf7ec1b0fad.jpg",
+      "known_issue_id": "KI-001",
+      "node_ids": [
+        "app:android:su.canoe.zoo.elephant",
+        "med:applovin_max",
+        "ex:applovin_exchange",
+        "dsp:verve.com",
+        "cr:prog_aafb89dbb1eb"
+      ],
+      "observed_cpm_usd": 0.0416,
+      "occurrences": 24,
+      "provenance_label": "Verified Scale Match",
+      "sha256": "aafb89dbb1eb82474625e706b9f9b38e85d115ae92d4cdcee1fa0cf7ec1b0fad",
+      "supply_chain": {
+        "chain_id": "ch:prog_aafb89dbb1eb:su.canoe.zoo.elephant",
+        "delivery_artifacts": {
+          "ad_format": "banner",
+          "ad_unit_id": "817be3a289a0447c",
+          "adomain": "zeta-ai.io",
+          "advertised_store_id": null,
+          "cdn_hosts": [
+            "cdn-f.adsmoloco.com",
+            "img.applovin.com"
+          ],
+          "clearing_cpm_usd": 0.0416,
+          "creative_id": "227454",
+          "dsp_seat_id": "111434",
+          "network_name": "Verve",
+          "skadnetwork_id": null,
+          "tracker_hosts": [],
+          "waterfall": "Default Waterfall"
+        },
+        "hops_detailed": [
+          {
+            "app_ads_txt_entries": 13912,
+            "app_ads_txt_url": "https://say.games/app-ads.txt",
+            "app_title": "Zoo - Happy Animals",
+            "asi": "say.games",
+            "domain": "say.games",
+            "hop": 1,
+            "hp": 1,
+            "name": "SayGames Ltd",
+            "platform": "android",
+            "role": "publisher",
+            "sid": "su.canoe.zoo.elephant",
+            "verified_via": "app_store+app-ads.txt"
+          },
+          {
+            "ad_unit_id": "817be3a289a0447c",
+            "asi": "applovin.com",
+            "domain": "say.games",
+            "exchange_label": "AppLovin Exchange",
+            "hop": 2,
+            "hp": 1,
+            "name": "Saygames LTD",
+            "relationship": "DIRECT",
+            "role": "mediation_exchange",
+            "seller_type": "PUBLISHER",
+            "sellers_json_verified": true,
+            "sid": "f25d4970f9e8b4a0b9429a2a57aa7f62",
+            "verified_via": "wire+app-ads.txt+sellers.json",
+            "waterfall": "Default Waterfall"
+          },
+          {
+            "asi": "verve.com",
+            "clearing_cpm_usd": 0.0416,
+            "domain": "verve.com",
+            "hop": 3,
+            "hp": 1,
+            "name": "Verve Group (verve.com)",
+            "role": "dsp_buyer",
+            "sid": "seat#111434",
+            "verified_via": "wire:bid_response"
+          }
+        ],
+        "schain": {
+          "complete": 0,
+          "nodes": [
+            {
+              "asi": "say.games",
+              "domain": "say.games",
+              "hp": 1,
+              "name": "SayGames Ltd",
+              "sid": "su.canoe.zoo.elephant"
+            },
+            {
+              "asi": "applovin.com",
+              "domain": "say.games",
+              "hp": 1,
+              "name": "Saygames LTD",
+              "sid": "f25d4970f9e8b4a0b9429a2a57aa7f62"
+            },
+            {
+              "asi": "verve.com",
+              "domain": "verve.com",
+              "hp": 1,
+              "name": "Verve Group (verve.com)",
+              "sid": "seat#111434"
+            }
+          ],
+          "ver": "1.0"
+        },
+        "schema": "kidadlens-ad-schain/1",
+        "transparency": {
+          "app_ads_txt_total_entries": 13912,
+          "app_ads_txt_url": "https://say.games/app-ads.txt",
+          "app_ads_txt_verified": true,
+          "buyer_dsp_resolved": true,
+          "buyer_type": "third_party_dsp",
+          "developer_domain": "say.games",
+          "direct_seller_id": "f25d4970f9e8b4a0b9429a2a57aa7f62",
+          "iab_schain_on_wire": false,
+          "legal_seller_name": "Saygames LTD",
+          "mediating_ssp_sellers_json_verified": true,
+          "relationship": "DIRECT",
+          "s2s_opacity_boundary": "Client-side wire + IAB app-ads.txt/sellers.json reconstruction (complete=0): winning DSP (verve.com) is verified on the wire, but any intermediate S2S reseller hops between AppLovin Exchange and verve.com are not transmitted to the handset.",
+          "seller_domain": "say.games",
+          "seller_type": "PUBLISHER",
+          "sellers_json_status": "verified_legal_entity",
+          "sellers_json_verified": true,
+          "wire_flows_scanned": 1372,
+          "wire_hop_tokens_resolved": false,
+          "wire_replay_bodies_scanned": 0,
+          "wire_schain_scanned": true
+        }
+      }
+    },
+    {
+      "app": {
+        "app_title": "Zoo - Happy Animals",
+        "icon": "",
+        "platform": "android",
+        "publisher": "SayGames Ltd",
+        "store_age_band": "Child-directed",
+        "store_id": "su.canoe.zoo.elephant"
+      },
+      "blame_edge_ids": [
+        "e:med:applovin_max__ex:applovin_exchange",
+        "e:ex:applovin_exchange__dsp:verve.com"
+      ],
+      "blame_node_ids": [
+        "med:applovin_max",
+        "ex:applovin_exchange",
+        "dsp:verve.com"
+      ],
+      "brand": "Zeta",
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_f5ab064e5cb6",
+      "category_id": "A6_adult_obscene",
+      "category_label": "Adult AI Chat",
+      "chain_id": "ch:prog_f5ab064e5cb6:su.canoe.zoo.elephant",
+      "edge_ids": [
+        "e:app:android:su.canoe.zoo.elephant__med:applovin_max",
+        "e:med:applovin_max__ex:applovin_exchange",
+        "e:ex:applovin_exchange__dsp:verve.com",
+        "e:dsp:verve.com__cr:prog_f5ab064e5cb6"
+      ],
+      "evidence": {
+        "coppa_finding_classes": [],
+        "findings_anchor": "index.html#card-prog_f5ab064e5cb6",
+        "run_id": "",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "fault_class": "ignored_by_exchange_dsp",
+      "fault_label": "AppLovin SDK v13 Safety-Switch Trap · Open Exchange Auction",
+      "harm_group": "adult",
+      "harm_group_label": "Adult & 13+",
+      "headline": "Zeta (17+ Adult AI Chat) in Geometry Dash World, Magic Sort!, and 9 more",
+      "hops": [
+        {
+          "label": "Zoo - Happy Animals",
+          "node_id": "app:android:su.canoe.zoo.elephant",
+          "signal_in": "App Store Child-directed kids’ listing",
+          "signal_out": "Ships AppLovin SDK v13 (child-flag setter deleted)",
+          "stage": 0,
+          "status": "downstream_tainted",
+          "wire_evidence": [
+            "App Store age rating: Child-directed",
+            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
+            "app-ads.txt verified (https://say.games/app-ads.txt, 13,912 lines)"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com"
+          ]
+        },
+        {
+          "label": "AppLovin MAX",
+          "node_id": "med:applovin_max",
+          "painpoint_badge": "SDK v13 SWITCH REMOVED",
+          "painpoint_reason": "AppLovin SDK v13 (found in 34/34 audited iOS apps including Zoo - Happy Animals) deleted the setIsAgeRestrictedUser setter, preventing apps from sending aru=true.",
+          "signal_in": "Kids’ app request from Zoo - Happy Animals (Child-directed)",
+          "signal_out": "No aru=true switch in SDK v13 — routed to open auction",
+          "stage": 1,
+          "status": "painpoint",
+          "wire_evidence": [
+            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
+            "Waterfall: Default Waterfall · Ad Unit: 817be3a289a0447c",
+            "settings.icd=true is a server response constant (304/304 probes incl. 49/49 adult aru=false), not a client COPPA signal"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com/1.0/mediate"
+          ]
+        },
+        {
+          "label": "AppLovin Exchange",
+          "node_id": "ex:applovin_exchange",
+          "painpoint_badge": "NO 4+ / <13 GATING",
+          "painpoint_reason": "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned Zoo - Happy Animals to Verve Group (verve.com) for Zeta (Adult AI Chat).",
+          "signal_in": "Omitted aru · App Store ID known via StoreKit",
+          "signal_out": "NO 4+/<13 GATING — sold slot to Verve Group (verve.com) for Adult AI Chat",
+          "stage": 2,
+          "status": "painpoint",
+          "wire_evidence": [
+            "Cleared 24 confirmed Zeta fill(s) with zero server-side App Store Child-directed gating",
+            "Controlled counterfactual (304 live probes): aru=true -> 0/117 fills (p=7.00e-11) with verbatim AppLovin code 2061: 'APPLOVIN_EXCHANGE: Adnetwork removed from waterfall because request is ARU and network does not follow age rules'",
+            "IAB sellers.json verified: DIRECT seller_id=f25d4970f9e8b4a0b9429a2a57aa7f62 (Saygames LTD, PUBLISHER)",
+            "Winning Buyer: Verve Group (verve.com) (seat #111434) @ $0.04 CPM"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com",
+            "a4.applovin.com"
+          ]
+        },
+        {
+          "label": "Verve Group (verve.com)",
+          "node_id": "dsp:verve.com",
+          "painpoint_badge": "BOUGHT KIDS’ SLOT",
+          "painpoint_reason": "Verve Group (verve.com) bid into an ungated kids’ game slot inside Zoo - Happy Animals and delivered a Adult AI Chat ad (Zeta).",
+          "signal_in": "Ungated kids’ game slot inside Zoo - Happy Animals",
+          "signal_out": "Bid & served Zeta (Adult AI Chat) at $0.04 per 1k views",
+          "stage": 3,
+          "status": "painpoint",
+          "wire_evidence": [
+            "Buyer Verve Group (verve.com) (seat #111434) won 24 confirmed fill(s) for Zeta (zeta-ai.io)",
+            "Creative CDN: cdn-f.adsmoloco.com, img.applovin.com"
+          ],
+          "wire_hosts": [
+            "verve.com",
+            "cdn-f.adsmoloco.com",
+            "img.applovin.com"
+          ]
+        },
+        {
+          "label": "Zeta",
+          "node_id": "cr:prog_f5ab064e5cb6",
+          "signal_in": "Delivered by Verve Group (verve.com) via AppLovin Exchange",
+          "signal_out": "Shown inside Zoo - Happy Animals (Child-directed)",
+          "stage": 4,
+          "status": "downstream_tainted",
+          "wire_evidence": [
+            "Creative SHA-256: f5ab064e5cb6138e...",
+            "Creative ID: 227454",
+            "Category: Adult AI Chat",
+            "Advertiser domain: zeta-ai.io"
+          ],
+          "wire_hosts": [
+            "cdn-f.adsmoloco.com",
+            "img.applovin.com"
+          ]
+        }
+      ],
+      "image_path": "img/creatives/f5ab064e5cb6138e5822b049e3b0cbae10855c9b5a120b6ef5d30f839603d5a0.jpg",
+      "known_issue_id": "KI-001",
+      "node_ids": [
+        "app:android:su.canoe.zoo.elephant",
+        "med:applovin_max",
+        "ex:applovin_exchange",
+        "dsp:verve.com",
+        "cr:prog_f5ab064e5cb6"
+      ],
+      "observed_cpm_usd": 0.0416,
+      "occurrences": 24,
+      "provenance_label": "Verified Scale Match",
+      "sha256": "f5ab064e5cb6138e5822b049e3b0cbae10855c9b5a120b6ef5d30f839603d5a0",
+      "supply_chain": {
+        "chain_id": "ch:prog_f5ab064e5cb6:su.canoe.zoo.elephant",
+        "delivery_artifacts": {
+          "ad_format": "banner",
+          "ad_unit_id": "817be3a289a0447c",
+          "adomain": "zeta-ai.io",
+          "advertised_store_id": null,
+          "cdn_hosts": [
+            "cdn-f.adsmoloco.com",
+            "img.applovin.com"
+          ],
+          "clearing_cpm_usd": 0.0416,
+          "creative_id": "227454",
+          "dsp_seat_id": "111434",
+          "network_name": "Verve",
+          "skadnetwork_id": null,
+          "tracker_hosts": [],
+          "waterfall": "Default Waterfall"
+        },
+        "hops_detailed": [
+          {
+            "app_ads_txt_entries": 13912,
+            "app_ads_txt_url": "https://say.games/app-ads.txt",
+            "app_title": "Zoo - Happy Animals",
+            "asi": "say.games",
+            "domain": "say.games",
+            "hop": 1,
+            "hp": 1,
+            "name": "SayGames Ltd",
+            "platform": "android",
+            "role": "publisher",
+            "sid": "su.canoe.zoo.elephant",
+            "verified_via": "app_store+app-ads.txt"
+          },
+          {
+            "ad_unit_id": "817be3a289a0447c",
+            "asi": "applovin.com",
+            "domain": "say.games",
+            "exchange_label": "AppLovin Exchange",
+            "hop": 2,
+            "hp": 1,
+            "name": "Saygames LTD",
+            "relationship": "DIRECT",
+            "role": "mediation_exchange",
+            "seller_type": "PUBLISHER",
+            "sellers_json_verified": true,
+            "sid": "f25d4970f9e8b4a0b9429a2a57aa7f62",
+            "verified_via": "wire+app-ads.txt+sellers.json",
+            "waterfall": "Default Waterfall"
+          },
+          {
+            "asi": "verve.com",
+            "clearing_cpm_usd": 0.0416,
+            "domain": "verve.com",
+            "hop": 3,
+            "hp": 1,
+            "name": "Verve Group (verve.com)",
+            "role": "dsp_buyer",
+            "sid": "seat#111434",
+            "verified_via": "wire:bid_response"
+          }
+        ],
+        "schain": {
+          "complete": 0,
+          "nodes": [
+            {
+              "asi": "say.games",
+              "domain": "say.games",
+              "hp": 1,
+              "name": "SayGames Ltd",
+              "sid": "su.canoe.zoo.elephant"
+            },
+            {
+              "asi": "applovin.com",
+              "domain": "say.games",
+              "hp": 1,
+              "name": "Saygames LTD",
+              "sid": "f25d4970f9e8b4a0b9429a2a57aa7f62"
+            },
+            {
+              "asi": "verve.com",
+              "domain": "verve.com",
+              "hp": 1,
+              "name": "Verve Group (verve.com)",
+              "sid": "seat#111434"
+            }
+          ],
+          "ver": "1.0"
+        },
+        "schema": "kidadlens-ad-schain/1",
+        "transparency": {
+          "app_ads_txt_total_entries": 13912,
+          "app_ads_txt_url": "https://say.games/app-ads.txt",
+          "app_ads_txt_verified": true,
+          "buyer_dsp_resolved": true,
+          "buyer_type": "third_party_dsp",
+          "developer_domain": "say.games",
+          "direct_seller_id": "f25d4970f9e8b4a0b9429a2a57aa7f62",
+          "iab_schain_on_wire": false,
+          "legal_seller_name": "Saygames LTD",
+          "mediating_ssp_sellers_json_verified": true,
+          "relationship": "DIRECT",
+          "s2s_opacity_boundary": "Client-side wire + IAB app-ads.txt/sellers.json reconstruction (complete=0): winning DSP (verve.com) is verified on the wire, but any intermediate S2S reseller hops between AppLovin Exchange and verve.com are not transmitted to the handset.",
+          "seller_domain": "say.games",
+          "seller_type": "PUBLISHER",
+          "sellers_json_status": "verified_legal_entity",
+          "sellers_json_verified": true,
+          "wire_flows_scanned": 1372,
+          "wire_hop_tokens_resolved": false,
+          "wire_replay_bodies_scanned": 0,
+          "wire_schain_scanned": true
+        }
+      }
+    },
+    {
+      "app": {
         "app_title": "Magic Sort!",
         "icon": "",
         "platform": "android",
@@ -54401,267 +54923,6 @@
     },
     {
       "app": {
-        "app_title": "Zoo - Happy Animals",
-        "icon": "",
-        "platform": "android",
-        "publisher": "SayGames Ltd",
-        "store_age_band": "Child-directed",
-        "store_id": "su.canoe.zoo.elephant"
-      },
-      "blame_edge_ids": [
-        "e:med:applovin_max__ex:applovin_exchange",
-        "e:ex:applovin_exchange__dsp:verve.com"
-      ],
-      "blame_node_ids": [
-        "med:applovin_max",
-        "ex:applovin_exchange",
-        "dsp:verve.com"
-      ],
-      "brand": "Zeta",
-      "capture_channel": "programmatic_byte_verified",
-      "card_id": "prog_aafb89dbb1eb",
-      "category_id": "A6_adult_obscene",
-      "category_label": "Adult AI Chat",
-      "chain_id": "ch:prog_aafb89dbb1eb:su.canoe.zoo.elephant",
-      "edge_ids": [
-        "e:app:android:su.canoe.zoo.elephant__med:applovin_max",
-        "e:med:applovin_max__ex:applovin_exchange",
-        "e:ex:applovin_exchange__dsp:verve.com",
-        "e:dsp:verve.com__cr:prog_aafb89dbb1eb"
-      ],
-      "evidence": {
-        "coppa_finding_classes": [],
-        "findings_anchor": "index.html#card-prog_aafb89dbb1eb",
-        "run_id": "",
-        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
-      },
-      "fault_class": "ignored_by_exchange_dsp",
-      "fault_label": "AppLovin SDK v13 Safety-Switch Trap · Open Exchange Auction",
-      "harm_group": "adult",
-      "harm_group_label": "Adult & 13+",
-      "headline": "Zeta (17+ Adult AI Chat) in Geometry Dash World, Magic Sort!, and 9 more",
-      "hops": [
-        {
-          "label": "Zoo - Happy Animals",
-          "node_id": "app:android:su.canoe.zoo.elephant",
-          "signal_in": "App Store Child-directed kids’ listing",
-          "signal_out": "Ships AppLovin SDK v13 (child-flag setter deleted)",
-          "stage": 0,
-          "status": "downstream_tainted",
-          "wire_evidence": [
-            "App Store age rating: Child-directed",
-            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-            "app-ads.txt verified (https://say.games/app-ads.txt, 13,912 lines)"
-          ],
-          "wire_hosts": [
-            "ms.applovin.com"
-          ]
-        },
-        {
-          "label": "AppLovin MAX",
-          "node_id": "med:applovin_max",
-          "painpoint_badge": "SDK v13 SWITCH REMOVED",
-          "painpoint_reason": "AppLovin SDK v13 (found in 34/34 audited iOS apps including Zoo - Happy Animals) deleted the setIsAgeRestrictedUser setter, preventing apps from sending aru=true.",
-          "signal_in": "Kids’ app request from Zoo - Happy Animals (Child-directed)",
-          "signal_out": "No aru=true switch in SDK v13 — routed to open auction",
-          "stage": 1,
-          "status": "painpoint",
-          "wire_evidence": [
-            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-            "Waterfall: Default Waterfall · Ad Unit: 817be3a289a0447c",
-            "settings.icd=true is a server response constant (304/304 probes incl. 49/49 adult aru=false), not a client COPPA signal"
-          ],
-          "wire_hosts": [
-            "ms.applovin.com/1.0/mediate"
-          ]
-        },
-        {
-          "label": "AppLovin Exchange",
-          "node_id": "ex:applovin_exchange",
-          "painpoint_badge": "NO 4+ / <13 GATING",
-          "painpoint_reason": "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned Zoo - Happy Animals to Verve Group (verve.com) for Zeta (Adult AI Chat).",
-          "signal_in": "Omitted aru · App Store ID known via StoreKit",
-          "signal_out": "NO 4+/<13 GATING — sold slot to Verve Group (verve.com) for Adult AI Chat",
-          "stage": 2,
-          "status": "painpoint",
-          "wire_evidence": [
-            "Cleared 19 confirmed Zeta fill(s) with zero server-side App Store Child-directed gating",
-            "Controlled counterfactual (304 live probes): aru=true -> 0/117 fills (p=7.00e-11) with verbatim AppLovin code 2061: 'APPLOVIN_EXCHANGE: Adnetwork removed from waterfall because request is ARU and network does not follow age rules'",
-            "IAB sellers.json verified: DIRECT seller_id=f25d4970f9e8b4a0b9429a2a57aa7f62 (Saygames LTD, PUBLISHER)",
-            "Winning Buyer: Verve Group (verve.com) (seat #111434) @ $0.03 CPM"
-          ],
-          "wire_hosts": [
-            "ms.applovin.com",
-            "a4.applovin.com"
-          ]
-        },
-        {
-          "label": "Verve Group (verve.com)",
-          "node_id": "dsp:verve.com",
-          "painpoint_badge": "BOUGHT KIDS’ SLOT",
-          "painpoint_reason": "Verve Group (verve.com) bid into an ungated kids’ game slot inside Zoo - Happy Animals and delivered a Adult AI Chat ad (Zeta).",
-          "signal_in": "Ungated kids’ game slot inside Zoo - Happy Animals",
-          "signal_out": "Bid & served Zeta (Adult AI Chat) at $0.03 per 1k views",
-          "stage": 3,
-          "status": "painpoint",
-          "wire_evidence": [
-            "Buyer Verve Group (verve.com) (seat #111434) won 19 confirmed fill(s) for Zeta (zeta-ai.io)",
-            "Creative CDN: cdn-f.adsmoloco.com, img.applovin.com"
-          ],
-          "wire_hosts": [
-            "verve.com",
-            "cdn-f.adsmoloco.com",
-            "img.applovin.com"
-          ]
-        },
-        {
-          "label": "Zeta",
-          "node_id": "cr:prog_aafb89dbb1eb",
-          "signal_in": "Delivered by Verve Group (verve.com) via AppLovin Exchange",
-          "signal_out": "Shown inside Zoo - Happy Animals (Child-directed)",
-          "stage": 4,
-          "status": "downstream_tainted",
-          "wire_evidence": [
-            "Creative SHA-256: aafb89dbb1eb8247...",
-            "Creative ID: 227454",
-            "Category: Adult AI Chat",
-            "Advertiser domain: zeta-ai.io"
-          ],
-          "wire_hosts": [
-            "cdn-f.adsmoloco.com",
-            "img.applovin.com"
-          ]
-        }
-      ],
-      "image_path": "img/creatives/aafb89dbb1eb82474625e706b9f9b38e85d115ae92d4cdcee1fa0cf7ec1b0fad.jpg",
-      "known_issue_id": "KI-001",
-      "node_ids": [
-        "app:android:su.canoe.zoo.elephant",
-        "med:applovin_max",
-        "ex:applovin_exchange",
-        "dsp:verve.com",
-        "cr:prog_aafb89dbb1eb"
-      ],
-      "observed_cpm_usd": 0.0331,
-      "occurrences": 19,
-      "provenance_label": "Verified Scale Match",
-      "sha256": "aafb89dbb1eb82474625e706b9f9b38e85d115ae92d4cdcee1fa0cf7ec1b0fad",
-      "supply_chain": {
-        "chain_id": "ch:prog_aafb89dbb1eb:su.canoe.zoo.elephant",
-        "delivery_artifacts": {
-          "ad_format": "banner",
-          "ad_unit_id": "817be3a289a0447c",
-          "adomain": "zeta-ai.io",
-          "advertised_store_id": null,
-          "cdn_hosts": [
-            "cdn-f.adsmoloco.com",
-            "img.applovin.com"
-          ],
-          "clearing_cpm_usd": 0.0331,
-          "creative_id": "227454",
-          "dsp_seat_id": "111434",
-          "network_name": "Verve",
-          "skadnetwork_id": null,
-          "tracker_hosts": [],
-          "waterfall": "Default Waterfall"
-        },
-        "hops_detailed": [
-          {
-            "app_ads_txt_entries": 13912,
-            "app_ads_txt_url": "https://say.games/app-ads.txt",
-            "app_title": "Zoo - Happy Animals",
-            "asi": "say.games",
-            "domain": "say.games",
-            "hop": 1,
-            "hp": 1,
-            "name": "SayGames Ltd",
-            "platform": "android",
-            "role": "publisher",
-            "sid": "su.canoe.zoo.elephant",
-            "verified_via": "app_store+app-ads.txt"
-          },
-          {
-            "ad_unit_id": "817be3a289a0447c",
-            "asi": "applovin.com",
-            "domain": "say.games",
-            "exchange_label": "AppLovin Exchange",
-            "hop": 2,
-            "hp": 1,
-            "name": "Saygames LTD",
-            "relationship": "DIRECT",
-            "role": "mediation_exchange",
-            "seller_type": "PUBLISHER",
-            "sellers_json_verified": true,
-            "sid": "f25d4970f9e8b4a0b9429a2a57aa7f62",
-            "verified_via": "wire+app-ads.txt+sellers.json",
-            "waterfall": "Default Waterfall"
-          },
-          {
-            "asi": "verve.com",
-            "clearing_cpm_usd": 0.0331,
-            "domain": "verve.com",
-            "hop": 3,
-            "hp": 1,
-            "name": "Verve Group (verve.com)",
-            "role": "dsp_buyer",
-            "sid": "seat#111434",
-            "verified_via": "wire:bid_response"
-          }
-        ],
-        "schain": {
-          "complete": 0,
-          "nodes": [
-            {
-              "asi": "say.games",
-              "domain": "say.games",
-              "hp": 1,
-              "name": "SayGames Ltd",
-              "sid": "su.canoe.zoo.elephant"
-            },
-            {
-              "asi": "applovin.com",
-              "domain": "say.games",
-              "hp": 1,
-              "name": "Saygames LTD",
-              "sid": "f25d4970f9e8b4a0b9429a2a57aa7f62"
-            },
-            {
-              "asi": "verve.com",
-              "domain": "verve.com",
-              "hp": 1,
-              "name": "Verve Group (verve.com)",
-              "sid": "seat#111434"
-            }
-          ],
-          "ver": "1.0"
-        },
-        "schema": "kidadlens-ad-schain/1",
-        "transparency": {
-          "app_ads_txt_total_entries": 13912,
-          "app_ads_txt_url": "https://say.games/app-ads.txt",
-          "app_ads_txt_verified": true,
-          "buyer_dsp_resolved": true,
-          "buyer_type": "third_party_dsp",
-          "developer_domain": "say.games",
-          "direct_seller_id": "f25d4970f9e8b4a0b9429a2a57aa7f62",
-          "iab_schain_on_wire": false,
-          "legal_seller_name": "Saygames LTD",
-          "mediating_ssp_sellers_json_verified": true,
-          "relationship": "DIRECT",
-          "s2s_opacity_boundary": "Client-side wire + IAB app-ads.txt/sellers.json reconstruction (complete=0): winning DSP (verve.com) is verified on the wire, but any intermediate S2S reseller hops between AppLovin Exchange and verve.com are not transmitted to the handset.",
-          "seller_domain": "say.games",
-          "seller_type": "PUBLISHER",
-          "sellers_json_status": "verified_legal_entity",
-          "sellers_json_verified": true,
-          "wire_flows_scanned": 1372,
-          "wire_hop_tokens_resolved": false,
-          "wire_replay_bodies_scanned": 0,
-          "wire_schain_scanned": true
-        }
-      }
-    },
-    {
-      "app": {
         "app_title": "Smash Fest!",
         "icon": "img/apps/com.flow.cannon-ball.webp",
         "platform": "ios",
@@ -56225,267 +56486,6 @@
           "sellers_json_status": "verified_legal_entity",
           "sellers_json_verified": true,
           "wire_flows_scanned": 36,
-          "wire_hop_tokens_resolved": false,
-          "wire_replay_bodies_scanned": 0,
-          "wire_schain_scanned": true
-        }
-      }
-    },
-    {
-      "app": {
-        "app_title": "Zoo - Happy Animals",
-        "icon": "",
-        "platform": "android",
-        "publisher": "SayGames Ltd",
-        "store_age_band": "Child-directed",
-        "store_id": "su.canoe.zoo.elephant"
-      },
-      "blame_edge_ids": [
-        "e:med:applovin_max__ex:applovin_exchange",
-        "e:ex:applovin_exchange__dsp:verve.com"
-      ],
-      "blame_node_ids": [
-        "med:applovin_max",
-        "ex:applovin_exchange",
-        "dsp:verve.com"
-      ],
-      "brand": "Zeta",
-      "capture_channel": "programmatic_byte_verified",
-      "card_id": "prog_f5ab064e5cb6",
-      "category_id": "A6_adult_obscene",
-      "category_label": "Adult AI Chat",
-      "chain_id": "ch:prog_f5ab064e5cb6:su.canoe.zoo.elephant",
-      "edge_ids": [
-        "e:app:android:su.canoe.zoo.elephant__med:applovin_max",
-        "e:med:applovin_max__ex:applovin_exchange",
-        "e:ex:applovin_exchange__dsp:verve.com",
-        "e:dsp:verve.com__cr:prog_f5ab064e5cb6"
-      ],
-      "evidence": {
-        "coppa_finding_classes": [],
-        "findings_anchor": "index.html#card-prog_f5ab064e5cb6",
-        "run_id": "",
-        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
-      },
-      "fault_class": "ignored_by_exchange_dsp",
-      "fault_label": "AppLovin SDK v13 Safety-Switch Trap · Open Exchange Auction",
-      "harm_group": "adult",
-      "harm_group_label": "Adult & 13+",
-      "headline": "Zeta (17+ Adult AI Chat) in Geometry Dash World, Magic Sort!, and 9 more",
-      "hops": [
-        {
-          "label": "Zoo - Happy Animals",
-          "node_id": "app:android:su.canoe.zoo.elephant",
-          "signal_in": "App Store Child-directed kids’ listing",
-          "signal_out": "Ships AppLovin SDK v13 (child-flag setter deleted)",
-          "stage": 0,
-          "status": "downstream_tainted",
-          "wire_evidence": [
-            "App Store age rating: Child-directed",
-            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-            "app-ads.txt verified (https://say.games/app-ads.txt, 13,912 lines)"
-          ],
-          "wire_hosts": [
-            "ms.applovin.com"
-          ]
-        },
-        {
-          "label": "AppLovin MAX",
-          "node_id": "med:applovin_max",
-          "painpoint_badge": "SDK v13 SWITCH REMOVED",
-          "painpoint_reason": "AppLovin SDK v13 (found in 34/34 audited iOS apps including Zoo - Happy Animals) deleted the setIsAgeRestrictedUser setter, preventing apps from sending aru=true.",
-          "signal_in": "Kids’ app request from Zoo - Happy Animals (Child-directed)",
-          "signal_out": "No aru=true switch in SDK v13 — routed to open auction",
-          "stage": 1,
-          "status": "painpoint",
-          "wire_evidence": [
-            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-            "Waterfall: Default Waterfall · Ad Unit: 817be3a289a0447c",
-            "settings.icd=true is a server response constant (304/304 probes incl. 49/49 adult aru=false), not a client COPPA signal"
-          ],
-          "wire_hosts": [
-            "ms.applovin.com/1.0/mediate"
-          ]
-        },
-        {
-          "label": "AppLovin Exchange",
-          "node_id": "ex:applovin_exchange",
-          "painpoint_badge": "NO 4+ / <13 GATING",
-          "painpoint_reason": "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned Zoo - Happy Animals to Verve Group (verve.com) for Zeta (Adult AI Chat).",
-          "signal_in": "Omitted aru · App Store ID known via StoreKit",
-          "signal_out": "NO 4+/<13 GATING — sold slot to Verve Group (verve.com) for Adult AI Chat",
-          "stage": 2,
-          "status": "painpoint",
-          "wire_evidence": [
-            "Cleared 18 confirmed Zeta fill(s) with zero server-side App Store Child-directed gating",
-            "Controlled counterfactual (304 live probes): aru=true -> 0/117 fills (p=7.00e-11) with verbatim AppLovin code 2061: 'APPLOVIN_EXCHANGE: Adnetwork removed from waterfall because request is ARU and network does not follow age rules'",
-            "IAB sellers.json verified: DIRECT seller_id=f25d4970f9e8b4a0b9429a2a57aa7f62 (Saygames LTD, PUBLISHER)",
-            "Winning Buyer: Verve Group (verve.com) (seat #111434) @ $0.03 CPM"
-          ],
-          "wire_hosts": [
-            "ms.applovin.com",
-            "a4.applovin.com"
-          ]
-        },
-        {
-          "label": "Verve Group (verve.com)",
-          "node_id": "dsp:verve.com",
-          "painpoint_badge": "BOUGHT KIDS’ SLOT",
-          "painpoint_reason": "Verve Group (verve.com) bid into an ungated kids’ game slot inside Zoo - Happy Animals and delivered a Adult AI Chat ad (Zeta).",
-          "signal_in": "Ungated kids’ game slot inside Zoo - Happy Animals",
-          "signal_out": "Bid & served Zeta (Adult AI Chat) at $0.03 per 1k views",
-          "stage": 3,
-          "status": "painpoint",
-          "wire_evidence": [
-            "Buyer Verve Group (verve.com) (seat #111434) won 18 confirmed fill(s) for Zeta (zeta-ai.io)",
-            "Creative CDN: cdn-f.adsmoloco.com, img.applovin.com"
-          ],
-          "wire_hosts": [
-            "verve.com",
-            "cdn-f.adsmoloco.com",
-            "img.applovin.com"
-          ]
-        },
-        {
-          "label": "Zeta",
-          "node_id": "cr:prog_f5ab064e5cb6",
-          "signal_in": "Delivered by Verve Group (verve.com) via AppLovin Exchange",
-          "signal_out": "Shown inside Zoo - Happy Animals (Child-directed)",
-          "stage": 4,
-          "status": "downstream_tainted",
-          "wire_evidence": [
-            "Creative SHA-256: f5ab064e5cb6138e...",
-            "Creative ID: 227454",
-            "Category: Adult AI Chat",
-            "Advertiser domain: zeta-ai.io"
-          ],
-          "wire_hosts": [
-            "cdn-f.adsmoloco.com",
-            "img.applovin.com"
-          ]
-        }
-      ],
-      "image_path": "img/creatives/f5ab064e5cb6138e5822b049e3b0cbae10855c9b5a120b6ef5d30f839603d5a0.jpg",
-      "known_issue_id": "KI-001",
-      "node_ids": [
-        "app:android:su.canoe.zoo.elephant",
-        "med:applovin_max",
-        "ex:applovin_exchange",
-        "dsp:verve.com",
-        "cr:prog_f5ab064e5cb6"
-      ],
-      "observed_cpm_usd": 0.0331,
-      "occurrences": 18,
-      "provenance_label": "Verified Scale Match",
-      "sha256": "f5ab064e5cb6138e5822b049e3b0cbae10855c9b5a120b6ef5d30f839603d5a0",
-      "supply_chain": {
-        "chain_id": "ch:prog_f5ab064e5cb6:su.canoe.zoo.elephant",
-        "delivery_artifacts": {
-          "ad_format": "banner",
-          "ad_unit_id": "817be3a289a0447c",
-          "adomain": "zeta-ai.io",
-          "advertised_store_id": null,
-          "cdn_hosts": [
-            "cdn-f.adsmoloco.com",
-            "img.applovin.com"
-          ],
-          "clearing_cpm_usd": 0.0331,
-          "creative_id": "227454",
-          "dsp_seat_id": "111434",
-          "network_name": "Verve",
-          "skadnetwork_id": null,
-          "tracker_hosts": [],
-          "waterfall": "Default Waterfall"
-        },
-        "hops_detailed": [
-          {
-            "app_ads_txt_entries": 13912,
-            "app_ads_txt_url": "https://say.games/app-ads.txt",
-            "app_title": "Zoo - Happy Animals",
-            "asi": "say.games",
-            "domain": "say.games",
-            "hop": 1,
-            "hp": 1,
-            "name": "SayGames Ltd",
-            "platform": "android",
-            "role": "publisher",
-            "sid": "su.canoe.zoo.elephant",
-            "verified_via": "app_store+app-ads.txt"
-          },
-          {
-            "ad_unit_id": "817be3a289a0447c",
-            "asi": "applovin.com",
-            "domain": "say.games",
-            "exchange_label": "AppLovin Exchange",
-            "hop": 2,
-            "hp": 1,
-            "name": "Saygames LTD",
-            "relationship": "DIRECT",
-            "role": "mediation_exchange",
-            "seller_type": "PUBLISHER",
-            "sellers_json_verified": true,
-            "sid": "f25d4970f9e8b4a0b9429a2a57aa7f62",
-            "verified_via": "wire+app-ads.txt+sellers.json",
-            "waterfall": "Default Waterfall"
-          },
-          {
-            "asi": "verve.com",
-            "clearing_cpm_usd": 0.0331,
-            "domain": "verve.com",
-            "hop": 3,
-            "hp": 1,
-            "name": "Verve Group (verve.com)",
-            "role": "dsp_buyer",
-            "sid": "seat#111434",
-            "verified_via": "wire:bid_response"
-          }
-        ],
-        "schain": {
-          "complete": 0,
-          "nodes": [
-            {
-              "asi": "say.games",
-              "domain": "say.games",
-              "hp": 1,
-              "name": "SayGames Ltd",
-              "sid": "su.canoe.zoo.elephant"
-            },
-            {
-              "asi": "applovin.com",
-              "domain": "say.games",
-              "hp": 1,
-              "name": "Saygames LTD",
-              "sid": "f25d4970f9e8b4a0b9429a2a57aa7f62"
-            },
-            {
-              "asi": "verve.com",
-              "domain": "verve.com",
-              "hp": 1,
-              "name": "Verve Group (verve.com)",
-              "sid": "seat#111434"
-            }
-          ],
-          "ver": "1.0"
-        },
-        "schema": "kidadlens-ad-schain/1",
-        "transparency": {
-          "app_ads_txt_total_entries": 13912,
-          "app_ads_txt_url": "https://say.games/app-ads.txt",
-          "app_ads_txt_verified": true,
-          "buyer_dsp_resolved": true,
-          "buyer_type": "third_party_dsp",
-          "developer_domain": "say.games",
-          "direct_seller_id": "f25d4970f9e8b4a0b9429a2a57aa7f62",
-          "iab_schain_on_wire": false,
-          "legal_seller_name": "Saygames LTD",
-          "mediating_ssp_sellers_json_verified": true,
-          "relationship": "DIRECT",
-          "s2s_opacity_boundary": "Client-side wire + IAB app-ads.txt/sellers.json reconstruction (complete=0): winning DSP (verve.com) is verified on the wire, but any intermediate S2S reseller hops between AppLovin Exchange and verve.com are not transmitted to the handset.",
-          "seller_domain": "say.games",
-          "seller_type": "PUBLISHER",
-          "sellers_json_status": "verified_legal_entity",
-          "sellers_json_verified": true,
-          "wire_flows_scanned": 1372,
           "wire_hop_tokens_resolved": false,
           "wire_replay_bodies_scanned": 0,
           "wire_schain_scanned": true
@@ -542436,7 +542436,7 @@
       "label": "Toddler App Sent Kids’ Flag OFF"
     }
   ],
-  "generated_utc": "2026-12-25T08:35:17Z",
+  "generated_utc": "2026-12-25T10:36:44Z",
   "graph": {
     "edges": [
       {
@@ -548018,7 +548018,7 @@
         ]
       },
       {
-        "avg_cpm_usd": 0.7621,
+        "avg_cpm_usd": 0.7625,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -548129,7 +548129,7 @@
         ],
         "id": "e:app:android:su.canoe.zoo.elephant__med:applovin_max",
         "is_painpoint": false,
-        "occurrences": 1158,
+        "occurrences": 1169,
         "painpoint_reasons": [],
         "receipts": [
           "android_su.canoe.zoo.elephant.json",
@@ -550326,13 +550326,13 @@
         "painpoint_reasons": [],
         "receipts": [
           "android_com.find.spot.photo.hunt.differences.free.hidden.json",
+          "live_stage2_stimulation_appless.jsonl",
           "live_stage2_stimulation_appless_20261215T083208Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261217T004402Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261218T004953Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261220T020837Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261221T021353Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261222T021814Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261224T062708Z.jsonl.gz"
+          "live_stage2_stimulation_appless_20261222T021814Z.jsonl.gz"
         ],
         "sessions": [],
         "share_of_source_pct": 100.0,
@@ -553422,7 +553422,7 @@
         ],
         "id": "e:med:applovin_max__ex:applovin_exchange",
         "is_painpoint": true,
-        "occurrences": 220234,
+        "occurrences": 220245,
         "painpoint_reasons": [
           "AppLovin SDK v13 removed setIsAgeRestrictedUser and AppLovin Exchange performed zero server-side Everyone gating, clearing BetMGM bids.",
           "AppLovin SDK v13 removed setIsAgeRestrictedUser and AppLovin Exchange performed zero server-side Child-directed gating, clearing DraftKings bids.",
@@ -556723,7 +556723,7 @@
         ]
       },
       {
-        "avg_cpm_usd": 1.9826,
+        "avg_cpm_usd": 1.9828,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -556894,7 +556894,7 @@
         ],
         "id": "e:ex:applovin_exchange__dsp:verve.com",
         "is_painpoint": true,
-        "occurrences": 560,
+        "occurrences": 571,
         "painpoint_reasons": [
           "Verve Group (verve.com) bid into an ungated kids’ game slot and won DraftKings (Sports Betting).",
           "Verve Group (verve.com) bid into an ungated kids’ game slot and won Novig (Sports Betting).",
@@ -560105,7 +560105,7 @@
           "android_com.cookie.match3.casual.json"
         ],
         "sessions": [],
-        "share_of_source_pct": 51.2,
+        "share_of_source_pct": 50.3,
         "signal_in": "Winning bid (Verve Group (verve.com))",
         "signal_in_all": [
           "Winning bid (Verve Group (verve.com))"
@@ -561498,7 +561498,7 @@
         ]
       },
       {
-        "avg_cpm_usd": 0.0928,
+        "avg_cpm_usd": 0.0936,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -561528,7 +561528,7 @@
         ],
         "id": "e:dsp:verve.com__cr:prog_aafb89dbb1eb",
         "is_painpoint": false,
-        "occurrences": 63,
+        "occurrences": 68,
         "painpoint_reasons": [],
         "receipts": [
           "android_brain.training.games.puzzle.iq.test.logic.memory.json",
@@ -561541,7 +561541,7 @@
           "android_com.grandgames.magicsort.json"
         ],
         "sessions": [],
-        "share_of_source_pct": 11.2,
+        "share_of_source_pct": 11.9,
         "signal_in": "Winning bid (Verve Group (verve.com))",
         "signal_in_all": [
           "Winning bid (Verve Group (verve.com))"
@@ -561566,12 +561566,12 @@
           "Creative ID: 227454",
           "Buyer Verve Group (verve.com) (seat #111434) won 22 confirmed fill(s) for Zeta (zeta-ai.io)",
           "Buyer Verve Group (verve.com) won 1 confirmed fill(s) for Zeta",
-          "Buyer Verve Group (verve.com) (seat #111434) won 19 confirmed fill(s) for Zeta (zeta-ai.io)",
+          "Buyer Verve Group (verve.com) (seat #111434) won 24 confirmed fill(s) for Zeta (zeta-ai.io)",
           "Buyer Verve Group (verve.com) (seat #111434) won 12 confirmed fill(s) for Zeta (zeta-ai.io)"
         ]
       },
       {
-        "avg_cpm_usd": 0.0928,
+        "avg_cpm_usd": 0.0936,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -561601,7 +561601,7 @@
         ],
         "id": "e:dsp:verve.com__cr:prog_f5ab064e5cb6",
         "is_painpoint": false,
-        "occurrences": 59,
+        "occurrences": 65,
         "painpoint_reasons": [],
         "receipts": [
           "android_brain.training.games.puzzle.iq.test.logic.memory.json",
@@ -561614,7 +561614,7 @@
           "android_com.grandgames.magicsort.json"
         ],
         "sessions": [],
-        "share_of_source_pct": 10.5,
+        "share_of_source_pct": 11.4,
         "signal_in": "Winning bid (Verve Group (verve.com))",
         "signal_in_all": [
           "Winning bid (Verve Group (verve.com))"
@@ -561639,7 +561639,7 @@
           "Creative ID: 227454",
           "Buyer Verve Group (verve.com) (seat #111434) won 22 confirmed fill(s) for Zeta (zeta-ai.io)",
           "Buyer Verve Group (verve.com) won 1 confirmed fill(s) for Zeta",
-          "Buyer Verve Group (verve.com) (seat #111434) won 18 confirmed fill(s) for Zeta (zeta-ai.io)",
+          "Buyer Verve Group (verve.com) (seat #111434) won 24 confirmed fill(s) for Zeta (zeta-ai.io)",
           "Buyer Verve Group (verve.com) (seat #111434) won 11 confirmed fill(s) for Zeta (zeta-ai.io)"
         ]
       },
@@ -561757,7 +561757,7 @@
           "live_stage2_stimulation_appless_20261209T175603Z.jsonl.gz"
         ],
         "sessions": [],
-        "share_of_source_pct": 10.2,
+        "share_of_source_pct": 10.0,
         "signal_in": "Winning bid (Verve Group (verve.com))",
         "signal_in_all": [
           "Winning bid (Verve Group (verve.com))"
@@ -567933,7 +567933,7 @@
           "live_stage2_stimulation_appless_20261225T063054Z.jsonl.gz"
         ],
         "sessions": [],
-        "share_of_source_pct": 2.0,
+        "share_of_source_pct": 1.9,
         "signal_in": "Winning bid (Verve Group (verve.com))",
         "signal_in_all": [
           "Winning bid (Verve Group (verve.com))"
@@ -599594,7 +599594,7 @@
       {
         "app_ads_txt_entries": 13912,
         "app_ads_txt_url": "https://say.games/app-ads.txt",
-        "avg_cpm_usd": 0.7621,
+        "avg_cpm_usd": 0.7625,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -599708,7 +599708,7 @@
         "id": "app:android:su.canoe.zoo.elephant",
         "is_painpoint": false,
         "label": "Zoo - Happy Animals",
-        "occurrences": 1158,
+        "occurrences": 1169,
         "painpoint_badge": "",
         "painpoint_reasons": [],
         "platform": "android",
@@ -602131,13 +602131,13 @@
         "publisher": "LifePulse Puzzle Game Studio",
         "receipts": [
           "android_com.find.spot.photo.hunt.differences.free.hidden.json",
+          "live_stage2_stimulation_appless.jsonl",
           "live_stage2_stimulation_appless_20261215T083208Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261217T004402Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261218T004953Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261220T020837Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261221T021353Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261222T021814Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261224T062708Z.jsonl.gz"
+          "live_stage2_stimulation_appless_20261222T021814Z.jsonl.gz"
         ],
         "role": "Kids’ App (ANDROID · Child-directed)",
         "sessions": [],
@@ -605219,7 +605219,7 @@
         "id": "med:applovin_max",
         "is_painpoint": true,
         "label": "AppLovin MAX",
-        "occurrences": 220234,
+        "occurrences": 220245,
         "painpoint_badge": "SDK v13 SWITCH REMOVED",
         "painpoint_reasons": [
           "AppLovin SDK v13 (found in 34/34 audited iOS apps including BrainGain - Brain Training) deleted the setIsAgeRestrictedUser setter, preventing apps from sending aru=true.",
@@ -608252,7 +608252,7 @@
         "id": "ex:applovin_exchange",
         "is_painpoint": true,
         "label": "AppLovin Exchange",
-        "occurrences": 220234,
+        "occurrences": 220245,
         "painpoint_badge": "NO 4+ / <13 GATING",
         "painpoint_reasons": [
           "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned BrainGain - Brain Training to Moloco DSP (moloco.com) for BetMGM (Sports Betting).",
@@ -612988,7 +612988,7 @@
         ]
       },
       {
-        "avg_cpm_usd": 1.9826,
+        "avg_cpm_usd": 1.9828,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -613163,7 +613163,7 @@
         "id": "dsp:verve.com",
         "is_painpoint": true,
         "label": "Verve Group (verve.com)",
-        "occurrences": 560,
+        "occurrences": 571,
         "painpoint_badge": "BOUGHT KIDS’ SLOT",
         "painpoint_reasons": [
           "Verve Group (verve.com) bid into an ungated kids’ game slot inside Killer Sudoku - Sudoku Puzzles and delivered a Sports Betting ad (DraftKings).",
@@ -618902,7 +618902,7 @@
       },
       {
         "adomain": "zeta-ai.io",
-        "avg_cpm_usd": 0.0928,
+        "avg_cpm_usd": 0.0936,
         "brand": "Zeta",
         "capture_channel": "programmatic_byte_verified",
         "capture_channels": [
@@ -618942,7 +618942,7 @@
         "image_path": "img/creatives/aafb89dbb1eb82474625e706b9f9b38e85d115ae92d4cdcee1fa0cf7ec1b0fad.jpg",
         "is_painpoint": false,
         "label": "Zeta",
-        "occurrences": 63,
+        "occurrences": 68,
         "painpoint_badge": "",
         "painpoint_reasons": [],
         "provenance_label": "Verified Scale Match",
@@ -618995,7 +618995,7 @@
       },
       {
         "adomain": "zeta-ai.io",
-        "avg_cpm_usd": 0.0928,
+        "avg_cpm_usd": 0.0936,
         "brand": "Zeta",
         "capture_channel": "programmatic_byte_verified",
         "capture_channels": [
@@ -619035,7 +619035,7 @@
         "image_path": "img/creatives/f5ab064e5cb6138e5822b049e3b0cbae10855c9b5a120b6ef5d30f839603d5a0.jpg",
         "is_painpoint": false,
         "label": "Zeta",
-        "occurrences": 59,
+        "occurrences": 65,
         "painpoint_badge": "",
         "painpoint_reasons": [],
         "provenance_label": "Verified Scale Match",
@@ -659627,7 +659627,7 @@
     "occurrences_by_fault": {
       "false_flag_and_mediation_override": 241,
       "false_or_missing_flag_by_app": 55,
-      "ignored_by_exchange_dsp": 220234
+      "ignored_by_exchange_dsp": 220245
     },
     "painpoint_edges": 29,
     "painpoint_nodes": 28,
@@ -659692,7 +659692,7 @@
     },
     "total_edges": 706,
     "total_nodes": 704,
-    "total_occurrences": 220530
+    "total_occurrences": 220541
   },
   "supply_chain_schema": "kidadlens-ad-schain/1"
 }
