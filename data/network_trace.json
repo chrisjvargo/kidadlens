@@ -71878,262 +71878,6 @@
     },
     {
       "app": {
-        "app_title": "Difference: Spot & Find Master",
-        "icon": "",
-        "platform": "android",
-        "publisher": "LifePulse Puzzle Game Studio",
-        "store_age_band": "Child-directed",
-        "store_id": "com.find.spot.photo.hunt.differences.free.hidden"
-      },
-      "blame_edge_ids": [
-        "e:med:applovin_max__ex:applovin_exchange",
-        "e:ex:applovin_exchange__dsp:google admob"
-      ],
-      "blame_node_ids": [
-        "med:applovin_max",
-        "ex:applovin_exchange",
-        "dsp:google admob"
-      ],
-      "brand": "TikTok Shop",
-      "capture_channel": "programmatic_byte_verified",
-      "card_id": "prog_23b182b71c1e",
-      "category_id": "A9_inappropriate_media",
-      "category_label": "Social & Shopping",
-      "chain_id": "ch:prog_23b182b71c1e:com.find.spot.photo.hunt.differences.free.hidden",
-      "edge_ids": [
-        "e:app:android:com.find.spot.photo.hunt.differences.free.hidden__med:applovin_max",
-        "e:med:applovin_max__ex:applovin_exchange",
-        "e:ex:applovin_exchange__dsp:google admob",
-        "e:dsp:google admob__cr:prog_23b182b71c1e"
-      ],
-      "evidence": {
-        "coppa_finding_classes": [],
-        "findings_anchor": "index.html#card-prog_23b182b71c1e",
-        "run_id": "",
-        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
-      },
-      "fault_class": "ignored_by_exchange_dsp",
-      "fault_label": "AppLovin SDK v13 Safety-Switch Trap · Open Exchange Auction",
-      "harm_group": "adult",
-      "harm_group_label": "Adult & 13+",
-      "headline": "TikTok Shop (13+ Social & Shopping) in Mystical Mixing, Dessert DIY, and 10 more",
-      "hops": [
-        {
-          "label": "Difference: Spot & Find Master",
-          "node_id": "app:android:com.find.spot.photo.hunt.differences.free.hidden",
-          "signal_in": "App Store Child-directed kids’ listing",
-          "signal_out": "Ships AppLovin SDK v13 (child-flag setter deleted)",
-          "stage": 0,
-          "status": "downstream_tainted",
-          "wire_evidence": [
-            "App Store age rating: Child-directed",
-            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-            "app-ads.txt verified (https://longsealink.com/app-ads.txt, 10,374 lines)"
-          ],
-          "wire_hosts": [
-            "ms.applovin.com"
-          ]
-        },
-        {
-          "label": "AppLovin MAX",
-          "node_id": "med:applovin_max",
-          "painpoint_badge": "SDK v13 SWITCH REMOVED",
-          "painpoint_reason": "AppLovin SDK v13 (found in 34/34 audited iOS apps including Difference: Spot & Find Master) deleted the setIsAgeRestrictedUser setter, preventing apps from sending aru=true.",
-          "signal_in": "Kids’ app request from Difference: Spot & Find Master (Child-directed)",
-          "signal_out": "No aru=true switch in SDK v13 — routed to open auction",
-          "stage": 1,
-          "status": "painpoint",
-          "wire_evidence": [
-            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-            "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-4731967106298980/1810073210",
-            "settings.icd=true is a server response constant (304/304 probes incl. 49/49 adult aru=false), not a client COPPA signal"
-          ],
-          "wire_hosts": [
-            "ms.applovin.com/1.0/mediate"
-          ]
-        },
-        {
-          "label": "AppLovin Exchange",
-          "node_id": "ex:applovin_exchange",
-          "painpoint_badge": "NO 4+ / <13 GATING",
-          "painpoint_reason": "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned Difference: Spot & Find Master to google admob for TikTok Shop (Social & Shopping).",
-          "signal_in": "Omitted aru · App Store ID known via StoreKit",
-          "signal_out": "NO 4+/<13 GATING — sold slot to google admob for Social & Shopping",
-          "stage": 2,
-          "status": "painpoint",
-          "wire_evidence": [
-            "Cleared 11 confirmed TikTok Shop fill(s) with zero server-side App Store Child-directed gating",
-            "Controlled counterfactual (304 live probes): aru=true -> 0/117 fills (p=7.00e-11) with verbatim AppLovin code 2061: 'APPLOVIN_EXCHANGE: Adnetwork removed from waterfall because request is ARU and network does not follow age rules'",
-            "IAB sellers.json verified: DIRECT seller_id=ade79ef72d41dd522f8a8b90378013fd (Orange One Limited, PUBLISHER)",
-            "Winning Buyer: google admob"
-          ],
-          "wire_hosts": [
-            "ms.applovin.com",
-            "a4.applovin.com"
-          ]
-        },
-        {
-          "label": "google admob",
-          "node_id": "dsp:google admob",
-          "painpoint_badge": "BOUGHT KIDS’ SLOT",
-          "painpoint_reason": "google admob bid into an ungated kids’ game slot inside Difference: Spot & Find Master and delivered a Social & Shopping ad (TikTok Shop).",
-          "signal_in": "Ungated kids’ game slot inside Difference: Spot & Find Master",
-          "signal_out": "Bid & served TikTok Shop (Social & Shopping)",
-          "stage": 3,
-          "status": "painpoint",
-          "wire_evidence": [
-            "Buyer google admob won 11 confirmed fill(s) for TikTok Shop",
-            "Creative CDN: tpc.googlesyndication.com"
-          ],
-          "wire_hosts": [
-            "applovin.com",
-            "tpc.googlesyndication.com"
-          ]
-        },
-        {
-          "label": "TikTok Shop",
-          "node_id": "cr:prog_23b182b71c1e",
-          "signal_in": "Delivered by google admob via AppLovin Exchange",
-          "signal_out": "Shown inside Difference: Spot & Find Master (Child-directed)",
-          "stage": 4,
-          "status": "downstream_tainted",
-          "wire_evidence": [
-            "Creative SHA-256: 23b182b71c1e9f4f...",
-            "Creative ID: x",
-            "Category: Social & Shopping"
-          ],
-          "wire_hosts": [
-            "tpc.googlesyndication.com"
-          ]
-        }
-      ],
-      "image_path": "img/creatives/23b182b71c1e9f4f95cdab0fc4c5d493771a37bf72ff643374aafed2b31ae714.jpg",
-      "known_issue_id": "KI-001",
-      "node_ids": [
-        "app:android:com.find.spot.photo.hunt.differences.free.hidden",
-        "med:applovin_max",
-        "ex:applovin_exchange",
-        "dsp:google admob",
-        "cr:prog_23b182b71c1e"
-      ],
-      "observed_cpm_usd": null,
-      "occurrences": 11,
-      "provenance_label": "Verified Scale Match",
-      "sha256": "23b182b71c1e9f4f95cdab0fc4c5d493771a37bf72ff643374aafed2b31ae714",
-      "supply_chain": {
-        "chain_id": "ch:prog_23b182b71c1e:com.find.spot.photo.hunt.differences.free.hidden",
-        "delivery_artifacts": {
-          "ad_format": "interstitial_mb",
-          "ad_unit_id": "ca-app-pub-4731967106298980/1810073210",
-          "adomain": null,
-          "advertised_store_id": null,
-          "cdn_hosts": [
-            "tpc.googlesyndication.com"
-          ],
-          "clearing_cpm_usd": null,
-          "creative_id": "x",
-          "dsp_seat_id": null,
-          "network_name": "GOOGLE_ADMOB_GMA",
-          "skadnetwork_id": null,
-          "tracker_hosts": [],
-          "waterfall": "Default Waterfall"
-        },
-        "hops_detailed": [
-          {
-            "app_ads_txt_entries": 10374,
-            "app_ads_txt_url": "https://longsealink.com/app-ads.txt",
-            "app_title": "Difference: Spot & Find Master",
-            "asi": "longsealink.com",
-            "domain": "longsealink.com",
-            "hop": 1,
-            "hp": 1,
-            "name": "LifePulse Puzzle Game Studio",
-            "platform": "android",
-            "role": "publisher",
-            "sid": "com.find.spot.photo.hunt.differences.free.hidden",
-            "verified_via": "app_store+app-ads.txt"
-          },
-          {
-            "ad_unit_id": "ca-app-pub-4731967106298980/1810073210",
-            "asi": "applovin.com",
-            "domain": "orangeonelimited.com",
-            "exchange_label": "AppLovin Exchange",
-            "hop": 2,
-            "hp": 1,
-            "name": "Orange One Limited",
-            "relationship": "DIRECT",
-            "role": "mediation_exchange",
-            "seller_type": "PUBLISHER",
-            "sellers_json_verified": true,
-            "sid": "ade79ef72d41dd522f8a8b90378013fd",
-            "verified_via": "wire+app-ads.txt+sellers.json",
-            "waterfall": "Default Waterfall"
-          },
-          {
-            "asi": "google admob",
-            "clearing_cpm_usd": null,
-            "domain": null,
-            "hop": 3,
-            "hp": 1,
-            "name": "google admob",
-            "role": "dsp_buyer",
-            "sid": null,
-            "verified_via": "wire:bid_response"
-          }
-        ],
-        "schain": {
-          "complete": 0,
-          "nodes": [
-            {
-              "asi": "longsealink.com",
-              "domain": "longsealink.com",
-              "hp": 1,
-              "name": "LifePulse Puzzle Game Studio",
-              "sid": "com.find.spot.photo.hunt.differences.free.hidden"
-            },
-            {
-              "asi": "applovin.com",
-              "domain": "orangeonelimited.com",
-              "hp": 1,
-              "name": "Orange One Limited",
-              "sid": "ade79ef72d41dd522f8a8b90378013fd"
-            },
-            {
-              "asi": "google admob",
-              "hp": 1,
-              "name": "google admob",
-              "sid": ""
-            }
-          ],
-          "ver": "1.0"
-        },
-        "schema": "kidadlens-ad-schain/1",
-        "transparency": {
-          "app_ads_txt_total_entries": 10374,
-          "app_ads_txt_url": "https://longsealink.com/app-ads.txt",
-          "app_ads_txt_verified": true,
-          "buyer_dsp_resolved": true,
-          "buyer_type": "third_party_dsp",
-          "developer_domain": "longsealink.com",
-          "direct_seller_id": "ade79ef72d41dd522f8a8b90378013fd",
-          "iab_schain_on_wire": false,
-          "legal_seller_name": "Orange One Limited",
-          "mediating_ssp_sellers_json_verified": true,
-          "relationship": "DIRECT",
-          "s2s_opacity_boundary": "Client-side wire + IAB app-ads.txt/sellers.json reconstruction (complete=0): winning DSP (google admob) is verified on the wire, but any intermediate S2S reseller hops between AppLovin Exchange and google admob are not transmitted to the handset.",
-          "seller_domain": "orangeonelimited.com",
-          "seller_type": "PUBLISHER",
-          "sellers_json_status": "verified_legal_entity",
-          "sellers_json_verified": true,
-          "wire_flows_scanned": 379,
-          "wire_hop_tokens_resolved": false,
-          "wire_replay_bodies_scanned": 0,
-          "wire_schain_scanned": true
-        }
-      }
-    },
-    {
-      "app": {
         "app_title": "Zoo - Happy Animals",
         "icon": "",
         "platform": "android",
@@ -86983,6 +86727,262 @@
           "wire_flows_scanned": 329,
           "wire_hop_tokens_resolved": false,
           "wire_replay_bodies_scanned": 2,
+          "wire_schain_scanned": true
+        }
+      }
+    },
+    {
+      "app": {
+        "app_title": "Difference: Spot & Find Master",
+        "icon": "",
+        "platform": "android",
+        "publisher": "LifePulse Puzzle Game Studio",
+        "store_age_band": "Child-directed",
+        "store_id": "com.find.spot.photo.hunt.differences.free.hidden"
+      },
+      "blame_edge_ids": [
+        "e:med:applovin_max__ex:applovin_exchange",
+        "e:ex:applovin_exchange__dsp:google admob"
+      ],
+      "blame_node_ids": [
+        "med:applovin_max",
+        "ex:applovin_exchange",
+        "dsp:google admob"
+      ],
+      "brand": "TikTok Shop",
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_23b182b71c1e",
+      "category_id": "A9_inappropriate_media",
+      "category_label": "Social & Shopping",
+      "chain_id": "ch:prog_23b182b71c1e:com.find.spot.photo.hunt.differences.free.hidden",
+      "edge_ids": [
+        "e:app:android:com.find.spot.photo.hunt.differences.free.hidden__med:applovin_max",
+        "e:med:applovin_max__ex:applovin_exchange",
+        "e:ex:applovin_exchange__dsp:google admob",
+        "e:dsp:google admob__cr:prog_23b182b71c1e"
+      ],
+      "evidence": {
+        "coppa_finding_classes": [],
+        "findings_anchor": "index.html#card-prog_23b182b71c1e",
+        "run_id": "",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "fault_class": "ignored_by_exchange_dsp",
+      "fault_label": "AppLovin SDK v13 Safety-Switch Trap · Open Exchange Auction",
+      "harm_group": "adult",
+      "harm_group_label": "Adult & 13+",
+      "headline": "TikTok Shop (13+ Social & Shopping) in Mystical Mixing, Dessert DIY, and 10 more",
+      "hops": [
+        {
+          "label": "Difference: Spot & Find Master",
+          "node_id": "app:android:com.find.spot.photo.hunt.differences.free.hidden",
+          "signal_in": "App Store Child-directed kids’ listing",
+          "signal_out": "Ships AppLovin SDK v13 (child-flag setter deleted)",
+          "stage": 0,
+          "status": "downstream_tainted",
+          "wire_evidence": [
+            "App Store age rating: Child-directed",
+            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
+            "app-ads.txt verified (https://longsealink.com/app-ads.txt, 10,374 lines)"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com"
+          ]
+        },
+        {
+          "label": "AppLovin MAX",
+          "node_id": "med:applovin_max",
+          "painpoint_badge": "SDK v13 SWITCH REMOVED",
+          "painpoint_reason": "AppLovin SDK v13 (found in 34/34 audited iOS apps including Difference: Spot & Find Master) deleted the setIsAgeRestrictedUser setter, preventing apps from sending aru=true.",
+          "signal_in": "Kids’ app request from Difference: Spot & Find Master (Child-directed)",
+          "signal_out": "No aru=true switch in SDK v13 — routed to open auction",
+          "stage": 1,
+          "status": "painpoint",
+          "wire_evidence": [
+            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
+            "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-4731967106298980/1810073210",
+            "settings.icd=true is a server response constant (304/304 probes incl. 49/49 adult aru=false), not a client COPPA signal"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com/1.0/mediate"
+          ]
+        },
+        {
+          "label": "AppLovin Exchange",
+          "node_id": "ex:applovin_exchange",
+          "painpoint_badge": "NO 4+ / <13 GATING",
+          "painpoint_reason": "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned Difference: Spot & Find Master to google admob for TikTok Shop (Social & Shopping).",
+          "signal_in": "Omitted aru · App Store ID known via StoreKit",
+          "signal_out": "NO 4+/<13 GATING — sold slot to google admob for Social & Shopping",
+          "stage": 2,
+          "status": "painpoint",
+          "wire_evidence": [
+            "Cleared 7 confirmed TikTok Shop fill(s) with zero server-side App Store Child-directed gating",
+            "Controlled counterfactual (304 live probes): aru=true -> 0/117 fills (p=7.00e-11) with verbatim AppLovin code 2061: 'APPLOVIN_EXCHANGE: Adnetwork removed from waterfall because request is ARU and network does not follow age rules'",
+            "IAB sellers.json verified: DIRECT seller_id=ade79ef72d41dd522f8a8b90378013fd (Orange One Limited, PUBLISHER)",
+            "Winning Buyer: google admob"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com",
+            "a4.applovin.com"
+          ]
+        },
+        {
+          "label": "google admob",
+          "node_id": "dsp:google admob",
+          "painpoint_badge": "BOUGHT KIDS’ SLOT",
+          "painpoint_reason": "google admob bid into an ungated kids’ game slot inside Difference: Spot & Find Master and delivered a Social & Shopping ad (TikTok Shop).",
+          "signal_in": "Ungated kids’ game slot inside Difference: Spot & Find Master",
+          "signal_out": "Bid & served TikTok Shop (Social & Shopping)",
+          "stage": 3,
+          "status": "painpoint",
+          "wire_evidence": [
+            "Buyer google admob won 7 confirmed fill(s) for TikTok Shop",
+            "Creative CDN: tpc.googlesyndication.com"
+          ],
+          "wire_hosts": [
+            "applovin.com",
+            "tpc.googlesyndication.com"
+          ]
+        },
+        {
+          "label": "TikTok Shop",
+          "node_id": "cr:prog_23b182b71c1e",
+          "signal_in": "Delivered by google admob via AppLovin Exchange",
+          "signal_out": "Shown inside Difference: Spot & Find Master (Child-directed)",
+          "stage": 4,
+          "status": "downstream_tainted",
+          "wire_evidence": [
+            "Creative SHA-256: 23b182b71c1e9f4f...",
+            "Creative ID: x",
+            "Category: Social & Shopping"
+          ],
+          "wire_hosts": [
+            "tpc.googlesyndication.com"
+          ]
+        }
+      ],
+      "image_path": "img/creatives/23b182b71c1e9f4f95cdab0fc4c5d493771a37bf72ff643374aafed2b31ae714.jpg",
+      "known_issue_id": "KI-001",
+      "node_ids": [
+        "app:android:com.find.spot.photo.hunt.differences.free.hidden",
+        "med:applovin_max",
+        "ex:applovin_exchange",
+        "dsp:google admob",
+        "cr:prog_23b182b71c1e"
+      ],
+      "observed_cpm_usd": null,
+      "occurrences": 7,
+      "provenance_label": "Verified Scale Match",
+      "sha256": "23b182b71c1e9f4f95cdab0fc4c5d493771a37bf72ff643374aafed2b31ae714",
+      "supply_chain": {
+        "chain_id": "ch:prog_23b182b71c1e:com.find.spot.photo.hunt.differences.free.hidden",
+        "delivery_artifacts": {
+          "ad_format": "interstitial_mb",
+          "ad_unit_id": "ca-app-pub-4731967106298980/1810073210",
+          "adomain": null,
+          "advertised_store_id": null,
+          "cdn_hosts": [
+            "tpc.googlesyndication.com"
+          ],
+          "clearing_cpm_usd": null,
+          "creative_id": "x",
+          "dsp_seat_id": null,
+          "network_name": "GOOGLE_ADMOB_GMA",
+          "skadnetwork_id": null,
+          "tracker_hosts": [],
+          "waterfall": "Default Waterfall"
+        },
+        "hops_detailed": [
+          {
+            "app_ads_txt_entries": 10374,
+            "app_ads_txt_url": "https://longsealink.com/app-ads.txt",
+            "app_title": "Difference: Spot & Find Master",
+            "asi": "longsealink.com",
+            "domain": "longsealink.com",
+            "hop": 1,
+            "hp": 1,
+            "name": "LifePulse Puzzle Game Studio",
+            "platform": "android",
+            "role": "publisher",
+            "sid": "com.find.spot.photo.hunt.differences.free.hidden",
+            "verified_via": "app_store+app-ads.txt"
+          },
+          {
+            "ad_unit_id": "ca-app-pub-4731967106298980/1810073210",
+            "asi": "applovin.com",
+            "domain": "orangeonelimited.com",
+            "exchange_label": "AppLovin Exchange",
+            "hop": 2,
+            "hp": 1,
+            "name": "Orange One Limited",
+            "relationship": "DIRECT",
+            "role": "mediation_exchange",
+            "seller_type": "PUBLISHER",
+            "sellers_json_verified": true,
+            "sid": "ade79ef72d41dd522f8a8b90378013fd",
+            "verified_via": "wire+app-ads.txt+sellers.json",
+            "waterfall": "Default Waterfall"
+          },
+          {
+            "asi": "google admob",
+            "clearing_cpm_usd": null,
+            "domain": null,
+            "hop": 3,
+            "hp": 1,
+            "name": "google admob",
+            "role": "dsp_buyer",
+            "sid": null,
+            "verified_via": "wire:bid_response"
+          }
+        ],
+        "schain": {
+          "complete": 0,
+          "nodes": [
+            {
+              "asi": "longsealink.com",
+              "domain": "longsealink.com",
+              "hp": 1,
+              "name": "LifePulse Puzzle Game Studio",
+              "sid": "com.find.spot.photo.hunt.differences.free.hidden"
+            },
+            {
+              "asi": "applovin.com",
+              "domain": "orangeonelimited.com",
+              "hp": 1,
+              "name": "Orange One Limited",
+              "sid": "ade79ef72d41dd522f8a8b90378013fd"
+            },
+            {
+              "asi": "google admob",
+              "hp": 1,
+              "name": "google admob",
+              "sid": ""
+            }
+          ],
+          "ver": "1.0"
+        },
+        "schema": "kidadlens-ad-schain/1",
+        "transparency": {
+          "app_ads_txt_total_entries": 10374,
+          "app_ads_txt_url": "https://longsealink.com/app-ads.txt",
+          "app_ads_txt_verified": true,
+          "buyer_dsp_resolved": true,
+          "buyer_type": "third_party_dsp",
+          "developer_domain": "longsealink.com",
+          "direct_seller_id": "ade79ef72d41dd522f8a8b90378013fd",
+          "iab_schain_on_wire": false,
+          "legal_seller_name": "Orange One Limited",
+          "mediating_ssp_sellers_json_verified": true,
+          "relationship": "DIRECT",
+          "s2s_opacity_boundary": "Client-side wire + IAB app-ads.txt/sellers.json reconstruction (complete=0): winning DSP (google admob) is verified on the wire, but any intermediate S2S reseller hops between AppLovin Exchange and google admob are not transmitted to the handset.",
+          "seller_domain": "orangeonelimited.com",
+          "seller_type": "PUBLISHER",
+          "sellers_json_status": "verified_legal_entity",
+          "sellers_json_verified": true,
+          "wire_flows_scanned": 379,
+          "wire_hop_tokens_resolved": false,
+          "wire_replay_bodies_scanned": 0,
           "wire_schain_scanned": true
         }
       }
@@ -162265,7 +162265,7 @@
       "fault_label": "AppLovin SDK v13 Safety-Switch Trap · Open Exchange Auction",
       "harm_group": "adult",
       "harm_group_label": "Adult & 13+",
-      "headline": "TikTok Shop (13+ Social & Shopping) in Word Search Explorer®, Ball Sort - Color Sorting Game, and 5 more",
+      "headline": "TikTok Shop (13+ Social & Shopping) in Word Search Explorer®, Ball Sort - Color Sorting Game, and 6 more",
       "hops": [
         {
           "label": "Word Search Explorer®",
@@ -162294,7 +162294,7 @@
           "status": "painpoint",
           "wire_evidence": [
             "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-            "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-6381704506941825/8650416910",
+            "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-6268843646154456/7253155728",
             "settings.icd=true is a server response constant (304/304 probes incl. 49/49 adult aru=false), not a client COPPA signal"
           ],
           "wire_hosts": [
@@ -162373,7 +162373,7 @@
         "chain_id": "ch:prog_941ce734e51c:in.playsimple.wordsearch",
         "delivery_artifacts": {
           "ad_format": "interstitial_mb",
-          "ad_unit_id": "ca-app-pub-6381704506941825/8650416910",
+          "ad_unit_id": "ca-app-pub-6268843646154456/7253155728",
           "adomain": null,
           "advertised_store_id": null,
           "cdn_hosts": [
@@ -162403,7 +162403,7 @@
             "verified_via": "app_store+app-ads.txt"
           },
           {
-            "ad_unit_id": "ca-app-pub-6381704506941825/8650416910",
+            "ad_unit_id": "ca-app-pub-6268843646154456/7253155728",
             "asi": "applovin.com",
             "domain": "gameloft.com",
             "exchange_label": "AppLovin Exchange",
@@ -162777,7 +162777,7 @@
       "fault_label": "AppLovin SDK v13 Safety-Switch Trap · Open Exchange Auction",
       "harm_group": "adult",
       "harm_group_label": "Adult & 13+",
-      "headline": "TikTok Shop (13+ Social & Shopping) in Sensory Fidget Games, Elevate - Brain Training Games, and 7 more",
+      "headline": "TikTok Shop (13+ Social & Shopping) in Sensory Fidget Games, Elevate - Brain Training Games, and 8 more",
       "hops": [
         {
           "label": "Tie Dye",
@@ -162806,7 +162806,7 @@
           "status": "painpoint",
           "wire_evidence": [
             "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-            "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-6268843646154456/7253155728",
+            "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-2298230885678240/9020198835",
             "settings.icd=true is a server response constant (304/304 probes incl. 49/49 adult aru=false), not a client COPPA signal"
           ],
           "wire_hosts": [
@@ -162885,7 +162885,7 @@
         "chain_id": "ch:prog_8f8a65353249:com.crazylabs.tie.dye.art",
         "delivery_artifacts": {
           "ad_format": "interstitial_mb",
-          "ad_unit_id": "ca-app-pub-6268843646154456/7253155728",
+          "ad_unit_id": "ca-app-pub-2298230885678240/9020198835",
           "adomain": null,
           "advertised_store_id": null,
           "cdn_hosts": [
@@ -162915,7 +162915,7 @@
             "verified_via": "app_store+app-ads.txt"
           },
           {
-            "ad_unit_id": "ca-app-pub-6268843646154456/7253155728",
+            "ad_unit_id": "ca-app-pub-2298230885678240/9020198835",
             "asi": "applovin.com",
             "domain": "crazylabs.com",
             "exchange_label": "AppLovin Exchange",
@@ -492793,7 +492793,7 @@
       "fault_label": "AppLovin SDK v13 Safety-Switch Trap · Open Exchange Auction",
       "harm_group": "adult",
       "harm_group_label": "Adult & 13+",
-      "headline": "TikTok Shop (13+ Social & Shopping) in Word Search Explorer®, Ball Sort - Color Sorting Game, and 5 more",
+      "headline": "TikTok Shop (13+ Social & Shopping) in Word Search Explorer®, Ball Sort - Color Sorting Game, and 6 more",
       "hops": [
         {
           "label": "Ball Sort - Color Sorting Game",
@@ -492822,7 +492822,7 @@
           "status": "painpoint",
           "wire_evidence": [
             "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-            "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-6381704506941825/8650416910",
+            "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-6268843646154456/7253155728",
             "settings.icd=true is a server response constant (304/304 probes incl. 49/49 adult aru=false), not a client COPPA signal"
           ],
           "wire_hosts": [
@@ -492901,7 +492901,7 @@
         "chain_id": "ch:prog_941ce734e51c:ball.sort.water.color.hoop.stack.puzzle",
         "delivery_artifacts": {
           "ad_format": "interstitial_mb",
-          "ad_unit_id": "ca-app-pub-6381704506941825/8650416910",
+          "ad_unit_id": "ca-app-pub-6268843646154456/7253155728",
           "adomain": null,
           "advertised_store_id": null,
           "cdn_hosts": [
@@ -492931,7 +492931,7 @@
             "verified_via": "app_store+app-ads.txt"
           },
           {
-            "ad_unit_id": "ca-app-pub-6381704506941825/8650416910",
+            "ad_unit_id": "ca-app-pub-6268843646154456/7253155728",
             "asi": "applovin.com",
             "domain": "flypigzju.github.io",
             "exchange_label": "AppLovin Exchange",
@@ -493049,7 +493049,7 @@
       "fault_label": "AppLovin SDK v13 Safety-Switch Trap · Open Exchange Auction",
       "harm_group": "adult",
       "harm_group_label": "Adult & 13+",
-      "headline": "TikTok Shop (13+ Social & Shopping) in Word Search Explorer®, Ball Sort - Color Sorting Game, and 5 more",
+      "headline": "TikTok Shop (13+ Social & Shopping) in Word Search Explorer®, Ball Sort - Color Sorting Game, and 6 more",
       "hops": [
         {
           "label": "Hill Climb Racing",
@@ -493078,7 +493078,7 @@
           "status": "painpoint",
           "wire_evidence": [
             "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-            "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-6381704506941825/8650416910",
+            "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-6268843646154456/7253155728",
             "settings.icd=true is a server response constant (304/304 probes incl. 49/49 adult aru=false), not a client COPPA signal"
           ],
           "wire_hosts": [
@@ -493157,7 +493157,7 @@
         "chain_id": "ch:prog_941ce734e51c:com.fingersoft.hillclimb",
         "delivery_artifacts": {
           "ad_format": "interstitial_mb",
-          "ad_unit_id": "ca-app-pub-6381704506941825/8650416910",
+          "ad_unit_id": "ca-app-pub-6268843646154456/7253155728",
           "adomain": null,
           "advertised_store_id": null,
           "cdn_hosts": [
@@ -493187,7 +493187,7 @@
             "verified_via": "app_store+app-ads.txt"
           },
           {
-            "ad_unit_id": "ca-app-pub-6381704506941825/8650416910",
+            "ad_unit_id": "ca-app-pub-6268843646154456/7253155728",
             "asi": "applovin.com",
             "domain": "fingersoft.com",
             "exchange_label": "AppLovin Exchange",
@@ -493305,7 +493305,7 @@
       "fault_label": "AppLovin SDK v13 Safety-Switch Trap · Open Exchange Auction",
       "harm_group": "adult",
       "harm_group_label": "Adult & 13+",
-      "headline": "TikTok Shop (13+ Social & Shopping) in Word Search Explorer®, Ball Sort - Color Sorting Game, and 5 more",
+      "headline": "TikTok Shop (13+ Social & Shopping) in Word Search Explorer®, Ball Sort - Color Sorting Game, and 6 more",
       "hops": [
         {
           "label": "AMAZE!",
@@ -493334,7 +493334,7 @@
           "status": "painpoint",
           "wire_evidence": [
             "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-            "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-6381704506941825/8650416910",
+            "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-6268843646154456/7253155728",
             "settings.icd=true is a server response constant (304/304 probes incl. 49/49 adult aru=false), not a client COPPA signal"
           ],
           "wire_hosts": [
@@ -493413,7 +493413,7 @@
         "chain_id": "ch:prog_941ce734e51c:com.crazylabs.amaze.game",
         "delivery_artifacts": {
           "ad_format": "interstitial_mb",
-          "ad_unit_id": "ca-app-pub-6381704506941825/8650416910",
+          "ad_unit_id": "ca-app-pub-6268843646154456/7253155728",
           "adomain": null,
           "advertised_store_id": null,
           "cdn_hosts": [
@@ -493443,7 +493443,7 @@
             "verified_via": "app_store+app-ads.txt"
           },
           {
-            "ad_unit_id": "ca-app-pub-6381704506941825/8650416910",
+            "ad_unit_id": "ca-app-pub-6268843646154456/7253155728",
             "asi": "applovin.com",
             "domain": "crazylabs.com",
             "exchange_label": "AppLovin Exchange",
@@ -493561,7 +493561,7 @@
       "fault_label": "AppLovin SDK v13 Safety-Switch Trap · Open Exchange Auction",
       "harm_group": "adult",
       "harm_group_label": "Adult & 13+",
-      "headline": "TikTok Shop (13+ Social & Shopping) in Word Search Explorer®, Ball Sort - Color Sorting Game, and 5 more",
+      "headline": "TikTok Shop (13+ Social & Shopping) in Word Search Explorer®, Ball Sort - Color Sorting Game, and 6 more",
       "hops": [
         {
           "label": "Difference: Spot & Find Master",
@@ -493590,7 +493590,7 @@
           "status": "painpoint",
           "wire_evidence": [
             "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-            "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-6381704506941825/8650416910",
+            "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-6268843646154456/7253155728",
             "settings.icd=true is a server response constant (304/304 probes incl. 49/49 adult aru=false), not a client COPPA signal"
           ],
           "wire_hosts": [
@@ -493669,7 +493669,7 @@
         "chain_id": "ch:prog_941ce734e51c:com.find.spot.photo.hunt.differences.free.hidden",
         "delivery_artifacts": {
           "ad_format": "interstitial_mb",
-          "ad_unit_id": "ca-app-pub-6381704506941825/8650416910",
+          "ad_unit_id": "ca-app-pub-6268843646154456/7253155728",
           "adomain": null,
           "advertised_store_id": null,
           "cdn_hosts": [
@@ -493699,7 +493699,7 @@
             "verified_via": "app_store+app-ads.txt"
           },
           {
-            "ad_unit_id": "ca-app-pub-6381704506941825/8650416910",
+            "ad_unit_id": "ca-app-pub-6268843646154456/7253155728",
             "asi": "applovin.com",
             "domain": "orangeonelimited.com",
             "exchange_label": "AppLovin Exchange",
@@ -493817,7 +493817,7 @@
       "fault_label": "AppLovin SDK v13 Safety-Switch Trap · Open Exchange Auction",
       "harm_group": "adult",
       "harm_group_label": "Adult & 13+",
-      "headline": "TikTok Shop (13+ Social & Shopping) in Word Search Explorer®, Ball Sort - Color Sorting Game, and 5 more",
+      "headline": "TikTok Shop (13+ Social & Shopping) in Word Search Explorer®, Ball Sort - Color Sorting Game, and 6 more",
       "hops": [
         {
           "label": "Find N Seek: Spy Hidden Object",
@@ -493846,7 +493846,7 @@
           "status": "painpoint",
           "wire_evidence": [
             "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-            "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-6381704506941825/8650416910",
+            "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-6268843646154456/7253155728",
             "settings.icd=true is a server response constant (304/304 probes incl. 49/49 adult aru=false), not a client COPPA signal"
           ],
           "wire_hosts": [
@@ -493925,7 +493925,7 @@
         "chain_id": "ch:prog_941ce734e51c:com.find.hidden.object.out.treasure.hunt.seek.puzzle.games",
         "delivery_artifacts": {
           "ad_format": "interstitial_mb",
-          "ad_unit_id": "ca-app-pub-6381704506941825/8650416910",
+          "ad_unit_id": "ca-app-pub-6268843646154456/7253155728",
           "adomain": null,
           "advertised_store_id": null,
           "cdn_hosts": [
@@ -493955,7 +493955,7 @@
             "verified_via": "app_store+app-ads.txt"
           },
           {
-            "ad_unit_id": "ca-app-pub-6381704506941825/8650416910",
+            "ad_unit_id": "ca-app-pub-6268843646154456/7253155728",
             "asi": "applovin.com",
             "domain": "joymaster-studio.com",
             "exchange_label": "AppLovin Exchange",
@@ -494073,7 +494073,7 @@
       "fault_label": "AppLovin SDK v13 Safety-Switch Trap · Open Exchange Auction",
       "harm_group": "adult",
       "harm_group_label": "Adult & 13+",
-      "headline": "TikTok Shop (13+ Social & Shopping) in Word Search Explorer®, Ball Sort - Color Sorting Game, and 5 more",
+      "headline": "TikTok Shop (13+ Social & Shopping) in Word Search Explorer®, Ball Sort - Color Sorting Game, and 6 more",
       "hops": [
         {
           "label": "Tie Dye",
@@ -494102,7 +494102,7 @@
           "status": "painpoint",
           "wire_evidence": [
             "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-            "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-6381704506941825/8650416910",
+            "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-6268843646154456/7253155728",
             "settings.icd=true is a server response constant (304/304 probes incl. 49/49 adult aru=false), not a client COPPA signal"
           ],
           "wire_hosts": [
@@ -494181,7 +494181,7 @@
         "chain_id": "ch:prog_941ce734e51c:com.crazylabs.tie.dye.art",
         "delivery_artifacts": {
           "ad_format": "interstitial_mb",
-          "ad_unit_id": "ca-app-pub-6381704506941825/8650416910",
+          "ad_unit_id": "ca-app-pub-6268843646154456/7253155728",
           "adomain": null,
           "advertised_store_id": null,
           "cdn_hosts": [
@@ -494211,7 +494211,7 @@
             "verified_via": "app_store+app-ads.txt"
           },
           {
-            "ad_unit_id": "ca-app-pub-6381704506941825/8650416910",
+            "ad_unit_id": "ca-app-pub-6268843646154456/7253155728",
             "asi": "applovin.com",
             "domain": "crazylabs.com",
             "exchange_label": "AppLovin Exchange",
@@ -494283,6 +494283,262 @@
           "sellers_json_status": "verified_legal_entity",
           "sellers_json_verified": true,
           "wire_flows_scanned": 1528,
+          "wire_hop_tokens_resolved": false,
+          "wire_replay_bodies_scanned": 0,
+          "wire_schain_scanned": true
+        }
+      }
+    },
+    {
+      "app": {
+        "app_title": "Rising Super Chef - Cook Fast",
+        "icon": "",
+        "platform": "android",
+        "publisher": "Mini Stone Games - Chef & Restaurant Cooking Games",
+        "store_age_band": "Child-directed",
+        "store_id": "com.ministone.game.risingsuperchef2"
+      },
+      "blame_edge_ids": [
+        "e:med:applovin_max__ex:applovin_exchange",
+        "e:ex:applovin_exchange__dsp:google admob"
+      ],
+      "blame_node_ids": [
+        "med:applovin_max",
+        "ex:applovin_exchange",
+        "dsp:google admob"
+      ],
+      "brand": "TikTok Shop",
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_941ce734e51c",
+      "category_id": "A9_inappropriate_media",
+      "category_label": "Social & Shopping",
+      "chain_id": "ch:prog_941ce734e51c:com.ministone.game.risingsuperchef2",
+      "edge_ids": [
+        "e:app:android:com.ministone.game.risingsuperchef2__med:applovin_max",
+        "e:med:applovin_max__ex:applovin_exchange",
+        "e:ex:applovin_exchange__dsp:google admob",
+        "e:dsp:google admob__cr:prog_941ce734e51c"
+      ],
+      "evidence": {
+        "coppa_finding_classes": [],
+        "findings_anchor": "index.html#card-prog_941ce734e51c",
+        "run_id": "",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "fault_class": "ignored_by_exchange_dsp",
+      "fault_label": "AppLovin SDK v13 Safety-Switch Trap · Open Exchange Auction",
+      "harm_group": "adult",
+      "harm_group_label": "Adult & 13+",
+      "headline": "TikTok Shop (13+ Social & Shopping) in Word Search Explorer®, Ball Sort - Color Sorting Game, and 6 more",
+      "hops": [
+        {
+          "label": "Rising Super Chef - Cook Fast",
+          "node_id": "app:android:com.ministone.game.risingsuperchef2",
+          "signal_in": "App Store Child-directed kids’ listing",
+          "signal_out": "Ships AppLovin SDK v13 (child-flag setter deleted)",
+          "stage": 0,
+          "status": "downstream_tainted",
+          "wire_evidence": [
+            "App Store age rating: Child-directed",
+            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
+            "app-ads.txt verified (https://ministonegames.com/app-ads.txt, 839 lines)"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com"
+          ]
+        },
+        {
+          "label": "AppLovin MAX",
+          "node_id": "med:applovin_max",
+          "painpoint_badge": "SDK v13 SWITCH REMOVED",
+          "painpoint_reason": "AppLovin SDK v13 (found in 34/34 audited iOS apps including Rising Super Chef - Cook Fast) deleted the setIsAgeRestrictedUser setter, preventing apps from sending aru=true.",
+          "signal_in": "Kids’ app request from Rising Super Chef - Cook Fast (Child-directed)",
+          "signal_out": "No aru=true switch in SDK v13 — routed to open auction",
+          "stage": 1,
+          "status": "painpoint",
+          "wire_evidence": [
+            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
+            "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-6268843646154456/7253155728",
+            "settings.icd=true is a server response constant (304/304 probes incl. 49/49 adult aru=false), not a client COPPA signal"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com/1.0/mediate"
+          ]
+        },
+        {
+          "label": "AppLovin Exchange",
+          "node_id": "ex:applovin_exchange",
+          "painpoint_badge": "NO 4+ / <13 GATING",
+          "painpoint_reason": "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned Rising Super Chef - Cook Fast to google admob for TikTok Shop (Social & Shopping).",
+          "signal_in": "Omitted aru · App Store ID known via StoreKit",
+          "signal_out": "NO 4+/<13 GATING — sold slot to google admob for Social & Shopping",
+          "stage": 2,
+          "status": "painpoint",
+          "wire_evidence": [
+            "Cleared 1 confirmed TikTok Shop fill(s) with zero server-side App Store Child-directed gating",
+            "Controlled counterfactual (304 live probes): aru=true -> 0/117 fills (p=7.00e-11) with verbatim AppLovin code 2061: 'APPLOVIN_EXCHANGE: Adnetwork removed from waterfall because request is ARU and network does not follow age rules'",
+            "app-ads.txt authorized: DIRECT seller_id=86ab32b48e8ff9773d29b9bf17987563",
+            "Winning Buyer: google admob"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com",
+            "a4.applovin.com"
+          ]
+        },
+        {
+          "label": "google admob",
+          "node_id": "dsp:google admob",
+          "painpoint_badge": "BOUGHT KIDS’ SLOT",
+          "painpoint_reason": "google admob bid into an ungated kids’ game slot inside Rising Super Chef - Cook Fast and delivered a Social & Shopping ad (TikTok Shop).",
+          "signal_in": "Ungated kids’ game slot inside Rising Super Chef - Cook Fast",
+          "signal_out": "Bid & served TikTok Shop (Social & Shopping)",
+          "stage": 3,
+          "status": "painpoint",
+          "wire_evidence": [
+            "Buyer google admob won 1 confirmed fill(s) for TikTok Shop",
+            "Creative CDN: tpc.googlesyndication.com"
+          ],
+          "wire_hosts": [
+            "applovin.com",
+            "tpc.googlesyndication.com"
+          ]
+        },
+        {
+          "label": "TikTok Shop",
+          "node_id": "cr:prog_941ce734e51c",
+          "signal_in": "Delivered by google admob via AppLovin Exchange",
+          "signal_out": "Shown inside Rising Super Chef - Cook Fast (Child-directed)",
+          "stage": 4,
+          "status": "downstream_tainted",
+          "wire_evidence": [
+            "Creative SHA-256: 941ce734e51ce212...",
+            "Creative ID: x",
+            "Category: Social & Shopping"
+          ],
+          "wire_hosts": [
+            "tpc.googlesyndication.com"
+          ]
+        }
+      ],
+      "image_path": "img/creatives/941ce734e51ce2122c3d363e204308f857ddb2379b95d881a7f218a9cfd8c3dc.jpg",
+      "known_issue_id": "KI-001",
+      "node_ids": [
+        "app:android:com.ministone.game.risingsuperchef2",
+        "med:applovin_max",
+        "ex:applovin_exchange",
+        "dsp:google admob",
+        "cr:prog_941ce734e51c"
+      ],
+      "observed_cpm_usd": null,
+      "occurrences": 1,
+      "provenance_label": "Verified Scale Match",
+      "sha256": "941ce734e51ce2122c3d363e204308f857ddb2379b95d881a7f218a9cfd8c3dc",
+      "supply_chain": {
+        "chain_id": "ch:prog_941ce734e51c:com.ministone.game.risingsuperchef2",
+        "delivery_artifacts": {
+          "ad_format": "interstitial_mb",
+          "ad_unit_id": "ca-app-pub-6268843646154456/7253155728",
+          "adomain": null,
+          "advertised_store_id": null,
+          "cdn_hosts": [
+            "tpc.googlesyndication.com"
+          ],
+          "clearing_cpm_usd": null,
+          "creative_id": "x",
+          "dsp_seat_id": null,
+          "network_name": "GOOGLE_ADMOB_GMA",
+          "skadnetwork_id": null,
+          "tracker_hosts": [],
+          "waterfall": "Default Waterfall"
+        },
+        "hops_detailed": [
+          {
+            "app_ads_txt_entries": 839,
+            "app_ads_txt_url": "https://ministonegames.com/app-ads.txt",
+            "app_title": "Rising Super Chef - Cook Fast",
+            "asi": "ministonegames.com",
+            "domain": "ministonegames.com",
+            "hop": 1,
+            "hp": 1,
+            "name": "Mini Stone Games - Chef & Restaurant Cooking Games",
+            "platform": "android",
+            "role": "publisher",
+            "sid": "com.ministone.game.risingsuperchef2",
+            "verified_via": "app_store+app-ads.txt"
+          },
+          {
+            "ad_unit_id": "ca-app-pub-6268843646154456/7253155728",
+            "asi": "applovin.com",
+            "domain": "applovin.com",
+            "exchange_label": "AppLovin Exchange",
+            "hop": 2,
+            "hp": 1,
+            "name": "AppLovin Exchange",
+            "relationship": "DIRECT",
+            "role": "mediation_exchange",
+            "seller_type": null,
+            "sellers_json_verified": false,
+            "sid": "86ab32b48e8ff9773d29b9bf17987563",
+            "verified_via": "wire+app-ads.txt",
+            "waterfall": "Default Waterfall"
+          },
+          {
+            "asi": "google admob",
+            "clearing_cpm_usd": null,
+            "domain": null,
+            "hop": 3,
+            "hp": 1,
+            "name": "google admob",
+            "role": "dsp_buyer",
+            "sid": null,
+            "verified_via": "wire:bid_response"
+          }
+        ],
+        "schain": {
+          "complete": 0,
+          "nodes": [
+            {
+              "asi": "ministonegames.com",
+              "domain": "ministonegames.com",
+              "hp": 1,
+              "name": "Mini Stone Games - Chef & Restaurant Cooking Games",
+              "sid": "com.ministone.game.risingsuperchef2"
+            },
+            {
+              "asi": "applovin.com",
+              "domain": "applovin.com",
+              "hp": 1,
+              "name": "AppLovin Exchange",
+              "sid": "86ab32b48e8ff9773d29b9bf17987563"
+            },
+            {
+              "asi": "google admob",
+              "hp": 1,
+              "name": "google admob",
+              "sid": ""
+            }
+          ],
+          "ver": "1.0"
+        },
+        "schema": "kidadlens-ad-schain/1",
+        "transparency": {
+          "app_ads_txt_total_entries": 839,
+          "app_ads_txt_url": "https://ministonegames.com/app-ads.txt",
+          "app_ads_txt_verified": true,
+          "buyer_dsp_resolved": true,
+          "buyer_type": "third_party_dsp",
+          "developer_domain": "ministonegames.com",
+          "direct_seller_id": "86ab32b48e8ff9773d29b9bf17987563",
+          "iab_schain_on_wire": false,
+          "legal_seller_name": null,
+          "mediating_ssp_sellers_json_verified": false,
+          "relationship": "DIRECT",
+          "s2s_opacity_boundary": "Client-side wire + IAB app-ads.txt/sellers.json reconstruction (complete=0): winning DSP (google admob) is verified on the wire, but any intermediate S2S reseller hops between AppLovin Exchange and google admob are not transmitted to the handset.",
+          "seller_domain": null,
+          "seller_type": null,
+          "sellers_json_status": "unlisted_phantom_seller_id",
+          "sellers_json_verified": false,
+          "wire_flows_scanned": 377,
           "wire_hop_tokens_resolved": false,
           "wire_replay_bodies_scanned": 0,
           "wire_schain_scanned": true
@@ -500985,7 +501241,7 @@
       "fault_label": "AppLovin SDK v13 Safety-Switch Trap · Open Exchange Auction",
       "harm_group": "adult",
       "harm_group_label": "Adult & 13+",
-      "headline": "TikTok Shop (13+ Social & Shopping) in Sensory Fidget Games, Elevate - Brain Training Games, and 7 more",
+      "headline": "TikTok Shop (13+ Social & Shopping) in Sensory Fidget Games, Elevate - Brain Training Games, and 8 more",
       "hops": [
         {
           "label": "Sensory Fidget Games",
@@ -501014,7 +501270,7 @@
           "status": "painpoint",
           "wire_evidence": [
             "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-            "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-6268843646154456/7253155728",
+            "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-2298230885678240/9020198835",
             "settings.icd=true is a server response constant (304/304 probes incl. 49/49 adult aru=false), not a client COPPA signal"
           ],
           "wire_hosts": [
@@ -501093,7 +501349,7 @@
         "chain_id": "ch:prog_8f8a65353249:com.OddlySatisfyingGames.sensory.fidget.toys",
         "delivery_artifacts": {
           "ad_format": "interstitial_mb",
-          "ad_unit_id": "ca-app-pub-6268843646154456/7253155728",
+          "ad_unit_id": "ca-app-pub-2298230885678240/9020198835",
           "adomain": null,
           "advertised_store_id": null,
           "cdn_hosts": [
@@ -501123,7 +501379,7 @@
             "verified_via": "app_store+app-ads.txt"
           },
           {
-            "ad_unit_id": "ca-app-pub-6268843646154456/7253155728",
+            "ad_unit_id": "ca-app-pub-2298230885678240/9020198835",
             "asi": "applovin.com",
             "domain": "applovin.com",
             "exchange_label": "AppLovin Exchange",
@@ -501241,7 +501497,7 @@
       "fault_label": "AppLovin SDK v13 Safety-Switch Trap · Open Exchange Auction",
       "harm_group": "adult",
       "harm_group_label": "Adult & 13+",
-      "headline": "TikTok Shop (13+ Social & Shopping) in Sensory Fidget Games, Elevate - Brain Training Games, and 7 more",
+      "headline": "TikTok Shop (13+ Social & Shopping) in Sensory Fidget Games, Elevate - Brain Training Games, and 8 more",
       "hops": [
         {
           "label": "Elevate - Brain Training Games",
@@ -501270,7 +501526,7 @@
           "status": "painpoint",
           "wire_evidence": [
             "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-            "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-6268843646154456/7253155728",
+            "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-2298230885678240/9020198835",
             "settings.icd=true is a server response constant (304/304 probes incl. 49/49 adult aru=false), not a client COPPA signal"
           ],
           "wire_hosts": [
@@ -501349,7 +501605,7 @@
         "chain_id": "ch:prog_8f8a65353249:com.wonder",
         "delivery_artifacts": {
           "ad_format": "interstitial_mb",
-          "ad_unit_id": "ca-app-pub-6268843646154456/7253155728",
+          "ad_unit_id": "ca-app-pub-2298230885678240/9020198835",
           "adomain": null,
           "advertised_store_id": null,
           "cdn_hosts": [
@@ -501379,7 +501635,7 @@
             "verified_via": "app_store+app-ads.txt"
           },
           {
-            "ad_unit_id": "ca-app-pub-6268843646154456/7253155728",
+            "ad_unit_id": "ca-app-pub-2298230885678240/9020198835",
             "asi": "applovin.com",
             "domain": "elevateapp.com",
             "exchange_label": "AppLovin Exchange",
@@ -501497,7 +501753,7 @@
       "fault_label": "AppLovin SDK v13 Safety-Switch Trap · Open Exchange Auction",
       "harm_group": "adult",
       "harm_group_label": "Adult & 13+",
-      "headline": "TikTok Shop (13+ Social & Shopping) in Sensory Fidget Games, Elevate - Brain Training Games, and 7 more",
+      "headline": "TikTok Shop (13+ Social & Shopping) in Sensory Fidget Games, Elevate - Brain Training Games, and 8 more",
       "hops": [
         {
           "label": "AMAZE!",
@@ -501526,7 +501782,7 @@
           "status": "painpoint",
           "wire_evidence": [
             "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-            "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-6268843646154456/7253155728",
+            "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-2298230885678240/9020198835",
             "settings.icd=true is a server response constant (304/304 probes incl. 49/49 adult aru=false), not a client COPPA signal"
           ],
           "wire_hosts": [
@@ -501605,7 +501861,7 @@
         "chain_id": "ch:prog_8f8a65353249:com.crazylabs.amaze.game",
         "delivery_artifacts": {
           "ad_format": "interstitial_mb",
-          "ad_unit_id": "ca-app-pub-6268843646154456/7253155728",
+          "ad_unit_id": "ca-app-pub-2298230885678240/9020198835",
           "adomain": null,
           "advertised_store_id": null,
           "cdn_hosts": [
@@ -501635,7 +501891,7 @@
             "verified_via": "app_store+app-ads.txt"
           },
           {
-            "ad_unit_id": "ca-app-pub-6268843646154456/7253155728",
+            "ad_unit_id": "ca-app-pub-2298230885678240/9020198835",
             "asi": "applovin.com",
             "domain": "crazylabs.com",
             "exchange_label": "AppLovin Exchange",
@@ -501753,7 +502009,7 @@
       "fault_label": "AppLovin SDK v13 Safety-Switch Trap · Open Exchange Auction",
       "harm_group": "adult",
       "harm_group_label": "Adult & 13+",
-      "headline": "TikTok Shop (13+ Social & Shopping) in Sensory Fidget Games, Elevate - Brain Training Games, and 7 more",
+      "headline": "TikTok Shop (13+ Social & Shopping) in Sensory Fidget Games, Elevate - Brain Training Games, and 8 more",
       "hops": [
         {
           "label": "Mystical Mixing",
@@ -501782,7 +502038,7 @@
           "status": "painpoint",
           "wire_evidence": [
             "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-            "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-6268843646154456/7253155728",
+            "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-2298230885678240/9020198835",
             "settings.icd=true is a server response constant (304/304 probes incl. 49/49 adult aru=false), not a client COPPA signal"
           ],
           "wire_hosts": [
@@ -501861,7 +502117,7 @@
         "chain_id": "ch:prog_8f8a65353249:com.udonistemple.magicalmixing",
         "delivery_artifacts": {
           "ad_format": "interstitial_mb",
-          "ad_unit_id": "ca-app-pub-6268843646154456/7253155728",
+          "ad_unit_id": "ca-app-pub-2298230885678240/9020198835",
           "adomain": null,
           "advertised_store_id": null,
           "cdn_hosts": [
@@ -501891,7 +502147,7 @@
             "verified_via": "app_store+app-ads.txt"
           },
           {
-            "ad_unit_id": "ca-app-pub-6268843646154456/7253155728",
+            "ad_unit_id": "ca-app-pub-2298230885678240/9020198835",
             "asi": "applovin.com",
             "domain": "crazylabs.com",
             "exchange_label": "AppLovin Exchange",
@@ -502009,7 +502265,7 @@
       "fault_label": "AppLovin SDK v13 Safety-Switch Trap · Open Exchange Auction",
       "harm_group": "adult",
       "harm_group_label": "Adult & 13+",
-      "headline": "TikTok Shop (13+ Social & Shopping) in Sensory Fidget Games, Elevate - Brain Training Games, and 7 more",
+      "headline": "TikTok Shop (13+ Social & Shopping) in Sensory Fidget Games, Elevate - Brain Training Games, and 8 more",
       "hops": [
         {
           "label": "Ball Sort - Color Sorting Game",
@@ -502038,7 +502294,7 @@
           "status": "painpoint",
           "wire_evidence": [
             "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-            "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-6268843646154456/7253155728",
+            "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-2298230885678240/9020198835",
             "settings.icd=true is a server response constant (304/304 probes incl. 49/49 adult aru=false), not a client COPPA signal"
           ],
           "wire_hosts": [
@@ -502117,7 +502373,7 @@
         "chain_id": "ch:prog_8f8a65353249:ball.sort.water.color.hoop.stack.puzzle",
         "delivery_artifacts": {
           "ad_format": "interstitial_mb",
-          "ad_unit_id": "ca-app-pub-6268843646154456/7253155728",
+          "ad_unit_id": "ca-app-pub-2298230885678240/9020198835",
           "adomain": null,
           "advertised_store_id": null,
           "cdn_hosts": [
@@ -502147,7 +502403,7 @@
             "verified_via": "app_store+app-ads.txt"
           },
           {
-            "ad_unit_id": "ca-app-pub-6268843646154456/7253155728",
+            "ad_unit_id": "ca-app-pub-2298230885678240/9020198835",
             "asi": "applovin.com",
             "domain": "flypigzju.github.io",
             "exchange_label": "AppLovin Exchange",
@@ -502265,7 +502521,7 @@
       "fault_label": "AppLovin SDK v13 Safety-Switch Trap · Open Exchange Auction",
       "harm_group": "adult",
       "harm_group_label": "Adult & 13+",
-      "headline": "TikTok Shop (13+ Social & Shopping) in Sensory Fidget Games, Elevate - Brain Training Games, and 7 more",
+      "headline": "TikTok Shop (13+ Social & Shopping) in Sensory Fidget Games, Elevate - Brain Training Games, and 8 more",
       "hops": [
         {
           "label": "Hill Climb Racing",
@@ -502294,7 +502550,7 @@
           "status": "painpoint",
           "wire_evidence": [
             "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-            "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-6268843646154456/7253155728",
+            "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-2298230885678240/9020198835",
             "settings.icd=true is a server response constant (304/304 probes incl. 49/49 adult aru=false), not a client COPPA signal"
           ],
           "wire_hosts": [
@@ -502373,7 +502629,7 @@
         "chain_id": "ch:prog_8f8a65353249:com.fingersoft.hillclimb",
         "delivery_artifacts": {
           "ad_format": "interstitial_mb",
-          "ad_unit_id": "ca-app-pub-6268843646154456/7253155728",
+          "ad_unit_id": "ca-app-pub-2298230885678240/9020198835",
           "adomain": null,
           "advertised_store_id": null,
           "cdn_hosts": [
@@ -502403,7 +502659,7 @@
             "verified_via": "app_store+app-ads.txt"
           },
           {
-            "ad_unit_id": "ca-app-pub-6268843646154456/7253155728",
+            "ad_unit_id": "ca-app-pub-2298230885678240/9020198835",
             "asi": "applovin.com",
             "domain": "fingersoft.com",
             "exchange_label": "AppLovin Exchange",
@@ -502521,7 +502777,7 @@
       "fault_label": "AppLovin SDK v13 Safety-Switch Trap · Open Exchange Auction",
       "harm_group": "adult",
       "harm_group_label": "Adult & 13+",
-      "headline": "TikTok Shop (13+ Social & Shopping) in Sensory Fidget Games, Elevate - Brain Training Games, and 7 more",
+      "headline": "TikTok Shop (13+ Social & Shopping) in Sensory Fidget Games, Elevate - Brain Training Games, and 8 more",
       "hops": [
         {
           "label": "Word Search Explorer®",
@@ -502550,7 +502806,7 @@
           "status": "painpoint",
           "wire_evidence": [
             "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-            "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-6268843646154456/7253155728",
+            "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-2298230885678240/9020198835",
             "settings.icd=true is a server response constant (304/304 probes incl. 49/49 adult aru=false), not a client COPPA signal"
           ],
           "wire_hosts": [
@@ -502629,7 +502885,7 @@
         "chain_id": "ch:prog_8f8a65353249:in.playsimple.wordsearch",
         "delivery_artifacts": {
           "ad_format": "interstitial_mb",
-          "ad_unit_id": "ca-app-pub-6268843646154456/7253155728",
+          "ad_unit_id": "ca-app-pub-2298230885678240/9020198835",
           "adomain": null,
           "advertised_store_id": null,
           "cdn_hosts": [
@@ -502659,7 +502915,7 @@
             "verified_via": "app_store+app-ads.txt"
           },
           {
-            "ad_unit_id": "ca-app-pub-6268843646154456/7253155728",
+            "ad_unit_id": "ca-app-pub-2298230885678240/9020198835",
             "asi": "applovin.com",
             "domain": "gameloft.com",
             "exchange_label": "AppLovin Exchange",
@@ -502777,7 +503033,7 @@
       "fault_label": "AppLovin SDK v13 Safety-Switch Trap · Open Exchange Auction",
       "harm_group": "adult",
       "harm_group_label": "Adult & 13+",
-      "headline": "TikTok Shop (13+ Social & Shopping) in Sensory Fidget Games, Elevate - Brain Training Games, and 7 more",
+      "headline": "TikTok Shop (13+ Social & Shopping) in Sensory Fidget Games, Elevate - Brain Training Games, and 8 more",
       "hops": [
         {
           "label": "Rising Super Chef - Cook Fast",
@@ -502806,7 +503062,7 @@
           "status": "painpoint",
           "wire_evidence": [
             "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-            "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-6268843646154456/7253155728",
+            "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-2298230885678240/9020198835",
             "settings.icd=true is a server response constant (304/304 probes incl. 49/49 adult aru=false), not a client COPPA signal"
           ],
           "wire_hosts": [
@@ -502885,7 +503141,7 @@
         "chain_id": "ch:prog_8f8a65353249:com.ministone.game.risingsuperchef2",
         "delivery_artifacts": {
           "ad_format": "interstitial_mb",
-          "ad_unit_id": "ca-app-pub-6268843646154456/7253155728",
+          "ad_unit_id": "ca-app-pub-2298230885678240/9020198835",
           "adomain": null,
           "advertised_store_id": null,
           "cdn_hosts": [
@@ -502915,7 +503171,7 @@
             "verified_via": "app_store+app-ads.txt"
           },
           {
-            "ad_unit_id": "ca-app-pub-6268843646154456/7253155728",
+            "ad_unit_id": "ca-app-pub-2298230885678240/9020198835",
             "asi": "applovin.com",
             "domain": "applovin.com",
             "exchange_label": "AppLovin Exchange",
@@ -502987,6 +503243,262 @@
           "sellers_json_status": "unlisted_phantom_seller_id",
           "sellers_json_verified": false,
           "wire_flows_scanned": 377,
+          "wire_hop_tokens_resolved": false,
+          "wire_replay_bodies_scanned": 0,
+          "wire_schain_scanned": true
+        }
+      }
+    },
+    {
+      "app": {
+        "app_title": "Difference: Spot & Find Master",
+        "icon": "",
+        "platform": "android",
+        "publisher": "LifePulse Puzzle Game Studio",
+        "store_age_band": "Child-directed",
+        "store_id": "com.find.spot.photo.hunt.differences.free.hidden"
+      },
+      "blame_edge_ids": [
+        "e:med:applovin_max__ex:applovin_exchange",
+        "e:ex:applovin_exchange__dsp:google admob"
+      ],
+      "blame_node_ids": [
+        "med:applovin_max",
+        "ex:applovin_exchange",
+        "dsp:google admob"
+      ],
+      "brand": "TikTok Shop",
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_8f8a65353249",
+      "category_id": "A9_inappropriate_media",
+      "category_label": "Social & Shopping",
+      "chain_id": "ch:prog_8f8a65353249:com.find.spot.photo.hunt.differences.free.hidden",
+      "edge_ids": [
+        "e:app:android:com.find.spot.photo.hunt.differences.free.hidden__med:applovin_max",
+        "e:med:applovin_max__ex:applovin_exchange",
+        "e:ex:applovin_exchange__dsp:google admob",
+        "e:dsp:google admob__cr:prog_8f8a65353249"
+      ],
+      "evidence": {
+        "coppa_finding_classes": [],
+        "findings_anchor": "index.html#card-prog_8f8a65353249",
+        "run_id": "",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "fault_class": "ignored_by_exchange_dsp",
+      "fault_label": "AppLovin SDK v13 Safety-Switch Trap · Open Exchange Auction",
+      "harm_group": "adult",
+      "harm_group_label": "Adult & 13+",
+      "headline": "TikTok Shop (13+ Social & Shopping) in Sensory Fidget Games, Elevate - Brain Training Games, and 8 more",
+      "hops": [
+        {
+          "label": "Difference: Spot & Find Master",
+          "node_id": "app:android:com.find.spot.photo.hunt.differences.free.hidden",
+          "signal_in": "App Store Child-directed kids’ listing",
+          "signal_out": "Ships AppLovin SDK v13 (child-flag setter deleted)",
+          "stage": 0,
+          "status": "downstream_tainted",
+          "wire_evidence": [
+            "App Store age rating: Child-directed",
+            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
+            "app-ads.txt verified (https://longsealink.com/app-ads.txt, 10,374 lines)"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com"
+          ]
+        },
+        {
+          "label": "AppLovin MAX",
+          "node_id": "med:applovin_max",
+          "painpoint_badge": "SDK v13 SWITCH REMOVED",
+          "painpoint_reason": "AppLovin SDK v13 (found in 34/34 audited iOS apps including Difference: Spot & Find Master) deleted the setIsAgeRestrictedUser setter, preventing apps from sending aru=true.",
+          "signal_in": "Kids’ app request from Difference: Spot & Find Master (Child-directed)",
+          "signal_out": "No aru=true switch in SDK v13 — routed to open auction",
+          "stage": 1,
+          "status": "painpoint",
+          "wire_evidence": [
+            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
+            "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-2298230885678240/9020198835",
+            "settings.icd=true is a server response constant (304/304 probes incl. 49/49 adult aru=false), not a client COPPA signal"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com/1.0/mediate"
+          ]
+        },
+        {
+          "label": "AppLovin Exchange",
+          "node_id": "ex:applovin_exchange",
+          "painpoint_badge": "NO 4+ / <13 GATING",
+          "painpoint_reason": "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned Difference: Spot & Find Master to google admob for TikTok Shop (Social & Shopping).",
+          "signal_in": "Omitted aru · App Store ID known via StoreKit",
+          "signal_out": "NO 4+/<13 GATING — sold slot to google admob for Social & Shopping",
+          "stage": 2,
+          "status": "painpoint",
+          "wire_evidence": [
+            "Cleared 1 confirmed TikTok Shop fill(s) with zero server-side App Store Child-directed gating",
+            "Controlled counterfactual (304 live probes): aru=true -> 0/117 fills (p=7.00e-11) with verbatim AppLovin code 2061: 'APPLOVIN_EXCHANGE: Adnetwork removed from waterfall because request is ARU and network does not follow age rules'",
+            "IAB sellers.json verified: DIRECT seller_id=ade79ef72d41dd522f8a8b90378013fd (Orange One Limited, PUBLISHER)",
+            "Winning Buyer: google admob"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com",
+            "a4.applovin.com"
+          ]
+        },
+        {
+          "label": "google admob",
+          "node_id": "dsp:google admob",
+          "painpoint_badge": "BOUGHT KIDS’ SLOT",
+          "painpoint_reason": "google admob bid into an ungated kids’ game slot inside Difference: Spot & Find Master and delivered a Social & Shopping ad (TikTok Shop).",
+          "signal_in": "Ungated kids’ game slot inside Difference: Spot & Find Master",
+          "signal_out": "Bid & served TikTok Shop (Social & Shopping)",
+          "stage": 3,
+          "status": "painpoint",
+          "wire_evidence": [
+            "Buyer google admob won 1 confirmed fill(s) for TikTok Shop",
+            "Creative CDN: tpc.googlesyndication.com"
+          ],
+          "wire_hosts": [
+            "applovin.com",
+            "tpc.googlesyndication.com"
+          ]
+        },
+        {
+          "label": "TikTok Shop",
+          "node_id": "cr:prog_8f8a65353249",
+          "signal_in": "Delivered by google admob via AppLovin Exchange",
+          "signal_out": "Shown inside Difference: Spot & Find Master (Child-directed)",
+          "stage": 4,
+          "status": "downstream_tainted",
+          "wire_evidence": [
+            "Creative SHA-256: 8f8a65353249a60b...",
+            "Creative ID: x",
+            "Category: Social & Shopping"
+          ],
+          "wire_hosts": [
+            "tpc.googlesyndication.com"
+          ]
+        }
+      ],
+      "image_path": "img/creatives/8f8a65353249a60b52df73652e01b149b1b4543ae75d262a218268bd2c70898b.jpg",
+      "known_issue_id": "KI-001",
+      "node_ids": [
+        "app:android:com.find.spot.photo.hunt.differences.free.hidden",
+        "med:applovin_max",
+        "ex:applovin_exchange",
+        "dsp:google admob",
+        "cr:prog_8f8a65353249"
+      ],
+      "observed_cpm_usd": null,
+      "occurrences": 1,
+      "provenance_label": "Verified Scale Match",
+      "sha256": "8f8a65353249a60b52df73652e01b149b1b4543ae75d262a218268bd2c70898b",
+      "supply_chain": {
+        "chain_id": "ch:prog_8f8a65353249:com.find.spot.photo.hunt.differences.free.hidden",
+        "delivery_artifacts": {
+          "ad_format": "interstitial_mb",
+          "ad_unit_id": "ca-app-pub-2298230885678240/9020198835",
+          "adomain": null,
+          "advertised_store_id": null,
+          "cdn_hosts": [
+            "tpc.googlesyndication.com"
+          ],
+          "clearing_cpm_usd": null,
+          "creative_id": "x",
+          "dsp_seat_id": null,
+          "network_name": "GOOGLE_ADMOB_GMA",
+          "skadnetwork_id": null,
+          "tracker_hosts": [],
+          "waterfall": "Default Waterfall"
+        },
+        "hops_detailed": [
+          {
+            "app_ads_txt_entries": 10374,
+            "app_ads_txt_url": "https://longsealink.com/app-ads.txt",
+            "app_title": "Difference: Spot & Find Master",
+            "asi": "longsealink.com",
+            "domain": "longsealink.com",
+            "hop": 1,
+            "hp": 1,
+            "name": "LifePulse Puzzle Game Studio",
+            "platform": "android",
+            "role": "publisher",
+            "sid": "com.find.spot.photo.hunt.differences.free.hidden",
+            "verified_via": "app_store+app-ads.txt"
+          },
+          {
+            "ad_unit_id": "ca-app-pub-2298230885678240/9020198835",
+            "asi": "applovin.com",
+            "domain": "orangeonelimited.com",
+            "exchange_label": "AppLovin Exchange",
+            "hop": 2,
+            "hp": 1,
+            "name": "Orange One Limited",
+            "relationship": "DIRECT",
+            "role": "mediation_exchange",
+            "seller_type": "PUBLISHER",
+            "sellers_json_verified": true,
+            "sid": "ade79ef72d41dd522f8a8b90378013fd",
+            "verified_via": "wire+app-ads.txt+sellers.json",
+            "waterfall": "Default Waterfall"
+          },
+          {
+            "asi": "google admob",
+            "clearing_cpm_usd": null,
+            "domain": null,
+            "hop": 3,
+            "hp": 1,
+            "name": "google admob",
+            "role": "dsp_buyer",
+            "sid": null,
+            "verified_via": "wire:bid_response"
+          }
+        ],
+        "schain": {
+          "complete": 0,
+          "nodes": [
+            {
+              "asi": "longsealink.com",
+              "domain": "longsealink.com",
+              "hp": 1,
+              "name": "LifePulse Puzzle Game Studio",
+              "sid": "com.find.spot.photo.hunt.differences.free.hidden"
+            },
+            {
+              "asi": "applovin.com",
+              "domain": "orangeonelimited.com",
+              "hp": 1,
+              "name": "Orange One Limited",
+              "sid": "ade79ef72d41dd522f8a8b90378013fd"
+            },
+            {
+              "asi": "google admob",
+              "hp": 1,
+              "name": "google admob",
+              "sid": ""
+            }
+          ],
+          "ver": "1.0"
+        },
+        "schema": "kidadlens-ad-schain/1",
+        "transparency": {
+          "app_ads_txt_total_entries": 10374,
+          "app_ads_txt_url": "https://longsealink.com/app-ads.txt",
+          "app_ads_txt_verified": true,
+          "buyer_dsp_resolved": true,
+          "buyer_type": "third_party_dsp",
+          "developer_domain": "longsealink.com",
+          "direct_seller_id": "ade79ef72d41dd522f8a8b90378013fd",
+          "iab_schain_on_wire": false,
+          "legal_seller_name": "Orange One Limited",
+          "mediating_ssp_sellers_json_verified": true,
+          "relationship": "DIRECT",
+          "s2s_opacity_boundary": "Client-side wire + IAB app-ads.txt/sellers.json reconstruction (complete=0): winning DSP (google admob) is verified on the wire, but any intermediate S2S reseller hops between AppLovin Exchange and google admob are not transmitted to the handset.",
+          "seller_domain": "orangeonelimited.com",
+          "seller_type": "PUBLISHER",
+          "sellers_json_status": "verified_legal_entity",
+          "sellers_json_verified": true,
+          "wire_flows_scanned": 379,
           "wire_hop_tokens_resolved": false,
           "wire_replay_bodies_scanned": 0,
           "wire_schain_scanned": true
@@ -507345,6 +507857,262 @@
           "wire_flows_scanned": 329,
           "wire_hop_tokens_resolved": false,
           "wire_replay_bodies_scanned": 2,
+          "wire_schain_scanned": true
+        }
+      }
+    },
+    {
+      "app": {
+        "app_title": "Difference: Spot & Find Master",
+        "icon": "",
+        "platform": "android",
+        "publisher": "LifePulse Puzzle Game Studio",
+        "store_age_band": "Child-directed",
+        "store_id": "com.find.spot.photo.hunt.differences.free.hidden"
+      },
+      "blame_edge_ids": [
+        "e:med:applovin_max__ex:applovin_exchange",
+        "e:ex:applovin_exchange__dsp:google admob"
+      ],
+      "blame_node_ids": [
+        "med:applovin_max",
+        "ex:applovin_exchange",
+        "dsp:google admob"
+      ],
+      "brand": "TikTok Shop",
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_209686ad3de3",
+      "category_id": "A9_inappropriate_media",
+      "category_label": "Social & Shopping",
+      "chain_id": "ch:prog_209686ad3de3:com.find.spot.photo.hunt.differences.free.hidden",
+      "edge_ids": [
+        "e:app:android:com.find.spot.photo.hunt.differences.free.hidden__med:applovin_max",
+        "e:med:applovin_max__ex:applovin_exchange",
+        "e:ex:applovin_exchange__dsp:google admob",
+        "e:dsp:google admob__cr:prog_209686ad3de3"
+      ],
+      "evidence": {
+        "coppa_finding_classes": [],
+        "findings_anchor": "index.html#card-prog_209686ad3de3",
+        "run_id": "",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "fault_class": "ignored_by_exchange_dsp",
+      "fault_label": "AppLovin SDK v13 Safety-Switch Trap · Open Exchange Auction",
+      "harm_group": "adult",
+      "harm_group_label": "Adult & 13+",
+      "headline": "TikTok Shop (13+ Social & Shopping) in Difference: Spot & Find Master",
+      "hops": [
+        {
+          "label": "Difference: Spot & Find Master",
+          "node_id": "app:android:com.find.spot.photo.hunt.differences.free.hidden",
+          "signal_in": "App Store Child-directed kids’ listing",
+          "signal_out": "Ships AppLovin SDK v13 (child-flag setter deleted)",
+          "stage": 0,
+          "status": "downstream_tainted",
+          "wire_evidence": [
+            "App Store age rating: Child-directed",
+            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
+            "app-ads.txt verified (https://longsealink.com/app-ads.txt, 10,374 lines)"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com"
+          ]
+        },
+        {
+          "label": "AppLovin MAX",
+          "node_id": "med:applovin_max",
+          "painpoint_badge": "SDK v13 SWITCH REMOVED",
+          "painpoint_reason": "AppLovin SDK v13 (found in 34/34 audited iOS apps including Difference: Spot & Find Master) deleted the setIsAgeRestrictedUser setter, preventing apps from sending aru=true.",
+          "signal_in": "Kids’ app request from Difference: Spot & Find Master (Child-directed)",
+          "signal_out": "No aru=true switch in SDK v13 — routed to open auction",
+          "stage": 1,
+          "status": "painpoint",
+          "wire_evidence": [
+            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
+            "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-2298230885678240/9020198835",
+            "settings.icd=true is a server response constant (304/304 probes incl. 49/49 adult aru=false), not a client COPPA signal"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com/1.0/mediate"
+          ]
+        },
+        {
+          "label": "AppLovin Exchange",
+          "node_id": "ex:applovin_exchange",
+          "painpoint_badge": "NO 4+ / <13 GATING",
+          "painpoint_reason": "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned Difference: Spot & Find Master to google admob for TikTok Shop (Social & Shopping).",
+          "signal_in": "Omitted aru · App Store ID known via StoreKit",
+          "signal_out": "NO 4+/<13 GATING — sold slot to google admob for Social & Shopping",
+          "stage": 2,
+          "status": "painpoint",
+          "wire_evidence": [
+            "Cleared 1 confirmed TikTok Shop fill(s) with zero server-side App Store Child-directed gating",
+            "Controlled counterfactual (304 live probes): aru=true -> 0/117 fills (p=7.00e-11) with verbatim AppLovin code 2061: 'APPLOVIN_EXCHANGE: Adnetwork removed from waterfall because request is ARU and network does not follow age rules'",
+            "IAB sellers.json verified: DIRECT seller_id=ade79ef72d41dd522f8a8b90378013fd (Orange One Limited, PUBLISHER)",
+            "Winning Buyer: google admob"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com",
+            "a4.applovin.com"
+          ]
+        },
+        {
+          "label": "google admob",
+          "node_id": "dsp:google admob",
+          "painpoint_badge": "BOUGHT KIDS’ SLOT",
+          "painpoint_reason": "google admob bid into an ungated kids’ game slot inside Difference: Spot & Find Master and delivered a Social & Shopping ad (TikTok Shop).",
+          "signal_in": "Ungated kids’ game slot inside Difference: Spot & Find Master",
+          "signal_out": "Bid & served TikTok Shop (Social & Shopping)",
+          "stage": 3,
+          "status": "painpoint",
+          "wire_evidence": [
+            "Buyer google admob won 1 confirmed fill(s) for TikTok Shop",
+            "Creative CDN: tpc.googlesyndication.com"
+          ],
+          "wire_hosts": [
+            "applovin.com",
+            "tpc.googlesyndication.com"
+          ]
+        },
+        {
+          "label": "TikTok Shop",
+          "node_id": "cr:prog_209686ad3de3",
+          "signal_in": "Delivered by google admob via AppLovin Exchange",
+          "signal_out": "Shown inside Difference: Spot & Find Master (Child-directed)",
+          "stage": 4,
+          "status": "downstream_tainted",
+          "wire_evidence": [
+            "Creative SHA-256: 209686ad3de3e064...",
+            "Creative ID: x",
+            "Category: Social & Shopping"
+          ],
+          "wire_hosts": [
+            "tpc.googlesyndication.com"
+          ]
+        }
+      ],
+      "image_path": "img/creatives/209686ad3de3e0640be3da175ee7992ab7eafd19d45daef15a22884ff80fd0eb.jpg",
+      "known_issue_id": "KI-001",
+      "node_ids": [
+        "app:android:com.find.spot.photo.hunt.differences.free.hidden",
+        "med:applovin_max",
+        "ex:applovin_exchange",
+        "dsp:google admob",
+        "cr:prog_209686ad3de3"
+      ],
+      "observed_cpm_usd": null,
+      "occurrences": 1,
+      "provenance_label": "Verified Scale Match",
+      "sha256": "209686ad3de3e0640be3da175ee7992ab7eafd19d45daef15a22884ff80fd0eb",
+      "supply_chain": {
+        "chain_id": "ch:prog_209686ad3de3:com.find.spot.photo.hunt.differences.free.hidden",
+        "delivery_artifacts": {
+          "ad_format": "interstitial_mb",
+          "ad_unit_id": "ca-app-pub-2298230885678240/9020198835",
+          "adomain": null,
+          "advertised_store_id": null,
+          "cdn_hosts": [
+            "tpc.googlesyndication.com"
+          ],
+          "clearing_cpm_usd": null,
+          "creative_id": "x",
+          "dsp_seat_id": null,
+          "network_name": "GOOGLE_ADMOB_GMA",
+          "skadnetwork_id": null,
+          "tracker_hosts": [],
+          "waterfall": "Default Waterfall"
+        },
+        "hops_detailed": [
+          {
+            "app_ads_txt_entries": 10374,
+            "app_ads_txt_url": "https://longsealink.com/app-ads.txt",
+            "app_title": "Difference: Spot & Find Master",
+            "asi": "longsealink.com",
+            "domain": "longsealink.com",
+            "hop": 1,
+            "hp": 1,
+            "name": "LifePulse Puzzle Game Studio",
+            "platform": "android",
+            "role": "publisher",
+            "sid": "com.find.spot.photo.hunt.differences.free.hidden",
+            "verified_via": "app_store+app-ads.txt"
+          },
+          {
+            "ad_unit_id": "ca-app-pub-2298230885678240/9020198835",
+            "asi": "applovin.com",
+            "domain": "orangeonelimited.com",
+            "exchange_label": "AppLovin Exchange",
+            "hop": 2,
+            "hp": 1,
+            "name": "Orange One Limited",
+            "relationship": "DIRECT",
+            "role": "mediation_exchange",
+            "seller_type": "PUBLISHER",
+            "sellers_json_verified": true,
+            "sid": "ade79ef72d41dd522f8a8b90378013fd",
+            "verified_via": "wire+app-ads.txt+sellers.json",
+            "waterfall": "Default Waterfall"
+          },
+          {
+            "asi": "google admob",
+            "clearing_cpm_usd": null,
+            "domain": null,
+            "hop": 3,
+            "hp": 1,
+            "name": "google admob",
+            "role": "dsp_buyer",
+            "sid": null,
+            "verified_via": "wire:bid_response"
+          }
+        ],
+        "schain": {
+          "complete": 0,
+          "nodes": [
+            {
+              "asi": "longsealink.com",
+              "domain": "longsealink.com",
+              "hp": 1,
+              "name": "LifePulse Puzzle Game Studio",
+              "sid": "com.find.spot.photo.hunt.differences.free.hidden"
+            },
+            {
+              "asi": "applovin.com",
+              "domain": "orangeonelimited.com",
+              "hp": 1,
+              "name": "Orange One Limited",
+              "sid": "ade79ef72d41dd522f8a8b90378013fd"
+            },
+            {
+              "asi": "google admob",
+              "hp": 1,
+              "name": "google admob",
+              "sid": ""
+            }
+          ],
+          "ver": "1.0"
+        },
+        "schema": "kidadlens-ad-schain/1",
+        "transparency": {
+          "app_ads_txt_total_entries": 10374,
+          "app_ads_txt_url": "https://longsealink.com/app-ads.txt",
+          "app_ads_txt_verified": true,
+          "buyer_dsp_resolved": true,
+          "buyer_type": "third_party_dsp",
+          "developer_domain": "longsealink.com",
+          "direct_seller_id": "ade79ef72d41dd522f8a8b90378013fd",
+          "iab_schain_on_wire": false,
+          "legal_seller_name": "Orange One Limited",
+          "mediating_ssp_sellers_json_verified": true,
+          "relationship": "DIRECT",
+          "s2s_opacity_boundary": "Client-side wire + IAB app-ads.txt/sellers.json reconstruction (complete=0): winning DSP (google admob) is verified on the wire, but any intermediate S2S reseller hops between AppLovin Exchange and google admob are not transmitted to the handset.",
+          "seller_domain": "orangeonelimited.com",
+          "seller_type": "PUBLISHER",
+          "sellers_json_status": "verified_legal_entity",
+          "sellers_json_verified": true,
+          "wire_flows_scanned": 379,
+          "wire_hop_tokens_resolved": false,
+          "wire_replay_bodies_scanned": 0,
           "wire_schain_scanned": true
         }
       }
@@ -541155,7 +541923,7 @@
       "label": "Toddler App Sent Kids’ Flag OFF"
     }
   ],
-  "generated_utc": "2026-12-25T04:32:22Z",
+  "generated_utc": "2026-12-25T06:33:31Z",
   "graph": {
     "edges": [
       {
@@ -543487,13 +544255,13 @@
         "painpoint_reasons": [],
         "receipts": [
           "android_com.gismart.realdrum2free.json",
-          "live_stage2_stimulation_appless.jsonl",
           "live_stage2_stimulation_appless_20261213T162300Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261214T122846Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261215T083208Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261216T043811Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261217T004402Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261218T004953Z.jsonl.gz"
+          "live_stage2_stimulation_appless_20261218T004953Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261219T020416Z.jsonl.gz"
         ],
         "sessions": [],
         "share_of_source_pct": 100.0,
@@ -544360,13 +545128,13 @@
         "painpoint_reasons": [],
         "receipts": [
           "android_com.JindoBlu.OfflineGames.json",
-          "live_stage2_stimulation_appless.jsonl",
           "live_stage2_stimulation_appless_20261204T091714Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261206T133355Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261206T213600Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261207T053741Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261207T174145Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261208T014339Z.jsonl.gz"
+          "live_stage2_stimulation_appless_20261208T014339Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261208T094653Z.jsonl.gz"
         ],
         "sessions": [],
         "share_of_source_pct": 100.0,
@@ -545643,6 +546411,7 @@
           "prog_8837cb54b809",
           "prog_8d76d0553472",
           "prog_8f8a65353249",
+          "prog_941ce734e51c",
           "prog_955b11b64b26",
           "prog_964dbc12e406",
           "prog_9793036af675",
@@ -545670,7 +546439,7 @@
           "prog_fce3b8e4133b",
           "prog_fea3f4c6afe8"
         ],
-        "cards_count": 50,
+        "cards_count": 51,
         "chain_ids": [
           "ch:prog_00b798b352d5:com.ministone.game.risingsuperchef2",
           "ch:prog_0ad335b08a56:com.ministone.game.risingsuperchef2",
@@ -545696,6 +546465,7 @@
           "ch:prog_8837cb54b809:com.ministone.game.risingsuperchef2",
           "ch:prog_8d76d0553472:com.ministone.game.risingsuperchef2",
           "ch:prog_8f8a65353249:com.ministone.game.risingsuperchef2",
+          "ch:prog_941ce734e51c:com.ministone.game.risingsuperchef2",
           "ch:prog_955b11b64b26:com.ministone.game.risingsuperchef2",
           "ch:prog_964dbc12e406:com.ministone.game.risingsuperchef2",
           "ch:prog_9793036af675:com.ministone.game.risingsuperchef2",
@@ -545733,7 +546503,7 @@
         ],
         "id": "e:app:android:com.ministone.game.risingsuperchef2__med:applovin_max",
         "is_painpoint": false,
-        "occurrences": 2252,
+        "occurrences": 2253,
         "painpoint_reasons": [],
         "receipts": [
           "android_com.ministone.game.risingsuperchef2.json",
@@ -546041,13 +546811,13 @@
         "painpoint_reasons": [],
         "receipts": [
           "android_brain.training.games.puzzle.iq.test.logic.memory.json",
-          "live_stage2_stimulation_appless.jsonl",
           "live_stage2_stimulation_appless_20261203T091120Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261204T091714Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261205T012216Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261205T172746Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261206T053056Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261206T133355Z.jsonl.gz"
+          "live_stage2_stimulation_appless_20261206T133355Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261206T213600Z.jsonl.gz"
         ],
         "sessions": [],
         "share_of_source_pct": 100.0,
@@ -546846,13 +547616,13 @@
         "painpoint_reasons": [],
         "receipts": [
           "android_su.canoe.zoo.elephant.json",
-          "live_stage2_stimulation_appless.jsonl",
           "live_stage2_stimulation_appless_20261207T174145Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261208T014339Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261208T094653Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261208T215054Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261209T055206Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261210T055859Z.jsonl.gz"
+          "live_stage2_stimulation_appless_20261210T055859Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261213T001737Z.jsonl.gz"
         ],
         "sessions": [],
         "share_of_source_pct": 100.0,
@@ -547493,10 +548263,10 @@
         "painpoint_reasons": [],
         "receipts": [
           "android_com.funspace.balloonbounce.json",
-          "live_stage2_stimulation_appless.jsonl",
           "live_stage2_stimulation_appless_20261222T021814Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261223T062436Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261224T062708Z.jsonl.gz"
+          "live_stage2_stimulation_appless_20261224T062708Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261225T063054Z.jsonl.gz"
         ],
         "sessions": [],
         "share_of_source_pct": 100.0,
@@ -547760,13 +548530,13 @@
         "painpoint_reasons": [],
         "receipts": [
           "ios_in.playsimple.wordsearch.json",
-          "live_stage2_stimulation_appless.jsonl",
           "live_stage2_stimulation_appless_20261205T012216Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261205T172746Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261206T053056Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261206T133355Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261206T213600Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261207T053741Z.jsonl.gz"
+          "live_stage2_stimulation_appless_20261207T053741Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261207T174145Z.jsonl.gz"
         ],
         "sessions": [],
         "share_of_source_pct": 100.0,
@@ -548114,13 +548884,13 @@
         "painpoint_reasons": [],
         "receipts": [
           "android_com.crazylabs.tie.dye.art.json",
-          "live_stage2_stimulation_appless.jsonl",
           "live_stage2_stimulation_appless_20261206T133355Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261206T213600Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261207T053741Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261207T174145Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261208T014339Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261208T094653Z.jsonl.gz"
+          "live_stage2_stimulation_appless_20261208T094653Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261210T055859Z.jsonl.gz"
         ],
         "sessions": [],
         "share_of_source_pct": 100.0,
@@ -548209,7 +548979,7 @@
           "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
           "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-2373727518773651/1464229363",
           "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-1028832266258400/3369010420",
-          "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-6268843646154456/7253155728"
+          "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-2298230885678240/9020198835"
         ]
       },
       {
@@ -548446,13 +549216,13 @@
         "painpoint_reasons": [],
         "receipts": [
           "android_com.crazylabs.amaze.game.json",
-          "live_stage2_stimulation_appless.jsonl",
           "live_stage2_stimulation_appless_20261206T133355Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261207T053741Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261207T174145Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261208T094653Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261209T175603Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261210T055859Z.jsonl.gz"
+          "live_stage2_stimulation_appless_20261210T055859Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261213T162300Z.jsonl.gz"
         ],
         "sessions": [],
         "share_of_source_pct": 100.0,
@@ -548661,7 +549431,7 @@
           "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-2373727518773651/1464229363",
           "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-6381704506941825/5578758330",
           "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-2159211877050990/4197239387",
-          "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-6381704506941825/8650416910",
+          "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-6268843646154456/7253155728",
           "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-3946952859060313/1557426614"
         ]
       },
@@ -548716,13 +549486,13 @@
         "painpoint_reasons": [],
         "receipts": [
           "android_com.udonistemple.magicalmixing.json",
-          "live_stage2_stimulation_appless.jsonl",
           "live_stage2_stimulation_appless_20261214T122846Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261215T083208Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261216T043811Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261217T004402Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261218T004953Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261219T020416Z.jsonl.gz"
+          "live_stage2_stimulation_appless_20261219T020416Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261220T020837Z.jsonl.gz"
         ],
         "sessions": [],
         "share_of_source_pct": 100.0,
@@ -548806,71 +549576,6 @@
           "App Store age rating: Child-directed",
           "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
           "Waterfall: Default Waterfall · Ad Unit: 1688a0924f7cee68"
-        ]
-      },
-      {
-        "avg_cpm_usd": null,
-        "capture_channels": [
-          "programmatic_byte_verified"
-        ],
-        "card_ids": [
-          "prog_1dac7a33f967",
-          "prog_23b182b71c1e",
-          "prog_941ce734e51c",
-          "prog_955b11b64b26"
-        ],
-        "cards_count": 4,
-        "chain_ids": [
-          "ch:prog_1dac7a33f967:com.find.spot.photo.hunt.differences.free.hidden",
-          "ch:prog_23b182b71c1e:com.find.spot.photo.hunt.differences.free.hidden",
-          "ch:prog_941ce734e51c:com.find.spot.photo.hunt.differences.free.hidden",
-          "ch:prog_955b11b64b26:com.find.spot.photo.hunt.differences.free.hidden"
-        ],
-        "fault_classes": [
-          "ignored_by_exchange_dsp"
-        ],
-        "from": "app:android:com.find.spot.photo.hunt.differences.free.hidden",
-        "harm_groups": [
-          "adult"
-        ],
-        "id": "e:app:android:com.find.spot.photo.hunt.differences.free.hidden__med:applovin_max",
-        "is_painpoint": false,
-        "occurrences": 15,
-        "painpoint_reasons": [],
-        "receipts": [
-          "android_com.find.spot.photo.hunt.differences.free.hidden.json",
-          "live_stage2_stimulation_appless_20261215T083208Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261217T004402Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261218T004953Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261220T020837Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261221T021353Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261222T021814Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261224T062708Z.jsonl.gz"
-        ],
-        "sessions": [],
-        "share_of_source_pct": 100.0,
-        "signal_in": "Store Child-directed",
-        "signal_in_all": [
-          "Store Child-directed"
-        ],
-        "signal_out": "SDK v13 (no aru setter)",
-        "signal_out_all": [
-          "SDK v13 (no aru setter)"
-        ],
-        "signal_state": "downstream_tainted",
-        "stage_from": 0,
-        "stage_to": 1,
-        "to": "med:applovin_max",
-        "wire_hosts": [
-          "ms.applovin.com",
-          "ms.applovin.com/1.0/mediate"
-        ],
-        "wire_signals": [
-          "App Store age rating: Child-directed",
-          "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-          "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-4731967106298980/1810073210",
-          "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-6381704506941825/5578758330",
-          "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-6381704506941825/8650416910"
         ]
       },
       {
@@ -549009,7 +549714,7 @@
           "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-6381704506941825/7357233732",
           "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-6268675248191294/5360051357",
           "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-2373727518773651/1464229363",
-          "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-6268843646154456/7253155728"
+          "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-2298230885678240/9020198835"
         ]
       },
       {
@@ -549039,11 +549744,11 @@
         "painpoint_reasons": [],
         "receipts": [
           "android_easy.killer.sudoku.puzzle.solver.free.json",
-          "live_stage2_stimulation_appless.jsonl",
           "live_stage2_stimulation_appless_20261214T122846Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261220T020837Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261222T021814Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261223T062436Z.jsonl.gz"
+          "live_stage2_stimulation_appless_20261223T062436Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261225T063054Z.jsonl.gz"
         ],
         "sessions": [],
         "share_of_source_pct": 100.0,
@@ -549067,6 +549772,76 @@
           "App Store age rating: Child-directed",
           "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
           "Waterfall: Default Waterfall · Ad Unit: 33840b375e9d26d0"
+        ]
+      },
+      {
+        "avg_cpm_usd": null,
+        "capture_channels": [
+          "programmatic_byte_verified"
+        ],
+        "card_ids": [
+          "prog_1dac7a33f967",
+          "prog_209686ad3de3",
+          "prog_23b182b71c1e",
+          "prog_8f8a65353249",
+          "prog_941ce734e51c",
+          "prog_955b11b64b26"
+        ],
+        "cards_count": 6,
+        "chain_ids": [
+          "ch:prog_1dac7a33f967:com.find.spot.photo.hunt.differences.free.hidden",
+          "ch:prog_209686ad3de3:com.find.spot.photo.hunt.differences.free.hidden",
+          "ch:prog_23b182b71c1e:com.find.spot.photo.hunt.differences.free.hidden",
+          "ch:prog_8f8a65353249:com.find.spot.photo.hunt.differences.free.hidden",
+          "ch:prog_941ce734e51c:com.find.spot.photo.hunt.differences.free.hidden",
+          "ch:prog_955b11b64b26:com.find.spot.photo.hunt.differences.free.hidden"
+        ],
+        "fault_classes": [
+          "ignored_by_exchange_dsp"
+        ],
+        "from": "app:android:com.find.spot.photo.hunt.differences.free.hidden",
+        "harm_groups": [
+          "adult"
+        ],
+        "id": "e:app:android:com.find.spot.photo.hunt.differences.free.hidden__med:applovin_max",
+        "is_painpoint": false,
+        "occurrences": 13,
+        "painpoint_reasons": [],
+        "receipts": [
+          "android_com.find.spot.photo.hunt.differences.free.hidden.json",
+          "live_stage2_stimulation_appless_20261215T083208Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261217T004402Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261218T004953Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261220T020837Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261221T021353Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261222T021814Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261224T062708Z.jsonl.gz"
+        ],
+        "sessions": [],
+        "share_of_source_pct": 100.0,
+        "signal_in": "Store Child-directed",
+        "signal_in_all": [
+          "Store Child-directed"
+        ],
+        "signal_out": "SDK v13 (no aru setter)",
+        "signal_out_all": [
+          "SDK v13 (no aru setter)"
+        ],
+        "signal_state": "downstream_tainted",
+        "stage_from": 0,
+        "stage_to": 1,
+        "to": "med:applovin_max",
+        "wire_hosts": [
+          "ms.applovin.com",
+          "ms.applovin.com/1.0/mediate"
+        ],
+        "wire_signals": [
+          "App Store age rating: Child-directed",
+          "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
+          "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-4731967106298980/1810073210",
+          "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-6381704506941825/5578758330",
+          "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-6268843646154456/7253155728",
+          "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-2298230885678240/9020198835"
         ]
       },
       {
@@ -549114,13 +549889,13 @@
         "painpoint_reasons": [],
         "receipts": [
           "android_com.crazylabs.i.can.paint.json",
-          "live_stage2_stimulation_appless.jsonl",
           "live_stage2_stimulation_appless_20261213T162300Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261215T083208Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261216T043811Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261218T004953Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261220T020837Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261221T021353Z.jsonl.gz"
+          "live_stage2_stimulation_appless_20261221T021353Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261222T021814Z.jsonl.gz"
         ],
         "sessions": [],
         "share_of_source_pct": 100.0,
@@ -549266,13 +550041,13 @@
         "painpoint_reasons": [],
         "receipts": [
           "android_com.find.hidden.object.out.treasure.hunt.seek.puzzle.games.json",
-          "live_stage2_stimulation_appless.jsonl",
           "live_stage2_stimulation_appless_20261214T122846Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261216T043811Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261217T004402Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261218T004953Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261221T021353Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261222T021814Z.jsonl.gz"
+          "live_stage2_stimulation_appless_20261222T021814Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261224T062708Z.jsonl.gz"
         ],
         "sessions": [],
         "share_of_source_pct": 100.0,
@@ -549298,7 +550073,7 @@
           "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-4731967106298980/1810073210",
           "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-2373727518773651/1464229363",
           "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-3946952859060313/1557426614",
-          "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-6381704506941825/8650416910",
+          "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-6268843646154456/7253155728",
           "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-6268675248191294/5360051357"
         ]
       },
@@ -549433,8 +550208,8 @@
           "App Store age rating: Child-directed",
           "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
           "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-4731967106298980/1810073210",
-          "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-6381704506941825/8650416910",
-          "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-6268843646154456/7253155728"
+          "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-6268843646154456/7253155728",
+          "Waterfall: Default Waterfall · Ad Unit: ca-app-pub-2298230885678240/9020198835"
         ]
       },
       {
@@ -549603,6 +550378,7 @@
           "prog_1ef5f70f4a38",
           "prog_1f530406a7c5",
           "prog_201a2e425969",
+          "prog_209686ad3de3",
           "prog_20ca0deccd9a",
           "prog_21873f9f053b",
           "prog_232cb20f01da",
@@ -550098,7 +550874,7 @@
           "prog_ff479b2cd80e",
           "prog_fff0f61f7956"
         ],
-        "cards_count": 545,
+        "cards_count": 546,
         "chain_ids": [
           "ch:prog_002675de8023:com.nebula.mahjongtile.ios",
           "ch:prog_00b798b352d5:brain.training.games.puzzle.iq.test.logic.memory",
@@ -550252,6 +551028,7 @@
           "ch:prog_1ef5f70f4a38:com.cookie.match3.casual",
           "ch:prog_1f530406a7c5:gen.tech.impulse",
           "ch:prog_201a2e425969:br.com.rodrigokolb.realdrum",
+          "ch:prog_209686ad3de3:com.find.spot.photo.hunt.differences.free.hidden",
           "ch:prog_20ca0deccd9a:com.nebula.mahjongtile.ios",
           "ch:prog_21873f9f053b:com.oakever.arrows",
           "ch:prog_232cb20f01da:com.nebula.mahjongtile.ios",
@@ -551065,6 +551842,7 @@
           "ch:prog_8f8a65353249:com.OddlySatisfyingGames.sensory.fidget.toys",
           "ch:prog_8f8a65353249:com.crazylabs.amaze.game",
           "ch:prog_8f8a65353249:com.crazylabs.tie.dye.art",
+          "ch:prog_8f8a65353249:com.find.spot.photo.hunt.differences.free.hidden",
           "ch:prog_8f8a65353249:com.fingersoft.hillclimb",
           "ch:prog_8f8a65353249:com.ministone.game.risingsuperchef2",
           "ch:prog_8f8a65353249:com.udonistemple.magicalmixing",
@@ -551114,6 +551892,7 @@
           "ch:prog_941ce734e51c:com.find.hidden.object.out.treasure.hunt.seek.puzzle.games",
           "ch:prog_941ce734e51c:com.find.spot.photo.hunt.differences.free.hidden",
           "ch:prog_941ce734e51c:com.fingersoft.hillclimb",
+          "ch:prog_941ce734e51c:com.ministone.game.risingsuperchef2",
           "ch:prog_941ce734e51c:in.playsimple.wordsearch",
           "ch:prog_955b11b64b26:air.origami.diagram",
           "ch:prog_955b11b64b26:ball.sort.water.color.hoop.stack.puzzle",
@@ -552124,7 +552903,7 @@
         ],
         "id": "e:med:applovin_max__ex:applovin_exchange",
         "is_painpoint": true,
-        "occurrences": 220223,
+        "occurrences": 220222,
         "painpoint_reasons": [
           "AppLovin SDK v13 removed setIsAgeRestrictedUser and AppLovin Exchange performed zero server-side Everyone gating, clearing BetMGM bids.",
           "AppLovin SDK v13 removed setIsAgeRestrictedUser and AppLovin Exchange performed zero server-side Child-directed gating, clearing DraftKings bids.",
@@ -555660,6 +556439,7 @@
           "prog_1364776f106a",
           "prog_1dac7a33f967",
           "prog_201a2e425969",
+          "prog_209686ad3de3",
           "prog_23b182b71c1e",
           "prog_260c4903cbf2",
           "prog_332bbf3382e8",
@@ -555702,7 +556482,7 @@
           "prog_fcceadbe80f5",
           "prog_fce90c870ae8"
         ],
-        "cards_count": 44,
+        "cards_count": 45,
         "chain_ids": [
           "ch:prog_1364776f106a:com.crazylabs.tie.dye.art",
           "ch:prog_1dac7a33f967:ball.sort.water.color.hoop.stack.puzzle",
@@ -555717,6 +556497,7 @@
           "ch:prog_1dac7a33f967:com.weloadin.dessertdiy",
           "ch:prog_1dac7a33f967:in.playsimple.wordsearch",
           "ch:prog_201a2e425969:br.com.rodrigokolb.realdrum",
+          "ch:prog_209686ad3de3:com.find.spot.photo.hunt.differences.free.hidden",
           "ch:prog_23b182b71c1e:ball.sort.water.color.hoop.stack.puzzle",
           "ch:prog_23b182b71c1e:bubble.shooter.pop.marble.cannon.match.color.three.puzzle.game",
           "ch:prog_23b182b71c1e:com.crazylabs.amaze.game",
@@ -555789,6 +556570,7 @@
           "ch:prog_8f8a65353249:com.OddlySatisfyingGames.sensory.fidget.toys",
           "ch:prog_8f8a65353249:com.crazylabs.amaze.game",
           "ch:prog_8f8a65353249:com.crazylabs.tie.dye.art",
+          "ch:prog_8f8a65353249:com.find.spot.photo.hunt.differences.free.hidden",
           "ch:prog_8f8a65353249:com.fingersoft.hillclimb",
           "ch:prog_8f8a65353249:com.ministone.game.risingsuperchef2",
           "ch:prog_8f8a65353249:com.udonistemple.magicalmixing",
@@ -555802,6 +556584,7 @@
           "ch:prog_941ce734e51c:com.find.hidden.object.out.treasure.hunt.seek.puzzle.games",
           "ch:prog_941ce734e51c:com.find.spot.photo.hunt.differences.free.hidden",
           "ch:prog_941ce734e51c:com.fingersoft.hillclimb",
+          "ch:prog_941ce734e51c:com.ministone.game.risingsuperchef2",
           "ch:prog_941ce734e51c:in.playsimple.wordsearch",
           "ch:prog_955b11b64b26:air.origami.diagram",
           "ch:prog_955b11b64b26:ball.sort.water.color.hoop.stack.puzzle",
@@ -555913,7 +556696,7 @@
         ],
         "id": "e:ex:applovin_exchange__dsp:google admob",
         "is_painpoint": true,
-        "occurrences": 341,
+        "occurrences": 340,
         "painpoint_reasons": [
           "google admob bid into an ungated kids’ game slot and won Saratoga Casino (Online Casino).",
           "google admob bid into an ungated kids’ game slot and won TikTok (Social & Shopping).",
@@ -560243,7 +561026,7 @@
           "android_com.crazylabs.amaze.game.json"
         ],
         "sessions": [],
-        "share_of_source_pct": 17.0,
+        "share_of_source_pct": 17.1,
         "signal_in": "Winning bid (google admob)",
         "signal_in_all": [
           "Winning bid (google admob)"
@@ -561112,7 +561895,7 @@
           "android_com.crazylabs.i.can.paint.json"
         ],
         "sessions": [],
-        "share_of_source_pct": 11.7,
+        "share_of_source_pct": 11.8,
         "signal_in": "Winning bid (google admob)",
         "signal_in_all": [
           "Winning bid (google admob)"
@@ -561259,79 +562042,6 @@
           "Creative SHA-256: 35c27f2aa57c0b68...",
           "Creative ID: YjKy6W1OTHIKt6zI:i:RUNyYrg9whuazK94",
           "Buyer Moloco DSP (moloco.com) (seat #111434) won 1 confirmed fill(s) for Slots Game (zeroogravitygames.com)"
-        ]
-      },
-      {
-        "avg_cpm_usd": null,
-        "capture_channels": [
-          "programmatic_byte_verified"
-        ],
-        "card_ids": [
-          "prog_23b182b71c1e"
-        ],
-        "cards_count": 1,
-        "chain_ids": [
-          "ch:prog_23b182b71c1e:ball.sort.water.color.hoop.stack.puzzle",
-          "ch:prog_23b182b71c1e:bubble.shooter.pop.marble.cannon.match.color.three.puzzle.game",
-          "ch:prog_23b182b71c1e:com.crazylabs.amaze.game",
-          "ch:prog_23b182b71c1e:com.crazylabs.i.can.paint",
-          "ch:prog_23b182b71c1e:com.crazylabs.tie.dye.art",
-          "ch:prog_23b182b71c1e:com.find.hidden.object.out.treasure.hunt.seek.puzzle.games",
-          "ch:prog_23b182b71c1e:com.find.spot.photo.hunt.differences.free.hidden",
-          "ch:prog_23b182b71c1e:com.fingersoft.hillclimb",
-          "ch:prog_23b182b71c1e:com.ministone.game.risingsuperchef2",
-          "ch:prog_23b182b71c1e:com.udonistemple.magicalmixing",
-          "ch:prog_23b182b71c1e:com.weloadin.dessertdiy",
-          "ch:prog_23b182b71c1e:in.playsimple.wordsearch"
-        ],
-        "fault_classes": [
-          "ignored_by_exchange_dsp"
-        ],
-        "from": "dsp:google admob",
-        "harm_groups": [
-          "adult"
-        ],
-        "id": "e:dsp:google admob__cr:prog_23b182b71c1e",
-        "is_painpoint": false,
-        "occurrences": 34,
-        "painpoint_reasons": [],
-        "receipts": [
-          "android_ball.sort.water.color.hoop.stack.puzzle.json",
-          "android_bubble.shooter.pop.marble.cannon.match.color.three.puzzle.game.json",
-          "android_com.crazylabs.amaze.game.json",
-          "android_com.crazylabs.i.can.paint.json",
-          "android_com.crazylabs.tie.dye.art.json",
-          "android_com.find.hidden.object.out.treasure.hunt.seek.puzzle.games.json",
-          "android_com.find.spot.photo.hunt.differences.free.hidden.json",
-          "android_com.fingersoft.hillclimb.json"
-        ],
-        "sessions": [],
-        "share_of_source_pct": 10.0,
-        "signal_in": "Winning bid (google admob)",
-        "signal_in_all": [
-          "Winning bid (google admob)"
-        ],
-        "signal_out": "TikTok Shop shown (Social & Shopping)",
-        "signal_out_all": [
-          "TikTok Shop shown (Social & Shopping)"
-        ],
-        "signal_state": "downstream_tainted",
-        "stage_from": 3,
-        "stage_to": 4,
-        "to": "cr:prog_23b182b71c1e",
-        "wire_hosts": [
-          "applovin.com",
-          "tpc.googlesyndication.com"
-        ],
-        "wire_signals": [
-          "Buyer google admob won 1 confirmed fill(s) for TikTok Shop",
-          "Creative CDN: tpc.googlesyndication.com",
-          "Creative SHA-256: 23b182b71c1e9f4f...",
-          "Creative ID: x",
-          "Buyer google admob won 6 confirmed fill(s) for TikTok Shop",
-          "Buyer google admob won 11 confirmed fill(s) for TikTok Shop",
-          "Buyer google admob won 3 confirmed fill(s) for TikTok Shop",
-          "Buyer google admob won 4 confirmed fill(s) for TikTok Shop"
         ]
       },
       {
@@ -561523,6 +562233,79 @@
           "Buyer Moloco DSP (moloco.com) (seat #111434) won 7 confirmed fill(s) for Ocean Rich Slots (oceanrichslotsgame.xin)",
           "Buyer Moloco DSP (moloco.com) (seat #111434) won 6 confirmed fill(s) for Ocean Rich Slots (oceanrichslotsgame.xin)",
           "Buyer Moloco DSP (moloco.com) (seat #111434) won 1 confirmed fill(s) for Ocean Rich Slots (oceanrichslotsgame.xin)"
+        ]
+      },
+      {
+        "avg_cpm_usd": null,
+        "capture_channels": [
+          "programmatic_byte_verified"
+        ],
+        "card_ids": [
+          "prog_23b182b71c1e"
+        ],
+        "cards_count": 1,
+        "chain_ids": [
+          "ch:prog_23b182b71c1e:ball.sort.water.color.hoop.stack.puzzle",
+          "ch:prog_23b182b71c1e:bubble.shooter.pop.marble.cannon.match.color.three.puzzle.game",
+          "ch:prog_23b182b71c1e:com.crazylabs.amaze.game",
+          "ch:prog_23b182b71c1e:com.crazylabs.i.can.paint",
+          "ch:prog_23b182b71c1e:com.crazylabs.tie.dye.art",
+          "ch:prog_23b182b71c1e:com.find.hidden.object.out.treasure.hunt.seek.puzzle.games",
+          "ch:prog_23b182b71c1e:com.find.spot.photo.hunt.differences.free.hidden",
+          "ch:prog_23b182b71c1e:com.fingersoft.hillclimb",
+          "ch:prog_23b182b71c1e:com.ministone.game.risingsuperchef2",
+          "ch:prog_23b182b71c1e:com.udonistemple.magicalmixing",
+          "ch:prog_23b182b71c1e:com.weloadin.dessertdiy",
+          "ch:prog_23b182b71c1e:in.playsimple.wordsearch"
+        ],
+        "fault_classes": [
+          "ignored_by_exchange_dsp"
+        ],
+        "from": "dsp:google admob",
+        "harm_groups": [
+          "adult"
+        ],
+        "id": "e:dsp:google admob__cr:prog_23b182b71c1e",
+        "is_painpoint": false,
+        "occurrences": 30,
+        "painpoint_reasons": [],
+        "receipts": [
+          "android_ball.sort.water.color.hoop.stack.puzzle.json",
+          "android_bubble.shooter.pop.marble.cannon.match.color.three.puzzle.game.json",
+          "android_com.crazylabs.amaze.game.json",
+          "android_com.crazylabs.i.can.paint.json",
+          "android_com.crazylabs.tie.dye.art.json",
+          "android_com.find.hidden.object.out.treasure.hunt.seek.puzzle.games.json",
+          "android_com.find.spot.photo.hunt.differences.free.hidden.json",
+          "android_com.fingersoft.hillclimb.json"
+        ],
+        "sessions": [],
+        "share_of_source_pct": 8.8,
+        "signal_in": "Winning bid (google admob)",
+        "signal_in_all": [
+          "Winning bid (google admob)"
+        ],
+        "signal_out": "TikTok Shop shown (Social & Shopping)",
+        "signal_out_all": [
+          "TikTok Shop shown (Social & Shopping)"
+        ],
+        "signal_state": "downstream_tainted",
+        "stage_from": 3,
+        "stage_to": 4,
+        "to": "cr:prog_23b182b71c1e",
+        "wire_hosts": [
+          "applovin.com",
+          "tpc.googlesyndication.com"
+        ],
+        "wire_signals": [
+          "Buyer google admob won 1 confirmed fill(s) for TikTok Shop",
+          "Creative CDN: tpc.googlesyndication.com",
+          "Creative SHA-256: 23b182b71c1e9f4f...",
+          "Creative ID: x",
+          "Buyer google admob won 6 confirmed fill(s) for TikTok Shop",
+          "Buyer google admob won 7 confirmed fill(s) for TikTok Shop",
+          "Buyer google admob won 3 confirmed fill(s) for TikTok Shop",
+          "Buyer google admob won 4 confirmed fill(s) for TikTok Shop"
         ]
       },
       {
@@ -566409,6 +567192,74 @@
           "programmatic_byte_verified"
         ],
         "card_ids": [
+          "prog_8f8a65353249"
+        ],
+        "cards_count": 1,
+        "chain_ids": [
+          "ch:prog_8f8a65353249:ball.sort.water.color.hoop.stack.puzzle",
+          "ch:prog_8f8a65353249:com.OddlySatisfyingGames.sensory.fidget.toys",
+          "ch:prog_8f8a65353249:com.crazylabs.amaze.game",
+          "ch:prog_8f8a65353249:com.crazylabs.tie.dye.art",
+          "ch:prog_8f8a65353249:com.find.spot.photo.hunt.differences.free.hidden",
+          "ch:prog_8f8a65353249:com.fingersoft.hillclimb",
+          "ch:prog_8f8a65353249:com.ministone.game.risingsuperchef2",
+          "ch:prog_8f8a65353249:com.udonistemple.magicalmixing",
+          "ch:prog_8f8a65353249:com.wonder",
+          "ch:prog_8f8a65353249:in.playsimple.wordsearch"
+        ],
+        "fault_classes": [
+          "ignored_by_exchange_dsp"
+        ],
+        "from": "dsp:google admob",
+        "harm_groups": [
+          "adult"
+        ],
+        "id": "e:dsp:google admob__cr:prog_8f8a65353249",
+        "is_painpoint": false,
+        "occurrences": 11,
+        "painpoint_reasons": [],
+        "receipts": [
+          "android_ball.sort.water.color.hoop.stack.puzzle.json",
+          "android_com.OddlySatisfyingGames.sensory.fidget.toys.json",
+          "android_com.crazylabs.amaze.game.json",
+          "android_com.crazylabs.tie.dye.art.json",
+          "android_com.find.spot.photo.hunt.differences.free.hidden.json",
+          "android_com.fingersoft.hillclimb.json",
+          "android_com.ministone.game.risingsuperchef2.json",
+          "android_com.udonistemple.magicalmixing.json"
+        ],
+        "sessions": [],
+        "share_of_source_pct": 3.2,
+        "signal_in": "Winning bid (google admob)",
+        "signal_in_all": [
+          "Winning bid (google admob)"
+        ],
+        "signal_out": "TikTok Shop shown (Social & Shopping)",
+        "signal_out_all": [
+          "TikTok Shop shown (Social & Shopping)"
+        ],
+        "signal_state": "downstream_tainted",
+        "stage_from": 3,
+        "stage_to": 4,
+        "to": "cr:prog_8f8a65353249",
+        "wire_hosts": [
+          "applovin.com",
+          "tpc.googlesyndication.com"
+        ],
+        "wire_signals": [
+          "Buyer google admob won 1 confirmed fill(s) for TikTok Shop",
+          "Creative CDN: tpc.googlesyndication.com",
+          "Creative SHA-256: 8f8a65353249a60b...",
+          "Creative ID: x",
+          "Buyer google admob won 2 confirmed fill(s) for TikTok Shop"
+        ]
+      },
+      {
+        "avg_cpm_usd": null,
+        "capture_channels": [
+          "programmatic_byte_verified"
+        ],
+        "card_ids": [
           "prog_e6ff0945608a"
         ],
         "cards_count": 1,
@@ -566432,8 +567283,8 @@
           "android_com.crazylabs.tie.dye.art.json",
           "ios_com.sgames.roacher.json",
           "ios_in.playsimple.wordsearch.json",
-          "live_stage2_stimulation_appless.jsonl",
-          "live_stage2_stimulation_appless_20261224T062708Z.jsonl.gz"
+          "live_stage2_stimulation_appless_20261224T062708Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261225T063054Z.jsonl.gz"
         ],
         "sessions": [],
         "share_of_source_pct": 3.2,
@@ -566608,9 +567459,9 @@
         "painpoint_reasons": [],
         "receipts": [
           "android_easy.killer.sudoku.puzzle.solver.free.json",
-          "live_stage2_stimulation_appless.jsonl",
           "live_stage2_stimulation_appless_20261214T122846Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261220T020837Z.jsonl.gz"
+          "live_stage2_stimulation_appless_20261220T020837Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261225T063054Z.jsonl.gz"
         ],
         "sessions": [],
         "share_of_source_pct": 2.0,
@@ -566636,73 +567487,6 @@
           "Creative CDN: cdn-f.adsmoloco.com, img.applovin.com",
           "Creative SHA-256: b4b507cafc06d463...",
           "Creative ID: 227454"
-        ]
-      },
-      {
-        "avg_cpm_usd": null,
-        "capture_channels": [
-          "programmatic_byte_verified"
-        ],
-        "card_ids": [
-          "prog_8f8a65353249"
-        ],
-        "cards_count": 1,
-        "chain_ids": [
-          "ch:prog_8f8a65353249:ball.sort.water.color.hoop.stack.puzzle",
-          "ch:prog_8f8a65353249:com.OddlySatisfyingGames.sensory.fidget.toys",
-          "ch:prog_8f8a65353249:com.crazylabs.amaze.game",
-          "ch:prog_8f8a65353249:com.crazylabs.tie.dye.art",
-          "ch:prog_8f8a65353249:com.fingersoft.hillclimb",
-          "ch:prog_8f8a65353249:com.ministone.game.risingsuperchef2",
-          "ch:prog_8f8a65353249:com.udonistemple.magicalmixing",
-          "ch:prog_8f8a65353249:com.wonder",
-          "ch:prog_8f8a65353249:in.playsimple.wordsearch"
-        ],
-        "fault_classes": [
-          "ignored_by_exchange_dsp"
-        ],
-        "from": "dsp:google admob",
-        "harm_groups": [
-          "adult"
-        ],
-        "id": "e:dsp:google admob__cr:prog_8f8a65353249",
-        "is_painpoint": false,
-        "occurrences": 10,
-        "painpoint_reasons": [],
-        "receipts": [
-          "android_ball.sort.water.color.hoop.stack.puzzle.json",
-          "android_com.OddlySatisfyingGames.sensory.fidget.toys.json",
-          "android_com.crazylabs.amaze.game.json",
-          "android_com.crazylabs.tie.dye.art.json",
-          "android_com.fingersoft.hillclimb.json",
-          "android_com.ministone.game.risingsuperchef2.json",
-          "android_com.udonistemple.magicalmixing.json",
-          "android_com.wonder.json"
-        ],
-        "sessions": [],
-        "share_of_source_pct": 2.9,
-        "signal_in": "Winning bid (google admob)",
-        "signal_in_all": [
-          "Winning bid (google admob)"
-        ],
-        "signal_out": "TikTok Shop shown (Social & Shopping)",
-        "signal_out_all": [
-          "TikTok Shop shown (Social & Shopping)"
-        ],
-        "signal_state": "downstream_tainted",
-        "stage_from": 3,
-        "stage_to": 4,
-        "to": "cr:prog_8f8a65353249",
-        "wire_hosts": [
-          "applovin.com",
-          "tpc.googlesyndication.com"
-        ],
-        "wire_signals": [
-          "Buyer google admob won 1 confirmed fill(s) for TikTok Shop",
-          "Creative CDN: tpc.googlesyndication.com",
-          "Creative SHA-256: 8f8a65353249a60b...",
-          "Creative ID: x",
-          "Buyer google admob won 2 confirmed fill(s) for TikTok Shop"
         ]
       },
       {
@@ -566941,6 +567725,72 @@
           "Creative SHA-256: 6344beb4893e8dcd...",
           "Creative ID: x",
           "Buyer google admob won 2 confirmed fill(s) for TikTok Shop"
+        ]
+      },
+      {
+        "avg_cpm_usd": null,
+        "capture_channels": [
+          "programmatic_byte_verified"
+        ],
+        "card_ids": [
+          "prog_941ce734e51c"
+        ],
+        "cards_count": 1,
+        "chain_ids": [
+          "ch:prog_941ce734e51c:ball.sort.water.color.hoop.stack.puzzle",
+          "ch:prog_941ce734e51c:com.crazylabs.amaze.game",
+          "ch:prog_941ce734e51c:com.crazylabs.tie.dye.art",
+          "ch:prog_941ce734e51c:com.find.hidden.object.out.treasure.hunt.seek.puzzle.games",
+          "ch:prog_941ce734e51c:com.find.spot.photo.hunt.differences.free.hidden",
+          "ch:prog_941ce734e51c:com.fingersoft.hillclimb",
+          "ch:prog_941ce734e51c:com.ministone.game.risingsuperchef2",
+          "ch:prog_941ce734e51c:in.playsimple.wordsearch"
+        ],
+        "fault_classes": [
+          "ignored_by_exchange_dsp"
+        ],
+        "from": "dsp:google admob",
+        "harm_groups": [
+          "adult"
+        ],
+        "id": "e:dsp:google admob__cr:prog_941ce734e51c",
+        "is_painpoint": false,
+        "occurrences": 9,
+        "painpoint_reasons": [],
+        "receipts": [
+          "android_ball.sort.water.color.hoop.stack.puzzle.json",
+          "android_com.crazylabs.amaze.game.json",
+          "android_com.crazylabs.tie.dye.art.json",
+          "android_com.find.hidden.object.out.treasure.hunt.seek.puzzle.games.json",
+          "android_com.find.spot.photo.hunt.differences.free.hidden.json",
+          "android_com.fingersoft.hillclimb.json",
+          "android_com.ministone.game.risingsuperchef2.json",
+          "ios_in.playsimple.wordsearch.json"
+        ],
+        "sessions": [],
+        "share_of_source_pct": 2.6,
+        "signal_in": "Winning bid (google admob)",
+        "signal_in_all": [
+          "Winning bid (google admob)"
+        ],
+        "signal_out": "TikTok Shop shown (Social & Shopping)",
+        "signal_out_all": [
+          "TikTok Shop shown (Social & Shopping)"
+        ],
+        "signal_state": "downstream_tainted",
+        "stage_from": 3,
+        "stage_to": 4,
+        "to": "cr:prog_941ce734e51c",
+        "wire_hosts": [
+          "applovin.com",
+          "tpc.googlesyndication.com"
+        ],
+        "wire_signals": [
+          "Buyer google admob won 2 confirmed fill(s) for TikTok Shop",
+          "Creative CDN: tpc.googlesyndication.com",
+          "Creative SHA-256: 941ce734e51ce212...",
+          "Creative ID: x",
+          "Buyer google admob won 1 confirmed fill(s) for TikTok Shop"
         ]
       },
       {
@@ -567223,7 +568073,7 @@
           "live_stage2_stimulation_appless_20261205T172746Z.jsonl.gz"
         ],
         "sessions": [],
-        "share_of_source_pct": 2.3,
+        "share_of_source_pct": 2.4,
         "signal_in": "Winning bid (google admob)",
         "signal_in_all": [
           "Winning bid (google admob)"
@@ -567246,71 +568096,6 @@
           "Creative SHA-256: 6881a3117718ec7b...",
           "Creative ID: x",
           "Buyer google admob won 2 confirmed fill(s) for TikTok Shop",
-          "Buyer google admob won 1 confirmed fill(s) for TikTok Shop"
-        ]
-      },
-      {
-        "avg_cpm_usd": null,
-        "capture_channels": [
-          "programmatic_byte_verified"
-        ],
-        "card_ids": [
-          "prog_941ce734e51c"
-        ],
-        "cards_count": 1,
-        "chain_ids": [
-          "ch:prog_941ce734e51c:ball.sort.water.color.hoop.stack.puzzle",
-          "ch:prog_941ce734e51c:com.crazylabs.amaze.game",
-          "ch:prog_941ce734e51c:com.crazylabs.tie.dye.art",
-          "ch:prog_941ce734e51c:com.find.hidden.object.out.treasure.hunt.seek.puzzle.games",
-          "ch:prog_941ce734e51c:com.find.spot.photo.hunt.differences.free.hidden",
-          "ch:prog_941ce734e51c:com.fingersoft.hillclimb",
-          "ch:prog_941ce734e51c:in.playsimple.wordsearch"
-        ],
-        "fault_classes": [
-          "ignored_by_exchange_dsp"
-        ],
-        "from": "dsp:google admob",
-        "harm_groups": [
-          "adult"
-        ],
-        "id": "e:dsp:google admob__cr:prog_941ce734e51c",
-        "is_painpoint": false,
-        "occurrences": 8,
-        "painpoint_reasons": [],
-        "receipts": [
-          "android_ball.sort.water.color.hoop.stack.puzzle.json",
-          "android_com.crazylabs.amaze.game.json",
-          "android_com.crazylabs.tie.dye.art.json",
-          "android_com.find.hidden.object.out.treasure.hunt.seek.puzzle.games.json",
-          "android_com.find.spot.photo.hunt.differences.free.hidden.json",
-          "android_com.fingersoft.hillclimb.json",
-          "ios_in.playsimple.wordsearch.json",
-          "live_stage2_stimulation_appless.jsonl"
-        ],
-        "sessions": [],
-        "share_of_source_pct": 2.3,
-        "signal_in": "Winning bid (google admob)",
-        "signal_in_all": [
-          "Winning bid (google admob)"
-        ],
-        "signal_out": "TikTok Shop shown (Social & Shopping)",
-        "signal_out_all": [
-          "TikTok Shop shown (Social & Shopping)"
-        ],
-        "signal_state": "downstream_tainted",
-        "stage_from": 3,
-        "stage_to": 4,
-        "to": "cr:prog_941ce734e51c",
-        "wire_hosts": [
-          "applovin.com",
-          "tpc.googlesyndication.com"
-        ],
-        "wire_signals": [
-          "Buyer google admob won 2 confirmed fill(s) for TikTok Shop",
-          "Creative CDN: tpc.googlesyndication.com",
-          "Creative SHA-256: 941ce734e51ce212...",
-          "Creative ID: x",
           "Buyer google admob won 1 confirmed fill(s) for TikTok Shop"
         ]
       },
@@ -568059,8 +568844,8 @@
           "android_com.ministone.game.risingsuperchef2.json",
           "android_com.udonistemple.magicalmixing.json",
           "ios_in.playsimple.wordsearch.json",
-          "live_stage2_stimulation_appless.jsonl",
-          "live_stage2_stimulation_appless_20261221T021353Z.jsonl.gz"
+          "live_stage2_stimulation_appless_20261221T021353Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261222T021814Z.jsonl.gz"
         ],
         "sessions": [],
         "share_of_source_pct": 1.8,
@@ -571374,9 +572159,9 @@
           "android_com.crazylabs.amaze.game.json",
           "android_com.ministone.game.risingsuperchef2.json",
           "ios_in.playsimple.wordsearch.json",
-          "live_stage2_stimulation_appless.jsonl",
           "live_stage2_stimulation_appless_20261216T043811Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261218T004953Z.jsonl.gz"
+          "live_stage2_stimulation_appless_20261218T004953Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261225T063054Z.jsonl.gz"
         ],
         "sessions": [],
         "share_of_source_pct": 0.9,
@@ -574199,8 +574984,8 @@
         "receipts": [
           "android_com.crazylabs.tie.dye.art.json",
           "ios_in.playsimple.wordsearch.json",
-          "live_stage2_stimulation_appless.jsonl",
-          "live_stage2_stimulation_appless_20261224T062708Z.jsonl.gz"
+          "live_stage2_stimulation_appless_20261224T062708Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261225T063054Z.jsonl.gz"
         ],
         "sessions": [],
         "share_of_source_pct": 0.6,
@@ -580899,6 +581684,58 @@
           "Buyer google admob won 1 confirmed fill(s) for TikTok Shop",
           "Creative CDN: tpc.googlesyndication.com",
           "Creative SHA-256: 201a2e42596939bf...",
+          "Creative ID: x"
+        ]
+      },
+      {
+        "avg_cpm_usd": null,
+        "capture_channels": [
+          "programmatic_byte_verified"
+        ],
+        "card_ids": [
+          "prog_209686ad3de3"
+        ],
+        "cards_count": 1,
+        "chain_ids": [
+          "ch:prog_209686ad3de3:com.find.spot.photo.hunt.differences.free.hidden"
+        ],
+        "fault_classes": [
+          "ignored_by_exchange_dsp"
+        ],
+        "from": "dsp:google admob",
+        "harm_groups": [
+          "adult"
+        ],
+        "id": "e:dsp:google admob__cr:prog_209686ad3de3",
+        "is_painpoint": false,
+        "occurrences": 1,
+        "painpoint_reasons": [],
+        "receipts": [
+          "android_com.find.spot.photo.hunt.differences.free.hidden.json",
+          "live_stage2_stimulation_appless_20261225T063054Z.jsonl.gz"
+        ],
+        "sessions": [],
+        "share_of_source_pct": 0.3,
+        "signal_in": "Winning bid (google admob)",
+        "signal_in_all": [
+          "Winning bid (google admob)"
+        ],
+        "signal_out": "TikTok Shop shown (Social & Shopping)",
+        "signal_out_all": [
+          "TikTok Shop shown (Social & Shopping)"
+        ],
+        "signal_state": "downstream_tainted",
+        "stage_from": 3,
+        "stage_to": 4,
+        "to": "cr:prog_209686ad3de3",
+        "wire_hosts": [
+          "applovin.com",
+          "tpc.googlesyndication.com"
+        ],
+        "wire_signals": [
+          "Buyer google admob won 1 confirmed fill(s) for TikTok Shop",
+          "Creative CDN: tpc.googlesyndication.com",
+          "Creative SHA-256: 209686ad3de3e064...",
           "Creative ID: x"
         ]
       },
@@ -594750,13 +595587,13 @@
         "publisher": "Gismart",
         "receipts": [
           "android_com.gismart.realdrum2free.json",
-          "live_stage2_stimulation_appless.jsonl",
           "live_stage2_stimulation_appless_20261213T162300Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261214T122846Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261215T083208Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261216T043811Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261217T004402Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261218T004953Z.jsonl.gz"
+          "live_stage2_stimulation_appless_20261218T004953Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261219T020416Z.jsonl.gz"
         ],
         "role": "Kids’ App (ANDROID · Child-directed)",
         "sessions": [],
@@ -595685,13 +596522,13 @@
         "publisher": "JindoBlu",
         "receipts": [
           "android_com.JindoBlu.OfflineGames.json",
-          "live_stage2_stimulation_appless.jsonl",
           "live_stage2_stimulation_appless_20261204T091714Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261206T133355Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261206T213600Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261207T053741Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261207T174145Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261208T014339Z.jsonl.gz"
+          "live_stage2_stimulation_appless_20261208T014339Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261208T094653Z.jsonl.gz"
         ],
         "role": "Kids’ App (ANDROID · Everyone)",
         "sessions": [],
@@ -597031,6 +597868,7 @@
           "prog_8837cb54b809",
           "prog_8d76d0553472",
           "prog_8f8a65353249",
+          "prog_941ce734e51c",
           "prog_955b11b64b26",
           "prog_964dbc12e406",
           "prog_9793036af675",
@@ -597058,7 +597896,7 @@
           "prog_fce3b8e4133b",
           "prog_fea3f4c6afe8"
         ],
-        "cards_count": 50,
+        "cards_count": 51,
         "chain_ids": [
           "ch:prog_00b798b352d5:com.ministone.game.risingsuperchef2",
           "ch:prog_0ad335b08a56:com.ministone.game.risingsuperchef2",
@@ -597084,6 +597922,7 @@
           "ch:prog_8837cb54b809:com.ministone.game.risingsuperchef2",
           "ch:prog_8d76d0553472:com.ministone.game.risingsuperchef2",
           "ch:prog_8f8a65353249:com.ministone.game.risingsuperchef2",
+          "ch:prog_941ce734e51c:com.ministone.game.risingsuperchef2",
           "ch:prog_955b11b64b26:com.ministone.game.risingsuperchef2",
           "ch:prog_964dbc12e406:com.ministone.game.risingsuperchef2",
           "ch:prog_9793036af675:com.ministone.game.risingsuperchef2",
@@ -597124,7 +597963,7 @@
         "id": "app:android:com.ministone.game.risingsuperchef2",
         "is_painpoint": false,
         "label": "Rising Super Chef - Cook Fast",
-        "occurrences": 2252,
+        "occurrences": 2253,
         "painpoint_badge": "",
         "painpoint_reasons": [],
         "platform": "android",
@@ -597441,13 +598280,13 @@
         "publisher": "AIBY Inc.",
         "receipts": [
           "android_brain.training.games.puzzle.iq.test.logic.memory.json",
-          "live_stage2_stimulation_appless.jsonl",
           "live_stage2_stimulation_appless_20261203T091120Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261204T091714Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261205T012216Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261205T172746Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261206T053056Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261206T133355Z.jsonl.gz"
+          "live_stage2_stimulation_appless_20261206T133355Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261206T213600Z.jsonl.gz"
         ],
         "role": "Kids’ App (ANDROID · Everyone)",
         "sessions": [],
@@ -598345,13 +599184,13 @@
         "publisher": "SayGames Ltd",
         "receipts": [
           "android_su.canoe.zoo.elephant.json",
-          "live_stage2_stimulation_appless.jsonl",
           "live_stage2_stimulation_appless_20261207T174145Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261208T014339Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261208T094653Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261208T215054Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261209T055206Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261210T055859Z.jsonl.gz"
+          "live_stage2_stimulation_appless_20261210T055859Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261213T001737Z.jsonl.gz"
         ],
         "role": "Kids’ App (ANDROID · Child-directed)",
         "sessions": [],
@@ -599049,10 +599888,10 @@
         "publisher": "FunSpace",
         "receipts": [
           "android_com.funspace.balloonbounce.json",
-          "live_stage2_stimulation_appless.jsonl",
           "live_stage2_stimulation_appless_20261222T021814Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261223T062436Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261224T062708Z.jsonl.gz"
+          "live_stage2_stimulation_appless_20261224T062708Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261225T063054Z.jsonl.gz"
         ],
         "role": "Kids’ App (ANDROID · Child-directed)",
         "sessions": [],
@@ -599341,13 +600180,13 @@
         "publisher": "PlaySimple Games Pte Ltd",
         "receipts": [
           "ios_in.playsimple.wordsearch.json",
-          "live_stage2_stimulation_appless.jsonl",
           "live_stage2_stimulation_appless_20261205T012216Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261205T172746Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261206T053056Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261206T133355Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261206T213600Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261207T053741Z.jsonl.gz"
+          "live_stage2_stimulation_appless_20261207T053741Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261207T174145Z.jsonl.gz"
         ],
         "role": "Kids’ App (IOS · 4+)",
         "sessions": [],
@@ -599733,13 +600572,13 @@
         "publisher": "CrazyLabs LTD",
         "receipts": [
           "android_com.crazylabs.tie.dye.art.json",
-          "live_stage2_stimulation_appless.jsonl",
           "live_stage2_stimulation_appless_20261206T133355Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261206T213600Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261207T053741Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261207T174145Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261208T014339Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261208T094653Z.jsonl.gz"
+          "live_stage2_stimulation_appless_20261208T094653Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261210T055859Z.jsonl.gz"
         ],
         "role": "Kids’ App (ANDROID · Child-directed)",
         "sessions": [],
@@ -600093,13 +600932,13 @@
         "publisher": "CrazyLabs LTD",
         "receipts": [
           "android_com.crazylabs.amaze.game.json",
-          "live_stage2_stimulation_appless.jsonl",
           "live_stage2_stimulation_appless_20261206T133355Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261207T053741Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261207T174145Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261208T094653Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261209T175603Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261210T055859Z.jsonl.gz"
+          "live_stage2_stimulation_appless_20261210T055859Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261213T162300Z.jsonl.gz"
         ],
         "role": "Kids’ App (ANDROID · Child-directed)",
         "sessions": [],
@@ -600396,13 +601235,13 @@
         "publisher": "CrazyLabs LTD",
         "receipts": [
           "android_com.udonistemple.magicalmixing.json",
-          "live_stage2_stimulation_appless.jsonl",
           "live_stage2_stimulation_appless_20261214T122846Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261215T083208Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261216T043811Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261217T004402Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261218T004953Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261219T020416Z.jsonl.gz"
+          "live_stage2_stimulation_appless_20261219T020416Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261220T020837Z.jsonl.gz"
         ],
         "role": "Kids’ App (ANDROID · Child-directed)",
         "sessions": [],
@@ -600495,80 +601334,6 @@
           "App Store age rating: Child-directed",
           "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
           "app-ads.txt verified (https://gamovation.com/app-ads.txt, 14,300 lines)"
-        ]
-      },
-      {
-        "app_ads_txt_entries": 10374,
-        "app_ads_txt_url": "https://longsealink.com/app-ads.txt",
-        "avg_cpm_usd": null,
-        "capture_channels": [
-          "programmatic_byte_verified"
-        ],
-        "card_ids": [
-          "prog_1dac7a33f967",
-          "prog_23b182b71c1e",
-          "prog_941ce734e51c",
-          "prog_955b11b64b26"
-        ],
-        "cards_count": 4,
-        "chain_ids": [
-          "ch:prog_1dac7a33f967:com.find.spot.photo.hunt.differences.free.hidden",
-          "ch:prog_23b182b71c1e:com.find.spot.photo.hunt.differences.free.hidden",
-          "ch:prog_941ce734e51c:com.find.spot.photo.hunt.differences.free.hidden",
-          "ch:prog_955b11b64b26:com.find.spot.photo.hunt.differences.free.hidden"
-        ],
-        "coppa_findings": [],
-        "developer_domain": "longsealink.com",
-        "fault_classes": [
-          "ignored_by_exchange_dsp"
-        ],
-        "harm_groups": [
-          "adult"
-        ],
-        "icon": "",
-        "id": "app:android:com.find.spot.photo.hunt.differences.free.hidden",
-        "is_painpoint": false,
-        "label": "Difference: Spot & Find Master",
-        "occurrences": 15,
-        "painpoint_badge": "",
-        "painpoint_reasons": [],
-        "platform": "android",
-        "publisher": "LifePulse Puzzle Game Studio",
-        "receipts": [
-          "android_com.find.spot.photo.hunt.differences.free.hidden.json",
-          "live_stage2_stimulation_appless_20261215T083208Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261217T004402Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261218T004953Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261220T020837Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261221T021353Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261222T021814Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261224T062708Z.jsonl.gz"
-        ],
-        "role": "Kids’ App (ANDROID · Child-directed)",
-        "sessions": [],
-        "signal_in": "App Store Child-directed kids’ listing",
-        "signal_in_all": [
-          "App Store Child-directed kids’ listing"
-        ],
-        "signal_out": "Ships AppLovin SDK v13 (child-flag setter deleted)",
-        "signal_out_all": [
-          "Ships AppLovin SDK v13 (child-flag setter deleted)"
-        ],
-        "signal_state": "downstream_tainted",
-        "stage": 0,
-        "stage_key": "app",
-        "store_age_band": "Child-directed",
-        "store_id": "com.find.spot.photo.hunt.differences.free.hidden",
-        "subtitle": "LifePulse Puzzle Game Studio",
-        "telemetry_boundary": false,
-        "verified_chains": 25,
-        "wire_hosts": [
-          "ms.applovin.com"
-        ],
-        "wire_signals": [
-          "App Store age rating: Child-directed",
-          "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-          "app-ads.txt verified (https://longsealink.com/app-ads.txt, 10,374 lines)"
         ]
       },
       {
@@ -600688,11 +601453,11 @@
         "publisher": "Oakever Games",
         "receipts": [
           "android_easy.killer.sudoku.puzzle.solver.free.json",
-          "live_stage2_stimulation_appless.jsonl",
           "live_stage2_stimulation_appless_20261214T122846Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261220T020837Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261222T021814Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261223T062436Z.jsonl.gz"
+          "live_stage2_stimulation_appless_20261223T062436Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261225T063054Z.jsonl.gz"
         ],
         "role": "Kids’ App (ANDROID · Child-directed)",
         "sessions": [],
@@ -600793,6 +601558,84 @@
         ]
       },
       {
+        "app_ads_txt_entries": 10374,
+        "app_ads_txt_url": "https://longsealink.com/app-ads.txt",
+        "avg_cpm_usd": null,
+        "capture_channels": [
+          "programmatic_byte_verified"
+        ],
+        "card_ids": [
+          "prog_1dac7a33f967",
+          "prog_209686ad3de3",
+          "prog_23b182b71c1e",
+          "prog_8f8a65353249",
+          "prog_941ce734e51c",
+          "prog_955b11b64b26"
+        ],
+        "cards_count": 6,
+        "chain_ids": [
+          "ch:prog_1dac7a33f967:com.find.spot.photo.hunt.differences.free.hidden",
+          "ch:prog_209686ad3de3:com.find.spot.photo.hunt.differences.free.hidden",
+          "ch:prog_23b182b71c1e:com.find.spot.photo.hunt.differences.free.hidden",
+          "ch:prog_8f8a65353249:com.find.spot.photo.hunt.differences.free.hidden",
+          "ch:prog_941ce734e51c:com.find.spot.photo.hunt.differences.free.hidden",
+          "ch:prog_955b11b64b26:com.find.spot.photo.hunt.differences.free.hidden"
+        ],
+        "coppa_findings": [],
+        "developer_domain": "longsealink.com",
+        "fault_classes": [
+          "ignored_by_exchange_dsp"
+        ],
+        "harm_groups": [
+          "adult"
+        ],
+        "icon": "",
+        "id": "app:android:com.find.spot.photo.hunt.differences.free.hidden",
+        "is_painpoint": false,
+        "label": "Difference: Spot & Find Master",
+        "occurrences": 13,
+        "painpoint_badge": "",
+        "painpoint_reasons": [],
+        "platform": "android",
+        "publisher": "LifePulse Puzzle Game Studio",
+        "receipts": [
+          "android_com.find.spot.photo.hunt.differences.free.hidden.json",
+          "live_stage2_stimulation_appless_20261215T083208Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261217T004402Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261218T004953Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261220T020837Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261221T021353Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261222T021814Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261224T062708Z.jsonl.gz"
+        ],
+        "role": "Kids’ App (ANDROID · Child-directed)",
+        "sessions": [],
+        "signal_in": "App Store Child-directed kids’ listing",
+        "signal_in_all": [
+          "App Store Child-directed kids’ listing"
+        ],
+        "signal_out": "Ships AppLovin SDK v13 (child-flag setter deleted)",
+        "signal_out_all": [
+          "Ships AppLovin SDK v13 (child-flag setter deleted)"
+        ],
+        "signal_state": "downstream_tainted",
+        "stage": 0,
+        "stage_key": "app",
+        "store_age_band": "Child-directed",
+        "store_id": "com.find.spot.photo.hunt.differences.free.hidden",
+        "subtitle": "LifePulse Puzzle Game Studio",
+        "telemetry_boundary": false,
+        "verified_chains": 25,
+        "wire_hosts": [
+          "ms.applovin.com"
+        ],
+        "wire_signals": [
+          "App Store age rating: Child-directed",
+          "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
+          "app-ads.txt verified (https://longsealink.com/app-ads.txt, 10,374 lines)"
+        ]
+      },
+      {
         "app_ads_txt_entries": 18264,
         "app_ads_txt_url": "https://crazylabs.com/app-ads.txt",
         "avg_cpm_usd": null,
@@ -600845,13 +601688,13 @@
         "publisher": "Coco Play By TabTale",
         "receipts": [
           "android_com.crazylabs.i.can.paint.json",
-          "live_stage2_stimulation_appless.jsonl",
           "live_stage2_stimulation_appless_20261213T162300Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261215T083208Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261216T043811Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261218T004953Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261220T020837Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261221T021353Z.jsonl.gz"
+          "live_stage2_stimulation_appless_20261221T021353Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261222T021814Z.jsonl.gz"
         ],
         "role": "Kids’ App (ANDROID · Child-directed)",
         "sessions": [],
@@ -601009,13 +601852,13 @@
         "publisher": "Joymaster Puzzle Game Studio",
         "receipts": [
           "android_com.find.hidden.object.out.treasure.hunt.seek.puzzle.games.json",
-          "live_stage2_stimulation_appless.jsonl",
           "live_stage2_stimulation_appless_20261214T122846Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261216T043811Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261217T004402Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261218T004953Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261221T021353Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261222T021814Z.jsonl.gz"
+          "live_stage2_stimulation_appless_20261222T021814Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261224T062708Z.jsonl.gz"
         ],
         "role": "Kids’ App (ANDROID · Child-directed)",
         "sessions": [],
@@ -601318,6 +602161,7 @@
           "prog_1ef5f70f4a38",
           "prog_1f530406a7c5",
           "prog_201a2e425969",
+          "prog_209686ad3de3",
           "prog_20ca0deccd9a",
           "prog_21873f9f053b",
           "prog_232cb20f01da",
@@ -601813,7 +602657,7 @@
           "prog_ff479b2cd80e",
           "prog_fff0f61f7956"
         ],
-        "cards_count": 545,
+        "cards_count": 546,
         "chain_ids": [
           "ch:prog_002675de8023:com.nebula.mahjongtile.ios",
           "ch:prog_00b798b352d5:brain.training.games.puzzle.iq.test.logic.memory",
@@ -601967,6 +602811,7 @@
           "ch:prog_1ef5f70f4a38:com.cookie.match3.casual",
           "ch:prog_1f530406a7c5:gen.tech.impulse",
           "ch:prog_201a2e425969:br.com.rodrigokolb.realdrum",
+          "ch:prog_209686ad3de3:com.find.spot.photo.hunt.differences.free.hidden",
           "ch:prog_20ca0deccd9a:com.nebula.mahjongtile.ios",
           "ch:prog_21873f9f053b:com.oakever.arrows",
           "ch:prog_232cb20f01da:com.nebula.mahjongtile.ios",
@@ -602780,6 +603625,7 @@
           "ch:prog_8f8a65353249:com.OddlySatisfyingGames.sensory.fidget.toys",
           "ch:prog_8f8a65353249:com.crazylabs.amaze.game",
           "ch:prog_8f8a65353249:com.crazylabs.tie.dye.art",
+          "ch:prog_8f8a65353249:com.find.spot.photo.hunt.differences.free.hidden",
           "ch:prog_8f8a65353249:com.fingersoft.hillclimb",
           "ch:prog_8f8a65353249:com.ministone.game.risingsuperchef2",
           "ch:prog_8f8a65353249:com.udonistemple.magicalmixing",
@@ -602829,6 +603675,7 @@
           "ch:prog_941ce734e51c:com.find.hidden.object.out.treasure.hunt.seek.puzzle.games",
           "ch:prog_941ce734e51c:com.find.spot.photo.hunt.differences.free.hidden",
           "ch:prog_941ce734e51c:com.fingersoft.hillclimb",
+          "ch:prog_941ce734e51c:com.ministone.game.risingsuperchef2",
           "ch:prog_941ce734e51c:in.playsimple.wordsearch",
           "ch:prog_955b11b64b26:air.origami.diagram",
           "ch:prog_955b11b64b26:ball.sort.water.color.hoop.stack.puzzle",
@@ -603839,7 +604686,7 @@
         "id": "med:applovin_max",
         "is_painpoint": true,
         "label": "AppLovin MAX",
-        "occurrences": 220223,
+        "occurrences": 220222,
         "painpoint_badge": "SDK v13 SWITCH REMOVED",
         "painpoint_reasons": [
           "AppLovin SDK v13 (found in 34/34 audited iOS apps including BrainGain - Brain Training) deleted the setIsAgeRestrictedUser setter, preventing apps from sending aru=true.",
@@ -604345,6 +605192,7 @@
           "prog_1ef5f70f4a38",
           "prog_1f530406a7c5",
           "prog_201a2e425969",
+          "prog_209686ad3de3",
           "prog_20ca0deccd9a",
           "prog_21873f9f053b",
           "prog_232cb20f01da",
@@ -604840,7 +605688,7 @@
           "prog_ff479b2cd80e",
           "prog_fff0f61f7956"
         ],
-        "cards_count": 545,
+        "cards_count": 546,
         "chain_ids": [
           "ch:prog_002675de8023:com.nebula.mahjongtile.ios",
           "ch:prog_00b798b352d5:brain.training.games.puzzle.iq.test.logic.memory",
@@ -604994,6 +605842,7 @@
           "ch:prog_1ef5f70f4a38:com.cookie.match3.casual",
           "ch:prog_1f530406a7c5:gen.tech.impulse",
           "ch:prog_201a2e425969:br.com.rodrigokolb.realdrum",
+          "ch:prog_209686ad3de3:com.find.spot.photo.hunt.differences.free.hidden",
           "ch:prog_20ca0deccd9a:com.nebula.mahjongtile.ios",
           "ch:prog_21873f9f053b:com.oakever.arrows",
           "ch:prog_232cb20f01da:com.nebula.mahjongtile.ios",
@@ -605807,6 +606656,7 @@
           "ch:prog_8f8a65353249:com.OddlySatisfyingGames.sensory.fidget.toys",
           "ch:prog_8f8a65353249:com.crazylabs.amaze.game",
           "ch:prog_8f8a65353249:com.crazylabs.tie.dye.art",
+          "ch:prog_8f8a65353249:com.find.spot.photo.hunt.differences.free.hidden",
           "ch:prog_8f8a65353249:com.fingersoft.hillclimb",
           "ch:prog_8f8a65353249:com.ministone.game.risingsuperchef2",
           "ch:prog_8f8a65353249:com.udonistemple.magicalmixing",
@@ -605856,6 +606706,7 @@
           "ch:prog_941ce734e51c:com.find.hidden.object.out.treasure.hunt.seek.puzzle.games",
           "ch:prog_941ce734e51c:com.find.spot.photo.hunt.differences.free.hidden",
           "ch:prog_941ce734e51c:com.fingersoft.hillclimb",
+          "ch:prog_941ce734e51c:com.ministone.game.risingsuperchef2",
           "ch:prog_941ce734e51c:in.playsimple.wordsearch",
           "ch:prog_955b11b64b26:air.origami.diagram",
           "ch:prog_955b11b64b26:ball.sort.water.color.hoop.stack.puzzle",
@@ -606866,7 +607717,7 @@
         "id": "ex:applovin_exchange",
         "is_painpoint": true,
         "label": "AppLovin Exchange",
-        "occurrences": 220223,
+        "occurrences": 220222,
         "painpoint_badge": "NO 4+ / <13 GATING",
         "painpoint_reasons": [
           "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned BrainGain - Brain Training to Moloco DSP (moloco.com) for BetMGM (Sports Betting).",
@@ -611988,6 +612839,7 @@
           "prog_1364776f106a",
           "prog_1dac7a33f967",
           "prog_201a2e425969",
+          "prog_209686ad3de3",
           "prog_23b182b71c1e",
           "prog_260c4903cbf2",
           "prog_332bbf3382e8",
@@ -612030,7 +612882,7 @@
           "prog_fcceadbe80f5",
           "prog_fce90c870ae8"
         ],
-        "cards_count": 44,
+        "cards_count": 45,
         "chain_ids": [
           "ch:prog_1364776f106a:com.crazylabs.tie.dye.art",
           "ch:prog_1dac7a33f967:ball.sort.water.color.hoop.stack.puzzle",
@@ -612045,6 +612897,7 @@
           "ch:prog_1dac7a33f967:com.weloadin.dessertdiy",
           "ch:prog_1dac7a33f967:in.playsimple.wordsearch",
           "ch:prog_201a2e425969:br.com.rodrigokolb.realdrum",
+          "ch:prog_209686ad3de3:com.find.spot.photo.hunt.differences.free.hidden",
           "ch:prog_23b182b71c1e:ball.sort.water.color.hoop.stack.puzzle",
           "ch:prog_23b182b71c1e:bubble.shooter.pop.marble.cannon.match.color.three.puzzle.game",
           "ch:prog_23b182b71c1e:com.crazylabs.amaze.game",
@@ -612117,6 +612970,7 @@
           "ch:prog_8f8a65353249:com.OddlySatisfyingGames.sensory.fidget.toys",
           "ch:prog_8f8a65353249:com.crazylabs.amaze.game",
           "ch:prog_8f8a65353249:com.crazylabs.tie.dye.art",
+          "ch:prog_8f8a65353249:com.find.spot.photo.hunt.differences.free.hidden",
           "ch:prog_8f8a65353249:com.fingersoft.hillclimb",
           "ch:prog_8f8a65353249:com.ministone.game.risingsuperchef2",
           "ch:prog_8f8a65353249:com.udonistemple.magicalmixing",
@@ -612130,6 +612984,7 @@
           "ch:prog_941ce734e51c:com.find.hidden.object.out.treasure.hunt.seek.puzzle.games",
           "ch:prog_941ce734e51c:com.find.spot.photo.hunt.differences.free.hidden",
           "ch:prog_941ce734e51c:com.fingersoft.hillclimb",
+          "ch:prog_941ce734e51c:com.ministone.game.risingsuperchef2",
           "ch:prog_941ce734e51c:in.playsimple.wordsearch",
           "ch:prog_955b11b64b26:air.origami.diagram",
           "ch:prog_955b11b64b26:ball.sort.water.color.hoop.stack.puzzle",
@@ -612243,7 +613098,7 @@
         "id": "dsp:google admob",
         "is_painpoint": true,
         "label": "google admob",
-        "occurrences": 341,
+        "occurrences": 340,
         "painpoint_badge": "BOUGHT KIDS’ SLOT",
         "painpoint_reasons": [
           "google admob bid into an ungated kids’ game slot inside Word Search Explorer® and delivered a Online Casino ad (Saratoga Casino).",
@@ -618861,99 +619716,6 @@
         ]
       },
       {
-        "adomain": "",
-        "avg_cpm_usd": null,
-        "brand": "TikTok Shop",
-        "capture_channel": "programmatic_byte_verified",
-        "capture_channels": [
-          "programmatic_byte_verified"
-        ],
-        "card_id": "prog_23b182b71c1e",
-        "card_ids": [
-          "prog_23b182b71c1e"
-        ],
-        "cards_count": 1,
-        "category_id": "A9_inappropriate_media",
-        "category_label": "Social & Shopping",
-        "chain_ids": [
-          "ch:prog_23b182b71c1e:ball.sort.water.color.hoop.stack.puzzle",
-          "ch:prog_23b182b71c1e:bubble.shooter.pop.marble.cannon.match.color.three.puzzle.game",
-          "ch:prog_23b182b71c1e:com.crazylabs.amaze.game",
-          "ch:prog_23b182b71c1e:com.crazylabs.i.can.paint",
-          "ch:prog_23b182b71c1e:com.crazylabs.tie.dye.art",
-          "ch:prog_23b182b71c1e:com.find.hidden.object.out.treasure.hunt.seek.puzzle.games",
-          "ch:prog_23b182b71c1e:com.find.spot.photo.hunt.differences.free.hidden",
-          "ch:prog_23b182b71c1e:com.fingersoft.hillclimb",
-          "ch:prog_23b182b71c1e:com.ministone.game.risingsuperchef2",
-          "ch:prog_23b182b71c1e:com.udonistemple.magicalmixing",
-          "ch:prog_23b182b71c1e:com.weloadin.dessertdiy",
-          "ch:prog_23b182b71c1e:in.playsimple.wordsearch"
-        ],
-        "fault_classes": [
-          "ignored_by_exchange_dsp"
-        ],
-        "findings_anchor": "index.html#card-prog_23b182b71c1e",
-        "harm_group": "adult",
-        "harm_group_label": "Adult & 13+",
-        "harm_groups": [
-          "adult"
-        ],
-        "headline": "TikTok Shop (13+ Social & Shopping) in Mystical Mixing, Dessert DIY, and 10 more",
-        "id": "cr:prog_23b182b71c1e",
-        "image_path": "img/creatives/23b182b71c1e9f4f95cdab0fc4c5d493771a37bf72ff643374aafed2b31ae714.jpg",
-        "is_painpoint": false,
-        "label": "TikTok Shop",
-        "occurrences": 34,
-        "painpoint_badge": "",
-        "painpoint_reasons": [],
-        "provenance_label": "Verified Scale Match",
-        "receipts": [
-          "android_ball.sort.water.color.hoop.stack.puzzle.json",
-          "android_bubble.shooter.pop.marble.cannon.match.color.three.puzzle.game.json",
-          "android_com.crazylabs.amaze.game.json",
-          "android_com.crazylabs.i.can.paint.json",
-          "android_com.crazylabs.tie.dye.art.json",
-          "android_com.find.hidden.object.out.treasure.hunt.seek.puzzle.games.json",
-          "android_com.find.spot.photo.hunt.differences.free.hidden.json",
-          "android_com.fingersoft.hillclimb.json"
-        ],
-        "role": "Social & Shopping",
-        "sessions": [],
-        "sha256": "23b182b71c1e9f4f95cdab0fc4c5d493771a37bf72ff643374aafed2b31ae714",
-        "signal_in": "Delivered by google admob via AppLovin Exchange",
-        "signal_in_all": [
-          "Delivered by google admob via AppLovin Exchange"
-        ],
-        "signal_out": "Shown inside AMAZE! (Child-directed)",
-        "signal_out_all": [
-          "Shown inside AMAZE! (Child-directed)",
-          "Shown inside Ball Sort - Color Sorting Game (Child-directed)",
-          "Shown inside Bubble Shooter - Pop Puzzle (Child-directed)",
-          "Shown inside Dessert DIY (Child-directed)",
-          "Shown inside Difference: Spot & Find Master (Child-directed)",
-          "Shown inside Find N Seek: Spy Hidden Object (Child-directed)",
-          "Shown inside Hill Climb Racing (Child-directed)",
-          "Shown inside I Can Paint - Art your way (Child-directed)",
-          "Shown inside Mystical Mixing (Child-directed)",
-          "Shown inside Rising Super Chef - Cook Fast (Child-directed)",
-          "Shown inside Tie Dye (Child-directed)",
-          "Shown inside Word Search Explorer® (4+)"
-        ],
-        "signal_state": "downstream_tainted",
-        "stage": 4,
-        "stage_key": "creative",
-        "subtitle": "Verified Scale Match",
-        "telemetry_boundary": false,
-        "wire_hosts": [
-          "tpc.googlesyndication.com"
-        ],
-        "wire_signals": [
-          "Creative SHA-256: 23b182b71c1e9f4f...",
-          "Creative ID: x",
-          "Category: Social & Shopping"
-        ]
-      },
-      {
         "adomain": "playstudios.com",
         "avg_cpm_usd": 22.1377,
         "brand": "My Vegas Slots",
@@ -619186,6 +619948,99 @@
           "Creative ID: EpzI2RbZf4qYG1Bm:i:Q8ecVlZNJTm6Bj4T",
           "Category: Online Casino",
           "Advertiser domain: oceanrichslotsgame.xin"
+        ]
+      },
+      {
+        "adomain": "",
+        "avg_cpm_usd": null,
+        "brand": "TikTok Shop",
+        "capture_channel": "programmatic_byte_verified",
+        "capture_channels": [
+          "programmatic_byte_verified"
+        ],
+        "card_id": "prog_23b182b71c1e",
+        "card_ids": [
+          "prog_23b182b71c1e"
+        ],
+        "cards_count": 1,
+        "category_id": "A9_inappropriate_media",
+        "category_label": "Social & Shopping",
+        "chain_ids": [
+          "ch:prog_23b182b71c1e:ball.sort.water.color.hoop.stack.puzzle",
+          "ch:prog_23b182b71c1e:bubble.shooter.pop.marble.cannon.match.color.three.puzzle.game",
+          "ch:prog_23b182b71c1e:com.crazylabs.amaze.game",
+          "ch:prog_23b182b71c1e:com.crazylabs.i.can.paint",
+          "ch:prog_23b182b71c1e:com.crazylabs.tie.dye.art",
+          "ch:prog_23b182b71c1e:com.find.hidden.object.out.treasure.hunt.seek.puzzle.games",
+          "ch:prog_23b182b71c1e:com.find.spot.photo.hunt.differences.free.hidden",
+          "ch:prog_23b182b71c1e:com.fingersoft.hillclimb",
+          "ch:prog_23b182b71c1e:com.ministone.game.risingsuperchef2",
+          "ch:prog_23b182b71c1e:com.udonistemple.magicalmixing",
+          "ch:prog_23b182b71c1e:com.weloadin.dessertdiy",
+          "ch:prog_23b182b71c1e:in.playsimple.wordsearch"
+        ],
+        "fault_classes": [
+          "ignored_by_exchange_dsp"
+        ],
+        "findings_anchor": "index.html#card-prog_23b182b71c1e",
+        "harm_group": "adult",
+        "harm_group_label": "Adult & 13+",
+        "harm_groups": [
+          "adult"
+        ],
+        "headline": "TikTok Shop (13+ Social & Shopping) in Mystical Mixing, Dessert DIY, and 10 more",
+        "id": "cr:prog_23b182b71c1e",
+        "image_path": "img/creatives/23b182b71c1e9f4f95cdab0fc4c5d493771a37bf72ff643374aafed2b31ae714.jpg",
+        "is_painpoint": false,
+        "label": "TikTok Shop",
+        "occurrences": 30,
+        "painpoint_badge": "",
+        "painpoint_reasons": [],
+        "provenance_label": "Verified Scale Match",
+        "receipts": [
+          "android_ball.sort.water.color.hoop.stack.puzzle.json",
+          "android_bubble.shooter.pop.marble.cannon.match.color.three.puzzle.game.json",
+          "android_com.crazylabs.amaze.game.json",
+          "android_com.crazylabs.i.can.paint.json",
+          "android_com.crazylabs.tie.dye.art.json",
+          "android_com.find.hidden.object.out.treasure.hunt.seek.puzzle.games.json",
+          "android_com.find.spot.photo.hunt.differences.free.hidden.json",
+          "android_com.fingersoft.hillclimb.json"
+        ],
+        "role": "Social & Shopping",
+        "sessions": [],
+        "sha256": "23b182b71c1e9f4f95cdab0fc4c5d493771a37bf72ff643374aafed2b31ae714",
+        "signal_in": "Delivered by google admob via AppLovin Exchange",
+        "signal_in_all": [
+          "Delivered by google admob via AppLovin Exchange"
+        ],
+        "signal_out": "Shown inside AMAZE! (Child-directed)",
+        "signal_out_all": [
+          "Shown inside AMAZE! (Child-directed)",
+          "Shown inside Ball Sort - Color Sorting Game (Child-directed)",
+          "Shown inside Bubble Shooter - Pop Puzzle (Child-directed)",
+          "Shown inside Dessert DIY (Child-directed)",
+          "Shown inside Difference: Spot & Find Master (Child-directed)",
+          "Shown inside Find N Seek: Spy Hidden Object (Child-directed)",
+          "Shown inside Hill Climb Racing (Child-directed)",
+          "Shown inside I Can Paint - Art your way (Child-directed)",
+          "Shown inside Mystical Mixing (Child-directed)",
+          "Shown inside Rising Super Chef - Cook Fast (Child-directed)",
+          "Shown inside Tie Dye (Child-directed)",
+          "Shown inside Word Search Explorer® (4+)"
+        ],
+        "signal_state": "downstream_tainted",
+        "stage": 4,
+        "stage_key": "creative",
+        "subtitle": "Verified Scale Match",
+        "telemetry_boundary": false,
+        "wire_hosts": [
+          "tpc.googlesyndication.com"
+        ],
+        "wire_signals": [
+          "Creative SHA-256: 23b182b71c1e9f4f...",
+          "Creative ID: x",
+          "Category: Social & Shopping"
         ]
       },
       {
@@ -625769,9 +626624,9 @@
         "provenance_label": "Verified Scale Match",
         "receipts": [
           "android_easy.killer.sudoku.puzzle.solver.free.json",
-          "live_stage2_stimulation_appless.jsonl",
           "live_stage2_stimulation_appless_20261214T122846Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261220T020837Z.jsonl.gz"
+          "live_stage2_stimulation_appless_20261220T020837Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261225T063054Z.jsonl.gz"
         ],
         "role": "Sports Betting",
         "sessions": [],
@@ -625876,6 +626731,95 @@
         ]
       },
       {
+        "adomain": "",
+        "avg_cpm_usd": null,
+        "brand": "TikTok Shop",
+        "capture_channel": "programmatic_byte_verified",
+        "capture_channels": [
+          "programmatic_byte_verified"
+        ],
+        "card_id": "prog_8f8a65353249",
+        "card_ids": [
+          "prog_8f8a65353249"
+        ],
+        "cards_count": 1,
+        "category_id": "A9_inappropriate_media",
+        "category_label": "Social & Shopping",
+        "chain_ids": [
+          "ch:prog_8f8a65353249:ball.sort.water.color.hoop.stack.puzzle",
+          "ch:prog_8f8a65353249:com.OddlySatisfyingGames.sensory.fidget.toys",
+          "ch:prog_8f8a65353249:com.crazylabs.amaze.game",
+          "ch:prog_8f8a65353249:com.crazylabs.tie.dye.art",
+          "ch:prog_8f8a65353249:com.find.spot.photo.hunt.differences.free.hidden",
+          "ch:prog_8f8a65353249:com.fingersoft.hillclimb",
+          "ch:prog_8f8a65353249:com.ministone.game.risingsuperchef2",
+          "ch:prog_8f8a65353249:com.udonistemple.magicalmixing",
+          "ch:prog_8f8a65353249:com.wonder",
+          "ch:prog_8f8a65353249:in.playsimple.wordsearch"
+        ],
+        "fault_classes": [
+          "ignored_by_exchange_dsp"
+        ],
+        "findings_anchor": "index.html#card-prog_8f8a65353249",
+        "harm_group": "adult",
+        "harm_group_label": "Adult & 13+",
+        "harm_groups": [
+          "adult"
+        ],
+        "headline": "TikTok Shop (13+ Social & Shopping) in Sensory Fidget Games, Elevate - Brain Training Games, and 8 more",
+        "id": "cr:prog_8f8a65353249",
+        "image_path": "img/creatives/8f8a65353249a60b52df73652e01b149b1b4543ae75d262a218268bd2c70898b.jpg",
+        "is_painpoint": false,
+        "label": "TikTok Shop",
+        "occurrences": 11,
+        "painpoint_badge": "",
+        "painpoint_reasons": [],
+        "provenance_label": "Verified Scale Match",
+        "receipts": [
+          "android_ball.sort.water.color.hoop.stack.puzzle.json",
+          "android_com.OddlySatisfyingGames.sensory.fidget.toys.json",
+          "android_com.crazylabs.amaze.game.json",
+          "android_com.crazylabs.tie.dye.art.json",
+          "android_com.find.spot.photo.hunt.differences.free.hidden.json",
+          "android_com.fingersoft.hillclimb.json",
+          "android_com.ministone.game.risingsuperchef2.json",
+          "android_com.udonistemple.magicalmixing.json"
+        ],
+        "role": "Social & Shopping",
+        "sessions": [],
+        "sha256": "8f8a65353249a60b52df73652e01b149b1b4543ae75d262a218268bd2c70898b",
+        "signal_in": "Delivered by google admob via AppLovin Exchange",
+        "signal_in_all": [
+          "Delivered by google admob via AppLovin Exchange"
+        ],
+        "signal_out": "Shown inside AMAZE! (Child-directed)",
+        "signal_out_all": [
+          "Shown inside AMAZE! (Child-directed)",
+          "Shown inside Ball Sort - Color Sorting Game (Child-directed)",
+          "Shown inside Difference: Spot & Find Master (Child-directed)",
+          "Shown inside Elevate - Brain Training Games (Child-directed)",
+          "Shown inside Hill Climb Racing (Child-directed)",
+          "Shown inside Mystical Mixing (Child-directed)",
+          "Shown inside Rising Super Chef - Cook Fast (Child-directed)",
+          "Shown inside Sensory Fidget Games (Everyone)",
+          "Shown inside Tie Dye (Child-directed)",
+          "Shown inside Word Search Explorer® (4+)"
+        ],
+        "signal_state": "downstream_tainted",
+        "stage": 4,
+        "stage_key": "creative",
+        "subtitle": "Verified Scale Match",
+        "telemetry_boundary": false,
+        "wire_hosts": [
+          "tpc.googlesyndication.com"
+        ],
+        "wire_signals": [
+          "Creative SHA-256: 8f8a65353249a60b...",
+          "Creative ID: x",
+          "Category: Social & Shopping"
+        ]
+      },
+      {
         "adomain": "business.tiktokshop.com",
         "avg_cpm_usd": null,
         "brand": "TikTok Shop",
@@ -625917,8 +626861,8 @@
           "android_com.crazylabs.tie.dye.art.json",
           "ios_com.sgames.roacher.json",
           "ios_in.playsimple.wordsearch.json",
-          "live_stage2_stimulation_appless.jsonl",
-          "live_stage2_stimulation_appless_20261224T062708Z.jsonl.gz"
+          "live_stage2_stimulation_appless_20261224T062708Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261225T063054Z.jsonl.gz"
         ],
         "role": "Social & Shopping",
         "sessions": [],
@@ -626015,93 +626959,6 @@
           "Creative ID: bbgMfkyXuRZQ5VFN:i:yAYKGnTByykusy6y",
           "Category: Online Casino",
           "Advertiser domain: poly-casino.com"
-        ]
-      },
-      {
-        "adomain": "",
-        "avg_cpm_usd": null,
-        "brand": "TikTok Shop",
-        "capture_channel": "programmatic_byte_verified",
-        "capture_channels": [
-          "programmatic_byte_verified"
-        ],
-        "card_id": "prog_8f8a65353249",
-        "card_ids": [
-          "prog_8f8a65353249"
-        ],
-        "cards_count": 1,
-        "category_id": "A9_inappropriate_media",
-        "category_label": "Social & Shopping",
-        "chain_ids": [
-          "ch:prog_8f8a65353249:ball.sort.water.color.hoop.stack.puzzle",
-          "ch:prog_8f8a65353249:com.OddlySatisfyingGames.sensory.fidget.toys",
-          "ch:prog_8f8a65353249:com.crazylabs.amaze.game",
-          "ch:prog_8f8a65353249:com.crazylabs.tie.dye.art",
-          "ch:prog_8f8a65353249:com.fingersoft.hillclimb",
-          "ch:prog_8f8a65353249:com.ministone.game.risingsuperchef2",
-          "ch:prog_8f8a65353249:com.udonistemple.magicalmixing",
-          "ch:prog_8f8a65353249:com.wonder",
-          "ch:prog_8f8a65353249:in.playsimple.wordsearch"
-        ],
-        "fault_classes": [
-          "ignored_by_exchange_dsp"
-        ],
-        "findings_anchor": "index.html#card-prog_8f8a65353249",
-        "harm_group": "adult",
-        "harm_group_label": "Adult & 13+",
-        "harm_groups": [
-          "adult"
-        ],
-        "headline": "TikTok Shop (13+ Social & Shopping) in Sensory Fidget Games, Elevate - Brain Training Games, and 7 more",
-        "id": "cr:prog_8f8a65353249",
-        "image_path": "img/creatives/8f8a65353249a60b52df73652e01b149b1b4543ae75d262a218268bd2c70898b.jpg",
-        "is_painpoint": false,
-        "label": "TikTok Shop",
-        "occurrences": 10,
-        "painpoint_badge": "",
-        "painpoint_reasons": [],
-        "provenance_label": "Verified Scale Match",
-        "receipts": [
-          "android_ball.sort.water.color.hoop.stack.puzzle.json",
-          "android_com.OddlySatisfyingGames.sensory.fidget.toys.json",
-          "android_com.crazylabs.amaze.game.json",
-          "android_com.crazylabs.tie.dye.art.json",
-          "android_com.fingersoft.hillclimb.json",
-          "android_com.ministone.game.risingsuperchef2.json",
-          "android_com.udonistemple.magicalmixing.json",
-          "android_com.wonder.json"
-        ],
-        "role": "Social & Shopping",
-        "sessions": [],
-        "sha256": "8f8a65353249a60b52df73652e01b149b1b4543ae75d262a218268bd2c70898b",
-        "signal_in": "Delivered by google admob via AppLovin Exchange",
-        "signal_in_all": [
-          "Delivered by google admob via AppLovin Exchange"
-        ],
-        "signal_out": "Shown inside AMAZE! (Child-directed)",
-        "signal_out_all": [
-          "Shown inside AMAZE! (Child-directed)",
-          "Shown inside Ball Sort - Color Sorting Game (Child-directed)",
-          "Shown inside Elevate - Brain Training Games (Child-directed)",
-          "Shown inside Hill Climb Racing (Child-directed)",
-          "Shown inside Mystical Mixing (Child-directed)",
-          "Shown inside Rising Super Chef - Cook Fast (Child-directed)",
-          "Shown inside Sensory Fidget Games (Everyone)",
-          "Shown inside Tie Dye (Child-directed)",
-          "Shown inside Word Search Explorer® (4+)"
-        ],
-        "signal_state": "downstream_tainted",
-        "stage": 4,
-        "stage_key": "creative",
-        "subtitle": "Verified Scale Match",
-        "telemetry_boundary": false,
-        "wire_hosts": [
-          "tpc.googlesyndication.com"
-        ],
-        "wire_signals": [
-          "Creative SHA-256: 8f8a65353249a60b...",
-          "Creative ID: x",
-          "Category: Social & Shopping"
         ]
       },
       {
@@ -626490,6 +627347,91 @@
         "capture_channels": [
           "programmatic_byte_verified"
         ],
+        "card_id": "prog_941ce734e51c",
+        "card_ids": [
+          "prog_941ce734e51c"
+        ],
+        "cards_count": 1,
+        "category_id": "A9_inappropriate_media",
+        "category_label": "Social & Shopping",
+        "chain_ids": [
+          "ch:prog_941ce734e51c:ball.sort.water.color.hoop.stack.puzzle",
+          "ch:prog_941ce734e51c:com.crazylabs.amaze.game",
+          "ch:prog_941ce734e51c:com.crazylabs.tie.dye.art",
+          "ch:prog_941ce734e51c:com.find.hidden.object.out.treasure.hunt.seek.puzzle.games",
+          "ch:prog_941ce734e51c:com.find.spot.photo.hunt.differences.free.hidden",
+          "ch:prog_941ce734e51c:com.fingersoft.hillclimb",
+          "ch:prog_941ce734e51c:com.ministone.game.risingsuperchef2",
+          "ch:prog_941ce734e51c:in.playsimple.wordsearch"
+        ],
+        "fault_classes": [
+          "ignored_by_exchange_dsp"
+        ],
+        "findings_anchor": "index.html#card-prog_941ce734e51c",
+        "harm_group": "adult",
+        "harm_group_label": "Adult & 13+",
+        "harm_groups": [
+          "adult"
+        ],
+        "headline": "TikTok Shop (13+ Social & Shopping) in Word Search Explorer®, Ball Sort - Color Sorting Game, and 6 more",
+        "id": "cr:prog_941ce734e51c",
+        "image_path": "img/creatives/941ce734e51ce2122c3d363e204308f857ddb2379b95d881a7f218a9cfd8c3dc.jpg",
+        "is_painpoint": false,
+        "label": "TikTok Shop",
+        "occurrences": 9,
+        "painpoint_badge": "",
+        "painpoint_reasons": [],
+        "provenance_label": "Verified Scale Match",
+        "receipts": [
+          "android_ball.sort.water.color.hoop.stack.puzzle.json",
+          "android_com.crazylabs.amaze.game.json",
+          "android_com.crazylabs.tie.dye.art.json",
+          "android_com.find.hidden.object.out.treasure.hunt.seek.puzzle.games.json",
+          "android_com.find.spot.photo.hunt.differences.free.hidden.json",
+          "android_com.fingersoft.hillclimb.json",
+          "android_com.ministone.game.risingsuperchef2.json",
+          "ios_in.playsimple.wordsearch.json"
+        ],
+        "role": "Social & Shopping",
+        "sessions": [],
+        "sha256": "941ce734e51ce2122c3d363e204308f857ddb2379b95d881a7f218a9cfd8c3dc",
+        "signal_in": "Delivered by google admob via AppLovin Exchange",
+        "signal_in_all": [
+          "Delivered by google admob via AppLovin Exchange"
+        ],
+        "signal_out": "Shown inside AMAZE! (Child-directed)",
+        "signal_out_all": [
+          "Shown inside AMAZE! (Child-directed)",
+          "Shown inside Ball Sort - Color Sorting Game (Child-directed)",
+          "Shown inside Difference: Spot & Find Master (Child-directed)",
+          "Shown inside Find N Seek: Spy Hidden Object (Child-directed)",
+          "Shown inside Hill Climb Racing (Child-directed)",
+          "Shown inside Rising Super Chef - Cook Fast (Child-directed)",
+          "Shown inside Tie Dye (Child-directed)",
+          "Shown inside Word Search Explorer® (4+)"
+        ],
+        "signal_state": "downstream_tainted",
+        "stage": 4,
+        "stage_key": "creative",
+        "subtitle": "Verified Scale Match",
+        "telemetry_boundary": false,
+        "wire_hosts": [
+          "tpc.googlesyndication.com"
+        ],
+        "wire_signals": [
+          "Creative SHA-256: 941ce734e51ce212...",
+          "Creative ID: x",
+          "Category: Social & Shopping"
+        ]
+      },
+      {
+        "adomain": "",
+        "avg_cpm_usd": null,
+        "brand": "TikTok Shop",
+        "capture_channel": "programmatic_byte_verified",
+        "capture_channels": [
+          "programmatic_byte_verified"
+        ],
         "card_id": "prog_6344beb4893e",
         "card_ids": [
           "prog_6344beb4893e"
@@ -626853,89 +627795,6 @@
         ],
         "wire_signals": [
           "Creative SHA-256: 6881a3117718ec7b...",
-          "Creative ID: x",
-          "Category: Social & Shopping"
-        ]
-      },
-      {
-        "adomain": "",
-        "avg_cpm_usd": null,
-        "brand": "TikTok Shop",
-        "capture_channel": "programmatic_byte_verified",
-        "capture_channels": [
-          "programmatic_byte_verified"
-        ],
-        "card_id": "prog_941ce734e51c",
-        "card_ids": [
-          "prog_941ce734e51c"
-        ],
-        "cards_count": 1,
-        "category_id": "A9_inappropriate_media",
-        "category_label": "Social & Shopping",
-        "chain_ids": [
-          "ch:prog_941ce734e51c:ball.sort.water.color.hoop.stack.puzzle",
-          "ch:prog_941ce734e51c:com.crazylabs.amaze.game",
-          "ch:prog_941ce734e51c:com.crazylabs.tie.dye.art",
-          "ch:prog_941ce734e51c:com.find.hidden.object.out.treasure.hunt.seek.puzzle.games",
-          "ch:prog_941ce734e51c:com.find.spot.photo.hunt.differences.free.hidden",
-          "ch:prog_941ce734e51c:com.fingersoft.hillclimb",
-          "ch:prog_941ce734e51c:in.playsimple.wordsearch"
-        ],
-        "fault_classes": [
-          "ignored_by_exchange_dsp"
-        ],
-        "findings_anchor": "index.html#card-prog_941ce734e51c",
-        "harm_group": "adult",
-        "harm_group_label": "Adult & 13+",
-        "harm_groups": [
-          "adult"
-        ],
-        "headline": "TikTok Shop (13+ Social & Shopping) in Word Search Explorer®, Ball Sort - Color Sorting Game, and 5 more",
-        "id": "cr:prog_941ce734e51c",
-        "image_path": "img/creatives/941ce734e51ce2122c3d363e204308f857ddb2379b95d881a7f218a9cfd8c3dc.jpg",
-        "is_painpoint": false,
-        "label": "TikTok Shop",
-        "occurrences": 8,
-        "painpoint_badge": "",
-        "painpoint_reasons": [],
-        "provenance_label": "Verified Scale Match",
-        "receipts": [
-          "android_ball.sort.water.color.hoop.stack.puzzle.json",
-          "android_com.crazylabs.amaze.game.json",
-          "android_com.crazylabs.tie.dye.art.json",
-          "android_com.find.hidden.object.out.treasure.hunt.seek.puzzle.games.json",
-          "android_com.find.spot.photo.hunt.differences.free.hidden.json",
-          "android_com.fingersoft.hillclimb.json",
-          "ios_in.playsimple.wordsearch.json",
-          "live_stage2_stimulation_appless.jsonl"
-        ],
-        "role": "Social & Shopping",
-        "sessions": [],
-        "sha256": "941ce734e51ce2122c3d363e204308f857ddb2379b95d881a7f218a9cfd8c3dc",
-        "signal_in": "Delivered by google admob via AppLovin Exchange",
-        "signal_in_all": [
-          "Delivered by google admob via AppLovin Exchange"
-        ],
-        "signal_out": "Shown inside AMAZE! (Child-directed)",
-        "signal_out_all": [
-          "Shown inside AMAZE! (Child-directed)",
-          "Shown inside Ball Sort - Color Sorting Game (Child-directed)",
-          "Shown inside Difference: Spot & Find Master (Child-directed)",
-          "Shown inside Find N Seek: Spy Hidden Object (Child-directed)",
-          "Shown inside Hill Climb Racing (Child-directed)",
-          "Shown inside Tie Dye (Child-directed)",
-          "Shown inside Word Search Explorer® (4+)"
-        ],
-        "signal_state": "downstream_tainted",
-        "stage": 4,
-        "stage_key": "creative",
-        "subtitle": "Verified Scale Match",
-        "telemetry_boundary": false,
-        "wire_hosts": [
-          "tpc.googlesyndication.com"
-        ],
-        "wire_signals": [
-          "Creative SHA-256: 941ce734e51ce212...",
           "Creative ID: x",
           "Category: Social & Shopping"
         ]
@@ -628102,8 +628961,8 @@
           "android_com.ministone.game.risingsuperchef2.json",
           "android_com.udonistemple.magicalmixing.json",
           "ios_in.playsimple.wordsearch.json",
-          "live_stage2_stimulation_appless.jsonl",
-          "live_stage2_stimulation_appless_20261221T021353Z.jsonl.gz"
+          "live_stage2_stimulation_appless_20261221T021353Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261222T021814Z.jsonl.gz"
         ],
         "role": "Social & Shopping",
         "sessions": [],
@@ -634369,9 +635228,9 @@
           "android_com.crazylabs.amaze.game.json",
           "android_com.ministone.game.risingsuperchef2.json",
           "ios_in.playsimple.wordsearch.json",
-          "live_stage2_stimulation_appless.jsonl",
           "live_stage2_stimulation_appless_20261216T043811Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261218T004953Z.jsonl.gz"
+          "live_stage2_stimulation_appless_20261218T004953Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261225T063054Z.jsonl.gz"
         ],
         "role": "Social & Shopping",
         "sessions": [],
@@ -638768,8 +639627,8 @@
         "receipts": [
           "android_com.crazylabs.tie.dye.art.json",
           "ios_in.playsimple.wordsearch.json",
-          "live_stage2_stimulation_appless.jsonl",
-          "live_stage2_stimulation_appless_20261224T062708Z.jsonl.gz"
+          "live_stage2_stimulation_appless_20261224T062708Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261225T063054Z.jsonl.gz"
         ],
         "role": "Social & Shopping",
         "sessions": [],
@@ -657141,6 +658000,71 @@
       {
         "adomain": "",
         "avg_cpm_usd": null,
+        "brand": "TikTok Shop",
+        "capture_channel": "programmatic_byte_verified",
+        "capture_channels": [
+          "programmatic_byte_verified"
+        ],
+        "card_id": "prog_209686ad3de3",
+        "card_ids": [
+          "prog_209686ad3de3"
+        ],
+        "cards_count": 1,
+        "category_id": "A9_inappropriate_media",
+        "category_label": "Social & Shopping",
+        "chain_ids": [
+          "ch:prog_209686ad3de3:com.find.spot.photo.hunt.differences.free.hidden"
+        ],
+        "fault_classes": [
+          "ignored_by_exchange_dsp"
+        ],
+        "findings_anchor": "index.html#card-prog_209686ad3de3",
+        "harm_group": "adult",
+        "harm_group_label": "Adult & 13+",
+        "harm_groups": [
+          "adult"
+        ],
+        "headline": "TikTok Shop (13+ Social & Shopping) in Difference: Spot & Find Master",
+        "id": "cr:prog_209686ad3de3",
+        "image_path": "img/creatives/209686ad3de3e0640be3da175ee7992ab7eafd19d45daef15a22884ff80fd0eb.jpg",
+        "is_painpoint": false,
+        "label": "TikTok Shop",
+        "occurrences": 1,
+        "painpoint_badge": "",
+        "painpoint_reasons": [],
+        "provenance_label": "Verified Scale Match",
+        "receipts": [
+          "android_com.find.spot.photo.hunt.differences.free.hidden.json",
+          "live_stage2_stimulation_appless_20261225T063054Z.jsonl.gz"
+        ],
+        "role": "Social & Shopping",
+        "sessions": [],
+        "sha256": "209686ad3de3e0640be3da175ee7992ab7eafd19d45daef15a22884ff80fd0eb",
+        "signal_in": "Delivered by google admob via AppLovin Exchange",
+        "signal_in_all": [
+          "Delivered by google admob via AppLovin Exchange"
+        ],
+        "signal_out": "Shown inside Difference: Spot & Find Master (Child-directed)",
+        "signal_out_all": [
+          "Shown inside Difference: Spot & Find Master (Child-directed)"
+        ],
+        "signal_state": "downstream_tainted",
+        "stage": 4,
+        "stage_key": "creative",
+        "subtitle": "Verified Scale Match",
+        "telemetry_boundary": false,
+        "wire_hosts": [
+          "tpc.googlesyndication.com"
+        ],
+        "wire_signals": [
+          "Creative SHA-256: 209686ad3de3e064...",
+          "Creative ID: x",
+          "Category: Social & Shopping"
+        ]
+      },
+      {
+        "adomain": "",
+        "avg_cpm_usd": null,
         "brand": "TIPTOP",
         "capture_channel": "virtualized_in_game",
         "capture_channels": [
@@ -658145,37 +659069,37 @@
     "chains_by_fault": {
       "false_flag_and_mediation_override": 16,
       "false_or_missing_flag_by_app": 54,
-      "ignored_by_exchange_dsp": 2012
+      "ignored_by_exchange_dsp": 2015
     },
-    "confirmed_cards": 607,
-    "confirmed_chains": 2082,
+    "confirmed_cards": 608,
+    "confirmed_chains": 2085,
     "distinct_apps": 71,
-    "distinct_creatives": 607,
+    "distinct_creatives": 608,
     "distinct_dsps": 13,
     "distinct_exchanges": 5,
     "distinct_mediations": 3,
     "occurrences_by_fault": {
       "false_flag_and_mediation_override": 241,
       "false_or_missing_flag_by_app": 55,
-      "ignored_by_exchange_dsp": 220223
+      "ignored_by_exchange_dsp": 220222
     },
     "painpoint_edges": 29,
     "painpoint_nodes": 28,
     "supply_chain_summary": {
-      "app_ads_txt_verified_chains": 2081,
-      "direct_authorized_chains": 2066,
+      "app_ads_txt_verified_chains": 2084,
+      "direct_authorized_chains": 2069,
       "dsp_non_ssp_chains": 11,
       "first_party_direct_chains": 76,
       "literal_schain_on_wire_chains": 0,
-      "phantom_seller_chains": 333,
-      "resolved_buyer_chains": 2013,
+      "phantom_seller_chains": 334,
+      "resolved_buyer_chains": 2016,
       "s2s_opaque_buyer_chains": 69,
-      "sellers_json_verified_chains": 1734,
+      "sellers_json_verified_chains": 1736,
       "supply_index_apps_total": 1036,
       "supply_index_exchanges_total": 15,
       "supply_index_phantom_anomalies_total": 4245,
-      "third_party_dsp_chains": 1937,
-      "total_chains": 2082,
+      "third_party_dsp_chains": 1940,
+      "total_chains": 2085,
       "unique_cdn_hosts": 23,
       "unique_tracker_hosts": 8,
       "unique_verified_seller_entities": 34,
@@ -658218,11 +659142,11 @@
       "wire_hop_index_flows_scanned": 668838,
       "wire_hop_index_replays_scanned": 550,
       "wire_hop_tokens_resolved_chains": 615,
-      "wire_schain_scanned_chains": 2082
+      "wire_schain_scanned_chains": 2085
     },
-    "total_edges": 705,
-    "total_nodes": 703,
-    "total_occurrences": 220519
+    "total_edges": 706,
+    "total_nodes": 704,
+    "total_occurrences": 220518
   },
   "supply_chain_schema": "kidadlens-ad-schain/1"
 }
