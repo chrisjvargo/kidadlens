@@ -47265,7 +47265,7 @@
       "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
       "delivery": {
         "buyer_dsp": "jampp.com",
-        "cpm_usd": 0.0211,
+        "cpm_usd": 0.0227,
         "exchange": "AppLovin Exchange",
         "exchange_short": "AppLovin",
         "mediation": "AppLovin MAX v13",
@@ -47307,7 +47307,7 @@
         "width": 640
       },
       "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.0211,
+      "observed_cpm_usd": 0.0227,
       "provenance_label": "Verified Scale Match",
       "raw_brand": "Sezzle",
       "sha256": "b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2",
@@ -47315,8 +47315,8 @@
       "technical_proof": {
         "creative_id": "6860555",
         "creative_sha256": "b7eedb71b21cbe0aa05fc4bd4c22dc912a51e9ce81ca9b1a2e623f8b3ce5aea2",
-        "reproduced_utc": "2026-12-26T00:26:29Z",
-        "response_sha256": "0bbbb48d283c3e7ed5632de19514cba64dc07d12cfb6aa9a77757efa6fb78506",
+        "reproduced_utc": "2026-12-26T00:31:50Z",
+        "response_sha256": "79e41f7bbd0c528a06b22e5caac88e346ffcb285f2f5ecd2d2438bda6ff6a5fe",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
       "whats_broken": "Smash Fest! and Meowdoku: Brain Puzzle Games ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let jampp.com buy the slot for Sezzle.",
@@ -72065,9 +72065,19 @@
           "store_age_rating": "Everyone 10+",
           "store_id": "air.com.lunime.gachaclub",
           "verified_chains": 25
+        },
+        {
+          "app_title": "School Teacher Simulator Game",
+          "icon": "img/apps/store1k/android__cm.gsmarena.school.minigames.teacher.simulator.webp",
+          "platform": "android",
+          "publisher": "GSM ARENA GAMES",
+          "receipt_file": "android_cm.gsmarena.school.minigames.teacher.simulator.json",
+          "store_age_rating": "Everyone",
+          "store_id": "cm.gsmarena.school.minigames.teacher.simulator",
+          "verified_chains": 25
         }
       ],
-      "blame_owner": "Subway Surfers, AllCut All in one Video Editor, and 4 more (Eassy Tool, Emergency Games) & Unity LevelPlay",
+      "blame_owner": "Subway Surfers, AllCut All in one Video Editor, and 5 more (Eassy Tool, Emergency Games) & Unity LevelPlay",
       "brand": "TikTok",
       "buyer_dsp": null,
       "byte_verified": true,
@@ -72109,7 +72119,7 @@
         "type_id": "social_shopping",
         "type_label": "Social & Shopping"
       },
-      "headline": "TikTok (13+ Social & Shopping) in Subway Surfers, AllCut All in one Video Editor, and 4 more",
+      "headline": "TikTok (13+ Social & Shopping) in Subway Surfers, AllCut All in one Video Editor, and 5 more",
       "image_path": "img/creatives/b6099bca7ee95b0f9b93abb709da6dcfbff3032f17e7972f82e0be1c875caa90.jpg",
       "known_issue_id": "KI-002",
       "known_issue_label": "Known Issue #2 · Unity LevelPlay Adult Override",
@@ -72127,11 +72137,11 @@
       "technical_proof": {
         "creative_sha256": "b6099bca7ee95b0f9b93abb709da6dcfbff3032f17e7972f82e0be1c875caa90",
         "verification_method": "Virtualized device screen capture + Stage 1/2 byte-identical pipe receipt",
-        "verified_chains_count": 150
+        "verified_chains_count": 175
       },
-      "whats_broken": "Subway Surfers, AllCut All in one Video Editor, and 4 more sent the kids’ safety flag OFF and Unity LevelPlay labeled the session adult, letting Liftoff serve TikTok.",
-      "who_is_responsible": "Primary Blame: Subway Surfers, AllCut All in one Video Editor, and 4 more (Eassy Tool, Emergency Games) & Unity LevelPlay · Ad Network: Liftoff · Advertiser: TikTok",
-      "why_it_happened": "Decrypted traffic shows Subway Surfers, AllCut All in one Video Editor, and 4 more routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
+      "whats_broken": "Subway Surfers, AllCut All in one Video Editor, and 5 more sent the kids’ safety flag OFF and Unity LevelPlay labeled the session adult, letting Liftoff serve TikTok.",
+      "who_is_responsible": "Primary Blame: Subway Surfers, AllCut All in one Video Editor, and 5 more (Eassy Tool, Emergency Games) & Unity LevelPlay · Ad Network: Liftoff · Advertiser: TikTok",
+      "why_it_happened": "Decrypted traffic shows Subway Surfers, AllCut All in one Video Editor, and 5 more routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
     },
     {
       "ad_network": "Moloco",
@@ -72336,7 +72346,7 @@
       "why_it_happened": "Decrypted traffic shows Subway Surfers, City Firefighter Heroes 3D, and 2 more routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
     }
   ],
-  "generated_utc": "2026-12-26T00:26:36Z",
+  "generated_utc": "2026-12-26T02:23:45Z",
   "policy": "verify_it_or_out_byte_for_byte",
   "schema": "kidadlens-reconciled-public-cards/2",
   "summary": {

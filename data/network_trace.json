@@ -28604,7 +28604,7 @@
       "fault_label": "App Sent Kids’ Flag OFF · Labeled as Adult",
       "harm_group": "adult",
       "harm_group_label": "Adult & 13+",
-      "headline": "TikTok (13+ Social & Shopping) in Subway Surfers, AllCut All in one Video Editor, and 4 more",
+      "headline": "TikTok (13+ Social & Shopping) in Subway Surfers, AllCut All in one Video Editor, and 5 more",
       "hops": [
         {
           "label": "Subway Surfers",
@@ -46062,6 +46062,269 @@
     },
     {
       "app": {
+        "app_title": "Magic Sort!",
+        "icon": "",
+        "platform": "android",
+        "publisher": "Grand Games",
+        "store_age_band": "Everyone",
+        "store_id": "com.grandgames.magicsort"
+      },
+      "blame_edge_ids": [
+        "e:med:applovin_max__ex:applovin_exchange",
+        "e:ex:applovin_exchange__dsp:verve.com"
+      ],
+      "blame_node_ids": [
+        "med:applovin_max",
+        "ex:applovin_exchange",
+        "dsp:verve.com"
+      ],
+      "brand": "Zeta",
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_aafb89dbb1eb",
+      "category_id": "A6_adult_obscene",
+      "category_label": "Adult AI Chat",
+      "chain_id": "ch:prog_aafb89dbb1eb:com.grandgames.magicsort",
+      "edge_ids": [
+        "e:app:android:com.grandgames.magicsort__med:applovin_max",
+        "e:med:applovin_max__ex:applovin_exchange",
+        "e:ex:applovin_exchange__dsp:verve.com",
+        "e:dsp:verve.com__cr:prog_aafb89dbb1eb"
+      ],
+      "evidence": {
+        "coppa_finding_classes": [
+          "C8_APPLOVIN_MISSING_AGE_RESTRICTED_SETTER"
+        ],
+        "findings_anchor": "index.html#card-prog_aafb89dbb1eb",
+        "run_id": "",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "fault_class": "ignored_by_exchange_dsp",
+      "fault_label": "AppLovin SDK v13 Safety-Switch Trap · Open Exchange Auction",
+      "harm_group": "adult",
+      "harm_group_label": "Adult & 13+",
+      "headline": "Zeta (17+ Adult AI Chat) in Geometry Dash World, Magic Sort!, and 9 more",
+      "hops": [
+        {
+          "label": "Magic Sort!",
+          "node_id": "app:android:com.grandgames.magicsort",
+          "signal_in": "App Store Everyone kids’ listing",
+          "signal_out": "Ships AppLovin SDK v13 (child-flag setter deleted)",
+          "stage": 0,
+          "status": "downstream_tainted",
+          "wire_evidence": [
+            "App Store age rating: Everyone",
+            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
+            "app-ads.txt verified (https://grand.gs/app-ads.txt, 4,755 lines)"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com"
+          ]
+        },
+        {
+          "label": "AppLovin MAX",
+          "node_id": "med:applovin_max",
+          "painpoint_badge": "SDK v13 SWITCH REMOVED",
+          "painpoint_reason": "AppLovin SDK v13 (found in 34/34 audited iOS apps including Magic Sort!) deleted the setIsAgeRestrictedUser setter, preventing apps from sending aru=true.",
+          "signal_in": "Kids’ app request from Magic Sort! (Everyone)",
+          "signal_out": "No aru=true switch in SDK v13 — routed to open auction",
+          "stage": 1,
+          "status": "painpoint",
+          "wire_evidence": [
+            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
+            "Waterfall: Default Waterfall · Ad Unit: 817be3a289a0447c",
+            "settings.icd=true is a server response constant (304/304 probes incl. 49/49 adult aru=false), not a client COPPA signal"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com/1.0/mediate"
+          ]
+        },
+        {
+          "label": "AppLovin Exchange",
+          "node_id": "ex:applovin_exchange",
+          "painpoint_badge": "NO 4+ / <13 GATING",
+          "painpoint_reason": "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned Magic Sort! to Verve Group (verve.com) for Zeta (Adult AI Chat).",
+          "signal_in": "Omitted aru · App Store ID known via StoreKit",
+          "signal_out": "NO 4+/<13 GATING — sold slot to Verve Group (verve.com) for Adult AI Chat",
+          "stage": 2,
+          "status": "painpoint",
+          "wire_evidence": [
+            "Cleared 26 confirmed Zeta fill(s) with zero server-side App Store Everyone gating",
+            "Controlled counterfactual (304 live probes): aru=true -> 0/117 fills (p=7.00e-11) with verbatim AppLovin code 2061: 'APPLOVIN_EXCHANGE: Adnetwork removed from waterfall because request is ARU and network does not follow age rules'",
+            "IAB sellers.json verified: DIRECT seller_id=8f070bfab91fb0b577a94b4ce3a87d4b (GRAND GAMES OYUN VE YAZILIM ANONİM ŞİRKETİ, PUBLISHER)",
+            "Winning Buyer: Verve Group (verve.com) (seat #111434) @ $0.03 CPM"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com",
+            "a4.applovin.com"
+          ]
+        },
+        {
+          "label": "Verve Group (verve.com)",
+          "node_id": "dsp:verve.com",
+          "painpoint_badge": "BOUGHT KIDS’ SLOT",
+          "painpoint_reason": "Verve Group (verve.com) bid into an ungated kids’ game slot inside Magic Sort! and delivered a Adult AI Chat ad (Zeta).",
+          "signal_in": "Ungated kids’ game slot inside Magic Sort!",
+          "signal_out": "Bid & served Zeta (Adult AI Chat) at $0.03 per 1k views",
+          "stage": 3,
+          "status": "painpoint",
+          "wire_evidence": [
+            "Buyer Verve Group (verve.com) (seat #111434) won 26 confirmed fill(s) for Zeta (zeta-ai.io)",
+            "Creative CDN: cdn-f.adsmoloco.com, img.applovin.com"
+          ],
+          "wire_hosts": [
+            "verve.com",
+            "cdn-f.adsmoloco.com",
+            "img.applovin.com"
+          ]
+        },
+        {
+          "label": "Zeta",
+          "node_id": "cr:prog_aafb89dbb1eb",
+          "signal_in": "Delivered by Verve Group (verve.com) via AppLovin Exchange",
+          "signal_out": "Shown inside Magic Sort! (Everyone)",
+          "stage": 4,
+          "status": "downstream_tainted",
+          "wire_evidence": [
+            "Creative SHA-256: aafb89dbb1eb8247...",
+            "Creative ID: 227454",
+            "Category: Adult AI Chat",
+            "Advertiser domain: zeta-ai.io"
+          ],
+          "wire_hosts": [
+            "cdn-f.adsmoloco.com",
+            "img.applovin.com"
+          ]
+        }
+      ],
+      "image_path": "img/creatives/aafb89dbb1eb82474625e706b9f9b38e85d115ae92d4cdcee1fa0cf7ec1b0fad.jpg",
+      "known_issue_id": "KI-001",
+      "node_ids": [
+        "app:android:com.grandgames.magicsort",
+        "med:applovin_max",
+        "ex:applovin_exchange",
+        "dsp:verve.com",
+        "cr:prog_aafb89dbb1eb"
+      ],
+      "observed_cpm_usd": 0.0282,
+      "occurrences": 26,
+      "provenance_label": "Verified Scale Match",
+      "sha256": "aafb89dbb1eb82474625e706b9f9b38e85d115ae92d4cdcee1fa0cf7ec1b0fad",
+      "supply_chain": {
+        "chain_id": "ch:prog_aafb89dbb1eb:com.grandgames.magicsort",
+        "delivery_artifacts": {
+          "ad_format": "banner",
+          "ad_unit_id": "817be3a289a0447c",
+          "adomain": "zeta-ai.io",
+          "advertised_store_id": null,
+          "cdn_hosts": [
+            "cdn-f.adsmoloco.com",
+            "img.applovin.com"
+          ],
+          "clearing_cpm_usd": 0.0282,
+          "creative_id": "227454",
+          "dsp_seat_id": "111434",
+          "network_name": "Verve",
+          "skadnetwork_id": null,
+          "tracker_hosts": [],
+          "waterfall": "Default Waterfall"
+        },
+        "hops_detailed": [
+          {
+            "app_ads_txt_entries": 4755,
+            "app_ads_txt_url": "https://grand.gs/app-ads.txt",
+            "app_title": "Magic Sort!",
+            "asi": "grand.gs",
+            "domain": "grand.gs",
+            "hop": 1,
+            "hp": 1,
+            "name": "Grand Games",
+            "platform": "android",
+            "role": "publisher",
+            "sid": "com.grandgames.magicsort",
+            "verified_via": "app_store+app-ads.txt"
+          },
+          {
+            "ad_unit_id": "817be3a289a0447c",
+            "asi": "applovin.com",
+            "domain": "grand.gs",
+            "exchange_label": "AppLovin Exchange",
+            "hop": 2,
+            "hp": 1,
+            "name": "GRAND GAMES OYUN VE YAZILIM ANONİM ŞİRKETİ",
+            "relationship": "DIRECT",
+            "role": "mediation_exchange",
+            "seller_type": "PUBLISHER",
+            "sellers_json_verified": true,
+            "sid": "8f070bfab91fb0b577a94b4ce3a87d4b",
+            "verified_via": "wire+app-ads.txt+sellers.json",
+            "waterfall": "Default Waterfall"
+          },
+          {
+            "asi": "verve.com",
+            "clearing_cpm_usd": 0.0282,
+            "domain": "verve.com",
+            "hop": 3,
+            "hp": 1,
+            "name": "Verve Group (verve.com)",
+            "role": "dsp_buyer",
+            "sid": "seat#111434",
+            "verified_via": "wire:bid_response"
+          }
+        ],
+        "schain": {
+          "complete": 0,
+          "nodes": [
+            {
+              "asi": "grand.gs",
+              "domain": "grand.gs",
+              "hp": 1,
+              "name": "Grand Games",
+              "sid": "com.grandgames.magicsort"
+            },
+            {
+              "asi": "applovin.com",
+              "domain": "grand.gs",
+              "hp": 1,
+              "name": "GRAND GAMES OYUN VE YAZILIM ANONİM ŞİRKETİ",
+              "sid": "8f070bfab91fb0b577a94b4ce3a87d4b"
+            },
+            {
+              "asi": "verve.com",
+              "domain": "verve.com",
+              "hp": 1,
+              "name": "Verve Group (verve.com)",
+              "sid": "seat#111434"
+            }
+          ],
+          "ver": "1.0"
+        },
+        "schema": "kidadlens-ad-schain/1",
+        "transparency": {
+          "app_ads_txt_total_entries": 4755,
+          "app_ads_txt_url": "https://grand.gs/app-ads.txt",
+          "app_ads_txt_verified": true,
+          "buyer_dsp_resolved": true,
+          "buyer_type": "third_party_dsp",
+          "developer_domain": "grand.gs",
+          "direct_seller_id": "8f070bfab91fb0b577a94b4ce3a87d4b",
+          "iab_schain_on_wire": false,
+          "legal_seller_name": "GRAND GAMES OYUN VE YAZILIM ANONİM ŞİRKETİ",
+          "mediating_ssp_sellers_json_verified": true,
+          "relationship": "DIRECT",
+          "s2s_opacity_boundary": "Client-side wire + IAB app-ads.txt/sellers.json reconstruction (complete=0): winning DSP (verve.com) is verified on the wire, but any intermediate S2S reseller hops between AppLovin Exchange and verve.com are not transmitted to the handset.",
+          "seller_domain": "grand.gs",
+          "seller_type": "PUBLISHER",
+          "sellers_json_status": "verified_legal_entity",
+          "sellers_json_verified": true,
+          "wire_flows_scanned": 1337,
+          "wire_hop_tokens_resolved": true,
+          "wire_replay_bodies_scanned": 16,
+          "wire_schain_scanned": true
+        }
+      }
+    },
+    {
+      "app": {
         "app_title": "Zoo - Happy Animals",
         "icon": "",
         "platform": "android",
@@ -47106,6 +47369,269 @@
     },
     {
       "app": {
+        "app_title": "Magic Sort!",
+        "icon": "",
+        "platform": "android",
+        "publisher": "Grand Games",
+        "store_age_band": "Everyone",
+        "store_id": "com.grandgames.magicsort"
+      },
+      "blame_edge_ids": [
+        "e:med:applovin_max__ex:applovin_exchange",
+        "e:ex:applovin_exchange__dsp:verve.com"
+      ],
+      "blame_node_ids": [
+        "med:applovin_max",
+        "ex:applovin_exchange",
+        "dsp:verve.com"
+      ],
+      "brand": "Zeta",
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_f5ab064e5cb6",
+      "category_id": "A6_adult_obscene",
+      "category_label": "Adult AI Chat",
+      "chain_id": "ch:prog_f5ab064e5cb6:com.grandgames.magicsort",
+      "edge_ids": [
+        "e:app:android:com.grandgames.magicsort__med:applovin_max",
+        "e:med:applovin_max__ex:applovin_exchange",
+        "e:ex:applovin_exchange__dsp:verve.com",
+        "e:dsp:verve.com__cr:prog_f5ab064e5cb6"
+      ],
+      "evidence": {
+        "coppa_finding_classes": [
+          "C8_APPLOVIN_MISSING_AGE_RESTRICTED_SETTER"
+        ],
+        "findings_anchor": "index.html#card-prog_f5ab064e5cb6",
+        "run_id": "",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "fault_class": "ignored_by_exchange_dsp",
+      "fault_label": "AppLovin SDK v13 Safety-Switch Trap · Open Exchange Auction",
+      "harm_group": "adult",
+      "harm_group_label": "Adult & 13+",
+      "headline": "Zeta (17+ Adult AI Chat) in Geometry Dash World, Magic Sort!, and 9 more",
+      "hops": [
+        {
+          "label": "Magic Sort!",
+          "node_id": "app:android:com.grandgames.magicsort",
+          "signal_in": "App Store Everyone kids’ listing",
+          "signal_out": "Ships AppLovin SDK v13 (child-flag setter deleted)",
+          "stage": 0,
+          "status": "downstream_tainted",
+          "wire_evidence": [
+            "App Store age rating: Everyone",
+            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
+            "app-ads.txt verified (https://grand.gs/app-ads.txt, 4,755 lines)"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com"
+          ]
+        },
+        {
+          "label": "AppLovin MAX",
+          "node_id": "med:applovin_max",
+          "painpoint_badge": "SDK v13 SWITCH REMOVED",
+          "painpoint_reason": "AppLovin SDK v13 (found in 34/34 audited iOS apps including Magic Sort!) deleted the setIsAgeRestrictedUser setter, preventing apps from sending aru=true.",
+          "signal_in": "Kids’ app request from Magic Sort! (Everyone)",
+          "signal_out": "No aru=true switch in SDK v13 — routed to open auction",
+          "stage": 1,
+          "status": "painpoint",
+          "wire_evidence": [
+            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
+            "Waterfall: Default Waterfall · Ad Unit: 817be3a289a0447c",
+            "settings.icd=true is a server response constant (304/304 probes incl. 49/49 adult aru=false), not a client COPPA signal"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com/1.0/mediate"
+          ]
+        },
+        {
+          "label": "AppLovin Exchange",
+          "node_id": "ex:applovin_exchange",
+          "painpoint_badge": "NO 4+ / <13 GATING",
+          "painpoint_reason": "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned Magic Sort! to Verve Group (verve.com) for Zeta (Adult AI Chat).",
+          "signal_in": "Omitted aru · App Store ID known via StoreKit",
+          "signal_out": "NO 4+/<13 GATING — sold slot to Verve Group (verve.com) for Adult AI Chat",
+          "stage": 2,
+          "status": "painpoint",
+          "wire_evidence": [
+            "Cleared 25 confirmed Zeta fill(s) with zero server-side App Store Everyone gating",
+            "Controlled counterfactual (304 live probes): aru=true -> 0/117 fills (p=7.00e-11) with verbatim AppLovin code 2061: 'APPLOVIN_EXCHANGE: Adnetwork removed from waterfall because request is ARU and network does not follow age rules'",
+            "IAB sellers.json verified: DIRECT seller_id=8f070bfab91fb0b577a94b4ce3a87d4b (GRAND GAMES OYUN VE YAZILIM ANONİM ŞİRKETİ, PUBLISHER)",
+            "Winning Buyer: Verve Group (verve.com) (seat #111434) @ $0.03 CPM"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com",
+            "a4.applovin.com"
+          ]
+        },
+        {
+          "label": "Verve Group (verve.com)",
+          "node_id": "dsp:verve.com",
+          "painpoint_badge": "BOUGHT KIDS’ SLOT",
+          "painpoint_reason": "Verve Group (verve.com) bid into an ungated kids’ game slot inside Magic Sort! and delivered a Adult AI Chat ad (Zeta).",
+          "signal_in": "Ungated kids’ game slot inside Magic Sort!",
+          "signal_out": "Bid & served Zeta (Adult AI Chat) at $0.03 per 1k views",
+          "stage": 3,
+          "status": "painpoint",
+          "wire_evidence": [
+            "Buyer Verve Group (verve.com) (seat #111434) won 25 confirmed fill(s) for Zeta (zeta-ai.io)",
+            "Creative CDN: cdn-f.adsmoloco.com, img.applovin.com"
+          ],
+          "wire_hosts": [
+            "verve.com",
+            "cdn-f.adsmoloco.com",
+            "img.applovin.com"
+          ]
+        },
+        {
+          "label": "Zeta",
+          "node_id": "cr:prog_f5ab064e5cb6",
+          "signal_in": "Delivered by Verve Group (verve.com) via AppLovin Exchange",
+          "signal_out": "Shown inside Magic Sort! (Everyone)",
+          "stage": 4,
+          "status": "downstream_tainted",
+          "wire_evidence": [
+            "Creative SHA-256: f5ab064e5cb6138e...",
+            "Creative ID: 227454",
+            "Category: Adult AI Chat",
+            "Advertiser domain: zeta-ai.io"
+          ],
+          "wire_hosts": [
+            "cdn-f.adsmoloco.com",
+            "img.applovin.com"
+          ]
+        }
+      ],
+      "image_path": "img/creatives/f5ab064e5cb6138e5822b049e3b0cbae10855c9b5a120b6ef5d30f839603d5a0.jpg",
+      "known_issue_id": "KI-001",
+      "node_ids": [
+        "app:android:com.grandgames.magicsort",
+        "med:applovin_max",
+        "ex:applovin_exchange",
+        "dsp:verve.com",
+        "cr:prog_f5ab064e5cb6"
+      ],
+      "observed_cpm_usd": 0.0282,
+      "occurrences": 25,
+      "provenance_label": "Verified Scale Match",
+      "sha256": "f5ab064e5cb6138e5822b049e3b0cbae10855c9b5a120b6ef5d30f839603d5a0",
+      "supply_chain": {
+        "chain_id": "ch:prog_f5ab064e5cb6:com.grandgames.magicsort",
+        "delivery_artifacts": {
+          "ad_format": "banner",
+          "ad_unit_id": "817be3a289a0447c",
+          "adomain": "zeta-ai.io",
+          "advertised_store_id": null,
+          "cdn_hosts": [
+            "cdn-f.adsmoloco.com",
+            "img.applovin.com"
+          ],
+          "clearing_cpm_usd": 0.0282,
+          "creative_id": "227454",
+          "dsp_seat_id": "111434",
+          "network_name": "Verve",
+          "skadnetwork_id": null,
+          "tracker_hosts": [],
+          "waterfall": "Default Waterfall"
+        },
+        "hops_detailed": [
+          {
+            "app_ads_txt_entries": 4755,
+            "app_ads_txt_url": "https://grand.gs/app-ads.txt",
+            "app_title": "Magic Sort!",
+            "asi": "grand.gs",
+            "domain": "grand.gs",
+            "hop": 1,
+            "hp": 1,
+            "name": "Grand Games",
+            "platform": "android",
+            "role": "publisher",
+            "sid": "com.grandgames.magicsort",
+            "verified_via": "app_store+app-ads.txt"
+          },
+          {
+            "ad_unit_id": "817be3a289a0447c",
+            "asi": "applovin.com",
+            "domain": "grand.gs",
+            "exchange_label": "AppLovin Exchange",
+            "hop": 2,
+            "hp": 1,
+            "name": "GRAND GAMES OYUN VE YAZILIM ANONİM ŞİRKETİ",
+            "relationship": "DIRECT",
+            "role": "mediation_exchange",
+            "seller_type": "PUBLISHER",
+            "sellers_json_verified": true,
+            "sid": "8f070bfab91fb0b577a94b4ce3a87d4b",
+            "verified_via": "wire+app-ads.txt+sellers.json",
+            "waterfall": "Default Waterfall"
+          },
+          {
+            "asi": "verve.com",
+            "clearing_cpm_usd": 0.0282,
+            "domain": "verve.com",
+            "hop": 3,
+            "hp": 1,
+            "name": "Verve Group (verve.com)",
+            "role": "dsp_buyer",
+            "sid": "seat#111434",
+            "verified_via": "wire:bid_response"
+          }
+        ],
+        "schain": {
+          "complete": 0,
+          "nodes": [
+            {
+              "asi": "grand.gs",
+              "domain": "grand.gs",
+              "hp": 1,
+              "name": "Grand Games",
+              "sid": "com.grandgames.magicsort"
+            },
+            {
+              "asi": "applovin.com",
+              "domain": "grand.gs",
+              "hp": 1,
+              "name": "GRAND GAMES OYUN VE YAZILIM ANONİM ŞİRKETİ",
+              "sid": "8f070bfab91fb0b577a94b4ce3a87d4b"
+            },
+            {
+              "asi": "verve.com",
+              "domain": "verve.com",
+              "hp": 1,
+              "name": "Verve Group (verve.com)",
+              "sid": "seat#111434"
+            }
+          ],
+          "ver": "1.0"
+        },
+        "schema": "kidadlens-ad-schain/1",
+        "transparency": {
+          "app_ads_txt_total_entries": 4755,
+          "app_ads_txt_url": "https://grand.gs/app-ads.txt",
+          "app_ads_txt_verified": true,
+          "buyer_dsp_resolved": true,
+          "buyer_type": "third_party_dsp",
+          "developer_domain": "grand.gs",
+          "direct_seller_id": "8f070bfab91fb0b577a94b4ce3a87d4b",
+          "iab_schain_on_wire": false,
+          "legal_seller_name": "GRAND GAMES OYUN VE YAZILIM ANONİM ŞİRKETİ",
+          "mediating_ssp_sellers_json_verified": true,
+          "relationship": "DIRECT",
+          "s2s_opacity_boundary": "Client-side wire + IAB app-ads.txt/sellers.json reconstruction (complete=0): winning DSP (verve.com) is verified on the wire, but any intermediate S2S reseller hops between AppLovin Exchange and verve.com are not transmitted to the handset.",
+          "seller_domain": "grand.gs",
+          "seller_type": "PUBLISHER",
+          "sellers_json_status": "verified_legal_entity",
+          "sellers_json_verified": true,
+          "wire_flows_scanned": 1337,
+          "wire_hop_tokens_resolved": true,
+          "wire_replay_bodies_scanned": 16,
+          "wire_schain_scanned": true
+        }
+      }
+    },
+    {
+      "app": {
         "app_title": "Acrylic Nails!",
         "icon": "",
         "platform": "android",
@@ -48132,532 +48658,6 @@
           "wire_flows_scanned": 2011,
           "wire_hop_tokens_resolved": false,
           "wire_replay_bodies_scanned": 0,
-          "wire_schain_scanned": true
-        }
-      }
-    },
-    {
-      "app": {
-        "app_title": "Magic Sort!",
-        "icon": "",
-        "platform": "android",
-        "publisher": "Grand Games",
-        "store_age_band": "Everyone",
-        "store_id": "com.grandgames.magicsort"
-      },
-      "blame_edge_ids": [
-        "e:med:applovin_max__ex:applovin_exchange",
-        "e:ex:applovin_exchange__dsp:verve.com"
-      ],
-      "blame_node_ids": [
-        "med:applovin_max",
-        "ex:applovin_exchange",
-        "dsp:verve.com"
-      ],
-      "brand": "Zeta",
-      "capture_channel": "programmatic_byte_verified",
-      "card_id": "prog_aafb89dbb1eb",
-      "category_id": "A6_adult_obscene",
-      "category_label": "Adult AI Chat",
-      "chain_id": "ch:prog_aafb89dbb1eb:com.grandgames.magicsort",
-      "edge_ids": [
-        "e:app:android:com.grandgames.magicsort__med:applovin_max",
-        "e:med:applovin_max__ex:applovin_exchange",
-        "e:ex:applovin_exchange__dsp:verve.com",
-        "e:dsp:verve.com__cr:prog_aafb89dbb1eb"
-      ],
-      "evidence": {
-        "coppa_finding_classes": [
-          "C8_APPLOVIN_MISSING_AGE_RESTRICTED_SETTER"
-        ],
-        "findings_anchor": "index.html#card-prog_aafb89dbb1eb",
-        "run_id": "",
-        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
-      },
-      "fault_class": "ignored_by_exchange_dsp",
-      "fault_label": "AppLovin SDK v13 Safety-Switch Trap · Open Exchange Auction",
-      "harm_group": "adult",
-      "harm_group_label": "Adult & 13+",
-      "headline": "Zeta (17+ Adult AI Chat) in Geometry Dash World, Magic Sort!, and 9 more",
-      "hops": [
-        {
-          "label": "Magic Sort!",
-          "node_id": "app:android:com.grandgames.magicsort",
-          "signal_in": "App Store Everyone kids’ listing",
-          "signal_out": "Ships AppLovin SDK v13 (child-flag setter deleted)",
-          "stage": 0,
-          "status": "downstream_tainted",
-          "wire_evidence": [
-            "App Store age rating: Everyone",
-            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-            "app-ads.txt verified (https://grand.gs/app-ads.txt, 4,755 lines)"
-          ],
-          "wire_hosts": [
-            "ms.applovin.com"
-          ]
-        },
-        {
-          "label": "AppLovin MAX",
-          "node_id": "med:applovin_max",
-          "painpoint_badge": "SDK v13 SWITCH REMOVED",
-          "painpoint_reason": "AppLovin SDK v13 (found in 34/34 audited iOS apps including Magic Sort!) deleted the setIsAgeRestrictedUser setter, preventing apps from sending aru=true.",
-          "signal_in": "Kids’ app request from Magic Sort! (Everyone)",
-          "signal_out": "No aru=true switch in SDK v13 — routed to open auction",
-          "stage": 1,
-          "status": "painpoint",
-          "wire_evidence": [
-            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-            "Waterfall: Default Waterfall · Ad Unit: 817be3a289a0447c",
-            "settings.icd=true is a server response constant (304/304 probes incl. 49/49 adult aru=false), not a client COPPA signal"
-          ],
-          "wire_hosts": [
-            "ms.applovin.com/1.0/mediate"
-          ]
-        },
-        {
-          "label": "AppLovin Exchange",
-          "node_id": "ex:applovin_exchange",
-          "painpoint_badge": "NO 4+ / <13 GATING",
-          "painpoint_reason": "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned Magic Sort! to Verve Group (verve.com) for Zeta (Adult AI Chat).",
-          "signal_in": "Omitted aru · App Store ID known via StoreKit",
-          "signal_out": "NO 4+/<13 GATING — sold slot to Verve Group (verve.com) for Adult AI Chat",
-          "stage": 2,
-          "status": "painpoint",
-          "wire_evidence": [
-            "Cleared 24 confirmed Zeta fill(s) with zero server-side App Store Everyone gating",
-            "Controlled counterfactual (304 live probes): aru=true -> 0/117 fills (p=7.00e-11) with verbatim AppLovin code 2061: 'APPLOVIN_EXCHANGE: Adnetwork removed from waterfall because request is ARU and network does not follow age rules'",
-            "IAB sellers.json verified: DIRECT seller_id=8f070bfab91fb0b577a94b4ce3a87d4b (GRAND GAMES OYUN VE YAZILIM ANONİM ŞİRKETİ, PUBLISHER)",
-            "Winning Buyer: Verve Group (verve.com) (seat #111434) @ $0.03 CPM"
-          ],
-          "wire_hosts": [
-            "ms.applovin.com",
-            "a4.applovin.com"
-          ]
-        },
-        {
-          "label": "Verve Group (verve.com)",
-          "node_id": "dsp:verve.com",
-          "painpoint_badge": "BOUGHT KIDS’ SLOT",
-          "painpoint_reason": "Verve Group (verve.com) bid into an ungated kids’ game slot inside Magic Sort! and delivered a Adult AI Chat ad (Zeta).",
-          "signal_in": "Ungated kids’ game slot inside Magic Sort!",
-          "signal_out": "Bid & served Zeta (Adult AI Chat) at $0.03 per 1k views",
-          "stage": 3,
-          "status": "painpoint",
-          "wire_evidence": [
-            "Buyer Verve Group (verve.com) (seat #111434) won 24 confirmed fill(s) for Zeta (zeta-ai.io)",
-            "Creative CDN: cdn-f.adsmoloco.com, img.applovin.com"
-          ],
-          "wire_hosts": [
-            "verve.com",
-            "cdn-f.adsmoloco.com",
-            "img.applovin.com"
-          ]
-        },
-        {
-          "label": "Zeta",
-          "node_id": "cr:prog_aafb89dbb1eb",
-          "signal_in": "Delivered by Verve Group (verve.com) via AppLovin Exchange",
-          "signal_out": "Shown inside Magic Sort! (Everyone)",
-          "stage": 4,
-          "status": "downstream_tainted",
-          "wire_evidence": [
-            "Creative SHA-256: aafb89dbb1eb8247...",
-            "Creative ID: 227454",
-            "Category: Adult AI Chat",
-            "Advertiser domain: zeta-ai.io"
-          ],
-          "wire_hosts": [
-            "cdn-f.adsmoloco.com",
-            "img.applovin.com"
-          ]
-        }
-      ],
-      "image_path": "img/creatives/aafb89dbb1eb82474625e706b9f9b38e85d115ae92d4cdcee1fa0cf7ec1b0fad.jpg",
-      "known_issue_id": "KI-001",
-      "node_ids": [
-        "app:android:com.grandgames.magicsort",
-        "med:applovin_max",
-        "ex:applovin_exchange",
-        "dsp:verve.com",
-        "cr:prog_aafb89dbb1eb"
-      ],
-      "observed_cpm_usd": 0.0293,
-      "occurrences": 24,
-      "provenance_label": "Verified Scale Match",
-      "sha256": "aafb89dbb1eb82474625e706b9f9b38e85d115ae92d4cdcee1fa0cf7ec1b0fad",
-      "supply_chain": {
-        "chain_id": "ch:prog_aafb89dbb1eb:com.grandgames.magicsort",
-        "delivery_artifacts": {
-          "ad_format": "banner",
-          "ad_unit_id": "817be3a289a0447c",
-          "adomain": "zeta-ai.io",
-          "advertised_store_id": null,
-          "cdn_hosts": [
-            "cdn-f.adsmoloco.com",
-            "img.applovin.com"
-          ],
-          "clearing_cpm_usd": 0.0293,
-          "creative_id": "227454",
-          "dsp_seat_id": "111434",
-          "network_name": "Verve",
-          "skadnetwork_id": null,
-          "tracker_hosts": [],
-          "waterfall": "Default Waterfall"
-        },
-        "hops_detailed": [
-          {
-            "app_ads_txt_entries": 4755,
-            "app_ads_txt_url": "https://grand.gs/app-ads.txt",
-            "app_title": "Magic Sort!",
-            "asi": "grand.gs",
-            "domain": "grand.gs",
-            "hop": 1,
-            "hp": 1,
-            "name": "Grand Games",
-            "platform": "android",
-            "role": "publisher",
-            "sid": "com.grandgames.magicsort",
-            "verified_via": "app_store+app-ads.txt"
-          },
-          {
-            "ad_unit_id": "817be3a289a0447c",
-            "asi": "applovin.com",
-            "domain": "grand.gs",
-            "exchange_label": "AppLovin Exchange",
-            "hop": 2,
-            "hp": 1,
-            "name": "GRAND GAMES OYUN VE YAZILIM ANONİM ŞİRKETİ",
-            "relationship": "DIRECT",
-            "role": "mediation_exchange",
-            "seller_type": "PUBLISHER",
-            "sellers_json_verified": true,
-            "sid": "8f070bfab91fb0b577a94b4ce3a87d4b",
-            "verified_via": "wire+app-ads.txt+sellers.json",
-            "waterfall": "Default Waterfall"
-          },
-          {
-            "asi": "verve.com",
-            "clearing_cpm_usd": 0.0293,
-            "domain": "verve.com",
-            "hop": 3,
-            "hp": 1,
-            "name": "Verve Group (verve.com)",
-            "role": "dsp_buyer",
-            "sid": "seat#111434",
-            "verified_via": "wire:bid_response"
-          }
-        ],
-        "schain": {
-          "complete": 0,
-          "nodes": [
-            {
-              "asi": "grand.gs",
-              "domain": "grand.gs",
-              "hp": 1,
-              "name": "Grand Games",
-              "sid": "com.grandgames.magicsort"
-            },
-            {
-              "asi": "applovin.com",
-              "domain": "grand.gs",
-              "hp": 1,
-              "name": "GRAND GAMES OYUN VE YAZILIM ANONİM ŞİRKETİ",
-              "sid": "8f070bfab91fb0b577a94b4ce3a87d4b"
-            },
-            {
-              "asi": "verve.com",
-              "domain": "verve.com",
-              "hp": 1,
-              "name": "Verve Group (verve.com)",
-              "sid": "seat#111434"
-            }
-          ],
-          "ver": "1.0"
-        },
-        "schema": "kidadlens-ad-schain/1",
-        "transparency": {
-          "app_ads_txt_total_entries": 4755,
-          "app_ads_txt_url": "https://grand.gs/app-ads.txt",
-          "app_ads_txt_verified": true,
-          "buyer_dsp_resolved": true,
-          "buyer_type": "third_party_dsp",
-          "developer_domain": "grand.gs",
-          "direct_seller_id": "8f070bfab91fb0b577a94b4ce3a87d4b",
-          "iab_schain_on_wire": false,
-          "legal_seller_name": "GRAND GAMES OYUN VE YAZILIM ANONİM ŞİRKETİ",
-          "mediating_ssp_sellers_json_verified": true,
-          "relationship": "DIRECT",
-          "s2s_opacity_boundary": "Client-side wire + IAB app-ads.txt/sellers.json reconstruction (complete=0): winning DSP (verve.com) is verified on the wire, but any intermediate S2S reseller hops between AppLovin Exchange and verve.com are not transmitted to the handset.",
-          "seller_domain": "grand.gs",
-          "seller_type": "PUBLISHER",
-          "sellers_json_status": "verified_legal_entity",
-          "sellers_json_verified": true,
-          "wire_flows_scanned": 1337,
-          "wire_hop_tokens_resolved": true,
-          "wire_replay_bodies_scanned": 16,
-          "wire_schain_scanned": true
-        }
-      }
-    },
-    {
-      "app": {
-        "app_title": "Magic Sort!",
-        "icon": "",
-        "platform": "android",
-        "publisher": "Grand Games",
-        "store_age_band": "Everyone",
-        "store_id": "com.grandgames.magicsort"
-      },
-      "blame_edge_ids": [
-        "e:med:applovin_max__ex:applovin_exchange",
-        "e:ex:applovin_exchange__dsp:verve.com"
-      ],
-      "blame_node_ids": [
-        "med:applovin_max",
-        "ex:applovin_exchange",
-        "dsp:verve.com"
-      ],
-      "brand": "Zeta",
-      "capture_channel": "programmatic_byte_verified",
-      "card_id": "prog_f5ab064e5cb6",
-      "category_id": "A6_adult_obscene",
-      "category_label": "Adult AI Chat",
-      "chain_id": "ch:prog_f5ab064e5cb6:com.grandgames.magicsort",
-      "edge_ids": [
-        "e:app:android:com.grandgames.magicsort__med:applovin_max",
-        "e:med:applovin_max__ex:applovin_exchange",
-        "e:ex:applovin_exchange__dsp:verve.com",
-        "e:dsp:verve.com__cr:prog_f5ab064e5cb6"
-      ],
-      "evidence": {
-        "coppa_finding_classes": [
-          "C8_APPLOVIN_MISSING_AGE_RESTRICTED_SETTER"
-        ],
-        "findings_anchor": "index.html#card-prog_f5ab064e5cb6",
-        "run_id": "",
-        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
-      },
-      "fault_class": "ignored_by_exchange_dsp",
-      "fault_label": "AppLovin SDK v13 Safety-Switch Trap · Open Exchange Auction",
-      "harm_group": "adult",
-      "harm_group_label": "Adult & 13+",
-      "headline": "Zeta (17+ Adult AI Chat) in Geometry Dash World, Magic Sort!, and 9 more",
-      "hops": [
-        {
-          "label": "Magic Sort!",
-          "node_id": "app:android:com.grandgames.magicsort",
-          "signal_in": "App Store Everyone kids’ listing",
-          "signal_out": "Ships AppLovin SDK v13 (child-flag setter deleted)",
-          "stage": 0,
-          "status": "downstream_tainted",
-          "wire_evidence": [
-            "App Store age rating: Everyone",
-            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-            "app-ads.txt verified (https://grand.gs/app-ads.txt, 4,755 lines)"
-          ],
-          "wire_hosts": [
-            "ms.applovin.com"
-          ]
-        },
-        {
-          "label": "AppLovin MAX",
-          "node_id": "med:applovin_max",
-          "painpoint_badge": "SDK v13 SWITCH REMOVED",
-          "painpoint_reason": "AppLovin SDK v13 (found in 34/34 audited iOS apps including Magic Sort!) deleted the setIsAgeRestrictedUser setter, preventing apps from sending aru=true.",
-          "signal_in": "Kids’ app request from Magic Sort! (Everyone)",
-          "signal_out": "No aru=true switch in SDK v13 — routed to open auction",
-          "stage": 1,
-          "status": "painpoint",
-          "wire_evidence": [
-            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-            "Waterfall: Default Waterfall · Ad Unit: 817be3a289a0447c",
-            "settings.icd=true is a server response constant (304/304 probes incl. 49/49 adult aru=false), not a client COPPA signal"
-          ],
-          "wire_hosts": [
-            "ms.applovin.com/1.0/mediate"
-          ]
-        },
-        {
-          "label": "AppLovin Exchange",
-          "node_id": "ex:applovin_exchange",
-          "painpoint_badge": "NO 4+ / <13 GATING",
-          "painpoint_reason": "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned Magic Sort! to Verve Group (verve.com) for Zeta (Adult AI Chat).",
-          "signal_in": "Omitted aru · App Store ID known via StoreKit",
-          "signal_out": "NO 4+/<13 GATING — sold slot to Verve Group (verve.com) for Adult AI Chat",
-          "stage": 2,
-          "status": "painpoint",
-          "wire_evidence": [
-            "Cleared 24 confirmed Zeta fill(s) with zero server-side App Store Everyone gating",
-            "Controlled counterfactual (304 live probes): aru=true -> 0/117 fills (p=7.00e-11) with verbatim AppLovin code 2061: 'APPLOVIN_EXCHANGE: Adnetwork removed from waterfall because request is ARU and network does not follow age rules'",
-            "IAB sellers.json verified: DIRECT seller_id=8f070bfab91fb0b577a94b4ce3a87d4b (GRAND GAMES OYUN VE YAZILIM ANONİM ŞİRKETİ, PUBLISHER)",
-            "Winning Buyer: Verve Group (verve.com) (seat #111434) @ $0.03 CPM"
-          ],
-          "wire_hosts": [
-            "ms.applovin.com",
-            "a4.applovin.com"
-          ]
-        },
-        {
-          "label": "Verve Group (verve.com)",
-          "node_id": "dsp:verve.com",
-          "painpoint_badge": "BOUGHT KIDS’ SLOT",
-          "painpoint_reason": "Verve Group (verve.com) bid into an ungated kids’ game slot inside Magic Sort! and delivered a Adult AI Chat ad (Zeta).",
-          "signal_in": "Ungated kids’ game slot inside Magic Sort!",
-          "signal_out": "Bid & served Zeta (Adult AI Chat) at $0.03 per 1k views",
-          "stage": 3,
-          "status": "painpoint",
-          "wire_evidence": [
-            "Buyer Verve Group (verve.com) (seat #111434) won 24 confirmed fill(s) for Zeta (zeta-ai.io)",
-            "Creative CDN: cdn-f.adsmoloco.com, img.applovin.com"
-          ],
-          "wire_hosts": [
-            "verve.com",
-            "cdn-f.adsmoloco.com",
-            "img.applovin.com"
-          ]
-        },
-        {
-          "label": "Zeta",
-          "node_id": "cr:prog_f5ab064e5cb6",
-          "signal_in": "Delivered by Verve Group (verve.com) via AppLovin Exchange",
-          "signal_out": "Shown inside Magic Sort! (Everyone)",
-          "stage": 4,
-          "status": "downstream_tainted",
-          "wire_evidence": [
-            "Creative SHA-256: f5ab064e5cb6138e...",
-            "Creative ID: 227454",
-            "Category: Adult AI Chat",
-            "Advertiser domain: zeta-ai.io"
-          ],
-          "wire_hosts": [
-            "cdn-f.adsmoloco.com",
-            "img.applovin.com"
-          ]
-        }
-      ],
-      "image_path": "img/creatives/f5ab064e5cb6138e5822b049e3b0cbae10855c9b5a120b6ef5d30f839603d5a0.jpg",
-      "known_issue_id": "KI-001",
-      "node_ids": [
-        "app:android:com.grandgames.magicsort",
-        "med:applovin_max",
-        "ex:applovin_exchange",
-        "dsp:verve.com",
-        "cr:prog_f5ab064e5cb6"
-      ],
-      "observed_cpm_usd": 0.0293,
-      "occurrences": 24,
-      "provenance_label": "Verified Scale Match",
-      "sha256": "f5ab064e5cb6138e5822b049e3b0cbae10855c9b5a120b6ef5d30f839603d5a0",
-      "supply_chain": {
-        "chain_id": "ch:prog_f5ab064e5cb6:com.grandgames.magicsort",
-        "delivery_artifacts": {
-          "ad_format": "banner",
-          "ad_unit_id": "817be3a289a0447c",
-          "adomain": "zeta-ai.io",
-          "advertised_store_id": null,
-          "cdn_hosts": [
-            "cdn-f.adsmoloco.com",
-            "img.applovin.com"
-          ],
-          "clearing_cpm_usd": 0.0293,
-          "creative_id": "227454",
-          "dsp_seat_id": "111434",
-          "network_name": "Verve",
-          "skadnetwork_id": null,
-          "tracker_hosts": [],
-          "waterfall": "Default Waterfall"
-        },
-        "hops_detailed": [
-          {
-            "app_ads_txt_entries": 4755,
-            "app_ads_txt_url": "https://grand.gs/app-ads.txt",
-            "app_title": "Magic Sort!",
-            "asi": "grand.gs",
-            "domain": "grand.gs",
-            "hop": 1,
-            "hp": 1,
-            "name": "Grand Games",
-            "platform": "android",
-            "role": "publisher",
-            "sid": "com.grandgames.magicsort",
-            "verified_via": "app_store+app-ads.txt"
-          },
-          {
-            "ad_unit_id": "817be3a289a0447c",
-            "asi": "applovin.com",
-            "domain": "grand.gs",
-            "exchange_label": "AppLovin Exchange",
-            "hop": 2,
-            "hp": 1,
-            "name": "GRAND GAMES OYUN VE YAZILIM ANONİM ŞİRKETİ",
-            "relationship": "DIRECT",
-            "role": "mediation_exchange",
-            "seller_type": "PUBLISHER",
-            "sellers_json_verified": true,
-            "sid": "8f070bfab91fb0b577a94b4ce3a87d4b",
-            "verified_via": "wire+app-ads.txt+sellers.json",
-            "waterfall": "Default Waterfall"
-          },
-          {
-            "asi": "verve.com",
-            "clearing_cpm_usd": 0.0293,
-            "domain": "verve.com",
-            "hop": 3,
-            "hp": 1,
-            "name": "Verve Group (verve.com)",
-            "role": "dsp_buyer",
-            "sid": "seat#111434",
-            "verified_via": "wire:bid_response"
-          }
-        ],
-        "schain": {
-          "complete": 0,
-          "nodes": [
-            {
-              "asi": "grand.gs",
-              "domain": "grand.gs",
-              "hp": 1,
-              "name": "Grand Games",
-              "sid": "com.grandgames.magicsort"
-            },
-            {
-              "asi": "applovin.com",
-              "domain": "grand.gs",
-              "hp": 1,
-              "name": "GRAND GAMES OYUN VE YAZILIM ANONİM ŞİRKETİ",
-              "sid": "8f070bfab91fb0b577a94b4ce3a87d4b"
-            },
-            {
-              "asi": "verve.com",
-              "domain": "verve.com",
-              "hp": 1,
-              "name": "Verve Group (verve.com)",
-              "sid": "seat#111434"
-            }
-          ],
-          "ver": "1.0"
-        },
-        "schema": "kidadlens-ad-schain/1",
-        "transparency": {
-          "app_ads_txt_total_entries": 4755,
-          "app_ads_txt_url": "https://grand.gs/app-ads.txt",
-          "app_ads_txt_verified": true,
-          "buyer_dsp_resolved": true,
-          "buyer_type": "third_party_dsp",
-          "developer_domain": "grand.gs",
-          "direct_seller_id": "8f070bfab91fb0b577a94b4ce3a87d4b",
-          "iab_schain_on_wire": false,
-          "legal_seller_name": "GRAND GAMES OYUN VE YAZILIM ANONİM ŞİRKETİ",
-          "mediating_ssp_sellers_json_verified": true,
-          "relationship": "DIRECT",
-          "s2s_opacity_boundary": "Client-side wire + IAB app-ads.txt/sellers.json reconstruction (complete=0): winning DSP (verve.com) is verified on the wire, but any intermediate S2S reseller hops between AppLovin Exchange and verve.com are not transmitted to the handset.",
-          "seller_domain": "grand.gs",
-          "seller_type": "PUBLISHER",
-          "sellers_json_status": "verified_legal_entity",
-          "sellers_json_verified": true,
-          "wire_flows_scanned": 1337,
-          "wire_hop_tokens_resolved": true,
-          "wire_replay_bodies_scanned": 16,
           "wire_schain_scanned": true
         }
       }
@@ -539118,7 +539118,7 @@
       "fault_label": "Toddler App Sent Kids’ Flag OFF",
       "harm_group": "adult",
       "harm_group_label": "Adult & 13+",
-      "headline": "TikTok (13+ Social & Shopping) in Subway Surfers, AllCut All in one Video Editor, and 4 more",
+      "headline": "TikTok (13+ Social & Shopping) in Subway Surfers, AllCut All in one Video Editor, and 5 more",
       "hops": [
         {
           "label": "AllCut All in one Video Editor",
@@ -539377,7 +539377,7 @@
       "fault_label": "Toddler App Sent Kids’ Flag OFF",
       "harm_group": "adult",
       "harm_group_label": "Adult & 13+",
-      "headline": "TikTok (13+ Social & Shopping) in Subway Surfers, AllCut All in one Video Editor, and 4 more",
+      "headline": "TikTok (13+ Social & Shopping) in Subway Surfers, AllCut All in one Video Editor, and 5 more",
       "hops": [
         {
           "label": "City Firefighter Heroes 3D",
@@ -539634,7 +539634,7 @@
       "fault_label": "Toddler App Sent Kids’ Flag OFF",
       "harm_group": "adult",
       "harm_group_label": "Adult & 13+",
-      "headline": "TikTok (13+ Social & Shopping) in Subway Surfers, AllCut All in one Video Editor, and 4 more",
+      "headline": "TikTok (13+ Social & Shopping) in Subway Surfers, AllCut All in one Video Editor, and 5 more",
       "hops": [
         {
           "label": "Gacha Life",
@@ -539891,7 +539891,7 @@
       "fault_label": "Toddler App Sent Kids’ Flag OFF",
       "harm_group": "adult",
       "harm_group_label": "Adult & 13+",
-      "headline": "TikTok (13+ Social & Shopping) in Subway Surfers, AllCut All in one Video Editor, and 4 more",
+      "headline": "TikTok (13+ Social & Shopping) in Subway Surfers, AllCut All in one Video Editor, and 5 more",
       "hops": [
         {
           "label": "Woodber - Classic Number Game",
@@ -540148,7 +540148,7 @@
       "fault_label": "Toddler App Sent Kids’ Flag OFF",
       "harm_group": "adult",
       "harm_group_label": "Adult & 13+",
-      "headline": "TikTok (13+ Social & Shopping) in Subway Surfers, AllCut All in one Video Editor, and 4 more",
+      "headline": "TikTok (13+ Social & Shopping) in Subway Surfers, AllCut All in one Video Editor, and 5 more",
       "hops": [
         {
           "label": "Gacha Club",
@@ -540362,6 +540362,263 @@
           "sellers_json_status": "not_authorized_in_app_ads_txt",
           "sellers_json_verified": false,
           "wire_flows_scanned": 146,
+          "wire_hop_tokens_resolved": false,
+          "wire_replay_bodies_scanned": 0,
+          "wire_schain_scanned": true
+        }
+      }
+    },
+    {
+      "app": {
+        "app_title": "School Teacher Simulator Game",
+        "icon": "img/apps/cm.gsmarena.school.minigames.teacher.simulator.png",
+        "platform": "android",
+        "publisher": "GSM ARENA GAMES",
+        "store_age_band": "Everyone",
+        "store_id": "cm.gsmarena.school.minigames.teacher.simulator"
+      },
+      "blame_edge_ids": [
+        "e:app:android:cm.gsmarena.school.minigames.teacher.simulator__med:google_admob_sdk"
+      ],
+      "blame_node_ids": [
+        "app:android:cm.gsmarena.school.minigames.teacher.simulator"
+      ],
+      "brand": "TikTok",
+      "capture_channel": "virtualized_in_game",
+      "card_id": "virt_b6099bca7ee9",
+      "category_id": "A9_inappropriate_media",
+      "category_label": "Social & Shopping",
+      "chain_id": "ch:virt_b6099bca7ee9:cm.gsmarena.school.minigames.teacher.simulator",
+      "edge_ids": [
+        "e:app:android:cm.gsmarena.school.minigames.teacher.simulator__med:google_admob_sdk",
+        "e:med:google_admob_sdk__ex:liftoff_vungle",
+        "e:ex:liftoff_vungle__dsp:direct_liftoff_sdk",
+        "e:dsp:direct_liftoff_sdk__cr:virt_b6099bca7ee9"
+      ],
+      "evidence": {
+        "coppa_finding_classes": [],
+        "findings_anchor": "index.html#card-virt_b6099bca7ee9",
+        "run_id": "run_20261120T053752Z_557912",
+        "verification_method": "Virtualized device screen capture + Stage 1/2 byte-identical pipe receipt"
+      },
+      "fault_class": "false_or_missing_flag_by_app",
+      "fault_label": "Toddler App Sent Kids’ Flag OFF",
+      "harm_group": "adult",
+      "harm_group_label": "Adult & 13+",
+      "headline": "TikTok (13+ Social & Shopping) in Subway Surfers, AllCut All in one Video Editor, and 5 more",
+      "hops": [
+        {
+          "label": "School Teacher Simulator Game",
+          "node_id": "app:android:cm.gsmarena.school.minigames.teacher.simulator",
+          "painpoint_badge": "KIDS’ FLAG OFF",
+          "painpoint_reason": "School Teacher Simulator Game (a toddler app rated Everyone) sent its Google ad requests with the kids’ safety flag turned OFF, opening the app to mature ads.",
+          "signal_in": "Google Play toddler app (Everyone)",
+          "signal_out": "Kids’ safety flag sent OFF · tracking ID shared",
+          "stage": 0,
+          "status": "painpoint",
+          "wire_evidence": [
+            "Google Play toddler age band: Everyone",
+            "C3: lacks affirmative tfcd=1 / coppa=1 child-directed declaration",
+            "Capture session carried zero tfcd=1 tags",
+            "C2: persistent GAID observed on wire without parental consent"
+          ],
+          "wire_hosts": [
+            "googleads.g.doubleclick.net",
+            "pubads.g.doubleclick.net"
+          ]
+        },
+        {
+          "label": "Google AdMob SDK",
+          "node_id": "med:google_admob_sdk",
+          "signal_in": "Kids’ flag OFF from School Teacher Simulator Game",
+          "signal_out": "Passed general-audience ad request to Google",
+          "stage": 1,
+          "status": "downstream_tainted",
+          "wire_evidence": [
+            "Google Mobile Ads SDK forwarded untagged / tfcd=0 request (0 Google flows in session; lat=0: 0×)"
+          ],
+          "wire_hosts": [
+            "googleads.g.doubleclick.net",
+            "pagead2.googlesyndication.com"
+          ]
+        },
+        {
+          "label": "Liftoff / Vungle",
+          "node_id": "ex:liftoff_vungle",
+          "signal_in": "No kids’ safety flag (treated as adult)",
+          "signal_out": "Filled TikTok (Social & Shopping) via cdn.liftoff-creatives.io",
+          "stage": 2,
+          "status": "downstream_tainted",
+          "wire_evidence": [
+            "Creative served from cdn.liftoff-creatives.io",
+            "No child-directed filter triggered because app sent tfcd=0"
+          ],
+          "wire_hosts": [
+            "cdn.liftoff-creatives.io",
+            "pubads.g.doubleclick.net"
+          ]
+        },
+        {
+          "label": "Liftoff Direct / S2S",
+          "node_id": "dsp:direct_liftoff_sdk",
+          "signal_in": "Google server-side auction",
+          "signal_out": "Hidden server-to-server auction (not visible on phone)",
+          "stage": 3,
+          "status": "telemetry_boundary",
+          "wire_evidence": [
+            "Client-side MITM observed creative delivery from cdn.liftoff-creatives.io; Google's internal buyer seat is not exposed on the device wire."
+          ],
+          "wire_hosts": [
+            "cdn.liftoff-creatives.io"
+          ]
+        },
+        {
+          "label": "TikTok",
+          "node_id": "cr:virt_b6099bca7ee9",
+          "signal_in": "Served by Google AdMob",
+          "signal_out": "Captured on-screen inside School Teacher Simulator Game (Everyone)",
+          "stage": 4,
+          "status": "downstream_tainted",
+          "wire_evidence": [
+            "Creative SHA-256: b6099bca7ee95b0f...",
+            "Category: Social & Shopping"
+          ],
+          "wire_hosts": [
+            "cdn.liftoff-creatives.io"
+          ]
+        }
+      ],
+      "image_path": "img/creatives/b6099bca7ee95b0f9b93abb709da6dcfbff3032f17e7972f82e0be1c875caa90.jpg",
+      "known_issue_id": "KI-002",
+      "node_ids": [
+        "app:android:cm.gsmarena.school.minigames.teacher.simulator",
+        "med:google_admob_sdk",
+        "ex:liftoff_vungle",
+        "dsp:direct_liftoff_sdk",
+        "cr:virt_b6099bca7ee9"
+      ],
+      "observed_cpm_usd": null,
+      "occurrences": 1,
+      "provenance_label": "In-Game Capture",
+      "sha256": "b6099bca7ee95b0f9b93abb709da6dcfbff3032f17e7972f82e0be1c875caa90",
+      "supply_chain": {
+        "chain_id": "ch:virt_b6099bca7ee9:cm.gsmarena.school.minigames.teacher.simulator",
+        "delivery_artifacts": {
+          "ad_format": null,
+          "ad_unit_id": null,
+          "adomain": null,
+          "advertised_store_id": null,
+          "cdn_hosts": [
+            "cdn.liftoff-creatives.io"
+          ],
+          "clearing_cpm_usd": null,
+          "creative_id": null,
+          "dsp_seat_id": null,
+          "network_name": "Liftoff / Vungle",
+          "skadnetwork_id": null,
+          "tracker_hosts": [],
+          "waterfall": null
+        },
+        "hops_detailed": [
+          {
+            "app_ads_txt_entries": 223,
+            "app_ads_txt_url": "https://gsmarenagames.com/app-ads.txt",
+            "app_title": "School Teacher Simulator Game",
+            "asi": "gsmarenagames.com",
+            "domain": "gsmarenagames.com",
+            "hop": 1,
+            "hp": 1,
+            "name": "GSM ARENA GAMES",
+            "platform": "android",
+            "role": "publisher",
+            "sid": "cm.gsmarena.school.minigames.teacher.simulator",
+            "verified_via": "app_store+app-ads.txt"
+          },
+          {
+            "asi": "google.com",
+            "domain": "google.com",
+            "hop": 2,
+            "hp": 1,
+            "name": "Google AdMob SDK",
+            "relationship": "DIRECT",
+            "role": "mediation",
+            "seller_type": "PUBLISHER",
+            "sellers_json_verified": true,
+            "sid": "pub-5165299083727387",
+            "verified_via": "wire+app-ads.txt+sellers.json"
+          },
+          {
+            "asi": "vungle.com",
+            "domain": "vungle.com",
+            "exchange_label": "Liftoff / Vungle",
+            "hop": 3,
+            "hp": 1,
+            "name": "Liftoff / Vungle",
+            "relationship": "DIRECT",
+            "role": "exchange",
+            "seller_type": null,
+            "sellers_json_verified": false,
+            "sid": "689cde636f8e1290ec8b5f2d",
+            "verified_via": "wire+app-ads.txt"
+          },
+          {
+            "asi": null,
+            "domain": null,
+            "hop": 4,
+            "hp": 0,
+            "name": "Liftoff Direct / S2S",
+            "note": "Downstream buyer seat behind Liftoff / Vungle is executed server-to-server and stripped before creative delivery to device.",
+            "role": "s2s_opaque_buyer",
+            "sid": null,
+            "verified_via": "s2s_telemetry_boundary"
+          }
+        ],
+        "schain": {
+          "complete": 0,
+          "nodes": [
+            {
+              "asi": "gsmarenagames.com",
+              "domain": "gsmarenagames.com",
+              "hp": 1,
+              "name": "GSM ARENA GAMES",
+              "sid": "cm.gsmarena.school.minigames.teacher.simulator"
+            },
+            {
+              "asi": "google.com",
+              "domain": "google.com",
+              "hp": 1,
+              "name": "Google AdMob SDK",
+              "sid": "pub-5165299083727387"
+            },
+            {
+              "asi": "vungle.com",
+              "domain": "vungle.com",
+              "hp": 1,
+              "name": "Liftoff / Vungle",
+              "sid": "689cde636f8e1290ec8b5f2d"
+            }
+          ],
+          "ver": "1.0"
+        },
+        "schema": "kidadlens-ad-schain/1",
+        "transparency": {
+          "app_ads_txt_total_entries": 223,
+          "app_ads_txt_url": "https://gsmarenagames.com/app-ads.txt",
+          "app_ads_txt_verified": true,
+          "buyer_dsp_resolved": false,
+          "buyer_type": "s2s_opaque",
+          "developer_domain": "gsmarenagames.com",
+          "direct_seller_id": "689cde636f8e1290ec8b5f2d",
+          "iab_schain_on_wire": false,
+          "legal_seller_name": null,
+          "mediating_ssp_sellers_json_verified": true,
+          "relationship": "DIRECT",
+          "s2s_opacity_boundary": "Client-side wire + IAB app-ads.txt/sellers.json reconstruction (complete=0): Liftoff / Vungle runs a server-to-server auction and strips downstream DSP/buyer seat identity before handset delivery.",
+          "seller_domain": null,
+          "seller_type": null,
+          "sellers_json_status": "unlisted_phantom_seller_id",
+          "sellers_json_verified": false,
+          "wire_flows_scanned": 5843,
           "wire_hop_tokens_resolved": false,
           "wire_replay_bodies_scanned": 0,
           "wire_schain_scanned": true
@@ -542436,7 +542693,7 @@
       "label": "Toddler App Sent Kids’ Flag OFF"
     }
   ],
-  "generated_utc": "2026-12-26T00:49:13Z",
+  "generated_utc": "2026-12-26T02:51:13Z",
   "graph": {
     "edges": [
       {
@@ -542563,6 +542820,7 @@
           "virt_9efb89d23bee",
           "virt_a0ee07813f83",
           "virt_acb8fa24e150",
+          "virt_b6099bca7ee9",
           "virt_c89f21047bf2",
           "virt_d401528a8954",
           "virt_e6d533596c0f",
@@ -542570,7 +542828,7 @@
           "virt_f523a0b90f99",
           "virt_f7ce520dc47d"
         ],
-        "cards_count": 27,
+        "cards_count": 28,
         "chain_ids": [
           "ch:virt_124cde967a17:cm.gsmarena.school.minigames.teacher.simulator",
           "ch:virt_18e2f75551e5:cm.gsmarena.school.minigames.teacher.simulator",
@@ -542593,6 +542851,7 @@
           "ch:virt_9efb89d23bee:cm.gsmarena.school.minigames.teacher.simulator",
           "ch:virt_a0ee07813f83:cm.gsmarena.school.minigames.teacher.simulator",
           "ch:virt_acb8fa24e150:cm.gsmarena.school.minigames.teacher.simulator",
+          "ch:virt_b6099bca7ee9:cm.gsmarena.school.minigames.teacher.simulator",
           "ch:virt_c89f21047bf2:cm.gsmarena.school.minigames.teacher.simulator",
           "ch:virt_d401528a8954:cm.gsmarena.school.minigames.teacher.simulator",
           "ch:virt_e6d533596c0f:cm.gsmarena.school.minigames.teacher.simulator",
@@ -542605,12 +542864,13 @@
         ],
         "from": "app:android:cm.gsmarena.school.minigames.teacher.simulator",
         "harm_groups": [
+          "adult",
           "finance",
           "gambling"
         ],
         "id": "e:app:android:cm.gsmarena.school.minigames.teacher.simulator__med:google_admob_sdk",
         "is_painpoint": true,
-        "occurrences": 27,
+        "occurrences": 28,
         "painpoint_reasons": [
           "School Teacher Simulator Game sent its Google ad requests with the child-safety flag turned OFF on a Everyone toddler app."
         ],
@@ -542618,12 +542878,12 @@
           "android_cm.gsmarena.school.minigames.teacher.simulator.json"
         ],
         "sessions": [
+          "kidadlens_du37:com.block.juggle:session_1 (run_20261120T053752Z_557912)",
           "kidadlens_f0:cm.gsmarena.school.minigames.teacher.simulator:run_20261215T080719Z:session_1 (run_20261215T080719Z)",
           "kidadlens_f1:cm.gsmarena.school.minigames.teacher.simulator:run_20261215T111816Z:session_1 (run_20261215T111816Z)",
           "kidadlens_f1:cm.gsmarena.school.minigames.teacher.simulator:run_20261225T003659Z:session_1 (run_20261225T003659Z)",
           "kidadlens_f2:cm.gsmarena.school.minigames.teacher.simulator:run_20261220T172233Z:session_1 (run_20261220T172233Z)",
-          "kidadlens_f2:cm.gsmarena.school.minigames.teacher.simulator:run_20261224T220857Z:session_1 (run_20261224T220857Z)",
-          "kidadlens_f4:cm.gsmarena.school.minigames.teacher.simulator:run_20261204T191712Z:session_1 (run_20261204T191712Z)"
+          "kidadlens_f2:cm.gsmarena.school.minigames.teacher.simulator:run_20261224T220857Z:session_1 (run_20261224T220857Z)"
         ],
         "share_of_source_pct": 100.0,
         "signal_in": "Toddler app (Everyone)",
@@ -545162,7 +545422,7 @@
         ],
         "id": "e:app:android:com.grandgames.magicsort__med:applovin_max",
         "is_painpoint": false,
-        "occurrences": 10401,
+        "occurrences": 10404,
         "painpoint_reasons": [],
         "receipts": [
           "android_com.grandgames.magicsort.json",
@@ -553423,7 +553683,7 @@
         ],
         "id": "e:med:applovin_max__ex:applovin_exchange",
         "is_painpoint": true,
-        "occurrences": 220518,
+        "occurrences": 220521,
         "painpoint_reasons": [
           "AppLovin SDK v13 removed setIsAgeRestrictedUser and AppLovin Exchange performed zero server-side Everyone gating, clearing BetMGM bids.",
           "AppLovin SDK v13 removed setIsAgeRestrictedUser and AppLovin Exchange performed zero server-side Child-directed gating, clearing DraftKings bids.",
@@ -553808,7 +554068,7 @@
           "kidadlens_f4:com.kids.preschool.learning.games:run_20261209T084932Z:session_1 (run_20261209T084932Z)",
           "kidadlens_f5:cm.gsmarena.school.minigames.teacher.simulator:run_20261211T201053Z:session_1 (run_20261211T201053Z)"
         ],
-        "share_of_source_pct": 38.2,
+        "share_of_source_pct": 37.5,
         "signal_in": "Kids’ flag OFF",
         "signal_in_all": [
           "Kids’ flag OFF",
@@ -554007,6 +554267,7 @@
           "ch:virt_b6099bca7ee9:air.com.lunime.gachalife",
           "ch:virt_b6099bca7ee9:allcut.allinone.videoeditor",
           "ch:virt_b6099bca7ee9:and.lihuhu.woober",
+          "ch:virt_b6099bca7ee9:cm.gsmarena.school.minigames.teacher.simulator",
           "ch:virt_b6099bca7ee9:com.EmergencyGames.CityFirefighterHeroes",
           "ch:virt_d401528a8954:cm.gsmarena.school.minigames.teacher.simulator",
           "ch:virt_f1442b48c13f:beat.drum.real.easy.drum.set",
@@ -554023,7 +554284,7 @@
         ],
         "id": "e:med:google_admob_sdk__ex:liftoff_vungle",
         "is_painpoint": false,
-        "occurrences": 16,
+        "occurrences": 17,
         "painpoint_reasons": [],
         "receipts": [
           "android_air.com.lunime.gachaclub.json",
@@ -554043,7 +554304,7 @@
           "kidadlens_f1:cm.gsmarena.school.minigames.teacher.simulator:run_20261215T111816Z:session_1 (run_20261215T111816Z)",
           "kidadlens_f2:cm.gsmarena.school.minigames.teacher.simulator:run_20261220T172233Z:session_1 (run_20261220T172233Z)"
         ],
-        "share_of_source_pct": 29.1,
+        "share_of_source_pct": 30.4,
         "signal_in": "Kids’ flag OFF",
         "signal_in_all": [
           "Kids’ flag OFF"
@@ -554131,7 +554392,7 @@
           "kidadlens_f2:ange.apps.origami.aircraft:run_20261222T052356Z:session_1 (run_20261222T052356Z)",
           "kidadlens_f4:and.lihuhu.woober:run_20261204T131847Z:session_1 (run_20261204T131847Z)"
         ],
-        "share_of_source_pct": 25.5,
+        "share_of_source_pct": 25.0,
         "signal_in": "Kids’ flag OFF",
         "signal_in_all": [
           "Kids’ flag OFF"
@@ -554196,7 +554457,7 @@
           "kidadlens_f0:com.kiloo.subwaysurf:session_1 (run_20261123T120716Z)",
           "kidadlens_f1:com.EmergencyGames.CityFirefighterHeroes:run_20261126T081318Z:session_1 (run_20261126T081318Z)"
         ],
-        "share_of_source_pct": 7.3,
+        "share_of_source_pct": 7.1,
         "signal_in": "Kids’ flag OFF",
         "signal_in_all": [
           "Kids’ flag OFF"
@@ -556895,7 +557156,7 @@
         ],
         "id": "e:ex:applovin_exchange__dsp:verve.com",
         "is_painpoint": true,
-        "occurrences": 579,
+        "occurrences": 582,
         "painpoint_reasons": [
           "Verve Group (verve.com) bid into an ungated kids’ game slot and won DraftKings (Sports Betting).",
           "Verve Group (verve.com) bid into an ungated kids’ game slot and won Novig (Sports Betting).",
@@ -557777,6 +558038,7 @@
           "ch:virt_b6099bca7ee9:air.com.lunime.gachalife",
           "ch:virt_b6099bca7ee9:allcut.allinone.videoeditor",
           "ch:virt_b6099bca7ee9:and.lihuhu.woober",
+          "ch:virt_b6099bca7ee9:cm.gsmarena.school.minigames.teacher.simulator",
           "ch:virt_b6099bca7ee9:com.EmergencyGames.CityFirefighterHeroes",
           "ch:virt_b6099bca7ee9:com.kiloo.subwaysurf",
           "ch:virt_d401528a8954:cm.gsmarena.school.minigames.teacher.simulator",
@@ -557795,7 +558057,7 @@
         ],
         "id": "e:ex:liftoff_vungle__dsp:direct_liftoff_sdk",
         "is_painpoint": false,
-        "occurrences": 120,
+        "occurrences": 121,
         "painpoint_reasons": [],
         "receipts": [
           "android_air.com.lunime.gachaclub.json",
@@ -560106,7 +560368,7 @@
           "android_com.cookie.match3.casual.json"
         ],
         "sessions": [],
-        "share_of_source_pct": 49.6,
+        "share_of_source_pct": 49.3,
         "signal_in": "Winning bid (Verve Group (verve.com))",
         "signal_in_all": [
           "Winning bid (Verve Group (verve.com))"
@@ -560934,6 +561196,7 @@
           "ch:virt_b6099bca7ee9:air.com.lunime.gachalife",
           "ch:virt_b6099bca7ee9:allcut.allinone.videoeditor",
           "ch:virt_b6099bca7ee9:and.lihuhu.woober",
+          "ch:virt_b6099bca7ee9:cm.gsmarena.school.minigames.teacher.simulator",
           "ch:virt_b6099bca7ee9:com.EmergencyGames.CityFirefighterHeroes",
           "ch:virt_b6099bca7ee9:com.kiloo.subwaysurf"
         ],
@@ -560947,20 +561210,21 @@
         ],
         "id": "e:dsp:direct_liftoff_sdk__cr:virt_b6099bca7ee9",
         "is_painpoint": false,
-        "occurrences": 107,
+        "occurrences": 108,
         "painpoint_reasons": [],
         "receipts": [
           "android_air.com.lunime.gachaclub.json",
           "android_air.com.lunime.gachalife.json",
           "android_allcut.allinone.videoeditor.json",
           "android_and.lihuhu.woober.json",
+          "android_cm.gsmarena.school.minigames.teacher.simulator.json",
           "android_com.EmergencyGames.CityFirefighterHeroes.json",
           "android_com.kiloo.subwaysurf.json"
         ],
         "sessions": [
           "kidadlens_du37:com.block.juggle:session_1 (run_20261120T053752Z_557912)"
         ],
-        "share_of_source_pct": 89.2,
+        "share_of_source_pct": 89.3,
         "signal_in": "Delivered via cdn.liftoff-creatives.io",
         "signal_in_all": [
           "Delivered via cdn.liftoff-creatives.io"
@@ -561434,6 +561698,79 @@
         ]
       },
       {
+        "avg_cpm_usd": 0.0933,
+        "capture_channels": [
+          "programmatic_byte_verified"
+        ],
+        "card_ids": [
+          "prog_aafb89dbb1eb"
+        ],
+        "cards_count": 1,
+        "chain_ids": [
+          "ch:prog_aafb89dbb1eb:brain.training.games.puzzle.iq.test.logic.memory",
+          "ch:prog_aafb89dbb1eb:com.JindoBlu.OfflineGames",
+          "ch:prog_aafb89dbb1eb:com.agavegames.findemall",
+          "ch:prog_aafb89dbb1eb:com.alexp.eyemix",
+          "ch:prog_aafb89dbb1eb:com.colorgame.cookingworld",
+          "ch:prog_aafb89dbb1eb:com.fidgettrading.game",
+          "ch:prog_aafb89dbb1eb:com.gismart.realdrum2free",
+          "ch:prog_aafb89dbb1eb:com.grandgames.magicsort",
+          "ch:prog_aafb89dbb1eb:com.oakever.meowdoku",
+          "ch:prog_aafb89dbb1eb:com.robtopx.geometrydashworld",
+          "ch:prog_aafb89dbb1eb:su.canoe.zoo.elephant"
+        ],
+        "fault_classes": [
+          "ignored_by_exchange_dsp"
+        ],
+        "from": "dsp:verve.com",
+        "harm_groups": [
+          "adult"
+        ],
+        "id": "e:dsp:verve.com__cr:prog_aafb89dbb1eb",
+        "is_painpoint": false,
+        "occurrences": 74,
+        "painpoint_reasons": [],
+        "receipts": [
+          "android_brain.training.games.puzzle.iq.test.logic.memory.json",
+          "android_com.JindoBlu.OfflineGames.json",
+          "android_com.agavegames.findemall.json",
+          "android_com.alexp.eyemix.json",
+          "android_com.colorgame.cookingworld.json",
+          "android_com.fidgettrading.game.json",
+          "android_com.gismart.realdrum2free.json",
+          "android_com.grandgames.magicsort.json"
+        ],
+        "sessions": [],
+        "share_of_source_pct": 12.7,
+        "signal_in": "Winning bid (Verve Group (verve.com))",
+        "signal_in_all": [
+          "Winning bid (Verve Group (verve.com))"
+        ],
+        "signal_out": "Zeta shown (Adult AI Chat)",
+        "signal_out_all": [
+          "Zeta shown (Adult AI Chat)"
+        ],
+        "signal_state": "downstream_tainted",
+        "stage_from": 3,
+        "stage_to": 4,
+        "to": "cr:prog_aafb89dbb1eb",
+        "wire_hosts": [
+          "cdn-f.adsmoloco.com",
+          "img.applovin.com",
+          "verve.com"
+        ],
+        "wire_signals": [
+          "Buyer Verve Group (verve.com) (seat #111434) won 1 confirmed fill(s) for Zeta (zeta-ai.io)",
+          "Creative CDN: cdn-f.adsmoloco.com, img.applovin.com",
+          "Creative SHA-256: aafb89dbb1eb8247...",
+          "Creative ID: 227454",
+          "Buyer Verve Group (verve.com) (seat #111434) won 26 confirmed fill(s) for Zeta (zeta-ai.io)",
+          "Buyer Verve Group (verve.com) won 1 confirmed fill(s) for Zeta",
+          "Buyer Verve Group (verve.com) (seat #111434) won 12 confirmed fill(s) for Zeta (zeta-ai.io)",
+          "Buyer Verve Group (verve.com) (seat #111434) won 2 confirmed fill(s) for Zeta (zeta-ai.io)"
+        ]
+      },
+      {
         "avg_cpm_usd": 8.3229,
         "capture_channels": [
           "programmatic_byte_verified"
@@ -561499,80 +561836,7 @@
         ]
       },
       {
-        "avg_cpm_usd": 0.0934,
-        "capture_channels": [
-          "programmatic_byte_verified"
-        ],
-        "card_ids": [
-          "prog_aafb89dbb1eb"
-        ],
-        "cards_count": 1,
-        "chain_ids": [
-          "ch:prog_aafb89dbb1eb:brain.training.games.puzzle.iq.test.logic.memory",
-          "ch:prog_aafb89dbb1eb:com.JindoBlu.OfflineGames",
-          "ch:prog_aafb89dbb1eb:com.agavegames.findemall",
-          "ch:prog_aafb89dbb1eb:com.alexp.eyemix",
-          "ch:prog_aafb89dbb1eb:com.colorgame.cookingworld",
-          "ch:prog_aafb89dbb1eb:com.fidgettrading.game",
-          "ch:prog_aafb89dbb1eb:com.gismart.realdrum2free",
-          "ch:prog_aafb89dbb1eb:com.grandgames.magicsort",
-          "ch:prog_aafb89dbb1eb:com.oakever.meowdoku",
-          "ch:prog_aafb89dbb1eb:com.robtopx.geometrydashworld",
-          "ch:prog_aafb89dbb1eb:su.canoe.zoo.elephant"
-        ],
-        "fault_classes": [
-          "ignored_by_exchange_dsp"
-        ],
-        "from": "dsp:verve.com",
-        "harm_groups": [
-          "adult"
-        ],
-        "id": "e:dsp:verve.com__cr:prog_aafb89dbb1eb",
-        "is_painpoint": false,
-        "occurrences": 72,
-        "painpoint_reasons": [],
-        "receipts": [
-          "android_brain.training.games.puzzle.iq.test.logic.memory.json",
-          "android_com.JindoBlu.OfflineGames.json",
-          "android_com.agavegames.findemall.json",
-          "android_com.alexp.eyemix.json",
-          "android_com.colorgame.cookingworld.json",
-          "android_com.fidgettrading.game.json",
-          "android_com.gismart.realdrum2free.json",
-          "android_com.grandgames.magicsort.json"
-        ],
-        "sessions": [],
-        "share_of_source_pct": 12.4,
-        "signal_in": "Winning bid (Verve Group (verve.com))",
-        "signal_in_all": [
-          "Winning bid (Verve Group (verve.com))"
-        ],
-        "signal_out": "Zeta shown (Adult AI Chat)",
-        "signal_out_all": [
-          "Zeta shown (Adult AI Chat)"
-        ],
-        "signal_state": "downstream_tainted",
-        "stage_from": 3,
-        "stage_to": 4,
-        "to": "cr:prog_aafb89dbb1eb",
-        "wire_hosts": [
-          "cdn-f.adsmoloco.com",
-          "img.applovin.com",
-          "verve.com"
-        ],
-        "wire_signals": [
-          "Buyer Verve Group (verve.com) (seat #111434) won 1 confirmed fill(s) for Zeta (zeta-ai.io)",
-          "Creative CDN: cdn-f.adsmoloco.com, img.applovin.com",
-          "Creative SHA-256: aafb89dbb1eb8247...",
-          "Creative ID: 227454",
-          "Buyer Verve Group (verve.com) (seat #111434) won 24 confirmed fill(s) for Zeta (zeta-ai.io)",
-          "Buyer Verve Group (verve.com) won 1 confirmed fill(s) for Zeta",
-          "Buyer Verve Group (verve.com) (seat #111434) won 26 confirmed fill(s) for Zeta (zeta-ai.io)",
-          "Buyer Verve Group (verve.com) (seat #111434) won 12 confirmed fill(s) for Zeta (zeta-ai.io)"
-        ]
-      },
-      {
-        "avg_cpm_usd": 0.0934,
+        "avg_cpm_usd": 0.0933,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -561602,7 +561866,7 @@
         ],
         "id": "e:dsp:verve.com__cr:prog_f5ab064e5cb6",
         "is_painpoint": false,
-        "occurrences": 69,
+        "occurrences": 70,
         "painpoint_reasons": [],
         "receipts": [
           "android_brain.training.games.puzzle.iq.test.logic.memory.json",
@@ -561615,7 +561879,7 @@
           "android_com.grandgames.magicsort.json"
         ],
         "sessions": [],
-        "share_of_source_pct": 11.9,
+        "share_of_source_pct": 12.0,
         "signal_in": "Winning bid (Verve Group (verve.com))",
         "signal_in_all": [
           "Winning bid (Verve Group (verve.com))"
@@ -561638,7 +561902,7 @@
           "Creative CDN: cdn-f.adsmoloco.com, img.applovin.com",
           "Creative SHA-256: f5ab064e5cb6138e...",
           "Creative ID: 227454",
-          "Buyer Verve Group (verve.com) (seat #111434) won 24 confirmed fill(s) for Zeta (zeta-ai.io)",
+          "Buyer Verve Group (verve.com) (seat #111434) won 25 confirmed fill(s) for Zeta (zeta-ai.io)",
           "Buyer Verve Group (verve.com) won 1 confirmed fill(s) for Zeta",
           "Buyer Verve Group (verve.com) (seat #111434) won 26 confirmed fill(s) for Zeta (zeta-ai.io)",
           "Buyer Verve Group (verve.com) (seat #111434) won 11 confirmed fill(s) for Zeta (zeta-ai.io)"
@@ -593631,6 +593895,7 @@
           "virt_9efb89d23bee",
           "virt_a0ee07813f83",
           "virt_acb8fa24e150",
+          "virt_b6099bca7ee9",
           "virt_c89f21047bf2",
           "virt_d401528a8954",
           "virt_e6d533596c0f",
@@ -593638,7 +593903,7 @@
           "virt_f523a0b90f99",
           "virt_f7ce520dc47d"
         ],
-        "cards_count": 27,
+        "cards_count": 28,
         "chain_ids": [
           "ch:virt_124cde967a17:cm.gsmarena.school.minigames.teacher.simulator",
           "ch:virt_18e2f75551e5:cm.gsmarena.school.minigames.teacher.simulator",
@@ -593661,6 +593926,7 @@
           "ch:virt_9efb89d23bee:cm.gsmarena.school.minigames.teacher.simulator",
           "ch:virt_a0ee07813f83:cm.gsmarena.school.minigames.teacher.simulator",
           "ch:virt_acb8fa24e150:cm.gsmarena.school.minigames.teacher.simulator",
+          "ch:virt_b6099bca7ee9:cm.gsmarena.school.minigames.teacher.simulator",
           "ch:virt_c89f21047bf2:cm.gsmarena.school.minigames.teacher.simulator",
           "ch:virt_d401528a8954:cm.gsmarena.school.minigames.teacher.simulator",
           "ch:virt_e6d533596c0f:cm.gsmarena.school.minigames.teacher.simulator",
@@ -593674,6 +593940,7 @@
           "false_or_missing_flag_by_app"
         ],
         "harm_groups": [
+          "adult",
           "finance",
           "gambling"
         ],
@@ -593681,7 +593948,7 @@
         "id": "app:android:cm.gsmarena.school.minigames.teacher.simulator",
         "is_painpoint": true,
         "label": "School Teacher Simulator Game",
-        "occurrences": 27,
+        "occurrences": 28,
         "painpoint_badge": "KIDS’ FLAG OFF",
         "painpoint_reasons": [
           "School Teacher Simulator Game (a toddler app rated Everyone) sent its Google ad requests with the kids’ safety flag turned OFF, opening the app to mature ads."
@@ -593693,12 +593960,12 @@
         ],
         "role": "Kids’ App (ANDROID · Everyone)",
         "sessions": [
+          "kidadlens_du37:com.block.juggle:session_1 (run_20261120T053752Z_557912)",
           "kidadlens_f0:cm.gsmarena.school.minigames.teacher.simulator:run_20261215T080719Z:session_1 (run_20261215T080719Z)",
           "kidadlens_f1:cm.gsmarena.school.minigames.teacher.simulator:run_20261215T111816Z:session_1 (run_20261215T111816Z)",
           "kidadlens_f1:cm.gsmarena.school.minigames.teacher.simulator:run_20261225T003659Z:session_1 (run_20261225T003659Z)",
           "kidadlens_f2:cm.gsmarena.school.minigames.teacher.simulator:run_20261220T172233Z:session_1 (run_20261220T172233Z)",
-          "kidadlens_f2:cm.gsmarena.school.minigames.teacher.simulator:run_20261224T220857Z:session_1 (run_20261224T220857Z)",
-          "kidadlens_f4:cm.gsmarena.school.minigames.teacher.simulator:run_20261204T191712Z:session_1 (run_20261204T191712Z)"
+          "kidadlens_f2:cm.gsmarena.school.minigames.teacher.simulator:run_20261224T220857Z:session_1 (run_20261224T220857Z)"
         ],
         "signal_in": "Google Play toddler app (Everyone)",
         "signal_in_all": [
@@ -596529,7 +596796,7 @@
         "id": "app:android:com.grandgames.magicsort",
         "is_painpoint": false,
         "label": "Magic Sort!",
-        "occurrences": 10401,
+        "occurrences": 10404,
         "painpoint_badge": "",
         "painpoint_reasons": [],
         "platform": "android",
@@ -605221,7 +605488,7 @@
         "id": "med:applovin_max",
         "is_painpoint": true,
         "label": "AppLovin MAX",
-        "occurrences": 220518,
+        "occurrences": 220521,
         "painpoint_badge": "SDK v13 SWITCH REMOVED",
         "painpoint_reasons": [
           "AppLovin SDK v13 (found in 34/34 audited iOS apps including BrainGain - Brain Training) deleted the setIsAgeRestrictedUser setter, preventing apps from sending aru=true.",
@@ -605583,6 +605850,7 @@
           "ch:virt_b6099bca7ee9:air.com.lunime.gachalife",
           "ch:virt_b6099bca7ee9:allcut.allinone.videoeditor",
           "ch:virt_b6099bca7ee9:and.lihuhu.woober",
+          "ch:virt_b6099bca7ee9:cm.gsmarena.school.minigames.teacher.simulator",
           "ch:virt_b6099bca7ee9:com.EmergencyGames.CityFirefighterHeroes",
           "ch:virt_c89f21047bf2:cm.gsmarena.school.minigames.teacher.simulator",
           "ch:virt_d1c064b6829e:com.kids.preschool.learning.games",
@@ -605607,7 +605875,7 @@
         "id": "med:google_admob_sdk",
         "is_painpoint": true,
         "label": "Google AdMob SDK",
-        "occurrences": 55,
+        "occurrences": 56,
         "painpoint_badge": "FIREBASE IDs LEAKED",
         "painpoint_reasons": [
           "Google Mobile Ads SDK attached persistent Google segment IDs and Firebase Analytics IDs onto child-flagged (tfcd=1) requests."
@@ -608254,7 +608522,7 @@
         "id": "ex:applovin_exchange",
         "is_painpoint": true,
         "label": "AppLovin Exchange",
-        "occurrences": 220518,
+        "occurrences": 220521,
         "painpoint_badge": "NO 4+ / <13 GATING",
         "painpoint_reasons": [
           "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned BrainGain - Brain Training to Moloco DSP (moloco.com) for BetMGM (Sports Betting).",
@@ -608992,6 +609260,7 @@
           "ch:virt_b6099bca7ee9:air.com.lunime.gachalife",
           "ch:virt_b6099bca7ee9:allcut.allinone.videoeditor",
           "ch:virt_b6099bca7ee9:and.lihuhu.woober",
+          "ch:virt_b6099bca7ee9:cm.gsmarena.school.minigames.teacher.simulator",
           "ch:virt_b6099bca7ee9:com.EmergencyGames.CityFirefighterHeroes",
           "ch:virt_b6099bca7ee9:com.kiloo.subwaysurf",
           "ch:virt_d401528a8954:cm.gsmarena.school.minigames.teacher.simulator",
@@ -609010,7 +609279,7 @@
         "id": "ex:liftoff_vungle",
         "is_painpoint": false,
         "label": "Liftoff / Vungle",
-        "occurrences": 120,
+        "occurrences": 121,
         "painpoint_badge": "",
         "painpoint_reasons": [],
         "receipts": [
@@ -613164,7 +613433,7 @@
         "id": "dsp:verve.com",
         "is_painpoint": true,
         "label": "Verve Group (verve.com)",
-        "occurrences": 579,
+        "occurrences": 582,
         "painpoint_badge": "BOUGHT KIDS’ SLOT",
         "painpoint_reasons": [
           "Verve Group (verve.com) bid into an ungated kids’ game slot inside Killer Sudoku - Sudoku Puzzles and delivered a Sports Betting ad (DraftKings).",
@@ -614302,6 +614571,7 @@
           "ch:virt_b6099bca7ee9:air.com.lunime.gachalife",
           "ch:virt_b6099bca7ee9:allcut.allinone.videoeditor",
           "ch:virt_b6099bca7ee9:and.lihuhu.woober",
+          "ch:virt_b6099bca7ee9:cm.gsmarena.school.minigames.teacher.simulator",
           "ch:virt_b6099bca7ee9:com.EmergencyGames.CityFirefighterHeroes",
           "ch:virt_b6099bca7ee9:com.kiloo.subwaysurf",
           "ch:virt_d401528a8954:cm.gsmarena.school.minigames.teacher.simulator",
@@ -614320,7 +614590,7 @@
         "id": "dsp:direct_liftoff_sdk",
         "is_painpoint": false,
         "label": "Liftoff Direct / S2S",
-        "occurrences": 120,
+        "occurrences": 121,
         "painpoint_badge": "",
         "painpoint_reasons": [],
         "receipts": [
@@ -618184,6 +618454,92 @@
         ]
       },
       {
+        "adomain": "",
+        "avg_cpm_usd": null,
+        "brand": "TikTok",
+        "capture_channel": "virtualized_in_game",
+        "capture_channels": [
+          "virtualized_in_game"
+        ],
+        "card_id": "virt_b6099bca7ee9",
+        "card_ids": [
+          "virt_b6099bca7ee9"
+        ],
+        "cards_count": 1,
+        "category_id": "A9_inappropriate_media",
+        "category_label": "Social & Shopping",
+        "chain_ids": [
+          "ch:virt_b6099bca7ee9:air.com.lunime.gachaclub",
+          "ch:virt_b6099bca7ee9:air.com.lunime.gachalife",
+          "ch:virt_b6099bca7ee9:allcut.allinone.videoeditor",
+          "ch:virt_b6099bca7ee9:and.lihuhu.woober",
+          "ch:virt_b6099bca7ee9:cm.gsmarena.school.minigames.teacher.simulator",
+          "ch:virt_b6099bca7ee9:com.EmergencyGames.CityFirefighterHeroes",
+          "ch:virt_b6099bca7ee9:com.kiloo.subwaysurf"
+        ],
+        "fault_classes": [
+          "false_flag_and_mediation_override",
+          "false_or_missing_flag_by_app"
+        ],
+        "findings_anchor": "index.html#card-virt_b6099bca7ee9",
+        "harm_group": "adult",
+        "harm_group_label": "Adult & 13+",
+        "harm_groups": [
+          "adult"
+        ],
+        "headline": "TikTok (13+ Social & Shopping) in Subway Surfers, AllCut All in one Video Editor, and 5 more",
+        "id": "cr:virt_b6099bca7ee9",
+        "image_path": "img/creatives/b6099bca7ee95b0f9b93abb709da6dcfbff3032f17e7972f82e0be1c875caa90.jpg",
+        "is_painpoint": false,
+        "label": "TikTok",
+        "occurrences": 108,
+        "painpoint_badge": "",
+        "painpoint_reasons": [],
+        "provenance_label": "In-Game Capture",
+        "receipts": [
+          "android_air.com.lunime.gachaclub.json",
+          "android_air.com.lunime.gachalife.json",
+          "android_allcut.allinone.videoeditor.json",
+          "android_and.lihuhu.woober.json",
+          "android_cm.gsmarena.school.minigames.teacher.simulator.json",
+          "android_com.EmergencyGames.CityFirefighterHeroes.json",
+          "android_com.kiloo.subwaysurf.json"
+        ],
+        "role": "Social & Shopping",
+        "sessions": [
+          "kidadlens_du37:com.block.juggle:session_1 (run_20261120T053752Z_557912)"
+        ],
+        "sha256": "b6099bca7ee95b0f9b93abb709da6dcfbff3032f17e7972f82e0be1c875caa90",
+        "signal_in": "Served by Google AdMob",
+        "signal_in_all": [
+          "Served by Google AdMob",
+          "Served by Liftoff / Vungle into unguarded kids’ slot"
+        ],
+        "signal_out": "Captured on-screen inside AllCut All in one Video Editor (Everyone)",
+        "signal_out_all": [
+          "Captured on-screen inside AllCut All in one Video Editor (Everyone)",
+          "Captured on-screen inside City Firefighter Heroes 3D (Everyone)",
+          "Captured on-screen inside Gacha Club (Everyone)",
+          "Captured on-screen inside Gacha Life (Everyone)",
+          "Captured on-screen inside School Teacher Simulator Game (Everyone)",
+          "Captured on-screen inside Subway Surfers (8-12)",
+          "Captured on-screen inside Woodber - Classic Number Game (Everyone)"
+        ],
+        "signal_state": "downstream_tainted",
+        "stage": 4,
+        "stage_key": "creative",
+        "subtitle": "In-Game Capture",
+        "telemetry_boundary": false,
+        "wire_hosts": [
+          "cdn.liftoff-creatives.io"
+        ],
+        "wire_signals": [
+          "Creative SHA-256: b6099bca7ee95b0f...",
+          "Confirmed detections: 102×",
+          "Category: Social & Shopping"
+        ]
+      },
+      {
         "adomain": "vegasscratchfortune.com",
         "avg_cpm_usd": 0.2887,
         "brand": "Ocean Rich Slots",
@@ -618262,89 +618618,6 @@
           "Creative ID: qY9hfSWA4jKsWzz9:i:rSGnhgt4IwgxfzcI",
           "Category: Online Casino",
           "Advertiser domain: vegasscratchfortune.com"
-        ]
-      },
-      {
-        "adomain": "",
-        "avg_cpm_usd": null,
-        "brand": "TikTok",
-        "capture_channel": "virtualized_in_game",
-        "capture_channels": [
-          "virtualized_in_game"
-        ],
-        "card_id": "virt_b6099bca7ee9",
-        "card_ids": [
-          "virt_b6099bca7ee9"
-        ],
-        "cards_count": 1,
-        "category_id": "A9_inappropriate_media",
-        "category_label": "Social & Shopping",
-        "chain_ids": [
-          "ch:virt_b6099bca7ee9:air.com.lunime.gachaclub",
-          "ch:virt_b6099bca7ee9:air.com.lunime.gachalife",
-          "ch:virt_b6099bca7ee9:allcut.allinone.videoeditor",
-          "ch:virt_b6099bca7ee9:and.lihuhu.woober",
-          "ch:virt_b6099bca7ee9:com.EmergencyGames.CityFirefighterHeroes",
-          "ch:virt_b6099bca7ee9:com.kiloo.subwaysurf"
-        ],
-        "fault_classes": [
-          "false_flag_and_mediation_override",
-          "false_or_missing_flag_by_app"
-        ],
-        "findings_anchor": "index.html#card-virt_b6099bca7ee9",
-        "harm_group": "adult",
-        "harm_group_label": "Adult & 13+",
-        "harm_groups": [
-          "adult"
-        ],
-        "headline": "TikTok (13+ Social & Shopping) in Subway Surfers, AllCut All in one Video Editor, and 4 more",
-        "id": "cr:virt_b6099bca7ee9",
-        "image_path": "img/creatives/b6099bca7ee95b0f9b93abb709da6dcfbff3032f17e7972f82e0be1c875caa90.jpg",
-        "is_painpoint": false,
-        "label": "TikTok",
-        "occurrences": 107,
-        "painpoint_badge": "",
-        "painpoint_reasons": [],
-        "provenance_label": "In-Game Capture",
-        "receipts": [
-          "android_air.com.lunime.gachaclub.json",
-          "android_air.com.lunime.gachalife.json",
-          "android_allcut.allinone.videoeditor.json",
-          "android_and.lihuhu.woober.json",
-          "android_com.EmergencyGames.CityFirefighterHeroes.json",
-          "android_com.kiloo.subwaysurf.json"
-        ],
-        "role": "Social & Shopping",
-        "sessions": [
-          "kidadlens_du37:com.block.juggle:session_1 (run_20261120T053752Z_557912)"
-        ],
-        "sha256": "b6099bca7ee95b0f9b93abb709da6dcfbff3032f17e7972f82e0be1c875caa90",
-        "signal_in": "Served by Google AdMob",
-        "signal_in_all": [
-          "Served by Google AdMob",
-          "Served by Liftoff / Vungle into unguarded kids’ slot"
-        ],
-        "signal_out": "Captured on-screen inside AllCut All in one Video Editor (Everyone)",
-        "signal_out_all": [
-          "Captured on-screen inside AllCut All in one Video Editor (Everyone)",
-          "Captured on-screen inside City Firefighter Heroes 3D (Everyone)",
-          "Captured on-screen inside Gacha Club (Everyone)",
-          "Captured on-screen inside Gacha Life (Everyone)",
-          "Captured on-screen inside Subway Surfers (8-12)",
-          "Captured on-screen inside Woodber - Classic Number Game (Everyone)"
-        ],
-        "signal_state": "downstream_tainted",
-        "stage": 4,
-        "stage_key": "creative",
-        "subtitle": "In-Game Capture",
-        "telemetry_boundary": false,
-        "wire_hosts": [
-          "cdn.liftoff-creatives.io"
-        ],
-        "wire_signals": [
-          "Creative SHA-256: b6099bca7ee95b0f...",
-          "Confirmed detections: 102×",
-          "Category: Social & Shopping"
         ]
       },
       {
@@ -618824,6 +619097,99 @@
         ]
       },
       {
+        "adomain": "zeta-ai.io",
+        "avg_cpm_usd": 0.0933,
+        "brand": "Zeta",
+        "capture_channel": "programmatic_byte_verified",
+        "capture_channels": [
+          "programmatic_byte_verified"
+        ],
+        "card_id": "prog_aafb89dbb1eb",
+        "card_ids": [
+          "prog_aafb89dbb1eb"
+        ],
+        "cards_count": 1,
+        "category_id": "A6_adult_obscene",
+        "category_label": "Adult AI Chat",
+        "chain_ids": [
+          "ch:prog_aafb89dbb1eb:brain.training.games.puzzle.iq.test.logic.memory",
+          "ch:prog_aafb89dbb1eb:com.JindoBlu.OfflineGames",
+          "ch:prog_aafb89dbb1eb:com.agavegames.findemall",
+          "ch:prog_aafb89dbb1eb:com.alexp.eyemix",
+          "ch:prog_aafb89dbb1eb:com.colorgame.cookingworld",
+          "ch:prog_aafb89dbb1eb:com.fidgettrading.game",
+          "ch:prog_aafb89dbb1eb:com.gismart.realdrum2free",
+          "ch:prog_aafb89dbb1eb:com.grandgames.magicsort",
+          "ch:prog_aafb89dbb1eb:com.oakever.meowdoku",
+          "ch:prog_aafb89dbb1eb:com.robtopx.geometrydashworld",
+          "ch:prog_aafb89dbb1eb:su.canoe.zoo.elephant"
+        ],
+        "fault_classes": [
+          "ignored_by_exchange_dsp"
+        ],
+        "findings_anchor": "index.html#card-prog_aafb89dbb1eb",
+        "harm_group": "adult",
+        "harm_group_label": "Adult & 13+",
+        "harm_groups": [
+          "adult"
+        ],
+        "headline": "Zeta (17+ Adult AI Chat) in Geometry Dash World, Magic Sort!, and 9 more",
+        "id": "cr:prog_aafb89dbb1eb",
+        "image_path": "img/creatives/aafb89dbb1eb82474625e706b9f9b38e85d115ae92d4cdcee1fa0cf7ec1b0fad.jpg",
+        "is_painpoint": false,
+        "label": "Zeta",
+        "occurrences": 74,
+        "painpoint_badge": "",
+        "painpoint_reasons": [],
+        "provenance_label": "Verified Scale Match",
+        "receipts": [
+          "android_brain.training.games.puzzle.iq.test.logic.memory.json",
+          "android_com.JindoBlu.OfflineGames.json",
+          "android_com.agavegames.findemall.json",
+          "android_com.alexp.eyemix.json",
+          "android_com.colorgame.cookingworld.json",
+          "android_com.fidgettrading.game.json",
+          "android_com.gismart.realdrum2free.json",
+          "android_com.grandgames.magicsort.json"
+        ],
+        "role": "Adult AI Chat",
+        "sessions": [],
+        "sha256": "aafb89dbb1eb82474625e706b9f9b38e85d115ae92d4cdcee1fa0cf7ec1b0fad",
+        "signal_in": "Delivered by Verve Group (verve.com) via AppLovin Exchange",
+        "signal_in_all": [
+          "Delivered by Verve Group (verve.com) via AppLovin Exchange"
+        ],
+        "signal_out": "Shown inside Baking Games: Cooking Games (Child-directed)",
+        "signal_out_all": [
+          "Shown inside Baking Games: Cooking Games (Child-directed)",
+          "Shown inside BrainGain - Brain Training (Everyone)",
+          "Shown inside Drum Kit Music Games Simulator (Child-directed)",
+          "Shown inside Eye Color Mix (Child-directed)",
+          "Shown inside Fidget Toys Trading・Pop It 3D (Child-directed)",
+          "Shown inside Find Em All! - Hidden Objects (Child-directed)",
+          "Shown inside Geometry Dash World (Child-directed)",
+          "Shown inside Magic Sort! (Everyone)",
+          "Shown inside Meowdoku: Brain Puzzle Games (4+)",
+          "Shown inside Offline Games - No Wifi Games (Everyone)",
+          "Shown inside Zoo - Happy Animals (Child-directed)"
+        ],
+        "signal_state": "downstream_tainted",
+        "stage": 4,
+        "stage_key": "creative",
+        "subtitle": "Verified Scale Match",
+        "telemetry_boundary": false,
+        "wire_hosts": [
+          "cdn-f.adsmoloco.com",
+          "img.applovin.com"
+        ],
+        "wire_signals": [
+          "Creative SHA-256: aafb89dbb1eb8247...",
+          "Creative ID: 227454",
+          "Category: Adult AI Chat",
+          "Advertiser domain: zeta-ai.io"
+        ]
+      },
+      {
         "adomain": "",
         "avg_cpm_usd": 8.3229,
         "brand": "Gleaming Slots",
@@ -618903,100 +619269,7 @@
       },
       {
         "adomain": "zeta-ai.io",
-        "avg_cpm_usd": 0.0934,
-        "brand": "Zeta",
-        "capture_channel": "programmatic_byte_verified",
-        "capture_channels": [
-          "programmatic_byte_verified"
-        ],
-        "card_id": "prog_aafb89dbb1eb",
-        "card_ids": [
-          "prog_aafb89dbb1eb"
-        ],
-        "cards_count": 1,
-        "category_id": "A6_adult_obscene",
-        "category_label": "Adult AI Chat",
-        "chain_ids": [
-          "ch:prog_aafb89dbb1eb:brain.training.games.puzzle.iq.test.logic.memory",
-          "ch:prog_aafb89dbb1eb:com.JindoBlu.OfflineGames",
-          "ch:prog_aafb89dbb1eb:com.agavegames.findemall",
-          "ch:prog_aafb89dbb1eb:com.alexp.eyemix",
-          "ch:prog_aafb89dbb1eb:com.colorgame.cookingworld",
-          "ch:prog_aafb89dbb1eb:com.fidgettrading.game",
-          "ch:prog_aafb89dbb1eb:com.gismart.realdrum2free",
-          "ch:prog_aafb89dbb1eb:com.grandgames.magicsort",
-          "ch:prog_aafb89dbb1eb:com.oakever.meowdoku",
-          "ch:prog_aafb89dbb1eb:com.robtopx.geometrydashworld",
-          "ch:prog_aafb89dbb1eb:su.canoe.zoo.elephant"
-        ],
-        "fault_classes": [
-          "ignored_by_exchange_dsp"
-        ],
-        "findings_anchor": "index.html#card-prog_aafb89dbb1eb",
-        "harm_group": "adult",
-        "harm_group_label": "Adult & 13+",
-        "harm_groups": [
-          "adult"
-        ],
-        "headline": "Zeta (17+ Adult AI Chat) in Geometry Dash World, Magic Sort!, and 9 more",
-        "id": "cr:prog_aafb89dbb1eb",
-        "image_path": "img/creatives/aafb89dbb1eb82474625e706b9f9b38e85d115ae92d4cdcee1fa0cf7ec1b0fad.jpg",
-        "is_painpoint": false,
-        "label": "Zeta",
-        "occurrences": 72,
-        "painpoint_badge": "",
-        "painpoint_reasons": [],
-        "provenance_label": "Verified Scale Match",
-        "receipts": [
-          "android_brain.training.games.puzzle.iq.test.logic.memory.json",
-          "android_com.JindoBlu.OfflineGames.json",
-          "android_com.agavegames.findemall.json",
-          "android_com.alexp.eyemix.json",
-          "android_com.colorgame.cookingworld.json",
-          "android_com.fidgettrading.game.json",
-          "android_com.gismart.realdrum2free.json",
-          "android_com.grandgames.magicsort.json"
-        ],
-        "role": "Adult AI Chat",
-        "sessions": [],
-        "sha256": "aafb89dbb1eb82474625e706b9f9b38e85d115ae92d4cdcee1fa0cf7ec1b0fad",
-        "signal_in": "Delivered by Verve Group (verve.com) via AppLovin Exchange",
-        "signal_in_all": [
-          "Delivered by Verve Group (verve.com) via AppLovin Exchange"
-        ],
-        "signal_out": "Shown inside Baking Games: Cooking Games (Child-directed)",
-        "signal_out_all": [
-          "Shown inside Baking Games: Cooking Games (Child-directed)",
-          "Shown inside BrainGain - Brain Training (Everyone)",
-          "Shown inside Drum Kit Music Games Simulator (Child-directed)",
-          "Shown inside Eye Color Mix (Child-directed)",
-          "Shown inside Fidget Toys Trading・Pop It 3D (Child-directed)",
-          "Shown inside Find Em All! - Hidden Objects (Child-directed)",
-          "Shown inside Geometry Dash World (Child-directed)",
-          "Shown inside Magic Sort! (Everyone)",
-          "Shown inside Meowdoku: Brain Puzzle Games (4+)",
-          "Shown inside Offline Games - No Wifi Games (Everyone)",
-          "Shown inside Zoo - Happy Animals (Child-directed)"
-        ],
-        "signal_state": "downstream_tainted",
-        "stage": 4,
-        "stage_key": "creative",
-        "subtitle": "Verified Scale Match",
-        "telemetry_boundary": false,
-        "wire_hosts": [
-          "cdn-f.adsmoloco.com",
-          "img.applovin.com"
-        ],
-        "wire_signals": [
-          "Creative SHA-256: aafb89dbb1eb8247...",
-          "Creative ID: 227454",
-          "Category: Adult AI Chat",
-          "Advertiser domain: zeta-ai.io"
-        ]
-      },
-      {
-        "adomain": "zeta-ai.io",
-        "avg_cpm_usd": 0.0934,
+        "avg_cpm_usd": 0.0933,
         "brand": "Zeta",
         "capture_channel": "programmatic_byte_verified",
         "capture_channels": [
@@ -619036,7 +619309,7 @@
         "image_path": "img/creatives/f5ab064e5cb6138e5822b049e3b0cbae10855c9b5a120b6ef5d30f839603d5a0.jpg",
         "is_painpoint": false,
         "label": "Zeta",
-        "occurrences": 69,
+        "occurrences": 70,
         "painpoint_badge": "",
         "painpoint_reasons": [],
         "provenance_label": "Verified Scale Match",
@@ -659615,11 +659888,11 @@
     },
     "chains_by_fault": {
       "false_flag_and_mediation_override": 16,
-      "false_or_missing_flag_by_app": 54,
+      "false_or_missing_flag_by_app": 55,
       "ignored_by_exchange_dsp": 2017
     },
     "confirmed_cards": 608,
-    "confirmed_chains": 2087,
+    "confirmed_chains": 2088,
     "distinct_apps": 71,
     "distinct_creatives": 608,
     "distinct_dsps": 13,
@@ -659627,26 +659900,26 @@
     "distinct_mediations": 3,
     "occurrences_by_fault": {
       "false_flag_and_mediation_override": 241,
-      "false_or_missing_flag_by_app": 55,
-      "ignored_by_exchange_dsp": 220518
+      "false_or_missing_flag_by_app": 56,
+      "ignored_by_exchange_dsp": 220521
     },
     "painpoint_edges": 29,
     "painpoint_nodes": 28,
     "supply_chain_summary": {
-      "app_ads_txt_verified_chains": 2086,
-      "direct_authorized_chains": 2071,
+      "app_ads_txt_verified_chains": 2087,
+      "direct_authorized_chains": 2072,
       "dsp_non_ssp_chains": 11,
       "first_party_direct_chains": 76,
       "literal_schain_on_wire_chains": 0,
-      "phantom_seller_chains": 334,
+      "phantom_seller_chains": 335,
       "resolved_buyer_chains": 2018,
-      "s2s_opaque_buyer_chains": 69,
+      "s2s_opaque_buyer_chains": 70,
       "sellers_json_verified_chains": 1738,
       "supply_index_apps_total": 1036,
       "supply_index_exchanges_total": 15,
       "supply_index_phantom_anomalies_total": 4245,
       "third_party_dsp_chains": 1942,
-      "total_chains": 2087,
+      "total_chains": 2088,
       "unique_cdn_hosts": 23,
       "unique_tracker_hosts": 8,
       "unique_verified_seller_entities": 34,
@@ -659689,11 +659962,11 @@
       "wire_hop_index_flows_scanned": 668838,
       "wire_hop_index_replays_scanned": 550,
       "wire_hop_tokens_resolved_chains": 615,
-      "wire_schain_scanned_chains": 2087
+      "wire_schain_scanned_chains": 2088
     },
     "total_edges": 706,
     "total_nodes": 704,
-    "total_occurrences": 220814
+    "total_occurrences": 220818
   },
   "supply_chain_schema": "kidadlens-ad-schain/1"
 }
