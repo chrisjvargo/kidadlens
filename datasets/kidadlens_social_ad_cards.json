@@ -1,11 +1,11 @@
 {
   "schema": "kidadlens-public-dataset/kidadlens_social_ad_cards/1",
-  "generated_utc": "2026-12-26T13:02:38Z",
+  "generated_utc": "2026-12-26T15:03:26Z",
   "privacy_boundary": "No individual impression data are released. Like Pew Research Center's public-use files, KidAdLens withholds raw impression logs, device traces, and personally identifiable records—publishing only verified aggregate app-, creative-, network-, and auction-level datasets ready for independent replication.",
   "source": "KidAdLens — University of Colorado Boulder (CMDI / APRD)",
   "license": "CC BY 4.0 (Creative Commons Attribution 4.0 International)",
   "ethical_use_note": "Attribution required; non-binding academic norm: do not use for child profiling or ad targeting.",
-  "row_count": 34,
+  "row_count": 36,
   "fields": [
     "record_type",
     "is_ad",
@@ -19,6 +19,18 @@
     "image_path"
   ],
   "rows": [
+    {
+      "record_type": "observed_ad_card",
+      "record_id": "soccard_a497d3e9793546",
+      "is_ad": true,
+      "platform": "instagram",
+      "brand_or_rule": "bleacherreport",
+      "category_id": "alcohol",
+      "is_harm_restricted": true,
+      "evidence_tier": "social:account-natural",
+      "seen_at_utc": "2026-12-26T12:36:41+00:00",
+      "image_path": "img/social/a497d3e9793546ff54559c209592f2cefdc0d18c9d1a6a5d221f3e5a2ae30871.jpg"
+    },
     {
       "record_type": "observed_ad_card",
       "record_id": "soccard_1e4646d4aec4cf",
@@ -114,6 +126,18 @@
       "evidence_tier": "social:account-natural",
       "seen_at_utc": "2026-12-22T07:45:32+00:00",
       "image_path": "img/social/661d3141d91120efb9a9be31fadcc43bb1514f70f956c7d07ab318263e9ce344.jpg"
+    },
+    {
+      "record_type": "observed_ad_card",
+      "record_id": "soccard_fc941c0245dbfa",
+      "is_ad": true,
+      "platform": "instagram",
+      "brand_or_rule": "att",
+      "category_id": "other",
+      "is_harm_restricted": false,
+      "evidence_tier": "social:account-natural",
+      "seen_at_utc": "2026-12-26T12:36:47+00:00",
+      "image_path": "img/social/fc941c0245dbfa01f2448e298123918fb34ec59bd729a95b79ff25287f2e2384.jpg"
     },
     {
       "record_type": "observed_ad_card",
