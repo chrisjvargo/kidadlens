@@ -2,7 +2,7 @@
 
 - **Institution:** University of Colorado Boulder, College of Communication, Media, Design and Information (CMDI), Department of Advertising, Public Relations and Design (APRD)
 - **Principal Investigator:** Dr. Chris J. Vargo · **Doctoral Researcher:** Md Shahedur Rahman
-- **Updated (UTC):** 2026-12-26T08:57:46Z
+- **Updated (UTC):** 2026-12-26T11:00:48Z
 - **Public Portal:** https://chrisjvargo.com/kidadlens/
 - **License:** Creative Commons Attribution 4.0 International (CC BY 4.0). Non-binding ethical norm: cite CU Boulder CMDI and do not repurpose for child targeting.
 
@@ -35,7 +35,7 @@ No individual impression data are released. Like Pew Research Center's public-us
 5. **`kidadlens_coppa_network_paths.csv` / `.json`** (2,094 rows) — COPPA Child-Safety Signal & Per-Ad Programmatic Supply Paths (IAB schain)
 6. **`kidadlens_frontier_cpm_signals.csv` / `.json`** (10 rows) — Deep Measurement Expansion — Auction CPM by Plane & Child-Flag Posture
 7. **`kidadlens_frontier_consent_rates.csv` / `.json`** (12 rows) — Deep Measurement Expansion — Multi-Hop Privacy & Consent Signal Rates
-8. **`kidadlens_frontier_colorado_gpc.csv` / `.json`** (468 rows) — Deep Measurement Expansion — Colorado Universal Opt-Out (GPC) A/B Panel
+8. **`kidadlens_frontier_colorado_gpc.csv` / `.json`** (469 rows) — Deep Measurement Expansion — Colorado Universal Opt-Out (GPC) A/B Panel
 9. **`kidadlens_frontier_identity_assertions.csv` / `.json`** (30 rows) — Deep Measurement Expansion — Unauthenticated Identity Assertions (AdCOM atype / mm)
 10. **`kidadlens_frontier_adtech_asns.csv` / `.json`** (100 rows) — Deep Measurement Expansion — Ad-Tech Server Infrastructure (ASN & Country)
 11. **`kidadlens_frontier_deceptive_ux.csv` / `.json`** (37 rows) — Deep Measurement Expansion — Deceptive Ad UX, Pop-Under & Layering Telemetry
@@ -63,14 +63,14 @@ No individual impression data are released. Like Pew Research Center's public-us
 
 
 ## Complete Auto-Generated Schema & Column Dictionary (All 15 Datasets)
-- **Release Version:** `v2026-12-26` · **Generated UTC:** `2026-12-26T08:57:46Z`
+- **Release Version:** `v2026-12-26` · **Generated UTC:** `2026-12-26T11:00:48Z`
 - **License:** Creative Commons Attribution 4.0 International (`CC BY 4.0`).
 - **0–100 App Safety Score Equation (Piecewise):** When both subscores are measured (`290/568` scored apps), `Score = round(0.55 * Ad_Subscore + 0.45 * Privacy_Subscore)`. When only the privacy lane has completed (`278/568` scored apps: `149` with flagged ads under human lab review + `129` ad-capture pending), `Score` falls back to that single available subscore and the missing subscore column stays blank (`null`). Hard safety ceilings (applied post-blend to reproduce 100% of all 567 scored apps): `Verified Safe` => `Score = 100` (`Ad = 100, Privacy = 100`); otherwise after `base = round(0.55*Ad + 0.45*Privacy)` (or single available subscore), `if bad > 0: Score = min(base, 26)` (`Ad = max(6, 26 - 6*bad)`); `elif wire_severe > 0 and (mid_severe > 0 or static_severe > 0): Score = min(base, 38)`; `elif wire_severe > 0: Score = min(base, 42)`; `elif any_coppa_finding: Score = min(base, 68)`; and all non-Verified-Safe apps satisfy `Score = min(Score, 88)`. Explicit `17+` / `Mature 17+` adult titles are excluded from kids' scorecards.
 - **Safe Seal Criterion:** `>= 2,000` clean checks with `0` confirmed harmful creatives (Rule-of-Three 95% upper bound `p < 0.15%`) and `0` violations across all COPPA privacy-conduct gates (14 ad-clean apps currently held).
 
 ### 1. `kidadlens_verified_findings` — Verified Inappropriate Ads in Kids' Games
 - **Unit of analysis:** Unique verified creative card (aggregate across apps; no raw impression logs)
-- **Rows:** `608` · **CSV:** `datasets/kidadlens_verified_findings.csv` (`sha256: fda706285e99885e4b305e6e17f1d35c6031d8096ac6d81caac7468dd634f297`) · **JSON:** `datasets/kidadlens_verified_findings.json` (`sha256: 8543d94a434188e9b86daad1408ffa1f1fed4c616ca4088cf06fbe63b4b02cfb`)
+- **Rows:** `608` · **CSV:** `datasets/kidadlens_verified_findings.csv` (`sha256: fda706285e99885e4b305e6e17f1d35c6031d8096ac6d81caac7468dd634f297`) · **JSON:** `datasets/kidadlens_verified_findings.json` (`sha256: a5dd5ed659bb911900f94653782beb5857e2ca239365082caa07cfc55799ea5f`)
 - **Columns:**
   - `card_id` (`string`): Unique deterministic identifier for the verified mobile ad creative finding (`virt_*` in-game capture or `prog_*` wire replay). Non-empty: `608/608`.
   - `known_issue_id` (`string`): Linked KidAdLens systemic failure investigation identifier (KI-001 through KI-006). Values: `KI-001`, `KI-002`, `KI-003`. Non-empty: `608/608`.
@@ -95,7 +95,7 @@ No individual impression data are released. Like Pew Research Center's public-us
 
 ### 2. `kidadlens_app_store_scores` — Google Play & Apple App Store Kids' App Ecosystem Scorecard
 - **Unit of analysis:** Mobile application (aggregate scores; unscored apps explicitly marked 'unscored')
-- **Rows:** `795` · **CSV:** `datasets/kidadlens_app_store_scores.csv` (`sha256: 14835cb60bc2362ebfee1ad3f9480babe079bae970b567cd9c45137c85c8457c`) · **JSON:** `datasets/kidadlens_app_store_scores.json` (`sha256: 1163c4ac3d6a69c90c271ed248b0aacf0eb3eefbd7ba5e6c1245cfc73f549c22`)
+- **Rows:** `795` · **CSV:** `datasets/kidadlens_app_store_scores.csv` (`sha256: 12e24133d16bb3aaaa3c6712627895433eebb9e34a4b7db109cbe78b45e0633a`) · **JSON:** `datasets/kidadlens_app_store_scores.json` (`sha256: 5f0efaa547027071b2e96df5ccaa377c869cbe9b30dd8f841509b7db92144916`)
 - **Columns:**
   - `platform` (`string`): Mobile app store platform (`android` for Google Play or `ios` for Apple App Store). Values: `android`, `ios`. Non-empty: `795/795`.
   - `store_id` (`string`): Native Google Play package name or Apple App Store numeric track ID / bundle ID. Non-empty: `795/795`.
@@ -124,7 +124,7 @@ No individual impression data are released. Like Pew Research Center's public-us
 
 ### 3. `kidadlens_ad_economy_summary` — Kids' Mobile Ad Economy — Real Auction CPM Benchmarks
 - **Unit of analysis:** Network / ad-format aggregate (no individual auction or impression rows)
-- **Rows:** `15` · **CSV:** `datasets/kidadlens_ad_economy_summary.csv` (`sha256: 3f9d49a8db93ac3a305bc09165cba3711d67cc02ab80161ab399a001f51b72f2`) · **JSON:** `datasets/kidadlens_ad_economy_summary.json` (`sha256: 1343d8f5d82381c6b15228528988a57e263c97399a6d5389f5c68fe467820401`)
+- **Rows:** `15` · **CSV:** `datasets/kidadlens_ad_economy_summary.csv` (`sha256: 3f9d49a8db93ac3a305bc09165cba3711d67cc02ab80161ab399a001f51b72f2`) · **JSON:** `datasets/kidadlens_ad_economy_summary.json` (`sha256: 81158d6bcdd71842e2898e667b8975363f8f6891a8ed8cd02d93ba1f08319c6a`)
 - **Columns:**
   - `dimension` (`string`): Summary table dimension in `kidadlens_ad_economy_summary.csv` (`benchmark_summary`, `ad_network`, or `ad_format`). Values: `ad_format`, `ad_network`, `benchmark_summary`. Non-empty: `15/15`.
   - `group_label` (`string`): Name of the benchmark metric, ad network, or ad format summarized in this economy row. Non-empty: `15/15`.
@@ -136,7 +136,7 @@ No individual impression data are released. Like Pew Research Center's public-us
 
 ### 4. `kidadlens_economy_model_coefficients` — Kids' Ad Economy Regression & Within-Target Fixed-Effects Model Coefficients
 - **Unit of analysis:** Fitted model parameter row
-- **Rows:** `27` · **CSV:** `datasets/kidadlens_economy_model_coefficients.csv` (`sha256: cde971db06d4fa8f47a8ca77b24bf50c2c6a66be2773e5d1718d538a79f7f81e`) · **JSON:** `datasets/kidadlens_economy_model_coefficients.json` (`sha256: c828e7ce9a80eb5d4850fe02e16add27bd3e252fab44bbe6422a6d11b3ab3613`)
+- **Rows:** `27` · **CSV:** `datasets/kidadlens_economy_model_coefficients.csv` (`sha256: a23a655f8a6d591a772faa4ce1adb66adab19bcbba147a7cc735aeb19e1c9f6a`) · **JSON:** `datasets/kidadlens_economy_model_coefficients.json` (`sha256: 8162de15585d24244110d42706e87048dd2fbdc0b5bab7cf5ca8799ec67628e7`)
 - **Columns:**
   - `model_id` (`string`): Model specification identifier (`mobile_log_ols_v1` unpenalized log(CPM) OLS or `within_target_fe_<plane>_v1` within-target fixed-effects log(CPM)). Non-empty: `27/27`.
   - `plane` (`string`): Strictly isolated measurement plane (`in_app_mobile`, `web_companion`, or `web_benchmark`). Values: `in_app_mobile`, `web_benchmark`, `web_companion`. Non-empty: `27/27`.
@@ -155,7 +155,7 @@ No individual impression data are released. Like Pew Research Center's public-us
 
 ### 5. `kidadlens_coppa_network_paths` — COPPA Child-Safety Signal & Per-Ad Programmatic Supply Paths (IAB schain)
 - **Unit of analysis:** Unique verified delivery path (aggregate occurrence count; no individual session logs)
-- **Rows:** `2094` · **CSV:** `datasets/kidadlens_coppa_network_paths.csv` (`sha256: 528f45d489739a04b868af96d0ab2906525a6c5de34243a25c87821128220748`) · **JSON:** `datasets/kidadlens_coppa_network_paths.json` (`sha256: 7ce6b8067dbbf2101960ffa0c6ed5aafdcedc1fd6815b8b219d5d881e395cbfa`)
+- **Rows:** `2094` · **CSV:** `datasets/kidadlens_coppa_network_paths.csv` (`sha256: a665846bdd5f626acab699d0fc354f82a880940d6076573962ff0313d128fd0b`) · **JSON:** `datasets/kidadlens_coppa_network_paths.json` (`sha256: 7c1bd3f370af31984fc549f903e0165074c3519adc115dddbc5cbb6dae65ba08`)
 - **Columns:**
   - `chain_id` (`string`): Unique deterministic identifier for a reconstructed COPPA signal & ad-delivery supply chain. Non-empty: `2094/2094`.
   - `known_issue_id` (`string`): Linked KidAdLens systemic failure investigation identifier (KI-001 through KI-006). Values: `KI-001`, `KI-002`, `KI-003`. Non-empty: `2094/2094`.
@@ -187,7 +187,7 @@ No individual impression data are released. Like Pew Research Center's public-us
 
 ### 6. `kidadlens_frontier_cpm_signals` — Deep Measurement Expansion — Auction CPM by Plane & Child-Flag Posture
 - **Unit of analysis:** Plane / signal-posture aggregate (no individual bid logs)
-- **Rows:** `10` · **CSV:** `datasets/kidadlens_frontier_cpm_signals.csv` (`sha256: 722260d17af68e2c5236912f163e76c6ed1bc548939b31ad473b17e457ab8c7c`) · **JSON:** `datasets/kidadlens_frontier_cpm_signals.json` (`sha256: 89f8e37ba43d7e8e3da06ac496ef15bc17394817fb934d1548fd278f275bab3f`)
+- **Rows:** `10` · **CSV:** `datasets/kidadlens_frontier_cpm_signals.csv` (`sha256: 406a6caa6f47dee0a36b6f45efe358fedc30d0d1b290d7c97237b4fb2bc4e463`) · **JSON:** `datasets/kidadlens_frontier_cpm_signals.json` (`sha256: 77e3d9ba10a18fa9cbc728e98770509bc1c7cd5004d3b7b0e67eb4f8d0783f3c`)
 - **Columns:**
   - `plane` (`string`): Measurement isolation plane identifier (in_app_mobile, web_kids_developer, web_companion, web_benchmark, social_13plus_lab, or kids_podcasts_dai). Mobile kids' apps are never pooled with web or 13+ social. Values: `in_app_mobile`, `web_benchmark`, `web_companion`. Non-empty: `10/10`.
   - `plane_label` (`string`): Human-readable measurement plane name corresponding to `plane`. Values: `In-App Mobile (Kids’ Apps)`, `Kids’ Web & App Companion Sites`, `US Ad-Supported Web Benchmark`. Non-empty: `10/10`.
@@ -200,7 +200,7 @@ No individual impression data are released. Like Pew Research Center's public-us
 
 ### 7. `kidadlens_frontier_consent_rates` — Deep Measurement Expansion — Multi-Hop Privacy & Consent Signal Rates
 - **Unit of analysis:** Plane / signal posture aggregate
-- **Rows:** `12` · **CSV:** `datasets/kidadlens_frontier_consent_rates.csv` (`sha256: cca4a7006ece4cf70a9004d20b71cd2ec300e24b9841aad9f36b3366d19f8667`) · **JSON:** `datasets/kidadlens_frontier_consent_rates.json` (`sha256: a226979b29cd510649a5bfac5dc99af507e34b68ecf68265500c4ce9e2710155`)
+- **Rows:** `12` · **CSV:** `datasets/kidadlens_frontier_consent_rates.csv` (`sha256: 692c76ec3f521965a84bf6522a3974692c80ff8092763f1d6061db0bd509cd51`) · **JSON:** `datasets/kidadlens_frontier_consent_rates.json` (`sha256: 9bd107ac6abe53ccb7cd383ca76aa98e60c15c02296986f3316555b6e74f1220`)
 - **Columns:**
   - `plane` (`string`): Measurement isolation plane identifier (in_app_mobile, web_kids_developer, web_companion, web_benchmark, social_13plus_lab, or kids_podcasts_dai). Mobile kids' apps are never pooled with web or 13+ social. Values: `in_app_mobile`, `web_benchmark`, `web_companion`, `web_kids_developer`. Non-empty: `12/12`.
   - `gdpr_signal_posture` (`string`): Observed multi-hop GDPR/TCF/GPP/US-Privacy consent signal state on blank, banner-ignoring probes. Values: `gdpr_0`, `gdpr_1_no_tcstring`, `no_signal`. Non-empty: `12/12`.
@@ -209,22 +209,22 @@ No individual impression data are released. Like Pew Research Center's public-us
 
 ### 8. `kidadlens_frontier_colorado_gpc` — Deep Measurement Expansion — Colorado Universal Opt-Out (GPC) A/B Panel
 - **Unit of analysis:** Domain-level paired A/B aggregate (no cookies or IDs published)
-- **Rows:** `468` · **CSV:** `datasets/kidadlens_frontier_colorado_gpc.csv` (`sha256: d8ddc9b2c142eaf903ffac1c7e76bf821dc2bafab43e53e5090d37964729dc3b`) · **JSON:** `datasets/kidadlens_frontier_colorado_gpc.json` (`sha256: 543a2e5d234c342048b28b2435a9dc339c17b9010f64c432b58dc635162bf739`)
+- **Rows:** `469` · **CSV:** `datasets/kidadlens_frontier_colorado_gpc.csv` (`sha256: 9fc07b2f704f4cdff3062f5a7c5630d546cf82e24d978b708a098bc1984d71af`) · **JSON:** `datasets/kidadlens_frontier_colorado_gpc.json` (`sha256: 9310b9c544ab8485770abbe847a04a5b3da4e4585ce81a554efe3044e0a5e932`)
 - **Columns:**
-  - `plane` (`string`): Measurement isolation plane identifier (in_app_mobile, web_kids_developer, web_companion, web_benchmark, social_13plus_lab, or kids_podcasts_dai). Mobile kids' apps are never pooled with web or 13+ social. Values: `web_benchmark`, `web_companion`, `web_kids_developer`. Non-empty: `468/468`.
-  - `plane_label` (`string`): Human-readable measurement plane name corresponding to `plane`. Values: `Kids’ App Developer Websites`, `Kids’ Web & App Companion Sites`, `US Ad-Supported Web Benchmark`. Non-empty: `468/468`.
-  - `domain` (`string`): Tested publisher or kids'-app-developer web domain in the Colorado Privacy Act GPC paired A/B experiment. Non-empty: `468/468`.
-  - `vantage_geo` (`string`): Network egress geolocation of the clean-room Colorado probe (`US-CO`). Values: `US-CO`. Non-empty: `468/468`.
-  - `outcome` (`string`): Paired GPC experiment classification (`opt_out_ignored`, `opt_out_recorded_ids_persisted`, `tracking_reduced_without_explicit_usp`, `auction_stopped`, or `no_adtech_observed`). Values: `auction_stopped`, `no_adtech_observed`, `opt_out_ignored`, `opt_out_recorded_ids_persisted`, `tracking_reduced_without_explicit_usp`. Non-empty: `468/468`.
-  - `adtech_reqs_gpc_off` (`float`): Mean ad-tech third-party requests per load when `Sec-GPC: 1` header & DOM signal are OFF (control arm). Non-empty: `468/468`.
-  - `adtech_reqs_gpc_on` (`float`): Mean ad-tech third-party requests per load when `Sec-GPC: 1` is ON (treatment arm). Non-empty: `468/468`.
-  - `persistent_id_cookies_gpc_off` (`float`): Mean persistent third-party identifier cookies set per load with GPC OFF. Non-empty: `468/468`.
-  - `persistent_id_cookies_gpc_on` (`float`): Mean persistent third-party identifier cookies set per load with GPC ON. Non-empty: `468/468`.
-  - `opt_out_recorded_gpc_on` (`boolean`): Boolean indicating whether an explicit US-Privacy / GPP opt-out flag was transmitted downstream under GPC=1. Non-empty: `468/468`.
+  - `plane` (`string`): Measurement isolation plane identifier (in_app_mobile, web_kids_developer, web_companion, web_benchmark, social_13plus_lab, or kids_podcasts_dai). Mobile kids' apps are never pooled with web or 13+ social. Values: `web_benchmark`, `web_companion`, `web_kids_developer`. Non-empty: `469/469`.
+  - `plane_label` (`string`): Human-readable measurement plane name corresponding to `plane`. Values: `Kids’ App Developer Websites`, `Kids’ Web & App Companion Sites`, `US Ad-Supported Web Benchmark`. Non-empty: `469/469`.
+  - `domain` (`string`): Tested publisher or kids'-app-developer web domain in the Colorado Privacy Act GPC paired A/B experiment. Non-empty: `469/469`.
+  - `vantage_geo` (`string`): Network egress geolocation of the clean-room Colorado probe (`US-CO`). Values: `US-CO`. Non-empty: `469/469`.
+  - `outcome` (`string`): Paired GPC experiment classification (`opt_out_ignored`, `opt_out_recorded_ids_persisted`, `tracking_reduced_without_explicit_usp`, `auction_stopped`, or `no_adtech_observed`). Values: `auction_stopped`, `no_adtech_observed`, `opt_out_ignored`, `opt_out_recorded_ids_persisted`, `tracking_reduced_without_explicit_usp`. Non-empty: `469/469`.
+  - `adtech_reqs_gpc_off` (`float`): Mean ad-tech third-party requests per load when `Sec-GPC: 1` header & DOM signal are OFF (control arm). Non-empty: `469/469`.
+  - `adtech_reqs_gpc_on` (`float`): Mean ad-tech third-party requests per load when `Sec-GPC: 1` is ON (treatment arm). Non-empty: `469/469`.
+  - `persistent_id_cookies_gpc_off` (`float`): Mean persistent third-party identifier cookies set per load with GPC OFF. Non-empty: `469/469`.
+  - `persistent_id_cookies_gpc_on` (`float`): Mean persistent third-party identifier cookies set per load with GPC ON. Non-empty: `469/469`.
+  - `opt_out_recorded_gpc_on` (`boolean`): Boolean indicating whether an explicit US-Privacy / GPP opt-out flag was transmitted downstream under GPC=1. Non-empty: `469/469`.
 
 ### 9. `kidadlens_frontier_identity_assertions` — Deep Measurement Expansion — Unauthenticated Identity Assertions (AdCOM atype / mm)
 - **Unit of analysis:** Plane / AdCOM code aggregate (zero raw or hashed IDs released)
-- **Rows:** `30` · **CSV:** `datasets/kidadlens_frontier_identity_assertions.csv` (`sha256: 23de15ab505d6bbbd8ffe34855e4588b713a998374ea9dd059ba4b17b63b68f6`) · **JSON:** `datasets/kidadlens_frontier_identity_assertions.json` (`sha256: 65953fcc0e8b75d2e69f7aeab3c4c85a785729667eb35048736c6f7417a61f57`)
+- **Rows:** `30` · **CSV:** `datasets/kidadlens_frontier_identity_assertions.csv` (`sha256: 258535bf8ecf3cb16bc64944a2aad8498ebb061dc73dfea5b7e5b156e8d07db5`) · **JSON:** `datasets/kidadlens_frontier_identity_assertions.json` (`sha256: 978f7abea47b8076ad7be3b11034cb61f00e70e7de2f25186f0a74b80d18d319`)
 - **Columns:**
   - `plane` (`string`): Measurement isolation plane identifier (in_app_mobile, web_kids_developer, web_companion, web_benchmark, social_13plus_lab, or kids_podcasts_dai). Mobile kids' apps are never pooled with web or 13+ social. Values: `in_app_mobile`, `web_benchmark`, `web_companion`, `web_kids_developer`. Non-empty: `30/30`.
   - `plane_label` (`string`): Human-readable measurement plane name corresponding to `plane`. Values: `In-App Mobile (Kids’ Apps)`, `Kids’ App Developer Websites`, `Kids’ Web & App Companion Sites`, `US Ad-Supported Web Benchmark`. Non-empty: `30/30`.
@@ -236,7 +236,7 @@ No individual impression data are released. Like Pew Research Center's public-us
 
 ### 10. `kidadlens_frontier_adtech_asns` — Deep Measurement Expansion — Ad-Tech Server Infrastructure (ASN & Country)
 - **Unit of analysis:** Plane / ASN aggregate (zero raw IPs or session rows)
-- **Rows:** `100` · **CSV:** `datasets/kidadlens_frontier_adtech_asns.csv` (`sha256: 3bd1b1bcdc9c2fccdbf557c583a6905f05bddf60b68133ebe2d74175a46642b6`) · **JSON:** `datasets/kidadlens_frontier_adtech_asns.json` (`sha256: 3b133da6d299db87ffdc6b8e5e27b2e1466221cdc3fc3c6b16c69d0d5ca7d45d`)
+- **Rows:** `100` · **CSV:** `datasets/kidadlens_frontier_adtech_asns.csv` (`sha256: 7af60d505786d00395356214134babc07b9a1ab4c53cb1718ab78e123034c8a8`) · **JSON:** `datasets/kidadlens_frontier_adtech_asns.json` (`sha256: 21fc3c6f2b54a9666175dc8a82f933817586cda526ca78ed65d657070d7c12b9`)
 - **Columns:**
   - `plane` (`string`): Measurement isolation plane identifier (in_app_mobile, web_kids_developer, web_companion, web_benchmark, social_13plus_lab, or kids_podcasts_dai). Mobile kids' apps are never pooled with web or 13+ social. Values: `in_app_mobile`, `web_benchmark`, `web_companion`, `web_kids_developer`. Non-empty: `100/100`.
   - `plane_label` (`string`): Human-readable measurement plane name corresponding to `plane`. Values: `In-App Mobile (Kids’ Apps)`, `Kids’ App Developer Websites`, `Kids’ Web & App Companion Sites`, `US Ad-Supported Web Benchmark`. Non-empty: `100/100`.
@@ -248,7 +248,7 @@ No individual impression data are released. Like Pew Research Center's public-us
 
 ### 11. `kidadlens_frontier_deceptive_ux` — Deep Measurement Expansion — Deceptive Ad UX, Pop-Under & Layering Telemetry
 - **Unit of analysis:** Plane / evidence-tier / UX-pattern / SDK aggregate (zero individual impression logs)
-- **Rows:** `37` · **CSV:** `datasets/kidadlens_frontier_deceptive_ux.csv` (`sha256: 86e1531c1c3b68a8bba0160fbb85c3138c304fa716aa16d0433ac26103acf6f1`) · **JSON:** `datasets/kidadlens_frontier_deceptive_ux.json` (`sha256: 5db47ce872ffe849454ceb960d412bde3d47b236a6c4acab8ce6174d7522ba18`)
+- **Rows:** `37` · **CSV:** `datasets/kidadlens_frontier_deceptive_ux.csv` (`sha256: 4adb369971ba7bbd06a8d3455c8c3d5ae9b98fa07739192f4eba327af837a34b`) · **JSON:** `datasets/kidadlens_frontier_deceptive_ux.json` (`sha256: 8772d21e5d7cae7d637f91af9b3d481aebd3823e27925003fa0b4e20758d21b2`)
 - **Columns:**
   - `plane` (`string`): Measurement isolation plane identifier (in_app_mobile, web_kids_developer, web_companion, web_benchmark, social_13plus_lab, or kids_podcasts_dai). Mobile kids' apps are never pooled with web or 13+ social. Values: `in_app_mobile`, `web_benchmark`, `web_companion`, `web_kids_developer`. Non-empty: `37/37`.
   - `plane_label` (`string`): Human-readable measurement plane name corresponding to `plane`. Values: `In-App Mobile (Kids’ Apps)`, `Kids’ App Developer Websites`, `Kids’ Web & App Companion Sites`, `US Ad-Supported Web Benchmark`. Non-empty: `37/37`.
@@ -262,7 +262,7 @@ No individual impression data are released. Like Pew Research Center's public-us
 
 ### 12. `kidadlens_podcast_dai_ledger` — Kids' Podcasts Dynamic Ad Insertion (DAI) Ledger
 - **Unit of analysis:** Ranked US Kids & Family podcast show (isolated third measurement plane; Colorado residential egress)
-- **Rows:** `386` · **CSV:** `datasets/kidadlens_podcast_dai_ledger.csv` (`sha256: 97071d4676d60ff8686924d10c7c53e4562dbebf7022b59bcbe0f0cf1c552efb`) · **JSON:** `datasets/kidadlens_podcast_dai_ledger.json` (`sha256: 62536f31b7c524b6dd4d7b2da132bc42fb35c5c31f1e15306c855965f533caa4`)
+- **Rows:** `386` · **CSV:** `datasets/kidadlens_podcast_dai_ledger.csv` (`sha256: 97071d4676d60ff8686924d10c7c53e4562dbebf7022b59bcbe0f0cf1c552efb`) · **JSON:** `datasets/kidadlens_podcast_dai_ledger.json` (`sha256: 6376d65b198138e184b02fec6f72595f4344373b68974ee383cd7d930e11fd25`)
 - **Columns:**
   - `apple_chart_rank` (`integer`): Apple Podcasts chart rank at catalog ingestion time (blank if unranked). Non-empty: `197/386`.
   - `show_id` (`string`): Canonical KidAdLens podcast show identifier. Non-empty: `386/386`.
@@ -284,7 +284,7 @@ No individual impression data are released. Like Pew Research Center's public-us
 
 ### 13. `kidadlens_social_observations` — 13+ Social Platform Lab Observations (Instagram & TikTok)
 - **Unit of analysis:** 13+ social platform aggregate summary (never mixed with mobile kids' app seals)
-- **Rows:** `2` · **CSV:** `datasets/kidadlens_social_observations.csv` (`sha256: 26171106cd9ef36f043553a4fad3a491c65b2506cfc8419ab687e097620765d0`) · **JSON:** `datasets/kidadlens_social_observations.json` (`sha256: 5ca8790a7b32b35e6a09be8fd32128c596e9999e82086d8e94f3f9e9f06c2bf1`)
+- **Rows:** `2` · **CSV:** `datasets/kidadlens_social_observations.csv` (`sha256: 466a7d255a780aef455c8ad4360a2a634e177539c2f4dfa3a99503ef2086255d`) · **JSON:** `datasets/kidadlens_social_observations.json` (`sha256: 8a5021cf8587bf808abdbcc25dba9dca041bf7162ede716cb12530c23a57392c`)
 - **Columns:**
   - `platform` (`string`): 13+ social media platform (`instagram` or `tiktok`; strictly isolated from under-13 kids' apps). Values: `instagram`, `tiktok`. Non-empty: `2/2`.
   - `label` (`string`): Display name of the 13+ social platform (`Instagram` or `TikTok`). Values: `Instagram`, `TikTok`. Non-empty: `2/2`.
@@ -295,11 +295,11 @@ No individual impression data are released. Like Pew Research Center's public-us
   - `platform_sessions` (`integer`): Number of live research-account capture sessions completed specifically on this platform (per-platform count; never pooled across platforms). Non-empty: `2/2`.
   - `platform_flows_scanned` (`integer`): Number of decrypted network flow rows scanned specifically on this platform (per-platform count). Non-empty: `2/2`.
   - `platform_frames_screened` (`integer`): Number of captured video/screen frames visually screened specifically on this platform (per-platform count). Non-empty: `2/2`.
-  - `generated_utc` (`string`): ISO-8601 UTC timestamp when this dataset snapshot was generated. Values: `2026-12-26T08:31:14Z`. Non-empty: `2/2`.
+  - `generated_utc` (`string`): ISO-8601 UTC timestamp when this dataset snapshot was generated. Values: `2026-12-26T10:35:29Z`. Non-empty: `2/2`.
 
 ### 14. `kidadlens_podcast_ad_clips` — Kids' & Family Podcasts — Verified Audio Ad Clips
 - **Unit of analysis:** Corroborated podcast audio ad clip (isolated audio plane)
-- **Rows:** `746` · **CSV:** `datasets/kidadlens_podcast_ad_clips.csv` (`sha256: 6c1dd28dd3bd66e7a096b1dbf0bc5c36e9598e04a3a60c429fada77022ba27ed`) · **JSON:** `datasets/kidadlens_podcast_ad_clips.json` (`sha256: f9c3e2f02bd491df77eeee956c731a8b1bd99b8db071860484d73cb67912177b`)
+- **Rows:** `746` · **CSV:** `datasets/kidadlens_podcast_ad_clips.csv` (`sha256: 6c1dd28dd3bd66e7a096b1dbf0bc5c36e9598e04a3a60c429fada77022ba27ed`) · **JSON:** `datasets/kidadlens_podcast_ad_clips.json` (`sha256: 9ecafad50bc14cf83f2c35fc5f5027bb9a91152a722ffa9ef11b2c92b7cd71d8`)
 - **Columns:**
   - `card_id` (`string`): Unique deterministic identifier for the verified podcast audio ad clip (`podcard_*`). Non-empty: `746/746`.
   - `observed_utc` (`string`): ISO-8601 UTC timestamp when the episode or ad clip was pulled and verified. Non-empty: `746/746`.
@@ -319,7 +319,7 @@ No individual impression data are released. Like Pew Research Center's public-us
 
 ### 15. `kidadlens_social_ad_cards` — 13+ Social Platform Lab Observations — Ad Cards & Static Code Findings
 - **Unit of analysis:** Unique observed 13+ social ad placement or static APK code finding
-- **Rows:** `34` · **CSV:** `datasets/kidadlens_social_ad_cards.csv` (`sha256: 0468d66066d4b24f905ff2d1862c3bfa0dc68c0b5816f68389926d69dbb38caf`) · **JSON:** `datasets/kidadlens_social_ad_cards.json` (`sha256: 445cfb810cdc73e87cefbe498605a005cdcff05be833d4b464135994b61da0fc`)
+- **Rows:** `34` · **CSV:** `datasets/kidadlens_social_ad_cards.csv` (`sha256: 0468d66066d4b24f905ff2d1862c3bfa0dc68c0b5816f68389926d69dbb38caf`) · **JSON:** `datasets/kidadlens_social_ad_cards.json` (`sha256: 85c351867073cdf0d4d00c25e37b7223620b3dd2959baf43ccbfa1cd492e859a`)
 - **Columns:**
   - `record_type` (`string`): Row kind in the flat social table (`observed_ad_card` vs `static_code_finding`). Values: `observed_ad_card`, `static_code_finding`. Non-empty: `34/34`.
   - `is_ad` (`boolean`): Boolean distinguishing observed social ad creative cards (`True`, n=4) from static APK code findings (`False`, n=2). Non-empty: `34/34`.
