@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-known-issues/1",
-  "generated_utc": "2026-12-26T15:03:26Z",
+  "generated_utc": "2026-12-26T17:04:26Z",
   "public_base_url": "https://chrisjvargo.com/kidadlens",
   "source_schemas": {
     "vendor_forensics": "kidadlens-vendor-forensics-public/1",
@@ -5327,6 +5327,7 @@
     "ch:prog_955b11b64b26:br.com.rodrigokolb.classicdrum": "KI-001",
     "ch:prog_d5f0bc548e78:br.com.rodrigokolb.classicdrum": "KI-001",
     "ch:prog_c60156b7e6f3:in.playsimple.wordsearch": "KI-001",
+    "ch:prog_23b182b71c1e:com.ministone.game.risingsuperchef2": "KI-001",
     "ch:prog_23b182b71c1e:bubble.shooter.pop.marble.cannon.match.color.three.puzzle.game": "KI-001",
     "ch:virt_4554fb033329:com.kiloo.subwaysurf": "KI-002",
     "ch:prog_16f19615f052:com.momwillbeproud.artworkout.v3": "KI-001",
@@ -5388,7 +5389,6 @@
     "ch:prog_c60156b7e6f3:com.crazylabs.amaze.game": "KI-001",
     "ch:prog_fce90c870ae8:br.com.rodrigokolb.classicdrum": "KI-001",
     "ch:prog_4ca44c2ce0c8:com.crazylabs.diy.make.up": "KI-001",
-    "ch:prog_23b182b71c1e:com.ministone.game.risingsuperchef2": "KI-001",
     "ch:prog_23b182b71c1e:com.find.hidden.object.out.treasure.hunt.seek.puzzle.games": "KI-001",
     "ch:prog_b0196f553a75:com.flow.cannon-ball": "KI-001",
     "ch:prog_e251556bceb7:com.oakever.arrows": "KI-001",
@@ -8234,6 +8234,7 @@
         "ch:prog_955b11b64b26:br.com.rodrigokolb.classicdrum",
         "ch:prog_d5f0bc548e78:br.com.rodrigokolb.classicdrum",
         "ch:prog_c60156b7e6f3:in.playsimple.wordsearch",
+        "ch:prog_23b182b71c1e:com.ministone.game.risingsuperchef2",
         "ch:prog_23b182b71c1e:bubble.shooter.pop.marble.cannon.match.color.three.puzzle.game",
         "ch:prog_16f19615f052:com.momwillbeproud.artworkout.v3",
         "ch:prog_a40b40fa5497:com.momwillbeproud.artworkout.v3",
@@ -8294,7 +8295,6 @@
         "ch:prog_c60156b7e6f3:com.crazylabs.amaze.game",
         "ch:prog_fce90c870ae8:br.com.rodrigokolb.classicdrum",
         "ch:prog_4ca44c2ce0c8:com.crazylabs.diy.make.up",
-        "ch:prog_23b182b71c1e:com.ministone.game.risingsuperchef2",
         "ch:prog_23b182b71c1e:com.find.hidden.object.out.treasure.hunt.seek.puzzle.games",
         "ch:prog_b0196f553a75:com.flow.cannon-ball",
         "ch:prog_e251556bceb7:com.oakever.arrows",
@@ -42812,7 +42812,7 @@
       "scope": "deep_frontier_lakehouse_telemetry",
       "scope_label": "Deep Frontier Lakehouse · Identity, CPA GPC & Dark-Pattern UX",
       "title": "Inside the Shadow Ad Stack: Fake Identity IDs, Ignored Opt-Outs, and Dark Patterns",
-      "short_summary": "Across 7,431,608 network transactions (103,877 probes, keeping mobile in-app strictly separate from web), KidAdLens measured 59,149 unauthenticated person-level EIDs, 166 of 469 paired sites ignoring Colorado Privacy Act GPC opt-outs, 4,425 stacked in-app ad frames, and 266,621 offshore transactions across 47 countries.",
+      "short_summary": "Across 7,443,502 network transactions (104,274 probes, keeping mobile in-app strictly separate from web), KidAdLens measured 59,149 unauthenticated person-level EIDs, 166 of 469 paired sites ignoring Colorado Privacy Act GPC opt-outs, 4,438 stacked in-app ad frames, and 266,853 offshore transactions across 47 countries.",
       "primary_vendor": "Shadow Identity Graph (Optable/MediaWallah/UID2) · AdTech SDKs",
       "buyer_dsps": [
         "yahoo.com",
@@ -42915,11 +42915,11 @@
         }
       ],
       "key_metrics": {
-        "lakehouse_transactions": "7,431,608 across 103,877 scans",
+        "lakehouse_transactions": "7,443,502 across 104,274 scans",
         "person_level_eids": "59,149 hits (44,016 inferred mm=5)",
         "colorado_gpc_defiance": "166/469 ignored (Wilcoxon p < 1e-10)",
-        "in_app_stacked_ads": "4,425 verified frames · 2,594 close-button audits",
-        "offshore_transactions": "266,621 (3.59%) across 47 countries"
+        "in_app_stacked_ads": "4,438 verified frames · 2,596 close-button audits",
+        "offshore_transactions": "266,853 (3.59%) across 47 countries"
       },
       "card_count": 12,
       "chain_count": 1431,
