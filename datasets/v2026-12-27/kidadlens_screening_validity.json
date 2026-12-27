@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-screening-validity-summary/1",
-  "generated_utc": "2026-12-27T11:15:59Z",
+  "generated_utc": "2026-12-27T13:18:21Z",
   "note": "Aggregate screening recall & confusion summary supporting the sensitivity-adjusted Rule-of-Three bound in methods.html. Contains zero internal host paths or individual user data.",
   "confirmed_positive_recall": {
     "recalled_tp": 3,
@@ -14,22 +14,22 @@
   },
   "ground_truth_census": {
     "confirmed": 3,
-    "gt_items": 20217,
-    "negative": 20214,
+    "gt_items": 20253,
+    "negative": 20250,
     "positive": 3,
     "risk": 122
   },
   "per_prompt_confusion": {
     "kidadlens-wager-frame-v1": {
       "FN": 0,
-      "FP": 244,
-      "TN": 4816,
+      "FP": 249,
+      "TN": 4822,
       "TP": 3,
-      "gt_items_without_verdict": 15154,
-      "precision": 0.012145748987854251,
+      "gt_items_without_verdict": 15179,
+      "precision": 0.011904761904761904,
       "precision_ci95": [
         0.0041,
-        0.0351
+        0.0344
       ],
       "recall": 1.0,
       "recall_ci95": [
@@ -42,7 +42,7 @@
       "FP": 3,
       "TN": 224,
       "TP": 0,
-      "gt_items_without_verdict": 19990,
+      "gt_items_without_verdict": 20026,
       "precision": 0.0,
       "precision_ci95": [
         0.0,
