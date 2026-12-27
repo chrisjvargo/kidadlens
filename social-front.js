@@ -63,12 +63,74 @@
       var node = document.getElementById(id);
       if (node) node.textContent = fmt(m[id]);
     });
+    var cards = Array.isArray(d.cards) ? d.cards : [];
+    var nAlc = cards.filter(function (c) { return c.category_id === "alcohol"; }).length;
+    var nGamb = cards.filter(function (c) { return c.category_id === "gambling"; }).length;
+    var nOtherRest = cards.filter(function (c) { return c.category_id !== "other" && c.category_id !== "alcohol" && c.category_id !== "gambling"; }).length;
+    var nBase = cards.filter(function (c) { return c.category_id === "other"; }).length;
+    var harmN = nAlc + nGamb + nOtherRest;
     var h1 = document.getElementById("soc-hero-title");
     if (h1 && s.ads_seen > 0) {
-      var harmN = Number(s.flagged_harm_ads || 0);
+      var hParts = [];
+      if (nAlc > 0) hParts.push(fmt(nAlc) + " alcohol");
+      if (nGamb > 0) hParts.push(fmt(nGamb) + " sportsbook");
+      if (nOtherRest > 0) hParts.push(fmt(nOtherRest) + " other restricted");
       h1.textContent = harmN > 0
-        ? "Instagram and TikTok are 13+. Under 13? Keep them off. Sharing your feed? Our adult test account saw " + fmt(harmN) + " beer Story " + (harmN === 1 ? "ad" : "ads") + "."
+        ? "Our adult Instagram test phone saw " + fmt(s.ads_seen) + " ads (" + hParts.join(" + ") + "). TikTok feed not yet tested."
         : "Our adult (21+) Instagram lab account saw " + fmt(s.ads_seen) + " ads; TikTok feed not yet observed.";
+    }
+    var lead = document.getElementById("soc-hero-lead");
+    if (lead && s.ads_seen > 0) {
+      var rDesc = [];
+      if (nAlc > 0) rDesc.push(fmt(nAlc) + " Modelo beer Story " + (nAlc === 1 ? "ad" : "ads"));
+      if (nGamb > 0) rDesc.push(fmt(nGamb) + " FanDuel sportsbook Story " + (nGamb === 1 ? "ad" : "ads"));
+      if (nOtherRest > 0) rDesc.push(fmt(nOtherRest) + " other restricted " + (nOtherRest === 1 ? "ad" : "ads"));
+      lead.textContent = "Instagram and TikTok are 13+—kids under 13 should not have an account. On our adult test phone, Instagram showed " + (rDesc.length ? rDesc.join(" and ") + " plus " : "") + fmt(nBase) + " everyday brand ads. TikTok’s live feed is not tested yet.";
+    }
+    var cSub = document.getElementById("soc-cards-sub");
+    if (cSub && s.ads_seen > 0) {
+      var kParts = [];
+      if (nAlc > 0) kParts.push(fmt(nAlc) + " beer Story " + (nAlc === 1 ? "ad" : "ads"));
+      if (nGamb > 0) kParts.push(fmt(nGamb) + " sportsbook " + (nGamb === 1 ? "ad" : "ads"));
+      if (nOtherRest > 0) kParts.push(fmt(nOtherRest) + " other restricted");
+      kParts.push(fmt(nBase) + " everyday ads");
+      cSub.textContent = kParts.join(" + ") + " (screen-recorded on our lab phone)";
+    }
+    var baseBrands = [];
+    var seenB = {};
+    cards.forEach(function (c) {
+      if (c.category_id === "other") {
+        var b = String(c.display_brand || c.brand || "").trim();
+        if (b && !seenB[b.toLowerCase()]) { seenB[b.toLowerCase()] = 1; baseBrands.push(b); }
+      }
+    });
+    var advSub = document.getElementById("soc-advertisers-sub");
+    if (advSub && s.unique_advertisers > 0) {
+      var leadBrands = [];
+      if (nAlc > 0) leadBrands.push("Modelo (21+ beer)");
+      if (nGamb > 0) leadBrands.push("FanDuel (21+ sportsbook)");
+      if (baseBrands.length) leadBrands.push(baseBrands[0]);
+      var rem = Math.max(0, Number(s.unique_advertisers) - leadBrands.length);
+      advSub.textContent = leadBrands.join(", ") + (rem > 0 ? " +" + fmt(rem) + " more" : "");
+    }
+    var secSub = document.getElementById("soc-section-sub");
+    if (secSub && s.ads_seen > 0) {
+      var sParts = [];
+      if (nAlc > 0) sParts.push(fmt(nAlc) + " alcohol Story " + (nAlc === 1 ? "ad" : "ads") + " (Modelo via @bleacherreport)");
+      if (nGamb > 0) sParts.push(fmt(nGamb) + " sportsbook Story " + (nGamb === 1 ? "ad" : "ads") + " (FanDuel)");
+      var bPreview = baseBrands.slice(0, 2).join(", ") + (baseBrands.length > 2 ? " +" + (baseBrands.length - 2) + " more" : "");
+      sParts.push(fmt(nBase) + " baseline ads" + (bPreview ? " (" + bPreview + ")" : ""));
+      secSub.textContent = sParts.join(" + ") + ". TikTok: 0 live sessions yet.";
+    }
+    var chips = document.getElementById("soc-summary-chips");
+    if (chips && s.ads_seen > 0) {
+      chips.textContent = "";
+      chips.appendChild(el("span", nAlc > 0 ? "kl-soc-chip kl-soc-chip--harm" : "kl-soc-chip kl-soc-chip--muted", "Alcohol (21+): " + fmt(nAlc) + (nAlc > 0 ? " (Modelo)" : "")));
+      chips.appendChild(el("span", nGamb > 0 ? "kl-soc-chip kl-soc-chip--harm" : "kl-soc-chip kl-soc-chip--muted", "Gambling (21+): " + fmt(nGamb) + (nGamb > 0 ? " (FanDuel)" : "")));
+      chips.appendChild(el("span", "kl-soc-chip", "Baseline: " + fmt(nBase) + " (" + fmt(baseBrands.length) + " brands)"));
+      if (nOtherRest > 0) {
+        chips.appendChild(el("span", "kl-soc-chip kl-soc-chip--harm", "Other Restricted: " + fmt(nOtherRest)));
+      }
     }
   }
 

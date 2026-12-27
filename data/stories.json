@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-stories/1",
-  "generated_utc": "2026-12-27T21:23:27Z",
+  "generated_utc": "2026-12-27T22:15:23Z",
   "public_base_url": "https://chrisjvargo.com/kidadlens",
   "lead_story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
   "stories": [
@@ -27734,7 +27734,7 @@
           "brand": "TikTok Shop",
           "category_id": "A9_inappropriate_media",
           "category_label": "Social & Shopping",
-          "headline": "TikTok Shop (13+ Social & Shopping) in Difference: Spot & Find Master",
+          "headline": "TikTok Shop (13+ Social & Shopping) in Difference: Spot & Find Master and Word Search Explorer®",
           "ad_network": "AppLovin Exchange",
           "buyer_dsp": "Google AdMob",
           "blame_owner": "AppLovin Exchange & Google AdMob",
@@ -27751,9 +27751,16 @@
               "publisher": "LifePulse Puzzle Game Studio",
               "platform": "android",
               "icon": "img/apps/store1k/android__com.find.spot.photo.hunt.differences.free.hidden.webp"
+            },
+            {
+              "app_title": "Word Search Explorer®",
+              "store_id": "in.playsimple.wordsearch",
+              "publisher": "PlaySimple Games Pte Ltd",
+              "platform": "ios",
+              "icon": "img/apps/store1k/ios__in.playsimple.wordsearch.webp"
             }
           ],
-          "verified_summary": "Returned to a byte-verified lab replay of Difference: Spot & Find Master through AppLovin SDK v13 — which removed the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok Shop (Social & Shopping) clear via buyer DSP Google AdMob.",
+          "verified_summary": "Returned to a byte-verified lab replay of Difference: Spot & Find Master, Word Search Explorer® through AppLovin SDK v13 — which removed the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok Shop (Social & Shopping) clear via buyer DSP Google AdMob.",
           "findings_link": "index.html#card-prog_209686ad3de3",
           "network_trace_link": "network.html?card=prog_209686ad3de3"
         }
@@ -34079,7 +34086,7 @@
         "GPC",
         "DarkPatterns"
       ],
-      "opening_release_statement": "Our CU Boulder lab findings show: In studying 7,697,897 network transactions across 109,851 cookieless, never-authenticated mobile and web probes (strictly separating in-app kids’ games from web companion sites), we have noticed that adtech stacks manufacture 60,203 person-level identity assertions without login, 166 of 470 paired sites ignore Colorado’s Global Privacy Control opt-out, and mobile SDKs stack 4,613 overlapping in-app ad layers. As a result we are asking you to turn on GPC, notify Colorado’s Attorney General, and submit device screenshots only, never photos of kids.",
+      "opening_release_statement": "Our CU Boulder lab findings show: In studying 7,697,897 network transactions across 110,018 cookieless, never-authenticated mobile and web probes (strictly separating in-app kids’ games from web companion sites), we have noticed that adtech stacks manufacture 60,203 person-level identity assertions without login, 166 of 470 paired sites ignore Colorado’s Global Privacy Control opt-out, and mobile SDKs stack 4,613 overlapping in-app ad layers. As a result we are asking you to turn on GPC, notify Colorado’s Attorney General, and submit device screenshots only, never photos of kids.",
       "verbatim_server_quote": {
         "code": "FRONTIER-7.70M",
         "source_label": "Cookieless Colorado Vantage Lakehouse · Mobile In-App vs. Web Strictly Separated",
@@ -34181,8 +34188,8 @@
         "data_figure": {
           "figure_num": "Figure 1",
           "title": "Deep Frontier audit: GPC defiance, manufactured identity, and dark-pattern UX",
-          "subtitle": "Verified counts across 7,697,897 transactions and 109,851 probes (mobile in-app vs. web strictly separated).",
-          "source": "Source: CU Boulder KidAdLens Deep Frontier Lakehouse (7,697,897 tx, 109,851 scans).",
+          "subtitle": "Verified counts across 7,697,897 transactions and 110,018 probes (mobile in-app vs. web strictly separated).",
+          "source": "Source: CU Boulder KidAdLens Deep Frontier Lakehouse (7,697,897 tx, 110,018 scans).",
           "bars": [
             {
               "label": "Kids’ Developer & Web Sites Ignoring Colorado GPC",
@@ -34778,7 +34785,7 @@
             "url": "https://coag.gov/resources/colorado-privacy-act/",
             "scope": "Mandatory Colorado Privacy Act Global Privacy Control enforcement"
           },
-          "copy_summary_text": "KidAdLens Investigation KI-006 (CU Boulder): Across 7,697,897 network transactions (109,851 cookieless Colorado probes, mobile in-app strictly separate from web), KidAdLens measured 60,203 unauthenticated person-level EIDs out of 280,313 total EIDs (44,506 mm=5 inferred & 49,498 mm=3 deterministic across all atypes), 166/470 paired sites ignoring CPA GPC=1 (Wilcoxon p < 1e-10), 4,613 in-app stacked ad overlaps, 596 web invisible click shields, and 274,736 offshore tx (47 countries)."
+          "copy_summary_text": "KidAdLens Investigation KI-006 (CU Boulder): Across 7,697,897 network transactions (110,018 cookieless Colorado probes, mobile in-app strictly separate from web), KidAdLens measured 60,203 unauthenticated person-level EIDs out of 280,313 total EIDs (44,506 mm=5 inferred & 49,498 mm=3 deterministic across all atypes), 166/470 paired sites ignoring CPA GPC=1 (Wilcoxon p < 1e-10), 4,613 in-app stacked ad overlaps, 596 web invisible click shields, and 274,736 offshore tx (47 countries)."
         },
         "device_checklist_and_tip": {
           "title": "4. Turn On Global Privacy Control & Report Dark Patterns",
@@ -34823,7 +34830,7 @@
             "arm": "47 countries · 250 ASNs",
             "fills": 274736,
             "requests": 7697897,
-            "verdict": "3.57% non-US transaction share across 109,851 scans"
+            "verdict": "3.57% non-US transaction share across 110,018 scans"
           }
         ],
         "fisher_tests": [],

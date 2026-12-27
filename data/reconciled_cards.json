@@ -71886,6 +71886,16 @@
           "store_age_rating": "Everyone",
           "store_id": "com.find.spot.photo.hunt.differences.free.hidden",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Word Search Explorer®",
+          "icon": "img/apps/store1k/ios__in.playsimple.wordsearch.webp",
+          "platform": "ios",
+          "publisher": "PlaySimple Games Pte Ltd",
+          "receipt_file": "ios_in.playsimple.wordsearch.json",
+          "store_age_rating": "4+",
+          "store_id": "in.playsimple.wordsearch",
+          "verified_chains": 2
         }
       ],
       "blame_owner": "AppLovin Exchange & Google AdMob (shared with SDK v13 app)",
@@ -71931,7 +71941,7 @@
         "type_id": "social_shopping",
         "type_label": "Social & Shopping"
       },
-      "headline": "TikTok Shop (13+ Social & Shopping) in Difference: Spot & Find Master",
+      "headline": "TikTok Shop (13+ Social & Shopping) in Difference: Spot & Find Master and Word Search Explorer®",
       "image_path": "img/creatives/209686ad3de3e0640be3da175ee7992ab7eafd19d45daef15a22884ff80fd0eb.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -71949,17 +71959,17 @@
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
         "ad_format": "interstitial_mb",
-        "ad_unit_id": "ca-app-pub-2298230885678240/9020198835",
+        "ad_unit_id": "ca-app-pub-1028832266258400/3369010420",
         "cdn_host": "tpc.googlesyndication.com",
         "creative_id": "x",
         "creative_sha256": "209686ad3de3e0640be3da175ee7992ab7eafd19d45daef15a22884ff80fd0eb",
         "network_name": "GOOGLE_ADMOB_GMA",
-        "reproduced_utc": "2026-12-25T05:12:39Z",
-        "response_sha256": "2587e3b83e3aed8fb52b12f5608a35e04dfa26e44dc760dee554acf278504cf9",
+        "reproduced_utc": "2026-12-27T21:18:33Z",
+        "response_sha256": "ca877aa50cf3160818a68a023fa2ee4607bb2ac1125b54e9070e293275156f35",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Difference: Spot & Find Master ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: Difference: Spot & Find Master (LifePulse Puzzle Game Studio; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "whats_broken": "Difference: Spot & Find Master and Word Search Explorer® ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: Difference: Spot & Find Master and Word Search Explorer® (LifePulse Puzzle Game Studio, PlaySimple Games Pte Ltd; AppLovin SDK v13) · Advertiser: TikTok Shop",
       "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Google AdMob won TikTok Shop."
     },
     {
@@ -72573,7 +72583,7 @@
       "why_it_happened": "Decrypted traffic shows Subway Surfers, City Firefighter Heroes 3D, and 2 more routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
     }
   ],
-  "generated_utc": "2026-12-27T20:50:16Z",
+  "generated_utc": "2026-12-27T21:51:18Z",
   "policy": "verify_it_or_out_byte_for_byte",
   "schema": "kidadlens-reconciled-public-cards/2",
   "summary": {

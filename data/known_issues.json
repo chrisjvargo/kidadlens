@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-known-issues/1",
-  "generated_utc": "2026-12-27T21:23:27Z",
+  "generated_utc": "2026-12-27T22:15:23Z",
   "public_base_url": "https://chrisjvargo.com/kidadlens",
   "source_schemas": {
     "vendor_forensics": "kidadlens-vendor-forensics-public/1",
@@ -14,15 +14,15 @@
     "total_reconciled_cards": 609,
     "mapped_reconciled_cards": 609,
     "unmapped_reconciled_cards": 0,
-    "total_network_chains": 2103,
-    "mapped_network_chains": 2103,
+    "total_network_chains": 2104,
+    "mapped_network_chains": 2104,
     "cards_by_issue": {
       "KI-001": 546,
       "KI-002": 16,
       "KI-003": 47
     },
     "chains_by_issue": {
-      "KI-001": 2031,
+      "KI-001": 2032,
       "KI-002": 25,
       "KI-003": 47
     }
@@ -6868,6 +6868,7 @@
     "ch:prog_5260965c4347:in.playsimple.wordsearch": "KI-001",
     "ch:prog_e6ff0945608a:com.crazylabs.tie.dye.art": "KI-001",
     "ch:prog_e6ff0945608a:in.playsimple.wordsearch": "KI-001",
+    "ch:prog_209686ad3de3:in.playsimple.wordsearch": "KI-001",
     "ch:prog_b0196f553a75:com.vitastudio.mahjong": "KI-001",
     "ch:prog_b0196f553a75:com.trmx.cookingragerestaurant": "KI-001",
     "ch:prog_b0196f553a75:com.alexp.eyemix": "KI-001",
@@ -7271,7 +7272,7 @@
         "android_dynamic_aru_sent": "0/2908"
       },
       "card_count": 546,
-      "chain_count": 2031,
+      "chain_count": 2032,
       "card_ids": [
         "prog_a5588001bef4",
         "prog_b4b507cafc06",
@@ -9781,6 +9782,7 @@
         "ch:prog_5260965c4347:in.playsimple.wordsearch",
         "ch:prog_e6ff0945608a:com.crazylabs.tie.dye.art",
         "ch:prog_e6ff0945608a:in.playsimple.wordsearch",
+        "ch:prog_209686ad3de3:in.playsimple.wordsearch",
         "ch:prog_b0196f553a75:com.vitastudio.mahjong",
         "ch:prog_b0196f553a75:com.trmx.cookingragerestaurant",
         "ch:prog_b0196f553a75:com.alexp.eyemix",
@@ -37152,7 +37154,7 @@
           "brand": "TikTok Shop",
           "category_id": "A9_inappropriate_media",
           "category_label": "Social & Shopping",
-          "headline": "TikTok Shop (13+ Social & Shopping) in Difference: Spot & Find Master",
+          "headline": "TikTok Shop (13+ Social & Shopping) in Difference: Spot & Find Master and Word Search Explorer®",
           "ad_network": "AppLovin Exchange",
           "buyer_dsp": "Google AdMob",
           "blame_owner": "AppLovin Exchange & Google AdMob",
@@ -37169,9 +37171,16 @@
               "publisher": "LifePulse Puzzle Game Studio",
               "platform": "android",
               "icon": "img/apps/store1k/android__com.find.spot.photo.hunt.differences.free.hidden.webp"
+            },
+            {
+              "app_title": "Word Search Explorer®",
+              "store_id": "in.playsimple.wordsearch",
+              "publisher": "PlaySimple Games Pte Ltd",
+              "platform": "ios",
+              "icon": "img/apps/store1k/ios__in.playsimple.wordsearch.webp"
             }
           ],
-          "verified_summary": "Returned to a byte-verified lab replay of Difference: Spot & Find Master through AppLovin SDK v13 — which removed the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok Shop (Social & Shopping) clear via buyer DSP Google AdMob.",
+          "verified_summary": "Returned to a byte-verified lab replay of Difference: Spot & Find Master, Word Search Explorer® through AppLovin SDK v13 — which removed the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting TikTok Shop (Social & Shopping) clear via buyer DSP Google AdMob.",
           "findings_link": "index.html#card-prog_209686ad3de3",
           "network_trace_link": "network.html?card=prog_209686ad3de3"
         }
@@ -42941,7 +42950,7 @@
       "scope": "deep_frontier_lakehouse_telemetry",
       "scope_label": "Deep Frontier Lakehouse · Identity, CPA GPC & Dark-Pattern UX",
       "title": "Inside the Shadow Ad Stack: Fake Identity IDs, Ignored Opt-Outs, and Dark Patterns",
-      "short_summary": "Across 7,697,897 network transactions (109,851 probes, keeping mobile in-app strictly separate from web), KidAdLens measured 60,203 unauthenticated person-level EIDs, 166 of 470 paired sites ignoring Colorado Privacy Act GPC opt-outs, 4,613 stacked in-app ad frames, and 274,736 offshore transactions across 47 countries.",
+      "short_summary": "Across 7,697,897 network transactions (110,018 probes, keeping mobile in-app strictly separate from web), KidAdLens measured 60,203 unauthenticated person-level EIDs, 166 of 470 paired sites ignoring Colorado Privacy Act GPC opt-outs, 4,613 stacked in-app ad frames, and 274,736 offshore transactions across 47 countries.",
       "primary_vendor": "Shadow Identity Graph (Optable/MediaWallah/UID2) · AdTech SDKs",
       "buyer_dsps": [
         "yahoo.com",
@@ -43044,7 +43053,7 @@
         }
       ],
       "key_metrics": {
-        "lakehouse_transactions": "7,697,897 across 109,851 scans",
+        "lakehouse_transactions": "7,697,897 across 110,018 scans",
         "person_level_eids": "60,203 hits (44,506 inferred mm=5)",
         "colorado_gpc_defiance": "166/470 ignored (Wilcoxon p < 1e-10)",
         "in_app_stacked_ads": "4,613 verified frames · 2,650 close-button audits",

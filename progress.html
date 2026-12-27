@@ -159,7 +159,7 @@
     <div class="kl-container">
       <div class="kl-section-head kl-mb-1">
         <h2>Colorado Three-Tier Coverage Funnel</h2>
-        <p>Tracks 3,127 CO-eligible apps (weighted by Play installs &amp; Apple ratings; 1,536/mo capacity vs. 1,850/mo target, 83%; 4,600 annual target).</p>
+        <p id="pr-co-funnel-sub">Tracks 3,217 CO-eligible apps (weighted by Play installs &amp; Apple ratings; 1,432/mo capacity vs. 1,850/mo target, 77%; 4,600 annual target).</p>
       </div>
       <div class="kl-funnel-grid">
         <div class="kl-funnel-row">
@@ -208,7 +208,7 @@
               <span class="kl-ops-sub" id="pr-parity-cnt">100% request &amp; response parity</span>
             </div>
             <div class="kl-ops-card">
-              <span class="kl-ops-val kl-text-safe" id="pr-health-status">12/12 PASS</span>
+              <span class="kl-ops-val kl-text-safe" id="pr-health-status">11/12 WARN</span>
               <span class="kl-ops-label">Automated Lab Health</span>
               <span class="kl-ops-sub" id="pr-health-sub">Checking live audit &amp; portal status…</span>
             </div>
@@ -340,6 +340,14 @@
         hEl.textContent = (sh.checks_passed != null ? sh.checks_passed : 12) + "/" + (sh.checks_total != null ? sh.checks_total : 12) + (ok ? " PASS" : " CHECK");
         hEl.className = "kl-ops-val " + (ok ? "kl-text-safe" : "kl-text-harm");
         document.getElementById("pr-health-sub").textContent = "Portal HTTP " + (sh.portal_status || 200) + " · " + Number(sh.failed_services || 0) + " failed services";
+        var fSub = document.getElementById("pr-co-funnel-sub");
+        if (fSub && cc.active_co_eligible_apps) {
+          var cap = Number(cc.monthly_capacity_cap_both_stores || 1432);
+          var req = Number(cc.monthly_audits_required || 1850);
+          var capPct = Math.round((100 * cap) / Math.max(1, req));
+          var ann = Number(cc.annual_ecosystem_reach_target || 4600);
+          fSub.textContent = "Tracks " + Number(cc.active_co_eligible_apps).toLocaleString("en-US") + " CO-eligible apps (weighted by Play installs & Apple ratings; " + cap.toLocaleString("en-US") + "/mo capacity vs. " + req.toLocaleString("en-US") + "/mo target, " + capPct + "%; " + ann.toLocaleString("en-US") + " annual target).";
+        }
         if (cc.tier1_monthly_target) document.getElementById("pr-co-t1").textContent = Number(cc.tier1_monthly_target).toLocaleString("en-US");
         if (cc.tier2_quarterly_update_target) document.getElementById("pr-co-t2").textContent = Number(cc.tier2_quarterly_update_target).toLocaleString("en-US");
         if (cc.tier3_rotating_annual_apps) document.getElementById("pr-co-t3").textContent = Number(cc.tier3_rotating_annual_apps).toLocaleString("en-US") + "/yr";

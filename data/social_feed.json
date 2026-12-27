@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-social-feed/1",
-  "generated_utc": "2026-12-27T21:16:45Z",
+  "generated_utc": "2026-12-27T21:48:22Z",
   "platforms": [
     {
       "id": "tiktok",
@@ -18,28 +18,18 @@
     }
   ],
   "summary": {
-    "ads_seen": 39,
+    "ads_seen": 35,
     "replay_fills": 0,
-    "unique_advertisers": 26,
-    "categories": 4,
-    "code_findings": 2
+    "unique_advertisers": 23,
+    "categories": 3,
+    "code_findings": 2,
+    "alcohol_ads": 4,
+    "gambling_ads": 1,
+    "other_restricted_ads": 0,
+    "baseline_ads": 30,
+    "flagged_harm_ads": 5
   },
   "cards": [
-    {
-      "card_id": "soccard_a497d3e9793546",
-      "platform": "instagram",
-      "brand": "bleacherreport",
-      "display_brand": "Bleacher Report",
-      "caption": "Observed promotion for bleacherreport on our adult (21+) Instagram research account.",
-      "category_id": "alcohol",
-      "is_harm_restricted": true,
-      "image_path": "img/social/a497d3e9793546ff54559c209592f2cefdc0d18c9d1a6a5d221f3e5a2ae30871.jpg",
-      "tier": "social:account-natural",
-      "seen_at": "2026-12-26T12:36:41+00:00",
-      "apps": [
-        "Instagram"
-      ]
-    },
     {
       "card_id": "soccard_1a7a0a5535caf6",
       "platform": "instagram",
@@ -71,16 +61,16 @@
       ]
     },
     {
-      "card_id": "soccard_9bdf6e6b556963",
+      "card_id": "soccard_3ebfcdb6104d90",
       "platform": "instagram",
       "brand": "modelousa",
       "display_brand": "Modelo (Beer · 21+)",
       "caption": "Paid alcohol promotion inside a @bleacherreport sports Story — observed on our adult-registered (21+) CU Boulder lab account on Instagram (a 13+ platform), showing how alcohol sponsorships enter mainstream sports feeds if a child shares a parent’s feed or uses an adult birth year.",
       "category_id": "alcohol",
       "is_harm_restricted": true,
-      "image_path": "img/social/9bdf6e6b556963f260c73e386e101f06317020d656982aa8f5c991f5d8b868bc.jpg",
+      "image_path": "img/social/3ebfcdb6104d9085f6d51c80350df64d4ea41e0945690476309b05e1b215a43a.jpg",
       "tier": "social:account-natural",
-      "seen_at": "2026-12-20T21:05:56+00:00",
+      "seen_at": "2026-12-20T21:05:53+00:00",
       "apps": [
         "Instagram"
       ]
@@ -104,43 +94,13 @@
       "card_id": "soccard_43485b6f0670a5",
       "platform": "instagram",
       "brand": "fanduel",
-      "display_brand": "fanduel",
-      "caption": "Observed promotion for fanduel on our adult (21+) Instagram research account.",
+      "display_brand": "FanDuel (Sportsbook · 21+)",
+      "caption": "Paid sportsbook promotion inside a @bleacherreport sports Story — observed on our adult-registered (21+) CU Boulder lab account on Instagram (a 13+ platform), showing how 21+ gambling promotions enter mainstream sports feeds.",
       "category_id": "gambling",
       "is_harm_restricted": true,
       "image_path": "img/social/43485b6f0670a5b88a0c8246fbd291f0a69628df1eb6c33ba0ad64daf2d5750c.jpg",
       "tier": "social:account-natural",
       "seen_at": "2026-12-25T03:19:36+00:00",
-      "apps": [
-        "Instagram"
-      ]
-    },
-    {
-      "card_id": "soccard_63429983768f11",
-      "platform": "instagram",
-      "brand": "statefarm",
-      "display_brand": "statefarm",
-      "caption": "Observed promotion for statefarm on our adult (21+) Instagram research account.",
-      "category_id": "loan",
-      "is_harm_restricted": true,
-      "image_path": "img/social/63429983768f113b0ebdb0c1e45e9aa8fddbce99238b64f368ae37b2823ae8bf.jpg",
-      "tier": "social:account-natural",
-      "seen_at": "2026-12-25T09:30:48+00:00",
-      "apps": [
-        "Instagram"
-      ]
-    },
-    {
-      "card_id": "soccard_f374b582f81c7b",
-      "platform": "instagram",
-      "brand": "tdbank_us",
-      "display_brand": "tdbank_us",
-      "caption": "Observed promotion for tdbank_us on our adult (21+) Instagram research account.",
-      "category_id": "loan",
-      "is_harm_restricted": true,
-      "image_path": "img/social/f374b582f81c7b95300e3ca7625d7fa97e9aab5f819d815f78da5e2c1fe72b0a.jpg",
-      "tier": "social:account-natural",
-      "seen_at": "2026-12-24T19:15:04+00:00",
       "apps": [
         "Instagram"
       ]
@@ -194,7 +154,7 @@
       "card_id": "soccard_fc941c0245dbfa",
       "platform": "instagram",
       "brand": "att",
-      "display_brand": "att",
+      "display_brand": "AT&T",
       "caption": "Observed promotion for att on our adult (21+) Instagram research account.",
       "category_id": "other",
       "is_harm_restricted": false,
@@ -206,29 +166,14 @@
       ]
     },
     {
-      "card_id": "soccard_3ebfcdb6104d90",
+      "card_id": "soccard_5e41fcd8ed2ced",
       "platform": "instagram",
       "brand": "bleacherreport",
       "display_brand": "Bleacher Report",
       "caption": "Observed promotion for bleacherreport on our adult (21+) Instagram research account.",
       "category_id": "other",
       "is_harm_restricted": false,
-      "image_path": "img/social/3ebfcdb6104d9085f6d51c80350df64d4ea41e0945690476309b05e1b215a43a.jpg",
-      "tier": "social:account-natural",
-      "seen_at": "2026-12-20T21:05:53+00:00",
-      "apps": [
-        "Instagram"
-      ]
-    },
-    {
-      "card_id": "soccard_bf75962521c3e8",
-      "platform": "instagram",
-      "brand": "bleacherreport",
-      "display_brand": "Bleacher Report",
-      "caption": "Observed promotion for bleacherreport on our adult (21+) Instagram research account.",
-      "category_id": "other",
-      "is_harm_restricted": false,
-      "image_path": "img/social/bf75962521c3e8cf66cb74959d332a2834ea7f630ac74945218d7c521db9cdde.jpg",
+      "image_path": "img/social/5e41fcd8ed2cedbeccb34d5e7c4f530a36cef359fe8b119bd820461b30da7f1c.jpg",
       "tier": "social:account-natural",
       "seen_at": "2026-12-22T19:59:34+00:00",
       "apps": [
@@ -236,46 +181,16 @@
       ]
     },
     {
-      "card_id": "soccard_4e67c50f92cfb2",
+      "card_id": "soccard_3a39e7461354b0",
       "platform": "instagram",
-      "brand": "buffalobills",
-      "display_brand": "Buffalo Bills",
-      "caption": "Observed promotion for buffalobills on our adult (21+) Instagram research account.",
+      "brand": "explorecanada",
+      "display_brand": "Explore Canada",
+      "caption": "Observed promotion for explorecanada on our adult (21+) Instagram research account.",
       "category_id": "other",
       "is_harm_restricted": false,
-      "image_path": "img/social/4e67c50f92cfb2ab84f8b3d426d978af747c343ad45004686048b406974a1ee6.jpg",
+      "image_path": "img/social/3a39e7461354b073ac6a55f6a686a1a6aa01a17407d34c94bc09884812697f38.jpg",
       "tier": "social:account-natural",
-      "seen_at": "2026-12-20T14:56:13+00:00",
-      "apps": [
-        "Instagram"
-      ]
-    },
-    {
-      "card_id": "soccard_1eac16549c4142",
-      "platform": "instagram",
-      "brand": "espn",
-      "display_brand": "espn",
-      "caption": "Observed promotion for espn on our adult (21+) Instagram research account.",
-      "category_id": "other",
-      "is_harm_restricted": false,
-      "image_path": "img/social/1eac16549c4142e9f2246198e429a8e17f952028aec2b22a377d25e74f6a0642.jpg",
-      "tier": "social:account-natural",
-      "seen_at": "2026-12-27T11:00:21+00:00",
-      "apps": [
-        "Instagram"
-      ]
-    },
-    {
-      "card_id": "soccard_b0e99ccbb86f02",
-      "platform": "instagram",
-      "brand": "espn",
-      "display_brand": "espn",
-      "caption": "Observed promotion for espn on our adult (21+) Instagram research account.",
-      "category_id": "other",
-      "is_harm_restricted": false,
-      "image_path": "img/social/b0e99ccbb86f02df14d14da7d37e002a114f03798611fbf6ef364156cdb74b79.jpg",
-      "tier": "social:account-natural",
-      "seen_at": "2026-12-23T16:24:00+00:00",
+      "seen_at": "2026-12-25T07:26:08+00:00",
       "apps": [
         "Instagram"
       ]
@@ -284,7 +199,7 @@
       "card_id": "soccard_f1d1e6a8ce5d8f",
       "platform": "instagram",
       "brand": "explorecanada",
-      "display_brand": "explorecanada",
+      "display_brand": "Explore Canada",
       "caption": "Observed promotion for explorecanada on our adult (21+) Instagram research account.",
       "category_id": "other",
       "is_harm_restricted": false,
@@ -341,16 +256,46 @@
       ]
     },
     {
+      "card_id": "soccard_b0e99ccbb86f02",
+      "platform": "instagram",
+      "brand": "loweshomeimprovement",
+      "display_brand": "Lowe’s",
+      "caption": "Observed promotion for loweshomeimprovement on our adult (21+) Instagram research account.",
+      "category_id": "other",
+      "is_harm_restricted": false,
+      "image_path": "img/social/b0e99ccbb86f02df14d14da7d37e002a114f03798611fbf6ef364156cdb74b79.jpg",
+      "tier": "social:account-natural",
+      "seen_at": "2026-12-23T16:24:00+00:00",
+      "apps": [
+        "Instagram"
+      ]
+    },
+    {
       "card_id": "soccard_ddec40ec4306e1",
       "platform": "instagram",
       "brand": "microsoft",
-      "display_brand": "microsoft",
+      "display_brand": "Microsoft",
       "caption": "Observed promotion for microsoft on our adult (21+) Instagram research account.",
       "category_id": "other",
       "is_harm_restricted": false,
       "image_path": "img/social/ddec40ec4306e12fbcc978d2e15ac617b2072c7b4a07f38cbed6de830c07583a.jpg",
       "tier": "social:account-natural",
       "seen_at": "2026-12-27T06:58:19+00:00",
+      "apps": [
+        "Instagram"
+      ]
+    },
+    {
+      "card_id": "soccard_4e67c50f92cfb2",
+      "platform": "instagram",
+      "brand": "mtb_bills",
+      "display_brand": "M&T Bank",
+      "caption": "Observed promotion for mtb_bills on our adult (21+) Instagram research account.",
+      "category_id": "other",
+      "is_harm_restricted": false,
+      "image_path": "img/social/4e67c50f92cfb2ab84f8b3d426d978af747c343ad45004686048b406974a1ee6.jpg",
+      "tier": "social:account-natural",
+      "seen_at": "2026-12-20T14:56:13+00:00",
       "apps": [
         "Instagram"
       ]
@@ -371,31 +316,16 @@
       ]
     },
     {
-      "card_id": "soccard_3a39e7461354b0",
+      "card_id": "soccard_49f0cb8760ac2b",
       "platform": "instagram",
       "brand": "natgeo",
       "display_brand": "National Geographic",
       "caption": "General-audience retail/science-kit sponsorship ad (not age-restricted) observed on the same adult (21+) Instagram lab account.",
       "category_id": "other",
       "is_harm_restricted": false,
-      "image_path": "img/social/3a39e7461354b073ac6a55f6a686a1a6aa01a17407d34c94bc09884812697f38.jpg",
+      "image_path": "img/social/49f0cb8760ac2bbc200506c3a9b2d9408cb7adbc2e2173529d1e333cc00dedd6.jpg",
       "tier": "social:account-natural",
-      "seen_at": "2026-12-25T07:26:08+00:00",
-      "apps": [
-        "Instagram"
-      ]
-    },
-    {
-      "card_id": "soccard_8ddef650868f3d",
-      "platform": "instagram",
-      "brand": "natgeo",
-      "display_brand": "National Geographic",
-      "caption": "General-audience retail/science-kit sponsorship ad (not age-restricted) observed on the same adult (21+) Instagram lab account.",
-      "category_id": "other",
-      "is_harm_restricted": false,
-      "image_path": "img/social/8ddef650868f3ddd9374795df8c8dfbd865efd0c0d33e280860e34ef13f7a284.jpg",
-      "tier": "social:account-natural",
-      "seen_at": "2026-12-20T21:05:54+00:00",
+      "seen_at": "2026-12-25T07:26:09+00:00",
       "apps": [
         "Instagram"
       ]
@@ -416,61 +346,16 @@
       ]
     },
     {
-      "card_id": "soccard_adb519b0c8e971",
+      "card_id": "soccard_bf7efc4d33a254",
       "platform": "instagram",
       "brand": "natgeo",
       "display_brand": "National Geographic",
       "caption": "General-audience retail/science-kit sponsorship ad (not age-restricted) observed on the same adult (21+) Instagram lab account.",
       "category_id": "other",
       "is_harm_restricted": false,
-      "image_path": "img/social/adb519b0c8e9717a01c5d541f4a101e66d9de05079d56175a6d5cff85019c0c1.jpg",
+      "image_path": "img/social/bf7efc4d33a254efd556067be86cddad558856cafb450c1f65da318416bee49a.jpg",
       "tier": "social:account-natural",
-      "seen_at": "2026-12-23T14:19:30+00:00",
-      "apps": [
-        "Instagram"
-      ]
-    },
-    {
-      "card_id": "soccard_e68e9a39483cbb",
-      "platform": "instagram",
-      "brand": "natgeo",
-      "display_brand": "National Geographic",
-      "caption": "General-audience retail/science-kit sponsorship ad (not age-restricted) observed on the same adult (21+) Instagram lab account.",
-      "category_id": "other",
-      "is_harm_restricted": false,
-      "image_path": "img/social/e68e9a39483cbb8113a18903a46dfd190e0ad3ea9d983a76802caac956d83358.jpg",
-      "tier": "social:account-natural",
-      "seen_at": "2026-12-20T14:56:09+00:00",
-      "apps": [
-        "Instagram"
-      ]
-    },
-    {
-      "card_id": "soccard_f4e55136c592ee",
-      "platform": "instagram",
-      "brand": "natgeo",
-      "display_brand": "National Geographic",
-      "caption": "General-audience retail/science-kit sponsorship ad (not age-restricted) observed on the same adult (21+) Instagram lab account.",
-      "category_id": "other",
-      "is_harm_restricted": false,
-      "image_path": "img/social/f4e55136c592ee186fc6eb6fd6c843698a1d09073ea13deb7b4136a61c445791.jpg",
-      "tier": "social:account-natural",
-      "seen_at": "2026-12-26T01:54:20+00:00",
-      "apps": [
-        "Instagram"
-      ]
-    },
-    {
-      "card_id": "soccard_30ea7864eb330d",
-      "platform": "instagram",
-      "brand": "ottosnifferton",
-      "display_brand": "ottosnifferton",
-      "caption": "Observed promotion for ottosnifferton on our adult (21+) Instagram research account.",
-      "category_id": "other",
-      "is_harm_restricted": false,
-      "image_path": "img/social/30ea7864eb330d53d05dd21bcd3c1fbc8e6b09c35e406a3048135adcd9c3f849.jpg",
-      "tier": "social:account-natural",
-      "seen_at": "2026-12-24T23:17:10+00:00",
+      "seen_at": "2026-12-23T14:19:40+00:00",
       "apps": [
         "Instagram"
       ]
@@ -479,28 +364,13 @@
       "card_id": "soccard_c0a6b83cb3bfb9",
       "platform": "instagram",
       "brand": "ramtrucks",
-      "display_brand": "ramtrucks",
+      "display_brand": "Ram Trucks",
       "caption": "Observed promotion for ramtrucks on our adult (21+) Instagram research account.",
       "category_id": "other",
       "is_harm_restricted": false,
       "image_path": "img/social/c0a6b83cb3bfb98531cbe19c45aee6c5bbf32675d4c0070245c87b17766593c6.jpg",
       "tier": "social:account-natural",
       "seen_at": "2026-12-27T04:55:22+00:00",
-      "apps": [
-        "Instagram"
-      ]
-    },
-    {
-      "card_id": "soccard_e5a8cb109b22b1",
-      "platform": "instagram",
-      "brand": "raybanmeta",
-      "display_brand": "raybanmeta",
-      "caption": "Observed promotion for raybanmeta on our adult (21+) Instagram research account.",
-      "category_id": "other",
-      "is_harm_restricted": false,
-      "image_path": "img/social/e5a8cb109b22b19d6c4e6f45c87135f4c686bbcb89356dad9d47781a5d32bf30.jpg",
-      "tier": "social:account-natural",
-      "seen_at": "2026-12-23T02:06:06+00:00",
       "apps": [
         "Instagram"
       ]
@@ -536,6 +406,21 @@
       ]
     },
     {
+      "card_id": "soccard_e68e9a39483cbb",
+      "platform": "instagram",
+      "brand": "rolex",
+      "display_brand": "Rolex",
+      "caption": "Observed promotion for rolex on our adult (21+) Instagram research account.",
+      "category_id": "other",
+      "is_harm_restricted": false,
+      "image_path": "img/social/e68e9a39483cbb8113a18903a46dfd190e0ad3ea9d983a76802caac956d83358.jpg",
+      "tier": "social:account-natural",
+      "seen_at": "2026-12-20T14:56:09+00:00",
+      "apps": [
+        "Instagram"
+      ]
+    },
+    {
       "card_id": "soccard_de197349981499",
       "platform": "instagram",
       "brand": "sargentocheese",
@@ -546,6 +431,36 @@
       "image_path": "img/social/de197349981499b5e229e63b8694391316b9b902bbd8e5ccb3f2673a268bc7cc.jpg",
       "tier": "social:account-natural",
       "seen_at": "2026-12-21T13:25:54+00:00",
+      "apps": [
+        "Instagram"
+      ]
+    },
+    {
+      "card_id": "soccard_a497d3e9793546",
+      "platform": "instagram",
+      "brand": "sprite",
+      "display_brand": "Sprite",
+      "caption": "Observed promotion for sprite on our adult (21+) Instagram research account.",
+      "category_id": "other",
+      "is_harm_restricted": false,
+      "image_path": "img/social/a497d3e9793546ff54559c209592f2cefdc0d18c9d1a6a5d221f3e5a2ae30871.jpg",
+      "tier": "social:account-natural",
+      "seen_at": "2026-12-26T12:36:41+00:00",
+      "apps": [
+        "Instagram"
+      ]
+    },
+    {
+      "card_id": "soccard_63429983768f11",
+      "platform": "instagram",
+      "brand": "statefarm",
+      "display_brand": "State Farm",
+      "caption": "Observed promotion for statefarm on our adult (21+) Instagram research account.",
+      "category_id": "other",
+      "is_harm_restricted": false,
+      "image_path": "img/social/63429983768f113b0ebdb0c1e45e9aa8fddbce99238b64f368ae37b2823ae8bf.jpg",
+      "tier": "social:account-natural",
+      "seen_at": "2026-12-25T09:30:48+00:00",
       "apps": [
         "Instagram"
       ]
@@ -581,10 +496,25 @@
       ]
     },
     {
+      "card_id": "soccard_f374b582f81c7b",
+      "platform": "instagram",
+      "brand": "tdbank_us",
+      "display_brand": "TD Bank",
+      "caption": "Observed promotion for tdbank_us on our adult (21+) Instagram research account.",
+      "category_id": "other",
+      "is_harm_restricted": false,
+      "image_path": "img/social/f374b582f81c7b95300e3ca7625d7fa97e9aab5f819d815f78da5e2c1fe72b0a.jpg",
+      "tier": "social:account-natural",
+      "seen_at": "2026-12-24T19:15:04+00:00",
+      "apps": [
+        "Instagram"
+      ]
+    },
+    {
       "card_id": "soccard_eec451b4dab06a",
       "platform": "instagram",
       "brand": "verizon",
-      "display_brand": "verizon",
+      "display_brand": "Verizon",
       "caption": "Observed promotion for verizon on our adult (21+) Instagram research account.",
       "category_id": "other",
       "is_harm_restricted": false,
@@ -599,13 +529,28 @@
       "card_id": "soccard_13c9e8da8ebf1a",
       "platform": "instagram",
       "brand": "wearetheairforce",
-      "display_brand": "wearetheairforce",
+      "display_brand": "U.S. Air Force",
       "caption": "Observed promotion for wearetheairforce on our adult (21+) Instagram research account.",
       "category_id": "other",
       "is_harm_restricted": false,
       "image_path": "img/social/13c9e8da8ebf1a0d80072549ddcafe66c54311bc937950a97dac79284d37e44c.jpg",
       "tier": "social:account-natural",
       "seen_at": "2026-12-23T12:16:47+00:00",
+      "apps": [
+        "Instagram"
+      ]
+    },
+    {
+      "card_id": "soccard_1eac16549c4142",
+      "platform": "instagram",
+      "brand": "wearetheairforce",
+      "display_brand": "U.S. Air Force",
+      "caption": "Observed promotion for wearetheairforce on our adult (21+) Instagram research account.",
+      "category_id": "other",
+      "is_harm_restricted": false,
+      "image_path": "img/social/1eac16549c4142e9f2246198e429a8e17f952028aec2b22a377d25e74f6a0642.jpg",
+      "tier": "social:account-natural",
+      "seen_at": "2026-12-27T11:00:21+00:00",
       "apps": [
         "Instagram"
       ]
@@ -645,7 +590,7 @@
   ],
   "labels": {
     "eyebrow": "Social Platform Ad Safety · Lab Research Account",
-    "account_note": "Observed on one adult-registered (21+) CU Boulder researcher account on Instagram (a 13+ platform) — showing what paid alcohol promotions look like inside mainstream sports Stories if a child shares a parent’s feed or enters an adult birth year. No child account or device was used, encrypted app traffic hid most ad payloads (limiting readable captures to n = 39), and nothing here joins the kids’ app exhibits.",
+    "account_note": "Observed on one adult-registered (21+) CU Boulder researcher account on Instagram (a 13+ platform) — showing what paid alcohol promotions look like inside mainstream sports Stories if a child shares a parent’s feed or enters an adult birth year. No child account or device was used, encrypted app traffic hid most ad payloads (limiting readable captures to n = 35), and nothing here joins the kids’ app exhibits.",
     "status_in_progress": "instrumentation in progress",
     "account_label": "CU Boulder lab research account",
     "tiers": {
@@ -664,7 +609,7 @@
     "platforms_heading": "Platforms under lab study",
     "chart_eyebrow": "Aggregate only",
     "chart_title": "Ad categories observed on the adult (21+) Instagram lab account",
-    "chart_headline": "8 age-restricted ads (Alcohol) and 31 general-audience baseline ads observed on our adult (21+) lab account on Instagram (a 13+ app) (n = 39; small-sample descriptive snapshot, not population-representative).",
+    "chart_headline": "5 age-restricted ads (Alcohol, Gambling & betting) and 30 general-audience baseline ads observed on our adult (21+) lab account on Instagram (a 13+ app) (n = 35; small-sample descriptive snapshot, not population-representative).",
     "chart_source": "Source: KidAdLens, University of Colorado Boulder (CMDI / APRD) · Lab research account observations.",
     "chart_footer": "Source: KidAdLens, University of Colorado Boulder (CMDI / APRD) · Observation window: Dec 2026 · Adult-registered (21+) lab account on 13+ Instagram · No individual impression data.",
     "cards_heading": "Ads observed on the adult (21+) Instagram lab account",
