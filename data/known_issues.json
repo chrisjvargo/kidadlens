@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-known-issues/1",
-  "generated_utc": "2026-12-27T03:11:02Z",
+  "generated_utc": "2026-12-27T05:12:21Z",
   "public_base_url": "https://chrisjvargo.com/kidadlens",
   "source_schemas": {
     "vendor_forensics": "kidadlens-vendor-forensics-public/1",
@@ -5158,6 +5158,7 @@
     "ch:prog_32753046e43a:com.cookie.match3.casual": "KI-001",
     "ch:prog_62db7a70dd7f:com.vitastudio.mahjong": "KI-001",
     "ch:prog_2cb1273286b8:easy.sudoku.puzzle.solver.free": "KI-001",
+    "ch:prog_b4b507cafc06:easy.killer.sudoku.puzzle.solver.free": "KI-001",
     "ch:prog_67c6e7dae7b2:com.oakever.arrows": "KI-001",
     "ch:prog_0c11322ee0f3:su.canoe.zoo.elephant": "KI-001",
     "ch:prog_4fb94450575a:com.momwillbeproud.artworkout.v3": "KI-001",
@@ -5168,7 +5169,6 @@
     "ch:prog_aafb89dbb1eb:com.fidgettrading.game": "KI-001",
     "ch:prog_75f0e7a9ab66:com.funspace.balloonbounce": "KI-001",
     "ch:prog_75f0e7a9ab66:com.escape.tsunami.obby.running": "KI-001",
-    "ch:prog_b4b507cafc06:easy.killer.sudoku.puzzle.solver.free": "KI-001",
     "ch:prog_4fb94450575a:com.grandgames.catblockjam": "KI-001",
     "ch:prog_6f6fe7e49989:com.colorgame.cookingworld": "KI-001",
     "ch:prog_fce3b8e4133b:com.gamovation.tileclub": "KI-001",
@@ -8066,6 +8066,7 @@
         "ch:prog_32753046e43a:com.cookie.match3.casual",
         "ch:prog_62db7a70dd7f:com.vitastudio.mahjong",
         "ch:prog_2cb1273286b8:easy.sudoku.puzzle.solver.free",
+        "ch:prog_b4b507cafc06:easy.killer.sudoku.puzzle.solver.free",
         "ch:prog_67c6e7dae7b2:com.oakever.arrows",
         "ch:prog_0c11322ee0f3:su.canoe.zoo.elephant",
         "ch:prog_4fb94450575a:com.momwillbeproud.artworkout.v3",
@@ -8076,7 +8077,6 @@
         "ch:prog_aafb89dbb1eb:com.fidgettrading.game",
         "ch:prog_75f0e7a9ab66:com.funspace.balloonbounce",
         "ch:prog_75f0e7a9ab66:com.escape.tsunami.obby.running",
-        "ch:prog_b4b507cafc06:easy.killer.sudoku.puzzle.solver.free",
         "ch:prog_4fb94450575a:com.grandgames.catblockjam",
         "ch:prog_6f6fe7e49989:com.colorgame.cookingworld",
         "ch:prog_fce3b8e4133b:com.gamovation.tileclub",
@@ -42855,7 +42855,7 @@
       "scope": "deep_frontier_lakehouse_telemetry",
       "scope_label": "Deep Frontier Lakehouse · Identity, CPA GPC & Dark-Pattern UX",
       "title": "Inside the Shadow Ad Stack: Fake Identity IDs, Ignored Opt-Outs, and Dark Patterns",
-      "short_summary": "Across 7,545,419 network transactions (106,284 probes, keeping mobile in-app strictly separate from web), KidAdLens measured 59,609 unauthenticated person-level EIDs, 166 of 469 paired sites ignoring Colorado Privacy Act GPC opt-outs, 4,508 stacked in-app ad frames, and 270,186 offshore transactions across 47 countries.",
+      "short_summary": "Across 7,556,162 network transactions (106,703 probes, keeping mobile in-app strictly separate from web), KidAdLens measured 59,609 unauthenticated person-level EIDs, 166 of 469 paired sites ignoring Colorado Privacy Act GPC opt-outs, 4,520 stacked in-app ad frames, and 270,444 offshore transactions across 47 countries.",
       "primary_vendor": "Shadow Identity Graph (Optable/MediaWallah/UID2) · AdTech SDKs",
       "buyer_dsps": [
         "yahoo.com",
@@ -42958,11 +42958,11 @@
         }
       ],
       "key_metrics": {
-        "lakehouse_transactions": "7,545,419 across 106,284 scans",
+        "lakehouse_transactions": "7,556,162 across 106,703 scans",
         "person_level_eids": "59,609 hits (44,190 inferred mm=5)",
         "colorado_gpc_defiance": "166/469 ignored (Wilcoxon p < 1e-10)",
-        "in_app_stacked_ads": "4,508 verified frames · 2,634 close-button audits",
-        "offshore_transactions": "270,186 (3.59%) across 47 countries"
+        "in_app_stacked_ads": "4,520 verified frames · 2,634 close-button audits",
+        "offshore_transactions": "270,444 (3.58%) across 47 countries"
       },
       "card_count": 12,
       "chain_count": 1431,
