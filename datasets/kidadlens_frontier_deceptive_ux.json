@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-public-dataset/kidadlens_frontier_deceptive_ux/1",
-  "generated_utc": "2026-12-26T23:08:23Z",
+  "generated_utc": "2026-12-27T01:09:53Z",
   "privacy_boundary": "No individual impression data are released. Like Pew Research Center's public-use files, KidAdLens withholds raw impression logs, device traces, and personally identifiable records—publishing only verified aggregate app-, creative-, network-, and auction-level datasets ready for independent replication.",
   "source": "KidAdLens — University of Colorado Boulder (CMDI / APRD)",
   "license": "CC BY 4.0 (Creative Commons Attribution 4.0 International)",
@@ -26,7 +26,7 @@
       "event_type": "ad_stacking_overlap",
       "event_label": "Stacked / Overlapping Ad Frames",
       "ad_sdk": "unknown",
-      "events_count": 3422,
+      "events_count": 3430,
       "distinct_targets": 236
     },
     {
@@ -37,7 +37,7 @@
       "event_type": "webview_universal_file_access",
       "event_label": "WebView Universal File Access Enabled (Static SDK Config)",
       "ad_sdk": "applovin",
-      "events_count": 1133,
+      "events_count": 1134,
       "distinct_targets": 22
     },
     {
@@ -48,7 +48,7 @@
       "event_type": "close_button_lockout_delay",
       "event_label": "Close-Button Lockout Delay (Forced Wait)",
       "ad_sdk": "applovin",
-      "events_count": 1098,
+      "events_count": 1099,
       "distinct_targets": 29
     },
     {
@@ -92,7 +92,7 @@
       "event_type": "background_or_store_refresh_timer",
       "event_label": "SDK ad-refresh ignores background/StoreKit pause or <15s timer",
       "ad_sdk": "applovin",
-      "events_count": 432,
+      "events_count": 433,
       "distinct_targets": 17
     },
     {
@@ -265,22 +265,22 @@
       "plane_label": "In-App Mobile (Kids’ Apps)",
       "evidence_tier": "dom_geometry_verified",
       "evidence_tier_label": "Rendered DOM / view-tree verified",
-      "event_type": "microscopic_or_hidden_close",
-      "event_label": "Microscopic (<24dp) or off-screen close button",
-      "ad_sdk": "unknown",
+      "event_type": "ad_stacking_overlap",
+      "event_label": "Stacked / Overlapping Ad Frames",
+      "ad_sdk": "moloco",
       "events_count": 6,
-      "distinct_targets": 1
+      "distinct_targets": 3
     },
     {
       "plane": "in_app_mobile",
       "plane_label": "In-App Mobile (Kids’ Apps)",
       "evidence_tier": "dom_geometry_verified",
       "evidence_tier_label": "Rendered DOM / view-tree verified",
-      "event_type": "ad_stacking_overlap",
-      "event_label": "Stacked / Overlapping Ad Frames",
-      "ad_sdk": "moloco",
+      "event_type": "microscopic_or_hidden_close",
+      "event_label": "Microscopic (<24dp) or off-screen close button",
+      "ad_sdk": "unknown",
       "events_count": 6,
-      "distinct_targets": 3
+      "distinct_targets": 1
     },
     {
       "plane": "web_benchmark",
