@@ -1,7 +1,7 @@
 {
   "schema": "kidadlens-podcasts-feed/1",
   "isolation": "kids_podcasts_dai_only",
-  "generated_utc": "2026-12-28T03:10:34Z",
+  "generated_utc": "2026-12-28T05:10:52Z",
   "summary": {
     "shows_cataloged": 416,
     "direct_kids_shows": 174,
@@ -11,21 +11,21 @@
     "direct_kids_splices_confirmed": 18,
     "family_co_listen_shows": 242,
     "co_listen_shows_audited": 241,
-    "co_listen_ads_verified": 919,
-    "co_listen_high_harm_ads": 33,
-    "co_listen_splices_confirmed": 54,
-    "shows_with_splices": 72,
+    "co_listen_ads_verified": 927,
+    "co_listen_high_harm_ads": 34,
+    "co_listen_splices_confirmed": 55,
+    "shows_with_splices": 73,
     "shows_audited": 412,
-    "episodes_pulled": 1231,
-    "episodes_transcribed": 1231,
+    "episodes_pulled": 1235,
+    "episodes_transcribed": 1235,
     "dai_vendors_seen": 23,
     "tracker_vendors_seen": 9,
-    "paired_splices_confirmed": 97,
-    "ads_verified": 1138,
-    "high_harm_ads": 34,
-    "unique_advertisers": 475,
+    "paired_splices_confirmed": 98,
+    "ads_verified": 1146,
+    "high_harm_ads": 35,
+    "unique_advertisers": 481,
     "high_harm_by_category": {
-      "gambling": 14,
+      "gambling": 15,
       "pharma": 11,
       "alcohol": 6,
       "tobacco_nicotine": 2,
@@ -41,15 +41,15 @@
   "dai_breakdown": [
     {
       "vendor": "Megaphone (Spotify)",
-      "pull_count": 376,
+      "pull_count": 377,
       "show_count": 130,
       "share_pct": 30.5
     },
     {
       "vendor": "Simplecast (SiriusXM)",
-      "pull_count": 185,
+      "pull_count": 187,
       "show_count": 61,
-      "share_pct": 15.0
+      "share_pct": 15.1
     },
     {
       "vendor": "Anchor / Spotify",
@@ -73,11 +73,11 @@
       "vendor": "Libsyn / AdvertiseCast",
       "pull_count": 50,
       "show_count": 16,
-      "share_pct": 4.1
+      "share_pct": 4.0
     },
     {
       "vendor": "Audioboom",
-      "pull_count": 49,
+      "pull_count": 50,
       "show_count": 18,
       "share_pct": 4.0
     },
@@ -115,15 +115,15 @@
   "tracker_breakdown": [
     {
       "tracker": "Podtrac",
-      "pull_count": 499
+      "pull_count": 502
     },
     {
       "tracker": "Podscribe",
-      "pull_count": 428
+      "pull_count": 431
     },
     {
       "tracker": "Magellan AI",
-      "pull_count": 326
+      "pull_count": 328
     },
     {
       "tracker": "Podsights (Spotify)",
@@ -1978,6 +1978,61 @@
       "dynamic_splice_confirmed": false,
       "audio_clip_path": "audio/podcasts/1f69bf105f41e9035e56f7639616916bbd8d1ab534dfe52e9f4605c3697f4513.mp3",
       "audio_clip_sha256": "1f69bf105f41e9035e56f7639616916bbd8d1ab534dfe52e9f4605c3697f4513",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_0c8dd082407f70",
+      "observed_utc": "2026-12-28T04:22:41Z",
+      "show_id": "apple:721006934",
+      "show_name": "The Dr. Laura Podcast",
+      "artist": "Dr. Laura Schlessinger & SiriusXM",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": 9,
+      "primary_genre": "Parenting",
+      "episode_title": "From Daddy’s Permission to Her Panty Drawer! What the Hell Happened to Courtship?",
+      "slot": "pre_roll",
+      "start_s": 30,
+      "end_s": 60,
+      "advertiser": "Luckylandcasino",
+      "product_or_service": "Online casino and sweepstakes gaming",
+      "ad_type": "dai_commercial",
+      "category": "gambling_sweepstakes",
+      "category_label": "Gambling & Sweepstakes",
+      "child_appropriateness": "high_harm_adult",
+      "appropriateness_label": "High-Harm Adult Product",
+      "promo_code": "",
+      "url_mentioned": "Luckylandcasino dot com",
+      "confidence": 1.0,
+      "evidence_quote": "Head to Luckylandcasino dot com right now. Your first surprise is waiting.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Simplecast (SiriusXM)"
+      ],
+      "tracker_vendors": [
+        "Magellan AI",
+        "Podtrac",
+        "Podscribe"
+      ],
+      "hop_hosts": [
+        "mgln.ai",
+        "dts.podtrac.com",
+        "pscrb.fm",
+        "sxm.simplecastaudio.com",
+        "sxm.simplecastaudio.com"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/6ca926a71b74d199d2498c0c9ae776a5b332b8523750c521ad9689cdfa379ecc.mp3",
+      "audio_clip_sha256": "6ca926a71b74d199d2498c0c9ae776a5b332b8523750c521ad9689cdfa379ecc",
       "audio_clip_duration_s": 30,
       "egress_geo": "Colorado residential"
     },
@@ -20350,6 +20405,277 @@
       "dynamic_splice_confirmed": false,
       "audio_clip_path": "audio/podcasts/aae4694644be564b08797eca560e264319b51048fae682d6c1f8816ec25336c3.mp3",
       "audio_clip_sha256": "aae4694644be564b08797eca560e264319b51048fae682d6c1f8816ec25336c3",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_ba6c70adfb652f",
+      "observed_utc": "2026-12-28T04:21:40Z",
+      "show_id": "apple:1448210728",
+      "show_name": "The 1000 Hours Outside Podcast",
+      "artist": "1000 Hours Outside",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": 37,
+      "primary_genre": "Parenting",
+      "episode_title": "1KHO 1013: Not Everyone Can Adopt, but Everyone Can Help | Andrew Hopper, Chosen",
+      "slot": "mid_roll",
+      "start_s": 60,
+      "end_s": 90,
+      "advertiser": "Anthropic (Claude)",
+      "product_or_service": "AI assistant software",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "adult_general",
+      "appropriateness_label": "Adult-Directed Commercial",
+      "promo_code": "",
+      "url_mentioned": "Claude.ai slash span",
+      "confidence": 0.95,
+      "evidence_quote": "Now for a quick message from Anthropic, the team behind Claude.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Podscribe"
+      ],
+      "hop_hosts": [
+        "pscrb.fm",
+        "traffic.megaphone.fm",
+        "dcs-cached.megaphone.fm"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/cc9eab230f740d65dce08ab4932819bcb44a2259496b5b6b9cf35e4e8e32a563.mp3",
+      "audio_clip_sha256": "cc9eab230f740d65dce08ab4932819bcb44a2259496b5b6b9cf35e4e8e32a563",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_4224d072257a37",
+      "observed_utc": "2026-12-28T04:21:43Z",
+      "show_id": "apple:721006934",
+      "show_name": "The Dr. Laura Podcast",
+      "artist": "Dr. Laura Schlessinger & SiriusXM",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": 9,
+      "primary_genre": "Parenting",
+      "episode_title": "🔥 EMILY, STOP PUNISHING YOURSELF FOR THE PAST! How Long Are You Going to Let Yesterday Ruin Your Today?",
+      "slot": "mid_roll",
+      "start_s": 60,
+      "end_s": 90,
+      "advertiser": "Wig Studio One",
+      "product_or_service": "Wigs and toppers",
+      "ad_type": "host_read_sponsor",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "adult_general",
+      "appropriateness_label": "Adult-Directed Commercial",
+      "promo_code": "DrLaura",
+      "url_mentioned": "wigstudio1.com",
+      "confidence": 0.95,
+      "evidence_quote": "Sponsor Wig Studio One, dedicated to helping people living with Care a lot.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Simplecast (SiriusXM)"
+      ],
+      "tracker_vendors": [
+        "Magellan AI",
+        "Podtrac",
+        "Podscribe"
+      ],
+      "hop_hosts": [
+        "mgln.ai",
+        "dts.podtrac.com",
+        "pscrb.fm",
+        "sxm.simplecastaudio.com",
+        "sxm.simplecastaudio.com"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/16e115eeb5ca23fffa022a7e0a6f637e67887a6009c2c9141aca9cff18af5d54.mp3",
+      "audio_clip_sha256": "16e115eeb5ca23fffa022a7e0a6f637e67887a6009c2c9141aca9cff18af5d54",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_7bbd8b76d6f70a",
+      "observed_utc": "2026-12-28T04:21:43Z",
+      "show_id": "apple:721006934",
+      "show_name": "The Dr. Laura Podcast",
+      "artist": "Dr. Laura Schlessinger & SiriusXM",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": 9,
+      "primary_genre": "Parenting",
+      "episode_title": "🔥 EMILY, STOP PUNISHING YOURSELF FOR THE PAST! How Long Are You Going to Let Yesterday Ruin Your Today?",
+      "slot": "pre_roll",
+      "start_s": 30,
+      "end_s": 60,
+      "advertiser": "Pfizer",
+      "product_or_service": "RSV vaccine",
+      "ad_type": "dai_commercial",
+      "category": "pharma_telehealth",
+      "category_label": "Pharma & Telehealth",
+      "child_appropriateness": "adult_general",
+      "appropriateness_label": "Adult-Directed Commercial",
+      "promo_code": "",
+      "url_mentioned": "Pfizer for All dot com",
+      "confidence": 0.95,
+      "evidence_quote": "R S V can be a serious respiratory virus. Especially if you're over fifty.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Simplecast (SiriusXM)"
+      ],
+      "tracker_vendors": [
+        "Magellan AI",
+        "Podtrac",
+        "Podscribe"
+      ],
+      "hop_hosts": [
+        "mgln.ai",
+        "dts.podtrac.com",
+        "pscrb.fm",
+        "sxm.simplecastaudio.com",
+        "sxm.simplecastaudio.com"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/f1180bd07adb634a0e798808d52b831593235c70b8fb55248771582e520a1757.mp3",
+      "audio_clip_sha256": "f1180bd07adb634a0e798808d52b831593235c70b8fb55248771582e520a1757",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_b076154924c13b",
+      "observed_utc": "2026-12-28T04:22:41Z",
+      "show_id": "apple:721006934",
+      "show_name": "The Dr. Laura Podcast",
+      "artist": "Dr. Laura Schlessinger & SiriusXM",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": 9,
+      "primary_genre": "Parenting",
+      "episode_title": "From Daddy’s Permission to Her Panty Drawer! What the Hell Happened to Courtship?",
+      "slot": "pre_roll",
+      "start_s": 0,
+      "end_s": 30,
+      "advertiser": "Discover",
+      "product_or_service": "Discover Cashback Card",
+      "ad_type": "dai_commercial",
+      "category": "finance_banking",
+      "category_label": "Banking & Investing",
+      "child_appropriateness": "adult_general",
+      "appropriateness_label": "Adult-Directed Commercial",
+      "promo_code": "",
+      "url_mentioned": "Discover.com/5",
+      "confidence": 0.95,
+      "evidence_quote": "With the Discover Cashback Card, it's payback time when you earn cashback on everyday purchases.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Simplecast (SiriusXM)"
+      ],
+      "tracker_vendors": [
+        "Magellan AI",
+        "Podtrac",
+        "Podscribe"
+      ],
+      "hop_hosts": [
+        "mgln.ai",
+        "dts.podtrac.com",
+        "pscrb.fm",
+        "sxm.simplecastaudio.com",
+        "sxm.simplecastaudio.com"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/0df7c207c5a939e91963d44e19250ad134487d4b2698bdea4337943684cc6ff1.mp3",
+      "audio_clip_sha256": "0df7c207c5a939e91963d44e19250ad134487d4b2698bdea4337943684cc6ff1",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_cc15590bd5acfd",
+      "observed_utc": "2026-12-28T04:22:41Z",
+      "show_id": "apple:721006934",
+      "show_name": "The Dr. Laura Podcast",
+      "artist": "Dr. Laura Schlessinger & SiriusXM",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": 9,
+      "primary_genre": "Parenting",
+      "episode_title": "From Daddy’s Permission to Her Panty Drawer! What the Hell Happened to Courtship?",
+      "slot": "mid_roll",
+      "start_s": 60,
+      "end_s": 90,
+      "advertiser": "Golden Crest Medal",
+      "product_or_service": "Gold and silver investment products",
+      "ad_type": "host_read_sponsor",
+      "category": "finance_credit",
+      "category_label": "Finance, Crypto & Credit",
+      "child_appropriateness": "adult_general",
+      "appropriateness_label": "Adult-Directed Commercial",
+      "promo_code": "",
+      "url_mentioned": "drlaukit.com",
+      "confidence": 0.95,
+      "evidence_quote": "My sponsor, Golden Crest Medal. Find out how gold and silver can protect what you have worked so hard to build.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Simplecast (SiriusXM)"
+      ],
+      "tracker_vendors": [
+        "Magellan AI",
+        "Podtrac",
+        "Podscribe"
+      ],
+      "hop_hosts": [
+        "mgln.ai",
+        "dts.podtrac.com",
+        "pscrb.fm",
+        "sxm.simplecastaudio.com",
+        "sxm.simplecastaudio.com"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/56146d83115eed1955788c6af5817ef487bf694835a62e0650f7598bfb633755.mp3",
+      "audio_clip_sha256": "56146d83115eed1955788c6af5817ef487bf694835a62e0650f7598bfb633755",
       "audio_clip_duration_s": 30,
       "egress_geo": "Colorado residential"
     },
@@ -59934,6 +60260,110 @@
       "audio_clip_sha256": "09fb9567901d8c768c8f998f65888ddf76d31a32db3645ac9a47d9cf5004da35",
       "audio_clip_duration_s": 30,
       "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_1a0edfec43c680",
+      "observed_utc": "2026-12-28T04:20:37Z",
+      "show_id": "apple:6831815263",
+      "show_name": "Reporter & The Spy",
+      "artist": "Reporter & The Spy",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "Politics",
+      "episode_title": "7: Trump’s CIA Is Becoming a Ghost Town",
+      "slot": "pre_roll",
+      "start_s": 30,
+      "end_s": 60,
+      "advertiser": "Illinois Tourism",
+      "product_or_service": "Holiday travel and tourism in Illinois",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "enjoyillinois.com",
+      "confidence": 0.95,
+      "evidence_quote": "plan your holiday getaway at enjoyillinois.com",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "paired_splice_diff"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Paired Splice Diff"
+      ],
+      "dai_vendors": [
+        "Audioboom"
+      ],
+      "tracker_vendors": [
+        "Podtrac"
+      ],
+      "hop_hosts": [
+        "dts.podtrac.com",
+        "audioboom.com",
+        "d11untcg2uthr3.cloudfront.net",
+        "d11untcg2uthr3.cloudfront.net"
+      ],
+      "dynamic_splice_confirmed": true,
+      "audio_clip_path": "audio/podcasts/423f75ba81061eef64dbb0b1dfd26b8b9c430f24258a3c0a37fb5844fcac006f.mp3",
+      "audio_clip_sha256": "423f75ba81061eef64dbb0b1dfd26b8b9c430f24258a3c0a37fb5844fcac006f",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_c6679f6829c2ab",
+      "observed_utc": "2026-12-28T04:20:37Z",
+      "show_id": "apple:6831815263",
+      "show_name": "Reporter & The Spy",
+      "artist": "Reporter & The Spy",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "Politics",
+      "episode_title": "7: Trump’s CIA Is Becoming a Ghost Town",
+      "slot": "pre_roll",
+      "start_s": 0,
+      "end_s": 30,
+      "advertiser": "Ride Busting",
+      "product_or_service": "Bus travel service with Wi-Fi and comfortable seats",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "ridebusting.com",
+      "confidence": 0.95,
+      "evidence_quote": "Ride Busting, and enjoy affordable fairs, comfortable seats, and Wi-Fi on every ride.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "paired_splice_diff"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Paired Splice Diff"
+      ],
+      "dai_vendors": [
+        "Audioboom"
+      ],
+      "tracker_vendors": [
+        "Podtrac"
+      ],
+      "hop_hosts": [
+        "dts.podtrac.com",
+        "audioboom.com",
+        "d11untcg2uthr3.cloudfront.net",
+        "d11untcg2uthr3.cloudfront.net"
+      ],
+      "dynamic_splice_confirmed": true,
+      "audio_clip_path": "audio/podcasts/269cfa9f295bd763b00b9d698855132a753951e82bc0da7b7726e1b60b7fa787.mp3",
+      "audio_clip_sha256": "269cfa9f295bd763b00b9d698855132a753951e82bc0da7b7726e1b60b7fa787",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
     }
   ],
   "shows_ledger": [
@@ -60158,6 +60588,32 @@
       "ads_verified_count": 10,
       "high_harm_count": 1,
       "last_pulled_utc": "2026-12-27T10:28:32Z",
+      "status": "audited"
+    },
+    {
+      "show_id": "apple:721006934",
+      "apple_chart_rank": 9,
+      "name": "The Dr. Laura Podcast",
+      "artist": "Dr. Laura Schlessinger & SiriusXM",
+      "audience_tier": "family_co_listen",
+      "primary_genre": "Parenting",
+      "feed_host": "feeds.simplecast.com",
+      "pulls_count": 4,
+      "episodes_transcribed": 4,
+      "dai_vendors": [
+        "Simplecast (SiriusXM)"
+      ],
+      "tracker_vendors": [
+        "Magellan AI",
+        "Podtrac",
+        "Podscribe"
+      ],
+      "hop_count_max": 5,
+      "dynamic_splice_confirmed": true,
+      "ads_txt_found": true,
+      "ads_verified_count": 9,
+      "high_harm_count": 1,
+      "last_pulled_utc": "2026-12-28T04:22:41Z",
       "status": "audited"
     },
     {
@@ -61167,6 +61623,30 @@
       "status": "audited"
     },
     {
+      "show_id": "apple:6831815263",
+      "apple_chart_rank": null,
+      "name": "Reporter & The Spy",
+      "artist": "Reporter & The Spy",
+      "audience_tier": "family_co_listen",
+      "primary_genre": "Politics",
+      "feed_host": "audioboom.com",
+      "pulls_count": 3,
+      "episodes_transcribed": 3,
+      "dai_vendors": [
+        "Audioboom"
+      ],
+      "tracker_vendors": [
+        "Podtrac"
+      ],
+      "hop_count_max": 4,
+      "dynamic_splice_confirmed": true,
+      "ads_txt_found": false,
+      "ads_verified_count": 8,
+      "high_harm_count": 0,
+      "last_pulled_utc": "2026-12-28T04:20:37Z",
+      "status": "audited"
+    },
+    {
       "show_id": "apple:1869165949",
       "apple_chart_rank": null,
       "name": "The Parnas Perspective",
@@ -61489,6 +61969,30 @@
       "ads_verified_count": 7,
       "high_harm_count": 0,
       "last_pulled_utc": "2026-12-27T16:27:30Z",
+      "status": "audited"
+    },
+    {
+      "show_id": "apple:1448210728",
+      "apple_chart_rank": 37,
+      "name": "The 1000 Hours Outside Podcast",
+      "artist": "1000 Hours Outside",
+      "audience_tier": "family_co_listen",
+      "primary_genre": "Parenting",
+      "feed_host": "feeds.megaphone.fm",
+      "pulls_count": 5,
+      "episodes_transcribed": 5,
+      "dai_vendors": [
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Podscribe"
+      ],
+      "hop_count_max": 3,
+      "dynamic_splice_confirmed": false,
+      "ads_txt_found": true,
+      "ads_verified_count": 7,
+      "high_harm_count": 0,
+      "last_pulled_utc": "2026-12-28T04:21:40Z",
       "status": "audited"
     },
     {
@@ -61875,30 +62379,6 @@
       "status": "audited"
     },
     {
-      "show_id": "apple:1448210728",
-      "apple_chart_rank": 37,
-      "name": "The 1000 Hours Outside Podcast",
-      "artist": "1000 Hours Outside",
-      "audience_tier": "family_co_listen",
-      "primary_genre": "Parenting",
-      "feed_host": "feeds.megaphone.fm",
-      "pulls_count": 4,
-      "episodes_transcribed": 4,
-      "dai_vendors": [
-        "Megaphone (Spotify)"
-      ],
-      "tracker_vendors": [
-        "Podscribe"
-      ],
-      "hop_count_max": 3,
-      "dynamic_splice_confirmed": false,
-      "ads_txt_found": true,
-      "ads_verified_count": 6,
-      "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-27T07:25:22Z",
-      "status": "audited"
-    },
-    {
       "show_id": "apple:1711281052",
       "apple_chart_rank": 44,
       "name": "Silly Stories for Kids",
@@ -62094,30 +62574,6 @@
       "ads_verified_count": 6,
       "high_harm_count": 0,
       "last_pulled_utc": "2026-12-27T13:42:26Z",
-      "status": "audited"
-    },
-    {
-      "show_id": "apple:6831815263",
-      "apple_chart_rank": null,
-      "name": "Reporter & The Spy",
-      "artist": "Reporter & The Spy",
-      "audience_tier": "family_co_listen",
-      "primary_genre": "Politics",
-      "feed_host": "audioboom.com",
-      "pulls_count": 2,
-      "episodes_transcribed": 2,
-      "dai_vendors": [
-        "Audioboom"
-      ],
-      "tracker_vendors": [
-        "Podtrac"
-      ],
-      "hop_count_max": 4,
-      "dynamic_splice_confirmed": false,
-      "ads_txt_found": false,
-      "ads_verified_count": 6,
-      "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-27T06:31:39Z",
       "status": "audited"
     },
     {
@@ -62717,32 +63173,6 @@
       "ads_verified_count": 5,
       "high_harm_count": 0,
       "last_pulled_utc": "2026-12-20T07:33:59Z",
-      "status": "audited"
-    },
-    {
-      "show_id": "apple:721006934",
-      "apple_chart_rank": 9,
-      "name": "The Dr. Laura Podcast",
-      "artist": "Dr. Laura Schlessinger & SiriusXM",
-      "audience_tier": "family_co_listen",
-      "primary_genre": "Parenting",
-      "feed_host": "feeds.simplecast.com",
-      "pulls_count": 2,
-      "episodes_transcribed": 2,
-      "dai_vendors": [
-        "Simplecast (SiriusXM)"
-      ],
-      "tracker_vendors": [
-        "Magellan AI",
-        "Podtrac",
-        "Podscribe"
-      ],
-      "hop_count_max": 5,
-      "dynamic_splice_confirmed": true,
-      "ads_txt_found": true,
-      "ads_verified_count": 4,
-      "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-19T03:44:39Z",
       "status": "audited"
     },
     {
@@ -69923,9 +70353,9 @@
     "scope_note": "KidAdLens audits ranked US Kids & Family podcasts as a strictly isolated third measurement plane. Episodes are pulled over Colorado residential egress, tracing every HTTP redirect hop, DAI server, measurement prefix tracker, and publisher ads.txt file. Audio is transcribed on CPU (Parakeet TDT) and verified on open-weights Dual-GPU models. Nothing here mixes with mobile kids’ app seals or 13+ social captures.",
     "chart_eyebrow": "Podcast Ad-Tech Supply Chain",
     "chart_title": "Dynamic Ad Insertion (DAI) & hosting servers observed across kids’ podcast pulls",
-    "chart_sub": "Share of 1231 Colorado episode pulls routed through each DAI or hosting vendor. 97 episodes showed cryptographic byte differences on immediate paired re-pulls, proving server-side dynamic ad insertion.",
+    "chart_sub": "Share of 1235 Colorado episode pulls routed through each DAI or hosting vendor. 98 episodes showed cryptographic byte differences on immediate paired re-pulls, proving server-side dynamic ad insertion.",
     "chart_footer": "Source: KidAdLens CU Boulder Kids’ Podcasts DAI Audit (Colorado residential egress). Observed HTTP redirect hops & audio pulls only — no individual listener data.",
-    "cards_empty": "No corroborated commercial audio ad clips have cleared the >=2-plane gate across 412 audited shows and 1231 Colorado residential episode pulls (1231 transcribed) yet. DAI vendor chains, redirect hops, and paired dynamic-splice proofs are published in the ledger below.",
+    "cards_empty": "No corroborated commercial audio ad clips have cleared the >=2-plane gate across 412 audited shows and 1235 Colorado residential episode pulls (1235 transcribed) yet. DAI vendor chains, redirect hops, and paired dynamic-splice proofs are published in the ledger below.",
     "zeros_note": "Measured zeros are published explicitly with exact denominators. DAI rotates creatives dynamically across time and geography."
   }
 }

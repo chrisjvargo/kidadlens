@@ -70906,6 +70906,16 @@
           "store_age_rating": "Everyone",
           "store_id": "com.udonistemple.magicalmixing",
           "verified_chains": 25
+        },
+        {
+          "app_title": "Ball Sort - Color Sorting Game",
+          "icon": "img/apps/store1k/android__ball.sort.water.color.hoop.stack.puzzle.webp",
+          "platform": "android",
+          "publisher": "Puzzle Casual Games",
+          "receipt_file": "android_ball.sort.water.color.hoop.stack.puzzle.json",
+          "store_age_rating": "Everyone",
+          "store_id": "ball.sort.water.color.hoop.stack.puzzle",
+          "verified_chains": 25
         }
       ],
       "blame_owner": "AppLovin Exchange & Google AdMob (shared with SDK v13 app)",
@@ -70951,7 +70961,7 @@
         "type_id": "social_shopping",
         "type_label": "Social & Shopping"
       },
-      "headline": "TikTok Shop (13+ Social & Shopping) in Classic Drum: play drums and Mystical Mixing",
+      "headline": "TikTok Shop (13+ Social & Shopping) in Classic Drum: play drums, Mystical Mixing, and 1 more",
       "image_path": "img/creatives/c6ded39f3a5c8a61de86d1ccf490c4e4bc070de68420ae78f4a8eff4d17130b9.jpg",
       "known_issue_id": "KI-001",
       "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
@@ -70969,17 +70979,17 @@
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "technical_proof": {
         "ad_format": "interstitial_mb",
-        "ad_unit_id": "ca-app-pub-6381704506941825/5578758330",
+        "ad_unit_id": "ca-app-pub-2159211877050990/4197239387",
         "cdn_host": "tpc.googlesyndication.com",
         "creative_id": "x",
         "creative_sha256": "c6ded39f3a5c8a61de86d1ccf490c4e4bc070de68420ae78f4a8eff4d17130b9",
         "network_name": "GOOGLE_ADMOB_GMA",
-        "reproduced_utc": "2026-12-18T05:17:20Z",
-        "response_sha256": "fd994e3baa5e7c2414725e010acd2b44fe46e45b3aa4582542f58281cc9f84a2",
+        "reproduced_utc": "2026-12-28T04:57:21Z",
+        "response_sha256": "82b8a07ca4b34f7cfecde2509355ed6e68c9b3e30bfa071ce1e3e3fed3bc5cde",
         "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
       },
-      "whats_broken": "Classic Drum: play drums and Mystical Mixing ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for TikTok Shop.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: Classic Drum: play drums and Mystical Mixing (CrazyLabs LTD, Kolb Apps; AppLovin SDK v13) · Advertiser: TikTok Shop",
+      "whats_broken": "Classic Drum: play drums, Mystical Mixing, and 1 more ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let Google AdMob buy the slot for TikTok Shop.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & Google AdMob · Host App: Classic Drum: play drums, Mystical Mixing, and 1 more (CrazyLabs LTD, Kolb Apps; AppLovin SDK v13) · Advertiser: TikTok Shop",
       "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Google AdMob won TikTok Shop."
     },
     {
@@ -72583,7 +72593,7 @@
       "why_it_happened": "Decrypted traffic shows Subway Surfers, City Firefighter Heroes 3D, and 2 more routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
     }
   ],
-  "generated_utc": "2026-12-28T03:28:42Z",
+  "generated_utc": "2026-12-28T05:27:01Z",
   "policy": "verify_it_or_out_byte_for_byte",
   "schema": "kidadlens-reconciled-public-cards/2",
   "summary": {
