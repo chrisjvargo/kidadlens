@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-known-issues/1",
-  "generated_utc": "2026-12-28T18:15:51Z",
+  "generated_utc": "2026-12-28T20:17:20Z",
   "public_base_url": "https://chrisjvargo.com/kidadlens",
   "source_schemas": {
     "vendor_forensics": "kidadlens-vendor-forensics-public/1",
@@ -11,20 +11,20 @@
     "total_known_issues": 6,
     "published_stories": 6,
     "active_investigations": 0,
-    "total_reconciled_cards": 610,
-    "mapped_reconciled_cards": 610,
+    "total_reconciled_cards": 616,
+    "mapped_reconciled_cards": 616,
     "unmapped_reconciled_cards": 0,
-    "total_network_chains": 2106,
-    "mapped_network_chains": 2106,
+    "total_network_chains": 2120,
+    "mapped_network_chains": 2120,
     "cards_by_issue": {
-      "KI-001": 546,
+      "KI-001": 547,
       "KI-002": 16,
-      "KI-003": 48
+      "KI-003": 53
     },
     "chains_by_issue": {
-      "KI-001": 2033,
+      "KI-001": 2042,
       "KI-002": 25,
-      "KI-003": 48
+      "KI-003": 53
     }
   },
   "card_to_issue": {
@@ -1805,6 +1805,14 @@
       "story_url": "stories.html#story-001-applovin-exchange-open-auction-kids-apps"
     },
     "prog_f084cef95230": {
+      "issue_id": "KI-001",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "status": "published_story",
+      "fault_label": "No Kids’ Flag in SDK v13 · Exchange Left Open to Adult DSPs",
+      "issue_title": "The Broken Child-Safety Switch Inside AppLovin’s Ad Exchange",
+      "story_url": "stories.html#story-001-applovin-exchange-open-auction-kids-apps"
+    },
+    "prog_4557f0c02edf": {
       "issue_id": "KI-001",
       "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
       "status": "published_story",
@@ -3868,6 +3876,22 @@
       "issue_title": "How Unity’s Ad Gateway Routes Kids’ Games Into Adult Auctions",
       "story_url": "stories.html#story-002-unity-levelplay-non-coppa-routing"
     },
+    "virt_2ec0115862f2": {
+      "issue_id": "KI-003",
+      "story_slug": "story-003-toddler-apps-google-admob-child-flags",
+      "status": "published_story",
+      "fault_label": "Child Flag Dropped or Ignored · Persistent Firebase IDs & Explicit Leaks",
+      "issue_title": "Why Google’s Child-Safety Switch Still Leaks Trackers and Explicit Ads",
+      "story_url": "stories.html#story-003-toddler-apps-google-admob-child-flags"
+    },
+    "virt_c010286e8256": {
+      "issue_id": "KI-003",
+      "story_slug": "story-003-toddler-apps-google-admob-child-flags",
+      "status": "published_story",
+      "fault_label": "Child Flag Dropped or Ignored · Persistent Firebase IDs & Explicit Leaks",
+      "issue_title": "Why Google’s Child-Safety Switch Still Leaks Trackers and Explicit Ads",
+      "story_url": "stories.html#story-003-toddler-apps-google-admob-child-flags"
+    },
     "virt_430fd3896494": {
       "issue_id": "KI-003",
       "story_slug": "story-003-toddler-apps-google-admob-child-flags",
@@ -3877,6 +3901,22 @@
       "story_url": "stories.html#story-003-toddler-apps-google-admob-child-flags"
     },
     "virt_846158faa386": {
+      "issue_id": "KI-003",
+      "story_slug": "story-003-toddler-apps-google-admob-child-flags",
+      "status": "published_story",
+      "fault_label": "Child Flag Dropped or Ignored · Persistent Firebase IDs & Explicit Leaks",
+      "issue_title": "Why Google’s Child-Safety Switch Still Leaks Trackers and Explicit Ads",
+      "story_url": "stories.html#story-003-toddler-apps-google-admob-child-flags"
+    },
+    "virt_ad65dd274829": {
+      "issue_id": "KI-003",
+      "story_slug": "story-003-toddler-apps-google-admob-child-flags",
+      "status": "published_story",
+      "fault_label": "Child Flag Dropped or Ignored · Persistent Firebase IDs & Explicit Leaks",
+      "issue_title": "Why Google’s Child-Safety Switch Still Leaks Trackers and Explicit Ads",
+      "story_url": "stories.html#story-003-toddler-apps-google-admob-child-flags"
+    },
+    "virt_9f2a4edf93c3": {
       "issue_id": "KI-003",
       "story_slug": "story-003-toddler-apps-google-admob-child-flags",
       "status": "published_story",
@@ -4083,6 +4123,14 @@
       "fault_label": "SDK Defaults False · Gateway Ignores Child Flags · Open DSPs Bid Casino Ads",
       "issue_title": "How Unity’s Ad Gateway Routes Kids’ Games Into Adult Auctions",
       "story_url": "stories.html#story-002-unity-levelplay-non-coppa-routing"
+    },
+    "virt_8af9f328ef32": {
+      "issue_id": "KI-003",
+      "story_slug": "story-003-toddler-apps-google-admob-child-flags",
+      "status": "published_story",
+      "fault_label": "Child Flag Dropped or Ignored · Persistent Firebase IDs & Explicit Leaks",
+      "issue_title": "Why Google’s Child-Safety Switch Still Leaks Trackers and Explicit Ads",
+      "story_url": "stories.html#story-003-toddler-apps-google-admob-child-flags"
     },
     "prog_e9860e85ced0": {
       "issue_id": "KI-001",
@@ -5055,10 +5103,12 @@
     "ch:prog_364395fcfcff:car.line.race": "KI-001",
     "ch:prog_2cb1273286b8:com.vitastudio.mahjong": "KI-001",
     "ch:prog_2d55435fe40c:com.gamovation.tileclub": "KI-001",
+    "ch:prog_4557f0c02edf:com.find.spot.photo.hunt.differences.free.hidden": "KI-001",
     "ch:prog_194b2a3475e1:com.cookie.match3.casual": "KI-001",
     "ch:prog_db00327bec4d:com.playstrom.dop2": "KI-001",
     "ch:prog_b0fc19e9ade7:easy.sudoku.puzzle.solver.free": "KI-001",
     "ch:prog_75f0e7a9ab66:com.nebula.mahjongtile.ios": "KI-001",
+    "ch:prog_4557f0c02edf:com.Nokobot.FrozenHoneyASMR": "KI-001",
     "ch:prog_db00327bec4d:com.cookie.match3.casual": "KI-001",
     "ch:prog_364395fcfcff:com.crazylabs.acrylic.nails": "KI-001",
     "ch:prog_0c11322ee0f3:com.alexp.eyemix": "KI-001",
@@ -5080,6 +5130,7 @@
     "ch:prog_82bf9588cae3:easy.sudoku.puzzle.solver.free": "KI-001",
     "ch:prog_964dbc12e406:com.robtopx.geometrydashworld": "KI-001",
     "ch:prog_e5cc7eb62d28:com.alexp.eyemix": "KI-001",
+    "ch:prog_4557f0c02edf:in.playsimple.wordsearch": "KI-001",
     "ch:prog_1615a9bd03aa:brain.training.games.puzzle.iq.test.logic.memory": "KI-001",
     "ch:prog_51d9aa17d0f0:brain.training.games.puzzle.iq.test.logic.memory": "KI-001",
     "ch:prog_74135cc48cca:brain.training.games.puzzle.iq.test.logic.memory": "KI-001",
@@ -5137,6 +5188,7 @@
     "ch:prog_c883b4255f7a:com.flow.cannon-ball": "KI-001",
     "ch:prog_9b91a115b79f:com.flow.cannon-ball": "KI-001",
     "ch:prog_c4e8c895e2f2:com.nebula.mahjongtile.ios": "KI-001",
+    "ch:prog_4557f0c02edf:br.com.rodrigokolb.classicdrum": "KI-001",
     "ch:prog_5728eb07e53c:com.momwillbeproud.artworkout.v3": "KI-001",
     "ch:prog_82bf9588cae3:com.crazylabs.acrylic.nails": "KI-001",
     "ch:prog_82bf9588cae3:com.JindoBlu.Antistress": "KI-001",
@@ -5204,6 +5256,7 @@
     "ch:prog_8078f31cc7ae:com.playstrom.dop2": "KI-001",
     "ch:prog_e2bcf863caa6:com.grandgames.magicsort": "KI-001",
     "ch:prog_6f6fe7e49989:com.funspace.balloonbounce": "KI-001",
+    "ch:prog_4557f0c02edf:br.com.rodrigokolb.realpercussion": "KI-001",
     "ch:prog_fdaf2111424e:com.momwillbeproud.artworkout.v3": "KI-001",
     "ch:prog_db00327bec4d:su.canoe.zoo.elephant": "KI-001",
     "ch:prog_db00327bec4d:com.jamcity.snoopypop": "KI-001",
@@ -5214,6 +5267,8 @@
     "ch:prog_5aa3cb703658:com.sgames.roacher": "KI-001",
     "ch:prog_e6ff0945608a:com.sgames.roacher": "KI-001",
     "ch:prog_1615a9bd03aa:com.robtopx.geometrydashsubzero": "KI-001",
+    "ch:prog_aafb89dbb1eb:com.hp.kpop.parkour.obby3d.escape": "KI-001",
+    "ch:prog_f5ab064e5cb6:com.hp.kpop.parkour.obby3d.escape": "KI-001",
     "ch:prog_4eb85de7b931:com.JindoBlu.OfflineGames": "KI-001",
     "ch:prog_f8ad2523023c:brain.training.games.puzzle.iq.test.logic.memory": "KI-001",
     "ch:prog_fcbaa2f127f2:com.flow.cannon-ball": "KI-001",
@@ -5222,6 +5277,7 @@
     "ch:prog_c4e8c895e2f2:com.vitastudio.mahjong": "KI-001",
     "ch:prog_964dbc12e406:com.funspace.balloonbounce": "KI-001",
     "ch:prog_e5cc7eb62d28:com.escape.tsunami.obby.running": "KI-001",
+    "ch:prog_4557f0c02edf:com.udonistemple.magicalmixing": "KI-001",
     "ch:prog_9f9e5431e879:com.momwillbeproud.artworkout.v3": "KI-001",
     "ch:prog_db00327bec4d:com.fidgettrading.game": "KI-001",
     "ch:prog_82bf9588cae3:com.JindoBlu.OfflineGames": "KI-001",
@@ -5279,8 +5335,6 @@
     "ch:prog_f601df7e67bf:com.big.my.cruise.ship": "KI-001",
     "ch:prog_955b11b64b26:com.crazylabs.tie.dye.art": "KI-001",
     "ch:prog_d5f0bc548e78:com.OddlySatisfyingGames.sensory.fidget.toys": "KI-001",
-    "ch:prog_aafb89dbb1eb:com.hp.kpop.parkour.obby3d.escape": "KI-001",
-    "ch:prog_f5ab064e5cb6:com.hp.kpop.parkour.obby3d.escape": "KI-001",
     "ch:prog_a40b40fa5497:com.nebula.mahjongtile.ios": "KI-001",
     "ch:prog_e77c352df2ec:com.grandgames.magicsort": "KI-001",
     "ch:prog_75f0e7a9ab66:com.vitastudio.mahjong": "KI-001",
@@ -5294,6 +5348,7 @@
     "ch:prog_675859ab231f:com.nebula.mahjongtile.ios": "KI-001",
     "ch:prog_6f6fe7e49989:com.trmx.cookingragerestaurant": "KI-001",
     "ch:prog_e5cc7eb62d28:brain.training.games.puzzle.iq.test.logic.memory": "KI-001",
+    "ch:prog_4557f0c02edf:air.origami.diagram": "KI-001",
     "ch:prog_e9860e85ced0:com.momwillbeproud.artworkout.v3": "KI-001",
     "ch:prog_921fc8db2345:com.cookie.match3.casual": "KI-001",
     "ch:prog_db00327bec4d:com.tfgco.apps.coloring.free.color.by.number": "KI-001",
@@ -5479,6 +5534,7 @@
     "ch:prog_fce3b8e4133b:com.colorgame.cookingworld": "KI-001",
     "ch:prog_1e7f6035b94c:com.alexp.eyemix": "KI-001",
     "ch:prog_f8b7153afd44:com.crazylabs.acrylic.nails": "KI-001",
+    "ch:prog_4557f0c02edf:ball.sort.water.color.hoop.stack.puzzle": "KI-001",
     "ch:prog_5728eb07e53c:com.oakever.arrows": "KI-001",
     "ch:prog_5728eb07e53c:com.flow.cannon-ball": "KI-001",
     "ch:prog_e516ee59c609:com.flow.cannon-ball": "KI-001",
@@ -6020,6 +6076,7 @@
     "ch:prog_ef29a644f1e8:com.oakever.arrows": "KI-001",
     "ch:prog_2cc85d4e9fb1:gen.tech.impulse": "KI-001",
     "ch:prog_f084cef95230:in.playsimple.wordsearch": "KI-001",
+    "ch:prog_4557f0c02edf:br.com.rodrigokolb.realdrum": "KI-001",
     "ch:prog_aaacb0183b55:gen.tech.impulse": "KI-001",
     "ch:prog_35c27f2aa57c:com.flow.cannon-ball": "KI-001",
     "ch:prog_7c749bc3f7da:com.nebula.mahjongtile.ios": "KI-001",
@@ -6984,6 +7041,8 @@
     "ch:virt_7e00002984cb:cm.gsmarena.school.minigames.teacher.simulator": "KI-003",
     "ch:virt_9e4181d97d93:cm.gsmarena.school.minigames.teacher.simulator": "KI-003",
     "ch:virt_79fd94fce7b2:com.kiloo.subwaysurf": "KI-002",
+    "ch:virt_2ec0115862f2:air.ENC.Primary.English.Ar.free": "KI-003",
+    "ch:virt_c010286e8256:air.ENC.Primary.English.Ar.free": "KI-003",
     "ch:virt_673061e20da4:cm.gsmarena.school.minigames.teacher.simulator": "KI-003",
     "ch:virt_28abaf63990d:cm.gsmarena.school.minigames.teacher.simulator": "KI-003",
     "ch:virt_430fd3896494:and.lihuhu.woober": "KI-003",
@@ -6991,8 +7050,11 @@
     "ch:virt_6d82388cd724:cm.gsmarena.school.minigames.teacher.simulator": "KI-003",
     "ch:virt_59d28931ff27:cm.gsmarena.school.minigames.teacher.simulator": "KI-003",
     "ch:virt_d401528a8954:cm.gsmarena.school.minigames.teacher.simulator": "KI-003",
+    "ch:virt_8af9f328ef32:tek.games.net.jigsawpuzzle": "KI-003",
     "ch:virt_209e83a0c84f:com.kiloo.subwaysurf": "KI-002",
     "ch:virt_078af3afd827:com.EmergencyGames.CityFirefighterHeroes": "KI-003",
+    "ch:virt_ad65dd274829:com.GamesForKids.Mathgames.MultiplicationTables": "KI-003",
+    "ch:virt_9f2a4edf93c3:air.ENC.Primary.English.Ar.free": "KI-003",
     "ch:virt_256264c719d6:com.AXgamesoft.TurbopropFS": "KI-003",
     "ch:virt_b99c8c5ccc5a:com.kiloo.subwaysurf": "KI-002",
     "ch:virt_c46d8c7f31c7:com.kiloo.subwaysurf": "KI-002",
@@ -7281,8 +7343,8 @@
         "fisher_exact_p": 7e-11,
         "android_dynamic_aru_sent": "0/2908"
       },
-      "card_count": 546,
-      "chain_count": 2033,
+      "card_count": 547,
+      "chain_count": 2042,
       "card_ids": [
         "prog_a5588001bef4",
         "prog_b4b507cafc06",
@@ -7506,6 +7568,7 @@
         "prog_ef29a644f1e8",
         "prog_f8b7153afd44",
         "prog_f084cef95230",
+        "prog_4557f0c02edf",
         "prog_446047b4f599",
         "prog_aaacb0183b55",
         "prog_35c27f2aa57c",
@@ -7974,10 +8037,12 @@
         "ch:prog_364395fcfcff:car.line.race",
         "ch:prog_2cb1273286b8:com.vitastudio.mahjong",
         "ch:prog_2d55435fe40c:com.gamovation.tileclub",
+        "ch:prog_4557f0c02edf:com.find.spot.photo.hunt.differences.free.hidden",
         "ch:prog_194b2a3475e1:com.cookie.match3.casual",
         "ch:prog_db00327bec4d:com.playstrom.dop2",
         "ch:prog_b0fc19e9ade7:easy.sudoku.puzzle.solver.free",
         "ch:prog_75f0e7a9ab66:com.nebula.mahjongtile.ios",
+        "ch:prog_4557f0c02edf:com.Nokobot.FrozenHoneyASMR",
         "ch:prog_db00327bec4d:com.cookie.match3.casual",
         "ch:prog_364395fcfcff:com.crazylabs.acrylic.nails",
         "ch:prog_0c11322ee0f3:com.alexp.eyemix",
@@ -7999,6 +8064,7 @@
         "ch:prog_82bf9588cae3:easy.sudoku.puzzle.solver.free",
         "ch:prog_964dbc12e406:com.robtopx.geometrydashworld",
         "ch:prog_e5cc7eb62d28:com.alexp.eyemix",
+        "ch:prog_4557f0c02edf:in.playsimple.wordsearch",
         "ch:prog_1615a9bd03aa:brain.training.games.puzzle.iq.test.logic.memory",
         "ch:prog_51d9aa17d0f0:brain.training.games.puzzle.iq.test.logic.memory",
         "ch:prog_74135cc48cca:brain.training.games.puzzle.iq.test.logic.memory",
@@ -8056,6 +8122,7 @@
         "ch:prog_c883b4255f7a:com.flow.cannon-ball",
         "ch:prog_9b91a115b79f:com.flow.cannon-ball",
         "ch:prog_c4e8c895e2f2:com.nebula.mahjongtile.ios",
+        "ch:prog_4557f0c02edf:br.com.rodrigokolb.classicdrum",
         "ch:prog_5728eb07e53c:com.momwillbeproud.artworkout.v3",
         "ch:prog_82bf9588cae3:com.crazylabs.acrylic.nails",
         "ch:prog_82bf9588cae3:com.JindoBlu.Antistress",
@@ -8123,6 +8190,7 @@
         "ch:prog_8078f31cc7ae:com.playstrom.dop2",
         "ch:prog_e2bcf863caa6:com.grandgames.magicsort",
         "ch:prog_6f6fe7e49989:com.funspace.balloonbounce",
+        "ch:prog_4557f0c02edf:br.com.rodrigokolb.realpercussion",
         "ch:prog_fdaf2111424e:com.momwillbeproud.artworkout.v3",
         "ch:prog_db00327bec4d:su.canoe.zoo.elephant",
         "ch:prog_db00327bec4d:com.jamcity.snoopypop",
@@ -8133,6 +8201,8 @@
         "ch:prog_5aa3cb703658:com.sgames.roacher",
         "ch:prog_e6ff0945608a:com.sgames.roacher",
         "ch:prog_1615a9bd03aa:com.robtopx.geometrydashsubzero",
+        "ch:prog_aafb89dbb1eb:com.hp.kpop.parkour.obby3d.escape",
+        "ch:prog_f5ab064e5cb6:com.hp.kpop.parkour.obby3d.escape",
         "ch:prog_4eb85de7b931:com.JindoBlu.OfflineGames",
         "ch:prog_f8ad2523023c:brain.training.games.puzzle.iq.test.logic.memory",
         "ch:prog_fcbaa2f127f2:com.flow.cannon-ball",
@@ -8141,6 +8211,7 @@
         "ch:prog_c4e8c895e2f2:com.vitastudio.mahjong",
         "ch:prog_964dbc12e406:com.funspace.balloonbounce",
         "ch:prog_e5cc7eb62d28:com.escape.tsunami.obby.running",
+        "ch:prog_4557f0c02edf:com.udonistemple.magicalmixing",
         "ch:prog_9f9e5431e879:com.momwillbeproud.artworkout.v3",
         "ch:prog_db00327bec4d:com.fidgettrading.game",
         "ch:prog_82bf9588cae3:com.JindoBlu.OfflineGames",
@@ -8198,8 +8269,6 @@
         "ch:prog_f601df7e67bf:com.big.my.cruise.ship",
         "ch:prog_955b11b64b26:com.crazylabs.tie.dye.art",
         "ch:prog_d5f0bc548e78:com.OddlySatisfyingGames.sensory.fidget.toys",
-        "ch:prog_aafb89dbb1eb:com.hp.kpop.parkour.obby3d.escape",
-        "ch:prog_f5ab064e5cb6:com.hp.kpop.parkour.obby3d.escape",
         "ch:prog_a40b40fa5497:com.nebula.mahjongtile.ios",
         "ch:prog_e77c352df2ec:com.grandgames.magicsort",
         "ch:prog_75f0e7a9ab66:com.vitastudio.mahjong",
@@ -8213,6 +8282,7 @@
         "ch:prog_675859ab231f:com.nebula.mahjongtile.ios",
         "ch:prog_6f6fe7e49989:com.trmx.cookingragerestaurant",
         "ch:prog_e5cc7eb62d28:brain.training.games.puzzle.iq.test.logic.memory",
+        "ch:prog_4557f0c02edf:air.origami.diagram",
         "ch:prog_e9860e85ced0:com.momwillbeproud.artworkout.v3",
         "ch:prog_921fc8db2345:com.cookie.match3.casual",
         "ch:prog_db00327bec4d:com.tfgco.apps.coloring.free.color.by.number",
@@ -8397,6 +8467,7 @@
         "ch:prog_fce3b8e4133b:com.colorgame.cookingworld",
         "ch:prog_1e7f6035b94c:com.alexp.eyemix",
         "ch:prog_f8b7153afd44:com.crazylabs.acrylic.nails",
+        "ch:prog_4557f0c02edf:ball.sort.water.color.hoop.stack.puzzle",
         "ch:prog_5728eb07e53c:com.oakever.arrows",
         "ch:prog_5728eb07e53c:com.flow.cannon-ball",
         "ch:prog_e516ee59c609:com.flow.cannon-ball",
@@ -8936,6 +9007,7 @@
         "ch:prog_ef29a644f1e8:com.oakever.arrows",
         "ch:prog_2cc85d4e9fb1:gen.tech.impulse",
         "ch:prog_f084cef95230:in.playsimple.wordsearch",
+        "ch:prog_4557f0c02edf:br.com.rodrigokolb.realdrum",
         "ch:prog_aaacb0183b55:gen.tech.impulse",
         "ch:prog_35c27f2aa57c:com.flow.cannon-ball",
         "ch:prog_7c749bc3f7da:com.nebula.mahjongtile.ios",
@@ -18218,6 +18290,93 @@
           "verified_summary": "Returned to a byte-verified lab replay of Word Search Explorer® through AppLovin SDK v13 — which removed the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting Saratoga Casino (Online Casino) clear via buyer DSP Google AdMob.",
           "findings_link": "index.html#card-prog_f084cef95230",
           "network_trace_link": "network.html?card=prog_f084cef95230"
+        },
+        {
+          "card_id": "prog_4557f0c02edf",
+          "issue_id": "KI-001",
+          "known_issue_id": "KI-001",
+          "story_id": "KI-001",
+          "brand": "Saratoga Casino Black Hawk",
+          "category_id": "A2_casino_gaming",
+          "category_label": "Online Casino",
+          "headline": "Saratoga Casino Black Hawk (21+ Online Casino) in Real Drum electronic drums set, Classic Drum: play drums, and 7 more",
+          "ad_network": "AppLovin Exchange",
+          "buyer_dsp": "Google AdMob",
+          "blame_owner": "AppLovin Exchange & Google AdMob",
+          "fault_label": "AppLovin SDK v13 Safety-Switch Trap",
+          "provenance_label": "Verified Scale Match",
+          "capture_channel": "programmatic_byte_verified",
+          "observed_cpm_usd": null,
+          "image_path": "img/creatives/4557f0c02edfe1ff9d2ba1db03abfa464946024676e4d087eb9299487b279e9f.jpg",
+          "sha256": "4557f0c02edfe1ff9d2ba1db03abfa464946024676e4d087eb9299487b279e9f",
+          "apps": [
+            {
+              "app_title": "Real Drum electronic drums set",
+              "store_id": "br.com.rodrigokolb.realdrum",
+              "publisher": "Kolb Apps",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__br.com.rodrigokolb.realdrum.webp"
+            },
+            {
+              "app_title": "Classic Drum: play drums",
+              "store_id": "br.com.rodrigokolb.classicdrum",
+              "publisher": "Kolb Apps",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__br.com.rodrigokolb.classicdrum.webp"
+            },
+            {
+              "app_title": "Word Search Explorer®",
+              "store_id": "in.playsimple.wordsearch",
+              "publisher": "PlaySimple Games Pte Ltd",
+              "platform": "ios",
+              "icon": "img/apps/store1k/ios__in.playsimple.wordsearch.webp"
+            },
+            {
+              "app_title": "Real Percussion: drum set",
+              "store_id": "br.com.rodrigokolb.realpercussion",
+              "publisher": "Kolb Apps",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__br.com.rodrigokolb.realpercussion.webp"
+            },
+            {
+              "app_title": "Frozen Honey ASMR",
+              "store_id": "com.Nokobot.FrozenHoneyASMR",
+              "publisher": "CrazyLabs LTD",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__com.Nokobot.FrozenHoneyASMR.webp"
+            },
+            {
+              "app_title": "Origami Paper Art - Diagram",
+              "store_id": "air.origami.diagram",
+              "publisher": "GeniusTools Labs",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__air.origami.diagram.webp"
+            },
+            {
+              "app_title": "Difference: Spot & Find Master",
+              "store_id": "com.find.spot.photo.hunt.differences.free.hidden",
+              "publisher": "LifePulse Puzzle Game Studio",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__com.find.spot.photo.hunt.differences.free.hidden.webp"
+            },
+            {
+              "app_title": "Mystical Mixing",
+              "store_id": "com.udonistemple.magicalmixing",
+              "publisher": "CrazyLabs LTD",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__com.udonistemple.magicalmixing.webp"
+            },
+            {
+              "app_title": "Ball Sort - Color Sorting Game",
+              "store_id": "ball.sort.water.color.hoop.stack.puzzle",
+              "publisher": "Puzzle Casual Games",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__ball.sort.water.color.hoop.stack.puzzle.webp"
+            }
+          ],
+          "verified_summary": "Returned to a byte-verified lab replay of Real Drum electronic drums set, Classic Drum: play drums, Word Search Explorer®, Real Percussion: drum set, Frozen Honey ASMR, Origami Paper Art - Diagram, Difference: Spot & Find Master, Mystical Mixing, Ball Sort - Color Sorting Game through AppLovin SDK v13 — which removed the developer child-flag API (setIsAgeRestrictedUser:) while AppLovin performed zero server-side 4+/under-13 Store ID checks, letting Saratoga Casino Black Hawk (Online Casino) clear via buyer DSP Google AdMob.",
+          "findings_link": "index.html#card-prog_4557f0c02edf",
+          "network_trace_link": "network.html?card=prog_4557f0c02edf"
         },
         {
           "card_id": "prog_446047b4f599",
@@ -38285,8 +38444,8 @@
         "ki003_reconciled_cards": 2,
         "ki003_network_chains": 2
       },
-      "card_count": 48,
-      "chain_count": 48,
+      "card_count": 53,
+      "chain_count": 53,
       "card_ids": [
         "virt_28abaf63990d",
         "virt_521411034da1",
@@ -38332,10 +38491,15 @@
         "virt_f15571efad19",
         "virt_fc7e33c3f9c8",
         "virt_81bcb0c009d1",
+        "virt_2ec0115862f2",
+        "virt_c010286e8256",
         "virt_430fd3896494",
         "virt_846158faa386",
+        "virt_ad65dd274829",
+        "virt_9f2a4edf93c3",
         "virt_256264c719d6",
-        "virt_27a5ac32b2fa"
+        "virt_27a5ac32b2fa",
+        "virt_8af9f328ef32"
       ],
       "chain_ids": [
         "ch:virt_27a5ac32b2fa:com.kiloo.subwaysurf",
@@ -38371,6 +38535,8 @@
         "ch:virt_18e2f75551e5:cm.gsmarena.school.minigames.teacher.simulator",
         "ch:virt_7e00002984cb:cm.gsmarena.school.minigames.teacher.simulator",
         "ch:virt_9e4181d97d93:cm.gsmarena.school.minigames.teacher.simulator",
+        "ch:virt_2ec0115862f2:air.ENC.Primary.English.Ar.free",
+        "ch:virt_c010286e8256:air.ENC.Primary.English.Ar.free",
         "ch:virt_673061e20da4:cm.gsmarena.school.minigames.teacher.simulator",
         "ch:virt_28abaf63990d:cm.gsmarena.school.minigames.teacher.simulator",
         "ch:virt_430fd3896494:and.lihuhu.woober",
@@ -38378,7 +38544,10 @@
         "ch:virt_6d82388cd724:cm.gsmarena.school.minigames.teacher.simulator",
         "ch:virt_59d28931ff27:cm.gsmarena.school.minigames.teacher.simulator",
         "ch:virt_d401528a8954:cm.gsmarena.school.minigames.teacher.simulator",
+        "ch:virt_8af9f328ef32:tek.games.net.jigsawpuzzle",
         "ch:virt_078af3afd827:com.EmergencyGames.CityFirefighterHeroes",
+        "ch:virt_ad65dd274829:com.GamesForKids.Mathgames.MultiplicationTables",
+        "ch:virt_9f2a4edf93c3:air.ENC.Primary.English.Ar.free",
         "ch:virt_256264c719d6:com.AXgamesoft.TurbopropFS",
         "ch:virt_991210687066:cm.gsmarena.school.minigames.teacher.simulator",
         "ch:virt_f7ce520dc47d:cm.gsmarena.school.minigames.teacher.simulator",
@@ -39753,6 +39922,68 @@
           "network_trace_link": "network.html?card=virt_81bcb0c009d1"
         },
         {
+          "card_id": "virt_2ec0115862f2",
+          "issue_id": "KI-003",
+          "known_issue_id": "KI-003",
+          "story_id": "KI-003",
+          "brand": "Circle USDC",
+          "category_id": "A12_crypto_financial",
+          "category_label": "High-Risk Finance",
+          "headline": "Circle USDC (18+ High-Risk Finance) in Primary English",
+          "ad_network": "Google",
+          "buyer_dsp": null,
+          "blame_owner": "Primary English & Google",
+          "fault_label": "App Child-Safety Flag Left OFF",
+          "provenance_label": "In-Game Capture",
+          "capture_channel": "virtualized_in_game",
+          "observed_cpm_usd": null,
+          "image_path": "img/creatives/2ec0115862f20eca44c19b9e20bf9a4b79b56b674b47dc31697541679df0064f.jpg",
+          "sha256": "2ec0115862f20eca44c19b9e20bf9a4b79b56b674b47dc31697541679df0064f",
+          "apps": [
+            {
+              "app_title": "Primary English",
+              "store_id": "air.ENC.Primary.English.Ar.free",
+              "publisher": "4enc.com",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__air.ENC.Primary.English.Ar.free.webp"
+            }
+          ],
+          "verified_summary": "Captured live inside Primary English. Ad requests omitted child-directed protection flags (tfcd/coppa=0) on Google AdMob / GMA, allowing Circle USDC (High-Risk Finance) to clear.",
+          "findings_link": "index.html#card-virt_2ec0115862f2",
+          "network_trace_link": "network.html?card=virt_2ec0115862f2"
+        },
+        {
+          "card_id": "virt_c010286e8256",
+          "issue_id": "KI-003",
+          "known_issue_id": "KI-003",
+          "story_id": "KI-003",
+          "brand": "Circle USDC",
+          "category_id": "A12_crypto_financial",
+          "category_label": "High-Risk Finance",
+          "headline": "Circle USDC (18+ High-Risk Finance) in Primary English",
+          "ad_network": "Google",
+          "buyer_dsp": null,
+          "blame_owner": "Primary English & Google",
+          "fault_label": "App Child-Safety Flag Left OFF",
+          "provenance_label": "In-Game Capture",
+          "capture_channel": "virtualized_in_game",
+          "observed_cpm_usd": null,
+          "image_path": "img/creatives/c010286e8256964a6d4edfcd75915d14b26809ce56b36ad549d2ceab904adb7d.jpg",
+          "sha256": "c010286e8256964a6d4edfcd75915d14b26809ce56b36ad549d2ceab904adb7d",
+          "apps": [
+            {
+              "app_title": "Primary English",
+              "store_id": "air.ENC.Primary.English.Ar.free",
+              "publisher": "4enc.com",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__air.ENC.Primary.English.Ar.free.webp"
+            }
+          ],
+          "verified_summary": "Captured live inside Primary English. Ad requests omitted child-directed protection flags (tfcd/coppa=0) on Google AdMob / GMA, allowing Circle USDC (High-Risk Finance) to clear.",
+          "findings_link": "index.html#card-virt_c010286e8256",
+          "network_trace_link": "network.html?card=virt_c010286e8256"
+        },
+        {
           "card_id": "virt_430fd3896494",
           "issue_id": "KI-003",
           "known_issue_id": "KI-003",
@@ -39815,6 +40046,68 @@
           "network_trace_link": "network.html?card=virt_846158faa386"
         },
         {
+          "card_id": "virt_ad65dd274829",
+          "issue_id": "KI-003",
+          "known_issue_id": "KI-003",
+          "story_id": "KI-003",
+          "brand": "MoneyTime",
+          "category_id": "A12_crypto_financial",
+          "category_label": "High-Risk Finance",
+          "headline": "MoneyTime (18+ High-Risk Finance) in Math Games, Learn Add Multiply",
+          "ad_network": "Google",
+          "buyer_dsp": null,
+          "blame_owner": "Math Games, Learn Add Multiply & Google",
+          "fault_label": "App Child-Safety Flag Left OFF",
+          "provenance_label": "In-Game Capture",
+          "capture_channel": "virtualized_in_game",
+          "observed_cpm_usd": null,
+          "image_path": "img/creatives/ad65dd2748291c5c5f8410f841a57b80048930ab2890ab4a9845a766a350d972.jpg",
+          "sha256": "ad65dd2748291c5c5f8410f841a57b80048930ab2890ab4a9845a766a350d972",
+          "apps": [
+            {
+              "app_title": "Math Games, Learn Add Multiply",
+              "store_id": "com.GamesForKids.Mathgames.MultiplicationTables",
+              "publisher": "GunjanApps Studios",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__com.GamesForKids.Mathgames.MultiplicationTables.webp"
+            }
+          ],
+          "verified_summary": "Captured live inside Math Games, Learn Add Multiply. Ad requests omitted child-directed protection flags (tfcd/coppa=0) on Google AdMob / GMA, allowing MoneyTime (High-Risk Finance) to clear.",
+          "findings_link": "index.html#card-virt_ad65dd274829",
+          "network_trace_link": "network.html?card=virt_ad65dd274829"
+        },
+        {
+          "card_id": "virt_9f2a4edf93c3",
+          "issue_id": "KI-003",
+          "known_issue_id": "KI-003",
+          "story_id": "KI-003",
+          "brand": "Pacific Equity & Loan",
+          "category_id": "A12_crypto_financial",
+          "category_label": "Installment Loans",
+          "headline": "Pacific Equity & Loan (18+ Installment Loans) in Primary English",
+          "ad_network": "Google",
+          "buyer_dsp": null,
+          "blame_owner": "Primary English & Google",
+          "fault_label": "App Child-Safety Flag Left OFF",
+          "provenance_label": "In-Game Capture",
+          "capture_channel": "virtualized_in_game",
+          "observed_cpm_usd": null,
+          "image_path": "img/creatives/9f2a4edf93c39706d39da36f203f3be9c212b50e331baf80b4097bb2f8652016.jpg",
+          "sha256": "9f2a4edf93c39706d39da36f203f3be9c212b50e331baf80b4097bb2f8652016",
+          "apps": [
+            {
+              "app_title": "Primary English",
+              "store_id": "air.ENC.Primary.English.Ar.free",
+              "publisher": "4enc.com",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__air.ENC.Primary.English.Ar.free.webp"
+            }
+          ],
+          "verified_summary": "Captured live inside Primary English. Ad requests omitted child-directed protection flags (tfcd/coppa=0) on Google AdMob / GMA, allowing Pacific Equity & Loan (Installment Loans) to clear.",
+          "findings_link": "index.html#card-virt_9f2a4edf93c3",
+          "network_trace_link": "network.html?card=virt_9f2a4edf93c3"
+        },
+        {
           "card_id": "virt_256264c719d6",
           "issue_id": "KI-003",
           "known_issue_id": "KI-003",
@@ -39875,6 +40168,37 @@
           "verified_summary": "Captured live inside Subway Surfers child mode (appKey=b42596e5). All 10/10 Google AdMob requests sent tfcd=1, tfua=1, and npa=1 — yet still carried Google eid + Firebase fbs_aeid/fbs_aiid and delivered Major Clout (Adult Content) over googlevideo.com.",
           "findings_link": "index.html#card-virt_27a5ac32b2fa",
           "network_trace_link": "network.html?card=virt_27a5ac32b2fa"
+        },
+        {
+          "card_id": "virt_8af9f328ef32",
+          "issue_id": "KI-003",
+          "known_issue_id": "KI-003",
+          "story_id": "KI-003",
+          "brand": "LUMA Luxury Matchmaking",
+          "category_id": "A8_dating",
+          "category_label": "Adult Dating",
+          "headline": "LUMA Luxury Matchmaking (18+ Adult Dating) in Jigsaw Puzzles Crown: HD Games",
+          "ad_network": "Google",
+          "buyer_dsp": null,
+          "blame_owner": "Jigsaw Puzzles Crown: HD Games & Google",
+          "fault_label": "App Child-Safety Flag Left OFF",
+          "provenance_label": "In-Game Capture",
+          "capture_channel": "virtualized_in_game",
+          "observed_cpm_usd": null,
+          "image_path": "img/creatives/8af9f328ef322ae9aec14cb934759be6669130e78fbf732cbf2608dd71b5c12e.jpg",
+          "sha256": "8af9f328ef322ae9aec14cb934759be6669130e78fbf732cbf2608dd71b5c12e",
+          "apps": [
+            {
+              "app_title": "Jigsaw Puzzles Crown: HD Games",
+              "store_id": "tek.games.net.jigsawpuzzle",
+              "publisher": "Jigsaw Puzzles Master",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__tek.games.net.jigsawpuzzle.webp"
+            }
+          ],
+          "verified_summary": "Captured live inside Jigsaw Puzzles Crown: HD Games. Ad requests omitted child-directed protection flags (tfcd/coppa=0) on Google AdMob / GMA, allowing LUMA Luxury Matchmaking (Adult Dating) to clear.",
+          "findings_link": "index.html#card-virt_8af9f328ef32",
+          "network_trace_link": "network.html?card=virt_8af9f328ef32"
         }
       ],
       "action_links": {
@@ -39894,8 +40218,8 @@
       "severity": "critical",
       "scope": "cross_cutting_demand_side_cartel",
       "scope_label": "Cross-Cutting Demand-Side Audit · Top Buyer DSPs",
-      "title": "Three Ad Buyers Supply 72.5% of Inappropriate Ads Inside Kids’ Games",
-      "short_summary": "Across all 610 byte-verified adult ads caught inside kids’ games, just three demand-side platforms—Moloco (240), Liftoff (154), and Verve (48)—won 442 (72.5%) auctions, joined by Google AdMob buying inside AppLovin Exchange (45) and Mintegral (12).",
+      "title": "Three Ad Buyers Supply 71.8% of Inappropriate Ads Inside Kids’ Games",
+      "short_summary": "Across all 616 byte-verified adult ads caught inside kids’ games, just three demand-side platforms—Moloco (240), Liftoff (154), and Verve (48)—won 442 (71.8%) auctions, joined by Google AdMob buying inside AppLovin Exchange (46) and Mintegral (12).",
       "primary_vendor": "Moloco (moloco.com) · Liftoff (liftoff.io) · Verve (verve.com)",
       "buyer_dsps": [
         "moloco.com",
@@ -39905,7 +40229,7 @@
         "mintegral.com"
       ],
       "fault_class": "demand_side_bidding_failure",
-      "fault_label": "Buyer DSPs Ignore Kids’ Context · Inappropriate Creatives Win 72.5% of Verified Chains",
+      "fault_label": "Buyer DSPs Ignore Kids’ Context · Inappropriate Creatives Win 71.8% of Verified Chains",
       "affected_apps": [
         {
           "bundle_id": "com.cookie.match3.casual",
@@ -40053,15 +40377,15 @@
         }
       ],
       "key_metrics": {
-        "big3_dsp_cards": "442 / 610 (72.5%)",
+        "big3_dsp_cards": "442 / 616 (71.8%)",
         "moloco_cards": "240 cards across 36 apps",
         "liftoff_cards": "154 cards across 30 apps",
         "verve_cards": "48 cards across 29 apps",
-        "admob_on_applovin": "45 cards across 20 apps",
+        "admob_on_applovin": "46 cards across 21 apps",
         "mintegral_cards": "12 cards across 5 apps"
       },
-      "card_count": 499,
-      "chain_count": 499,
+      "card_count": 500,
+      "chain_count": 500,
       "card_ids": [
         "prog_a5588001bef4",
         "prog_29d853c61e20",
@@ -40506,6 +40830,7 @@
         "prog_f601df7e67bf",
         "prog_9a2b6944883b",
         "prog_f084cef95230",
+        "prog_4557f0c02edf",
         "prog_7b50ee237402",
         "prog_88c63a498fb1",
         "prog_c844dc1ae63c",
@@ -41580,7 +41905,7 @@
       "scope": "cross_cutting_regulated_category_loophole",
       "scope_label": "Cross-Cutting Category Audit · Sweepstakes, Crypto & THC",
       "title": "How Sweepstakes Sportsbooks, Crypto, and THC Ads Bypass Kids’ Filters",
-      "short_summary": "Gambling and sweepstakes wagering account for 399 of 610 (65.4%) verified adult ads in kids’ games—led by Novig (103), Crown Coins (19), Modo (11), and Stake.us (4)—alongside 72 crypto/financial and 10 cannabis/THC ads (9/10 via AppLovin direct).",
+      "short_summary": "Gambling and sweepstakes wagering account for 400 of 616 (64.9%) verified adult ads in kids’ games—led by Novig (103), Crown Coins (19), Modo (11), and Stake.us (4)—alongside 76 crypto/financial and 10 cannabis/THC ads (9/10 via AppLovin direct).",
       "primary_vendor": "Sweepstakes Sportsbooks (Novig, Crown Coins, Stake.us) · Crypto · THC Vendors",
       "buyer_dsps": [
         "moloco.com",
@@ -41738,13 +42063,13 @@
         }
       ],
       "key_metrics": {
-        "gambling_total": "399 / 610 (65.4%)",
+        "gambling_total": "400 / 616 (64.9%)",
         "novig_sweepstakes": "103 byte-verified cards",
-        "crypto_financial": "72 cards (Binance.US 42)",
+        "crypto_financial": "76 cards (Binance.US 42)",
         "cannabis_thc": "10 cards (9 via applovin_direct)"
       },
-      "card_count": 483,
-      "chain_count": 483,
+      "card_count": 488,
+      "chain_count": 488,
       "card_ids": [
         "prog_a5588001bef4",
         "prog_b4b507cafc06",
@@ -41969,6 +42294,7 @@
         "prog_ef29a644f1e8",
         "prog_f8b7153afd44",
         "prog_f084cef95230",
+        "prog_4557f0c02edf",
         "prog_446047b4f599",
         "prog_aaacb0183b55",
         "prog_35c27f2aa57c",
@@ -42213,8 +42539,12 @@
         "virt_fc7e33c3f9c8",
         "virt_81bcb0c009d1",
         "virt_79fd94fce7b2",
+        "virt_2ec0115862f2",
+        "virt_c010286e8256",
         "virt_430fd3896494",
         "virt_846158faa386",
+        "virt_ad65dd274829",
+        "virt_9f2a4edf93c3",
         "virt_256264c719d6",
         "virt_c46d8c7f31c7",
         "prog_82ab726fb521",
@@ -43002,7 +43332,7 @@
       "scope": "deep_frontier_lakehouse_telemetry",
       "scope_label": "Deep Frontier Lakehouse · Identity, CPA GPC & Dark-Pattern UX",
       "title": "Inside the Shadow Ad Stack: Fake Identity IDs, Ignored Opt-Outs, and Dark Patterns",
-      "short_summary": "Across 7,900,184 network transactions (114,062 probes, keeping mobile in-app strictly separate from web), KidAdLens measured 60,513 unauthenticated person-level EIDs, 166 of 470 paired sites ignoring Colorado Privacy Act GPC opt-outs, 4,718 stacked in-app ad frames, and 281,819 offshore transactions across 47 countries.",
+      "short_summary": "Across 7,920,832 network transactions (114,431 probes, keeping mobile in-app strictly separate from web), KidAdLens measured 60,513 unauthenticated person-level EIDs, 166 of 470 paired sites ignoring Colorado Privacy Act GPC opt-outs, 4,723 stacked in-app ad frames, and 282,129 offshore transactions across 47 countries.",
       "primary_vendor": "Shadow Identity Graph (Optable/MediaWallah/UID2) · AdTech SDKs",
       "buyer_dsps": [
         "yahoo.com",
@@ -43105,11 +43435,11 @@
         }
       ],
       "key_metrics": {
-        "lakehouse_transactions": "7,900,184 across 114,062 scans",
+        "lakehouse_transactions": "7,920,832 across 114,431 scans",
         "person_level_eids": "60,513 hits (44,592 inferred mm=5)",
         "colorado_gpc_defiance": "166/470 ignored (Wilcoxon p < 1e-10)",
-        "in_app_stacked_ads": "4,718 verified frames · 2,722 close-button audits",
-        "offshore_transactions": "281,819 (3.57%) across 47 countries"
+        "in_app_stacked_ads": "4,723 verified frames · 2,726 close-button audits",
+        "offshore_transactions": "282,129 (3.57%) across 47 countries"
       },
       "card_count": 12,
       "chain_count": 1431,
