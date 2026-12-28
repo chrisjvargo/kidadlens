@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-public-dataset/kidadlens_frontier_deceptive_ux/1",
-  "generated_utc": "2026-12-28T13:40:00Z",
+  "generated_utc": "2026-12-28T15:42:01Z",
   "privacy_boundary": "No individual impression data are released. Like Pew Research Center's public-use files, KidAdLens withholds raw impression logs, device traces, and personally identifiable records—publishing only verified aggregate app-, creative-, network-, and auction-level datasets ready for independent replication.",
   "source": "KidAdLens — University of Colorado Boulder (CMDI / APRD)",
   "license": "CC BY 4.0 (Creative Commons Attribution 4.0 International)",
@@ -26,7 +26,7 @@
       "event_type": "ad_stacking_overlap",
       "event_label": "Stacked / Overlapping Ad Frames",
       "ad_sdk": "unknown",
-      "events_count": 3615,
+      "events_count": 3622,
       "distinct_targets": 248
     },
     {
@@ -37,7 +37,7 @@
       "event_type": "webview_universal_file_access",
       "event_label": "WebView Universal File Access Enabled (Static SDK Config)",
       "ad_sdk": "applovin",
-      "events_count": 1193,
+      "events_count": 1196,
       "distinct_targets": 22
     },
     {
@@ -48,7 +48,7 @@
       "event_type": "close_button_lockout_delay",
       "event_label": "Close-Button Lockout Delay (Forced Wait)",
       "ad_sdk": "applovin",
-      "events_count": 1158,
+      "events_count": 1161,
       "distinct_targets": 29
     },
     {
@@ -158,7 +158,7 @@
       "event_type": "pixel_stuffing_ad_iframe",
       "event_label": "1x1 pixel-stuffed ad iframe",
       "ad_sdk": "google-ads",
-      "events_count": 54,
+      "events_count": 55,
       "distinct_targets": 2
     },
     {
@@ -261,17 +261,6 @@
       "distinct_targets": 5
     },
     {
-      "plane": "web_benchmark",
-      "plane_label": "US Ad-Supported Web Benchmark",
-      "evidence_tier": "dom_geometry_verified",
-      "evidence_tier_label": "Rendered DOM / view-tree verified",
-      "event_type": "pixel_stuffing_ad_iframe",
-      "event_label": "1x1 pixel-stuffed ad iframe",
-      "ad_sdk": "google-ads",
-      "events_count": 6,
-      "distinct_targets": 2
-    },
-    {
       "plane": "web_companion",
       "plane_label": "Kids’ Web & App Companion Sites",
       "evidence_tier": "dom_geometry_verified",
@@ -303,6 +292,17 @@
       "ad_sdk": "unknown",
       "events_count": 6,
       "distinct_targets": 1
+    },
+    {
+      "plane": "web_benchmark",
+      "plane_label": "US Ad-Supported Web Benchmark",
+      "evidence_tier": "dom_geometry_verified",
+      "evidence_tier_label": "Rendered DOM / view-tree verified",
+      "event_type": "pixel_stuffing_ad_iframe",
+      "event_label": "1x1 pixel-stuffed ad iframe",
+      "ad_sdk": "google-ads",
+      "events_count": 6,
+      "distinct_targets": 2
     },
     {
       "plane": "in_app_mobile",
@@ -410,7 +410,7 @@
       "evidence_tier_label": "Wire / SDK config indicator",
       "event_type": "mraid_custom_close_trap",
       "event_label": "MRAID custom close without close handler",
-      "ad_sdk": "unknown",
+      "ad_sdk": "ironsource",
       "events_count": 1,
       "distinct_targets": 1
     },
@@ -421,7 +421,7 @@
       "evidence_tier_label": "Wire / SDK config indicator",
       "event_type": "mraid_custom_close_trap",
       "event_label": "MRAID custom close without close handler",
-      "ad_sdk": "ironsource",
+      "ad_sdk": "unknown",
       "events_count": 1,
       "distinct_targets": 1
     }
