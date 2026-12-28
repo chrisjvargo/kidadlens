@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-social-feed/1",
-  "generated_utc": "2026-12-27T23:35:34Z",
+  "generated_utc": "2026-12-28T01:39:03Z",
   "platforms": [
     {
       "id": "tiktok",
@@ -18,7 +18,7 @@
     }
   ],
   "summary": {
-    "ads_seen": 35,
+    "ads_seen": 36,
     "replay_fills": 0,
     "unique_advertisers": 23,
     "categories": 3,
@@ -26,7 +26,7 @@
     "alcohol_ads": 4,
     "gambling_ads": 1,
     "other_restricted_ads": 0,
-    "baseline_ads": 30,
+    "baseline_ads": 31,
     "flagged_harm_ads": 5
   },
   "cards": [
@@ -266,6 +266,21 @@
       "image_path": "img/social/b0e99ccbb86f02df14d14da7d37e002a114f03798611fbf6ef364156cdb74b79.jpg",
       "tier": "social:account-natural",
       "seen_at": "2026-12-23T16:24:00+00:00",
+      "apps": [
+        "Instagram"
+      ]
+    },
+    {
+      "card_id": "soccard_9abcde1cb7ad39",
+      "platform": "instagram",
+      "brand": "microsoft",
+      "display_brand": "Microsoft",
+      "caption": "Observed promotion for microsoft on our adult (21+) Instagram research account.",
+      "category_id": "other",
+      "is_harm_restricted": false,
+      "image_path": "img/social/9abcde1cb7ad39cd0b640a20951e09b0a54dc62eb9ee9498223e747accb52cf7.jpg",
+      "tier": "social:account-natural",
+      "seen_at": "2026-12-27T23:35:41+00:00",
       "apps": [
         "Instagram"
       ]
@@ -585,12 +600,12 @@
     {
       "platform": "both",
       "surface": "reproduced ad calls",
-      "statement": "No duplicated ad calls have been reproduced yet from 115 lab-account sessions and 24,695 network flows scanned so far. Any future row will read 'reproduced request, not a child impression'."
+      "statement": "No duplicated ad calls have been reproduced yet from 116 lab-account sessions and 24,916 network flows scanned so far. Any future row will read 'reproduced request, not a child impression'."
     }
   ],
   "labels": {
     "eyebrow": "Social Platform Ad Safety · Lab Research Account",
-    "account_note": "Observed on one adult-registered (21+) CU Boulder researcher account on Instagram (a 13+ platform) — showing what paid alcohol promotions look like inside mainstream sports Stories if a child shares a parent’s feed or enters an adult birth year. No child account or device was used, encrypted app traffic hid most ad payloads (limiting readable captures to n = 35), and nothing here joins the kids’ app exhibits.",
+    "account_note": "Observed on one adult-registered (21+) CU Boulder researcher account on Instagram (a 13+ platform) — showing what paid alcohol promotions look like inside mainstream sports Stories if a child shares a parent’s feed or enters an adult birth year. No child account or device was used, encrypted app traffic hid most ad payloads (limiting readable captures to n = 36), and nothing here joins the kids’ app exhibits.",
     "status_in_progress": "instrumentation in progress",
     "account_label": "CU Boulder lab research account",
     "tiers": {
@@ -609,7 +624,7 @@
     "platforms_heading": "Platforms under lab study",
     "chart_eyebrow": "Aggregate only",
     "chart_title": "Ad categories observed on the adult (21+) Instagram lab account",
-    "chart_headline": "5 age-restricted ads (Alcohol, Gambling & betting) and 30 general-audience baseline ads observed on our adult (21+) lab account on Instagram (a 13+ app) (n = 35; small-sample descriptive snapshot, not population-representative).",
+    "chart_headline": "5 age-restricted ads (Alcohol, Gambling & betting) and 31 general-audience baseline ads observed on our adult (21+) lab account on Instagram (a 13+ app) (n = 36; small-sample descriptive snapshot, not population-representative).",
     "chart_source": "Source: KidAdLens, University of Colorado Boulder (CMDI / APRD) · Lab research account observations.",
     "chart_footer": "Source: KidAdLens, University of Colorado Boulder (CMDI / APRD) · Observation window: Dec 2026 · Adult-registered (21+) lab account on 13+ Instagram · No individual impression data.",
     "cards_heading": "Ads observed on the adult (21+) Instagram lab account",
@@ -623,11 +638,11 @@
   },
   "sources": {
     "coverage": {
-      "sessions": 115,
-      "flows_scanned": 24695,
-      "frames_captured": 3903,
-      "frames_vlm_screened": 3674,
-      "clips_captured": 229,
+      "sessions": 116,
+      "flows_scanned": 24916,
+      "frames_captured": 3949,
+      "frames_vlm_screened": 3722,
+      "clips_captured": 232,
       "tls_pinned_rejects": 1256,
       "ui_sponsored_cues": 35,
       "by_platform": {
@@ -641,11 +656,11 @@
           "ui_sponsored_cues": 0
         },
         "instagram": {
-          "sessions": 115,
-          "flows_scanned": 24695,
-          "frames_captured": 3903,
-          "frames_vlm_screened": 3674,
-          "clips_captured": 229,
+          "sessions": 116,
+          "flows_scanned": 24916,
+          "frames_captured": 3949,
+          "frames_vlm_screened": 3722,
+          "clips_captured": 232,
           "tls_pinned_rejects": 1256,
           "ui_sponsored_cues": 35
         }
