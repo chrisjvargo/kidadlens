@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-stories/1",
-  "generated_utc": "2026-12-28T05:32:29Z",
+  "generated_utc": "2026-12-28T07:34:59Z",
   "public_base_url": "https://chrisjvargo.com/kidadlens",
   "lead_story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
   "stories": [
@@ -31056,6 +31056,37 @@
           "network_trace_link": "network.html?card=virt_846158faa386"
         },
         {
+          "card_id": "virt_256264c719d6",
+          "issue_id": "KI-003",
+          "known_issue_id": "KI-003",
+          "story_id": "KI-003",
+          "brand": "PlayWell",
+          "category_id": "A12_crypto_financial",
+          "category_label": "High-Risk Finance",
+          "headline": "PlayWell (18+ High-Risk Finance) in Turboprop Flight Simulator",
+          "ad_network": "Unity Ads",
+          "buyer_dsp": null,
+          "blame_owner": "Turboprop Flight Simulator & Unity Ads",
+          "fault_label": "App Child-Safety Flag Left OFF",
+          "provenance_label": "In-Game Capture",
+          "capture_channel": "virtualized_in_game",
+          "observed_cpm_usd": null,
+          "image_path": "img/creatives/256264c719d63e5c6f6e642724767468ed3b8f28bf25026c0f070e811d2182ea.jpg",
+          "sha256": "256264c719d63e5c6f6e642724767468ed3b8f28bf25026c0f070e811d2182ea",
+          "apps": [
+            {
+              "app_title": "Turboprop Flight Simulator",
+              "store_id": "com.AXgamesoft.TurbopropFS",
+              "publisher": "AXgamesoft",
+              "platform": "android",
+              "icon": "img/apps/store1k/android__com.AXgamesoft.TurbopropFS.webp"
+            }
+          ],
+          "verified_summary": "Captured live inside Turboprop Flight Simulator. Ad requests omitted child-directed protection flags (tfcd/coppa=0) on Google AdMob / GMA, allowing PlayWell (High-Risk Finance) to clear.",
+          "findings_link": "index.html#card-virt_256264c719d6",
+          "network_trace_link": "network.html?card=virt_256264c719d6"
+        },
+        {
           "card_id": "virt_27a5ac32b2fa",
           "issue_id": "KI-003",
           "known_issue_id": "KI-003",
@@ -31338,42 +31369,42 @@
       "published_display": "December 12, 2026",
       "byline": "KidAdLens Research Team · Department of Advertising, Public Relations and Design (APRD), CU Boulder",
       "eyebrow": "Investigative Release · Story #4 · Known Issue KI-004",
-      "headline": "Three Ad Buyers Supply 72.6% of Inappropriate Ads Inside Kids’ Games",
+      "headline": "Three Ad Buyers Supply 72.5% of Inappropriate Ads Inside Kids’ Games",
       "dek": "Exchanges open the door, but just three demand-side platforms—Moloco, Liftoff, and Verve—buy over four in five verified 17+/21+ adult ads.",
       "canonical_url": "https://chrisjvargo.com/kidadlens/stories.html#story-004-big-three-buyer-dsps-kids-ads",
       "og_image": "img/og/og-story-004.png",
       "og_image_url": "https://chrisjvargo.com/kidadlens/img/og/og-story-004.png",
-      "share_text": "New CU Boulder KidAdLens audit: Just 3 buyer DSPs (Moloco, Liftoff, Verve) supplied 442 of 609 (72.6%) byte-verified adult ads inside kids’ games.",
+      "share_text": "New CU Boulder KidAdLens audit: Just 3 buyer DSPs (Moloco, Liftoff, Verve) supplied 442 of 610 (72.5%) byte-verified adult ads inside kids’ games.",
       "share_hashtags": [
         "KidAdLens",
         "COPPA",
         "AdTech",
         "ChildSafety"
       ],
-      "opening_release_statement": "Our CU Boulder lab findings show: In studying all 609 byte-verified inappropriate ads captured inside children’s mobile games, we have noticed that three demand-side platforms—Moloco (240), Liftoff (154), and Verve (48)—purchased 442 (72.6%) of the winning auctions, joined by Google AdMob inside AppLovin Exchange (45) and Mintegral (12). As a result we are asking you to contact these ad buyers, file FTC and Colorado AG notices, and submit device screenshots only, never photos of kids.",
+      "opening_release_statement": "Our CU Boulder lab findings show: In studying all 610 byte-verified inappropriate ads captured inside children’s mobile games, we have noticed that three demand-side platforms—Moloco (240), Liftoff (154), and Verve (48)—purchased 442 (72.5%) of the winning auctions, joined by Google AdMob inside AppLovin Exchange (45) and Mintegral (12). As a result we are asking you to contact these ad buyers, file FTC and Colorado AG notices, and submit device screenshots only, never photos of kids.",
       "verbatim_server_quote": {
-        "code": "DSP-72.6%",
-        "source_label": "Measured OpenRTB / MAX Buyer Concentration Across 609 Byte-Verified Captures",
-        "quote": "moloco.com (240) + liftoff.io (154) + verve.com (48) = 442 / 609 verified inappropriate ad deliveries (72.6%)",
+        "code": "DSP-72.5%",
+        "source_label": "Measured OpenRTB / MAX Buyer Concentration Across 610 Byte-Verified Captures",
+        "quote": "moloco.com (240) + liftoff.io (154) + verve.com (48) = 442 / 610 verified inappropriate ad deliveries (72.5%)",
         "context": "Every buyer attribution is parsed directly from cryptographic MITM bid responses paired with SHA-256 creative hashes."
       },
       "key_finding_cards": [
         {
-          "number": "72.6%",
+          "number": "72.5%",
           "label": "Bought by Big-3 DSPs",
-          "detail": "442 of 609 verified adult ads won by Moloco, Liftoff, and Verve.",
+          "detail": "442 of 610 verified adult ads won by Moloco, Liftoff, and Verve.",
           "tone": "crimson"
         },
         {
           "number": "240",
           "label": "Moloco Winning Bids",
-          "detail": "39.4% share across 36 apps: casinos, 14 Zeta AI-chat, 14 cash-lure scams.",
+          "detail": "39.3% share across 36 apps: casinos, 14 Zeta AI-chat, 14 cash-lure scams.",
           "tone": "crimson"
         },
         {
           "number": "154",
           "label": "Liftoff Winning Bids",
-          "detail": "25.3% share across 30 apps: 65 Novig sportsbook, 38 TikTok, 12 Binance.US.",
+          "detail": "25.2% share across 30 apps: 65 Novig sportsbook, 38 TikTok, 12 Binance.US.",
           "tone": "amber"
         },
         {
@@ -31388,7 +31419,7 @@
           "id": "the-buyer-bottleneck",
           "heading": "Why Fixing Exchanges Alone Won’t Stop Adult Ads",
           "paragraphs": [
-            "Our first three investigations traced broken child-safety switches inside mediation exchanges. Tracing the demand side of all 609 byte-verified captures reveals an even sharper concentration: three buyer DSPs—Moloco, Liftoff, and Verve—account for 442 (72.6%) winning bids.",
+            "Our first three investigations traced broken child-safety switches inside mediation exchanges. Tracing the demand side of all 610 byte-verified captures reveals an even sharper concentration: three buyer DSPs—Moloco, Liftoff, and Verve—account for 442 (72.5%) winning bids.",
             "Moloco alone supplied 240 inappropriate ads across 36 kids’ apps, dominating social casinos (SpinX, POP! Slots, Crown Coins, My Vegas), 14 of 19 sexualized Zeta AI-chat ads, and 14 of 14 deceptive Golden Wild Reels cash lures."
           ]
         },
@@ -31415,7 +31446,7 @@
           "width": 1200,
           "height": 675,
           "alt": "Editorial illustration of three charcoal auction funnels pouring red casino chips, playing cards, and gold coins onto a child's tablet with toy blocks and crayons.",
-          "caption": "Just three demand-side buyers—Moloco, Liftoff, and Verve—won 72.6% (442 of 609) of all byte-verified inappropriate ad auctions inside kids’ games.",
+          "caption": "Just three demand-side buyers—Moloco, Liftoff, and Verve—won 72.5% (442 of 610) of all byte-verified inappropriate ad auctions inside kids’ games.",
           "credit": "Editorial illustration · KidAdLens / CU Boulder CMDI"
         },
         "fair_use_exhibits": {
@@ -31464,22 +31495,22 @@
         },
         "data_figure": {
           "figure_num": "Figure 1",
-          "title": "Demand-side buyer share across all 609 byte-verified inappropriate ads",
+          "title": "Demand-side buyer share across all 610 byte-verified inappropriate ads",
           "subtitle": "Measured buyer DSP attribution parsed from real-time bid responses captured inside kids’ mobile games.",
-          "source": "Source: CU Boulder KidAdLens Lab · Reconciled Evidence Ledger (609 byte-verified cards).",
+          "source": "Source: CU Boulder KidAdLens Lab · Reconciled Evidence Ledger (610 byte-verified cards).",
           "bars": [
             {
               "label": "Moloco (moloco.com)",
               "sub": "36 kids’ apps · Casinos, Zeta AI, Golden Wild Reels",
-              "pct": 39.4,
-              "value_label": "240 (39.4%)",
+              "pct": 39.3,
+              "value_label": "240 (39.3%)",
               "tone": "crimson"
             },
             {
               "label": "Liftoff (liftoff.io)",
               "sub": "30 kids’ apps · Novig (65), TikTok (38), Binance.US (12)",
-              "pct": 25.3,
-              "value_label": "154 (25.3%)",
+              "pct": 25.2,
+              "value_label": "154 (25.2%)",
               "tone": "crimson"
             },
             {
@@ -31508,7 +31539,7 @@
         "wire_diagram": {
           "figure_num": "Figure 2",
           "title": "How Big-3 buyer DSPs flood kids’ apps through open real-time auctions",
-          "subtitle": "End-to-end demand-side bidding path verified across 609 byte-verified captures.",
+          "subtitle": "End-to-end demand-side bidding path verified across 610 byte-verified captures.",
           "caption": "CU Boulder KidAdLens Lab demand-side auction schematic (KI-004).",
           "nodes": [
             {
@@ -31533,7 +31564,7 @@
               "role": "Big-3 Buyer DSPs",
               "name": "Moloco · Liftoff · Verve",
               "icon": "img/partners/moloco.png",
-              "note": "DSPs ignore child bundle IDs and win 442 (72.6%) auctions with adult creatives."
+              "note": "DSPs ignore child bundle IDs and win 442 (72.5%) auctions with adult creatives."
             },
             {
               "step": 4,
@@ -32746,7 +32777,7 @@
             "url": "https://coag.gov/resources/colorado-privacy-act/",
             "scope": "Colorado Privacy Act heightened protections for minors"
           },
-          "copy_summary_text": "KidAdLens Investigation KI-004 (CU Boulder): Across 609 byte-verified inappropriate ads captured inside kids’ mobile games, 3 buyer DSPs won 442 (72.6%) auctions: moloco.com (240), liftoff.io (154), and verve.com (48), plus Google AdMob on AppLovin Exchange (45) and mintegral.com (12)."
+          "copy_summary_text": "KidAdLens Investigation KI-004 (CU Boulder): Across 610 byte-verified inappropriate ads captured inside kids’ mobile games, 3 buyer DSPs won 442 (72.5%) auctions: moloco.com (240), liftoff.io (154), and verve.com (48), plus Google AdMob on AppLovin Exchange (45) and mintegral.com (12)."
         },
         "device_checklist_and_tip": {
           "title": "4. Protect Your Child’s Device & Report Bad Ads",
@@ -32762,42 +32793,42 @@
       "researcher_addendum": {
         "kind": "buyer_dsps",
         "title": "For Researchers & Journalists: Demand-Side Buyer Concentration & Attribution Ledger",
-        "egress_note": "All 609 creatives were verified via read-only MITM payload inspection with zero ad clicks or engagement beacons fired.",
+        "egress_note": "All 610 creatives were verified via read-only MITM payload inspection with zero ad clicks or engagement beacons fired.",
         "methodology_note": "Buyer DSP attribution parses exact OpenRTB seat/bidder domains and mediation response headers linked to SHA-256 creative hashes. Primary KI-001..KI-003 exchange ownership remains cleanly partitioned without double-counting.",
         "arms_table": [
           {
             "label": "Moloco (moloco.com)",
             "arm": "36 distinct kids’ apps",
             "fills": 240,
-            "requests": 609,
+            "requests": 610,
             "verdict": "SpinX (28), POP! Slots (23), Crown Coins (19), Zeta AI (14), Golden Wild Reels (14)"
           },
           {
             "label": "Liftoff (liftoff.io)",
             "arm": "30 distinct kids’ apps",
             "fills": 154,
-            "requests": 609,
+            "requests": 610,
             "verdict": "Novig (65), TikTok (38), Cashman Casino (26), Binance.US (12)"
           },
           {
             "label": "Verve (verve.com)",
             "arm": "29 distinct kids’ apps",
             "fills": 48,
-            "requests": 609,
+            "requests": 610,
             "verdict": "Novig (31), Cashman Casino (9), Coin Trio Royal (1)"
           },
           {
             "label": "Google AdMob on AppLovin MAX",
             "arm": "20 distinct kids’ apps",
             "fills": 45,
-            "requests": 609,
+            "requests": 610,
             "verdict": "TikTok Shop (23), Saratoga Casino (1), cross-exchange mediation buys"
           },
           {
             "label": "Mintegral (mintegral.com)",
             "arm": "5 distinct kids’ apps",
             "fills": 12,
-            "requests": 609,
+            "requests": 610,
             "verdict": "Stake.us (4), Medusa's Gaze Slots (2), offshore casino creatives"
           }
         ],
@@ -32841,25 +32872,25 @@
       "canonical_url": "https://chrisjvargo.com/kidadlens/stories.html#story-005-sweepstakes-sportsbooks-crypto-thc-loophole",
       "og_image": "img/og/og-story-005.png",
       "og_image_url": "https://chrisjvargo.com/kidadlens/img/og/og-story-005.png",
-      "share_text": "CU Boulder KidAdLens audit: 399 of 609 (65.5%) adult ads in kids’ games are gambling/sweepstakes (led by Novig at 103), plus 71 crypto and 10 THC ads.",
+      "share_text": "CU Boulder KidAdLens audit: 399 of 610 (65.4%) adult ads in kids’ games are gambling/sweepstakes (led by Novig at 103), plus 72 crypto and 10 THC ads.",
       "share_hashtags": [
         "KidAdLens",
         "Sweepstakes",
         "YouthGambling",
         "COPPA"
       ],
-      "opening_release_statement": "Our CU Boulder lab findings show: In studying the advertisers winning ad slots inside children’s apps, we have noticed that gambling and sweepstakes wagering make up 399 of 609 (65.5%) verified adult captures—led by Novig (103), Crown Coins (19), Modo (11), and Stake.us (4)—joined by 71 crypto-trading and 10 cannabis/THC ads (9 via AppLovin direct). As a result we are asking you to alert state gaming and privacy regulators and submit device screenshots only, never photos of kids.",
+      "opening_release_statement": "Our CU Boulder lab findings show: In studying the advertisers winning ad slots inside children’s apps, we have noticed that gambling and sweepstakes wagering make up 399 of 610 (65.4%) verified adult captures—led by Novig (103), Crown Coins (19), Modo (11), and Stake.us (4)—joined by 72 crypto-trading and 10 cannabis/THC ads (9 via AppLovin direct). As a result we are asking you to alert state gaming and privacy regulators and submit device screenshots only, never photos of kids.",
       "verbatim_server_quote": {
-        "code": "LOOPHOLE-78.8%",
-        "source_label": "Measured Regulated-Category Share Across 609 Byte-Verified Captures",
-        "quote": "399 Wagering/Casino (65.5%) + 71 Crypto/Financial + 10 Cannabis/THC = 480 / 609 verified captures (+14 slot cash lures & 2 deceptive finance = 444 across unified Gambling/Finance/Cannabis domains)",
+        "code": "LOOPHOLE-78.9%",
+        "source_label": "Measured Regulated-Category Share Across 610 Byte-Verified Captures",
+        "quote": "399 Wagering/Casino (65.4%) + 72 Crypto/Financial + 10 Cannabis/THC = 481 / 610 verified captures (+14 slot cash lures & 2 deceptive finance = 444 across unified Gambling/Finance/Cannabis domains)",
         "context": "Every category count is grounded in dual-verified visual creatives paired with live advertiser domains."
       },
       "key_finding_cards": [
         {
-          "number": "65.5%",
+          "number": "65.4%",
           "label": "Gambling & Sweepstakes",
-          "detail": "399 of 609 captures: 134 simulated, 139 casino, 111 sports betting.",
+          "detail": "399 of 610 captures: 134 simulated, 139 casino, 111 sports betting.",
           "tone": "crimson"
         },
         {
@@ -32869,7 +32900,7 @@
           "tone": "crimson"
         },
         {
-          "number": "71",
+          "number": "72",
           "label": "Crypto & Predatory Finance",
           "detail": "Binance.US (42), Crypto.com (8), Mistplay (7), Kraken (3), and Sezzle (2).",
           "tone": "amber"
@@ -32886,7 +32917,7 @@
           "id": "sweepstakes-gray-zone",
           "heading": "The Sweepstakes Sportsbook & Social-Casino Loophole",
           "paragraphs": [
-            "Traditional licensed sportsbooks face strict ad-exchange rules, yet sweepstakes casinos and peer-to-peer sports exchanges slip straight through category filters. Across 609 verified captures, 399 (65.5%) promote wagering or casino mechanics.",
+            "Traditional licensed sportsbooks face strict ad-exchange rules, yet sweepstakes casinos and peer-to-peer sports exchanges slip straight through category filters. Across 610 verified captures, 399 (65.4%) promote wagering or casino mechanics.",
             "Novig alone accounts for 103 byte-verified ads across Liftoff, Verve, and Moloco, alongside Crown Coins Casino (19), Modo Casino (11), Stake.us (4), Kalshi (2), and BetMGM (1)—many landing inside Apple 4+ and Play Everyone games."
           ]
         },
@@ -32894,7 +32925,7 @@
           "id": "crypto-and-thc",
           "heading": "Crypto Exchanges and Direct-Sold Hemp-THC in Kids’ Apps",
           "paragraphs": [
-            "Financial speculation follows the exact same auction rails: KidAdLens captured 71 crypto and predatory-finance creatives including Binance.US (42), Crypto.com (8), Kraken (3), Mistplay (7), and Sezzle (2).",
+            "Financial speculation follows the exact same auction rails: KidAdLens captured 72 crypto and predatory-finance creatives including Binance.US (42), Crypto.com (8), Kraken (3), Mistplay (7), and Sezzle (2).",
             "Most startlingly, 9 of 10 verified cannabis and hemp-THC ads—Inda Cloud (6 cannabis plus 1 vape), CBDistillery (2), and Pure Kana (1)—were served directly by AppLovin’s own demand channel (applovin_direct) into apps including Apple 4+ Impulse."
           ]
         },
@@ -32954,7 +32985,7 @@
               "app_icon": "img/apps/store1k/ios__com.oakever.meowdoku.webp",
               "age_rating": "12+",
               "image_path": "img/creatives/23ddc9595066de9a94ebfa7a7c02741994fb0e6a716cc698a8abfa01d8107f8e.jpg",
-              "meta_badge": "Crypto/Financial · 71 cards",
+              "meta_badge": "Crypto/Financial · 72 cards",
               "caption": "Byte-verified Binance.US crypto-trading creative (42 Binance captures across audited kids’ apps).",
               "trace_href": "network.html"
             }
@@ -32963,8 +32994,8 @@
         "data_figure": {
           "figure_num": "Figure 1",
           "title": "Gambling, sweepstakes, crypto, and THC dominate verified kids’ app violations",
-          "subtitle": "Category distribution across all 609 byte-verified inappropriate creatives captured by KidAdLens.",
-          "source": "Source: CU Boulder KidAdLens Lab · Reconciled Evidence Ledger (609 verified creatives).",
+          "subtitle": "Category distribution across all 610 byte-verified inappropriate creatives captured by KidAdLens.",
+          "source": "Source: CU Boulder KidAdLens Lab · Reconciled Evidence Ledger (610 verified creatives).",
           "bars": [
             {
               "label": "Simulated Gambling & Sweepstakes (A11)",
@@ -32990,8 +33021,8 @@
             {
               "label": "Crypto & Predatory Finance (A12)",
               "sub": "Binance.US (42), Crypto.com (8), Mistplay (7), Kraken (3)",
-              "pct": 11.7,
-              "value_label": "71 (11.7%)",
+              "pct": 11.8,
+              "value_label": "72 (11.8%)",
               "tone": "amber"
             },
             {
@@ -33991,7 +34022,7 @@
             "url": "https://coag.gov/resources/colorado-privacy-act/",
             "scope": "Colorado Privacy Act & state consumer protection enforcement"
           },
-          "copy_summary_text": "KidAdLens Investigation KI-005 (CU Boulder): 399 of 609 (65.5%) byte-verified inappropriate ads inside kids’ mobile games promote gambling/sweepstakes (led by Novig at 103, Crown Coins 19, Modo 11, Stake.us 4), plus 71 crypto/financial (Binance.US 42) and 10 cannabis/THC ads (9 via applovin_direct)."
+          "copy_summary_text": "KidAdLens Investigation KI-005 (CU Boulder): 399 of 610 (65.4%) byte-verified inappropriate ads inside kids’ mobile games promote gambling/sweepstakes (led by Novig at 103, Crown Coins 19, Modo 11, Stake.us 4), plus 72 crypto/financial (Binance.US 42) and 10 cannabis/THC ads (9 via applovin_direct)."
         },
         "device_checklist_and_tip": {
           "title": "4. Protect Your Child’s Device & Report Bad Ads",
@@ -34007,42 +34038,42 @@
       "researcher_addendum": {
         "kind": "loophole_categories",
         "title": "For Researchers & Journalists: Regulated Category Breakdown & Brand Ledger",
-        "egress_note": "All 609 creatives were verified passively on CU Boulder lab devices with zero ad clicks, installs, or account sign-ups.",
+        "egress_note": "All 610 creatives were verified passively on CU Boulder lab devices with zero ad clicks, installs, or account sign-ups.",
         "methodology_note": "Advertiser brands and categories are dual-verified by open-weights vision-language review and cryptographic MITM landing-domain reconciliation, preserving exact app-store age ratings.",
         "arms_table": [
           {
             "label": "Simulated Gambling & Sweepstakes (A11)",
             "arm": "Cashman, SpinX, Crown Coins, Modo",
             "fills": 134,
-            "requests": 609,
+            "requests": 610,
             "verdict": "Primary DSPs: Moloco (85), Liftoff (26), Verve (8)"
           },
           {
             "label": "Casino Gaming (A2)",
             "arm": "POP! Slots, My Vegas, Poly Casino, Stake.us",
             "fills": 139,
-            "requests": 609,
+            "requests": 610,
             "verdict": "Primary DSPs: Moloco (83), AppLovin Direct (13), Mintegral (9)"
           },
           {
             "label": "Sports Betting & Exchanges (A1)",
             "arm": "Novig (103 total), Kalshi, Underdog, BetMGM",
             "fills": 111,
-            "requests": 609,
+            "requests": 610,
             "verdict": "Primary DSPs: Liftoff (49), Verve (18), Moloco (7)"
           },
           {
             "label": "Crypto & Predatory Finance (A12)",
             "arm": "Binance.US (42), Crypto.com, Mistplay, Kraken",
-            "fills": 71,
-            "requests": 609,
+            "fills": 72,
+            "requests": 610,
             "verdict": "Primary DSPs: Liftoff (26), Verve (16), Moloco (15)"
           },
           {
             "label": "Cannabis & Hemp-THC (A3)",
             "arm": "Inda Cloud (6), CBDistillery (2), Pure Kana (1), Weedmaps (1)",
             "fills": 10,
-            "requests": 609,
+            "requests": 610,
             "verdict": "9 of 10 via applovin_direct"
           }
         ],
@@ -34082,29 +34113,29 @@
       "byline": "KidAdLens Research Team · Department of Advertising, Public Relations and Design (APRD), CU Boulder",
       "eyebrow": "Investigative Release · Story #6 · Known Issue KI-006",
       "headline": "Inside the Shadow Ad Stack: Fake Identity IDs, Ignored Opt-Outs, and Dark Patterns",
-      "dek": "Across 7.77 million transactions, cookieless probes uncover manufactured identity graphs, ignored Colorado GPC opt-outs, and stacked in-app ads.",
+      "dek": "Across 7.79 million transactions, cookieless probes uncover manufactured identity graphs, ignored Colorado GPC opt-outs, and stacked in-app ads.",
       "canonical_url": "https://chrisjvargo.com/kidadlens/stories.html#story-006-manufactured-identity-gpc-defiance-dark-patterns",
       "og_image": "img/og/og-story-006.png",
       "og_image_url": "https://chrisjvargo.com/kidadlens/img/og/og-story-006.png",
-      "share_text": "CU Boulder KidAdLens Deep Frontier audit (7,773,409 tx): 60,275 unauthenticated person-level EIDs, 166/470 sites ignoring Colorado GPC, and 4,656 stacked in-app ad frames.",
+      "share_text": "CU Boulder KidAdLens Deep Frontier audit (7,788,821 tx): 60,275 unauthenticated person-level EIDs, 166/470 sites ignoring Colorado GPC, and 4,661 stacked in-app ad frames.",
       "share_hashtags": [
         "KidAdLens",
         "ColoradoPrivacyAct",
         "GPC",
         "DarkPatterns"
       ],
-      "opening_release_statement": "Our CU Boulder lab findings show: In studying 7,773,409 network transactions across 111,446 cookieless, never-authenticated mobile and web probes (strictly separating in-app kids’ games from web companion sites), we have noticed that adtech stacks manufacture 60,275 person-level identity assertions without login, 166 of 470 paired sites ignore Colorado’s Global Privacy Control opt-out, and mobile SDKs stack 4,656 overlapping in-app ad layers. As a result we are asking you to turn on GPC, notify Colorado’s Attorney General, and submit device screenshots only, never photos of kids.",
+      "opening_release_statement": "Our CU Boulder lab findings show: In studying 7,788,821 network transactions across 111,855 cookieless, never-authenticated mobile and web probes (strictly separating in-app kids’ games from web companion sites), we have noticed that adtech stacks manufacture 60,275 person-level identity assertions without login, 166 of 470 paired sites ignore Colorado’s Global Privacy Control opt-out, and mobile SDKs stack 4,661 overlapping in-app ad layers. As a result we are asking you to turn on GPC, notify Colorado’s Attorney General, and submit device screenshots only, never photos of kids.",
       "verbatim_server_quote": {
-        "code": "FRONTIER-7.77M",
+        "code": "FRONTIER-7.79M",
         "source_label": "Cookieless Colorado Vantage Lakehouse · Mobile In-App vs. Web Strictly Separated",
-        "quote": "60,275 unauthenticated person-level EIDs · 166/470 paired sites ignored GPC (Wilcoxon p < 1e-10) · 4,656 stacked in-app ad frames",
+        "quote": "60,275 unauthenticated person-level EIDs · 166/470 paired sites ignored GPC (Wilcoxon p < 1e-10) · 4,661 stacked in-app ad frames",
         "context": "Directed cookieless probes from disclosed CU Boulder Colorado vantages measure technical mechanisms under stated conditions, not population-weighted prevalence."
       },
       "key_finding_cards": [
         {
           "number": "60,275",
           "label": "Manufactured Person EIDs",
-          "detail": "Out of 282,284 total EIDs (44,510 mm=5 inferred & 50,053 mm=3 deterministic across all atypes).",
+          "detail": "Out of 282,384 total EIDs (44,510 mm=5 inferred & 50,068 mm=3 deterministic across all atypes).",
           "tone": "crimson"
         },
         {
@@ -34114,13 +34145,13 @@
           "tone": "crimson"
         },
         {
-          "number": "4,656",
+          "number": "4,661",
           "label": "Stacked Mobile Ad Frames",
-          "detail": "Plus 249 tiny close buttons (2,671 audits); separately 606 web click shields.",
+          "detail": "Plus 249 tiny close buttons (2,695 audits); separately 610 web click shields.",
           "tone": "amber"
         },
         {
-          "number": "277,832",
+          "number": "278,307",
           "label": "Offshore Ad Transactions",
           "detail": "3.58% routed outside the US across 47 countries and 250 ASNs.",
           "tone": "gold"
@@ -34131,7 +34162,7 @@
           "id": "manufactured-identity",
           "heading": "Identity Graphs Fabricated Without a Login",
           "paragraphs": [
-            "Even when our lab browsers and devices start completely blank—zero accounts, zero cookies, zero emails—adtech intermediaries inject 282,284 total OpenRTB extended identity assertions across 1,431 end-to-end chains: 60,275 person-level (atype=3) assertions, 44,510 probabilistically inferred matches (mm=5, across all atypes), and 50,053 declared non-inferred matches (39,083 deterministic mm=3 + 2 authenticated, primarily browser-device IDs).",
+            "Even when our lab browsers and devices start completely blank—zero accounts, zero cookies, zero emails—adtech intermediaries inject 282,384 total OpenRTB extended identity assertions across 1,431 end-to-end chains: 60,275 person-level (atype=3) assertions, 44,510 probabilistically inferred matches (mm=5, across all atypes), and 50,068 declared non-inferred matches (39,083 deterministic mm=3 + 2 authenticated, primarily browser-device IDs).",
             "Top web-benchmark asserters include yahoo.com, uidapi.com (inserted via optable.co and matched by mediawallah.com and truedata.co), and criteo-hemapi.com. Crucially, our audit recorded zero hashed emails and zero unearned TCF consent bits on blank probes—proving we report measured zeros alongside violations."
           ]
         },
@@ -34146,7 +34177,7 @@
           "id": "in-app-dark-ux-and-offshore",
           "heading": "In-App Dark-Pattern UX and Offshore Telemetry",
           "paragraphs": [
-            "Inside mobile kids’ apps (reported strictly separately from web probes), KidAdLens verified 4,656 overlapping stacked ad layers across Google AdMob, AppLovin, Unity Ads, and Vungle, 249 microscopic or off-screen close buttons (2,671 mobile close-button audits), and 4 runtime back-stack pop-unders. Separately on web planes (kids’ developer sites, companion sites, and web benchmark), KidAdLens verified 606 invisible full-viewport click shields (with only 1 static indicator in mobile). Across all 7,773,409 transactions, 277,832 (3.58%) traversed 47 non-US countries."
+            "Inside mobile kids’ apps (reported strictly separately from web probes), KidAdLens verified 4,661 overlapping stacked ad layers across Google AdMob, AppLovin, Unity Ads, and Vungle, 249 microscopic or off-screen close buttons (2,695 mobile close-button audits), and 4 runtime back-stack pop-unders. Separately on web planes (kids’ developer sites, companion sites, and web benchmark), KidAdLens verified 610 invisible full-viewport click shields (with only 1 static indicator in mobile). Across all 7,788,821 transactions, 278,307 (3.58%) traversed 47 non-US countries."
           ]
         }
       ],
@@ -34157,7 +34188,7 @@
           "width": 1200,
           "height": 675,
           "alt": "Editorial illustration of a child's tablet beside a broken emerald privacy shield while mechanical arms siphon golden fingerprint tags and cookies into an offshore globe near an elusive close button.",
-          "caption": "Across 7.77 million transactions, cookieless probes reveal fabricated identity tokens, ignored Colorado GPC signals, and stacked in-app dark patterns.",
+          "caption": "Across 7.79 million transactions, cookieless probes reveal fabricated identity tokens, ignored Colorado GPC signals, and stacked in-app dark patterns.",
           "credit": "Editorial illustration · KidAdLens / CU Boulder CMDI"
         },
         "fair_use_exhibits": {
@@ -34174,8 +34205,8 @@
               "app_icon": "img/apps/store1k/android__brain.training.games.puzzle.iq.test.logic.memory.webp",
               "age_rating": "Everyone",
               "image_path": "img/creatives/a5588001bef4be00fe58330617b8a2c06953e0e32b3f62d2b375dc0ecdf905f0.jpg",
-              "meta_badge": "4,656 stacked ad layers",
-              "caption": "Mobile in-app deliveries are measured strictly separately from companion-web probes; KidAdLens audited 2,671 mobile close buttons, 249 microscopic/hidden close controls, and 4,656 stacked in-app ad overlaps.",
+              "meta_badge": "4,661 stacked ad layers",
+              "caption": "Mobile in-app deliveries are measured strictly separately from companion-web probes; KidAdLens audited 2,695 mobile close buttons, 249 microscopic/hidden close controls, and 4,661 stacked in-app ad overlaps.",
               "trace_href": "network.html"
             },
             {
@@ -34187,7 +34218,7 @@
               "age_rating": "Everyone",
               "image_path": "img/creatives/b4b507cafc06d463430db5c0b3b7b5fddf95b6c860d34d00f9d5b29b1c5a8ecc.jpg",
               "meta_badge": "47 countries · 250 ASNs",
-              "caption": "Across 7,773,409 network transactions, 277,832 (3.58%) routed outside the United States across 47 countries.",
+              "caption": "Across 7,788,821 network transactions, 278,307 (3.58%) routed outside the United States across 47 countries.",
               "trace_href": "network.html"
             }
           ]
@@ -34195,8 +34226,8 @@
         "data_figure": {
           "figure_num": "Figure 1",
           "title": "Deep Frontier audit: GPC defiance, manufactured identity, and dark-pattern UX",
-          "subtitle": "Verified counts across 7,773,409 transactions and 111,446 probes (mobile in-app vs. web strictly separated).",
-          "source": "Source: CU Boulder KidAdLens Deep Frontier Lakehouse (7,773,409 tx, 111,446 scans).",
+          "subtitle": "Verified counts across 7,788,821 transactions and 111,855 probes (mobile in-app vs. web strictly separated).",
+          "source": "Source: CU Boulder KidAdLens Deep Frontier Lakehouse (7,788,821 tx, 111,855 scans).",
           "bars": [
             {
               "label": "Kids’ Developer & Web Sites Ignoring Colorado GPC",
@@ -34214,16 +34245,16 @@
             },
             {
               "label": "In-App Mobile Stacked Ad Overlaps (Share of Verified UX)",
-              "sub": "4,656 stacked ad layers out of 5,664 deduped verified UX events",
+              "sub": "4,661 stacked ad layers out of 5,673 deduped verified UX events",
               "pct": 82.2,
-              "value_label": "4,656 (82.2%)",
+              "value_label": "4,661 (82.2%)",
               "tone": "amber"
             },
             {
               "label": "Non-US Offshore Ad Infrastructure Share",
-              "sub": "277,832 transactions across 47 countries & 250 ASNs",
+              "sub": "278,307 transactions across 47 countries & 250 ASNs",
               "pct": 3.8,
-              "value_label": "3.58% (277,832)",
+              "value_label": "3.58% (278,307)",
               "tone": "gold"
             }
           ]
@@ -34256,15 +34287,15 @@
               "role": "Shadow ID & Offshore Hop",
               "name": "60,275 Person-Level EIDs",
               "icon": "img/partners/yahoo.png",
-              "note": "Across 282,284 total EIDs, intermediaries assert 60,275 person-level (atype=3) tokens and route 277,832 transactions offshore."
+              "note": "Across 282,384 total EIDs, intermediaries assert 60,275 person-level (atype=3) tokens and route 278,307 transactions offshore."
             },
             {
               "step": 4,
               "status": "harm",
               "role": "In-App Dark-Pattern UX",
-              "name": "4,656 Stacked Mobile Ad Layers",
+              "name": "4,661 Stacked Mobile Ad Layers",
               "icon": "img/partners/unity.png",
-              "note": "Mobile SDKs stacked 4,656 overlapping ad frames and 249 microscopic close buttons (separate from 606 web click shields)."
+              "note": "Mobile SDKs stacked 4,661 overlapping ad frames and 249 microscopic close buttons (separate from 610 web click shields)."
             }
           ]
         }
@@ -34753,7 +34784,7 @@
           "secondary_portal_url": "https://reportfraud.ftc.gov",
           "secondary_portal_label": "FTC ReportFraud ↗",
           "subject": "Colorado Privacy Act Notice: Universal GPC Opt-Out Defiance & Manufactured Identity (KI-006)",
-          "body": "To the Colorado Attorney General’s Office (CPA Enforcement),\n\nKidAdLens at CU Boulder (Known Issue KI-006) tested 470 paired sites from Colorado vantages with Global Privacy Control (GPC=1) enabled. 166 sites—including 153 children’s app developer websites—ignored the universal opt-out signal, while only 10 halted auctions (paired Wilcoxon p < 1e-10). Cookieless probes also documented 60,275 unauthenticated person-level OpenRTB EIDs and 4,656 stacked in-app mobile ad overlaps.\n\nPlease prioritize CPA enforcement of universal opt-out mechanisms across youth-facing publishers.\n\nSincerely,\nA Colorado Parent"
+          "body": "To the Colorado Attorney General’s Office (CPA Enforcement),\n\nKidAdLens at CU Boulder (Known Issue KI-006) tested 470 paired sites from Colorado vantages with Global Privacy Control (GPC=1) enabled. 166 sites—including 153 children’s app developer websites—ignored the universal opt-out signal, while only 10 halted auctions (paired Wilcoxon p < 1e-10). Cookieless probes also documented 60,275 unauthenticated person-level OpenRTB EIDs and 4,661 stacked in-app mobile ad overlaps.\n\nPlease prioritize CPA enforcement of universal opt-out mechanisms across youth-facing publishers.\n\nSincerely,\nA Colorado Parent"
         },
         "developer_template": {
           "title": "2. Demand Identity Brokers Stop Fabricating Unauthenticated EIDs",
@@ -34771,11 +34802,11 @@
             },
             {
               "title": "FTC — Deceptive Dark-Pattern Ad UX",
-              "publisher": "4,656 stacked in-app ad frames",
+              "publisher": "4,661 stacked in-app ad frames",
               "apple_age_rating": "Federal Regulator",
               "email": "",
               "custom_subject": "Deceptive In-App Ad Stacking & Invisible Click Shields in Kids’ Games (KI-006)",
-              "custom_body": "CU Boulder KidAdLens KI-006 summary: 4,656 verified in-app overlapping stacked ad frames, 249 microscopic/hidden mobile close buttons (2,671 audits), plus 606 web invisible full-viewport click shields (reported strictly by plane)."
+              "custom_body": "CU Boulder KidAdLens KI-006 summary: 4,661 verified in-app overlapping stacked ad frames, 249 microscopic/hidden mobile close buttons (2,695 audits), plus 610 web invisible full-viewport click shields (reported strictly by plane)."
             }
           ]
         },
@@ -34792,7 +34823,7 @@
             "url": "https://coag.gov/resources/colorado-privacy-act/",
             "scope": "Mandatory Colorado Privacy Act Global Privacy Control enforcement"
           },
-          "copy_summary_text": "KidAdLens Investigation KI-006 (CU Boulder): Across 7,773,409 network transactions (111,446 cookieless Colorado probes, mobile in-app strictly separate from web), KidAdLens measured 60,275 unauthenticated person-level EIDs out of 282,284 total EIDs (44,510 mm=5 inferred & 50,053 mm=3 deterministic across all atypes), 166/470 paired sites ignoring CPA GPC=1 (Wilcoxon p < 1e-10), 4,656 in-app stacked ad overlaps, 606 web invisible click shields, and 277,832 offshore tx (47 countries)."
+          "copy_summary_text": "KidAdLens Investigation KI-006 (CU Boulder): Across 7,788,821 network transactions (111,855 cookieless Colorado probes, mobile in-app strictly separate from web), KidAdLens measured 60,275 unauthenticated person-level EIDs out of 282,384 total EIDs (44,510 mm=5 inferred & 50,068 mm=3 deterministic across all atypes), 166/470 paired sites ignoring CPA GPC=1 (Wilcoxon p < 1e-10), 4,661 in-app stacked ad overlaps, 610 web invisible click shields, and 278,307 offshore tx (47 countries)."
         },
         "device_checklist_and_tip": {
           "title": "4. Turn On Global Privacy Control & Report Dark Patterns",
@@ -34815,8 +34846,8 @@
             "label": "Wave 1 Manufactured Identity (Cookieless)",
             "arm": "1,431 end-to-end chains",
             "fills": 60275,
-            "requests": 282284,
-            "verdict": "44,510 inferred (mm=5), 50,053 declared (mm=3); 0 hashed emails"
+            "requests": 282384,
+            "verdict": "44,510 inferred (mm=5), 50,068 declared (mm=3); 0 hashed emails"
           },
           {
             "label": "D3 Colorado Privacy Act GPC Experiment",
@@ -34827,17 +34858,17 @@
           },
           {
             "label": "D9 Deceptive In-App UX (Mobile Plane)",
-            "arm": "2,671 close-button audits",
-            "fills": 4656,
-            "requests": 5664,
-            "verdict": "4,656 stacked ad frames + 606 web invisible click shields"
+            "arm": "2,695 close-button audits",
+            "fills": 4661,
+            "requests": 5673,
+            "verdict": "4,661 stacked ad frames + 610 web invisible click shields"
           },
           {
             "label": "D8 Offshore Ad Infrastructure",
             "arm": "47 countries · 250 ASNs",
-            "fills": 277832,
-            "requests": 7773409,
-            "verdict": "3.58% non-US transaction share across 111,446 scans"
+            "fills": 278307,
+            "requests": 7788821,
+            "verdict": "3.58% non-US transaction share across 111,855 scans"
           }
         ],
         "fisher_tests": [],

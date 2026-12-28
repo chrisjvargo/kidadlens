@@ -1,11 +1,11 @@
 {
   "schema": "kidadlens-public-dataset/kidadlens_verified_findings/1",
-  "generated_utc": "2026-12-28T05:32:29Z",
+  "generated_utc": "2026-12-28T07:34:59Z",
   "privacy_boundary": "No individual impression data are released. Like Pew Research Center's public-use files, KidAdLens withholds raw impression logs, device traces, and personally identifiable records—publishing only verified aggregate app-, creative-, network-, and auction-level datasets ready for independent replication.",
   "source": "KidAdLens — University of Colorado Boulder (CMDI / APRD)",
   "license": "CC BY 4.0 (Creative Commons Attribution 4.0 International)",
   "ethical_use_note": "Attribution required; non-binding academic norm: do not use for child profiling or ad targeting.",
-  "row_count": 609,
+  "row_count": 610,
   "fields": [
     "card_id",
     "known_issue_id",
@@ -10632,6 +10632,28 @@
       "measured_cpm_usd": null,
       "verification_channel": "In-Game Capture",
       "creative_sha256_prefix": "846158faa3862290"
+    },
+    {
+      "card_id": "virt_256264c719d6",
+      "known_issue_id": "KI-003",
+      "brand": "PlayWell",
+      "advertiser_domain": "",
+      "harm_domain": "Loans & Crypto",
+      "category": "High-Risk Finance",
+      "age_gate": "18+",
+      "severity": "high",
+      "apps_observed": "Turboprop Flight Simulator",
+      "store_ids": "com.AXgamesoft.TurbopropFS",
+      "platforms": "android",
+      "store_age_ratings": "Everyone",
+      "ad_exchange": "Unity Ads",
+      "buyer_dsp": null,
+      "mediation_sdk": null,
+      "failure_mechanism": "Child-safety flag missing",
+      "responsible_party_short": "AXgamesoft + Unity Ads",
+      "measured_cpm_usd": null,
+      "verification_channel": "In-Game Capture",
+      "creative_sha256_prefix": "256264c719d63e5c"
     },
     {
       "card_id": "virt_c46d8c7f31c7",

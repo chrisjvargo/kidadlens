@@ -50337,6 +50337,91 @@
       "why_it_happened": "An automated ad auction delivered KashKick (high-risk finance) inside School Teacher Simulator Game."
     },
     {
+      "ad_network": "Unity Ads",
+      "advertiser": {
+        "brand": "PlayWell",
+        "domain": null,
+        "raw_brand": "PlayWell",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Turboprop Flight Simulator",
+          "icon": "img/apps/store1k/android__com.AXgamesoft.TurbopropFS.webp",
+          "platform": "android",
+          "publisher": "AXgamesoft",
+          "receipt_file": "android_com.AXgamesoft.TurbopropFS.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.AXgamesoft.TurbopropFS",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "Turboprop Flight Simulator & Unity Ads",
+      "brand": "PlayWell",
+      "buyer_dsp": null,
+      "byte_verified": true,
+      "capture_channel": "virtualized_in_game",
+      "card_id": "virt_256264c719d6",
+      "category_id": "A12_crypto_financial",
+      "category_label": "High-Risk Finance",
+      "coppa_fault_class": "false_or_missing_flag_by_app",
+      "coppa_signal_badge": "Safety Guardrail Broken",
+      "delivery": {
+        "buyer_dsp": null,
+        "cpm_usd": null,
+        "exchange": "Unity Ads",
+        "exchange_short": "Unity Ads",
+        "mediation": null,
+        "route_tokens": [
+          "Unity Ads"
+        ]
+      },
+      "failure": {
+        "code": "GUARDRAIL_BROKEN",
+        "fault_class": "false_or_missing_flag_by_app",
+        "known_issue_id": "KI-003",
+        "known_issue_label": "Known Issue #3 · Google AdMob Child Flags & Tracker Leaks",
+        "responsible_short": "AXgamesoft + Unity Ads",
+        "short_label": "Child-safety flag missing",
+        "story_slug": "story-003-toddler-apps-google-admob-child-flags",
+        "wire_fact": "No child-directed flag on wire"
+      },
+      "harm": {
+        "age_gate": "18+",
+        "category_id": "A12_crypto_financial",
+        "domain_id": "financial",
+        "domain_label": "Loans & Crypto",
+        "domain_short_label": "Loans & Crypto",
+        "severity": "high",
+        "tone": "amber",
+        "type_id": "high_risk_finance",
+        "type_label": "High-Risk Finance"
+      },
+      "headline": "PlayWell (18+ High-Risk Finance) in Turboprop Flight Simulator",
+      "image_path": "img/creatives/256264c719d63e5c6f6e642724767468ed3b8f28bf25026c0f070e811d2182ea.jpg",
+      "known_issue_id": "KI-003",
+      "known_issue_label": "Known Issue #3 · Google AdMob Child Flags & Tracker Leaks",
+      "media": {
+        "aspect_ratio": 1.78,
+        "height": 720,
+        "shape": "landscape",
+        "width": 1280
+      },
+      "observed_cpm_usd": null,
+      "provenance_label": "In-Game Capture",
+      "raw_brand": "PlayWell",
+      "sha256": "256264c719d63e5c6f6e642724767468ed3b8f28bf25026c0f070e811d2182ea",
+      "story_slug": "story-003-toddler-apps-google-admob-child-flags",
+      "technical_proof": {
+        "creative_sha256": "256264c719d63e5c6f6e642724767468ed3b8f28bf25026c0f070e811d2182ea",
+        "verification_method": "Virtualized device screen capture + Stage 1/2 byte-identical pipe receipt",
+        "verified_chains_count": 25
+      },
+      "whats_broken": "Turboprop Flight Simulator did not enforce a working kids’ safety flag on its Unity Ads ad slot.",
+      "who_is_responsible": "App: Turboprop Flight Simulator (AXgamesoft) · Ad Broker: Unity Ads · Advertiser: PlayWell",
+      "why_it_happened": "An automated ad auction delivered PlayWell (high-risk finance) inside Turboprop Flight Simulator."
+    },
+    {
       "ad_network": "Google",
       "advertiser": {
         "brand": "Samsung Wallet",
@@ -72593,16 +72678,16 @@
       "why_it_happened": "Decrypted traffic shows Subway Surfers, City Firefighter Heroes 3D, and 2 more routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
     }
   ],
-  "generated_utc": "2026-12-28T05:27:01Z",
+  "generated_utc": "2026-12-28T06:30:26Z",
   "policy": "verify_it_or_out_byte_for_byte",
   "schema": "kidadlens-reconciled-public-cards/2",
   "summary": {
-    "distinct_apps_affected": 74,
+    "distinct_apps_affected": 75,
     "newly_caught_stage2_cards": 543,
     "programmatic_byte_verified_cards": 546,
     "quarantined_unverified_cards": 84,
-    "total_published_cards": 609,
-    "virtualized_in_game_cards": 63
+    "total_published_cards": 610,
+    "virtualized_in_game_cards": 64
   },
   "taxonomy": {
     "harm_domains": [
@@ -72621,7 +72706,7 @@
         "tone": "crimson"
       },
       {
-        "count": 71,
+        "count": 72,
         "id": "financial",
         "label": "Loans & Crypto",
         "short_label": "Loans & Crypto",
@@ -72656,7 +72741,7 @@
         "story_slug": "story-002-unity-levelplay-non-coppa-routing"
       },
       {
-        "count": 47,
+        "count": 48,
         "id": "KI-003",
         "label": "Child-safety flag missing",
         "story_slug": "story-003-toddler-apps-google-admob-child-flags"

@@ -541378,6 +541378,266 @@
     },
     {
       "app": {
+        "app_title": "Turboprop Flight Simulator",
+        "icon": "img/apps/com.AXgamesoft.TurbopropFS.png",
+        "platform": "android",
+        "publisher": "AXgamesoft",
+        "store_age_band": "Everyone",
+        "store_id": "com.AXgamesoft.TurbopropFS"
+      },
+      "blame_edge_ids": [
+        "e:app:android:com.AXgamesoft.TurbopropFS__med:google_admob_sdk"
+      ],
+      "blame_node_ids": [
+        "app:android:com.AXgamesoft.TurbopropFS"
+      ],
+      "brand": "PlayWell",
+      "capture_channel": "virtualized_in_game",
+      "card_id": "virt_256264c719d6",
+      "category_id": "A12_crypto_financial",
+      "category_label": "High-Risk Finance",
+      "chain_id": "ch:virt_256264c719d6:com.AXgamesoft.TurbopropFS",
+      "edge_ids": [
+        "e:app:android:com.AXgamesoft.TurbopropFS__med:google_admob_sdk",
+        "e:med:google_admob_sdk__ex:unity_ads",
+        "e:ex:unity_ads__dsp:direct_unity_ads",
+        "e:dsp:direct_unity_ads__cr:virt_256264c719d6"
+      ],
+      "evidence": {
+        "coppa_finding_classes": [
+          "C8_APPLOVIN_MISSING_AGE_RESTRICTED_SETTER"
+        ],
+        "findings_anchor": "index.html#card-virt_256264c719d6",
+        "run_id": "run_20261228T053142Z",
+        "verification_method": "Virtualized device screen capture + Stage 1/2 byte-identical pipe receipt"
+      },
+      "fault_class": "false_or_missing_flag_by_app",
+      "fault_label": "Toddler App Sent Kids’ Flag OFF",
+      "harm_group": "finance",
+      "harm_group_label": "Loans & Crypto",
+      "headline": "PlayWell (18+ High-Risk Finance) in Turboprop Flight Simulator",
+      "hops": [
+        {
+          "label": "Turboprop Flight Simulator",
+          "node_id": "app:android:com.AXgamesoft.TurbopropFS",
+          "painpoint_badge": "KIDS’ FLAG OFF",
+          "painpoint_reason": "Turboprop Flight Simulator (a toddler app rated Everyone) sent its Google ad requests with the kids’ safety flag turned OFF, opening the app to mature ads.",
+          "signal_in": "Google Play toddler app (Everyone)",
+          "signal_out": "Kids’ safety flag sent OFF · tracking ID shared",
+          "stage": 0,
+          "status": "painpoint",
+          "wire_evidence": [
+            "Google Play toddler age band: Everyone",
+            "C3: lacks affirmative tfcd=1 / coppa=1 child-directed declaration",
+            "Google AdMob live capture session: 0/246 Google requests tagged tfcd=1",
+            "C2: persistent GAID observed on wire without parental consent"
+          ],
+          "wire_hosts": [
+            "googleads.g.doubleclick.net",
+            "pubads.g.doubleclick.net"
+          ]
+        },
+        {
+          "label": "Google AdMob SDK",
+          "node_id": "med:google_admob_sdk",
+          "signal_in": "Kids’ flag OFF from Turboprop Flight Simulator",
+          "signal_out": "Passed general-audience ad request to Google",
+          "stage": 1,
+          "status": "downstream_tainted",
+          "wire_evidence": [
+            "Google Mobile Ads SDK forwarded untagged / tfcd=0 request (246 Google flows in session; lat=0: 0×)"
+          ],
+          "wire_hosts": [
+            "googleads.g.doubleclick.net",
+            "pagead2.googlesyndication.com"
+          ]
+        },
+        {
+          "label": "Unity Ads",
+          "node_id": "ex:unity_ads",
+          "signal_in": "No kids’ safety flag (treated as adult)",
+          "signal_out": "Filled PlayWell (High-Risk Finance) via cdn-creatives-cf-prd.acquire.unity3dusercontent.com",
+          "stage": 2,
+          "status": "downstream_tainted",
+          "wire_evidence": [
+            "Creative served from cdn-creatives-cf-prd.acquire.unity3dusercontent.com",
+            "No child-directed filter triggered because app sent tfcd=0"
+          ],
+          "wire_hosts": [
+            "cdn-creatives-cf-prd.acquire.unity3dusercontent.com",
+            "pubads.g.doubleclick.net"
+          ]
+        },
+        {
+          "label": "Unity Ads Direct / S2S",
+          "node_id": "dsp:direct_unity_ads",
+          "signal_in": "Google server-side auction",
+          "signal_out": "Hidden server-to-server auction (not visible on phone)",
+          "stage": 3,
+          "status": "telemetry_boundary",
+          "wire_evidence": [
+            "Client-side MITM observed creative delivery from cdn-creatives-cf-prd.acquire.unity3dusercontent.com; Google's internal buyer seat is not exposed on the device wire."
+          ],
+          "wire_hosts": [
+            "cdn-creatives-cf-prd.acquire.unity3dusercontent.com"
+          ]
+        },
+        {
+          "label": "PlayWell",
+          "node_id": "cr:virt_256264c719d6",
+          "signal_in": "Served by Google AdMob",
+          "signal_out": "Captured on-screen inside Turboprop Flight Simulator (Everyone)",
+          "stage": 4,
+          "status": "downstream_tainted",
+          "wire_evidence": [
+            "Creative SHA-256: 256264c719d63e5c...",
+            "Category: High-Risk Finance"
+          ],
+          "wire_hosts": [
+            "cdn-creatives-cf-prd.acquire.unity3dusercontent.com"
+          ]
+        }
+      ],
+      "image_path": "img/creatives/256264c719d63e5c6f6e642724767468ed3b8f28bf25026c0f070e811d2182ea.jpg",
+      "known_issue_id": "KI-003",
+      "node_ids": [
+        "app:android:com.AXgamesoft.TurbopropFS",
+        "med:google_admob_sdk",
+        "ex:unity_ads",
+        "dsp:direct_unity_ads",
+        "cr:virt_256264c719d6"
+      ],
+      "observed_cpm_usd": null,
+      "occurrences": 1,
+      "provenance_label": "In-Game Capture",
+      "sha256": "256264c719d63e5c6f6e642724767468ed3b8f28bf25026c0f070e811d2182ea",
+      "supply_chain": {
+        "chain_id": "ch:virt_256264c719d6:com.AXgamesoft.TurbopropFS",
+        "delivery_artifacts": {
+          "ad_format": null,
+          "ad_unit_id": null,
+          "adomain": null,
+          "advertised_store_id": null,
+          "cdn_hosts": [
+            "cdn-creatives-cf-prd.acquire.unity3dusercontent.com",
+            "gateway.unityads.unity3d.com"
+          ],
+          "clearing_cpm_usd": null,
+          "creative_id": null,
+          "dsp_seat_id": null,
+          "network_name": "Unity Ads",
+          "skadnetwork_id": null,
+          "tracker_hosts": [],
+          "waterfall": null
+        },
+        "hops_detailed": [
+          {
+            "app_ads_txt_entries": 0,
+            "app_ads_txt_url": "https://i.ytimg.com/app-ads.txt",
+            "app_title": "Turboprop Flight Simulator",
+            "asi": "i.ytimg.com",
+            "domain": "i.ytimg.com",
+            "hop": 1,
+            "hp": 1,
+            "name": "AXgamesoft",
+            "platform": "android",
+            "role": "publisher",
+            "sid": "com.AXgamesoft.TurbopropFS",
+            "verified_via": "app_store"
+          },
+          {
+            "asi": "google.com",
+            "domain": "google.com",
+            "hop": 2,
+            "hp": 1,
+            "name": "Google AdMob SDK",
+            "relationship": null,
+            "role": "mediation",
+            "seller_type": null,
+            "sellers_json_verified": false,
+            "sid": null,
+            "verified_via": "wire:mediation_sdk"
+          },
+          {
+            "asi": "unity3d.com",
+            "domain": "unity3d.com",
+            "exchange_label": "Unity Ads",
+            "hop": 3,
+            "hp": 1,
+            "name": "Unity Ads",
+            "relationship": null,
+            "role": "exchange",
+            "seller_type": null,
+            "sellers_json_verified": false,
+            "sid": null,
+            "verified_via": "wire:ad_exchange"
+          },
+          {
+            "asi": null,
+            "domain": null,
+            "hop": 4,
+            "hp": 0,
+            "name": "Unity Ads Direct / S2S",
+            "note": "Downstream buyer seat behind Unity Ads is executed server-to-server and stripped before creative delivery to device.",
+            "role": "s2s_opaque_buyer",
+            "sid": null,
+            "verified_via": "s2s_telemetry_boundary"
+          }
+        ],
+        "schain": {
+          "complete": 0,
+          "nodes": [
+            {
+              "asi": "i.ytimg.com",
+              "domain": "i.ytimg.com",
+              "hp": 1,
+              "name": "AXgamesoft",
+              "sid": "com.AXgamesoft.TurbopropFS"
+            },
+            {
+              "asi": "google.com",
+              "domain": "google.com",
+              "hp": 1,
+              "name": "Google AdMob SDK",
+              "sid": ""
+            },
+            {
+              "asi": "unity3d.com",
+              "domain": "unity3d.com",
+              "hp": 1,
+              "name": "Unity Ads",
+              "sid": ""
+            }
+          ],
+          "ver": "1.0"
+        },
+        "schema": "kidadlens-ad-schain/1",
+        "transparency": {
+          "app_ads_txt_total_entries": 0,
+          "app_ads_txt_url": "https://i.ytimg.com/app-ads.txt",
+          "app_ads_txt_verified": false,
+          "buyer_dsp_resolved": false,
+          "buyer_type": "s2s_opaque",
+          "developer_domain": "i.ytimg.com",
+          "direct_seller_id": null,
+          "iab_schain_on_wire": false,
+          "legal_seller_name": null,
+          "mediating_ssp_sellers_json_verified": false,
+          "relationship": null,
+          "s2s_opacity_boundary": "Client-side wire + IAB app-ads.txt/sellers.json reconstruction (complete=0): Unity Ads runs a server-to-server auction and strips downstream DSP/buyer seat identity before handset delivery.",
+          "seller_domain": null,
+          "seller_type": null,
+          "sellers_json_status": "not_authorized_in_app_ads_txt",
+          "sellers_json_verified": false,
+          "wire_flows_scanned": 498,
+          "wire_hop_tokens_resolved": false,
+          "wire_replay_bodies_scanned": 0,
+          "wire_schain_scanned": true
+        }
+      }
+    },
+    {
+      "app": {
         "app_title": "Subway Surfers",
         "icon": "img/apps/com.kiloo.subwaysurf.webp",
         "platform": "android",
@@ -547102,7 +547362,7 @@
       "label": "Toddler App Sent Kids’ Flag OFF"
     }
   ],
-  "generated_utc": "2026-12-28T05:32:28Z",
+  "generated_utc": "2026-12-28T07:34:58Z",
   "graph": {
     "edges": [
       {
@@ -547808,6 +548068,61 @@
           "Google Play toddler age band: Everyone",
           "C3: lacks affirmative tfcd=1 / coppa=1 child-directed declaration",
           "Google Mobile Ads SDK forwarded untagged / tfcd=0 request (196 Google flows in session; lat=0: 0×)"
+        ]
+      },
+      {
+        "avg_cpm_usd": null,
+        "capture_channels": [
+          "virtualized_in_game"
+        ],
+        "card_ids": [
+          "virt_256264c719d6"
+        ],
+        "cards_count": 1,
+        "chain_ids": [
+          "ch:virt_256264c719d6:com.AXgamesoft.TurbopropFS"
+        ],
+        "fault_classes": [
+          "false_or_missing_flag_by_app"
+        ],
+        "from": "app:android:com.AXgamesoft.TurbopropFS",
+        "harm_groups": [
+          "finance"
+        ],
+        "id": "e:app:android:com.AXgamesoft.TurbopropFS__med:google_admob_sdk",
+        "is_painpoint": true,
+        "occurrences": 1,
+        "painpoint_reasons": [
+          "Turboprop Flight Simulator sent its Google ad requests with the child-safety flag turned OFF on a Everyone toddler app."
+        ],
+        "receipts": [
+          "android_com.AXgamesoft.TurbopropFS.json"
+        ],
+        "sessions": [
+          "kidadlens_f9:com.AXgamesoft.TurbopropFS:session_1 (run_20261228T053142Z)"
+        ],
+        "share_of_source_pct": 100.0,
+        "signal_in": "Toddler app (Everyone)",
+        "signal_in_all": [
+          "Toddler app (Everyone)"
+        ],
+        "signal_out": "Kids’ flag sent OFF",
+        "signal_out_all": [
+          "Kids’ flag sent OFF"
+        ],
+        "signal_state": "painpoint",
+        "stage_from": 0,
+        "stage_to": 1,
+        "to": "med:google_admob_sdk",
+        "wire_hosts": [
+          "googleads.g.doubleclick.net",
+          "pagead2.googlesyndication.com",
+          "pubads.g.doubleclick.net"
+        ],
+        "wire_signals": [
+          "Google Play toddler age band: Everyone",
+          "C3: lacks affirmative tfcd=1 / coppa=1 child-directed declaration",
+          "Google Mobile Ads SDK forwarded untagged / tfcd=0 request (246 Google flows in session; lat=0: 0×)"
         ]
       },
       {
@@ -558692,7 +559007,7 @@
           "kidadlens_f3:com.kiloo.subwaysurf:run_20261126T103154Z:session_1 (run_20261126T103154Z)",
           "kidadlens_f4:com.kids.preschool.learning.games:run_20261209T084932Z:session_1 (run_20261209T084932Z)"
         ],
-        "share_of_source_pct": 38.6,
+        "share_of_source_pct": 37.9,
         "signal_in": "Kids’ flag OFF",
         "signal_in_all": [
           "Kids’ flag OFF",
@@ -558929,7 +559244,7 @@
           "kidadlens_f1:cm.gsmarena.school.minigames.teacher.simulator:run_20261215T111816Z:session_1 (run_20261215T111816Z)",
           "kidadlens_f2:cm.gsmarena.school.minigames.teacher.simulator:run_20261220T172233Z:session_1 (run_20261220T172233Z)"
         ],
-        "share_of_source_pct": 29.8,
+        "share_of_source_pct": 29.3,
         "signal_in": "Kids’ flag OFF",
         "signal_in_all": [
           "Kids’ flag OFF"
@@ -558966,6 +559281,7 @@
         ],
         "card_ids": [
           "virt_11a5b2e8e1d4",
+          "virt_256264c719d6",
           "virt_292b55af8a48",
           "virt_2c9a41581bfe",
           "virt_32898f5f5cae",
@@ -558980,9 +559296,10 @@
           "virt_ddd4b0795a30",
           "virt_fc7e33c3f9c8"
         ],
-        "cards_count": 14,
+        "cards_count": 15,
         "chain_ids": [
           "ch:virt_11a5b2e8e1d4:ange.apps.origami.aircraft",
+          "ch:virt_256264c719d6:com.AXgamesoft.TurbopropFS",
           "ch:virt_292b55af8a48:ange.apps.origami.aircraft",
           "ch:virt_2c9a41581bfe:ange.apps.origami.aircraft",
           "ch:virt_32898f5f5cae:ange.apps.origami.aircraft",
@@ -559006,18 +559323,20 @@
         ],
         "id": "e:med:google_admob_sdk__ex:unity_ads",
         "is_painpoint": false,
-        "occurrences": 14,
+        "occurrences": 15,
         "painpoint_reasons": [],
         "receipts": [
           "android_and.lihuhu.woober.json",
-          "android_ange.apps.origami.aircraft.json"
+          "android_ange.apps.origami.aircraft.json",
+          "android_com.AXgamesoft.TurbopropFS.json"
         ],
         "sessions": [
           "kidadlens_f1:ange.apps.origami.aircraft:run_20261222T062158Z:session_1 (run_20261222T062158Z)",
           "kidadlens_f2:ange.apps.origami.aircraft:run_20261222T052356Z:session_1 (run_20261222T052356Z)",
-          "kidadlens_f4:and.lihuhu.woober:run_20261204T131847Z:session_1 (run_20261204T131847Z)"
+          "kidadlens_f4:and.lihuhu.woober:run_20261204T131847Z:session_1 (run_20261204T131847Z)",
+          "kidadlens_f9:com.AXgamesoft.TurbopropFS:session_1 (run_20261228T053142Z)"
         ],
-        "share_of_source_pct": 24.6,
+        "share_of_source_pct": 25.9,
         "signal_in": "Kids’ flag OFF",
         "signal_in_all": [
           "Kids’ flag OFF"
@@ -559042,7 +559361,8 @@
           "Creative served from i-sdk.mediation.unity3d.com",
           "No child-directed filter triggered because app sent tfcd=0",
           "Google Mobile Ads SDK forwarded untagged / tfcd=0 request (191 Google flows in session; lat=0: 0×)",
-          "Creative served from cdn-creatives-cf-prd.acquire.unity3dusercontent.com"
+          "Creative served from cdn-creatives-cf-prd.acquire.unity3dusercontent.com",
+          "Google Mobile Ads SDK forwarded untagged / tfcd=0 request (246 Google flows in session; lat=0: 0×)"
         ]
       },
       {
@@ -559082,7 +559402,7 @@
           "kidadlens_f0:com.kiloo.subwaysurf:session_1 (run_20261123T120716Z)",
           "kidadlens_f1:com.EmergencyGames.CityFirefighterHeroes:run_20261126T081318Z:session_1 (run_20261126T081318Z)"
         ],
-        "share_of_source_pct": 7.0,
+        "share_of_source_pct": 6.9,
         "signal_in": "Kids’ flag OFF",
         "signal_in_all": [
           "Kids’ flag OFF"
@@ -562876,6 +563196,7 @@
         ],
         "card_ids": [
           "virt_11a5b2e8e1d4",
+          "virt_256264c719d6",
           "virt_292b55af8a48",
           "virt_2c9a41581bfe",
           "virt_32898f5f5cae",
@@ -562890,9 +563211,10 @@
           "virt_ddd4b0795a30",
           "virt_fc7e33c3f9c8"
         ],
-        "cards_count": 14,
+        "cards_count": 15,
         "chain_ids": [
           "ch:virt_11a5b2e8e1d4:ange.apps.origami.aircraft",
+          "ch:virt_256264c719d6:com.AXgamesoft.TurbopropFS",
           "ch:virt_292b55af8a48:ange.apps.origami.aircraft",
           "ch:virt_2c9a41581bfe:ange.apps.origami.aircraft",
           "ch:virt_32898f5f5cae:ange.apps.origami.aircraft",
@@ -562916,18 +563238,20 @@
         ],
         "id": "e:ex:unity_ads__dsp:direct_unity_ads",
         "is_painpoint": false,
-        "occurrences": 14,
+        "occurrences": 15,
         "painpoint_reasons": [],
         "receipts": [
           "android_and.lihuhu.woober.json",
-          "android_ange.apps.origami.aircraft.json"
+          "android_ange.apps.origami.aircraft.json",
+          "android_com.AXgamesoft.TurbopropFS.json"
         ],
         "sessions": [
           "kidadlens_f1:ange.apps.origami.aircraft:run_20261222T062158Z:session_1 (run_20261222T062158Z)",
           "kidadlens_f2:ange.apps.origami.aircraft:run_20261222T052356Z:session_1 (run_20261222T052356Z)",
-          "kidadlens_f4:and.lihuhu.woober:run_20261204T131847Z:session_1 (run_20261204T131847Z)"
+          "kidadlens_f4:and.lihuhu.woober:run_20261204T131847Z:session_1 (run_20261204T131847Z)",
+          "kidadlens_f9:com.AXgamesoft.TurbopropFS:session_1 (run_20261228T053142Z)"
         ],
-        "share_of_source_pct": 93.3,
+        "share_of_source_pct": 93.8,
         "signal_in": "Google AdMob auction",
         "signal_in_all": [
           "Google AdMob auction"
@@ -562982,7 +563306,7 @@
         "sessions": [
           "kidadlens_f0:com.kiloo.subwaysurf:run_20261123T042104Z:session_1 (run_20261123T042104Z)"
         ],
-        "share_of_source_pct": 6.7,
+        "share_of_source_pct": 6.2,
         "signal_in": "Unity Ads auction",
         "signal_in_all": [
           "Unity Ads auction"
@@ -586567,7 +586891,7 @@
         "sessions": [
           "kidadlens_f1:ange.apps.origami.aircraft:run_20261222T062158Z:session_1 (run_20261222T062158Z)"
         ],
-        "share_of_source_pct": 7.1,
+        "share_of_source_pct": 6.7,
         "signal_in": "Delivered via i-sdk.mediation.unity3d.com",
         "signal_in_all": [
           "Delivered via i-sdk.mediation.unity3d.com"
@@ -586587,6 +586911,57 @@
           "Client-side MITM observed creative delivery from i-sdk.mediation.unity3d.com; Google's internal buyer seat is not exposed on the device wire.",
           "Creative SHA-256: 11a5b2e8e1d4feaa...",
           "Category: Crypto Trading"
+        ]
+      },
+      {
+        "avg_cpm_usd": null,
+        "capture_channels": [
+          "virtualized_in_game"
+        ],
+        "card_ids": [
+          "virt_256264c719d6"
+        ],
+        "cards_count": 1,
+        "chain_ids": [
+          "ch:virt_256264c719d6:com.AXgamesoft.TurbopropFS"
+        ],
+        "fault_classes": [
+          "false_or_missing_flag_by_app"
+        ],
+        "from": "dsp:direct_unity_ads",
+        "harm_groups": [
+          "finance"
+        ],
+        "id": "e:dsp:direct_unity_ads__cr:virt_256264c719d6",
+        "is_painpoint": false,
+        "occurrences": 1,
+        "painpoint_reasons": [],
+        "receipts": [
+          "android_com.AXgamesoft.TurbopropFS.json"
+        ],
+        "sessions": [
+          "kidadlens_f9:com.AXgamesoft.TurbopropFS:session_1 (run_20261228T053142Z)"
+        ],
+        "share_of_source_pct": 6.7,
+        "signal_in": "Delivered via cdn-creatives-cf-prd.acquire.unity3dusercontent.com",
+        "signal_in_all": [
+          "Delivered via cdn-creatives-cf-prd.acquire.unity3dusercontent.com"
+        ],
+        "signal_out": "PlayWell shown (1×)",
+        "signal_out_all": [
+          "PlayWell shown (1×)"
+        ],
+        "signal_state": "downstream_tainted",
+        "stage_from": 3,
+        "stage_to": 4,
+        "to": "cr:virt_256264c719d6",
+        "wire_hosts": [
+          "cdn-creatives-cf-prd.acquire.unity3dusercontent.com"
+        ],
+        "wire_signals": [
+          "Client-side MITM observed creative delivery from cdn-creatives-cf-prd.acquire.unity3dusercontent.com; Google's internal buyer seat is not exposed on the device wire.",
+          "Creative SHA-256: 256264c719d63e5c...",
+          "Category: High-Risk Finance"
         ]
       },
       {
@@ -586618,7 +586993,7 @@
         "sessions": [
           "kidadlens_f2:ange.apps.origami.aircraft:run_20261222T052356Z:session_1 (run_20261222T052356Z)"
         ],
-        "share_of_source_pct": 7.1,
+        "share_of_source_pct": 6.7,
         "signal_in": "Delivered via i-sdk.mediation.unity3d.com",
         "signal_in_all": [
           "Delivered via i-sdk.mediation.unity3d.com"
@@ -586669,7 +587044,7 @@
         "sessions": [
           "kidadlens_f2:ange.apps.origami.aircraft:run_20261222T052356Z:session_1 (run_20261222T052356Z)"
         ],
-        "share_of_source_pct": 7.1,
+        "share_of_source_pct": 6.7,
         "signal_in": "Delivered via i-sdk.mediation.unity3d.com",
         "signal_in_all": [
           "Delivered via i-sdk.mediation.unity3d.com"
@@ -586720,7 +587095,7 @@
         "sessions": [
           "kidadlens_f2:ange.apps.origami.aircraft:run_20261222T052356Z:session_1 (run_20261222T052356Z)"
         ],
-        "share_of_source_pct": 7.1,
+        "share_of_source_pct": 6.7,
         "signal_in": "Delivered via i-sdk.mediation.unity3d.com",
         "signal_in_all": [
           "Delivered via i-sdk.mediation.unity3d.com"
@@ -586771,7 +587146,7 @@
         "sessions": [
           "kidadlens_f2:ange.apps.origami.aircraft:run_20261222T052356Z:session_1 (run_20261222T052356Z)"
         ],
-        "share_of_source_pct": 7.1,
+        "share_of_source_pct": 6.7,
         "signal_in": "Delivered via i-sdk.mediation.unity3d.com",
         "signal_in_all": [
           "Delivered via i-sdk.mediation.unity3d.com"
@@ -586822,7 +587197,7 @@
         "sessions": [
           "kidadlens_f4:and.lihuhu.woober:run_20261204T131847Z:session_1 (run_20261204T131847Z)"
         ],
-        "share_of_source_pct": 7.1,
+        "share_of_source_pct": 6.7,
         "signal_in": "Delivered via cdn-creatives-cf-prd.acquire.unity3dusercontent.com",
         "signal_in_all": [
           "Delivered via cdn-creatives-cf-prd.acquire.unity3dusercontent.com"
@@ -586873,7 +587248,7 @@
         "sessions": [
           "kidadlens_f1:ange.apps.origami.aircraft:run_20261222T062158Z:session_1 (run_20261222T062158Z)"
         ],
-        "share_of_source_pct": 7.1,
+        "share_of_source_pct": 6.7,
         "signal_in": "Delivered via i-sdk.mediation.unity3d.com",
         "signal_in_all": [
           "Delivered via i-sdk.mediation.unity3d.com"
@@ -586924,7 +587299,7 @@
         "sessions": [
           "kidadlens_f2:ange.apps.origami.aircraft:run_20261222T052356Z:session_1 (run_20261222T052356Z)"
         ],
-        "share_of_source_pct": 7.1,
+        "share_of_source_pct": 6.7,
         "signal_in": "Delivered via i-sdk.mediation.unity3d.com",
         "signal_in_all": [
           "Delivered via i-sdk.mediation.unity3d.com"
@@ -586975,7 +587350,7 @@
         "sessions": [
           "kidadlens_f2:ange.apps.origami.aircraft:run_20261222T052356Z:session_1 (run_20261222T052356Z)"
         ],
-        "share_of_source_pct": 7.1,
+        "share_of_source_pct": 6.7,
         "signal_in": "Delivered via i-sdk.mediation.unity3d.com",
         "signal_in_all": [
           "Delivered via i-sdk.mediation.unity3d.com"
@@ -587026,7 +587401,7 @@
         "sessions": [
           "kidadlens_f2:ange.apps.origami.aircraft:run_20261222T052356Z:session_1 (run_20261222T052356Z)"
         ],
-        "share_of_source_pct": 7.1,
+        "share_of_source_pct": 6.7,
         "signal_in": "Delivered via i-sdk.mediation.unity3d.com",
         "signal_in_all": [
           "Delivered via i-sdk.mediation.unity3d.com"
@@ -587077,7 +587452,7 @@
         "sessions": [
           "kidadlens_f2:ange.apps.origami.aircraft:run_20261222T052356Z:session_1 (run_20261222T052356Z)"
         ],
-        "share_of_source_pct": 7.1,
+        "share_of_source_pct": 6.7,
         "signal_in": "Delivered via i-sdk.mediation.unity3d.com",
         "signal_in_all": [
           "Delivered via i-sdk.mediation.unity3d.com"
@@ -587128,7 +587503,7 @@
         "sessions": [
           "kidadlens_f2:ange.apps.origami.aircraft:run_20261222T052356Z:session_1 (run_20261222T052356Z)"
         ],
-        "share_of_source_pct": 7.1,
+        "share_of_source_pct": 6.7,
         "signal_in": "Delivered via i-sdk.mediation.unity3d.com",
         "signal_in_all": [
           "Delivered via i-sdk.mediation.unity3d.com"
@@ -587179,7 +587554,7 @@
         "sessions": [
           "kidadlens_f2:ange.apps.origami.aircraft:run_20261222T052356Z:session_1 (run_20261222T052356Z)"
         ],
-        "share_of_source_pct": 7.1,
+        "share_of_source_pct": 6.7,
         "signal_in": "Delivered via i-sdk.mediation.unity3d.com",
         "signal_in_all": [
           "Delivered via i-sdk.mediation.unity3d.com"
@@ -587230,7 +587605,7 @@
         "sessions": [
           "kidadlens_f1:ange.apps.origami.aircraft:run_20261222T062158Z:session_1 (run_20261222T062158Z)"
         ],
-        "share_of_source_pct": 7.1,
+        "share_of_source_pct": 6.7,
         "signal_in": "Delivered via i-sdk.mediation.unity3d.com",
         "signal_in_all": [
           "Delivered via i-sdk.mediation.unity3d.com"
@@ -599434,6 +599809,84 @@
         ]
       },
       {
+        "app_ads_txt_entries": 0,
+        "app_ads_txt_url": "https://i.ytimg.com/app-ads.txt",
+        "avg_cpm_usd": null,
+        "capture_channels": [
+          "virtualized_in_game"
+        ],
+        "card_ids": [
+          "virt_256264c719d6"
+        ],
+        "cards_count": 1,
+        "chain_ids": [
+          "ch:virt_256264c719d6:com.AXgamesoft.TurbopropFS"
+        ],
+        "coppa_findings": [
+          {
+            "class": "C8_APPLOVIN_MISSING_AGE_RESTRICTED_SETTER",
+            "evidence_detail": "Android APK bundles AppLovin MAX with zero setIsAgeRestrictedUser references.",
+            "finding_id": "COPPA_android_com.AXgamesoft.TurbopropFS_C8_APPLOVIN_MISSING_AGE_RESTRICTED_SETTER",
+            "identifiers": [],
+            "platform": "android",
+            "statute_hook": "COPPA 16 CFR 312.2/312.5: persistent identifiers (GAID/AAID) are personal information; behavioral advertising to a known child-directed audience requires prior verifiable parental consent",
+            "store_age_band": "Everyone",
+            "tier": "deep_binary_il2cpp_xcprivacy_ast"
+          }
+        ],
+        "developer_domain": "i.ytimg.com",
+        "fault_classes": [
+          "false_or_missing_flag_by_app"
+        ],
+        "harm_groups": [
+          "finance"
+        ],
+        "icon": "img/apps/com.AXgamesoft.TurbopropFS.png",
+        "id": "app:android:com.AXgamesoft.TurbopropFS",
+        "is_painpoint": true,
+        "label": "Turboprop Flight Simulator",
+        "occurrences": 1,
+        "painpoint_badge": "KIDS’ FLAG OFF",
+        "painpoint_reasons": [
+          "Turboprop Flight Simulator (a toddler app rated Everyone) sent its Google ad requests with the kids’ safety flag turned OFF, opening the app to mature ads."
+        ],
+        "platform": "android",
+        "publisher": "AXgamesoft",
+        "receipts": [
+          "android_com.AXgamesoft.TurbopropFS.json"
+        ],
+        "role": "Kids’ App (ANDROID · Everyone)",
+        "sessions": [
+          "kidadlens_f9:com.AXgamesoft.TurbopropFS:session_1 (run_20261228T053142Z)"
+        ],
+        "signal_in": "Google Play toddler app (Everyone)",
+        "signal_in_all": [
+          "Google Play toddler app (Everyone)"
+        ],
+        "signal_out": "Kids’ safety flag sent OFF · tracking ID shared",
+        "signal_out_all": [
+          "Kids’ safety flag sent OFF · tracking ID shared"
+        ],
+        "signal_state": "painpoint",
+        "stage": 0,
+        "stage_key": "app",
+        "store_age_band": "Everyone",
+        "store_id": "com.AXgamesoft.TurbopropFS",
+        "subtitle": "AXgamesoft",
+        "telemetry_boundary": false,
+        "verified_chains": 25,
+        "wire_hosts": [
+          "googleads.g.doubleclick.net",
+          "pubads.g.doubleclick.net"
+        ],
+        "wire_signals": [
+          "Google Play toddler age band: Everyone",
+          "C3: lacks affirmative tfcd=1 / coppa=1 child-directed declaration",
+          "Google AdMob live capture session: 0/246 Google requests tagged tfcd=1",
+          "C2: persistent GAID observed on wire without parental consent"
+        ]
+      },
+      {
         "app_ads_txt_entries": 5969,
         "app_ads_txt_url": "https://flowgames.net/app-ads.txt",
         "avg_cpm_usd": 18.6756,
@@ -610723,6 +611176,7 @@
           "virt_18e2f75551e5",
           "virt_1a0df792209f",
           "virt_2460b4bf2317",
+          "virt_256264c719d6",
           "virt_27282b8df557",
           "virt_27a5ac32b2fa",
           "virt_28abaf63990d",
@@ -610767,7 +611221,7 @@
           "virt_f7ce520dc47d",
           "virt_fc7e33c3f9c8"
         ],
-        "cards_count": 49,
+        "cards_count": 50,
         "chain_ids": [
           "ch:virt_078af3afd827:com.EmergencyGames.CityFirefighterHeroes",
           "ch:virt_11a5b2e8e1d4:ange.apps.origami.aircraft",
@@ -610775,6 +611229,7 @@
           "ch:virt_18e2f75551e5:cm.gsmarena.school.minigames.teacher.simulator",
           "ch:virt_1a0df792209f:cm.gsmarena.school.minigames.teacher.simulator",
           "ch:virt_2460b4bf2317:cm.gsmarena.school.minigames.teacher.simulator",
+          "ch:virt_256264c719d6:com.AXgamesoft.TurbopropFS",
           "ch:virt_27282b8df557:and.lihuhu.woober",
           "ch:virt_27a5ac32b2fa:com.kiloo.subwaysurf",
           "ch:virt_28abaf63990d:cm.gsmarena.school.minigames.teacher.simulator",
@@ -610837,7 +611292,7 @@
         "id": "med:google_admob_sdk",
         "is_painpoint": true,
         "label": "Google AdMob SDK",
-        "occurrences": 57,
+        "occurrences": 58,
         "painpoint_badge": "FIREBASE IDs LEAKED",
         "painpoint_reasons": [
           "Google Mobile Ads SDK attached persistent Google segment IDs and Firebase Analytics IDs onto child-flagged (tfcd=1) requests."
@@ -610872,6 +611327,7 @@
           "Kids’ flag OFF from Origami weapons, paper schemes",
           "Kids’ flag OFF from Preschool Learning Games Kids",
           "Kids’ flag OFF from School Teacher Simulator Game",
+          "Kids’ flag OFF from Turboprop Flight Simulator",
           "Kids’ flag OFF from Woodber - Classic Number Game",
           "tfcd=1, tfua=1, npa=1 child flags ON"
         ],
@@ -614324,6 +614780,7 @@
         ],
         "card_ids": [
           "virt_11a5b2e8e1d4",
+          "virt_256264c719d6",
           "virt_292b55af8a48",
           "virt_2c9a41581bfe",
           "virt_32898f5f5cae",
@@ -614339,9 +614796,10 @@
           "virt_ddd4b0795a30",
           "virt_fc7e33c3f9c8"
         ],
-        "cards_count": 15,
+        "cards_count": 16,
         "chain_ids": [
           "ch:virt_11a5b2e8e1d4:ange.apps.origami.aircraft",
+          "ch:virt_256264c719d6:com.AXgamesoft.TurbopropFS",
           "ch:virt_292b55af8a48:ange.apps.origami.aircraft",
           "ch:virt_2c9a41581bfe:ange.apps.origami.aircraft",
           "ch:virt_32898f5f5cae:ange.apps.origami.aircraft",
@@ -614368,12 +614826,13 @@
         "id": "ex:unity_ads",
         "is_painpoint": false,
         "label": "Unity Ads",
-        "occurrences": 15,
+        "occurrences": 16,
         "painpoint_badge": "",
         "painpoint_reasons": [],
         "receipts": [
           "android_and.lihuhu.woober.json",
           "android_ange.apps.origami.aircraft.json",
+          "android_com.AXgamesoft.TurbopropFS.json",
           "android_com.kiloo.subwaysurf.json"
         ],
         "role": "Ad Exchange",
@@ -614381,7 +614840,8 @@
           "kidadlens_f0:com.kiloo.subwaysurf:run_20261123T042104Z:session_1 (run_20261123T042104Z)",
           "kidadlens_f1:ange.apps.origami.aircraft:run_20261222T062158Z:session_1 (run_20261222T062158Z)",
           "kidadlens_f2:ange.apps.origami.aircraft:run_20261222T052356Z:session_1 (run_20261222T052356Z)",
-          "kidadlens_f4:and.lihuhu.woober:run_20261204T131847Z:session_1 (run_20261204T131847Z)"
+          "kidadlens_f4:and.lihuhu.woober:run_20261204T131847Z:session_1 (run_20261204T131847Z)",
+          "kidadlens_f9:com.AXgamesoft.TurbopropFS:session_1 (run_20261228T053142Z)"
         ],
         "signal_in": "Kids’ flag OFF · INT_Non_COPPA_Bidding",
         "signal_in_all": [
@@ -614392,6 +614852,7 @@
         "signal_out_all": [
           "Filled Binance (Crypto Trading) via i-sdk.mediation.unity3d.com",
           "Filled FreeCash (High-Risk Finance) via cdn-creatives-cf-prd.acquire.unity3dusercontent.com",
+          "Filled PlayWell (High-Risk Finance) via cdn-creatives-cf-prd.acquire.unity3dusercontent.com",
           "Filled SpinQuest (Sweepstakes Casino) via disk.akamaized.net"
         ],
         "signal_state": "downstream_tainted",
@@ -619768,6 +620229,7 @@
         ],
         "card_ids": [
           "virt_11a5b2e8e1d4",
+          "virt_256264c719d6",
           "virt_292b55af8a48",
           "virt_2c9a41581bfe",
           "virt_32898f5f5cae",
@@ -619782,9 +620244,10 @@
           "virt_ddd4b0795a30",
           "virt_fc7e33c3f9c8"
         ],
-        "cards_count": 14,
+        "cards_count": 15,
         "chain_ids": [
           "ch:virt_11a5b2e8e1d4:ange.apps.origami.aircraft",
+          "ch:virt_256264c719d6:com.AXgamesoft.TurbopropFS",
           "ch:virt_292b55af8a48:ange.apps.origami.aircraft",
           "ch:virt_2c9a41581bfe:ange.apps.origami.aircraft",
           "ch:virt_32898f5f5cae:ange.apps.origami.aircraft",
@@ -619808,18 +620271,20 @@
         "id": "dsp:direct_unity_ads",
         "is_painpoint": false,
         "label": "Unity Ads Direct / S2S",
-        "occurrences": 14,
+        "occurrences": 15,
         "painpoint_badge": "",
         "painpoint_reasons": [],
         "receipts": [
           "android_and.lihuhu.woober.json",
-          "android_ange.apps.origami.aircraft.json"
+          "android_ange.apps.origami.aircraft.json",
+          "android_com.AXgamesoft.TurbopropFS.json"
         ],
         "role": "Hidden Auction (S2S)",
         "sessions": [
           "kidadlens_f1:ange.apps.origami.aircraft:run_20261222T062158Z:session_1 (run_20261222T062158Z)",
           "kidadlens_f2:ange.apps.origami.aircraft:run_20261222T052356Z:session_1 (run_20261222T052356Z)",
-          "kidadlens_f4:and.lihuhu.woober:run_20261204T131847Z:session_1 (run_20261204T131847Z)"
+          "kidadlens_f4:and.lihuhu.woober:run_20261204T131847Z:session_1 (run_20261204T131847Z)",
+          "kidadlens_f9:com.AXgamesoft.TurbopropFS:session_1 (run_20261228T053142Z)"
         ],
         "signal_in": "Google server-side auction",
         "signal_in_all": [
@@ -660659,6 +661124,71 @@
         ]
       },
       {
+        "adomain": "",
+        "avg_cpm_usd": null,
+        "brand": "PlayWell",
+        "capture_channel": "virtualized_in_game",
+        "capture_channels": [
+          "virtualized_in_game"
+        ],
+        "card_id": "virt_256264c719d6",
+        "card_ids": [
+          "virt_256264c719d6"
+        ],
+        "cards_count": 1,
+        "category_id": "A12_crypto_financial",
+        "category_label": "High-Risk Finance",
+        "chain_ids": [
+          "ch:virt_256264c719d6:com.AXgamesoft.TurbopropFS"
+        ],
+        "fault_classes": [
+          "false_or_missing_flag_by_app"
+        ],
+        "findings_anchor": "index.html#card-virt_256264c719d6",
+        "harm_group": "finance",
+        "harm_group_label": "Loans & Crypto",
+        "harm_groups": [
+          "finance"
+        ],
+        "headline": "PlayWell (18+ High-Risk Finance) in Turboprop Flight Simulator",
+        "id": "cr:virt_256264c719d6",
+        "image_path": "img/creatives/256264c719d63e5c6f6e642724767468ed3b8f28bf25026c0f070e811d2182ea.jpg",
+        "is_painpoint": false,
+        "label": "PlayWell",
+        "occurrences": 1,
+        "painpoint_badge": "",
+        "painpoint_reasons": [],
+        "provenance_label": "In-Game Capture",
+        "receipts": [
+          "android_com.AXgamesoft.TurbopropFS.json"
+        ],
+        "role": "High-Risk Finance",
+        "sessions": [
+          "kidadlens_f9:com.AXgamesoft.TurbopropFS:session_1 (run_20261228T053142Z)"
+        ],
+        "sha256": "256264c719d63e5c6f6e642724767468ed3b8f28bf25026c0f070e811d2182ea",
+        "signal_in": "Served by Google AdMob",
+        "signal_in_all": [
+          "Served by Google AdMob"
+        ],
+        "signal_out": "Captured on-screen inside Turboprop Flight Simulator (Everyone)",
+        "signal_out_all": [
+          "Captured on-screen inside Turboprop Flight Simulator (Everyone)"
+        ],
+        "signal_state": "downstream_tainted",
+        "stage": 4,
+        "stage_key": "creative",
+        "subtitle": "In-Game Capture",
+        "telemetry_boundary": false,
+        "wire_hosts": [
+          "cdn-creatives-cf-prd.acquire.unity3dusercontent.com"
+        ],
+        "wire_signals": [
+          "Creative SHA-256: 256264c719d63e5c...",
+          "Category: High-Risk Finance"
+        ]
+      },
+      {
         "adomain": "poly-casino.com",
         "avg_cpm_usd": 0.1736,
         "brand": "Poly Casino",
@@ -664908,6 +665438,7 @@
         "Preschool Learning Games Kids",
         "School Teacher Simulator Game",
         "Subway Surfers",
+        "Turboprop Flight Simulator",
         "Woodber - Classic Number Game"
       ],
       "false_flag_and_mediation_override": [
@@ -664924,6 +665455,7 @@
         "Preschool Learning Games Kids",
         "School Teacher Simulator Game",
         "Subway Surfers",
+        "Turboprop Flight Simulator",
         "Woodber - Classic Number Game"
       ],
       "ignored_by_exchange_dsp": [
@@ -664994,30 +665526,30 @@
     },
     "applovin_replay_bodies_parsed": 302,
     "apps_by_fault": {
-      "any_flag_off_by_app": 11,
+      "any_flag_off_by_app": 12,
       "false_flag_and_mediation_override": 1,
-      "false_or_missing_flag_by_app": 11,
+      "false_or_missing_flag_by_app": 12,
       "ignored_by_exchange_dsp": 63
     },
     "chains_by_fault": {
       "false_flag_and_mediation_override": 16,
-      "false_or_missing_flag_by_app": 56,
+      "false_or_missing_flag_by_app": 57,
       "ignored_by_exchange_dsp": 2033
     },
-    "confirmed_cards": 609,
-    "confirmed_chains": 2105,
-    "distinct_apps": 74,
-    "distinct_creatives": 609,
+    "confirmed_cards": 610,
+    "confirmed_chains": 2106,
+    "distinct_apps": 75,
+    "distinct_creatives": 610,
     "distinct_dsps": 13,
     "distinct_exchanges": 5,
     "distinct_mediations": 3,
     "occurrences_by_fault": {
       "false_flag_and_mediation_override": 241,
-      "false_or_missing_flag_by_app": 57,
+      "false_or_missing_flag_by_app": 58,
       "ignored_by_exchange_dsp": 221015
     },
-    "painpoint_edges": 29,
-    "painpoint_nodes": 28,
+    "painpoint_edges": 30,
+    "painpoint_nodes": 29,
     "supply_chain_summary": {
       "app_ads_txt_verified_chains": 2104,
       "direct_authorized_chains": 2089,
@@ -665026,13 +665558,13 @@
       "literal_schain_on_wire_chains": 0,
       "phantom_seller_chains": 342,
       "resolved_buyer_chains": 2034,
-      "s2s_opaque_buyer_chains": 71,
+      "s2s_opaque_buyer_chains": 72,
       "sellers_json_verified_chains": 1748,
       "supply_index_apps_total": 1039,
       "supply_index_exchanges_total": 15,
       "supply_index_phantom_anomalies_total": 4310,
       "third_party_dsp_chains": 1958,
-      "total_chains": 2105,
+      "total_chains": 2106,
       "unique_cdn_hosts": 23,
       "unique_tracker_hosts": 8,
       "unique_verified_seller_entities": 36,
@@ -665077,11 +665609,11 @@
       "wire_hop_index_flows_scanned": 599678,
       "wire_hop_index_replays_scanned": 550,
       "wire_hop_tokens_resolved_chains": 615,
-      "wire_schain_scanned_chains": 2105
+      "wire_schain_scanned_chains": 2106
     },
-    "total_edges": 710,
-    "total_nodes": 708,
-    "total_occurrences": 221313
+    "total_edges": 712,
+    "total_nodes": 710,
+    "total_occurrences": 221314
   },
   "supply_chain_schema": "kidadlens-ad-schain/1"
 }
