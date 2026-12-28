@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-social-feed/1",
-  "generated_utc": "2026-12-28T20:11:03Z",
+  "generated_utc": "2026-12-28T22:11:58Z",
   "platforms": [
     {
       "id": "tiktok",
@@ -18,15 +18,15 @@
     }
   ],
   "summary": {
-    "ads_seen": 35,
+    "ads_seen": 36,
     "replay_fills": 0,
-    "unique_advertisers": 23,
+    "unique_advertisers": 24,
     "categories": 3,
     "code_findings": 2,
     "alcohol_ads": 4,
     "gambling_ads": 1,
     "other_restricted_ads": 0,
-    "baseline_ads": 30,
+    "baseline_ads": 31,
     "flagged_harm_ads": 5
   },
   "cards": [
@@ -101,6 +101,21 @@
       "image_path": "img/social/43485b6f0670a5b88a0c8246fbd291f0a69628df1eb6c33ba0ad64daf2d5750c.jpg",
       "tier": "social:account-natural",
       "seen_at": "2026-12-25T03:19:36+00:00",
+      "apps": [
+        "Instagram"
+      ]
+    },
+    {
+      "card_id": "soccard_d1da8d90fefa30",
+      "platform": "instagram",
+      "brand": "808sandmixtapes",
+      "display_brand": "808sandmixtapes",
+      "caption": "Observed promotion for 808sandmixtapes on our adult (21+) Instagram research account.",
+      "category_id": "other",
+      "is_harm_restricted": false,
+      "image_path": "img/social/d1da8d90fefa30d728a02ecdb071c2ad5da3443ddbe1b8dad28b8e1418fbb9d5.jpg",
+      "tier": "social:account-natural",
+      "seen_at": "2026-12-28T20:10:59+00:00",
       "apps": [
         "Instagram"
       ]
@@ -585,12 +600,12 @@
     {
       "platform": "both",
       "surface": "reproduced ad calls",
-      "statement": "No duplicated ad calls have been reproduced yet from 125 lab-account sessions and 27,110 network flows scanned so far. Any future row will read 'reproduced request, not a child impression'."
+      "statement": "No duplicated ad calls have been reproduced yet from 126 lab-account sessions and 27,362 network flows scanned so far. Any future row will read 'reproduced request, not a child impression'."
     }
   ],
   "labels": {
     "eyebrow": "Social Platform Ad Safety · Lab Research Account",
-    "account_note": "Observed on one adult-registered (21+) CU Boulder researcher account on Instagram (a 13+ platform) — showing what paid alcohol promotions look like inside mainstream sports Stories if a child shares a parent’s feed or enters an adult birth year. No child account or device was used, encrypted app traffic hid most ad payloads (limiting readable captures to n = 35), and nothing here joins the kids’ app exhibits.",
+    "account_note": "Observed on one adult-registered (21+) CU Boulder researcher account on Instagram (a 13+ platform) — showing what paid alcohol promotions look like inside mainstream sports Stories if a child shares a parent’s feed or enters an adult birth year. No child account or device was used, encrypted app traffic hid most ad payloads (limiting readable captures to n = 36), and nothing here joins the kids’ app exhibits.",
     "status_in_progress": "instrumentation in progress",
     "account_label": "CU Boulder lab research account",
     "tiers": {
@@ -609,7 +624,7 @@
     "platforms_heading": "Platforms under lab study",
     "chart_eyebrow": "Aggregate only",
     "chart_title": "Ad categories observed on the adult (21+) Instagram lab account",
-    "chart_headline": "5 age-restricted ads (Alcohol, Gambling & betting) and 30 general-audience baseline ads observed on our adult (21+) lab account on Instagram (a 13+ app) (n = 35; small-sample descriptive snapshot, not population-representative).",
+    "chart_headline": "5 age-restricted ads (Alcohol, Gambling & betting) and 31 general-audience baseline ads observed on our adult (21+) lab account on Instagram (a 13+ app) (n = 36; small-sample descriptive snapshot, not population-representative).",
     "chart_source": "Source: KidAdLens, University of Colorado Boulder (CMDI / APRD) · Lab research account observations.",
     "chart_footer": "Source: KidAdLens, University of Colorado Boulder (CMDI / APRD) · Observation window: Dec 2026 · Adult-registered (21+) lab account on 13+ Instagram · No individual impression data.",
     "cards_heading": "Ads observed on the adult (21+) Instagram lab account",
@@ -623,12 +638,12 @@
   },
   "sources": {
     "coverage": {
-      "sessions": 125,
-      "flows_scanned": 27110,
-      "frames_captured": 4376,
-      "frames_vlm_screened": 4148,
-      "clips_captured": 259,
-      "tls_pinned_rejects": 1266,
+      "sessions": 126,
+      "flows_scanned": 27362,
+      "frames_captured": 4423,
+      "frames_vlm_screened": 4195,
+      "clips_captured": 262,
+      "tls_pinned_rejects": 1268,
       "ui_sponsored_cues": 35,
       "by_platform": {
         "tiktok": {
@@ -641,12 +656,12 @@
           "ui_sponsored_cues": 0
         },
         "instagram": {
-          "sessions": 125,
-          "flows_scanned": 27110,
-          "frames_captured": 4376,
-          "frames_vlm_screened": 4148,
-          "clips_captured": 259,
-          "tls_pinned_rejects": 1266,
+          "sessions": 126,
+          "flows_scanned": 27362,
+          "frames_captured": 4423,
+          "frames_vlm_screened": 4195,
+          "clips_captured": 262,
+          "tls_pinned_rejects": 1268,
           "ui_sponsored_cues": 35
         }
       }

@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-known-issues/1",
-  "generated_utc": "2026-12-28T20:17:20Z",
+  "generated_utc": "2026-12-28T22:20:12Z",
   "public_base_url": "https://chrisjvargo.com/kidadlens",
   "source_schemas": {
     "vendor_forensics": "kidadlens-vendor-forensics-public/1",
@@ -43332,7 +43332,7 @@
       "scope": "deep_frontier_lakehouse_telemetry",
       "scope_label": "Deep Frontier Lakehouse · Identity, CPA GPC & Dark-Pattern UX",
       "title": "Inside the Shadow Ad Stack: Fake Identity IDs, Ignored Opt-Outs, and Dark Patterns",
-      "short_summary": "Across 7,920,832 network transactions (114,431 probes, keeping mobile in-app strictly separate from web), KidAdLens measured 60,513 unauthenticated person-level EIDs, 166 of 470 paired sites ignoring Colorado Privacy Act GPC opt-outs, 4,723 stacked in-app ad frames, and 282,129 offshore transactions across 47 countries.",
+      "short_summary": "Across 7,932,926 network transactions (114,832 probes, keeping mobile in-app strictly separate from web), KidAdLens measured 60,513 unauthenticated person-level EIDs, 166 of 471 paired sites ignoring Colorado Privacy Act GPC opt-outs, 4,733 stacked in-app ad frames, and 282,405 offshore transactions across 47 countries.",
       "primary_vendor": "Shadow Identity Graph (Optable/MediaWallah/UID2) · AdTech SDKs",
       "buyer_dsps": [
         "yahoo.com",
@@ -43435,11 +43435,11 @@
         }
       ],
       "key_metrics": {
-        "lakehouse_transactions": "7,920,832 across 114,431 scans",
+        "lakehouse_transactions": "7,932,926 across 114,832 scans",
         "person_level_eids": "60,513 hits (44,592 inferred mm=5)",
-        "colorado_gpc_defiance": "166/470 ignored (Wilcoxon p < 1e-10)",
-        "in_app_stacked_ads": "4,723 verified frames · 2,726 close-button audits",
-        "offshore_transactions": "282,129 (3.57%) across 47 countries"
+        "colorado_gpc_defiance": "166/471 ignored (Wilcoxon p < 1e-10)",
+        "in_app_stacked_ads": "4,733 verified frames · 2,737 close-button audits",
+        "offshore_transactions": "282,405 (3.57%) across 47 countries"
       },
       "card_count": 12,
       "chain_count": 1431,
