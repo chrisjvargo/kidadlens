@@ -1,13 +1,13 @@
 {
   "schema": "kidadlens-podcasts-feed/1",
   "isolation": "kids_podcasts_dai_only",
-  "generated_utc": "2026-12-29T16:11:03Z",
+  "generated_utc": "2026-12-29T18:10:48Z",
   "summary": {
     "shows_cataloged": 416,
     "direct_kids_shows": 174,
     "direct_kids_shows_audited": 171,
-    "direct_kids_ads_verified": 234,
-    "direct_kids_high_harm_ads": 3,
+    "direct_kids_ads_verified": 237,
+    "direct_kids_high_harm_ads": 4,
     "direct_kids_splices_confirmed": 20,
     "family_co_listen_shows": 242,
     "co_listen_shows_audited": 241,
@@ -16,52 +16,52 @@
     "co_listen_splices_confirmed": 63,
     "shows_with_splices": 83,
     "shows_audited": 412,
-    "episodes_pulled": 1422,
-    "episodes_transcribed": 1422,
+    "episodes_pulled": 1429,
+    "episodes_transcribed": 1429,
     "dai_vendors_seen": 23,
     "tracker_vendors_seen": 9,
     "paired_splices_confirmed": 129,
-    "ads_verified": 1323,
-    "high_harm_ads": 48,
+    "ads_verified": 1326,
+    "high_harm_ads": 49,
     "unique_advertisers": 526,
     "high_harm_by_category": {
       "gambling": 22,
-      "pharma": 12,
+      "pharma": 13,
       "alcohol": 10,
       "tobacco_nicotine": 2,
       "mature": 2
     },
     "direct_kids_by_tier": {
-      "child_or_family": 174,
-      "routine_adult": 57,
-      "high_harm_adult": 3
+      "child_or_family": 175,
+      "routine_adult": 58,
+      "high_harm_adult": 4
     },
     "ads_txt_verified_publishers": 63
   },
   "dai_breakdown": [
     {
       "vendor": "Megaphone (Spotify)",
-      "pull_count": 433,
+      "pull_count": 434,
       "show_count": 130,
-      "share_pct": 30.5
+      "share_pct": 30.4
     },
     {
       "vendor": "Simplecast (SiriusXM)",
-      "pull_count": 216,
+      "pull_count": 218,
       "show_count": 61,
-      "share_pct": 15.2
+      "share_pct": 15.3
     },
     {
       "vendor": "Anchor / Spotify",
-      "pull_count": 164,
+      "pull_count": 166,
       "show_count": 51,
-      "share_pct": 11.5
+      "share_pct": 11.6
     },
     {
       "vendor": "ART19 (Amazon/Wondery)",
       "pull_count": 119,
       "show_count": 36,
-      "share_pct": 8.4
+      "share_pct": 8.3
     },
     {
       "vendor": "Omny / Triton Digital",
@@ -83,15 +83,15 @@
     },
     {
       "vendor": "Spreaker / iHeart",
-      "pull_count": 46,
+      "pull_count": 48,
       "show_count": 10,
-      "share_pct": 3.2
+      "share_pct": 3.4
     },
     {
       "vendor": "Buzzsprout",
-      "pull_count": 43,
+      "pull_count": 45,
       "show_count": 12,
-      "share_pct": 3.0
+      "share_pct": 3.1
     },
     {
       "vendor": "PRX / Dovetail",
@@ -106,24 +106,24 @@
       "share_pct": 2.0
     },
     {
-      "vendor": "Acast",
-      "pull_count": 27,
-      "show_count": 10,
-      "share_pct": 1.9
+      "vendor": "NPR",
+      "pull_count": 28,
+      "show_count": 5,
+      "share_pct": 2.0
     }
   ],
   "tracker_breakdown": [
     {
       "tracker": "Podtrac",
-      "pull_count": 595
+      "pull_count": 600
     },
     {
       "tracker": "Podscribe",
-      "pull_count": 510
+      "pull_count": 511
     },
     {
       "tracker": "Magellan AI",
-      "pull_count": 384
+      "pull_count": 385
     },
     {
       "tracker": "Podsights (Spotify)",
@@ -131,11 +131,11 @@
     },
     {
       "tracker": "Swap.fm",
-      "pull_count": 173
+      "pull_count": 174
     },
     {
       "tracker": "Claritas",
-      "pull_count": 104
+      "pull_count": 105
     },
     {
       "tracker": "OP3",
@@ -147,7 +147,7 @@
     },
     {
       "tracker": "Prefix.up",
-      "pull_count": 6
+      "pull_count": 7
     }
   ],
   "cards": [
@@ -2720,6 +2720,58 @@
       "dynamic_splice_confirmed": false,
       "audio_clip_path": "audio/podcasts/39cf9ead980e7c6341b529063309452de8836bb0a34b88e347314514620996b2.mp3",
       "audio_clip_sha256": "39cf9ead980e7c6341b529063309452de8836bb0a34b88e347314514620996b2",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_f2f467ab1df971",
+      "observed_utc": "2026-12-29T16:24:42Z",
+      "show_id": "apple:1896805104",
+      "show_name": "Bobbsey Twins on the Deep Blue Sea",
+      "artist": "Laura Lee Hope",
+      "audience_tier": "direct_kids",
+      "apple_chart_rank": null,
+      "primary_genre": "Books",
+      "episode_title": "Story of a Lamb on Wheels-Laura Lee Hope",
+      "slot": "pre_roll",
+      "start_s": 0,
+      "end_s": 30,
+      "advertiser": "Orderly Meds",
+      "product_or_service": "Telehealth service for GLP-1 weight loss medications",
+      "ad_type": "dai_commercial",
+      "category": "pharma_telehealth",
+      "category_label": "Pharma & Telehealth",
+      "child_appropriateness": "high_harm_adult",
+      "appropriateness_label": "High-Harm Adult Product",
+      "promo_code": "",
+      "url_mentioned": "orderly meds dot com",
+      "confidence": 1.0,
+      "evidence_quote": "Like orderly meds.com with fifty percent off your first two orders and personalized support along the way",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Spreaker / iHeart"
+      ],
+      "tracker_vendors": [
+        "Podtrac"
+      ],
+      "hop_hosts": [
+        "dts.podtrac.com",
+        "api.spreaker.com",
+        "d1bxy2pveef3fq.cloudfront.net",
+        "d1bxy2pveef3fq.cloudfront.net"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/44eff42ccbd375e1384fae32be3021151c29d2f4efa3c51004734dc6b32e0586.mp3",
+      "audio_clip_sha256": "44eff42ccbd375e1384fae32be3021151c29d2f4efa3c51004734dc6b32e0586",
       "audio_clip_duration_s": 30,
       "egress_geo": "Colorado residential"
     },
@@ -24367,6 +24419,58 @@
       "dynamic_splice_confirmed": false,
       "audio_clip_path": "audio/podcasts/79e1fbe80598d64d0439b03e74509516d18a582b3409623a51bba565b1c2b7df.mp3",
       "audio_clip_sha256": "79e1fbe80598d64d0439b03e74509516d18a582b3409623a51bba565b1c2b7df",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_8b2e3e523a8208",
+      "observed_utc": "2026-12-29T16:24:42Z",
+      "show_id": "apple:1896805104",
+      "show_name": "Bobbsey Twins on the Deep Blue Sea",
+      "artist": "Laura Lee Hope",
+      "audience_tier": "direct_kids",
+      "apple_chart_rank": null,
+      "primary_genre": "Books",
+      "episode_title": "Story of a Lamb on Wheels-Laura Lee Hope",
+      "slot": "mid_roll",
+      "start_s": 60,
+      "end_s": 90,
+      "advertiser": "Amazon",
+      "product_or_service": "Hourly employment with health care, skills training, and apprenticeships",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "adult_general",
+      "appropriateness_label": "Parent / Adult Sponsor (Non-Restricted)",
+      "promo_code": "",
+      "url_mentioned": "aboutamazon.com",
+      "confidence": 0.95,
+      "evidence_quote": "All across America, hourly Amazon employees earn an average of over $23 an hour",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Spreaker / iHeart"
+      ],
+      "tracker_vendors": [
+        "Podtrac"
+      ],
+      "hop_hosts": [
+        "dts.podtrac.com",
+        "api.spreaker.com",
+        "d1bxy2pveef3fq.cloudfront.net",
+        "d1bxy2pveef3fq.cloudfront.net"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/1aaade90553b0819aadede508c4ae004215cc8b65e89bd581416c7462258c437.mp3",
+      "audio_clip_sha256": "1aaade90553b0819aadede508c4ae004215cc8b65e89bd581416c7462258c437",
       "audio_clip_duration_s": 30,
       "egress_geo": "Colorado residential"
     },
@@ -69761,6 +69865,58 @@
       "audio_clip_sha256": "f59295461f73abd055c059f51b3917532c44519511d92b2906d27259d02c277f",
       "audio_clip_duration_s": 30,
       "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_1e2f2ded0d43eb",
+      "observed_utc": "2026-12-29T16:24:42Z",
+      "show_id": "apple:1896805104",
+      "show_name": "Bobbsey Twins on the Deep Blue Sea",
+      "artist": "Laura Lee Hope",
+      "audience_tier": "direct_kids",
+      "apple_chart_rank": null,
+      "primary_genre": "Books",
+      "episode_title": "Story of a Lamb on Wheels-Laura Lee Hope",
+      "slot": "pre_roll",
+      "start_s": 30,
+      "end_s": 60,
+      "advertiser": "Kroger",
+      "product_or_service": "Grocery delivery service",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "",
+      "confidence": 0.95,
+      "evidence_quote": "With Kroger Delivery proudly serving King Supers, your holiday favorites are just a few clicks away.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Spreaker / iHeart"
+      ],
+      "tracker_vendors": [
+        "Podtrac"
+      ],
+      "hop_hosts": [
+        "dts.podtrac.com",
+        "api.spreaker.com",
+        "d1bxy2pveef3fq.cloudfront.net",
+        "d1bxy2pveef3fq.cloudfront.net"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/88714b4eaf909515831ea90e91355a36d85e059a6f20ff2f117d1f6301ee2dc0.mp3",
+      "audio_clip_sha256": "88714b4eaf909515831ea90e91355a36d85e059a6f20ff2f117d1f6301ee2dc0",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
     }
   ],
   "shows_ledger": [
@@ -70060,6 +70216,30 @@
       "ads_verified_count": 26,
       "high_harm_count": 1,
       "last_pulled_utc": "2026-12-29T13:27:08Z",
+      "status": "audited"
+    },
+    {
+      "show_id": "apple:1896805104",
+      "apple_chart_rank": null,
+      "name": "Bobbsey Twins on the Deep Blue Sea",
+      "artist": "Laura Lee Hope",
+      "audience_tier": "direct_kids",
+      "primary_genre": "Books",
+      "feed_host": "www.spreaker.com",
+      "pulls_count": 10,
+      "episodes_transcribed": 10,
+      "dai_vendors": [
+        "Spreaker / iHeart"
+      ],
+      "tracker_vendors": [
+        "Podtrac"
+      ],
+      "hop_count_max": 4,
+      "dynamic_splice_confirmed": false,
+      "ads_txt_found": true,
+      "ads_verified_count": 19,
+      "high_harm_count": 1,
+      "last_pulled_utc": "2026-12-29T16:24:42Z",
       "status": "audited"
     },
     {
@@ -70670,30 +70850,6 @@
       "ads_verified_count": 17,
       "high_harm_count": 0,
       "last_pulled_utc": "2026-12-27T07:22:32Z",
-      "status": "audited"
-    },
-    {
-      "show_id": "apple:1896805104",
-      "apple_chart_rank": null,
-      "name": "Bobbsey Twins on the Deep Blue Sea",
-      "artist": "Laura Lee Hope",
-      "audience_tier": "direct_kids",
-      "primary_genre": "Books",
-      "feed_host": "www.spreaker.com",
-      "pulls_count": 8,
-      "episodes_transcribed": 8,
-      "dai_vendors": [
-        "Spreaker / iHeart"
-      ],
-      "tracker_vendors": [
-        "Podtrac"
-      ],
-      "hop_count_max": 4,
-      "dynamic_splice_confirmed": false,
-      "ads_txt_found": true,
-      "ads_verified_count": 16,
-      "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-28T19:25:23Z",
       "status": "audited"
     },
     {
@@ -73856,8 +74012,8 @@
       "audience_tier": "direct_kids",
       "primary_genre": "Stories for Kids",
       "feed_host": "feeds.megaphone.fm",
-      "pulls_count": 3,
-      "episodes_transcribed": 3,
+      "pulls_count": 4,
+      "episodes_transcribed": 4,
       "dai_vendors": [
         "Megaphone (Spotify)"
       ],
@@ -73874,7 +74030,7 @@
       "ads_txt_found": false,
       "ads_verified_count": 3,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-24T04:23:15Z",
+      "last_pulled_utc": "2026-12-29T16:23:26Z",
       "status": "audited"
     },
     {
@@ -75515,8 +75671,8 @@
       "audience_tier": "direct_kids",
       "primary_genre": "Kids & Family",
       "feed_host": "rss.buzzsprout.com",
-      "pulls_count": 7,
-      "episodes_transcribed": 7,
+      "pulls_count": 8,
+      "episodes_transcribed": 8,
       "dai_vendors": [
         "Buzzsprout"
       ],
@@ -75526,7 +75682,7 @@
       "ads_txt_found": true,
       "ads_verified_count": 1,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-28T19:23:46Z",
+      "last_pulled_utc": "2026-12-29T16:23:24Z",
       "status": "audited"
     },
     {
@@ -75754,8 +75910,8 @@
       "audience_tier": "family_co_listen",
       "primary_genre": "Daily News",
       "feed_host": "feeds.npr.org",
-      "pulls_count": 6,
-      "episodes_transcribed": 6,
+      "pulls_count": 8,
+      "episodes_transcribed": 8,
       "dai_vendors": [
         "NPR",
         "Anchor / Spotify",
@@ -75769,7 +75925,7 @@
       "ads_txt_found": false,
       "ads_verified_count": 1,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-28T16:26:35Z",
+      "last_pulled_utc": "2026-12-29T16:23:36Z",
       "status": "audited"
     },
     {
@@ -77699,8 +77855,8 @@
       "audience_tier": "direct_kids",
       "primary_genre": "Kids & Family",
       "feed_host": "rss.buzzsprout.com",
-      "pulls_count": 7,
-      "episodes_transcribed": 7,
+      "pulls_count": 8,
+      "episodes_transcribed": 8,
       "dai_vendors": [
         "Buzzsprout"
       ],
@@ -77710,7 +77866,7 @@
       "ads_txt_found": false,
       "ads_verified_count": 0,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-28T19:23:35Z",
+      "last_pulled_utc": "2026-12-29T16:23:19Z",
       "status": "audited"
     },
     {
@@ -79750,9 +79906,9 @@
     "scope_note": "KidAdLens audits ranked US Kids & Family podcasts as a strictly isolated third measurement plane. Episodes are pulled over Colorado residential egress, tracing every HTTP redirect hop, DAI server, measurement prefix tracker, and publisher ads.txt file. Audio is transcribed on CPU (Parakeet TDT) and verified on open-weights Dual-GPU models. Nothing here mixes with mobile kids’ app seals or 13+ social captures.",
     "chart_eyebrow": "Podcast Ad-Tech Supply Chain",
     "chart_title": "Dynamic Ad Insertion (DAI) & hosting servers observed across kids’ podcast pulls",
-    "chart_sub": "Share of 1422 Colorado episode pulls routed through each DAI or hosting vendor. 129 episodes showed cryptographic byte differences on immediate paired re-pulls, proving server-side dynamic ad insertion.",
+    "chart_sub": "Share of 1429 Colorado episode pulls routed through each DAI or hosting vendor. 129 episodes showed cryptographic byte differences on immediate paired re-pulls, proving server-side dynamic ad insertion.",
     "chart_footer": "Source: KidAdLens CU Boulder Kids’ Podcasts DAI Audit (Colorado residential egress). Observed HTTP redirect hops & audio pulls only — no individual listener data.",
-    "cards_empty": "No corroborated commercial audio ad clips have cleared the >=2-plane gate across 412 audited shows and 1422 Colorado residential episode pulls (1422 transcribed) yet. DAI vendor chains, redirect hops, and paired dynamic-splice proofs are published in the ledger below.",
+    "cards_empty": "No corroborated commercial audio ad clips have cleared the >=2-plane gate across 412 audited shows and 1429 Colorado residential episode pulls (1429 transcribed) yet. DAI vendor chains, redirect hops, and paired dynamic-splice proofs are published in the ledger below.",
     "zeros_note": "Measured zeros are published explicitly with exact denominators. DAI rotates creatives dynamically across time and geography."
   }
 }
