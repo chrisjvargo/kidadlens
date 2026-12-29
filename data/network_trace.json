@@ -77608,6 +77608,269 @@
     },
     {
       "app": {
+        "app_title": "Vita Mahjong",
+        "icon": "",
+        "platform": "ios",
+        "publisher": "Vita Studio",
+        "store_age_band": "4+",
+        "store_id": "com.vitastudio.mahjong"
+      },
+      "blame_edge_ids": [
+        "e:med:applovin_max__ex:applovin_exchange",
+        "e:ex:applovin_exchange__dsp:applovin_direct"
+      ],
+      "blame_node_ids": [
+        "med:applovin_max",
+        "ex:applovin_exchange",
+        "dsp:applovin_direct"
+      ],
+      "brand": "Play To Win Casino",
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_c4e8c895e2f2",
+      "category_id": "A2_casino_gaming",
+      "category_label": "Online Casino",
+      "chain_id": "ch:prog_c4e8c895e2f2:com.vitastudio.mahjong",
+      "edge_ids": [
+        "e:app:ios:com.vitastudio.mahjong__med:applovin_max",
+        "e:med:applovin_max__ex:applovin_exchange",
+        "e:ex:applovin_exchange__dsp:applovin_direct",
+        "e:dsp:applovin_direct__cr:prog_c4e8c895e2f2"
+      ],
+      "evidence": {
+        "coppa_finding_classes": [
+          "C7_IL2CPP_AD_SDK_ZERO_COPPA_SETTERS",
+          "C8_APPLOVIN_MISSING_AGE_RESTRICTED_SETTER"
+        ],
+        "findings_anchor": "index.html#card-prog_c4e8c895e2f2",
+        "run_id": "",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "fault_class": "ignored_by_exchange_dsp",
+      "fault_label": "AppLovin SDK v13 Safety-Switch Trap · Open Exchange Auction",
+      "harm_group": "gambling",
+      "harm_group_label": "Gambling & Casino",
+      "headline": "Play To Win Casino (21+ Online Casino) in ArtWorkout: Learn How to Draw, Amaze GO!™, and 2 more",
+      "hops": [
+        {
+          "label": "Vita Mahjong",
+          "node_id": "app:ios:com.vitastudio.mahjong",
+          "signal_in": "App Store 4+ kids’ listing",
+          "signal_out": "Ships AppLovin SDK v13 (child-flag setter deleted)",
+          "stage": 0,
+          "status": "downstream_tainted",
+          "wire_evidence": [
+            "App Store age rating: 4+",
+            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
+            "app-ads.txt verified (https://vitastudio.ai/app-ads.txt, 14,235 lines)"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com"
+          ]
+        },
+        {
+          "label": "AppLovin MAX",
+          "node_id": "med:applovin_max",
+          "painpoint_badge": "SDK v13 SWITCH REMOVED",
+          "painpoint_reason": "AppLovin SDK v13 (found in 34/34 audited iOS apps including Vita Mahjong) deleted the setIsAgeRestrictedUser setter, preventing apps from sending aru=true.",
+          "signal_in": "Kids’ app request from Vita Mahjong (4+)",
+          "signal_out": "No aru=true switch in SDK v13 — routed to open auction",
+          "stage": 1,
+          "status": "painpoint",
+          "wire_evidence": [
+            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
+            "Waterfall: Default Waterfall, LAT · Ad Unit: 22f5d673c261f1d9",
+            "settings.icd=true is a server response constant (304/304 probes incl. 49/49 adult aru=false), not a client COPPA signal"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com/1.0/mediate"
+          ]
+        },
+        {
+          "label": "AppLovin Exchange",
+          "node_id": "ex:applovin_exchange",
+          "painpoint_badge": "NO 4+ / <13 GATING",
+          "painpoint_reason": "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned Vita Mahjong to AppLovin Direct (Axon) for Play To Win Casino (Online Casino).",
+          "signal_in": "Omitted aru · App Store ID known via StoreKit",
+          "signal_out": "NO 4+/<13 GATING — sold slot to AppLovin Direct (Axon) for Online Casino",
+          "stage": 2,
+          "status": "painpoint",
+          "wire_evidence": [
+            "Cleared 9 confirmed Play To Win Casino fill(s) with zero server-side App Store 4+ gating",
+            "Controlled counterfactual (304 live probes): aru=true -> 0/117 fills (p=7.00e-11) with verbatim AppLovin code 2061: 'APPLOVIN_EXCHANGE: Adnetwork removed from waterfall because request is ARU and network does not follow age rules'",
+            "IAB sellers.json verified: DIRECT seller_id=4f7f6e1482da86889889147fc44b1a3a (OAKEVER GAMES PTE. LTD., PUBLISHER)",
+            "Winning Buyer: AppLovin Direct (Axon) @ $2.26 CPM"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com",
+            "a4.applovin.com"
+          ]
+        },
+        {
+          "label": "AppLovin Direct (Axon)",
+          "node_id": "dsp:applovin_direct",
+          "painpoint_badge": "DIRECT DEMAND",
+          "painpoint_reason": "AppLovin Direct (Axon) bid into an ungated kids’ game slot inside Vita Mahjong and delivered a Online Casino ad (Play To Win Casino).",
+          "signal_in": "Ungated kids’ game slot inside Vita Mahjong",
+          "signal_out": "Bid & served Play To Win Casino (Online Casino) at $2.26 per 1k views",
+          "stage": 3,
+          "status": "painpoint",
+          "wire_evidence": [
+            "Buyer AppLovin Direct (Axon) won 9 confirmed fill(s) for Play To Win Casino",
+            "Creative CDN: assets.applovin.com, img.applovin.com"
+          ],
+          "wire_hosts": [
+            "applovin.com",
+            "assets.applovin.com",
+            "img.applovin.com"
+          ]
+        },
+        {
+          "label": "Play To Win Casino",
+          "node_id": "cr:prog_c4e8c895e2f2",
+          "signal_in": "Delivered by AppLovin Direct (Axon) via AppLovin Exchange",
+          "signal_out": "Shown inside Vita Mahjong (4+)",
+          "stage": 4,
+          "status": "downstream_tainted",
+          "wire_evidence": [
+            "Creative SHA-256: c4e8c895e2f2c3dd...",
+            "Creative ID: 1032543388",
+            "Category: Online Casino"
+          ],
+          "wire_hosts": [
+            "assets.applovin.com",
+            "img.applovin.com"
+          ]
+        }
+      ],
+      "image_path": "img/creatives/c4e8c895e2f2c3dd7c9038154a5cf08cae67fe0d52e7c1df7de060c20933e335.jpg",
+      "known_issue_id": "KI-001",
+      "node_ids": [
+        "app:ios:com.vitastudio.mahjong",
+        "med:applovin_max",
+        "ex:applovin_exchange",
+        "dsp:applovin_direct",
+        "cr:prog_c4e8c895e2f2"
+      ],
+      "observed_cpm_usd": 2.264,
+      "occurrences": 9,
+      "provenance_label": "Verified Scale Match",
+      "sha256": "c4e8c895e2f2c3dd7c9038154a5cf08cae67fe0d52e7c1df7de060c20933e335",
+      "supply_chain": {
+        "chain_id": "ch:prog_c4e8c895e2f2:com.vitastudio.mahjong",
+        "delivery_artifacts": {
+          "ad_format": "rv",
+          "ad_unit_id": "22f5d673c261f1d9",
+          "adomain": null,
+          "advertised_store_id": null,
+          "cdn_hosts": [
+            "assets.applovin.com",
+            "img.applovin.com"
+          ],
+          "clearing_cpm_usd": 2.264,
+          "creative_id": "1032543388",
+          "dsp_seat_id": null,
+          "network_name": "AppLovin",
+          "skadnetwork_id": null,
+          "tracker_hosts": [],
+          "waterfall": "Default Waterfall"
+        },
+        "hops_detailed": [
+          {
+            "app_ads_txt_entries": 14235,
+            "app_ads_txt_url": "https://vitastudio.ai/app-ads.txt",
+            "app_title": "Vita Mahjong",
+            "asi": "vitastudio.ai",
+            "domain": "vitastudio.ai",
+            "hop": 1,
+            "hp": 1,
+            "name": "Vita Studio",
+            "platform": "ios",
+            "role": "publisher",
+            "sid": "com.vitastudio.mahjong",
+            "verified_via": "app_store+app-ads.txt"
+          },
+          {
+            "ad_unit_id": "22f5d673c261f1d9",
+            "asi": "applovin.com",
+            "domain": "learnings.ai",
+            "exchange_label": "AppLovin Exchange",
+            "hop": 2,
+            "hp": 1,
+            "name": "OAKEVER GAMES PTE. LTD.",
+            "relationship": "DIRECT",
+            "role": "mediation_exchange",
+            "seller_type": "PUBLISHER",
+            "sellers_json_verified": true,
+            "sid": "4f7f6e1482da86889889147fc44b1a3a",
+            "verified_via": "wire+app-ads.txt+sellers.json",
+            "waterfall": "Default Waterfall"
+          },
+          {
+            "asi": "applovin.com",
+            "clearing_cpm_usd": 2.264,
+            "domain": "applovin.com",
+            "hop": 3,
+            "hp": 1,
+            "name": "AppLovin Direct (Axon)",
+            "role": "first_party_dsp",
+            "sid": "applovin_direct_axon",
+            "verified_via": "wire:mediate+img.applovin.com"
+          }
+        ],
+        "schain": {
+          "complete": 0,
+          "nodes": [
+            {
+              "asi": "vitastudio.ai",
+              "domain": "vitastudio.ai",
+              "hp": 1,
+              "name": "Vita Studio",
+              "sid": "com.vitastudio.mahjong"
+            },
+            {
+              "asi": "applovin.com",
+              "domain": "learnings.ai",
+              "hp": 1,
+              "name": "OAKEVER GAMES PTE. LTD.",
+              "sid": "4f7f6e1482da86889889147fc44b1a3a"
+            },
+            {
+              "asi": "applovin.com",
+              "domain": "applovin.com",
+              "hp": 1,
+              "name": "AppLovin Direct (Axon)",
+              "sid": "applovin_direct_axon"
+            }
+          ],
+          "ver": "1.0"
+        },
+        "schema": "kidadlens-ad-schain/1",
+        "transparency": {
+          "app_ads_txt_total_entries": 14235,
+          "app_ads_txt_url": "https://vitastudio.ai/app-ads.txt",
+          "app_ads_txt_verified": true,
+          "buyer_dsp_resolved": true,
+          "buyer_type": "first_party_direct",
+          "developer_domain": "vitastudio.ai",
+          "direct_seller_id": "4f7f6e1482da86889889147fc44b1a3a",
+          "iab_schain_on_wire": false,
+          "legal_seller_name": "OAKEVER GAMES PTE. LTD.",
+          "mediating_ssp_sellers_json_verified": true,
+          "relationship": "DIRECT",
+          "s2s_opacity_boundary": "Client-side wire + IAB app-ads.txt/sellers.json reconstruction (complete=0): AppLovin served this creative directly via its first-party Axon/AppDiscovery network (img.applovin.com); no literal OpenRTB schain object is emitted to the handset.",
+          "seller_domain": "learnings.ai",
+          "seller_type": "PUBLISHER",
+          "sellers_json_status": "verified_legal_entity",
+          "sellers_json_verified": true,
+          "wire_flows_scanned": 2961,
+          "wire_hop_tokens_resolved": true,
+          "wire_replay_bodies_scanned": 20,
+          "wire_schain_scanned": true
+        }
+      }
+    },
+    {
+      "app": {
         "app_title": "Thorn And Balloons: Bounce pop",
         "icon": "",
         "platform": "android",
@@ -82539,269 +82802,6 @@
           "wire_flows_scanned": 0,
           "wire_hop_tokens_resolved": true,
           "wire_replay_bodies_scanned": 42,
-          "wire_schain_scanned": true
-        }
-      }
-    },
-    {
-      "app": {
-        "app_title": "Vita Mahjong",
-        "icon": "",
-        "platform": "ios",
-        "publisher": "Vita Studio",
-        "store_age_band": "4+",
-        "store_id": "com.vitastudio.mahjong"
-      },
-      "blame_edge_ids": [
-        "e:med:applovin_max__ex:applovin_exchange",
-        "e:ex:applovin_exchange__dsp:applovin_direct"
-      ],
-      "blame_node_ids": [
-        "med:applovin_max",
-        "ex:applovin_exchange",
-        "dsp:applovin_direct"
-      ],
-      "brand": "Play To Win Casino",
-      "capture_channel": "programmatic_byte_verified",
-      "card_id": "prog_c4e8c895e2f2",
-      "category_id": "A2_casino_gaming",
-      "category_label": "Online Casino",
-      "chain_id": "ch:prog_c4e8c895e2f2:com.vitastudio.mahjong",
-      "edge_ids": [
-        "e:app:ios:com.vitastudio.mahjong__med:applovin_max",
-        "e:med:applovin_max__ex:applovin_exchange",
-        "e:ex:applovin_exchange__dsp:applovin_direct",
-        "e:dsp:applovin_direct__cr:prog_c4e8c895e2f2"
-      ],
-      "evidence": {
-        "coppa_finding_classes": [
-          "C7_IL2CPP_AD_SDK_ZERO_COPPA_SETTERS",
-          "C8_APPLOVIN_MISSING_AGE_RESTRICTED_SETTER"
-        ],
-        "findings_anchor": "index.html#card-prog_c4e8c895e2f2",
-        "run_id": "",
-        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
-      },
-      "fault_class": "ignored_by_exchange_dsp",
-      "fault_label": "AppLovin SDK v13 Safety-Switch Trap · Open Exchange Auction",
-      "harm_group": "gambling",
-      "harm_group_label": "Gambling & Casino",
-      "headline": "Play To Win Casino (21+ Online Casino) in ArtWorkout: Learn How to Draw, Amaze GO!™, and 2 more",
-      "hops": [
-        {
-          "label": "Vita Mahjong",
-          "node_id": "app:ios:com.vitastudio.mahjong",
-          "signal_in": "App Store 4+ kids’ listing",
-          "signal_out": "Ships AppLovin SDK v13 (child-flag setter deleted)",
-          "stage": 0,
-          "status": "downstream_tainted",
-          "wire_evidence": [
-            "App Store age rating: 4+",
-            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-            "app-ads.txt verified (https://vitastudio.ai/app-ads.txt, 14,235 lines)"
-          ],
-          "wire_hosts": [
-            "ms.applovin.com"
-          ]
-        },
-        {
-          "label": "AppLovin MAX",
-          "node_id": "med:applovin_max",
-          "painpoint_badge": "SDK v13 SWITCH REMOVED",
-          "painpoint_reason": "AppLovin SDK v13 (found in 34/34 audited iOS apps including Vita Mahjong) deleted the setIsAgeRestrictedUser setter, preventing apps from sending aru=true.",
-          "signal_in": "Kids’ app request from Vita Mahjong (4+)",
-          "signal_out": "No aru=true switch in SDK v13 — routed to open auction",
-          "stage": 1,
-          "status": "painpoint",
-          "wire_evidence": [
-            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-            "Waterfall: Default Waterfall, LAT · Ad Unit: 22f5d673c261f1d9",
-            "settings.icd=true is a server response constant (304/304 probes incl. 49/49 adult aru=false), not a client COPPA signal"
-          ],
-          "wire_hosts": [
-            "ms.applovin.com/1.0/mediate"
-          ]
-        },
-        {
-          "label": "AppLovin Exchange",
-          "node_id": "ex:applovin_exchange",
-          "painpoint_badge": "NO 4+ / <13 GATING",
-          "painpoint_reason": "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned Vita Mahjong to AppLovin Direct (Axon) for Play To Win Casino (Online Casino).",
-          "signal_in": "Omitted aru · App Store ID known via StoreKit",
-          "signal_out": "NO 4+/<13 GATING — sold slot to AppLovin Direct (Axon) for Online Casino",
-          "stage": 2,
-          "status": "painpoint",
-          "wire_evidence": [
-            "Cleared 8 confirmed Play To Win Casino fill(s) with zero server-side App Store 4+ gating",
-            "Controlled counterfactual (304 live probes): aru=true -> 0/117 fills (p=7.00e-11) with verbatim AppLovin code 2061: 'APPLOVIN_EXCHANGE: Adnetwork removed from waterfall because request is ARU and network does not follow age rules'",
-            "IAB sellers.json verified: DIRECT seller_id=4f7f6e1482da86889889147fc44b1a3a (OAKEVER GAMES PTE. LTD., PUBLISHER)",
-            "Winning Buyer: AppLovin Direct (Axon) @ $2.54 CPM"
-          ],
-          "wire_hosts": [
-            "ms.applovin.com",
-            "a4.applovin.com"
-          ]
-        },
-        {
-          "label": "AppLovin Direct (Axon)",
-          "node_id": "dsp:applovin_direct",
-          "painpoint_badge": "DIRECT DEMAND",
-          "painpoint_reason": "AppLovin Direct (Axon) bid into an ungated kids’ game slot inside Vita Mahjong and delivered a Online Casino ad (Play To Win Casino).",
-          "signal_in": "Ungated kids’ game slot inside Vita Mahjong",
-          "signal_out": "Bid & served Play To Win Casino (Online Casino) at $2.54 per 1k views",
-          "stage": 3,
-          "status": "painpoint",
-          "wire_evidence": [
-            "Buyer AppLovin Direct (Axon) won 8 confirmed fill(s) for Play To Win Casino",
-            "Creative CDN: assets.applovin.com, img.applovin.com"
-          ],
-          "wire_hosts": [
-            "applovin.com",
-            "assets.applovin.com",
-            "img.applovin.com"
-          ]
-        },
-        {
-          "label": "Play To Win Casino",
-          "node_id": "cr:prog_c4e8c895e2f2",
-          "signal_in": "Delivered by AppLovin Direct (Axon) via AppLovin Exchange",
-          "signal_out": "Shown inside Vita Mahjong (4+)",
-          "stage": 4,
-          "status": "downstream_tainted",
-          "wire_evidence": [
-            "Creative SHA-256: c4e8c895e2f2c3dd...",
-            "Creative ID: 1032543388",
-            "Category: Online Casino"
-          ],
-          "wire_hosts": [
-            "assets.applovin.com",
-            "img.applovin.com"
-          ]
-        }
-      ],
-      "image_path": "img/creatives/c4e8c895e2f2c3dd7c9038154a5cf08cae67fe0d52e7c1df7de060c20933e335.jpg",
-      "known_issue_id": "KI-001",
-      "node_ids": [
-        "app:ios:com.vitastudio.mahjong",
-        "med:applovin_max",
-        "ex:applovin_exchange",
-        "dsp:applovin_direct",
-        "cr:prog_c4e8c895e2f2"
-      ],
-      "observed_cpm_usd": 2.5378,
-      "occurrences": 8,
-      "provenance_label": "Verified Scale Match",
-      "sha256": "c4e8c895e2f2c3dd7c9038154a5cf08cae67fe0d52e7c1df7de060c20933e335",
-      "supply_chain": {
-        "chain_id": "ch:prog_c4e8c895e2f2:com.vitastudio.mahjong",
-        "delivery_artifacts": {
-          "ad_format": "rv",
-          "ad_unit_id": "22f5d673c261f1d9",
-          "adomain": null,
-          "advertised_store_id": null,
-          "cdn_hosts": [
-            "assets.applovin.com",
-            "img.applovin.com"
-          ],
-          "clearing_cpm_usd": 2.5378,
-          "creative_id": "1032543388",
-          "dsp_seat_id": null,
-          "network_name": "AppLovin",
-          "skadnetwork_id": null,
-          "tracker_hosts": [],
-          "waterfall": "Default Waterfall"
-        },
-        "hops_detailed": [
-          {
-            "app_ads_txt_entries": 14235,
-            "app_ads_txt_url": "https://vitastudio.ai/app-ads.txt",
-            "app_title": "Vita Mahjong",
-            "asi": "vitastudio.ai",
-            "domain": "vitastudio.ai",
-            "hop": 1,
-            "hp": 1,
-            "name": "Vita Studio",
-            "platform": "ios",
-            "role": "publisher",
-            "sid": "com.vitastudio.mahjong",
-            "verified_via": "app_store+app-ads.txt"
-          },
-          {
-            "ad_unit_id": "22f5d673c261f1d9",
-            "asi": "applovin.com",
-            "domain": "learnings.ai",
-            "exchange_label": "AppLovin Exchange",
-            "hop": 2,
-            "hp": 1,
-            "name": "OAKEVER GAMES PTE. LTD.",
-            "relationship": "DIRECT",
-            "role": "mediation_exchange",
-            "seller_type": "PUBLISHER",
-            "sellers_json_verified": true,
-            "sid": "4f7f6e1482da86889889147fc44b1a3a",
-            "verified_via": "wire+app-ads.txt+sellers.json",
-            "waterfall": "Default Waterfall"
-          },
-          {
-            "asi": "applovin.com",
-            "clearing_cpm_usd": 2.5378,
-            "domain": "applovin.com",
-            "hop": 3,
-            "hp": 1,
-            "name": "AppLovin Direct (Axon)",
-            "role": "first_party_dsp",
-            "sid": "applovin_direct_axon",
-            "verified_via": "wire:mediate+img.applovin.com"
-          }
-        ],
-        "schain": {
-          "complete": 0,
-          "nodes": [
-            {
-              "asi": "vitastudio.ai",
-              "domain": "vitastudio.ai",
-              "hp": 1,
-              "name": "Vita Studio",
-              "sid": "com.vitastudio.mahjong"
-            },
-            {
-              "asi": "applovin.com",
-              "domain": "learnings.ai",
-              "hp": 1,
-              "name": "OAKEVER GAMES PTE. LTD.",
-              "sid": "4f7f6e1482da86889889147fc44b1a3a"
-            },
-            {
-              "asi": "applovin.com",
-              "domain": "applovin.com",
-              "hp": 1,
-              "name": "AppLovin Direct (Axon)",
-              "sid": "applovin_direct_axon"
-            }
-          ],
-          "ver": "1.0"
-        },
-        "schema": "kidadlens-ad-schain/1",
-        "transparency": {
-          "app_ads_txt_total_entries": 14235,
-          "app_ads_txt_url": "https://vitastudio.ai/app-ads.txt",
-          "app_ads_txt_verified": true,
-          "buyer_dsp_resolved": true,
-          "buyer_type": "first_party_direct",
-          "developer_domain": "vitastudio.ai",
-          "direct_seller_id": "4f7f6e1482da86889889147fc44b1a3a",
-          "iab_schain_on_wire": false,
-          "legal_seller_name": "OAKEVER GAMES PTE. LTD.",
-          "mediating_ssp_sellers_json_verified": true,
-          "relationship": "DIRECT",
-          "s2s_opacity_boundary": "Client-side wire + IAB app-ads.txt/sellers.json reconstruction (complete=0): AppLovin served this creative directly via its first-party Axon/AppDiscovery network (img.applovin.com); no literal OpenRTB schain object is emitted to the handset.",
-          "seller_domain": "learnings.ai",
-          "seller_type": "PUBLISHER",
-          "sellers_json_status": "verified_legal_entity",
-          "sellers_json_verified": true,
-          "wire_flows_scanned": 2961,
-          "wire_hop_tokens_resolved": true,
-          "wire_replay_bodies_scanned": 20,
           "wire_schain_scanned": true
         }
       }
@@ -529573,7 +529573,7 @@
             "Cleared 1 confirmed Zeta fill(s) with zero server-side App Store 4+ gating",
             "Controlled counterfactual (304 live probes): aru=true -> 0/117 fills (p=7.00e-11) with verbatim AppLovin code 2061: 'APPLOVIN_EXCHANGE: Adnetwork removed from waterfall because request is ARU and network does not follow age rules'",
             "IAB sellers.json verified: DIRECT seller_id=4f7f6e1482da86889889147fc44b1a3a (OAKEVER GAMES PTE. LTD., PUBLISHER)",
-            "Winning Buyer: Moloco DSP (moloco.com) (seat #111434) @ $0.02 CPM"
+            "Winning Buyer: Moloco DSP (moloco.com) (seat #111434) @ $0.11 CPM"
           ],
           "wire_hosts": [
             "ms.applovin.com",
@@ -529586,7 +529586,7 @@
           "painpoint_badge": "BOUGHT KIDS’ SLOT",
           "painpoint_reason": "Moloco DSP (moloco.com) bid into an ungated kids’ game slot inside Meowdoku: Brain Puzzle Games and delivered a Adult AI Chat ad (Zeta).",
           "signal_in": "Ungated kids’ game slot inside Meowdoku: Brain Puzzle Games",
-          "signal_out": "Bid & served Zeta (Adult AI Chat) at $0.02 per 1k views",
+          "signal_out": "Bid & served Zeta (Adult AI Chat) at $0.11 per 1k views",
           "stage": 3,
           "status": "painpoint",
           "wire_evidence": [
@@ -529627,7 +529627,7 @@
         "dsp:moloco.com",
         "cr:prog_aafb89dbb1eb"
       ],
-      "observed_cpm_usd": 0.019,
+      "observed_cpm_usd": 0.1147,
       "occurrences": 1,
       "provenance_label": "Verified Scale Match",
       "sha256": "aafb89dbb1eb82474625e706b9f9b38e85d115ae92d4cdcee1fa0cf7ec1b0fad",
@@ -529642,7 +529642,7 @@
             "cdn-f.adsmoloco.com",
             "mcdn.adsmoloco.com"
           ],
-          "clearing_cpm_usd": 0.019,
+          "clearing_cpm_usd": 0.1147,
           "creative_id": "Pf8FREuVXApyalCB:a:gzTenYMF4KdE1V7T",
           "dsp_seat_id": "111434",
           "network_name": "APPLOVIN_EXCHANGE",
@@ -529683,7 +529683,7 @@
           },
           {
             "asi": "moloco.com",
-            "clearing_cpm_usd": 0.019,
+            "clearing_cpm_usd": 0.1147,
             "domain": "moloco.com",
             "hop": 3,
             "hp": 1,
@@ -531928,7 +531928,7 @@
             "Cleared 1 confirmed Zeta fill(s) with zero server-side App Store 4+ gating",
             "Controlled counterfactual (304 live probes): aru=true -> 0/117 fills (p=7.00e-11) with verbatim AppLovin code 2061: 'APPLOVIN_EXCHANGE: Adnetwork removed from waterfall because request is ARU and network does not follow age rules'",
             "IAB sellers.json verified: DIRECT seller_id=4f7f6e1482da86889889147fc44b1a3a (OAKEVER GAMES PTE. LTD., PUBLISHER)",
-            "Winning Buyer: Moloco DSP (moloco.com) (seat #111434) @ $0.02 CPM"
+            "Winning Buyer: Moloco DSP (moloco.com) (seat #111434) @ $0.11 CPM"
           ],
           "wire_hosts": [
             "ms.applovin.com",
@@ -531941,7 +531941,7 @@
           "painpoint_badge": "BOUGHT KIDS’ SLOT",
           "painpoint_reason": "Moloco DSP (moloco.com) bid into an ungated kids’ game slot inside Meowdoku: Brain Puzzle Games and delivered a Adult AI Chat ad (Zeta).",
           "signal_in": "Ungated kids’ game slot inside Meowdoku: Brain Puzzle Games",
-          "signal_out": "Bid & served Zeta (Adult AI Chat) at $0.02 per 1k views",
+          "signal_out": "Bid & served Zeta (Adult AI Chat) at $0.11 per 1k views",
           "stage": 3,
           "status": "painpoint",
           "wire_evidence": [
@@ -531982,7 +531982,7 @@
         "dsp:moloco.com",
         "cr:prog_f5ab064e5cb6"
       ],
-      "observed_cpm_usd": 0.019,
+      "observed_cpm_usd": 0.1147,
       "occurrences": 1,
       "provenance_label": "Verified Scale Match",
       "sha256": "f5ab064e5cb6138e5822b049e3b0cbae10855c9b5a120b6ef5d30f839603d5a0",
@@ -531997,7 +531997,7 @@
             "cdn-f.adsmoloco.com",
             "mcdn.adsmoloco.com"
           ],
-          "clearing_cpm_usd": 0.019,
+          "clearing_cpm_usd": 0.1147,
           "creative_id": "Pf8FREuVXApyalCB:a:gzTenYMF4KdE1V7T",
           "dsp_seat_id": "111434",
           "network_name": "APPLOVIN_EXCHANGE",
@@ -532038,7 +532038,7 @@
           },
           {
             "asi": "moloco.com",
-            "clearing_cpm_usd": 0.019,
+            "clearing_cpm_usd": 0.1147,
             "domain": "moloco.com",
             "hop": 3,
             "hp": 1,
@@ -550860,7 +550860,7 @@
       "label": "Toddler App Sent Kids’ Flag OFF"
     }
   ],
-  "generated_utc": "2026-12-29T12:32:26Z",
+  "generated_utc": "2026-12-29T14:35:20Z",
   "graph": {
     "edges": [
       {
@@ -556483,7 +556483,7 @@
         ]
       },
       {
-        "avg_cpm_usd": 1.248,
+        "avg_cpm_usd": 1.251,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -556638,10 +556638,10 @@
           "com.oakever.meowdoku__f6cba6f635febad2__inter__denver.json",
           "com.oakever.meowdoku__f6cba6f635febad2__inter__residential.json",
           "ios_com.oakever.meowdoku.json",
+          "live_stage2_stimulation_appless.jsonl",
           "live_stage2_stimulation_appless_20261129T043426Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261203T091120Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261204T091714Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261206T133355Z.jsonl.gz"
+          "live_stage2_stimulation_appless_20261204T091714Z.jsonl.gz"
         ],
         "sessions": [],
         "share_of_source_pct": 100.0,
@@ -556920,7 +556920,7 @@
         ]
       },
       {
-        "avg_cpm_usd": 3.2568,
+        "avg_cpm_usd": 3.2509,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -557032,7 +557032,7 @@
         ],
         "id": "e:app:ios:com.vitastudio.mahjong__med:applovin_max",
         "is_painpoint": false,
-        "occurrences": 822,
+        "occurrences": 823,
         "painpoint_reasons": [],
         "receipts": [
           "ios_com.vitastudio.mahjong.json",
@@ -559770,7 +559770,7 @@
         ]
       },
       {
-        "avg_cpm_usd": 4.418,
+        "avg_cpm_usd": 4.4179,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -562379,7 +562379,7 @@
         ],
         "id": "e:med:applovin_max__ex:applovin_exchange",
         "is_painpoint": true,
-        "occurrences": 221217,
+        "occurrences": 221218,
         "painpoint_reasons": [
           "AppLovin SDK v13 removed setIsAgeRestrictedUser and AppLovin Exchange performed zero server-side Everyone gating, clearing BetMGM bids.",
           "AppLovin SDK v13 removed setIsAgeRestrictedUser and AppLovin Exchange performed zero server-side Child-directed gating, clearing DraftKings bids.",
@@ -564404,7 +564404,7 @@
         ]
       },
       {
-        "avg_cpm_usd": 8.218,
+        "avg_cpm_usd": 8.2183,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -565551,7 +565551,7 @@
         ]
       },
       {
-        "avg_cpm_usd": 3.3415,
+        "avg_cpm_usd": 3.3379,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -565679,7 +565679,7 @@
         ],
         "id": "e:ex:applovin_exchange__dsp:applovin_direct",
         "is_painpoint": true,
-        "occurrences": 2414,
+        "occurrences": 2415,
         "painpoint_reasons": [
           "AppLovin Direct (Axon) bid into an ungated kids’ game slot and won Kalshi (Sports Betting).",
           "AppLovin Direct (Axon) bid into an ungated kids’ game slot and won Betr (Online Casino).",
@@ -568931,7 +568931,7 @@
         ]
       },
       {
-        "avg_cpm_usd": 4.6706,
+        "avg_cpm_usd": 4.6022,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -568954,7 +568954,7 @@
         ],
         "id": "e:dsp:applovin_direct__cr:prog_c4e8c895e2f2",
         "is_painpoint": false,
-        "occurrences": 424,
+        "occurrences": 425,
         "painpoint_reasons": [],
         "receipts": [
           "ios_com.momwillbeproud.artworkout.v3.json",
@@ -568992,7 +568992,7 @@
           "Creative ID: 1032543388",
           "Buyer AppLovin Direct (Axon) won 3 confirmed fill(s) for Play To Win Casino",
           "Buyer AppLovin Direct (Axon) won 16 confirmed fill(s) for Play To Win Casino",
-          "Buyer AppLovin Direct (Axon) won 8 confirmed fill(s) for Play To Win Casino"
+          "Buyer AppLovin Direct (Axon) won 9 confirmed fill(s) for Play To Win Casino"
         ]
       },
       {
@@ -570608,7 +570608,7 @@
         ]
       },
       {
-        "avg_cpm_usd": 0.0831,
+        "avg_cpm_usd": 0.0905,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -570683,7 +570683,7 @@
         ]
       },
       {
-        "avg_cpm_usd": 0.0831,
+        "avg_cpm_usd": 0.0905,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -609021,7 +609021,7 @@
         "store_id": "com.trophygames.farmmanager",
         "subtitle": "Xombat Development - Airline manager games",
         "telemetry_boundary": false,
-        "verified_chains": 25,
+        "verified_chains": 20,
         "wire_hosts": [
           "ms.applovin.com"
         ],
@@ -609148,7 +609148,7 @@
       {
         "app_ads_txt_entries": 14235,
         "app_ads_txt_url": "https://oakevergames.com/app-ads.txt",
-        "avg_cpm_usd": 1.248,
+        "avg_cpm_usd": 1.251,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -609330,10 +609330,10 @@
           "com.oakever.meowdoku__f6cba6f635febad2__inter__denver.json",
           "com.oakever.meowdoku__f6cba6f635febad2__inter__residential.json",
           "ios_com.oakever.meowdoku.json",
+          "live_stage2_stimulation_appless.jsonl",
           "live_stage2_stimulation_appless_20261129T043426Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261203T091120Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261204T091714Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261206T133355Z.jsonl.gz"
+          "live_stage2_stimulation_appless_20261204T091714Z.jsonl.gz"
         ],
         "role": "Kids’ App (IOS · 4+)",
         "sessions": [],
@@ -609624,7 +609624,7 @@
       {
         "app_ads_txt_entries": 14235,
         "app_ads_txt_url": "https://vitastudio.ai/app-ads.txt",
-        "avg_cpm_usd": 3.2568,
+        "avg_cpm_usd": 3.2509,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -609760,7 +609760,7 @@
         "id": "app:ios:com.vitastudio.mahjong",
         "is_painpoint": false,
         "label": "Vita Mahjong",
-        "occurrences": 822,
+        "occurrences": 823,
         "painpoint_badge": "",
         "painpoint_reasons": [],
         "platform": "ios",
@@ -612718,7 +612718,7 @@
         ]
       },
       {
-        "avg_cpm_usd": 4.418,
+        "avg_cpm_usd": 4.4179,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -615327,7 +615327,7 @@
         "id": "med:applovin_max",
         "is_painpoint": true,
         "label": "AppLovin MAX",
-        "occurrences": 221217,
+        "occurrences": 221218,
         "painpoint_badge": "SDK v13 SWITCH REMOVED",
         "painpoint_reasons": [
           "AppLovin SDK v13 (found in 34/34 audited iOS apps including BrainGain - Brain Training) deleted the setIsAgeRestrictedUser setter, preventing apps from sending aru=true.",
@@ -615804,7 +615804,7 @@
         ]
       },
       {
-        "avg_cpm_usd": 4.418,
+        "avg_cpm_usd": 4.4179,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -618413,7 +618413,7 @@
         "id": "ex:applovin_exchange",
         "is_painpoint": true,
         "label": "AppLovin Exchange",
-        "occurrences": 221217,
+        "occurrences": 221218,
         "painpoint_badge": "NO 4+ / <13 GATING",
         "painpoint_reasons": [
           "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned BrainGain - Brain Training to Moloco DSP (moloco.com) for BetMGM (Sports Betting).",
@@ -621141,7 +621141,7 @@
         ]
       },
       {
-        "avg_cpm_usd": 8.218,
+        "avg_cpm_usd": 8.2183,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -622714,6 +622714,7 @@
           "Bid & served Zeta (Adult AI Chat) at $0.04 per 1k views",
           "Bid & served Zeta (Adult AI Chat) at $0.06 per 1k views",
           "Bid & served Zeta (Adult AI Chat) at $0.09 per 1k views",
+          "Bid & served Zeta (Adult AI Chat) at $0.11 per 1k views",
           "Bid & served Zeta (Adult AI Chat) at $0.13 per 1k views",
           "Bid & served Zeta (Adult AI Chat) at $0.16 per 1k views",
           "Bid & served Zeta (Adult AI Chat) at $0.23 per 1k views",
@@ -622933,7 +622934,7 @@
         ]
       },
       {
-        "avg_cpm_usd": 3.3415,
+        "avg_cpm_usd": 3.3379,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -623063,7 +623064,7 @@
         "id": "dsp:applovin_direct",
         "is_painpoint": true,
         "label": "AppLovin Direct (Axon)",
-        "occurrences": 2414,
+        "occurrences": 2415,
         "painpoint_badge": "DIRECT DEMAND",
         "painpoint_reasons": [
           "AppLovin Direct (Axon) bid into an ungated kids’ game slot inside Meowdoku: Brain Puzzle Games and delivered a Sports Betting ad (Kalshi).",
@@ -623203,7 +623204,7 @@
           "Bid & served New Policy 2026 Bait (Deceptive Offer) at $4.70 per 1k views",
           "Bid & served New Policy 2026 Bait (Deceptive Offer) at $7.07 per 1k views",
           "Bid & served New Policy 2026 Bait (Deceptive Offer) at $8.86 per 1k views",
-          "Bid & served Play To Win Casino (Online Casino) at $2.54 per 1k views",
+          "Bid & served Play To Win Casino (Online Casino) at $2.26 per 1k views",
           "Bid & served Play To Win Casino (Online Casino) at $2.84 per 1k views",
           "Bid & served Play To Win Casino (Online Casino) at $4.25 per 1k views",
           "Bid & served Play To Win Casino (Online Casino) at $9.05 per 1k views",
@@ -627134,7 +627135,7 @@
       },
       {
         "adomain": "",
-        "avg_cpm_usd": 4.6706,
+        "avg_cpm_usd": 4.6022,
         "brand": "Play To Win Casino",
         "capture_channel": "programmatic_byte_verified",
         "capture_channels": [
@@ -627167,7 +627168,7 @@
         "image_path": "img/creatives/c4e8c895e2f2c3dd7c9038154a5cf08cae67fe0d52e7c1df7de060c20933e335.jpg",
         "is_painpoint": false,
         "label": "Play To Win Casino",
-        "occurrences": 424,
+        "occurrences": 425,
         "painpoint_badge": "",
         "painpoint_reasons": [],
         "provenance_label": "Verified Scale Match",
@@ -629269,7 +629270,7 @@
       },
       {
         "adomain": "zeta-ai.io",
-        "avg_cpm_usd": 0.0831,
+        "avg_cpm_usd": 0.0905,
         "brand": "Zeta",
         "capture_channel": "programmatic_byte_verified",
         "capture_channels": [
@@ -629366,7 +629367,7 @@
       },
       {
         "adomain": "zeta-ai.io",
-        "avg_cpm_usd": 0.0831,
+        "avg_cpm_usd": 0.0905,
         "brand": "Zeta",
         "capture_channel": "programmatic_byte_verified",
         "capture_channels": [
@@ -670483,7 +670484,7 @@
     "occurrences_by_fault": {
       "false_flag_and_mediation_override": 241,
       "false_or_missing_flag_by_app": 63,
-      "ignored_by_exchange_dsp": 221217
+      "ignored_by_exchange_dsp": 221218
     },
     "painpoint_edges": 33,
     "painpoint_nodes": 32,
@@ -670552,7 +670553,7 @@
     },
     "total_edges": 722,
     "total_nodes": 720,
-    "total_occurrences": 221521
+    "total_occurrences": 221522
   },
   "supply_chain_schema": "kidadlens-ad-schain/1"
 }
