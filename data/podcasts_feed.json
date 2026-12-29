@@ -1,7 +1,7 @@
 {
   "schema": "kidadlens-podcasts-feed/1",
   "isolation": "kids_podcasts_dai_only",
-  "generated_utc": "2026-12-29T10:10:49Z",
+  "generated_utc": "2026-12-29T12:11:03Z",
   "summary": {
     "shows_cataloged": 416,
     "direct_kids_shows": 174,
@@ -11,23 +11,23 @@
     "direct_kids_splices_confirmed": 20,
     "family_co_listen_shows": 242,
     "co_listen_shows_audited": 241,
-    "co_listen_ads_verified": 1058,
-    "co_listen_high_harm_ads": 42,
-    "co_listen_splices_confirmed": 60,
-    "shows_with_splices": 80,
+    "co_listen_ads_verified": 1077,
+    "co_listen_high_harm_ads": 44,
+    "co_listen_splices_confirmed": 62,
+    "shows_with_splices": 82,
     "shows_audited": 412,
-    "episodes_pulled": 1385,
-    "episodes_transcribed": 1385,
+    "episodes_pulled": 1403,
+    "episodes_transcribed": 1403,
     "dai_vendors_seen": 23,
     "tracker_vendors_seen": 9,
-    "paired_splices_confirmed": 121,
-    "ads_verified": 1289,
-    "high_harm_ads": 43,
-    "unique_advertisers": 517,
+    "paired_splices_confirmed": 126,
+    "ads_verified": 1308,
+    "high_harm_ads": 45,
+    "unique_advertisers": 520,
     "high_harm_by_category": {
-      "gambling": 21,
+      "gambling": 22,
       "pharma": 12,
-      "alcohol": 7,
+      "alcohol": 8,
       "tobacco_nicotine": 2,
       "mature": 1
     },
@@ -36,36 +36,36 @@
       "routine_adult": 57,
       "high_harm_adult": 1
     },
-    "ads_txt_verified_publishers": 62
+    "ads_txt_verified_publishers": 63
   },
   "dai_breakdown": [
     {
       "vendor": "Megaphone (Spotify)",
-      "pull_count": 416,
+      "pull_count": 425,
       "show_count": 130,
-      "share_pct": 30.0
+      "share_pct": 30.3
     },
     {
       "vendor": "Simplecast (SiriusXM)",
-      "pull_count": 212,
+      "pull_count": 215,
       "show_count": 61,
       "share_pct": 15.3
     },
     {
       "vendor": "Anchor / Spotify",
-      "pull_count": 160,
+      "pull_count": 162,
       "show_count": 51,
-      "share_pct": 11.6
+      "share_pct": 11.5
     },
     {
       "vendor": "ART19 (Amazon/Wondery)",
       "pull_count": 119,
       "show_count": 36,
-      "share_pct": 8.6
+      "share_pct": 8.5
     },
     {
       "vendor": "Omny / Triton Digital",
-      "pull_count": 97,
+      "pull_count": 98,
       "show_count": 29,
       "share_pct": 7.0
     },
@@ -73,7 +73,7 @@
       "vendor": "Audioboom",
       "pull_count": 59,
       "show_count": 18,
-      "share_pct": 4.3
+      "share_pct": 4.2
     },
     {
       "vendor": "Libsyn / AdvertiseCast",
@@ -107,7 +107,7 @@
     },
     {
       "vendor": "Acast",
-      "pull_count": 26,
+      "pull_count": 27,
       "show_count": 10,
       "share_pct": 1.9
     }
@@ -115,23 +115,23 @@
   "tracker_breakdown": [
     {
       "tracker": "Podtrac",
-      "pull_count": 579
+      "pull_count": 590
     },
     {
       "tracker": "Podscribe",
-      "pull_count": 499
+      "pull_count": 505
     },
     {
       "tracker": "Magellan AI",
-      "pull_count": 376
+      "pull_count": 379
     },
     {
       "tracker": "Podsights (Spotify)",
-      "pull_count": 271
+      "pull_count": 275
     },
     {
       "tracker": "Swap.fm",
-      "pull_count": 169
+      "pull_count": 170
     },
     {
       "tracker": "Claritas",
@@ -2457,6 +2457,114 @@
       "dynamic_splice_confirmed": false,
       "audio_clip_path": "audio/podcasts/a98716ca9a738d12ea57b3203f2e590dcf252fe5e52b65367da17cb013b324f8.mp3",
       "audio_clip_sha256": "a98716ca9a738d12ea57b3203f2e590dcf252fe5e52b65367da17cb013b324f8",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_9f1460513ce48b",
+      "observed_utc": "2026-12-29T10:24:30Z",
+      "show_id": "apple:1503226625",
+      "show_name": "Consider This from NPR",
+      "artist": "NPR",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "Daily News",
+      "episode_title": "What do the Cuba strikes signal about President Trump’s ambitions?",
+      "slot": "mid_roll",
+      "start_s": 180,
+      "end_s": 210,
+      "advertiser": "NPR Wine Club",
+      "product_or_service": "Wine club subscription and bottle purchases",
+      "ad_type": "host_read_sponsor",
+      "category": "alcohol_substances",
+      "category_label": "Alcohol & Substances",
+      "child_appropriateness": "high_harm_adult",
+      "appropriateness_label": "High-Harm Adult Product",
+      "promo_code": "",
+      "url_mentioned": "nprwineclub.org",
+      "confidence": 0.95,
+      "evidence_quote": "This message comes from the NPR Wine Club, which has generated over one point seven five million dollars to support NPR.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "paired_splice_diff"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Paired Splice Diff"
+      ],
+      "dai_vendors": [
+        "NPR",
+        "Anchor / Spotify",
+        "Simplecast (SiriusXM)"
+      ],
+      "tracker_vendors": [
+        "Podtrac"
+      ],
+      "hop_hosts": [
+        "prfx.byspotify.com",
+        "play.podtrac.com",
+        "npr.simplecastaudio.com",
+        "npr.simplecastaudio.com"
+      ],
+      "dynamic_splice_confirmed": true,
+      "audio_clip_path": "audio/podcasts/f574449e2542093e3833a179f3a80ceb20d0c39b512ca7c5a842357533eb9c9a.mp3",
+      "audio_clip_sha256": "f574449e2542093e3833a179f3a80ceb20d0c39b512ca7c5a842357533eb9c9a",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_bf426b63b2b507",
+      "observed_utc": "2026-12-29T10:24:55Z",
+      "show_id": "apple:1837617241",
+      "show_name": "Legally Brunette",
+      "artist": "iHeartPodcasts",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "True Crime",
+      "episode_title": "Killer Thriller x Docu: A Killer Year: Why Scott Petersen is our dream guest",
+      "slot": "mid_roll",
+      "start_s": 60,
+      "end_s": 90,
+      "advertiser": "Underdog",
+      "product_or_service": "Sports card trading and buying platform",
+      "ad_type": "dai_commercial",
+      "category": "gambling_sweepstakes",
+      "category_label": "Gambling & Sweepstakes",
+      "child_appropriateness": "high_harm_adult",
+      "appropriateness_label": "High-Harm Adult Product",
+      "promo_code": "",
+      "url_mentioned": "",
+      "confidence": 0.95,
+      "evidence_quote": "Download Underdog and get in on the chase. Deposit $5, get five free packs.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "paired_splice_diff",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Paired Splice Diff",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Omny / Triton Digital"
+      ],
+      "tracker_vendors": [
+        "Podtrac"
+      ],
+      "hop_hosts": [
+        "podtrac.com",
+        "traffic.omny.fm",
+        "iheartmedia.mc.tritondigital.com",
+        "26053.mc.tritondigital.com"
+      ],
+      "dynamic_splice_confirmed": true,
+      "audio_clip_path": "audio/podcasts/7a1965e227ba0104c11c4046ed67e13306fec5a1ff6d9fb17759569dfa4e99e0.mp3",
+      "audio_clip_sha256": "7a1965e227ba0104c11c4046ed67e13306fec5a1ff6d9fb17759569dfa4e99e0",
       "audio_clip_duration_s": 30,
       "egress_geo": "Colorado residential"
     },
@@ -23669,6 +23777,221 @@
       "dynamic_splice_confirmed": false,
       "audio_clip_path": "audio/podcasts/6e2a3cf3b1d44c63c63a39172d6730f0f934cc68f518c43d5a0af83821d84374.mp3",
       "audio_clip_sha256": "6e2a3cf3b1d44c63c63a39172d6730f0f934cc68f518c43d5a0af83821d84374",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_c7b56c868adc55",
+      "observed_utc": "2026-12-29T10:24:25Z",
+      "show_id": "apple:121534955",
+      "show_name": "On Point with Meghna Chakrabarti",
+      "artist": "WBUR",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "News",
+      "episode_title": "The hidden chemistry at the heart of the Milky Way",
+      "slot": "pre_roll",
+      "start_s": 30,
+      "end_s": 60,
+      "advertiser": "PayPal",
+      "product_or_service": "Pay in 4",
+      "ad_type": "dai_commercial",
+      "category": "finance_credit",
+      "category_label": "Finance, Crypto & Credit",
+      "child_appropriateness": "adult_general",
+      "appropriateness_label": "Adult-Directed Commercial",
+      "promo_code": "",
+      "url_mentioned": "PayPal.com/payinfor",
+      "confidence": 0.95,
+      "evidence_quote": "Learn more at PayPal.com slash payinfor. PayPal Incorporated. NMLS 910457.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "paired_splice_diff"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Paired Splice Diff"
+      ],
+      "dai_vendors": [
+        "WBUR",
+        "Anchor / Spotify",
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Magellan AI",
+        "Podscribe"
+      ],
+      "hop_hosts": [
+        "mgln.ai",
+        "pscrb.fm",
+        "prfx.byspotify.com",
+        "traffic.megaphone.fm",
+        "dcs-cached.megaphone.fm"
+      ],
+      "dynamic_splice_confirmed": true,
+      "audio_clip_path": "audio/podcasts/f09f715d77d7a71590b214f8c553db543ccc8b797c68506cf71ab5bce613a142.mp3",
+      "audio_clip_sha256": "f09f715d77d7a71590b214f8c553db543ccc8b797c68506cf71ab5bce613a142",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_c731aa33a3c6dd",
+      "observed_utc": "2026-12-29T10:24:30Z",
+      "show_id": "apple:1566731706",
+      "show_name": "Victor Davis Hanson: In His Own Words",
+      "artist": "Victor Davis Hanson | The Daily Signal",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "News Commentary",
+      "episode_title": "How Trump Is Quietly Reshaping the World Order | Victor Davis Hanson",
+      "slot": "mid_roll",
+      "start_s": 150,
+      "end_s": 180,
+      "advertiser": "The Blade of Perseus",
+      "product_or_service": "Subscription service offering exclusive articles and videos",
+      "ad_type": "host_read_sponsor",
+      "category": "media_promo",
+      "category_label": "Media & Cross-Promo",
+      "child_appropriateness": "adult_general",
+      "appropriateness_label": "Adult-Directed Commercial",
+      "promo_code": "",
+      "url_mentioned": "",
+      "confidence": 0.95,
+      "evidence_quote": "twenty twenty seven with a subscription at sixty five bucks. Six fifty a month if you just want to test drive it.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "paired_splice_diff"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Paired Splice Diff"
+      ],
+      "dai_vendors": [
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Magellan AI"
+      ],
+      "hop_hosts": [
+        "mgln.ai",
+        "traffic.megaphone.fm",
+        "dcs-cached.megaphone.fm"
+      ],
+      "dynamic_splice_confirmed": true,
+      "audio_clip_path": "audio/podcasts/35517cc93d43cc17ca4864c771da1e5ca9efc5dfa2219af5980f443b2750e038.mp3",
+      "audio_clip_sha256": "35517cc93d43cc17ca4864c771da1e5ca9efc5dfa2219af5980f443b2750e038",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_9cc8d7fa2847da",
+      "observed_utc": "2026-12-29T10:25:51Z",
+      "show_id": "apple:1774505095",
+      "show_name": "Raging Moderates with Scott Galloway and Jessica Tarlov",
+      "artist": "Vox Media Podcast Network",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "Politics",
+      "episode_title": "The Tax System Is RIGGED for Billionaires — and It's Getting Worse (ft. Ray Madoff)",
+      "slot": "pre_roll",
+      "start_s": 30,
+      "end_s": 60,
+      "advertiser": "Zero",
+      "product_or_service": "Small business financial platform",
+      "ad_type": "dai_commercial",
+      "category": "finance_credit",
+      "category_label": "Finance, Crypto & Credit",
+      "child_appropriateness": "adult_general",
+      "appropriateness_label": "Adult-Directed Commercial",
+      "promo_code": "",
+      "url_mentioned": "zero.com",
+      "confidence": 0.95,
+      "evidence_quote": "Worldwide using Zero. Learn more at zero.com. That's X-E-R O",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "paired_splice_diff"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Paired Splice Diff"
+      ],
+      "dai_vendors": [
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Podtrac",
+        "Podsights (Spotify)",
+        "Podscribe",
+        "Magellan AI"
+      ],
+      "hop_hosts": [
+        "www.podtrac.com",
+        "pdst.fm",
+        "pscrb.fm",
+        "mgln.ai",
+        "traffic.megaphone.fm",
+        "dcs-cached.megaphone.fm"
+      ],
+      "dynamic_splice_confirmed": true,
+      "audio_clip_path": "audio/podcasts/6b797fe70609a47262a194950c1152dea839785f513f418d3270e32da5929d94.mp3",
+      "audio_clip_sha256": "6b797fe70609a47262a194950c1152dea839785f513f418d3270e32da5929d94",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_44122e96ded64c",
+      "observed_utc": "2026-12-29T10:29:05Z",
+      "show_id": "apple:1826601671",
+      "show_name": "Cold Blooded: Who Killed These Girls?",
+      "artist": "ABC News",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "True Crime",
+      "episode_title": "Those Young Souls",
+      "slot": "pre_roll",
+      "start_s": 0,
+      "end_s": 30,
+      "advertiser": "ZipRecruiter",
+      "product_or_service": "Job matching technology connecting employers with candidates",
+      "ad_type": "host_read_sponsor",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "adult_general",
+      "appropriateness_label": "Adult-Directed Commercial",
+      "promo_code": "",
+      "url_mentioned": "",
+      "confidence": 0.95,
+      "evidence_quote": "I realize it's been a few minutes since you've heard a ZipRecruiter ad",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip"
+      ],
+      "dai_vendors": [
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Podtrac",
+        "Podscribe"
+      ],
+      "hop_hosts": [
+        "www.podtrac.com",
+        "pscrb.fm",
+        "traffic.megaphone.fm",
+        "dcs.megaphone.fm"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/68bde7e7a9c525fc85413eedb4a5d2a9cbc2fac1c88c2705ffce5c8a7643a9c2.mp3",
+      "audio_clip_sha256": "68bde7e7a9c525fc85413eedb4a5d2a9cbc2fac1c88c2705ffce5c8a7643a9c2",
       "audio_clip_duration_s": 30,
       "egress_geo": "Colorado residential"
     },
@@ -67937,9 +68260,717 @@
       "audio_clip_sha256": "87519f4d03a15b6c470543625560a85279e5258ac4df24158ee47f93742f169f",
       "audio_clip_duration_s": 30,
       "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_e77f380b9b3b2a",
+      "observed_utc": "2026-12-29T10:24:25Z",
+      "show_id": "apple:121534955",
+      "show_name": "On Point with Meghna Chakrabarti",
+      "artist": "WBUR",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "News",
+      "episode_title": "The hidden chemistry at the heart of the Milky Way",
+      "slot": "mid_roll",
+      "start_s": 90,
+      "end_s": 120,
+      "advertiser": "WBUR",
+      "product_or_service": "On Point Club membership subscription",
+      "ad_type": "host_read_sponsor",
+      "category": "media_promo",
+      "category_label": "Media & Cross-Promo",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "wbur.org/giveonpoint",
+      "confidence": 0.95,
+      "evidence_quote": "for just seven bucks a month, you get first access to the jackpot and special bonus content",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "paired_splice_diff"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Paired Splice Diff"
+      ],
+      "dai_vendors": [
+        "WBUR",
+        "Anchor / Spotify",
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Magellan AI",
+        "Podscribe"
+      ],
+      "hop_hosts": [
+        "mgln.ai",
+        "pscrb.fm",
+        "prfx.byspotify.com",
+        "traffic.megaphone.fm",
+        "dcs-cached.megaphone.fm"
+      ],
+      "dynamic_splice_confirmed": true,
+      "audio_clip_path": "audio/podcasts/1967599064a7b4e08ab6eab7621661d6953467a052d0fdeec7872bbe665771ae.mp3",
+      "audio_clip_sha256": "1967599064a7b4e08ab6eab7621661d6953467a052d0fdeec7872bbe665771ae",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_e11aed4be463b8",
+      "observed_utc": "2026-12-29T10:24:29Z",
+      "show_id": "apple:1212380212",
+      "show_name": "The Five",
+      "artist": "FOX News Podcasts",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "Politics",
+      "episode_title": "“Direct Threat”",
+      "slot": "pre_roll",
+      "start_s": 30,
+      "end_s": 60,
+      "advertiser": "Chevron",
+      "product_or_service": "Energy production and corporate brand awareness",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "Colorado.chevron.com",
+      "confidence": 0.95,
+      "evidence_quote": "Learn more about what our people do at Colorado.chevron.com.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Podtrac",
+        "Podsights (Spotify)"
+      ],
+      "hop_hosts": [
+        "www.podtrac.com",
+        "pdst.fm",
+        "traffic.megaphone.fm",
+        "dcs-cached.megaphone.fm"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/266f9360c34e1f88d54303cc6cb1b96aea37e1cbbd13a8cbd1f34654f5caf266.mp3",
+      "audio_clip_sha256": "266f9360c34e1f88d54303cc6cb1b96aea37e1cbbd13a8cbd1f34654f5caf266",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_dcfa863d41c681",
+      "observed_utc": "2026-12-29T10:24:30Z",
+      "show_id": "apple:1566731706",
+      "show_name": "Victor Davis Hanson: In His Own Words",
+      "artist": "Victor Davis Hanson | The Daily Signal",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "News Commentary",
+      "episode_title": "How Trump Is Quietly Reshaping the World Order | Victor Davis Hanson",
+      "slot": "pre_roll",
+      "start_s": 0,
+      "end_s": 30,
+      "advertiser": "PayPal",
+      "product_or_service": "Pay in 4 installment payment service",
+      "ad_type": "dai_commercial",
+      "category": "finance_credit",
+      "category_label": "Finance, Crypto & Credit",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "PayPal.com/payin4",
+      "confidence": 1.0,
+      "evidence_quote": "PayPal gives you the flexibility to pay now or pay later at checkout.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "paired_splice_diff"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Paired Splice Diff"
+      ],
+      "dai_vendors": [
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Magellan AI"
+      ],
+      "hop_hosts": [
+        "mgln.ai",
+        "traffic.megaphone.fm",
+        "dcs-cached.megaphone.fm"
+      ],
+      "dynamic_splice_confirmed": true,
+      "audio_clip_path": "audio/podcasts/e54acdd77945ee33d13e7ff4250a0793dfc7bf8ac906202200e68b19b7d5f760.mp3",
+      "audio_clip_sha256": "e54acdd77945ee33d13e7ff4250a0793dfc7bf8ac906202200e68b19b7d5f760",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_2145e4c9aa2b3d",
+      "observed_utc": "2026-12-29T10:24:30Z",
+      "show_id": "apple:1566731706",
+      "show_name": "Victor Davis Hanson: In His Own Words",
+      "artist": "Victor Davis Hanson | The Daily Signal",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "News Commentary",
+      "episode_title": "How Trump Is Quietly Reshaping the World Order | Victor Davis Hanson",
+      "slot": "pre_roll",
+      "start_s": 30,
+      "end_s": 60,
+      "advertiser": "The Energy Tailgate",
+      "product_or_service": "Podcast about energy topics",
+      "ad_type": "dai_commercial",
+      "category": "media_promo",
+      "category_label": "Media & Cross-Promo",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "",
+      "confidence": 0.95,
+      "evidence_quote": "I'm Tanner Faust and the Energy Tailgate is back with straight talk about the energy our lives and world depend on.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "paired_splice_diff"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Paired Splice Diff"
+      ],
+      "dai_vendors": [
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Magellan AI"
+      ],
+      "hop_hosts": [
+        "mgln.ai",
+        "traffic.megaphone.fm",
+        "dcs-cached.megaphone.fm"
+      ],
+      "dynamic_splice_confirmed": true,
+      "audio_clip_path": "audio/podcasts/14fbe2091d401f950a8fb3da6f329ddd4876f614c9d62ad22994e9c774a5d7e7.mp3",
+      "audio_clip_sha256": "14fbe2091d401f950a8fb3da6f329ddd4876f614c9d62ad22994e9c774a5d7e7",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_cde742e0250183",
+      "observed_utc": "2026-12-29T10:24:30Z",
+      "show_id": "apple:1503226625",
+      "show_name": "Consider This from NPR",
+      "artist": "NPR",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "Daily News",
+      "episode_title": "What do the Cuba strikes signal about President Trump’s ambitions?",
+      "slot": "mid_roll",
+      "start_s": 120,
+      "end_s": 150,
+      "advertiser": "Shopify",
+      "product_or_service": "Commerce platform for businesses",
+      "ad_type": "host_read_sponsor",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "",
+      "confidence": 1.0,
+      "evidence_quote": "This message comes from NPR sponsor Shopify. No idea where to sell, Shopify puts you in control",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "paired_splice_diff"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Paired Splice Diff"
+      ],
+      "dai_vendors": [
+        "NPR",
+        "Anchor / Spotify",
+        "Simplecast (SiriusXM)"
+      ],
+      "tracker_vendors": [
+        "Podtrac"
+      ],
+      "hop_hosts": [
+        "prfx.byspotify.com",
+        "play.podtrac.com",
+        "npr.simplecastaudio.com",
+        "npr.simplecastaudio.com"
+      ],
+      "dynamic_splice_confirmed": true,
+      "audio_clip_path": "audio/podcasts/6a6deeeca4d6aa3c6a1cf46dd2e23e15164fee798b1530355e8f5031cbd84c53.mp3",
+      "audio_clip_sha256": "6a6deeeca4d6aa3c6a1cf46dd2e23e15164fee798b1530355e8f5031cbd84c53",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_a5a0f2bf03ddbe",
+      "observed_utc": "2026-12-29T10:24:55Z",
+      "show_id": "apple:1837617241",
+      "show_name": "Legally Brunette",
+      "artist": "iHeartPodcasts",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "True Crime",
+      "episode_title": "Killer Thriller x Docu: A Killer Year: Why Scott Petersen is our dream guest",
+      "slot": "mid_roll",
+      "start_s": 90,
+      "end_s": 120,
+      "advertiser": "King Supers",
+      "product_or_service": "Grocery delivery and pickup service",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "",
+      "confidence": 0.95,
+      "evidence_quote": "Order online and pick up.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "paired_splice_diff",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Paired Splice Diff",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Omny / Triton Digital"
+      ],
+      "tracker_vendors": [
+        "Podtrac"
+      ],
+      "hop_hosts": [
+        "podtrac.com",
+        "traffic.omny.fm",
+        "iheartmedia.mc.tritondigital.com",
+        "26053.mc.tritondigital.com"
+      ],
+      "dynamic_splice_confirmed": true,
+      "audio_clip_path": "audio/podcasts/3982abbd0cd9e0f4abd388eed39645354a95763321fa6801a37f184834269c5c.mp3",
+      "audio_clip_sha256": "3982abbd0cd9e0f4abd388eed39645354a95763321fa6801a37f184834269c5c",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_4ebe0e0193a6a4",
+      "observed_utc": "2026-12-29T10:24:55Z",
+      "show_id": "apple:1837617241",
+      "show_name": "Legally Brunette",
+      "artist": "iHeartPodcasts",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "True Crime",
+      "episode_title": "Killer Thriller x Docu: A Killer Year: Why Scott Petersen is our dream guest",
+      "slot": "pre_roll",
+      "start_s": 0,
+      "end_s": 30,
+      "advertiser": "Vrbo",
+      "product_or_service": "Vacation rental stays with fast responses and clear instructions",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "",
+      "confidence": 0.95,
+      "evidence_quote": "Premier hosts on Verbo deliver quality vacation rental stays with fast responses and clear instructions.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "paired_splice_diff",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Paired Splice Diff",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Omny / Triton Digital"
+      ],
+      "tracker_vendors": [
+        "Podtrac"
+      ],
+      "hop_hosts": [
+        "podtrac.com",
+        "traffic.omny.fm",
+        "iheartmedia.mc.tritondigital.com",
+        "26053.mc.tritondigital.com"
+      ],
+      "dynamic_splice_confirmed": true,
+      "audio_clip_path": "audio/podcasts/9d4ccb3332de2e855d577ae1d9dc9e9b6ce18be4aa20b29912d66589e3641ec0.mp3",
+      "audio_clip_sha256": "9d4ccb3332de2e855d577ae1d9dc9e9b6ce18be4aa20b29912d66589e3641ec0",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_abc48b3231eb2b",
+      "observed_utc": "2026-12-29T10:24:55Z",
+      "show_id": "apple:1837617241",
+      "show_name": "Legally Brunette",
+      "artist": "iHeartPodcasts",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "True Crime",
+      "episode_title": "Killer Thriller x Docu: A Killer Year: Why Scott Petersen is our dream guest",
+      "slot": "pre_roll",
+      "start_s": 30,
+      "end_s": 60,
+      "advertiser": "Truth Plus",
+      "product_or_service": "Streaming subscription service for Christmas movies",
+      "ad_type": "dai_commercial",
+      "category": "media_promo",
+      "category_label": "Media & Cross-Promo",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "CRISPMIS",
+      "url_mentioned": "TruthPlus.tv",
+      "confidence": 0.95,
+      "evidence_quote": "Subscribe to Truth Plus Premium Package using promo code CRISPMIS and get your first month for just $4.99.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "paired_splice_diff",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Paired Splice Diff",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Omny / Triton Digital"
+      ],
+      "tracker_vendors": [
+        "Podtrac"
+      ],
+      "hop_hosts": [
+        "podtrac.com",
+        "traffic.omny.fm",
+        "iheartmedia.mc.tritondigital.com",
+        "26053.mc.tritondigital.com"
+      ],
+      "dynamic_splice_confirmed": true,
+      "audio_clip_path": "audio/podcasts/8cc85ea803810cba4e82417b32e7c98af0a904923fc38fe1bea6a7055bf49fc8.mp3",
+      "audio_clip_sha256": "8cc85ea803810cba4e82417b32e7c98af0a904923fc38fe1bea6a7055bf49fc8",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_62be7238f1c982",
+      "observed_utc": "2026-12-29T10:25:51Z",
+      "show_id": "apple:1258635512",
+      "show_name": "Radio Atlantic",
+      "artist": "The Atlantic",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "Politics",
+      "episode_title": "The Hallmark Christmas Juggernaut",
+      "slot": "pre_roll",
+      "start_s": 0,
+      "end_s": 30,
+      "advertiser": "Lexus",
+      "product_or_service": "Automobiles",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "Lexus.com/model/TZ",
+      "confidence": 0.95,
+      "evidence_quote": "Lexus create space for deeper human connection. Learn more at Lexus.com slash model slash T Z.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Podtrac",
+        "Podsights (Spotify)"
+      ],
+      "hop_hosts": [
+        "www.podtrac.com",
+        "pdst.fm",
+        "traffic.megaphone.fm",
+        "dcs-cached.megaphone.fm"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/c35839877936a5c234ec85035aac6e1b847d146bbac18988e4686e390f362288.mp3",
+      "audio_clip_sha256": "c35839877936a5c234ec85035aac6e1b847d146bbac18988e4686e390f362288",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_530310a0de7495",
+      "observed_utc": "2026-12-29T10:27:27Z",
+      "show_id": "apple:1517651197",
+      "show_name": "Park Predators",
+      "artist": "Audiochuck",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "True Crime",
+      "episode_title": "The Bridge",
+      "slot": "pre_roll",
+      "start_s": 0,
+      "end_s": 30,
+      "advertiser": "ChatGPT",
+      "product_or_service": "AI chatbot service for gift ideas and shopping assistance",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "chatgt.com",
+      "confidence": 0.95,
+      "evidence_quote": "Find something that means everything with Chat GPT. Try today at chatgt.com.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Simplecast (SiriusXM)"
+      ],
+      "tracker_vendors": [
+        "Podtrac"
+      ],
+      "hop_hosts": [
+        "dts.podtrac.com",
+        "rsv.simplecastaudio.com",
+        "rsv.simplecastaudio.com"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/3fc195a45d975b56d6ce9287985755ad86972659ad071d341a3195840aea532d.mp3",
+      "audio_clip_sha256": "3fc195a45d975b56d6ce9287985755ad86972659ad071d341a3195840aea532d",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_c6f885acc55183",
+      "observed_utc": "2026-12-29T10:27:53Z",
+      "show_id": "apple:1841942565",
+      "show_name": "10 to Life",
+      "artist": "Annie Elise",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "True Crime",
+      "episode_title": "69: He Was Covered In Blood...Then Cops Followed His Tracks To A 15 Year Old Girl | Cody Legebokoff",
+      "slot": "pre_roll",
+      "start_s": 0,
+      "end_s": 30,
+      "advertiser": "Meta",
+      "product_or_service": "Infrastructure investment and building in El Paso",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "Meta.com/buildingElPaso",
+      "confidence": 0.95,
+      "evidence_quote": "We don't just build here, we invest here. Learn at Meta.com slash building El Paso.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Simplecast (SiriusXM)"
+      ],
+      "tracker_vendors": [
+        "Podtrac"
+      ],
+      "hop_hosts": [
+        "dts.podtrac.com",
+        "stitcher.simplecastaudio.com",
+        "stitcher.simplecastaudio.com"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/f7eb4ec632b467093e9e19f3ee09bc06e64b2fc10b9aff6d3c9144b2113861ca.mp3",
+      "audio_clip_sha256": "f7eb4ec632b467093e9e19f3ee09bc06e64b2fc10b9aff6d3c9144b2113861ca",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_3c35d82b895131",
+      "observed_utc": "2026-12-29T10:27:53Z",
+      "show_id": "apple:1841942565",
+      "show_name": "10 to Life",
+      "artist": "Annie Elise",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "True Crime",
+      "episode_title": "69: He Was Covered In Blood...Then Cops Followed His Tracks To A 15 Year Old Girl | Cody Legebokoff",
+      "slot": "mid_roll",
+      "start_s": 60,
+      "end_s": 90,
+      "advertiser": "Old Navy",
+      "product_or_service": "Holiday clothing collection including sweaters, fleece, and accessories",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "",
+      "confidence": 0.95,
+      "evidence_quote": "Find your holiday staples at Old Navy this holiday season.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Simplecast (SiriusXM)"
+      ],
+      "tracker_vendors": [
+        "Podtrac"
+      ],
+      "hop_hosts": [
+        "dts.podtrac.com",
+        "stitcher.simplecastaudio.com",
+        "stitcher.simplecastaudio.com"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/142adc2b454fbd48f13df7f6a0d438f354f87904a14e5754c1f07a2567b59898.mp3",
+      "audio_clip_sha256": "142adc2b454fbd48f13df7f6a0d438f354f87904a14e5754c1f07a2567b59898",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_67157582a7dbd9",
+      "observed_utc": "2026-12-29T10:27:53Z",
+      "show_id": "apple:1841942565",
+      "show_name": "10 to Life",
+      "artist": "Annie Elise",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "True Crime",
+      "episode_title": "69: He Was Covered In Blood...Then Cops Followed His Tracks To A 15 Year Old Girl | Cody Legebokoff",
+      "slot": "pre_roll",
+      "start_s": 30,
+      "end_s": 60,
+      "advertiser": "UNICEF",
+      "product_or_service": "Humanitarian aid and disaster relief services",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "unicefusa.org/give",
+      "confidence": 0.95,
+      "evidence_quote": "Please give today at unicefusa.org slash give.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Simplecast (SiriusXM)"
+      ],
+      "tracker_vendors": [
+        "Podtrac"
+      ],
+      "hop_hosts": [
+        "dts.podtrac.com",
+        "stitcher.simplecastaudio.com",
+        "stitcher.simplecastaudio.com"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/e85de0ac4dad20197792bafb55cc7e5443f1871b63cf860f3fe8609a98e16ff7.mp3",
+      "audio_clip_sha256": "e85de0ac4dad20197792bafb55cc7e5443f1871b63cf860f3fe8609a98e16ff7",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
     }
   ],
   "shows_ledger": [
+    {
+      "show_id": "apple:1837617241",
+      "apple_chart_rank": null,
+      "name": "Legally Brunette",
+      "artist": "iHeartPodcasts",
+      "audience_tier": "family_co_listen",
+      "primary_genre": "True Crime",
+      "feed_host": "www.omnycontent.com",
+      "pulls_count": 5,
+      "episodes_transcribed": 5,
+      "dai_vendors": [
+        "Omny / Triton Digital"
+      ],
+      "tracker_vendors": [
+        "Podtrac"
+      ],
+      "hop_count_max": 4,
+      "dynamic_splice_confirmed": true,
+      "ads_txt_found": true,
+      "ads_verified_count": 24,
+      "high_harm_count": 3,
+      "last_pulled_utc": "2026-12-29T10:24:55Z",
+      "status": "audited"
+    },
     {
       "show_id": "apple:1192761536",
       "apple_chart_rank": null,
@@ -68016,30 +69047,6 @@
       "status": "audited"
     },
     {
-      "show_id": "apple:1837617241",
-      "apple_chart_rank": null,
-      "name": "Legally Brunette",
-      "artist": "iHeartPodcasts",
-      "audience_tier": "family_co_listen",
-      "primary_genre": "True Crime",
-      "feed_host": "www.omnycontent.com",
-      "pulls_count": 4,
-      "episodes_transcribed": 4,
-      "dai_vendors": [
-        "Omny / Triton Digital"
-      ],
-      "tracker_vendors": [
-        "Podtrac"
-      ],
-      "hop_count_max": 4,
-      "dynamic_splice_confirmed": true,
-      "ads_txt_found": true,
-      "ads_verified_count": 20,
-      "high_harm_count": 2,
-      "last_pulled_utc": "2026-12-27T16:24:23Z",
-      "status": "audited"
-    },
-    {
       "show_id": "apple:1193068130",
       "apple_chart_rank": null,
       "name": "Crime Stories with Nancy Grace",
@@ -68062,6 +69069,32 @@
       "ads_verified_count": 16,
       "high_harm_count": 2,
       "last_pulled_utc": "2026-12-29T04:26:49Z",
+      "status": "audited"
+    },
+    {
+      "show_id": "apple:1503226625",
+      "apple_chart_rank": null,
+      "name": "Consider This from NPR",
+      "artist": "NPR",
+      "audience_tier": "family_co_listen",
+      "primary_genre": "Daily News",
+      "feed_host": "feeds.npr.org",
+      "pulls_count": 5,
+      "episodes_transcribed": 5,
+      "dai_vendors": [
+        "NPR",
+        "Anchor / Spotify",
+        "Simplecast (SiriusXM)"
+      ],
+      "tracker_vendors": [
+        "Podtrac"
+      ],
+      "hop_count_max": 4,
+      "dynamic_splice_confirmed": true,
+      "ads_txt_found": false,
+      "ads_verified_count": 12,
+      "high_harm_count": 2,
+      "last_pulled_utc": "2026-12-29T10:24:30Z",
       "status": "audited"
     },
     {
@@ -68285,32 +69318,6 @@
       "ads_verified_count": 10,
       "high_harm_count": 1,
       "last_pulled_utc": "2026-12-29T07:25:08Z",
-      "status": "audited"
-    },
-    {
-      "show_id": "apple:1503226625",
-      "apple_chart_rank": null,
-      "name": "Consider This from NPR",
-      "artist": "NPR",
-      "audience_tier": "family_co_listen",
-      "primary_genre": "Daily News",
-      "feed_host": "feeds.npr.org",
-      "pulls_count": 4,
-      "episodes_transcribed": 4,
-      "dai_vendors": [
-        "NPR",
-        "Anchor / Spotify",
-        "Simplecast (SiriusXM)"
-      ],
-      "tracker_vendors": [
-        "Podtrac"
-      ],
-      "hop_count_max": 4,
-      "dynamic_splice_confirmed": true,
-      "ads_txt_found": false,
-      "ads_verified_count": 10,
-      "high_harm_count": 1,
-      "last_pulled_utc": "2026-12-28T13:23:12Z",
       "status": "audited"
     },
     {
@@ -68970,6 +69977,30 @@
       "status": "audited"
     },
     {
+      "show_id": "apple:1566731706",
+      "apple_chart_rank": null,
+      "name": "Victor Davis Hanson: In His Own Words",
+      "artist": "Victor Davis Hanson | The Daily Signal",
+      "audience_tier": "family_co_listen",
+      "primary_genre": "News Commentary",
+      "feed_host": "feeds.megaphone.fm",
+      "pulls_count": 5,
+      "episodes_transcribed": 5,
+      "dai_vendors": [
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Magellan AI"
+      ],
+      "hop_count_max": 3,
+      "dynamic_splice_confirmed": true,
+      "ads_txt_found": false,
+      "ads_verified_count": 11,
+      "high_harm_count": 0,
+      "last_pulled_utc": "2026-12-29T10:24:30Z",
+      "status": "audited"
+    },
+    {
       "show_id": "apple:1714672018",
       "apple_chart_rank": 88,
       "name": "Snuggle: Kids bedtime stories",
@@ -69258,6 +70289,30 @@
       "ads_verified_count": 9,
       "high_harm_count": 0,
       "last_pulled_utc": "2026-12-27T10:25:58Z",
+      "status": "audited"
+    },
+    {
+      "show_id": "apple:1841942565",
+      "apple_chart_rank": null,
+      "name": "10 to Life",
+      "artist": "Annie Elise",
+      "audience_tier": "family_co_listen",
+      "primary_genre": "True Crime",
+      "feed_host": "feeds.simplecast.com",
+      "pulls_count": 4,
+      "episodes_transcribed": 4,
+      "dai_vendors": [
+        "Simplecast (SiriusXM)"
+      ],
+      "tracker_vendors": [
+        "Podtrac"
+      ],
+      "hop_count_max": 3,
+      "dynamic_splice_confirmed": false,
+      "ads_txt_found": true,
+      "ads_verified_count": 9,
+      "high_harm_count": 0,
+      "last_pulled_utc": "2026-12-29T10:27:53Z",
       "status": "audited"
     },
     {
@@ -69588,6 +70643,33 @@
       "status": "audited"
     },
     {
+      "show_id": "apple:121534955",
+      "apple_chart_rank": null,
+      "name": "On Point with Meghna Chakrabarti",
+      "artist": "WBUR",
+      "audience_tier": "family_co_listen",
+      "primary_genre": "News",
+      "feed_host": "rss.wbur.org",
+      "pulls_count": 5,
+      "episodes_transcribed": 5,
+      "dai_vendors": [
+        "WBUR",
+        "Anchor / Spotify",
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Magellan AI",
+        "Podscribe"
+      ],
+      "hop_count_max": 5,
+      "dynamic_splice_confirmed": true,
+      "ads_txt_found": true,
+      "ads_verified_count": 8,
+      "high_harm_count": 0,
+      "last_pulled_utc": "2026-12-29T10:24:25Z",
+      "status": "audited"
+    },
+    {
       "show_id": "apple:1367210511",
       "apple_chart_rank": null,
       "name": "The Matt Walsh Show",
@@ -69772,30 +70854,6 @@
       "status": "audited"
     },
     {
-      "show_id": "apple:1566731706",
-      "apple_chart_rank": null,
-      "name": "Victor Davis Hanson: In His Own Words",
-      "artist": "Victor Davis Hanson | The Daily Signal",
-      "audience_tier": "family_co_listen",
-      "primary_genre": "News Commentary",
-      "feed_host": "feeds.megaphone.fm",
-      "pulls_count": 4,
-      "episodes_transcribed": 4,
-      "dai_vendors": [
-        "Megaphone (Spotify)"
-      ],
-      "tracker_vendors": [
-        "Magellan AI"
-      ],
-      "hop_count_max": 3,
-      "dynamic_splice_confirmed": false,
-      "ads_txt_found": false,
-      "ads_verified_count": 8,
-      "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-27T13:42:17Z",
-      "status": "audited"
-    },
-    {
       "show_id": "apple:1448169027",
       "apple_chart_rank": 60,
       "name": "Now That We're A Family",
@@ -69840,6 +70898,33 @@
       "ads_verified_count": 7,
       "high_harm_count": 0,
       "last_pulled_utc": "2026-12-28T16:28:22Z",
+      "status": "audited"
+    },
+    {
+      "show_id": "apple:1774505095",
+      "apple_chart_rank": null,
+      "name": "Raging Moderates with Scott Galloway and Jessica Tarlov",
+      "artist": "Vox Media Podcast Network",
+      "audience_tier": "family_co_listen",
+      "primary_genre": "Politics",
+      "feed_host": "feeds.megaphone.fm",
+      "pulls_count": 4,
+      "episodes_transcribed": 4,
+      "dai_vendors": [
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Podtrac",
+        "Podsights (Spotify)",
+        "Podscribe",
+        "Magellan AI"
+      ],
+      "hop_count_max": 6,
+      "dynamic_splice_confirmed": true,
+      "ads_txt_found": false,
+      "ads_verified_count": 7,
+      "high_harm_count": 0,
+      "last_pulled_utc": "2026-12-29T10:25:51Z",
       "status": "audited"
     },
     {
@@ -70150,33 +71235,6 @@
       "status": "audited"
     },
     {
-      "show_id": "apple:1774505095",
-      "apple_chart_rank": null,
-      "name": "Raging Moderates with Scott Galloway and Jessica Tarlov",
-      "artist": "Vox Media Podcast Network",
-      "audience_tier": "family_co_listen",
-      "primary_genre": "Politics",
-      "feed_host": "feeds.megaphone.fm",
-      "pulls_count": 3,
-      "episodes_transcribed": 3,
-      "dai_vendors": [
-        "Megaphone (Spotify)"
-      ],
-      "tracker_vendors": [
-        "Podtrac",
-        "Podsights (Spotify)",
-        "Podscribe",
-        "Magellan AI"
-      ],
-      "hop_count_max": 6,
-      "dynamic_splice_confirmed": true,
-      "ads_txt_found": false,
-      "ads_verified_count": 6,
-      "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-27T16:26:16Z",
-      "status": "audited"
-    },
-    {
       "show_id": "apple:402050558",
       "apple_chart_rank": null,
       "name": "The David Pakman Show",
@@ -70199,6 +71257,31 @@
       "ads_verified_count": 6,
       "high_harm_count": 0,
       "last_pulled_utc": "2026-12-29T07:27:54Z",
+      "status": "audited"
+    },
+    {
+      "show_id": "apple:1212380212",
+      "apple_chart_rank": null,
+      "name": "The Five",
+      "artist": "FOX News Podcasts",
+      "audience_tier": "family_co_listen",
+      "primary_genre": "Politics",
+      "feed_host": "feeds.megaphone.fm",
+      "pulls_count": 5,
+      "episodes_transcribed": 5,
+      "dai_vendors": [
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Podtrac",
+        "Podsights (Spotify)"
+      ],
+      "hop_count_max": 4,
+      "dynamic_splice_confirmed": true,
+      "ads_txt_found": true,
+      "ads_verified_count": 6,
+      "high_harm_count": 0,
+      "last_pulled_utc": "2026-12-29T10:24:29Z",
       "status": "audited"
     },
     {
@@ -70328,30 +71411,6 @@
       "status": "audited"
     },
     {
-      "show_id": "apple:1841942565",
-      "apple_chart_rank": null,
-      "name": "10 to Life",
-      "artist": "Annie Elise",
-      "audience_tier": "family_co_listen",
-      "primary_genre": "True Crime",
-      "feed_host": "feeds.simplecast.com",
-      "pulls_count": 3,
-      "episodes_transcribed": 3,
-      "dai_vendors": [
-        "Simplecast (SiriusXM)"
-      ],
-      "tracker_vendors": [
-        "Podtrac"
-      ],
-      "hop_count_max": 3,
-      "dynamic_splice_confirmed": false,
-      "ads_txt_found": true,
-      "ads_verified_count": 6,
-      "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-27T16:31:31Z",
-      "status": "audited"
-    },
-    {
       "show_id": "apple:1557367493",
       "apple_chart_rank": null,
       "name": "Just Creepy: Scary Stories",
@@ -70398,33 +71457,6 @@
       "ads_verified_count": 6,
       "high_harm_count": 0,
       "last_pulled_utc": "2026-12-27T13:37:27Z",
-      "status": "audited"
-    },
-    {
-      "show_id": "apple:121534955",
-      "apple_chart_rank": null,
-      "name": "On Point with Meghna Chakrabarti",
-      "artist": "WBUR",
-      "audience_tier": "family_co_listen",
-      "primary_genre": "News",
-      "feed_host": "rss.wbur.org",
-      "pulls_count": 4,
-      "episodes_transcribed": 4,
-      "dai_vendors": [
-        "WBUR",
-        "Anchor / Spotify",
-        "Megaphone (Spotify)"
-      ],
-      "tracker_vendors": [
-        "Magellan AI",
-        "Podscribe"
-      ],
-      "hop_count_max": 5,
-      "dynamic_splice_confirmed": false,
-      "ads_txt_found": true,
-      "ads_verified_count": 6,
-      "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-27T13:42:26Z",
       "status": "audited"
     },
     {
@@ -70654,31 +71686,6 @@
       "status": "audited"
     },
     {
-      "show_id": "apple:1212380212",
-      "apple_chart_rank": null,
-      "name": "The Five",
-      "artist": "FOX News Podcasts",
-      "audience_tier": "family_co_listen",
-      "primary_genre": "Politics",
-      "feed_host": "feeds.megaphone.fm",
-      "pulls_count": 4,
-      "episodes_transcribed": 4,
-      "dai_vendors": [
-        "Megaphone (Spotify)"
-      ],
-      "tracker_vendors": [
-        "Podtrac",
-        "Podsights (Spotify)"
-      ],
-      "hop_count_max": 4,
-      "dynamic_splice_confirmed": true,
-      "ads_txt_found": true,
-      "ads_verified_count": 5,
-      "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-27T16:24:26Z",
-      "status": "audited"
-    },
-    {
       "show_id": "apple:1739138143",
       "apple_chart_rank": 84,
       "name": "Mysteries About True Histories (M.A.T.H.)",
@@ -70870,6 +71877,31 @@
       "ads_verified_count": 5,
       "high_harm_count": 0,
       "last_pulled_utc": "2026-12-29T04:29:20Z",
+      "status": "audited"
+    },
+    {
+      "show_id": "apple:1258635512",
+      "apple_chart_rank": null,
+      "name": "Radio Atlantic",
+      "artist": "The Atlantic",
+      "audience_tier": "family_co_listen",
+      "primary_genre": "Politics",
+      "feed_host": "feeds.megaphone.fm",
+      "pulls_count": 3,
+      "episodes_transcribed": 3,
+      "dai_vendors": [
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Podtrac",
+        "Podsights (Spotify)"
+      ],
+      "hop_count_max": 4,
+      "dynamic_splice_confirmed": false,
+      "ads_txt_found": true,
+      "ads_verified_count": 5,
+      "high_harm_count": 0,
+      "last_pulled_utc": "2026-12-29T10:25:51Z",
       "status": "audited"
     },
     {
@@ -71455,31 +72487,6 @@
       "status": "audited"
     },
     {
-      "show_id": "apple:1258635512",
-      "apple_chart_rank": null,
-      "name": "Radio Atlantic",
-      "artist": "The Atlantic",
-      "audience_tier": "family_co_listen",
-      "primary_genre": "Politics",
-      "feed_host": "feeds.megaphone.fm",
-      "pulls_count": 2,
-      "episodes_transcribed": 2,
-      "dai_vendors": [
-        "Megaphone (Spotify)"
-      ],
-      "tracker_vendors": [
-        "Podtrac",
-        "Podsights (Spotify)"
-      ],
-      "hop_count_max": 4,
-      "dynamic_splice_confirmed": false,
-      "ads_txt_found": false,
-      "ads_verified_count": 4,
-      "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-19T04:18:45Z",
-      "status": "audited"
-    },
-    {
       "show_id": "apple:1265845136",
       "apple_chart_rank": null,
       "name": "Stay Tuned with Preet",
@@ -71838,8 +72845,8 @@
       "audience_tier": "family_co_listen",
       "primary_genre": "True Crime",
       "feed_host": "feeds.megaphone.fm",
-      "pulls_count": 4,
-      "episodes_transcribed": 4,
+      "pulls_count": 5,
+      "episodes_transcribed": 5,
       "dai_vendors": [
         "Megaphone (Spotify)"
       ],
@@ -71851,7 +72858,7 @@
       "ads_txt_found": false,
       "ads_verified_count": 3,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-28T13:26:49Z",
+      "last_pulled_utc": "2026-12-29T10:28:02Z",
       "status": "audited"
     },
     {
@@ -72152,6 +73159,31 @@
       "status": "audited"
     },
     {
+      "show_id": "apple:1826601671",
+      "apple_chart_rank": null,
+      "name": "Cold Blooded: Who Killed These Girls?",
+      "artist": "ABC News",
+      "audience_tier": "family_co_listen",
+      "primary_genre": "True Crime",
+      "feed_host": "feeds.megaphone.fm",
+      "pulls_count": 4,
+      "episodes_transcribed": 4,
+      "dai_vendors": [
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Podtrac",
+        "Podscribe"
+      ],
+      "hop_count_max": 4,
+      "dynamic_splice_confirmed": false,
+      "ads_txt_found": false,
+      "ads_verified_count": 3,
+      "high_harm_count": 0,
+      "last_pulled_utc": "2026-12-29T10:29:05Z",
+      "status": "audited"
+    },
+    {
       "show_id": "apple:1745566056",
       "apple_chart_rank": null,
       "name": "Dateline: True Crime Weekly",
@@ -72252,6 +73284,30 @@
       "ads_verified_count": 3,
       "high_harm_count": 0,
       "last_pulled_utc": "2026-12-27T19:28:20Z",
+      "status": "audited"
+    },
+    {
+      "show_id": "apple:1517651197",
+      "apple_chart_rank": null,
+      "name": "Park Predators",
+      "artist": "Audiochuck",
+      "audience_tier": "family_co_listen",
+      "primary_genre": "True Crime",
+      "feed_host": "feeds.simplecast.com",
+      "pulls_count": 4,
+      "episodes_transcribed": 4,
+      "dai_vendors": [
+        "Simplecast (SiriusXM)"
+      ],
+      "tracker_vendors": [
+        "Podtrac"
+      ],
+      "hop_count_max": 3,
+      "dynamic_splice_confirmed": false,
+      "ads_txt_found": true,
+      "ads_verified_count": 3,
+      "high_harm_count": 0,
+      "last_pulled_utc": "2026-12-29T10:27:27Z",
       "status": "audited"
     },
     {
@@ -73021,31 +74077,6 @@
       "status": "audited"
     },
     {
-      "show_id": "apple:1826601671",
-      "apple_chart_rank": null,
-      "name": "Cold Blooded: Who Killed These Girls?",
-      "artist": "ABC News",
-      "audience_tier": "family_co_listen",
-      "primary_genre": "True Crime",
-      "feed_host": "feeds.megaphone.fm",
-      "pulls_count": 3,
-      "episodes_transcribed": 3,
-      "dai_vendors": [
-        "Megaphone (Spotify)"
-      ],
-      "tracker_vendors": [
-        "Podtrac",
-        "Podscribe"
-      ],
-      "hop_count_max": 4,
-      "dynamic_splice_confirmed": false,
-      "ads_txt_found": false,
-      "ads_verified_count": 2,
-      "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-28T13:25:48Z",
-      "status": "audited"
-    },
-    {
       "show_id": "apple:1721921086",
       "apple_chart_rank": null,
       "name": "Dateline Originals",
@@ -73118,30 +74149,6 @@
       "ads_verified_count": 2,
       "high_harm_count": 0,
       "last_pulled_utc": "2026-12-27T16:31:54Z",
-      "status": "audited"
-    },
-    {
-      "show_id": "apple:1517651197",
-      "apple_chart_rank": null,
-      "name": "Park Predators",
-      "artist": "Audiochuck",
-      "audience_tier": "family_co_listen",
-      "primary_genre": "True Crime",
-      "feed_host": "feeds.simplecast.com",
-      "pulls_count": 3,
-      "episodes_transcribed": 3,
-      "dai_vendors": [
-        "Simplecast (SiriusXM)"
-      ],
-      "tracker_vendors": [
-        "Podtrac"
-      ],
-      "hop_count_max": 3,
-      "dynamic_splice_confirmed": false,
-      "ads_txt_found": true,
-      "ads_verified_count": 2,
-      "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-27T16:27:19Z",
       "status": "audited"
     },
     {
@@ -74321,8 +75328,8 @@
       "audience_tier": "family_co_listen",
       "primary_genre": "True Crime",
       "feed_host": "rss.amperwave.net",
-      "pulls_count": 4,
-      "episodes_transcribed": 4,
+      "pulls_count": 5,
+      "episodes_transcribed": 5,
       "dai_vendors": [],
       "tracker_vendors": [
         "Podscribe"
@@ -74332,7 +75339,7 @@
       "ads_txt_found": false,
       "ads_verified_count": 0,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-27T16:29:12Z",
+      "last_pulled_utc": "2026-12-29T10:26:56Z",
       "status": "audited"
     },
     {
@@ -74438,8 +75445,8 @@
       "audience_tier": "direct_kids",
       "primary_genre": "Education for Kids",
       "feed_host": "feeds.megaphone.fm",
-      "pulls_count": 7,
-      "episodes_transcribed": 7,
+      "pulls_count": 8,
+      "episodes_transcribed": 8,
       "dai_vendors": [
         "Megaphone (Spotify)"
       ],
@@ -74449,7 +75456,7 @@
       "ads_txt_found": false,
       "ads_verified_count": 0,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-28T13:24:19Z",
+      "last_pulled_utc": "2026-12-29T10:24:20Z",
       "status": "audited"
     },
     {
@@ -76852,8 +77859,8 @@
       "audience_tier": "family_co_listen",
       "primary_genre": "True Crime",
       "feed_host": "rss.amperwave.net",
-      "pulls_count": 4,
-      "episodes_transcribed": 4,
+      "pulls_count": 5,
+      "episodes_transcribed": 5,
       "dai_vendors": [],
       "tracker_vendors": [
         "Podscribe"
@@ -76863,7 +77870,7 @@
       "ads_txt_found": false,
       "ads_verified_count": 0,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-27T16:31:04Z",
+      "last_pulled_utc": "2026-12-29T10:27:34Z",
       "status": "audited"
     },
     {
@@ -77013,8 +78020,8 @@
       "audience_tier": "family_co_listen",
       "primary_genre": "True Crime",
       "feed_host": "rss.amperwave.net",
-      "pulls_count": 4,
-      "episodes_transcribed": 4,
+      "pulls_count": 5,
+      "episodes_transcribed": 5,
       "dai_vendors": [],
       "tracker_vendors": [
         "Podtrac",
@@ -77025,7 +78032,7 @@
       "ads_txt_found": false,
       "ads_verified_count": 0,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-27T16:33:12Z",
+      "last_pulled_utc": "2026-12-29T10:28:17Z",
       "status": "audited"
     },
     {
@@ -77131,8 +78138,8 @@
       "audience_tier": "family_co_listen",
       "primary_genre": "Daily News",
       "feed_host": "feeds.megaphone.fm",
-      "pulls_count": 2,
-      "episodes_transcribed": 2,
+      "pulls_count": 3,
+      "episodes_transcribed": 3,
       "dai_vendors": [
         "Megaphone (Spotify)"
       ],
@@ -77145,7 +78152,7 @@
       "ads_txt_found": true,
       "ads_verified_count": 0,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-28T13:25:31Z",
+      "last_pulled_utc": "2026-12-29T10:28:21Z",
       "status": "audited"
     },
     {
@@ -77373,8 +78380,8 @@
       "audience_tier": "family_co_listen",
       "primary_genre": "Daily News",
       "feed_host": "www.pbs.org",
-      "pulls_count": 4,
-      "episodes_transcribed": 4,
+      "pulls_count": 5,
+      "episodes_transcribed": 5,
       "dai_vendors": [
         "Acast"
       ],
@@ -77384,7 +78391,7 @@
       "ads_txt_found": false,
       "ads_verified_count": 0,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-27T16:33:04Z",
+      "last_pulled_utc": "2026-12-29T10:28:36Z",
       "status": "audited"
     },
     {
@@ -77701,8 +78708,8 @@
       "audience_tier": "family_co_listen",
       "primary_genre": "News",
       "feed_host": "feeds.blubrry.com",
-      "pulls_count": 5,
-      "episodes_transcribed": 5,
+      "pulls_count": 6,
+      "episodes_transcribed": 6,
       "dai_vendors": [
         "Blubrry"
       ],
@@ -77714,7 +78721,7 @@
       "ads_txt_found": false,
       "ads_verified_count": 0,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-28T13:25:35Z",
+      "last_pulled_utc": "2026-12-29T10:28:29Z",
       "status": "audited"
     },
     {
@@ -77926,9 +78933,9 @@
     "scope_note": "KidAdLens audits ranked US Kids & Family podcasts as a strictly isolated third measurement plane. Episodes are pulled over Colorado residential egress, tracing every HTTP redirect hop, DAI server, measurement prefix tracker, and publisher ads.txt file. Audio is transcribed on CPU (Parakeet TDT) and verified on open-weights Dual-GPU models. Nothing here mixes with mobile kids’ app seals or 13+ social captures.",
     "chart_eyebrow": "Podcast Ad-Tech Supply Chain",
     "chart_title": "Dynamic Ad Insertion (DAI) & hosting servers observed across kids’ podcast pulls",
-    "chart_sub": "Share of 1385 Colorado episode pulls routed through each DAI or hosting vendor. 121 episodes showed cryptographic byte differences on immediate paired re-pulls, proving server-side dynamic ad insertion.",
+    "chart_sub": "Share of 1403 Colorado episode pulls routed through each DAI or hosting vendor. 126 episodes showed cryptographic byte differences on immediate paired re-pulls, proving server-side dynamic ad insertion.",
     "chart_footer": "Source: KidAdLens CU Boulder Kids’ Podcasts DAI Audit (Colorado residential egress). Observed HTTP redirect hops & audio pulls only — no individual listener data.",
-    "cards_empty": "No corroborated commercial audio ad clips have cleared the >=2-plane gate across 412 audited shows and 1385 Colorado residential episode pulls (1385 transcribed) yet. DAI vendor chains, redirect hops, and paired dynamic-splice proofs are published in the ledger below.",
+    "cards_empty": "No corroborated commercial audio ad clips have cleared the >=2-plane gate across 412 audited shows and 1403 Colorado residential episode pulls (1403 transcribed) yet. DAI vendor chains, redirect hops, and paired dynamic-splice proofs are published in the ledger below.",
     "zeros_note": "Measured zeros are published explicitly with exact denominators. DAI rotates creatives dynamically across time and geography."
   }
 }

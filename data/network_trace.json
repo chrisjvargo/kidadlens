@@ -6476,6 +6476,1590 @@
     },
     {
       "app": {
+        "app_title": "Amaze GO!™",
+        "icon": "img/apps/com.oakever.arrows.webp",
+        "platform": "ios",
+        "publisher": "Oakever Games",
+        "store_age_band": "4+",
+        "store_id": "com.oakever.arrows"
+      },
+      "blame_edge_ids": [
+        "e:med:applovin_max__ex:applovin_exchange",
+        "e:ex:applovin_exchange__dsp:moloco.com"
+      ],
+      "blame_node_ids": [
+        "med:applovin_max",
+        "ex:applovin_exchange",
+        "dsp:moloco.com"
+      ],
+      "brand": "Golden Wild Reels",
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_8e27dae1c785",
+      "category_id": "A13_deceptive_scam",
+      "category_label": "Slot Cash Lure",
+      "chain_id": "ch:prog_8e27dae1c785:com.oakever.arrows",
+      "edge_ids": [
+        "e:app:ios:com.oakever.arrows__med:applovin_max",
+        "e:med:applovin_max__ex:applovin_exchange",
+        "e:ex:applovin_exchange__dsp:moloco.com",
+        "e:dsp:moloco.com__cr:prog_8e27dae1c785"
+      ],
+      "evidence": {
+        "coppa_finding_classes": [
+          "C7_IL2CPP_AD_SDK_ZERO_COPPA_SETTERS",
+          "C8_APPLOVIN_MISSING_AGE_RESTRICTED_SETTER"
+        ],
+        "findings_anchor": "index.html#card-prog_8e27dae1c785",
+        "run_id": "",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "fault_class": "ignored_by_exchange_dsp",
+      "fault_label": "AppLovin SDK v13 Safety-Switch Trap · Open Exchange Auction",
+      "harm_group": "gambling",
+      "harm_group_label": "Gambling & Casino",
+      "headline": "Golden Wild Reels (17+ Slot Cash Lure) in Amaze GO!™, Mahjong Blast, and 3 more",
+      "hops": [
+        {
+          "label": "Amaze GO!™",
+          "node_id": "app:ios:com.oakever.arrows",
+          "signal_in": "App Store 4+ kids’ listing",
+          "signal_out": "Ships AppLovin SDK v13 (child-flag setter deleted)",
+          "stage": 0,
+          "status": "downstream_tainted",
+          "wire_evidence": [
+            "App Store age rating: 4+",
+            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
+            "app-ads.txt verified (https://oakevergames.com/app-ads.txt, 14,235 lines)"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com"
+          ]
+        },
+        {
+          "label": "AppLovin MAX",
+          "node_id": "med:applovin_max",
+          "painpoint_badge": "SDK v13 SWITCH REMOVED",
+          "painpoint_reason": "AppLovin SDK v13 (found in 34/34 audited iOS apps including Amaze GO!™) deleted the setIsAgeRestrictedUser setter, preventing apps from sending aru=true.",
+          "signal_in": "Kids’ app request from Amaze GO!™ (4+)",
+          "signal_out": "No aru=true switch in SDK v13 — routed to open auction",
+          "stage": 1,
+          "status": "painpoint",
+          "wire_evidence": [
+            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
+            "Waterfall: Default Waterfall · Ad Unit: 0afe716cf5db632e",
+            "settings.icd=true is a server response constant (304/304 probes incl. 49/49 adult aru=false), not a client COPPA signal"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com/1.0/mediate"
+          ]
+        },
+        {
+          "label": "AppLovin Exchange",
+          "node_id": "ex:applovin_exchange",
+          "painpoint_badge": "NO 4+ / <13 GATING",
+          "painpoint_reason": "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned Amaze GO!™ to Moloco DSP (moloco.com) for Golden Wild Reels (Slot Cash Lure).",
+          "signal_in": "Omitted aru · App Store ID known via StoreKit",
+          "signal_out": "NO 4+/<13 GATING — sold slot to Moloco DSP (moloco.com) for Slot Cash Lure",
+          "stage": 2,
+          "status": "painpoint",
+          "wire_evidence": [
+            "Cleared 1512 confirmed Golden Wild Reels fill(s) with zero server-side App Store 4+ gating",
+            "Controlled counterfactual (304 live probes): aru=true -> 0/117 fills (p=7.00e-11) with verbatim AppLovin code 2061: 'APPLOVIN_EXCHANGE: Adnetwork removed from waterfall because request is ARU and network does not follow age rules'",
+            "IAB sellers.json verified: DIRECT seller_id=4f7f6e1482da86889889147fc44b1a3a (OAKEVER GAMES PTE. LTD., PUBLISHER)",
+            "Winning Buyer: Moloco DSP (moloco.com) (seat #111434) @ $0.94 CPM"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com",
+            "a4.applovin.com"
+          ]
+        },
+        {
+          "label": "Moloco DSP (moloco.com)",
+          "node_id": "dsp:moloco.com",
+          "painpoint_badge": "BOUGHT KIDS’ SLOT",
+          "painpoint_reason": "Moloco DSP (moloco.com) bid into an ungated kids’ game slot inside Amaze GO!™ and delivered a Slot Cash Lure ad (Golden Wild Reels).",
+          "signal_in": "Ungated kids’ game slot inside Amaze GO!™",
+          "signal_out": "Bid & served Golden Wild Reels (Slot Cash Lure) at $0.94 per 1k views",
+          "stage": 3,
+          "status": "painpoint",
+          "wire_evidence": [
+            "Buyer Moloco DSP (moloco.com) (seat #111434) won 1512 confirmed fill(s) for Golden Wild Reels (goldenwildreels.xin)",
+            "Creative CDN: cdn-f.adsmoloco.com, mcdn.adsmoloco.com"
+          ],
+          "wire_hosts": [
+            "moloco.com",
+            "cdn-f.adsmoloco.com",
+            "mcdn.adsmoloco.com"
+          ]
+        },
+        {
+          "label": "Golden Wild Reels",
+          "node_id": "cr:prog_8e27dae1c785",
+          "signal_in": "Delivered by Moloco DSP (moloco.com) via AppLovin Exchange",
+          "signal_out": "Shown inside Amaze GO!™ (4+)",
+          "stage": 4,
+          "status": "downstream_tainted",
+          "wire_evidence": [
+            "Creative SHA-256: 8e27dae1c78588b8...",
+            "Creative ID: Ipo7tuJPnFSDGaNz:i:KUBY0j4RV9M3D31Z",
+            "Category: Slot Cash Lure",
+            "Advertiser domain: goldenwildreels.xin"
+          ],
+          "wire_hosts": [
+            "cdn-f.adsmoloco.com",
+            "mcdn.adsmoloco.com"
+          ]
+        }
+      ],
+      "image_path": "img/creatives/8e27dae1c78588b828e56233a10afca38605738d7d708a42fbbe78cfd9897d21.jpg",
+      "known_issue_id": "KI-001",
+      "node_ids": [
+        "app:ios:com.oakever.arrows",
+        "med:applovin_max",
+        "ex:applovin_exchange",
+        "dsp:moloco.com",
+        "cr:prog_8e27dae1c785"
+      ],
+      "observed_cpm_usd": 0.9424,
+      "occurrences": 1512,
+      "provenance_label": "Verified Scale Match",
+      "sha256": "8e27dae1c78588b828e56233a10afca38605738d7d708a42fbbe78cfd9897d21",
+      "supply_chain": {
+        "chain_id": "ch:prog_8e27dae1c785:com.oakever.arrows",
+        "delivery_artifacts": {
+          "ad_format": "inter",
+          "ad_unit_id": "0afe716cf5db632e",
+          "adomain": "goldenwildreels.xin",
+          "advertised_store_id": null,
+          "cdn_hosts": [
+            "cdn-f.adsmoloco.com",
+            "mcdn.adsmoloco.com"
+          ],
+          "clearing_cpm_usd": 0.9424,
+          "creative_id": "Ipo7tuJPnFSDGaNz:i:KUBY0j4RV9M3D31Z",
+          "dsp_seat_id": "111434",
+          "network_name": "APPLOVIN_EXCHANGE",
+          "skadnetwork_id": null,
+          "tracker_hosts": [],
+          "waterfall": "Default Waterfall"
+        },
+        "hops_detailed": [
+          {
+            "app_ads_txt_entries": 14235,
+            "app_ads_txt_url": "https://oakevergames.com/app-ads.txt",
+            "app_title": "Amaze GO!™",
+            "asi": "oakevergames.com",
+            "domain": "oakevergames.com",
+            "hop": 1,
+            "hp": 1,
+            "name": "Oakever Games",
+            "platform": "ios",
+            "role": "publisher",
+            "sid": "com.oakever.arrows",
+            "verified_via": "app_store+app-ads.txt"
+          },
+          {
+            "ad_unit_id": "0afe716cf5db632e",
+            "asi": "applovin.com",
+            "domain": "learnings.ai",
+            "exchange_label": "AppLovin Exchange",
+            "hop": 2,
+            "hp": 1,
+            "name": "OAKEVER GAMES PTE. LTD.",
+            "relationship": "DIRECT",
+            "role": "mediation_exchange",
+            "seller_type": "PUBLISHER",
+            "sellers_json_verified": true,
+            "sid": "4f7f6e1482da86889889147fc44b1a3a",
+            "verified_via": "wire+app-ads.txt+sellers.json",
+            "waterfall": "Default Waterfall"
+          },
+          {
+            "asi": "moloco.com",
+            "clearing_cpm_usd": 0.9424,
+            "domain": "moloco.com",
+            "hop": 3,
+            "hp": 1,
+            "name": "Moloco DSP (moloco.com)",
+            "role": "dsp_buyer",
+            "sid": "seat#111434",
+            "verified_via": "wire:bid_response"
+          }
+        ],
+        "schain": {
+          "complete": 0,
+          "nodes": [
+            {
+              "asi": "oakevergames.com",
+              "domain": "oakevergames.com",
+              "hp": 1,
+              "name": "Oakever Games",
+              "sid": "com.oakever.arrows"
+            },
+            {
+              "asi": "applovin.com",
+              "domain": "learnings.ai",
+              "hp": 1,
+              "name": "OAKEVER GAMES PTE. LTD.",
+              "sid": "4f7f6e1482da86889889147fc44b1a3a"
+            },
+            {
+              "asi": "moloco.com",
+              "domain": "moloco.com",
+              "hp": 1,
+              "name": "Moloco DSP (moloco.com)",
+              "sid": "seat#111434"
+            }
+          ],
+          "ver": "1.0"
+        },
+        "schema": "kidadlens-ad-schain/1",
+        "transparency": {
+          "app_ads_txt_total_entries": 14235,
+          "app_ads_txt_url": "https://oakevergames.com/app-ads.txt",
+          "app_ads_txt_verified": true,
+          "buyer_dsp_resolved": true,
+          "buyer_type": "third_party_dsp",
+          "developer_domain": "oakevergames.com",
+          "direct_seller_id": "4f7f6e1482da86889889147fc44b1a3a",
+          "iab_schain_on_wire": false,
+          "legal_seller_name": "OAKEVER GAMES PTE. LTD.",
+          "mediating_ssp_sellers_json_verified": true,
+          "relationship": "DIRECT",
+          "s2s_opacity_boundary": "Client-side wire + IAB app-ads.txt/sellers.json reconstruction (complete=0): winning DSP (moloco.com) is verified on the wire, but any intermediate S2S reseller hops between AppLovin Exchange and moloco.com are not transmitted to the handset.",
+          "seller_domain": "learnings.ai",
+          "seller_type": "PUBLISHER",
+          "sellers_json_status": "verified_legal_entity",
+          "sellers_json_verified": true,
+          "wire_flows_scanned": 0,
+          "wire_hop_tokens_resolved": true,
+          "wire_replay_bodies_scanned": 42,
+          "wire_schain_scanned": true
+        }
+      }
+    },
+    {
+      "app": {
+        "app_title": "Amaze GO!™",
+        "icon": "img/apps/com.oakever.arrows.webp",
+        "platform": "ios",
+        "publisher": "Oakever Games",
+        "store_age_band": "4+",
+        "store_id": "com.oakever.arrows"
+      },
+      "blame_edge_ids": [
+        "e:med:applovin_max__ex:applovin_exchange",
+        "e:ex:applovin_exchange__dsp:moloco.com"
+      ],
+      "blame_node_ids": [
+        "med:applovin_max",
+        "ex:applovin_exchange",
+        "dsp:moloco.com"
+      ],
+      "brand": "Golden Wild Reels",
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_b2e2939f0698",
+      "category_id": "A13_deceptive_scam",
+      "category_label": "Slot Cash Lure",
+      "chain_id": "ch:prog_b2e2939f0698:com.oakever.arrows",
+      "edge_ids": [
+        "e:app:ios:com.oakever.arrows__med:applovin_max",
+        "e:med:applovin_max__ex:applovin_exchange",
+        "e:ex:applovin_exchange__dsp:moloco.com",
+        "e:dsp:moloco.com__cr:prog_b2e2939f0698"
+      ],
+      "evidence": {
+        "coppa_finding_classes": [
+          "C7_IL2CPP_AD_SDK_ZERO_COPPA_SETTERS",
+          "C8_APPLOVIN_MISSING_AGE_RESTRICTED_SETTER"
+        ],
+        "findings_anchor": "index.html#card-prog_b2e2939f0698",
+        "run_id": "",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "fault_class": "ignored_by_exchange_dsp",
+      "fault_label": "AppLovin SDK v13 Safety-Switch Trap · Open Exchange Auction",
+      "harm_group": "gambling",
+      "harm_group_label": "Gambling & Casino",
+      "headline": "Golden Wild Reels (17+ Slot Cash Lure) in Amaze GO!™, Magic Sort!, and 2 more",
+      "hops": [
+        {
+          "label": "Amaze GO!™",
+          "node_id": "app:ios:com.oakever.arrows",
+          "signal_in": "App Store 4+ kids’ listing",
+          "signal_out": "Ships AppLovin SDK v13 (child-flag setter deleted)",
+          "stage": 0,
+          "status": "downstream_tainted",
+          "wire_evidence": [
+            "App Store age rating: 4+",
+            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
+            "app-ads.txt verified (https://oakevergames.com/app-ads.txt, 14,235 lines)"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com"
+          ]
+        },
+        {
+          "label": "AppLovin MAX",
+          "node_id": "med:applovin_max",
+          "painpoint_badge": "SDK v13 SWITCH REMOVED",
+          "painpoint_reason": "AppLovin SDK v13 (found in 34/34 audited iOS apps including Amaze GO!™) deleted the setIsAgeRestrictedUser setter, preventing apps from sending aru=true.",
+          "signal_in": "Kids’ app request from Amaze GO!™ (4+)",
+          "signal_out": "No aru=true switch in SDK v13 — routed to open auction",
+          "stage": 1,
+          "status": "painpoint",
+          "wire_evidence": [
+            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
+            "Waterfall: Default Waterfall · Ad Unit: dedbcf920b0a69bf",
+            "settings.icd=true is a server response constant (304/304 probes incl. 49/49 adult aru=false), not a client COPPA signal"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com/1.0/mediate"
+          ]
+        },
+        {
+          "label": "AppLovin Exchange",
+          "node_id": "ex:applovin_exchange",
+          "painpoint_badge": "NO 4+ / <13 GATING",
+          "painpoint_reason": "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned Amaze GO!™ to Moloco DSP (moloco.com) for Golden Wild Reels (Slot Cash Lure).",
+          "signal_in": "Omitted aru · App Store ID known via StoreKit",
+          "signal_out": "NO 4+/<13 GATING — sold slot to Moloco DSP (moloco.com) for Slot Cash Lure",
+          "stage": 2,
+          "status": "painpoint",
+          "wire_evidence": [
+            "Cleared 1512 confirmed Golden Wild Reels fill(s) with zero server-side App Store 4+ gating",
+            "Controlled counterfactual (304 live probes): aru=true -> 0/117 fills (p=7.00e-11) with verbatim AppLovin code 2061: 'APPLOVIN_EXCHANGE: Adnetwork removed from waterfall because request is ARU and network does not follow age rules'",
+            "IAB sellers.json verified: DIRECT seller_id=4f7f6e1482da86889889147fc44b1a3a (OAKEVER GAMES PTE. LTD., PUBLISHER)",
+            "Winning Buyer: Moloco DSP (moloco.com) (seat #111434) @ $0.97 CPM"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com",
+            "a4.applovin.com"
+          ]
+        },
+        {
+          "label": "Moloco DSP (moloco.com)",
+          "node_id": "dsp:moloco.com",
+          "painpoint_badge": "BOUGHT KIDS’ SLOT",
+          "painpoint_reason": "Moloco DSP (moloco.com) bid into an ungated kids’ game slot inside Amaze GO!™ and delivered a Slot Cash Lure ad (Golden Wild Reels).",
+          "signal_in": "Ungated kids’ game slot inside Amaze GO!™",
+          "signal_out": "Bid & served Golden Wild Reels (Slot Cash Lure) at $0.97 per 1k views",
+          "stage": 3,
+          "status": "painpoint",
+          "wire_evidence": [
+            "Buyer Moloco DSP (moloco.com) (seat #111434) won 1512 confirmed fill(s) for Golden Wild Reels (goldenwildreels.xin)",
+            "Creative CDN: cdn-f.adsmoloco.com, mcdn.adsmoloco.com"
+          ],
+          "wire_hosts": [
+            "moloco.com",
+            "cdn-f.adsmoloco.com",
+            "mcdn.adsmoloco.com"
+          ]
+        },
+        {
+          "label": "Golden Wild Reels",
+          "node_id": "cr:prog_b2e2939f0698",
+          "signal_in": "Delivered by Moloco DSP (moloco.com) via AppLovin Exchange",
+          "signal_out": "Shown inside Amaze GO!™ (4+)",
+          "stage": 4,
+          "status": "downstream_tainted",
+          "wire_evidence": [
+            "Creative SHA-256: b2e2939f0698eb02...",
+            "Creative ID: Ipo7tuJPnFSDGaNz:i:yuEvnU7AlytVdqrk",
+            "Category: Slot Cash Lure",
+            "Advertiser domain: goldenwildreels.xin"
+          ],
+          "wire_hosts": [
+            "cdn-f.adsmoloco.com",
+            "mcdn.adsmoloco.com"
+          ]
+        }
+      ],
+      "image_path": "img/creatives/b2e2939f0698eb025b84b699d900601f03086dcba714a55fbe27358b0c539bea.jpg",
+      "known_issue_id": "KI-001",
+      "node_ids": [
+        "app:ios:com.oakever.arrows",
+        "med:applovin_max",
+        "ex:applovin_exchange",
+        "dsp:moloco.com",
+        "cr:prog_b2e2939f0698"
+      ],
+      "observed_cpm_usd": 0.9716,
+      "occurrences": 1512,
+      "provenance_label": "Verified Scale Match",
+      "sha256": "b2e2939f0698eb025b84b699d900601f03086dcba714a55fbe27358b0c539bea",
+      "supply_chain": {
+        "chain_id": "ch:prog_b2e2939f0698:com.oakever.arrows",
+        "delivery_artifacts": {
+          "ad_format": "inter",
+          "ad_unit_id": "dedbcf920b0a69bf",
+          "adomain": "goldenwildreels.xin",
+          "advertised_store_id": null,
+          "cdn_hosts": [
+            "cdn-f.adsmoloco.com",
+            "mcdn.adsmoloco.com"
+          ],
+          "clearing_cpm_usd": 0.9716,
+          "creative_id": "Ipo7tuJPnFSDGaNz:i:yuEvnU7AlytVdqrk",
+          "dsp_seat_id": "111434",
+          "network_name": "APPLOVIN_EXCHANGE",
+          "skadnetwork_id": null,
+          "tracker_hosts": [],
+          "waterfall": "Default Waterfall"
+        },
+        "hops_detailed": [
+          {
+            "app_ads_txt_entries": 14235,
+            "app_ads_txt_url": "https://oakevergames.com/app-ads.txt",
+            "app_title": "Amaze GO!™",
+            "asi": "oakevergames.com",
+            "domain": "oakevergames.com",
+            "hop": 1,
+            "hp": 1,
+            "name": "Oakever Games",
+            "platform": "ios",
+            "role": "publisher",
+            "sid": "com.oakever.arrows",
+            "verified_via": "app_store+app-ads.txt"
+          },
+          {
+            "ad_unit_id": "dedbcf920b0a69bf",
+            "asi": "applovin.com",
+            "domain": "learnings.ai",
+            "exchange_label": "AppLovin Exchange",
+            "hop": 2,
+            "hp": 1,
+            "name": "OAKEVER GAMES PTE. LTD.",
+            "relationship": "DIRECT",
+            "role": "mediation_exchange",
+            "seller_type": "PUBLISHER",
+            "sellers_json_verified": true,
+            "sid": "4f7f6e1482da86889889147fc44b1a3a",
+            "verified_via": "wire+app-ads.txt+sellers.json",
+            "waterfall": "Default Waterfall"
+          },
+          {
+            "asi": "moloco.com",
+            "clearing_cpm_usd": 0.9716,
+            "domain": "moloco.com",
+            "hop": 3,
+            "hp": 1,
+            "name": "Moloco DSP (moloco.com)",
+            "role": "dsp_buyer",
+            "sid": "seat#111434",
+            "verified_via": "wire:bid_response"
+          }
+        ],
+        "schain": {
+          "complete": 0,
+          "nodes": [
+            {
+              "asi": "oakevergames.com",
+              "domain": "oakevergames.com",
+              "hp": 1,
+              "name": "Oakever Games",
+              "sid": "com.oakever.arrows"
+            },
+            {
+              "asi": "applovin.com",
+              "domain": "learnings.ai",
+              "hp": 1,
+              "name": "OAKEVER GAMES PTE. LTD.",
+              "sid": "4f7f6e1482da86889889147fc44b1a3a"
+            },
+            {
+              "asi": "moloco.com",
+              "domain": "moloco.com",
+              "hp": 1,
+              "name": "Moloco DSP (moloco.com)",
+              "sid": "seat#111434"
+            }
+          ],
+          "ver": "1.0"
+        },
+        "schema": "kidadlens-ad-schain/1",
+        "transparency": {
+          "app_ads_txt_total_entries": 14235,
+          "app_ads_txt_url": "https://oakevergames.com/app-ads.txt",
+          "app_ads_txt_verified": true,
+          "buyer_dsp_resolved": true,
+          "buyer_type": "third_party_dsp",
+          "developer_domain": "oakevergames.com",
+          "direct_seller_id": "4f7f6e1482da86889889147fc44b1a3a",
+          "iab_schain_on_wire": false,
+          "legal_seller_name": "OAKEVER GAMES PTE. LTD.",
+          "mediating_ssp_sellers_json_verified": true,
+          "relationship": "DIRECT",
+          "s2s_opacity_boundary": "Client-side wire + IAB app-ads.txt/sellers.json reconstruction (complete=0): winning DSP (moloco.com) is verified on the wire, but any intermediate S2S reseller hops between AppLovin Exchange and moloco.com are not transmitted to the handset.",
+          "seller_domain": "learnings.ai",
+          "seller_type": "PUBLISHER",
+          "sellers_json_status": "verified_legal_entity",
+          "sellers_json_verified": true,
+          "wire_flows_scanned": 0,
+          "wire_hop_tokens_resolved": true,
+          "wire_replay_bodies_scanned": 42,
+          "wire_schain_scanned": true
+        }
+      }
+    },
+    {
+      "app": {
+        "app_title": "Amaze GO!™",
+        "icon": "img/apps/com.oakever.arrows.webp",
+        "platform": "ios",
+        "publisher": "Oakever Games",
+        "store_age_band": "4+",
+        "store_id": "com.oakever.arrows"
+      },
+      "blame_edge_ids": [
+        "e:med:applovin_max__ex:applovin_exchange",
+        "e:ex:applovin_exchange__dsp:moloco.com"
+      ],
+      "blame_node_ids": [
+        "med:applovin_max",
+        "ex:applovin_exchange",
+        "dsp:moloco.com"
+      ],
+      "brand": "Golden Wild Reels",
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_6001c787aa59",
+      "category_id": "A13_deceptive_scam",
+      "category_label": "Slot Cash Lure",
+      "chain_id": "ch:prog_6001c787aa59:com.oakever.arrows",
+      "edge_ids": [
+        "e:app:ios:com.oakever.arrows__med:applovin_max",
+        "e:med:applovin_max__ex:applovin_exchange",
+        "e:ex:applovin_exchange__dsp:moloco.com",
+        "e:dsp:moloco.com__cr:prog_6001c787aa59"
+      ],
+      "evidence": {
+        "coppa_finding_classes": [
+          "C7_IL2CPP_AD_SDK_ZERO_COPPA_SETTERS",
+          "C8_APPLOVIN_MISSING_AGE_RESTRICTED_SETTER"
+        ],
+        "findings_anchor": "index.html#card-prog_6001c787aa59",
+        "run_id": "",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "fault_class": "ignored_by_exchange_dsp",
+      "fault_label": "AppLovin SDK v13 Safety-Switch Trap · Open Exchange Auction",
+      "harm_group": "gambling",
+      "harm_group_label": "Gambling & Casino",
+      "headline": "Golden Wild Reels (17+ Slot Cash Lure) in Magic Sort!, Mahjong Blast, and 3 more",
+      "hops": [
+        {
+          "label": "Amaze GO!™",
+          "node_id": "app:ios:com.oakever.arrows",
+          "signal_in": "App Store 4+ kids’ listing",
+          "signal_out": "Ships AppLovin SDK v13 (child-flag setter deleted)",
+          "stage": 0,
+          "status": "downstream_tainted",
+          "wire_evidence": [
+            "App Store age rating: 4+",
+            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
+            "app-ads.txt verified (https://oakevergames.com/app-ads.txt, 14,235 lines)"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com"
+          ]
+        },
+        {
+          "label": "AppLovin MAX",
+          "node_id": "med:applovin_max",
+          "painpoint_badge": "SDK v13 SWITCH REMOVED",
+          "painpoint_reason": "AppLovin SDK v13 (found in 34/34 audited iOS apps including Amaze GO!™) deleted the setIsAgeRestrictedUser setter, preventing apps from sending aru=true.",
+          "signal_in": "Kids’ app request from Amaze GO!™ (4+)",
+          "signal_out": "No aru=true switch in SDK v13 — routed to open auction",
+          "stage": 1,
+          "status": "painpoint",
+          "wire_evidence": [
+            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
+            "Waterfall: Default Waterfall · Ad Unit: 0afe716cf5db632e",
+            "settings.icd=true is a server response constant (304/304 probes incl. 49/49 adult aru=false), not a client COPPA signal"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com/1.0/mediate"
+          ]
+        },
+        {
+          "label": "AppLovin Exchange",
+          "node_id": "ex:applovin_exchange",
+          "painpoint_badge": "NO 4+ / <13 GATING",
+          "painpoint_reason": "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned Amaze GO!™ to Moloco DSP (moloco.com) for Golden Wild Reels (Slot Cash Lure).",
+          "signal_in": "Omitted aru · App Store ID known via StoreKit",
+          "signal_out": "NO 4+/<13 GATING — sold slot to Moloco DSP (moloco.com) for Slot Cash Lure",
+          "stage": 2,
+          "status": "painpoint",
+          "wire_evidence": [
+            "Cleared 1512 confirmed Golden Wild Reels fill(s) with zero server-side App Store 4+ gating",
+            "Controlled counterfactual (304 live probes): aru=true -> 0/117 fills (p=7.00e-11) with verbatim AppLovin code 2061: 'APPLOVIN_EXCHANGE: Adnetwork removed from waterfall because request is ARU and network does not follow age rules'",
+            "IAB sellers.json verified: DIRECT seller_id=4f7f6e1482da86889889147fc44b1a3a (OAKEVER GAMES PTE. LTD., PUBLISHER)",
+            "Winning Buyer: Moloco DSP (moloco.com) (seat #111434) @ $0.97 CPM"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com",
+            "a4.applovin.com"
+          ]
+        },
+        {
+          "label": "Moloco DSP (moloco.com)",
+          "node_id": "dsp:moloco.com",
+          "painpoint_badge": "BOUGHT KIDS’ SLOT",
+          "painpoint_reason": "Moloco DSP (moloco.com) bid into an ungated kids’ game slot inside Amaze GO!™ and delivered a Slot Cash Lure ad (Golden Wild Reels).",
+          "signal_in": "Ungated kids’ game slot inside Amaze GO!™",
+          "signal_out": "Bid & served Golden Wild Reels (Slot Cash Lure) at $0.97 per 1k views",
+          "stage": 3,
+          "status": "painpoint",
+          "wire_evidence": [
+            "Buyer Moloco DSP (moloco.com) (seat #111434) won 1512 confirmed fill(s) for Golden Wild Reels (6757729230)",
+            "Creative CDN: cdn-f.adsmoloco.com, mcdn.adsmoloco.com"
+          ],
+          "wire_hosts": [
+            "moloco.com",
+            "cdn-f.adsmoloco.com",
+            "mcdn.adsmoloco.com"
+          ]
+        },
+        {
+          "label": "Golden Wild Reels",
+          "node_id": "cr:prog_6001c787aa59",
+          "signal_in": "Delivered by Moloco DSP (moloco.com) via AppLovin Exchange",
+          "signal_out": "Shown inside Amaze GO!™ (4+)",
+          "stage": 4,
+          "status": "downstream_tainted",
+          "wire_evidence": [
+            "Creative SHA-256: 6001c787aa59be1e...",
+            "Creative ID: fq2Vi22s5ci0tHur:i:sC8RtoC0thYOSdfS",
+            "Category: Slot Cash Lure",
+            "Advertiser domain: 6757729230"
+          ],
+          "wire_hosts": [
+            "cdn-f.adsmoloco.com",
+            "mcdn.adsmoloco.com"
+          ]
+        }
+      ],
+      "image_path": "img/creatives/6001c787aa59be1e6cd812dc81522a0f2c1d974146cb104ccf039f7f5b5fc333.jpg",
+      "known_issue_id": "KI-001",
+      "node_ids": [
+        "app:ios:com.oakever.arrows",
+        "med:applovin_max",
+        "ex:applovin_exchange",
+        "dsp:moloco.com",
+        "cr:prog_6001c787aa59"
+      ],
+      "observed_cpm_usd": 0.9706,
+      "occurrences": 1512,
+      "provenance_label": "Verified Scale Match",
+      "sha256": "6001c787aa59be1e6cd812dc81522a0f2c1d974146cb104ccf039f7f5b5fc333",
+      "supply_chain": {
+        "chain_id": "ch:prog_6001c787aa59:com.oakever.arrows",
+        "delivery_artifacts": {
+          "ad_format": "inter",
+          "ad_unit_id": "0afe716cf5db632e",
+          "adomain": "6757729230",
+          "advertised_store_id": null,
+          "cdn_hosts": [
+            "cdn-f.adsmoloco.com",
+            "mcdn.adsmoloco.com"
+          ],
+          "clearing_cpm_usd": 0.9706,
+          "creative_id": "fq2Vi22s5ci0tHur:i:sC8RtoC0thYOSdfS",
+          "dsp_seat_id": "111434",
+          "network_name": "APPLOVIN_EXCHANGE",
+          "skadnetwork_id": null,
+          "tracker_hosts": [],
+          "waterfall": "Default Waterfall"
+        },
+        "hops_detailed": [
+          {
+            "app_ads_txt_entries": 14235,
+            "app_ads_txt_url": "https://oakevergames.com/app-ads.txt",
+            "app_title": "Amaze GO!™",
+            "asi": "oakevergames.com",
+            "domain": "oakevergames.com",
+            "hop": 1,
+            "hp": 1,
+            "name": "Oakever Games",
+            "platform": "ios",
+            "role": "publisher",
+            "sid": "com.oakever.arrows",
+            "verified_via": "app_store+app-ads.txt"
+          },
+          {
+            "ad_unit_id": "0afe716cf5db632e",
+            "asi": "applovin.com",
+            "domain": "learnings.ai",
+            "exchange_label": "AppLovin Exchange",
+            "hop": 2,
+            "hp": 1,
+            "name": "OAKEVER GAMES PTE. LTD.",
+            "relationship": "DIRECT",
+            "role": "mediation_exchange",
+            "seller_type": "PUBLISHER",
+            "sellers_json_verified": true,
+            "sid": "4f7f6e1482da86889889147fc44b1a3a",
+            "verified_via": "wire+app-ads.txt+sellers.json",
+            "waterfall": "Default Waterfall"
+          },
+          {
+            "asi": "moloco.com",
+            "clearing_cpm_usd": 0.9706,
+            "domain": "moloco.com",
+            "hop": 3,
+            "hp": 1,
+            "name": "Moloco DSP (moloco.com)",
+            "role": "dsp_buyer",
+            "sid": "seat#111434",
+            "verified_via": "wire:bid_response"
+          }
+        ],
+        "schain": {
+          "complete": 0,
+          "nodes": [
+            {
+              "asi": "oakevergames.com",
+              "domain": "oakevergames.com",
+              "hp": 1,
+              "name": "Oakever Games",
+              "sid": "com.oakever.arrows"
+            },
+            {
+              "asi": "applovin.com",
+              "domain": "learnings.ai",
+              "hp": 1,
+              "name": "OAKEVER GAMES PTE. LTD.",
+              "sid": "4f7f6e1482da86889889147fc44b1a3a"
+            },
+            {
+              "asi": "moloco.com",
+              "domain": "moloco.com",
+              "hp": 1,
+              "name": "Moloco DSP (moloco.com)",
+              "sid": "seat#111434"
+            }
+          ],
+          "ver": "1.0"
+        },
+        "schema": "kidadlens-ad-schain/1",
+        "transparency": {
+          "app_ads_txt_total_entries": 14235,
+          "app_ads_txt_url": "https://oakevergames.com/app-ads.txt",
+          "app_ads_txt_verified": true,
+          "buyer_dsp_resolved": true,
+          "buyer_type": "third_party_dsp",
+          "developer_domain": "oakevergames.com",
+          "direct_seller_id": "4f7f6e1482da86889889147fc44b1a3a",
+          "iab_schain_on_wire": false,
+          "legal_seller_name": "OAKEVER GAMES PTE. LTD.",
+          "mediating_ssp_sellers_json_verified": true,
+          "relationship": "DIRECT",
+          "s2s_opacity_boundary": "Client-side wire + IAB app-ads.txt/sellers.json reconstruction (complete=0): winning DSP (moloco.com) is verified on the wire, but any intermediate S2S reseller hops between AppLovin Exchange and moloco.com are not transmitted to the handset.",
+          "seller_domain": "learnings.ai",
+          "seller_type": "PUBLISHER",
+          "sellers_json_status": "verified_legal_entity",
+          "sellers_json_verified": true,
+          "wire_flows_scanned": 0,
+          "wire_hop_tokens_resolved": true,
+          "wire_replay_bodies_scanned": 42,
+          "wire_schain_scanned": true
+        }
+      }
+    },
+    {
+      "app": {
+        "app_title": "Amaze GO!™",
+        "icon": "img/apps/com.oakever.arrows.webp",
+        "platform": "ios",
+        "publisher": "Oakever Games",
+        "store_age_band": "4+",
+        "store_id": "com.oakever.arrows"
+      },
+      "blame_edge_ids": [
+        "e:med:applovin_max__ex:applovin_exchange",
+        "e:ex:applovin_exchange__dsp:moloco.com"
+      ],
+      "blame_node_ids": [
+        "med:applovin_max",
+        "ex:applovin_exchange",
+        "dsp:moloco.com"
+      ],
+      "brand": "Golden Wild Reels",
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_16ff7b44cd72",
+      "category_id": "A13_deceptive_scam",
+      "category_label": "Slot Cash Lure",
+      "chain_id": "ch:prog_16ff7b44cd72:com.oakever.arrows",
+      "edge_ids": [
+        "e:app:ios:com.oakever.arrows__med:applovin_max",
+        "e:med:applovin_max__ex:applovin_exchange",
+        "e:ex:applovin_exchange__dsp:moloco.com",
+        "e:dsp:moloco.com__cr:prog_16ff7b44cd72"
+      ],
+      "evidence": {
+        "coppa_finding_classes": [
+          "C7_IL2CPP_AD_SDK_ZERO_COPPA_SETTERS",
+          "C8_APPLOVIN_MISSING_AGE_RESTRICTED_SETTER"
+        ],
+        "findings_anchor": "index.html#card-prog_16ff7b44cd72",
+        "run_id": "",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "fault_class": "ignored_by_exchange_dsp",
+      "fault_label": "AppLovin SDK v13 Safety-Switch Trap · Open Exchange Auction",
+      "harm_group": "gambling",
+      "harm_group_label": "Gambling & Casino",
+      "headline": "Golden Wild Reels (17+ Slot Cash Lure) in Magic Sort!, Amaze GO!™, and 3 more",
+      "hops": [
+        {
+          "label": "Amaze GO!™",
+          "node_id": "app:ios:com.oakever.arrows",
+          "signal_in": "App Store 4+ kids’ listing",
+          "signal_out": "Ships AppLovin SDK v13 (child-flag setter deleted)",
+          "stage": 0,
+          "status": "downstream_tainted",
+          "wire_evidence": [
+            "App Store age rating: 4+",
+            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
+            "app-ads.txt verified (https://oakevergames.com/app-ads.txt, 14,235 lines)"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com"
+          ]
+        },
+        {
+          "label": "AppLovin MAX",
+          "node_id": "med:applovin_max",
+          "painpoint_badge": "SDK v13 SWITCH REMOVED",
+          "painpoint_reason": "AppLovin SDK v13 (found in 34/34 audited iOS apps including Amaze GO!™) deleted the setIsAgeRestrictedUser setter, preventing apps from sending aru=true.",
+          "signal_in": "Kids’ app request from Amaze GO!™ (4+)",
+          "signal_out": "No aru=true switch in SDK v13 — routed to open auction",
+          "stage": 1,
+          "status": "painpoint",
+          "wire_evidence": [
+            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
+            "Waterfall: Default Waterfall · Ad Unit: dedbcf920b0a69bf",
+            "settings.icd=true is a server response constant (304/304 probes incl. 49/49 adult aru=false), not a client COPPA signal"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com/1.0/mediate"
+          ]
+        },
+        {
+          "label": "AppLovin Exchange",
+          "node_id": "ex:applovin_exchange",
+          "painpoint_badge": "NO 4+ / <13 GATING",
+          "painpoint_reason": "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned Amaze GO!™ to Moloco DSP (moloco.com) for Golden Wild Reels (Slot Cash Lure).",
+          "signal_in": "Omitted aru · App Store ID known via StoreKit",
+          "signal_out": "NO 4+/<13 GATING — sold slot to Moloco DSP (moloco.com) for Slot Cash Lure",
+          "stage": 2,
+          "status": "painpoint",
+          "wire_evidence": [
+            "Cleared 1512 confirmed Golden Wild Reels fill(s) with zero server-side App Store 4+ gating",
+            "Controlled counterfactual (304 live probes): aru=true -> 0/117 fills (p=7.00e-11) with verbatim AppLovin code 2061: 'APPLOVIN_EXCHANGE: Adnetwork removed from waterfall because request is ARU and network does not follow age rules'",
+            "IAB sellers.json verified: DIRECT seller_id=4f7f6e1482da86889889147fc44b1a3a (OAKEVER GAMES PTE. LTD., PUBLISHER)",
+            "Winning Buyer: Moloco DSP (moloco.com) (seat #111434) @ $0.96 CPM"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com",
+            "a4.applovin.com"
+          ]
+        },
+        {
+          "label": "Moloco DSP (moloco.com)",
+          "node_id": "dsp:moloco.com",
+          "painpoint_badge": "BOUGHT KIDS’ SLOT",
+          "painpoint_reason": "Moloco DSP (moloco.com) bid into an ungated kids’ game slot inside Amaze GO!™ and delivered a Slot Cash Lure ad (Golden Wild Reels).",
+          "signal_in": "Ungated kids’ game slot inside Amaze GO!™",
+          "signal_out": "Bid & served Golden Wild Reels (Slot Cash Lure) at $0.96 per 1k views",
+          "stage": 3,
+          "status": "painpoint",
+          "wire_evidence": [
+            "Buyer Moloco DSP (moloco.com) (seat #111434) won 1512 confirmed fill(s) for Golden Wild Reels (goldenwildreels.xin)",
+            "Creative CDN: cdn-f.adsmoloco.com, mcdn.adsmoloco.com"
+          ],
+          "wire_hosts": [
+            "moloco.com",
+            "cdn-f.adsmoloco.com",
+            "mcdn.adsmoloco.com"
+          ]
+        },
+        {
+          "label": "Golden Wild Reels",
+          "node_id": "cr:prog_16ff7b44cd72",
+          "signal_in": "Delivered by Moloco DSP (moloco.com) via AppLovin Exchange",
+          "signal_out": "Shown inside Amaze GO!™ (4+)",
+          "stage": 4,
+          "status": "downstream_tainted",
+          "wire_evidence": [
+            "Creative SHA-256: 16ff7b44cd72ba0e...",
+            "Creative ID: Ipo7tuJPnFSDGaNz:i:nMWNaFw1Gnz2oSZD",
+            "Category: Slot Cash Lure",
+            "Advertiser domain: goldenwildreels.xin"
+          ],
+          "wire_hosts": [
+            "cdn-f.adsmoloco.com",
+            "mcdn.adsmoloco.com"
+          ]
+        }
+      ],
+      "image_path": "img/creatives/16ff7b44cd72ba0e54673c58244a433da7b93e2962beb8dc9d96056eb866775b.jpg",
+      "known_issue_id": "KI-001",
+      "node_ids": [
+        "app:ios:com.oakever.arrows",
+        "med:applovin_max",
+        "ex:applovin_exchange",
+        "dsp:moloco.com",
+        "cr:prog_16ff7b44cd72"
+      ],
+      "observed_cpm_usd": 0.959,
+      "occurrences": 1512,
+      "provenance_label": "Verified Scale Match",
+      "sha256": "16ff7b44cd72ba0e54673c58244a433da7b93e2962beb8dc9d96056eb866775b",
+      "supply_chain": {
+        "chain_id": "ch:prog_16ff7b44cd72:com.oakever.arrows",
+        "delivery_artifacts": {
+          "ad_format": "inter",
+          "ad_unit_id": "dedbcf920b0a69bf",
+          "adomain": "goldenwildreels.xin",
+          "advertised_store_id": null,
+          "cdn_hosts": [
+            "cdn-f.adsmoloco.com",
+            "mcdn.adsmoloco.com"
+          ],
+          "clearing_cpm_usd": 0.959,
+          "creative_id": "Ipo7tuJPnFSDGaNz:i:nMWNaFw1Gnz2oSZD",
+          "dsp_seat_id": "111434",
+          "network_name": "APPLOVIN_EXCHANGE",
+          "skadnetwork_id": null,
+          "tracker_hosts": [],
+          "waterfall": "Default Waterfall"
+        },
+        "hops_detailed": [
+          {
+            "app_ads_txt_entries": 14235,
+            "app_ads_txt_url": "https://oakevergames.com/app-ads.txt",
+            "app_title": "Amaze GO!™",
+            "asi": "oakevergames.com",
+            "domain": "oakevergames.com",
+            "hop": 1,
+            "hp": 1,
+            "name": "Oakever Games",
+            "platform": "ios",
+            "role": "publisher",
+            "sid": "com.oakever.arrows",
+            "verified_via": "app_store+app-ads.txt"
+          },
+          {
+            "ad_unit_id": "dedbcf920b0a69bf",
+            "asi": "applovin.com",
+            "domain": "learnings.ai",
+            "exchange_label": "AppLovin Exchange",
+            "hop": 2,
+            "hp": 1,
+            "name": "OAKEVER GAMES PTE. LTD.",
+            "relationship": "DIRECT",
+            "role": "mediation_exchange",
+            "seller_type": "PUBLISHER",
+            "sellers_json_verified": true,
+            "sid": "4f7f6e1482da86889889147fc44b1a3a",
+            "verified_via": "wire+app-ads.txt+sellers.json",
+            "waterfall": "Default Waterfall"
+          },
+          {
+            "asi": "moloco.com",
+            "clearing_cpm_usd": 0.959,
+            "domain": "moloco.com",
+            "hop": 3,
+            "hp": 1,
+            "name": "Moloco DSP (moloco.com)",
+            "role": "dsp_buyer",
+            "sid": "seat#111434",
+            "verified_via": "wire:bid_response"
+          }
+        ],
+        "schain": {
+          "complete": 0,
+          "nodes": [
+            {
+              "asi": "oakevergames.com",
+              "domain": "oakevergames.com",
+              "hp": 1,
+              "name": "Oakever Games",
+              "sid": "com.oakever.arrows"
+            },
+            {
+              "asi": "applovin.com",
+              "domain": "learnings.ai",
+              "hp": 1,
+              "name": "OAKEVER GAMES PTE. LTD.",
+              "sid": "4f7f6e1482da86889889147fc44b1a3a"
+            },
+            {
+              "asi": "moloco.com",
+              "domain": "moloco.com",
+              "hp": 1,
+              "name": "Moloco DSP (moloco.com)",
+              "sid": "seat#111434"
+            }
+          ],
+          "ver": "1.0"
+        },
+        "schema": "kidadlens-ad-schain/1",
+        "transparency": {
+          "app_ads_txt_total_entries": 14235,
+          "app_ads_txt_url": "https://oakevergames.com/app-ads.txt",
+          "app_ads_txt_verified": true,
+          "buyer_dsp_resolved": true,
+          "buyer_type": "third_party_dsp",
+          "developer_domain": "oakevergames.com",
+          "direct_seller_id": "4f7f6e1482da86889889147fc44b1a3a",
+          "iab_schain_on_wire": false,
+          "legal_seller_name": "OAKEVER GAMES PTE. LTD.",
+          "mediating_ssp_sellers_json_verified": true,
+          "relationship": "DIRECT",
+          "s2s_opacity_boundary": "Client-side wire + IAB app-ads.txt/sellers.json reconstruction (complete=0): winning DSP (moloco.com) is verified on the wire, but any intermediate S2S reseller hops between AppLovin Exchange and moloco.com are not transmitted to the handset.",
+          "seller_domain": "learnings.ai",
+          "seller_type": "PUBLISHER",
+          "sellers_json_status": "verified_legal_entity",
+          "sellers_json_verified": true,
+          "wire_flows_scanned": 0,
+          "wire_hop_tokens_resolved": true,
+          "wire_replay_bodies_scanned": 42,
+          "wire_schain_scanned": true
+        }
+      }
+    },
+    {
+      "app": {
+        "app_title": "Amaze GO!™",
+        "icon": "img/apps/com.oakever.arrows.webp",
+        "platform": "ios",
+        "publisher": "Oakever Games",
+        "store_age_band": "4+",
+        "store_id": "com.oakever.arrows"
+      },
+      "blame_edge_ids": [
+        "e:med:applovin_max__ex:applovin_exchange",
+        "e:ex:applovin_exchange__dsp:moloco.com"
+      ],
+      "blame_node_ids": [
+        "med:applovin_max",
+        "ex:applovin_exchange",
+        "dsp:moloco.com"
+      ],
+      "brand": "Golden Wild Reels",
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_b5f710111d29",
+      "category_id": "A13_deceptive_scam",
+      "category_label": "Slot Cash Lure",
+      "chain_id": "ch:prog_b5f710111d29:com.oakever.arrows",
+      "edge_ids": [
+        "e:app:ios:com.oakever.arrows__med:applovin_max",
+        "e:med:applovin_max__ex:applovin_exchange",
+        "e:ex:applovin_exchange__dsp:moloco.com",
+        "e:dsp:moloco.com__cr:prog_b5f710111d29"
+      ],
+      "evidence": {
+        "coppa_finding_classes": [
+          "C7_IL2CPP_AD_SDK_ZERO_COPPA_SETTERS",
+          "C8_APPLOVIN_MISSING_AGE_RESTRICTED_SETTER"
+        ],
+        "findings_anchor": "index.html#card-prog_b5f710111d29",
+        "run_id": "",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "fault_class": "ignored_by_exchange_dsp",
+      "fault_label": "AppLovin SDK v13 Safety-Switch Trap · Open Exchange Auction",
+      "harm_group": "gambling",
+      "harm_group_label": "Gambling & Casino",
+      "headline": "Golden Wild Reels (17+ Slot Cash Lure) in Amaze GO!™, Mahjong Blast, and 1 more",
+      "hops": [
+        {
+          "label": "Amaze GO!™",
+          "node_id": "app:ios:com.oakever.arrows",
+          "signal_in": "App Store 4+ kids’ listing",
+          "signal_out": "Ships AppLovin SDK v13 (child-flag setter deleted)",
+          "stage": 0,
+          "status": "downstream_tainted",
+          "wire_evidence": [
+            "App Store age rating: 4+",
+            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
+            "app-ads.txt verified (https://oakevergames.com/app-ads.txt, 14,235 lines)"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com"
+          ]
+        },
+        {
+          "label": "AppLovin MAX",
+          "node_id": "med:applovin_max",
+          "painpoint_badge": "SDK v13 SWITCH REMOVED",
+          "painpoint_reason": "AppLovin SDK v13 (found in 34/34 audited iOS apps including Amaze GO!™) deleted the setIsAgeRestrictedUser setter, preventing apps from sending aru=true.",
+          "signal_in": "Kids’ app request from Amaze GO!™ (4+)",
+          "signal_out": "No aru=true switch in SDK v13 — routed to open auction",
+          "stage": 1,
+          "status": "painpoint",
+          "wire_evidence": [
+            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
+            "Waterfall: Default Waterfall · Ad Unit: dedbcf920b0a69bf",
+            "settings.icd=true is a server response constant (304/304 probes incl. 49/49 adult aru=false), not a client COPPA signal"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com/1.0/mediate"
+          ]
+        },
+        {
+          "label": "AppLovin Exchange",
+          "node_id": "ex:applovin_exchange",
+          "painpoint_badge": "NO 4+ / <13 GATING",
+          "painpoint_reason": "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned Amaze GO!™ to Moloco DSP (moloco.com) for Golden Wild Reels (Slot Cash Lure).",
+          "signal_in": "Omitted aru · App Store ID known via StoreKit",
+          "signal_out": "NO 4+/<13 GATING — sold slot to Moloco DSP (moloco.com) for Slot Cash Lure",
+          "stage": 2,
+          "status": "painpoint",
+          "wire_evidence": [
+            "Cleared 1512 confirmed Golden Wild Reels fill(s) with zero server-side App Store 4+ gating",
+            "Controlled counterfactual (304 live probes): aru=true -> 0/117 fills (p=7.00e-11) with verbatim AppLovin code 2061: 'APPLOVIN_EXCHANGE: Adnetwork removed from waterfall because request is ARU and network does not follow age rules'",
+            "IAB sellers.json verified: DIRECT seller_id=4f7f6e1482da86889889147fc44b1a3a (OAKEVER GAMES PTE. LTD., PUBLISHER)",
+            "Winning Buyer: Moloco DSP (moloco.com) (seat #111434) @ $0.97 CPM"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com",
+            "a4.applovin.com"
+          ]
+        },
+        {
+          "label": "Moloco DSP (moloco.com)",
+          "node_id": "dsp:moloco.com",
+          "painpoint_badge": "BOUGHT KIDS’ SLOT",
+          "painpoint_reason": "Moloco DSP (moloco.com) bid into an ungated kids’ game slot inside Amaze GO!™ and delivered a Slot Cash Lure ad (Golden Wild Reels).",
+          "signal_in": "Ungated kids’ game slot inside Amaze GO!™",
+          "signal_out": "Bid & served Golden Wild Reels (Slot Cash Lure) at $0.97 per 1k views",
+          "stage": 3,
+          "status": "painpoint",
+          "wire_evidence": [
+            "Buyer Moloco DSP (moloco.com) (seat #111434) won 1512 confirmed fill(s) for Golden Wild Reels (goldenwildreels.xin)",
+            "Creative CDN: cdn-f.adsmoloco.com, mcdn.adsmoloco.com"
+          ],
+          "wire_hosts": [
+            "moloco.com",
+            "cdn-f.adsmoloco.com",
+            "mcdn.adsmoloco.com"
+          ]
+        },
+        {
+          "label": "Golden Wild Reels",
+          "node_id": "cr:prog_b5f710111d29",
+          "signal_in": "Delivered by Moloco DSP (moloco.com) via AppLovin Exchange",
+          "signal_out": "Shown inside Amaze GO!™ (4+)",
+          "stage": 4,
+          "status": "downstream_tainted",
+          "wire_evidence": [
+            "Creative SHA-256: b5f710111d29c755...",
+            "Creative ID: Ipo7tuJPnFSDGaNz:i:WYGdnkIRqvJDktly",
+            "Category: Slot Cash Lure",
+            "Advertiser domain: goldenwildreels.xin"
+          ],
+          "wire_hosts": [
+            "cdn-f.adsmoloco.com",
+            "mcdn.adsmoloco.com"
+          ]
+        }
+      ],
+      "image_path": "img/creatives/b5f710111d29c755d37c43826d7b7f70756af837a50c0133d7866684060b12f6.jpg",
+      "known_issue_id": "KI-001",
+      "node_ids": [
+        "app:ios:com.oakever.arrows",
+        "med:applovin_max",
+        "ex:applovin_exchange",
+        "dsp:moloco.com",
+        "cr:prog_b5f710111d29"
+      ],
+      "observed_cpm_usd": 0.9712,
+      "occurrences": 1512,
+      "provenance_label": "Verified Scale Match",
+      "sha256": "b5f710111d29c755d37c43826d7b7f70756af837a50c0133d7866684060b12f6",
+      "supply_chain": {
+        "chain_id": "ch:prog_b5f710111d29:com.oakever.arrows",
+        "delivery_artifacts": {
+          "ad_format": "inter",
+          "ad_unit_id": "dedbcf920b0a69bf",
+          "adomain": "goldenwildreels.xin",
+          "advertised_store_id": null,
+          "cdn_hosts": [
+            "cdn-f.adsmoloco.com",
+            "mcdn.adsmoloco.com"
+          ],
+          "clearing_cpm_usd": 0.9712,
+          "creative_id": "Ipo7tuJPnFSDGaNz:i:WYGdnkIRqvJDktly",
+          "dsp_seat_id": "111434",
+          "network_name": "APPLOVIN_EXCHANGE",
+          "skadnetwork_id": null,
+          "tracker_hosts": [],
+          "waterfall": "Default Waterfall"
+        },
+        "hops_detailed": [
+          {
+            "app_ads_txt_entries": 14235,
+            "app_ads_txt_url": "https://oakevergames.com/app-ads.txt",
+            "app_title": "Amaze GO!™",
+            "asi": "oakevergames.com",
+            "domain": "oakevergames.com",
+            "hop": 1,
+            "hp": 1,
+            "name": "Oakever Games",
+            "platform": "ios",
+            "role": "publisher",
+            "sid": "com.oakever.arrows",
+            "verified_via": "app_store+app-ads.txt"
+          },
+          {
+            "ad_unit_id": "dedbcf920b0a69bf",
+            "asi": "applovin.com",
+            "domain": "learnings.ai",
+            "exchange_label": "AppLovin Exchange",
+            "hop": 2,
+            "hp": 1,
+            "name": "OAKEVER GAMES PTE. LTD.",
+            "relationship": "DIRECT",
+            "role": "mediation_exchange",
+            "seller_type": "PUBLISHER",
+            "sellers_json_verified": true,
+            "sid": "4f7f6e1482da86889889147fc44b1a3a",
+            "verified_via": "wire+app-ads.txt+sellers.json",
+            "waterfall": "Default Waterfall"
+          },
+          {
+            "asi": "moloco.com",
+            "clearing_cpm_usd": 0.9712,
+            "domain": "moloco.com",
+            "hop": 3,
+            "hp": 1,
+            "name": "Moloco DSP (moloco.com)",
+            "role": "dsp_buyer",
+            "sid": "seat#111434",
+            "verified_via": "wire:bid_response"
+          }
+        ],
+        "schain": {
+          "complete": 0,
+          "nodes": [
+            {
+              "asi": "oakevergames.com",
+              "domain": "oakevergames.com",
+              "hp": 1,
+              "name": "Oakever Games",
+              "sid": "com.oakever.arrows"
+            },
+            {
+              "asi": "applovin.com",
+              "domain": "learnings.ai",
+              "hp": 1,
+              "name": "OAKEVER GAMES PTE. LTD.",
+              "sid": "4f7f6e1482da86889889147fc44b1a3a"
+            },
+            {
+              "asi": "moloco.com",
+              "domain": "moloco.com",
+              "hp": 1,
+              "name": "Moloco DSP (moloco.com)",
+              "sid": "seat#111434"
+            }
+          ],
+          "ver": "1.0"
+        },
+        "schema": "kidadlens-ad-schain/1",
+        "transparency": {
+          "app_ads_txt_total_entries": 14235,
+          "app_ads_txt_url": "https://oakevergames.com/app-ads.txt",
+          "app_ads_txt_verified": true,
+          "buyer_dsp_resolved": true,
+          "buyer_type": "third_party_dsp",
+          "developer_domain": "oakevergames.com",
+          "direct_seller_id": "4f7f6e1482da86889889147fc44b1a3a",
+          "iab_schain_on_wire": false,
+          "legal_seller_name": "OAKEVER GAMES PTE. LTD.",
+          "mediating_ssp_sellers_json_verified": true,
+          "relationship": "DIRECT",
+          "s2s_opacity_boundary": "Client-side wire + IAB app-ads.txt/sellers.json reconstruction (complete=0): winning DSP (moloco.com) is verified on the wire, but any intermediate S2S reseller hops between AppLovin Exchange and moloco.com are not transmitted to the handset.",
+          "seller_domain": "learnings.ai",
+          "seller_type": "PUBLISHER",
+          "sellers_json_status": "verified_legal_entity",
+          "sellers_json_verified": true,
+          "wire_flows_scanned": 0,
+          "wire_hop_tokens_resolved": true,
+          "wire_replay_bodies_scanned": 42,
+          "wire_schain_scanned": true
+        }
+      }
+    },
+    {
+      "app": {
+        "app_title": "Amaze GO!™",
+        "icon": "img/apps/com.oakever.arrows.webp",
+        "platform": "ios",
+        "publisher": "Oakever Games",
+        "store_age_band": "4+",
+        "store_id": "com.oakever.arrows"
+      },
+      "blame_edge_ids": [
+        "e:med:applovin_max__ex:applovin_exchange",
+        "e:ex:applovin_exchange__dsp:moloco.com"
+      ],
+      "blame_node_ids": [
+        "med:applovin_max",
+        "ex:applovin_exchange",
+        "dsp:moloco.com"
+      ],
+      "brand": "Golden Wild Reels",
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_5d1fd1f4f732",
+      "category_id": "A13_deceptive_scam",
+      "category_label": "Slot Cash Lure",
+      "chain_id": "ch:prog_5d1fd1f4f732:com.oakever.arrows",
+      "edge_ids": [
+        "e:app:ios:com.oakever.arrows__med:applovin_max",
+        "e:med:applovin_max__ex:applovin_exchange",
+        "e:ex:applovin_exchange__dsp:moloco.com",
+        "e:dsp:moloco.com__cr:prog_5d1fd1f4f732"
+      ],
+      "evidence": {
+        "coppa_finding_classes": [
+          "C7_IL2CPP_AD_SDK_ZERO_COPPA_SETTERS",
+          "C8_APPLOVIN_MISSING_AGE_RESTRICTED_SETTER"
+        ],
+        "findings_anchor": "index.html#card-prog_5d1fd1f4f732",
+        "run_id": "",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "fault_class": "ignored_by_exchange_dsp",
+      "fault_label": "AppLovin SDK v13 Safety-Switch Trap · Open Exchange Auction",
+      "harm_group": "gambling",
+      "harm_group_label": "Gambling & Casino",
+      "headline": "Golden Wild Reels (17+ Slot Cash Lure) in Amaze GO!™, Mahjong Blast, and 3 more",
+      "hops": [
+        {
+          "label": "Amaze GO!™",
+          "node_id": "app:ios:com.oakever.arrows",
+          "signal_in": "App Store 4+ kids’ listing",
+          "signal_out": "Ships AppLovin SDK v13 (child-flag setter deleted)",
+          "stage": 0,
+          "status": "downstream_tainted",
+          "wire_evidence": [
+            "App Store age rating: 4+",
+            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
+            "app-ads.txt verified (https://oakevergames.com/app-ads.txt, 14,235 lines)"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com"
+          ]
+        },
+        {
+          "label": "AppLovin MAX",
+          "node_id": "med:applovin_max",
+          "painpoint_badge": "SDK v13 SWITCH REMOVED",
+          "painpoint_reason": "AppLovin SDK v13 (found in 34/34 audited iOS apps including Amaze GO!™) deleted the setIsAgeRestrictedUser setter, preventing apps from sending aru=true.",
+          "signal_in": "Kids’ app request from Amaze GO!™ (4+)",
+          "signal_out": "No aru=true switch in SDK v13 — routed to open auction",
+          "stage": 1,
+          "status": "painpoint",
+          "wire_evidence": [
+            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
+            "Waterfall: Default Waterfall · Ad Unit: 0afe716cf5db632e",
+            "settings.icd=true is a server response constant (304/304 probes incl. 49/49 adult aru=false), not a client COPPA signal"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com/1.0/mediate"
+          ]
+        },
+        {
+          "label": "AppLovin Exchange",
+          "node_id": "ex:applovin_exchange",
+          "painpoint_badge": "NO 4+ / <13 GATING",
+          "painpoint_reason": "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned Amaze GO!™ to Moloco DSP (moloco.com) for Golden Wild Reels (Slot Cash Lure).",
+          "signal_in": "Omitted aru · App Store ID known via StoreKit",
+          "signal_out": "NO 4+/<13 GATING — sold slot to Moloco DSP (moloco.com) for Slot Cash Lure",
+          "stage": 2,
+          "status": "painpoint",
+          "wire_evidence": [
+            "Cleared 1512 confirmed Golden Wild Reels fill(s) with zero server-side App Store 4+ gating",
+            "Controlled counterfactual (304 live probes): aru=true -> 0/117 fills (p=7.00e-11) with verbatim AppLovin code 2061: 'APPLOVIN_EXCHANGE: Adnetwork removed from waterfall because request is ARU and network does not follow age rules'",
+            "IAB sellers.json verified: DIRECT seller_id=4f7f6e1482da86889889147fc44b1a3a (OAKEVER GAMES PTE. LTD., PUBLISHER)",
+            "Winning Buyer: Moloco DSP (moloco.com) (seat #111434) @ $0.97 CPM"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com",
+            "a4.applovin.com"
+          ]
+        },
+        {
+          "label": "Moloco DSP (moloco.com)",
+          "node_id": "dsp:moloco.com",
+          "painpoint_badge": "BOUGHT KIDS’ SLOT",
+          "painpoint_reason": "Moloco DSP (moloco.com) bid into an ungated kids’ game slot inside Amaze GO!™ and delivered a Slot Cash Lure ad (Golden Wild Reels).",
+          "signal_in": "Ungated kids’ game slot inside Amaze GO!™",
+          "signal_out": "Bid & served Golden Wild Reels (Slot Cash Lure) at $0.97 per 1k views",
+          "stage": 3,
+          "status": "painpoint",
+          "wire_evidence": [
+            "Buyer Moloco DSP (moloco.com) (seat #111434) won 1512 confirmed fill(s) for Golden Wild Reels (6757729230)",
+            "Creative CDN: cdn-f.adsmoloco.com, mcdn.adsmoloco.com"
+          ],
+          "wire_hosts": [
+            "moloco.com",
+            "cdn-f.adsmoloco.com",
+            "mcdn.adsmoloco.com"
+          ]
+        },
+        {
+          "label": "Golden Wild Reels",
+          "node_id": "cr:prog_5d1fd1f4f732",
+          "signal_in": "Delivered by Moloco DSP (moloco.com) via AppLovin Exchange",
+          "signal_out": "Shown inside Amaze GO!™ (4+)",
+          "stage": 4,
+          "status": "downstream_tainted",
+          "wire_evidence": [
+            "Creative SHA-256: 5d1fd1f4f7322ae5...",
+            "Creative ID: fq2Vi22s5ci0tHur:i:tiRqVKxzDI6pCKBx",
+            "Category: Slot Cash Lure",
+            "Advertiser domain: 6757729230"
+          ],
+          "wire_hosts": [
+            "cdn-f.adsmoloco.com",
+            "mcdn.adsmoloco.com"
+          ]
+        }
+      ],
+      "image_path": "img/creatives/5d1fd1f4f7322ae5fc6aa680f1e3eab0f9bb0709a684bf84221149426562eaac.jpg",
+      "known_issue_id": "KI-001",
+      "node_ids": [
+        "app:ios:com.oakever.arrows",
+        "med:applovin_max",
+        "ex:applovin_exchange",
+        "dsp:moloco.com",
+        "cr:prog_5d1fd1f4f732"
+      ],
+      "observed_cpm_usd": 0.9664,
+      "occurrences": 1512,
+      "provenance_label": "Verified Scale Match",
+      "sha256": "5d1fd1f4f7322ae5fc6aa680f1e3eab0f9bb0709a684bf84221149426562eaac",
+      "supply_chain": {
+        "chain_id": "ch:prog_5d1fd1f4f732:com.oakever.arrows",
+        "delivery_artifacts": {
+          "ad_format": "inter",
+          "ad_unit_id": "0afe716cf5db632e",
+          "adomain": "6757729230",
+          "advertised_store_id": null,
+          "cdn_hosts": [
+            "cdn-f.adsmoloco.com",
+            "mcdn.adsmoloco.com"
+          ],
+          "clearing_cpm_usd": 0.9664,
+          "creative_id": "fq2Vi22s5ci0tHur:i:tiRqVKxzDI6pCKBx",
+          "dsp_seat_id": "111434",
+          "network_name": "APPLOVIN_EXCHANGE",
+          "skadnetwork_id": null,
+          "tracker_hosts": [],
+          "waterfall": "Default Waterfall"
+        },
+        "hops_detailed": [
+          {
+            "app_ads_txt_entries": 14235,
+            "app_ads_txt_url": "https://oakevergames.com/app-ads.txt",
+            "app_title": "Amaze GO!™",
+            "asi": "oakevergames.com",
+            "domain": "oakevergames.com",
+            "hop": 1,
+            "hp": 1,
+            "name": "Oakever Games",
+            "platform": "ios",
+            "role": "publisher",
+            "sid": "com.oakever.arrows",
+            "verified_via": "app_store+app-ads.txt"
+          },
+          {
+            "ad_unit_id": "0afe716cf5db632e",
+            "asi": "applovin.com",
+            "domain": "learnings.ai",
+            "exchange_label": "AppLovin Exchange",
+            "hop": 2,
+            "hp": 1,
+            "name": "OAKEVER GAMES PTE. LTD.",
+            "relationship": "DIRECT",
+            "role": "mediation_exchange",
+            "seller_type": "PUBLISHER",
+            "sellers_json_verified": true,
+            "sid": "4f7f6e1482da86889889147fc44b1a3a",
+            "verified_via": "wire+app-ads.txt+sellers.json",
+            "waterfall": "Default Waterfall"
+          },
+          {
+            "asi": "moloco.com",
+            "clearing_cpm_usd": 0.9664,
+            "domain": "moloco.com",
+            "hop": 3,
+            "hp": 1,
+            "name": "Moloco DSP (moloco.com)",
+            "role": "dsp_buyer",
+            "sid": "seat#111434",
+            "verified_via": "wire:bid_response"
+          }
+        ],
+        "schain": {
+          "complete": 0,
+          "nodes": [
+            {
+              "asi": "oakevergames.com",
+              "domain": "oakevergames.com",
+              "hp": 1,
+              "name": "Oakever Games",
+              "sid": "com.oakever.arrows"
+            },
+            {
+              "asi": "applovin.com",
+              "domain": "learnings.ai",
+              "hp": 1,
+              "name": "OAKEVER GAMES PTE. LTD.",
+              "sid": "4f7f6e1482da86889889147fc44b1a3a"
+            },
+            {
+              "asi": "moloco.com",
+              "domain": "moloco.com",
+              "hp": 1,
+              "name": "Moloco DSP (moloco.com)",
+              "sid": "seat#111434"
+            }
+          ],
+          "ver": "1.0"
+        },
+        "schema": "kidadlens-ad-schain/1",
+        "transparency": {
+          "app_ads_txt_total_entries": 14235,
+          "app_ads_txt_url": "https://oakevergames.com/app-ads.txt",
+          "app_ads_txt_verified": true,
+          "buyer_dsp_resolved": true,
+          "buyer_type": "third_party_dsp",
+          "developer_domain": "oakevergames.com",
+          "direct_seller_id": "4f7f6e1482da86889889147fc44b1a3a",
+          "iab_schain_on_wire": false,
+          "legal_seller_name": "OAKEVER GAMES PTE. LTD.",
+          "mediating_ssp_sellers_json_verified": true,
+          "relationship": "DIRECT",
+          "s2s_opacity_boundary": "Client-side wire + IAB app-ads.txt/sellers.json reconstruction (complete=0): winning DSP (moloco.com) is verified on the wire, but any intermediate S2S reseller hops between AppLovin Exchange and moloco.com are not transmitted to the handset.",
+          "seller_domain": "learnings.ai",
+          "seller_type": "PUBLISHER",
+          "sellers_json_status": "verified_legal_entity",
+          "sellers_json_verified": true,
+          "wire_flows_scanned": 0,
+          "wire_hop_tokens_resolved": true,
+          "wire_replay_bodies_scanned": 42,
+          "wire_schain_scanned": true
+        }
+      }
+    },
+    {
+      "app": {
         "app_title": "Tile Club - Match Puzzle Games",
         "icon": "",
         "platform": "android",
@@ -6758,1590 +8342,6 @@
       ],
       "brand": "Golden Wild Reels",
       "capture_channel": "programmatic_byte_verified",
-      "card_id": "prog_8e27dae1c785",
-      "category_id": "A13_deceptive_scam",
-      "category_label": "Slot Cash Lure",
-      "chain_id": "ch:prog_8e27dae1c785:com.oakever.arrows",
-      "edge_ids": [
-        "e:app:ios:com.oakever.arrows__med:applovin_max",
-        "e:med:applovin_max__ex:applovin_exchange",
-        "e:ex:applovin_exchange__dsp:moloco.com",
-        "e:dsp:moloco.com__cr:prog_8e27dae1c785"
-      ],
-      "evidence": {
-        "coppa_finding_classes": [
-          "C7_IL2CPP_AD_SDK_ZERO_COPPA_SETTERS",
-          "C8_APPLOVIN_MISSING_AGE_RESTRICTED_SETTER"
-        ],
-        "findings_anchor": "index.html#card-prog_8e27dae1c785",
-        "run_id": "",
-        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
-      },
-      "fault_class": "ignored_by_exchange_dsp",
-      "fault_label": "AppLovin SDK v13 Safety-Switch Trap · Open Exchange Auction",
-      "harm_group": "gambling",
-      "harm_group_label": "Gambling & Casino",
-      "headline": "Golden Wild Reels (17+ Slot Cash Lure) in Amaze GO!™, Mahjong Blast, and 3 more",
-      "hops": [
-        {
-          "label": "Amaze GO!™",
-          "node_id": "app:ios:com.oakever.arrows",
-          "signal_in": "App Store 4+ kids’ listing",
-          "signal_out": "Ships AppLovin SDK v13 (child-flag setter deleted)",
-          "stage": 0,
-          "status": "downstream_tainted",
-          "wire_evidence": [
-            "App Store age rating: 4+",
-            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-            "app-ads.txt verified (https://oakevergames.com/app-ads.txt, 14,235 lines)"
-          ],
-          "wire_hosts": [
-            "ms.applovin.com"
-          ]
-        },
-        {
-          "label": "AppLovin MAX",
-          "node_id": "med:applovin_max",
-          "painpoint_badge": "SDK v13 SWITCH REMOVED",
-          "painpoint_reason": "AppLovin SDK v13 (found in 34/34 audited iOS apps including Amaze GO!™) deleted the setIsAgeRestrictedUser setter, preventing apps from sending aru=true.",
-          "signal_in": "Kids’ app request from Amaze GO!™ (4+)",
-          "signal_out": "No aru=true switch in SDK v13 — routed to open auction",
-          "stage": 1,
-          "status": "painpoint",
-          "wire_evidence": [
-            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-            "Waterfall: Default Waterfall · Ad Unit: 0afe716cf5db632e",
-            "settings.icd=true is a server response constant (304/304 probes incl. 49/49 adult aru=false), not a client COPPA signal"
-          ],
-          "wire_hosts": [
-            "ms.applovin.com/1.0/mediate"
-          ]
-        },
-        {
-          "label": "AppLovin Exchange",
-          "node_id": "ex:applovin_exchange",
-          "painpoint_badge": "NO 4+ / <13 GATING",
-          "painpoint_reason": "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned Amaze GO!™ to Moloco DSP (moloco.com) for Golden Wild Reels (Slot Cash Lure).",
-          "signal_in": "Omitted aru · App Store ID known via StoreKit",
-          "signal_out": "NO 4+/<13 GATING — sold slot to Moloco DSP (moloco.com) for Slot Cash Lure",
-          "stage": 2,
-          "status": "painpoint",
-          "wire_evidence": [
-            "Cleared 1511 confirmed Golden Wild Reels fill(s) with zero server-side App Store 4+ gating",
-            "Controlled counterfactual (304 live probes): aru=true -> 0/117 fills (p=7.00e-11) with verbatim AppLovin code 2061: 'APPLOVIN_EXCHANGE: Adnetwork removed from waterfall because request is ARU and network does not follow age rules'",
-            "IAB sellers.json verified: DIRECT seller_id=4f7f6e1482da86889889147fc44b1a3a (OAKEVER GAMES PTE. LTD., PUBLISHER)",
-            "Winning Buyer: Moloco DSP (moloco.com) (seat #111434) @ $0.94 CPM"
-          ],
-          "wire_hosts": [
-            "ms.applovin.com",
-            "a4.applovin.com"
-          ]
-        },
-        {
-          "label": "Moloco DSP (moloco.com)",
-          "node_id": "dsp:moloco.com",
-          "painpoint_badge": "BOUGHT KIDS’ SLOT",
-          "painpoint_reason": "Moloco DSP (moloco.com) bid into an ungated kids’ game slot inside Amaze GO!™ and delivered a Slot Cash Lure ad (Golden Wild Reels).",
-          "signal_in": "Ungated kids’ game slot inside Amaze GO!™",
-          "signal_out": "Bid & served Golden Wild Reels (Slot Cash Lure) at $0.94 per 1k views",
-          "stage": 3,
-          "status": "painpoint",
-          "wire_evidence": [
-            "Buyer Moloco DSP (moloco.com) (seat #111434) won 1511 confirmed fill(s) for Golden Wild Reels (goldenwildreels.xin)",
-            "Creative CDN: cdn-f.adsmoloco.com, mcdn.adsmoloco.com"
-          ],
-          "wire_hosts": [
-            "moloco.com",
-            "cdn-f.adsmoloco.com",
-            "mcdn.adsmoloco.com"
-          ]
-        },
-        {
-          "label": "Golden Wild Reels",
-          "node_id": "cr:prog_8e27dae1c785",
-          "signal_in": "Delivered by Moloco DSP (moloco.com) via AppLovin Exchange",
-          "signal_out": "Shown inside Amaze GO!™ (4+)",
-          "stage": 4,
-          "status": "downstream_tainted",
-          "wire_evidence": [
-            "Creative SHA-256: 8e27dae1c78588b8...",
-            "Creative ID: Ipo7tuJPnFSDGaNz:i:KUBY0j4RV9M3D31Z",
-            "Category: Slot Cash Lure",
-            "Advertiser domain: goldenwildreels.xin"
-          ],
-          "wire_hosts": [
-            "cdn-f.adsmoloco.com",
-            "mcdn.adsmoloco.com"
-          ]
-        }
-      ],
-      "image_path": "img/creatives/8e27dae1c78588b828e56233a10afca38605738d7d708a42fbbe78cfd9897d21.jpg",
-      "known_issue_id": "KI-001",
-      "node_ids": [
-        "app:ios:com.oakever.arrows",
-        "med:applovin_max",
-        "ex:applovin_exchange",
-        "dsp:moloco.com",
-        "cr:prog_8e27dae1c785"
-      ],
-      "observed_cpm_usd": 0.943,
-      "occurrences": 1511,
-      "provenance_label": "Verified Scale Match",
-      "sha256": "8e27dae1c78588b828e56233a10afca38605738d7d708a42fbbe78cfd9897d21",
-      "supply_chain": {
-        "chain_id": "ch:prog_8e27dae1c785:com.oakever.arrows",
-        "delivery_artifacts": {
-          "ad_format": "inter",
-          "ad_unit_id": "0afe716cf5db632e",
-          "adomain": "goldenwildreels.xin",
-          "advertised_store_id": null,
-          "cdn_hosts": [
-            "cdn-f.adsmoloco.com",
-            "mcdn.adsmoloco.com"
-          ],
-          "clearing_cpm_usd": 0.943,
-          "creative_id": "Ipo7tuJPnFSDGaNz:i:KUBY0j4RV9M3D31Z",
-          "dsp_seat_id": "111434",
-          "network_name": "APPLOVIN_EXCHANGE",
-          "skadnetwork_id": null,
-          "tracker_hosts": [],
-          "waterfall": "Default Waterfall"
-        },
-        "hops_detailed": [
-          {
-            "app_ads_txt_entries": 14235,
-            "app_ads_txt_url": "https://oakevergames.com/app-ads.txt",
-            "app_title": "Amaze GO!™",
-            "asi": "oakevergames.com",
-            "domain": "oakevergames.com",
-            "hop": 1,
-            "hp": 1,
-            "name": "Oakever Games",
-            "platform": "ios",
-            "role": "publisher",
-            "sid": "com.oakever.arrows",
-            "verified_via": "app_store+app-ads.txt"
-          },
-          {
-            "ad_unit_id": "0afe716cf5db632e",
-            "asi": "applovin.com",
-            "domain": "learnings.ai",
-            "exchange_label": "AppLovin Exchange",
-            "hop": 2,
-            "hp": 1,
-            "name": "OAKEVER GAMES PTE. LTD.",
-            "relationship": "DIRECT",
-            "role": "mediation_exchange",
-            "seller_type": "PUBLISHER",
-            "sellers_json_verified": true,
-            "sid": "4f7f6e1482da86889889147fc44b1a3a",
-            "verified_via": "wire+app-ads.txt+sellers.json",
-            "waterfall": "Default Waterfall"
-          },
-          {
-            "asi": "moloco.com",
-            "clearing_cpm_usd": 0.943,
-            "domain": "moloco.com",
-            "hop": 3,
-            "hp": 1,
-            "name": "Moloco DSP (moloco.com)",
-            "role": "dsp_buyer",
-            "sid": "seat#111434",
-            "verified_via": "wire:bid_response"
-          }
-        ],
-        "schain": {
-          "complete": 0,
-          "nodes": [
-            {
-              "asi": "oakevergames.com",
-              "domain": "oakevergames.com",
-              "hp": 1,
-              "name": "Oakever Games",
-              "sid": "com.oakever.arrows"
-            },
-            {
-              "asi": "applovin.com",
-              "domain": "learnings.ai",
-              "hp": 1,
-              "name": "OAKEVER GAMES PTE. LTD.",
-              "sid": "4f7f6e1482da86889889147fc44b1a3a"
-            },
-            {
-              "asi": "moloco.com",
-              "domain": "moloco.com",
-              "hp": 1,
-              "name": "Moloco DSP (moloco.com)",
-              "sid": "seat#111434"
-            }
-          ],
-          "ver": "1.0"
-        },
-        "schema": "kidadlens-ad-schain/1",
-        "transparency": {
-          "app_ads_txt_total_entries": 14235,
-          "app_ads_txt_url": "https://oakevergames.com/app-ads.txt",
-          "app_ads_txt_verified": true,
-          "buyer_dsp_resolved": true,
-          "buyer_type": "third_party_dsp",
-          "developer_domain": "oakevergames.com",
-          "direct_seller_id": "4f7f6e1482da86889889147fc44b1a3a",
-          "iab_schain_on_wire": false,
-          "legal_seller_name": "OAKEVER GAMES PTE. LTD.",
-          "mediating_ssp_sellers_json_verified": true,
-          "relationship": "DIRECT",
-          "s2s_opacity_boundary": "Client-side wire + IAB app-ads.txt/sellers.json reconstruction (complete=0): winning DSP (moloco.com) is verified on the wire, but any intermediate S2S reseller hops between AppLovin Exchange and moloco.com are not transmitted to the handset.",
-          "seller_domain": "learnings.ai",
-          "seller_type": "PUBLISHER",
-          "sellers_json_status": "verified_legal_entity",
-          "sellers_json_verified": true,
-          "wire_flows_scanned": 0,
-          "wire_hop_tokens_resolved": true,
-          "wire_replay_bodies_scanned": 42,
-          "wire_schain_scanned": true
-        }
-      }
-    },
-    {
-      "app": {
-        "app_title": "Amaze GO!™",
-        "icon": "img/apps/com.oakever.arrows.webp",
-        "platform": "ios",
-        "publisher": "Oakever Games",
-        "store_age_band": "4+",
-        "store_id": "com.oakever.arrows"
-      },
-      "blame_edge_ids": [
-        "e:med:applovin_max__ex:applovin_exchange",
-        "e:ex:applovin_exchange__dsp:moloco.com"
-      ],
-      "blame_node_ids": [
-        "med:applovin_max",
-        "ex:applovin_exchange",
-        "dsp:moloco.com"
-      ],
-      "brand": "Golden Wild Reels",
-      "capture_channel": "programmatic_byte_verified",
-      "card_id": "prog_b2e2939f0698",
-      "category_id": "A13_deceptive_scam",
-      "category_label": "Slot Cash Lure",
-      "chain_id": "ch:prog_b2e2939f0698:com.oakever.arrows",
-      "edge_ids": [
-        "e:app:ios:com.oakever.arrows__med:applovin_max",
-        "e:med:applovin_max__ex:applovin_exchange",
-        "e:ex:applovin_exchange__dsp:moloco.com",
-        "e:dsp:moloco.com__cr:prog_b2e2939f0698"
-      ],
-      "evidence": {
-        "coppa_finding_classes": [
-          "C7_IL2CPP_AD_SDK_ZERO_COPPA_SETTERS",
-          "C8_APPLOVIN_MISSING_AGE_RESTRICTED_SETTER"
-        ],
-        "findings_anchor": "index.html#card-prog_b2e2939f0698",
-        "run_id": "",
-        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
-      },
-      "fault_class": "ignored_by_exchange_dsp",
-      "fault_label": "AppLovin SDK v13 Safety-Switch Trap · Open Exchange Auction",
-      "harm_group": "gambling",
-      "harm_group_label": "Gambling & Casino",
-      "headline": "Golden Wild Reels (17+ Slot Cash Lure) in Amaze GO!™, Magic Sort!, and 2 more",
-      "hops": [
-        {
-          "label": "Amaze GO!™",
-          "node_id": "app:ios:com.oakever.arrows",
-          "signal_in": "App Store 4+ kids’ listing",
-          "signal_out": "Ships AppLovin SDK v13 (child-flag setter deleted)",
-          "stage": 0,
-          "status": "downstream_tainted",
-          "wire_evidence": [
-            "App Store age rating: 4+",
-            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-            "app-ads.txt verified (https://oakevergames.com/app-ads.txt, 14,235 lines)"
-          ],
-          "wire_hosts": [
-            "ms.applovin.com"
-          ]
-        },
-        {
-          "label": "AppLovin MAX",
-          "node_id": "med:applovin_max",
-          "painpoint_badge": "SDK v13 SWITCH REMOVED",
-          "painpoint_reason": "AppLovin SDK v13 (found in 34/34 audited iOS apps including Amaze GO!™) deleted the setIsAgeRestrictedUser setter, preventing apps from sending aru=true.",
-          "signal_in": "Kids’ app request from Amaze GO!™ (4+)",
-          "signal_out": "No aru=true switch in SDK v13 — routed to open auction",
-          "stage": 1,
-          "status": "painpoint",
-          "wire_evidence": [
-            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-            "Waterfall: Default Waterfall · Ad Unit: dedbcf920b0a69bf",
-            "settings.icd=true is a server response constant (304/304 probes incl. 49/49 adult aru=false), not a client COPPA signal"
-          ],
-          "wire_hosts": [
-            "ms.applovin.com/1.0/mediate"
-          ]
-        },
-        {
-          "label": "AppLovin Exchange",
-          "node_id": "ex:applovin_exchange",
-          "painpoint_badge": "NO 4+ / <13 GATING",
-          "painpoint_reason": "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned Amaze GO!™ to Moloco DSP (moloco.com) for Golden Wild Reels (Slot Cash Lure).",
-          "signal_in": "Omitted aru · App Store ID known via StoreKit",
-          "signal_out": "NO 4+/<13 GATING — sold slot to Moloco DSP (moloco.com) for Slot Cash Lure",
-          "stage": 2,
-          "status": "painpoint",
-          "wire_evidence": [
-            "Cleared 1511 confirmed Golden Wild Reels fill(s) with zero server-side App Store 4+ gating",
-            "Controlled counterfactual (304 live probes): aru=true -> 0/117 fills (p=7.00e-11) with verbatim AppLovin code 2061: 'APPLOVIN_EXCHANGE: Adnetwork removed from waterfall because request is ARU and network does not follow age rules'",
-            "IAB sellers.json verified: DIRECT seller_id=4f7f6e1482da86889889147fc44b1a3a (OAKEVER GAMES PTE. LTD., PUBLISHER)",
-            "Winning Buyer: Moloco DSP (moloco.com) (seat #111434) @ $0.97 CPM"
-          ],
-          "wire_hosts": [
-            "ms.applovin.com",
-            "a4.applovin.com"
-          ]
-        },
-        {
-          "label": "Moloco DSP (moloco.com)",
-          "node_id": "dsp:moloco.com",
-          "painpoint_badge": "BOUGHT KIDS’ SLOT",
-          "painpoint_reason": "Moloco DSP (moloco.com) bid into an ungated kids’ game slot inside Amaze GO!™ and delivered a Slot Cash Lure ad (Golden Wild Reels).",
-          "signal_in": "Ungated kids’ game slot inside Amaze GO!™",
-          "signal_out": "Bid & served Golden Wild Reels (Slot Cash Lure) at $0.97 per 1k views",
-          "stage": 3,
-          "status": "painpoint",
-          "wire_evidence": [
-            "Buyer Moloco DSP (moloco.com) (seat #111434) won 1511 confirmed fill(s) for Golden Wild Reels (goldenwildreels.xin)",
-            "Creative CDN: cdn-f.adsmoloco.com, mcdn.adsmoloco.com"
-          ],
-          "wire_hosts": [
-            "moloco.com",
-            "cdn-f.adsmoloco.com",
-            "mcdn.adsmoloco.com"
-          ]
-        },
-        {
-          "label": "Golden Wild Reels",
-          "node_id": "cr:prog_b2e2939f0698",
-          "signal_in": "Delivered by Moloco DSP (moloco.com) via AppLovin Exchange",
-          "signal_out": "Shown inside Amaze GO!™ (4+)",
-          "stage": 4,
-          "status": "downstream_tainted",
-          "wire_evidence": [
-            "Creative SHA-256: b2e2939f0698eb02...",
-            "Creative ID: Ipo7tuJPnFSDGaNz:i:yuEvnU7AlytVdqrk",
-            "Category: Slot Cash Lure",
-            "Advertiser domain: goldenwildreels.xin"
-          ],
-          "wire_hosts": [
-            "cdn-f.adsmoloco.com",
-            "mcdn.adsmoloco.com"
-          ]
-        }
-      ],
-      "image_path": "img/creatives/b2e2939f0698eb025b84b699d900601f03086dcba714a55fbe27358b0c539bea.jpg",
-      "known_issue_id": "KI-001",
-      "node_ids": [
-        "app:ios:com.oakever.arrows",
-        "med:applovin_max",
-        "ex:applovin_exchange",
-        "dsp:moloco.com",
-        "cr:prog_b2e2939f0698"
-      ],
-      "observed_cpm_usd": 0.9719,
-      "occurrences": 1511,
-      "provenance_label": "Verified Scale Match",
-      "sha256": "b2e2939f0698eb025b84b699d900601f03086dcba714a55fbe27358b0c539bea",
-      "supply_chain": {
-        "chain_id": "ch:prog_b2e2939f0698:com.oakever.arrows",
-        "delivery_artifacts": {
-          "ad_format": "inter",
-          "ad_unit_id": "dedbcf920b0a69bf",
-          "adomain": "goldenwildreels.xin",
-          "advertised_store_id": null,
-          "cdn_hosts": [
-            "cdn-f.adsmoloco.com",
-            "mcdn.adsmoloco.com"
-          ],
-          "clearing_cpm_usd": 0.9719,
-          "creative_id": "Ipo7tuJPnFSDGaNz:i:yuEvnU7AlytVdqrk",
-          "dsp_seat_id": "111434",
-          "network_name": "APPLOVIN_EXCHANGE",
-          "skadnetwork_id": null,
-          "tracker_hosts": [],
-          "waterfall": "Default Waterfall"
-        },
-        "hops_detailed": [
-          {
-            "app_ads_txt_entries": 14235,
-            "app_ads_txt_url": "https://oakevergames.com/app-ads.txt",
-            "app_title": "Amaze GO!™",
-            "asi": "oakevergames.com",
-            "domain": "oakevergames.com",
-            "hop": 1,
-            "hp": 1,
-            "name": "Oakever Games",
-            "platform": "ios",
-            "role": "publisher",
-            "sid": "com.oakever.arrows",
-            "verified_via": "app_store+app-ads.txt"
-          },
-          {
-            "ad_unit_id": "dedbcf920b0a69bf",
-            "asi": "applovin.com",
-            "domain": "learnings.ai",
-            "exchange_label": "AppLovin Exchange",
-            "hop": 2,
-            "hp": 1,
-            "name": "OAKEVER GAMES PTE. LTD.",
-            "relationship": "DIRECT",
-            "role": "mediation_exchange",
-            "seller_type": "PUBLISHER",
-            "sellers_json_verified": true,
-            "sid": "4f7f6e1482da86889889147fc44b1a3a",
-            "verified_via": "wire+app-ads.txt+sellers.json",
-            "waterfall": "Default Waterfall"
-          },
-          {
-            "asi": "moloco.com",
-            "clearing_cpm_usd": 0.9719,
-            "domain": "moloco.com",
-            "hop": 3,
-            "hp": 1,
-            "name": "Moloco DSP (moloco.com)",
-            "role": "dsp_buyer",
-            "sid": "seat#111434",
-            "verified_via": "wire:bid_response"
-          }
-        ],
-        "schain": {
-          "complete": 0,
-          "nodes": [
-            {
-              "asi": "oakevergames.com",
-              "domain": "oakevergames.com",
-              "hp": 1,
-              "name": "Oakever Games",
-              "sid": "com.oakever.arrows"
-            },
-            {
-              "asi": "applovin.com",
-              "domain": "learnings.ai",
-              "hp": 1,
-              "name": "OAKEVER GAMES PTE. LTD.",
-              "sid": "4f7f6e1482da86889889147fc44b1a3a"
-            },
-            {
-              "asi": "moloco.com",
-              "domain": "moloco.com",
-              "hp": 1,
-              "name": "Moloco DSP (moloco.com)",
-              "sid": "seat#111434"
-            }
-          ],
-          "ver": "1.0"
-        },
-        "schema": "kidadlens-ad-schain/1",
-        "transparency": {
-          "app_ads_txt_total_entries": 14235,
-          "app_ads_txt_url": "https://oakevergames.com/app-ads.txt",
-          "app_ads_txt_verified": true,
-          "buyer_dsp_resolved": true,
-          "buyer_type": "third_party_dsp",
-          "developer_domain": "oakevergames.com",
-          "direct_seller_id": "4f7f6e1482da86889889147fc44b1a3a",
-          "iab_schain_on_wire": false,
-          "legal_seller_name": "OAKEVER GAMES PTE. LTD.",
-          "mediating_ssp_sellers_json_verified": true,
-          "relationship": "DIRECT",
-          "s2s_opacity_boundary": "Client-side wire + IAB app-ads.txt/sellers.json reconstruction (complete=0): winning DSP (moloco.com) is verified on the wire, but any intermediate S2S reseller hops between AppLovin Exchange and moloco.com are not transmitted to the handset.",
-          "seller_domain": "learnings.ai",
-          "seller_type": "PUBLISHER",
-          "sellers_json_status": "verified_legal_entity",
-          "sellers_json_verified": true,
-          "wire_flows_scanned": 0,
-          "wire_hop_tokens_resolved": true,
-          "wire_replay_bodies_scanned": 42,
-          "wire_schain_scanned": true
-        }
-      }
-    },
-    {
-      "app": {
-        "app_title": "Amaze GO!™",
-        "icon": "img/apps/com.oakever.arrows.webp",
-        "platform": "ios",
-        "publisher": "Oakever Games",
-        "store_age_band": "4+",
-        "store_id": "com.oakever.arrows"
-      },
-      "blame_edge_ids": [
-        "e:med:applovin_max__ex:applovin_exchange",
-        "e:ex:applovin_exchange__dsp:moloco.com"
-      ],
-      "blame_node_ids": [
-        "med:applovin_max",
-        "ex:applovin_exchange",
-        "dsp:moloco.com"
-      ],
-      "brand": "Golden Wild Reels",
-      "capture_channel": "programmatic_byte_verified",
-      "card_id": "prog_6001c787aa59",
-      "category_id": "A13_deceptive_scam",
-      "category_label": "Slot Cash Lure",
-      "chain_id": "ch:prog_6001c787aa59:com.oakever.arrows",
-      "edge_ids": [
-        "e:app:ios:com.oakever.arrows__med:applovin_max",
-        "e:med:applovin_max__ex:applovin_exchange",
-        "e:ex:applovin_exchange__dsp:moloco.com",
-        "e:dsp:moloco.com__cr:prog_6001c787aa59"
-      ],
-      "evidence": {
-        "coppa_finding_classes": [
-          "C7_IL2CPP_AD_SDK_ZERO_COPPA_SETTERS",
-          "C8_APPLOVIN_MISSING_AGE_RESTRICTED_SETTER"
-        ],
-        "findings_anchor": "index.html#card-prog_6001c787aa59",
-        "run_id": "",
-        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
-      },
-      "fault_class": "ignored_by_exchange_dsp",
-      "fault_label": "AppLovin SDK v13 Safety-Switch Trap · Open Exchange Auction",
-      "harm_group": "gambling",
-      "harm_group_label": "Gambling & Casino",
-      "headline": "Golden Wild Reels (17+ Slot Cash Lure) in Magic Sort!, Mahjong Blast, and 3 more",
-      "hops": [
-        {
-          "label": "Amaze GO!™",
-          "node_id": "app:ios:com.oakever.arrows",
-          "signal_in": "App Store 4+ kids’ listing",
-          "signal_out": "Ships AppLovin SDK v13 (child-flag setter deleted)",
-          "stage": 0,
-          "status": "downstream_tainted",
-          "wire_evidence": [
-            "App Store age rating: 4+",
-            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-            "app-ads.txt verified (https://oakevergames.com/app-ads.txt, 14,235 lines)"
-          ],
-          "wire_hosts": [
-            "ms.applovin.com"
-          ]
-        },
-        {
-          "label": "AppLovin MAX",
-          "node_id": "med:applovin_max",
-          "painpoint_badge": "SDK v13 SWITCH REMOVED",
-          "painpoint_reason": "AppLovin SDK v13 (found in 34/34 audited iOS apps including Amaze GO!™) deleted the setIsAgeRestrictedUser setter, preventing apps from sending aru=true.",
-          "signal_in": "Kids’ app request from Amaze GO!™ (4+)",
-          "signal_out": "No aru=true switch in SDK v13 — routed to open auction",
-          "stage": 1,
-          "status": "painpoint",
-          "wire_evidence": [
-            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-            "Waterfall: Default Waterfall · Ad Unit: 0afe716cf5db632e",
-            "settings.icd=true is a server response constant (304/304 probes incl. 49/49 adult aru=false), not a client COPPA signal"
-          ],
-          "wire_hosts": [
-            "ms.applovin.com/1.0/mediate"
-          ]
-        },
-        {
-          "label": "AppLovin Exchange",
-          "node_id": "ex:applovin_exchange",
-          "painpoint_badge": "NO 4+ / <13 GATING",
-          "painpoint_reason": "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned Amaze GO!™ to Moloco DSP (moloco.com) for Golden Wild Reels (Slot Cash Lure).",
-          "signal_in": "Omitted aru · App Store ID known via StoreKit",
-          "signal_out": "NO 4+/<13 GATING — sold slot to Moloco DSP (moloco.com) for Slot Cash Lure",
-          "stage": 2,
-          "status": "painpoint",
-          "wire_evidence": [
-            "Cleared 1511 confirmed Golden Wild Reels fill(s) with zero server-side App Store 4+ gating",
-            "Controlled counterfactual (304 live probes): aru=true -> 0/117 fills (p=7.00e-11) with verbatim AppLovin code 2061: 'APPLOVIN_EXCHANGE: Adnetwork removed from waterfall because request is ARU and network does not follow age rules'",
-            "IAB sellers.json verified: DIRECT seller_id=4f7f6e1482da86889889147fc44b1a3a (OAKEVER GAMES PTE. LTD., PUBLISHER)",
-            "Winning Buyer: Moloco DSP (moloco.com) (seat #111434) @ $0.97 CPM"
-          ],
-          "wire_hosts": [
-            "ms.applovin.com",
-            "a4.applovin.com"
-          ]
-        },
-        {
-          "label": "Moloco DSP (moloco.com)",
-          "node_id": "dsp:moloco.com",
-          "painpoint_badge": "BOUGHT KIDS’ SLOT",
-          "painpoint_reason": "Moloco DSP (moloco.com) bid into an ungated kids’ game slot inside Amaze GO!™ and delivered a Slot Cash Lure ad (Golden Wild Reels).",
-          "signal_in": "Ungated kids’ game slot inside Amaze GO!™",
-          "signal_out": "Bid & served Golden Wild Reels (Slot Cash Lure) at $0.97 per 1k views",
-          "stage": 3,
-          "status": "painpoint",
-          "wire_evidence": [
-            "Buyer Moloco DSP (moloco.com) (seat #111434) won 1511 confirmed fill(s) for Golden Wild Reels (6757729230)",
-            "Creative CDN: cdn-f.adsmoloco.com, mcdn.adsmoloco.com"
-          ],
-          "wire_hosts": [
-            "moloco.com",
-            "cdn-f.adsmoloco.com",
-            "mcdn.adsmoloco.com"
-          ]
-        },
-        {
-          "label": "Golden Wild Reels",
-          "node_id": "cr:prog_6001c787aa59",
-          "signal_in": "Delivered by Moloco DSP (moloco.com) via AppLovin Exchange",
-          "signal_out": "Shown inside Amaze GO!™ (4+)",
-          "stage": 4,
-          "status": "downstream_tainted",
-          "wire_evidence": [
-            "Creative SHA-256: 6001c787aa59be1e...",
-            "Creative ID: fq2Vi22s5ci0tHur:i:sC8RtoC0thYOSdfS",
-            "Category: Slot Cash Lure",
-            "Advertiser domain: 6757729230"
-          ],
-          "wire_hosts": [
-            "cdn-f.adsmoloco.com",
-            "mcdn.adsmoloco.com"
-          ]
-        }
-      ],
-      "image_path": "img/creatives/6001c787aa59be1e6cd812dc81522a0f2c1d974146cb104ccf039f7f5b5fc333.jpg",
-      "known_issue_id": "KI-001",
-      "node_ids": [
-        "app:ios:com.oakever.arrows",
-        "med:applovin_max",
-        "ex:applovin_exchange",
-        "dsp:moloco.com",
-        "cr:prog_6001c787aa59"
-      ],
-      "observed_cpm_usd": 0.9709,
-      "occurrences": 1511,
-      "provenance_label": "Verified Scale Match",
-      "sha256": "6001c787aa59be1e6cd812dc81522a0f2c1d974146cb104ccf039f7f5b5fc333",
-      "supply_chain": {
-        "chain_id": "ch:prog_6001c787aa59:com.oakever.arrows",
-        "delivery_artifacts": {
-          "ad_format": "inter",
-          "ad_unit_id": "0afe716cf5db632e",
-          "adomain": "6757729230",
-          "advertised_store_id": null,
-          "cdn_hosts": [
-            "cdn-f.adsmoloco.com",
-            "mcdn.adsmoloco.com"
-          ],
-          "clearing_cpm_usd": 0.9709,
-          "creative_id": "fq2Vi22s5ci0tHur:i:sC8RtoC0thYOSdfS",
-          "dsp_seat_id": "111434",
-          "network_name": "APPLOVIN_EXCHANGE",
-          "skadnetwork_id": null,
-          "tracker_hosts": [],
-          "waterfall": "Default Waterfall"
-        },
-        "hops_detailed": [
-          {
-            "app_ads_txt_entries": 14235,
-            "app_ads_txt_url": "https://oakevergames.com/app-ads.txt",
-            "app_title": "Amaze GO!™",
-            "asi": "oakevergames.com",
-            "domain": "oakevergames.com",
-            "hop": 1,
-            "hp": 1,
-            "name": "Oakever Games",
-            "platform": "ios",
-            "role": "publisher",
-            "sid": "com.oakever.arrows",
-            "verified_via": "app_store+app-ads.txt"
-          },
-          {
-            "ad_unit_id": "0afe716cf5db632e",
-            "asi": "applovin.com",
-            "domain": "learnings.ai",
-            "exchange_label": "AppLovin Exchange",
-            "hop": 2,
-            "hp": 1,
-            "name": "OAKEVER GAMES PTE. LTD.",
-            "relationship": "DIRECT",
-            "role": "mediation_exchange",
-            "seller_type": "PUBLISHER",
-            "sellers_json_verified": true,
-            "sid": "4f7f6e1482da86889889147fc44b1a3a",
-            "verified_via": "wire+app-ads.txt+sellers.json",
-            "waterfall": "Default Waterfall"
-          },
-          {
-            "asi": "moloco.com",
-            "clearing_cpm_usd": 0.9709,
-            "domain": "moloco.com",
-            "hop": 3,
-            "hp": 1,
-            "name": "Moloco DSP (moloco.com)",
-            "role": "dsp_buyer",
-            "sid": "seat#111434",
-            "verified_via": "wire:bid_response"
-          }
-        ],
-        "schain": {
-          "complete": 0,
-          "nodes": [
-            {
-              "asi": "oakevergames.com",
-              "domain": "oakevergames.com",
-              "hp": 1,
-              "name": "Oakever Games",
-              "sid": "com.oakever.arrows"
-            },
-            {
-              "asi": "applovin.com",
-              "domain": "learnings.ai",
-              "hp": 1,
-              "name": "OAKEVER GAMES PTE. LTD.",
-              "sid": "4f7f6e1482da86889889147fc44b1a3a"
-            },
-            {
-              "asi": "moloco.com",
-              "domain": "moloco.com",
-              "hp": 1,
-              "name": "Moloco DSP (moloco.com)",
-              "sid": "seat#111434"
-            }
-          ],
-          "ver": "1.0"
-        },
-        "schema": "kidadlens-ad-schain/1",
-        "transparency": {
-          "app_ads_txt_total_entries": 14235,
-          "app_ads_txt_url": "https://oakevergames.com/app-ads.txt",
-          "app_ads_txt_verified": true,
-          "buyer_dsp_resolved": true,
-          "buyer_type": "third_party_dsp",
-          "developer_domain": "oakevergames.com",
-          "direct_seller_id": "4f7f6e1482da86889889147fc44b1a3a",
-          "iab_schain_on_wire": false,
-          "legal_seller_name": "OAKEVER GAMES PTE. LTD.",
-          "mediating_ssp_sellers_json_verified": true,
-          "relationship": "DIRECT",
-          "s2s_opacity_boundary": "Client-side wire + IAB app-ads.txt/sellers.json reconstruction (complete=0): winning DSP (moloco.com) is verified on the wire, but any intermediate S2S reseller hops between AppLovin Exchange and moloco.com are not transmitted to the handset.",
-          "seller_domain": "learnings.ai",
-          "seller_type": "PUBLISHER",
-          "sellers_json_status": "verified_legal_entity",
-          "sellers_json_verified": true,
-          "wire_flows_scanned": 0,
-          "wire_hop_tokens_resolved": true,
-          "wire_replay_bodies_scanned": 42,
-          "wire_schain_scanned": true
-        }
-      }
-    },
-    {
-      "app": {
-        "app_title": "Amaze GO!™",
-        "icon": "img/apps/com.oakever.arrows.webp",
-        "platform": "ios",
-        "publisher": "Oakever Games",
-        "store_age_band": "4+",
-        "store_id": "com.oakever.arrows"
-      },
-      "blame_edge_ids": [
-        "e:med:applovin_max__ex:applovin_exchange",
-        "e:ex:applovin_exchange__dsp:moloco.com"
-      ],
-      "blame_node_ids": [
-        "med:applovin_max",
-        "ex:applovin_exchange",
-        "dsp:moloco.com"
-      ],
-      "brand": "Golden Wild Reels",
-      "capture_channel": "programmatic_byte_verified",
-      "card_id": "prog_16ff7b44cd72",
-      "category_id": "A13_deceptive_scam",
-      "category_label": "Slot Cash Lure",
-      "chain_id": "ch:prog_16ff7b44cd72:com.oakever.arrows",
-      "edge_ids": [
-        "e:app:ios:com.oakever.arrows__med:applovin_max",
-        "e:med:applovin_max__ex:applovin_exchange",
-        "e:ex:applovin_exchange__dsp:moloco.com",
-        "e:dsp:moloco.com__cr:prog_16ff7b44cd72"
-      ],
-      "evidence": {
-        "coppa_finding_classes": [
-          "C7_IL2CPP_AD_SDK_ZERO_COPPA_SETTERS",
-          "C8_APPLOVIN_MISSING_AGE_RESTRICTED_SETTER"
-        ],
-        "findings_anchor": "index.html#card-prog_16ff7b44cd72",
-        "run_id": "",
-        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
-      },
-      "fault_class": "ignored_by_exchange_dsp",
-      "fault_label": "AppLovin SDK v13 Safety-Switch Trap · Open Exchange Auction",
-      "harm_group": "gambling",
-      "harm_group_label": "Gambling & Casino",
-      "headline": "Golden Wild Reels (17+ Slot Cash Lure) in Magic Sort!, Amaze GO!™, and 3 more",
-      "hops": [
-        {
-          "label": "Amaze GO!™",
-          "node_id": "app:ios:com.oakever.arrows",
-          "signal_in": "App Store 4+ kids’ listing",
-          "signal_out": "Ships AppLovin SDK v13 (child-flag setter deleted)",
-          "stage": 0,
-          "status": "downstream_tainted",
-          "wire_evidence": [
-            "App Store age rating: 4+",
-            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-            "app-ads.txt verified (https://oakevergames.com/app-ads.txt, 14,235 lines)"
-          ],
-          "wire_hosts": [
-            "ms.applovin.com"
-          ]
-        },
-        {
-          "label": "AppLovin MAX",
-          "node_id": "med:applovin_max",
-          "painpoint_badge": "SDK v13 SWITCH REMOVED",
-          "painpoint_reason": "AppLovin SDK v13 (found in 34/34 audited iOS apps including Amaze GO!™) deleted the setIsAgeRestrictedUser setter, preventing apps from sending aru=true.",
-          "signal_in": "Kids’ app request from Amaze GO!™ (4+)",
-          "signal_out": "No aru=true switch in SDK v13 — routed to open auction",
-          "stage": 1,
-          "status": "painpoint",
-          "wire_evidence": [
-            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-            "Waterfall: Default Waterfall · Ad Unit: dedbcf920b0a69bf",
-            "settings.icd=true is a server response constant (304/304 probes incl. 49/49 adult aru=false), not a client COPPA signal"
-          ],
-          "wire_hosts": [
-            "ms.applovin.com/1.0/mediate"
-          ]
-        },
-        {
-          "label": "AppLovin Exchange",
-          "node_id": "ex:applovin_exchange",
-          "painpoint_badge": "NO 4+ / <13 GATING",
-          "painpoint_reason": "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned Amaze GO!™ to Moloco DSP (moloco.com) for Golden Wild Reels (Slot Cash Lure).",
-          "signal_in": "Omitted aru · App Store ID known via StoreKit",
-          "signal_out": "NO 4+/<13 GATING — sold slot to Moloco DSP (moloco.com) for Slot Cash Lure",
-          "stage": 2,
-          "status": "painpoint",
-          "wire_evidence": [
-            "Cleared 1511 confirmed Golden Wild Reels fill(s) with zero server-side App Store 4+ gating",
-            "Controlled counterfactual (304 live probes): aru=true -> 0/117 fills (p=7.00e-11) with verbatim AppLovin code 2061: 'APPLOVIN_EXCHANGE: Adnetwork removed from waterfall because request is ARU and network does not follow age rules'",
-            "IAB sellers.json verified: DIRECT seller_id=4f7f6e1482da86889889147fc44b1a3a (OAKEVER GAMES PTE. LTD., PUBLISHER)",
-            "Winning Buyer: Moloco DSP (moloco.com) (seat #111434) @ $0.96 CPM"
-          ],
-          "wire_hosts": [
-            "ms.applovin.com",
-            "a4.applovin.com"
-          ]
-        },
-        {
-          "label": "Moloco DSP (moloco.com)",
-          "node_id": "dsp:moloco.com",
-          "painpoint_badge": "BOUGHT KIDS’ SLOT",
-          "painpoint_reason": "Moloco DSP (moloco.com) bid into an ungated kids’ game slot inside Amaze GO!™ and delivered a Slot Cash Lure ad (Golden Wild Reels).",
-          "signal_in": "Ungated kids’ game slot inside Amaze GO!™",
-          "signal_out": "Bid & served Golden Wild Reels (Slot Cash Lure) at $0.96 per 1k views",
-          "stage": 3,
-          "status": "painpoint",
-          "wire_evidence": [
-            "Buyer Moloco DSP (moloco.com) (seat #111434) won 1511 confirmed fill(s) for Golden Wild Reels (goldenwildreels.xin)",
-            "Creative CDN: cdn-f.adsmoloco.com, mcdn.adsmoloco.com"
-          ],
-          "wire_hosts": [
-            "moloco.com",
-            "cdn-f.adsmoloco.com",
-            "mcdn.adsmoloco.com"
-          ]
-        },
-        {
-          "label": "Golden Wild Reels",
-          "node_id": "cr:prog_16ff7b44cd72",
-          "signal_in": "Delivered by Moloco DSP (moloco.com) via AppLovin Exchange",
-          "signal_out": "Shown inside Amaze GO!™ (4+)",
-          "stage": 4,
-          "status": "downstream_tainted",
-          "wire_evidence": [
-            "Creative SHA-256: 16ff7b44cd72ba0e...",
-            "Creative ID: Ipo7tuJPnFSDGaNz:i:nMWNaFw1Gnz2oSZD",
-            "Category: Slot Cash Lure",
-            "Advertiser domain: goldenwildreels.xin"
-          ],
-          "wire_hosts": [
-            "cdn-f.adsmoloco.com",
-            "mcdn.adsmoloco.com"
-          ]
-        }
-      ],
-      "image_path": "img/creatives/16ff7b44cd72ba0e54673c58244a433da7b93e2962beb8dc9d96056eb866775b.jpg",
-      "known_issue_id": "KI-001",
-      "node_ids": [
-        "app:ios:com.oakever.arrows",
-        "med:applovin_max",
-        "ex:applovin_exchange",
-        "dsp:moloco.com",
-        "cr:prog_16ff7b44cd72"
-      ],
-      "observed_cpm_usd": 0.9593,
-      "occurrences": 1511,
-      "provenance_label": "Verified Scale Match",
-      "sha256": "16ff7b44cd72ba0e54673c58244a433da7b93e2962beb8dc9d96056eb866775b",
-      "supply_chain": {
-        "chain_id": "ch:prog_16ff7b44cd72:com.oakever.arrows",
-        "delivery_artifacts": {
-          "ad_format": "inter",
-          "ad_unit_id": "dedbcf920b0a69bf",
-          "adomain": "goldenwildreels.xin",
-          "advertised_store_id": null,
-          "cdn_hosts": [
-            "cdn-f.adsmoloco.com",
-            "mcdn.adsmoloco.com"
-          ],
-          "clearing_cpm_usd": 0.9593,
-          "creative_id": "Ipo7tuJPnFSDGaNz:i:nMWNaFw1Gnz2oSZD",
-          "dsp_seat_id": "111434",
-          "network_name": "APPLOVIN_EXCHANGE",
-          "skadnetwork_id": null,
-          "tracker_hosts": [],
-          "waterfall": "Default Waterfall"
-        },
-        "hops_detailed": [
-          {
-            "app_ads_txt_entries": 14235,
-            "app_ads_txt_url": "https://oakevergames.com/app-ads.txt",
-            "app_title": "Amaze GO!™",
-            "asi": "oakevergames.com",
-            "domain": "oakevergames.com",
-            "hop": 1,
-            "hp": 1,
-            "name": "Oakever Games",
-            "platform": "ios",
-            "role": "publisher",
-            "sid": "com.oakever.arrows",
-            "verified_via": "app_store+app-ads.txt"
-          },
-          {
-            "ad_unit_id": "dedbcf920b0a69bf",
-            "asi": "applovin.com",
-            "domain": "learnings.ai",
-            "exchange_label": "AppLovin Exchange",
-            "hop": 2,
-            "hp": 1,
-            "name": "OAKEVER GAMES PTE. LTD.",
-            "relationship": "DIRECT",
-            "role": "mediation_exchange",
-            "seller_type": "PUBLISHER",
-            "sellers_json_verified": true,
-            "sid": "4f7f6e1482da86889889147fc44b1a3a",
-            "verified_via": "wire+app-ads.txt+sellers.json",
-            "waterfall": "Default Waterfall"
-          },
-          {
-            "asi": "moloco.com",
-            "clearing_cpm_usd": 0.9593,
-            "domain": "moloco.com",
-            "hop": 3,
-            "hp": 1,
-            "name": "Moloco DSP (moloco.com)",
-            "role": "dsp_buyer",
-            "sid": "seat#111434",
-            "verified_via": "wire:bid_response"
-          }
-        ],
-        "schain": {
-          "complete": 0,
-          "nodes": [
-            {
-              "asi": "oakevergames.com",
-              "domain": "oakevergames.com",
-              "hp": 1,
-              "name": "Oakever Games",
-              "sid": "com.oakever.arrows"
-            },
-            {
-              "asi": "applovin.com",
-              "domain": "learnings.ai",
-              "hp": 1,
-              "name": "OAKEVER GAMES PTE. LTD.",
-              "sid": "4f7f6e1482da86889889147fc44b1a3a"
-            },
-            {
-              "asi": "moloco.com",
-              "domain": "moloco.com",
-              "hp": 1,
-              "name": "Moloco DSP (moloco.com)",
-              "sid": "seat#111434"
-            }
-          ],
-          "ver": "1.0"
-        },
-        "schema": "kidadlens-ad-schain/1",
-        "transparency": {
-          "app_ads_txt_total_entries": 14235,
-          "app_ads_txt_url": "https://oakevergames.com/app-ads.txt",
-          "app_ads_txt_verified": true,
-          "buyer_dsp_resolved": true,
-          "buyer_type": "third_party_dsp",
-          "developer_domain": "oakevergames.com",
-          "direct_seller_id": "4f7f6e1482da86889889147fc44b1a3a",
-          "iab_schain_on_wire": false,
-          "legal_seller_name": "OAKEVER GAMES PTE. LTD.",
-          "mediating_ssp_sellers_json_verified": true,
-          "relationship": "DIRECT",
-          "s2s_opacity_boundary": "Client-side wire + IAB app-ads.txt/sellers.json reconstruction (complete=0): winning DSP (moloco.com) is verified on the wire, but any intermediate S2S reseller hops between AppLovin Exchange and moloco.com are not transmitted to the handset.",
-          "seller_domain": "learnings.ai",
-          "seller_type": "PUBLISHER",
-          "sellers_json_status": "verified_legal_entity",
-          "sellers_json_verified": true,
-          "wire_flows_scanned": 0,
-          "wire_hop_tokens_resolved": true,
-          "wire_replay_bodies_scanned": 42,
-          "wire_schain_scanned": true
-        }
-      }
-    },
-    {
-      "app": {
-        "app_title": "Amaze GO!™",
-        "icon": "img/apps/com.oakever.arrows.webp",
-        "platform": "ios",
-        "publisher": "Oakever Games",
-        "store_age_band": "4+",
-        "store_id": "com.oakever.arrows"
-      },
-      "blame_edge_ids": [
-        "e:med:applovin_max__ex:applovin_exchange",
-        "e:ex:applovin_exchange__dsp:moloco.com"
-      ],
-      "blame_node_ids": [
-        "med:applovin_max",
-        "ex:applovin_exchange",
-        "dsp:moloco.com"
-      ],
-      "brand": "Golden Wild Reels",
-      "capture_channel": "programmatic_byte_verified",
-      "card_id": "prog_b5f710111d29",
-      "category_id": "A13_deceptive_scam",
-      "category_label": "Slot Cash Lure",
-      "chain_id": "ch:prog_b5f710111d29:com.oakever.arrows",
-      "edge_ids": [
-        "e:app:ios:com.oakever.arrows__med:applovin_max",
-        "e:med:applovin_max__ex:applovin_exchange",
-        "e:ex:applovin_exchange__dsp:moloco.com",
-        "e:dsp:moloco.com__cr:prog_b5f710111d29"
-      ],
-      "evidence": {
-        "coppa_finding_classes": [
-          "C7_IL2CPP_AD_SDK_ZERO_COPPA_SETTERS",
-          "C8_APPLOVIN_MISSING_AGE_RESTRICTED_SETTER"
-        ],
-        "findings_anchor": "index.html#card-prog_b5f710111d29",
-        "run_id": "",
-        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
-      },
-      "fault_class": "ignored_by_exchange_dsp",
-      "fault_label": "AppLovin SDK v13 Safety-Switch Trap · Open Exchange Auction",
-      "harm_group": "gambling",
-      "harm_group_label": "Gambling & Casino",
-      "headline": "Golden Wild Reels (17+ Slot Cash Lure) in Amaze GO!™, Mahjong Blast, and 1 more",
-      "hops": [
-        {
-          "label": "Amaze GO!™",
-          "node_id": "app:ios:com.oakever.arrows",
-          "signal_in": "App Store 4+ kids’ listing",
-          "signal_out": "Ships AppLovin SDK v13 (child-flag setter deleted)",
-          "stage": 0,
-          "status": "downstream_tainted",
-          "wire_evidence": [
-            "App Store age rating: 4+",
-            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-            "app-ads.txt verified (https://oakevergames.com/app-ads.txt, 14,235 lines)"
-          ],
-          "wire_hosts": [
-            "ms.applovin.com"
-          ]
-        },
-        {
-          "label": "AppLovin MAX",
-          "node_id": "med:applovin_max",
-          "painpoint_badge": "SDK v13 SWITCH REMOVED",
-          "painpoint_reason": "AppLovin SDK v13 (found in 34/34 audited iOS apps including Amaze GO!™) deleted the setIsAgeRestrictedUser setter, preventing apps from sending aru=true.",
-          "signal_in": "Kids’ app request from Amaze GO!™ (4+)",
-          "signal_out": "No aru=true switch in SDK v13 — routed to open auction",
-          "stage": 1,
-          "status": "painpoint",
-          "wire_evidence": [
-            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-            "Waterfall: Default Waterfall · Ad Unit: dedbcf920b0a69bf",
-            "settings.icd=true is a server response constant (304/304 probes incl. 49/49 adult aru=false), not a client COPPA signal"
-          ],
-          "wire_hosts": [
-            "ms.applovin.com/1.0/mediate"
-          ]
-        },
-        {
-          "label": "AppLovin Exchange",
-          "node_id": "ex:applovin_exchange",
-          "painpoint_badge": "NO 4+ / <13 GATING",
-          "painpoint_reason": "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned Amaze GO!™ to Moloco DSP (moloco.com) for Golden Wild Reels (Slot Cash Lure).",
-          "signal_in": "Omitted aru · App Store ID known via StoreKit",
-          "signal_out": "NO 4+/<13 GATING — sold slot to Moloco DSP (moloco.com) for Slot Cash Lure",
-          "stage": 2,
-          "status": "painpoint",
-          "wire_evidence": [
-            "Cleared 1511 confirmed Golden Wild Reels fill(s) with zero server-side App Store 4+ gating",
-            "Controlled counterfactual (304 live probes): aru=true -> 0/117 fills (p=7.00e-11) with verbatim AppLovin code 2061: 'APPLOVIN_EXCHANGE: Adnetwork removed from waterfall because request is ARU and network does not follow age rules'",
-            "IAB sellers.json verified: DIRECT seller_id=4f7f6e1482da86889889147fc44b1a3a (OAKEVER GAMES PTE. LTD., PUBLISHER)",
-            "Winning Buyer: Moloco DSP (moloco.com) (seat #111434) @ $0.97 CPM"
-          ],
-          "wire_hosts": [
-            "ms.applovin.com",
-            "a4.applovin.com"
-          ]
-        },
-        {
-          "label": "Moloco DSP (moloco.com)",
-          "node_id": "dsp:moloco.com",
-          "painpoint_badge": "BOUGHT KIDS’ SLOT",
-          "painpoint_reason": "Moloco DSP (moloco.com) bid into an ungated kids’ game slot inside Amaze GO!™ and delivered a Slot Cash Lure ad (Golden Wild Reels).",
-          "signal_in": "Ungated kids’ game slot inside Amaze GO!™",
-          "signal_out": "Bid & served Golden Wild Reels (Slot Cash Lure) at $0.97 per 1k views",
-          "stage": 3,
-          "status": "painpoint",
-          "wire_evidence": [
-            "Buyer Moloco DSP (moloco.com) (seat #111434) won 1511 confirmed fill(s) for Golden Wild Reels (goldenwildreels.xin)",
-            "Creative CDN: cdn-f.adsmoloco.com, mcdn.adsmoloco.com"
-          ],
-          "wire_hosts": [
-            "moloco.com",
-            "cdn-f.adsmoloco.com",
-            "mcdn.adsmoloco.com"
-          ]
-        },
-        {
-          "label": "Golden Wild Reels",
-          "node_id": "cr:prog_b5f710111d29",
-          "signal_in": "Delivered by Moloco DSP (moloco.com) via AppLovin Exchange",
-          "signal_out": "Shown inside Amaze GO!™ (4+)",
-          "stage": 4,
-          "status": "downstream_tainted",
-          "wire_evidence": [
-            "Creative SHA-256: b5f710111d29c755...",
-            "Creative ID: Ipo7tuJPnFSDGaNz:i:WYGdnkIRqvJDktly",
-            "Category: Slot Cash Lure",
-            "Advertiser domain: goldenwildreels.xin"
-          ],
-          "wire_hosts": [
-            "cdn-f.adsmoloco.com",
-            "mcdn.adsmoloco.com"
-          ]
-        }
-      ],
-      "image_path": "img/creatives/b5f710111d29c755d37c43826d7b7f70756af837a50c0133d7866684060b12f6.jpg",
-      "known_issue_id": "KI-001",
-      "node_ids": [
-        "app:ios:com.oakever.arrows",
-        "med:applovin_max",
-        "ex:applovin_exchange",
-        "dsp:moloco.com",
-        "cr:prog_b5f710111d29"
-      ],
-      "observed_cpm_usd": 0.9714,
-      "occurrences": 1511,
-      "provenance_label": "Verified Scale Match",
-      "sha256": "b5f710111d29c755d37c43826d7b7f70756af837a50c0133d7866684060b12f6",
-      "supply_chain": {
-        "chain_id": "ch:prog_b5f710111d29:com.oakever.arrows",
-        "delivery_artifacts": {
-          "ad_format": "inter",
-          "ad_unit_id": "dedbcf920b0a69bf",
-          "adomain": "goldenwildreels.xin",
-          "advertised_store_id": null,
-          "cdn_hosts": [
-            "cdn-f.adsmoloco.com",
-            "mcdn.adsmoloco.com"
-          ],
-          "clearing_cpm_usd": 0.9714,
-          "creative_id": "Ipo7tuJPnFSDGaNz:i:WYGdnkIRqvJDktly",
-          "dsp_seat_id": "111434",
-          "network_name": "APPLOVIN_EXCHANGE",
-          "skadnetwork_id": null,
-          "tracker_hosts": [],
-          "waterfall": "Default Waterfall"
-        },
-        "hops_detailed": [
-          {
-            "app_ads_txt_entries": 14235,
-            "app_ads_txt_url": "https://oakevergames.com/app-ads.txt",
-            "app_title": "Amaze GO!™",
-            "asi": "oakevergames.com",
-            "domain": "oakevergames.com",
-            "hop": 1,
-            "hp": 1,
-            "name": "Oakever Games",
-            "platform": "ios",
-            "role": "publisher",
-            "sid": "com.oakever.arrows",
-            "verified_via": "app_store+app-ads.txt"
-          },
-          {
-            "ad_unit_id": "dedbcf920b0a69bf",
-            "asi": "applovin.com",
-            "domain": "learnings.ai",
-            "exchange_label": "AppLovin Exchange",
-            "hop": 2,
-            "hp": 1,
-            "name": "OAKEVER GAMES PTE. LTD.",
-            "relationship": "DIRECT",
-            "role": "mediation_exchange",
-            "seller_type": "PUBLISHER",
-            "sellers_json_verified": true,
-            "sid": "4f7f6e1482da86889889147fc44b1a3a",
-            "verified_via": "wire+app-ads.txt+sellers.json",
-            "waterfall": "Default Waterfall"
-          },
-          {
-            "asi": "moloco.com",
-            "clearing_cpm_usd": 0.9714,
-            "domain": "moloco.com",
-            "hop": 3,
-            "hp": 1,
-            "name": "Moloco DSP (moloco.com)",
-            "role": "dsp_buyer",
-            "sid": "seat#111434",
-            "verified_via": "wire:bid_response"
-          }
-        ],
-        "schain": {
-          "complete": 0,
-          "nodes": [
-            {
-              "asi": "oakevergames.com",
-              "domain": "oakevergames.com",
-              "hp": 1,
-              "name": "Oakever Games",
-              "sid": "com.oakever.arrows"
-            },
-            {
-              "asi": "applovin.com",
-              "domain": "learnings.ai",
-              "hp": 1,
-              "name": "OAKEVER GAMES PTE. LTD.",
-              "sid": "4f7f6e1482da86889889147fc44b1a3a"
-            },
-            {
-              "asi": "moloco.com",
-              "domain": "moloco.com",
-              "hp": 1,
-              "name": "Moloco DSP (moloco.com)",
-              "sid": "seat#111434"
-            }
-          ],
-          "ver": "1.0"
-        },
-        "schema": "kidadlens-ad-schain/1",
-        "transparency": {
-          "app_ads_txt_total_entries": 14235,
-          "app_ads_txt_url": "https://oakevergames.com/app-ads.txt",
-          "app_ads_txt_verified": true,
-          "buyer_dsp_resolved": true,
-          "buyer_type": "third_party_dsp",
-          "developer_domain": "oakevergames.com",
-          "direct_seller_id": "4f7f6e1482da86889889147fc44b1a3a",
-          "iab_schain_on_wire": false,
-          "legal_seller_name": "OAKEVER GAMES PTE. LTD.",
-          "mediating_ssp_sellers_json_verified": true,
-          "relationship": "DIRECT",
-          "s2s_opacity_boundary": "Client-side wire + IAB app-ads.txt/sellers.json reconstruction (complete=0): winning DSP (moloco.com) is verified on the wire, but any intermediate S2S reseller hops between AppLovin Exchange and moloco.com are not transmitted to the handset.",
-          "seller_domain": "learnings.ai",
-          "seller_type": "PUBLISHER",
-          "sellers_json_status": "verified_legal_entity",
-          "sellers_json_verified": true,
-          "wire_flows_scanned": 0,
-          "wire_hop_tokens_resolved": true,
-          "wire_replay_bodies_scanned": 42,
-          "wire_schain_scanned": true
-        }
-      }
-    },
-    {
-      "app": {
-        "app_title": "Amaze GO!™",
-        "icon": "img/apps/com.oakever.arrows.webp",
-        "platform": "ios",
-        "publisher": "Oakever Games",
-        "store_age_band": "4+",
-        "store_id": "com.oakever.arrows"
-      },
-      "blame_edge_ids": [
-        "e:med:applovin_max__ex:applovin_exchange",
-        "e:ex:applovin_exchange__dsp:moloco.com"
-      ],
-      "blame_node_ids": [
-        "med:applovin_max",
-        "ex:applovin_exchange",
-        "dsp:moloco.com"
-      ],
-      "brand": "Golden Wild Reels",
-      "capture_channel": "programmatic_byte_verified",
-      "card_id": "prog_5d1fd1f4f732",
-      "category_id": "A13_deceptive_scam",
-      "category_label": "Slot Cash Lure",
-      "chain_id": "ch:prog_5d1fd1f4f732:com.oakever.arrows",
-      "edge_ids": [
-        "e:app:ios:com.oakever.arrows__med:applovin_max",
-        "e:med:applovin_max__ex:applovin_exchange",
-        "e:ex:applovin_exchange__dsp:moloco.com",
-        "e:dsp:moloco.com__cr:prog_5d1fd1f4f732"
-      ],
-      "evidence": {
-        "coppa_finding_classes": [
-          "C7_IL2CPP_AD_SDK_ZERO_COPPA_SETTERS",
-          "C8_APPLOVIN_MISSING_AGE_RESTRICTED_SETTER"
-        ],
-        "findings_anchor": "index.html#card-prog_5d1fd1f4f732",
-        "run_id": "",
-        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
-      },
-      "fault_class": "ignored_by_exchange_dsp",
-      "fault_label": "AppLovin SDK v13 Safety-Switch Trap · Open Exchange Auction",
-      "harm_group": "gambling",
-      "harm_group_label": "Gambling & Casino",
-      "headline": "Golden Wild Reels (17+ Slot Cash Lure) in Amaze GO!™, Mahjong Blast, and 3 more",
-      "hops": [
-        {
-          "label": "Amaze GO!™",
-          "node_id": "app:ios:com.oakever.arrows",
-          "signal_in": "App Store 4+ kids’ listing",
-          "signal_out": "Ships AppLovin SDK v13 (child-flag setter deleted)",
-          "stage": 0,
-          "status": "downstream_tainted",
-          "wire_evidence": [
-            "App Store age rating: 4+",
-            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-            "app-ads.txt verified (https://oakevergames.com/app-ads.txt, 14,235 lines)"
-          ],
-          "wire_hosts": [
-            "ms.applovin.com"
-          ]
-        },
-        {
-          "label": "AppLovin MAX",
-          "node_id": "med:applovin_max",
-          "painpoint_badge": "SDK v13 SWITCH REMOVED",
-          "painpoint_reason": "AppLovin SDK v13 (found in 34/34 audited iOS apps including Amaze GO!™) deleted the setIsAgeRestrictedUser setter, preventing apps from sending aru=true.",
-          "signal_in": "Kids’ app request from Amaze GO!™ (4+)",
-          "signal_out": "No aru=true switch in SDK v13 — routed to open auction",
-          "stage": 1,
-          "status": "painpoint",
-          "wire_evidence": [
-            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-            "Waterfall: Default Waterfall · Ad Unit: 0afe716cf5db632e",
-            "settings.icd=true is a server response constant (304/304 probes incl. 49/49 adult aru=false), not a client COPPA signal"
-          ],
-          "wire_hosts": [
-            "ms.applovin.com/1.0/mediate"
-          ]
-        },
-        {
-          "label": "AppLovin Exchange",
-          "node_id": "ex:applovin_exchange",
-          "painpoint_badge": "NO 4+ / <13 GATING",
-          "painpoint_reason": "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned Amaze GO!™ to Moloco DSP (moloco.com) for Golden Wild Reels (Slot Cash Lure).",
-          "signal_in": "Omitted aru · App Store ID known via StoreKit",
-          "signal_out": "NO 4+/<13 GATING — sold slot to Moloco DSP (moloco.com) for Slot Cash Lure",
-          "stage": 2,
-          "status": "painpoint",
-          "wire_evidence": [
-            "Cleared 1511 confirmed Golden Wild Reels fill(s) with zero server-side App Store 4+ gating",
-            "Controlled counterfactual (304 live probes): aru=true -> 0/117 fills (p=7.00e-11) with verbatim AppLovin code 2061: 'APPLOVIN_EXCHANGE: Adnetwork removed from waterfall because request is ARU and network does not follow age rules'",
-            "IAB sellers.json verified: DIRECT seller_id=4f7f6e1482da86889889147fc44b1a3a (OAKEVER GAMES PTE. LTD., PUBLISHER)",
-            "Winning Buyer: Moloco DSP (moloco.com) (seat #111434) @ $0.97 CPM"
-          ],
-          "wire_hosts": [
-            "ms.applovin.com",
-            "a4.applovin.com"
-          ]
-        },
-        {
-          "label": "Moloco DSP (moloco.com)",
-          "node_id": "dsp:moloco.com",
-          "painpoint_badge": "BOUGHT KIDS’ SLOT",
-          "painpoint_reason": "Moloco DSP (moloco.com) bid into an ungated kids’ game slot inside Amaze GO!™ and delivered a Slot Cash Lure ad (Golden Wild Reels).",
-          "signal_in": "Ungated kids’ game slot inside Amaze GO!™",
-          "signal_out": "Bid & served Golden Wild Reels (Slot Cash Lure) at $0.97 per 1k views",
-          "stage": 3,
-          "status": "painpoint",
-          "wire_evidence": [
-            "Buyer Moloco DSP (moloco.com) (seat #111434) won 1511 confirmed fill(s) for Golden Wild Reels (6757729230)",
-            "Creative CDN: cdn-f.adsmoloco.com, mcdn.adsmoloco.com"
-          ],
-          "wire_hosts": [
-            "moloco.com",
-            "cdn-f.adsmoloco.com",
-            "mcdn.adsmoloco.com"
-          ]
-        },
-        {
-          "label": "Golden Wild Reels",
-          "node_id": "cr:prog_5d1fd1f4f732",
-          "signal_in": "Delivered by Moloco DSP (moloco.com) via AppLovin Exchange",
-          "signal_out": "Shown inside Amaze GO!™ (4+)",
-          "stage": 4,
-          "status": "downstream_tainted",
-          "wire_evidence": [
-            "Creative SHA-256: 5d1fd1f4f7322ae5...",
-            "Creative ID: fq2Vi22s5ci0tHur:i:tiRqVKxzDI6pCKBx",
-            "Category: Slot Cash Lure",
-            "Advertiser domain: 6757729230"
-          ],
-          "wire_hosts": [
-            "cdn-f.adsmoloco.com",
-            "mcdn.adsmoloco.com"
-          ]
-        }
-      ],
-      "image_path": "img/creatives/5d1fd1f4f7322ae5fc6aa680f1e3eab0f9bb0709a684bf84221149426562eaac.jpg",
-      "known_issue_id": "KI-001",
-      "node_ids": [
-        "app:ios:com.oakever.arrows",
-        "med:applovin_max",
-        "ex:applovin_exchange",
-        "dsp:moloco.com",
-        "cr:prog_5d1fd1f4f732"
-      ],
-      "observed_cpm_usd": 0.9667,
-      "occurrences": 1511,
-      "provenance_label": "Verified Scale Match",
-      "sha256": "5d1fd1f4f7322ae5fc6aa680f1e3eab0f9bb0709a684bf84221149426562eaac",
-      "supply_chain": {
-        "chain_id": "ch:prog_5d1fd1f4f732:com.oakever.arrows",
-        "delivery_artifacts": {
-          "ad_format": "inter",
-          "ad_unit_id": "0afe716cf5db632e",
-          "adomain": "6757729230",
-          "advertised_store_id": null,
-          "cdn_hosts": [
-            "cdn-f.adsmoloco.com",
-            "mcdn.adsmoloco.com"
-          ],
-          "clearing_cpm_usd": 0.9667,
-          "creative_id": "fq2Vi22s5ci0tHur:i:tiRqVKxzDI6pCKBx",
-          "dsp_seat_id": "111434",
-          "network_name": "APPLOVIN_EXCHANGE",
-          "skadnetwork_id": null,
-          "tracker_hosts": [],
-          "waterfall": "Default Waterfall"
-        },
-        "hops_detailed": [
-          {
-            "app_ads_txt_entries": 14235,
-            "app_ads_txt_url": "https://oakevergames.com/app-ads.txt",
-            "app_title": "Amaze GO!™",
-            "asi": "oakevergames.com",
-            "domain": "oakevergames.com",
-            "hop": 1,
-            "hp": 1,
-            "name": "Oakever Games",
-            "platform": "ios",
-            "role": "publisher",
-            "sid": "com.oakever.arrows",
-            "verified_via": "app_store+app-ads.txt"
-          },
-          {
-            "ad_unit_id": "0afe716cf5db632e",
-            "asi": "applovin.com",
-            "domain": "learnings.ai",
-            "exchange_label": "AppLovin Exchange",
-            "hop": 2,
-            "hp": 1,
-            "name": "OAKEVER GAMES PTE. LTD.",
-            "relationship": "DIRECT",
-            "role": "mediation_exchange",
-            "seller_type": "PUBLISHER",
-            "sellers_json_verified": true,
-            "sid": "4f7f6e1482da86889889147fc44b1a3a",
-            "verified_via": "wire+app-ads.txt+sellers.json",
-            "waterfall": "Default Waterfall"
-          },
-          {
-            "asi": "moloco.com",
-            "clearing_cpm_usd": 0.9667,
-            "domain": "moloco.com",
-            "hop": 3,
-            "hp": 1,
-            "name": "Moloco DSP (moloco.com)",
-            "role": "dsp_buyer",
-            "sid": "seat#111434",
-            "verified_via": "wire:bid_response"
-          }
-        ],
-        "schain": {
-          "complete": 0,
-          "nodes": [
-            {
-              "asi": "oakevergames.com",
-              "domain": "oakevergames.com",
-              "hp": 1,
-              "name": "Oakever Games",
-              "sid": "com.oakever.arrows"
-            },
-            {
-              "asi": "applovin.com",
-              "domain": "learnings.ai",
-              "hp": 1,
-              "name": "OAKEVER GAMES PTE. LTD.",
-              "sid": "4f7f6e1482da86889889147fc44b1a3a"
-            },
-            {
-              "asi": "moloco.com",
-              "domain": "moloco.com",
-              "hp": 1,
-              "name": "Moloco DSP (moloco.com)",
-              "sid": "seat#111434"
-            }
-          ],
-          "ver": "1.0"
-        },
-        "schema": "kidadlens-ad-schain/1",
-        "transparency": {
-          "app_ads_txt_total_entries": 14235,
-          "app_ads_txt_url": "https://oakevergames.com/app-ads.txt",
-          "app_ads_txt_verified": true,
-          "buyer_dsp_resolved": true,
-          "buyer_type": "third_party_dsp",
-          "developer_domain": "oakevergames.com",
-          "direct_seller_id": "4f7f6e1482da86889889147fc44b1a3a",
-          "iab_schain_on_wire": false,
-          "legal_seller_name": "OAKEVER GAMES PTE. LTD.",
-          "mediating_ssp_sellers_json_verified": true,
-          "relationship": "DIRECT",
-          "s2s_opacity_boundary": "Client-side wire + IAB app-ads.txt/sellers.json reconstruction (complete=0): winning DSP (moloco.com) is verified on the wire, but any intermediate S2S reseller hops between AppLovin Exchange and moloco.com are not transmitted to the handset.",
-          "seller_domain": "learnings.ai",
-          "seller_type": "PUBLISHER",
-          "sellers_json_status": "verified_legal_entity",
-          "sellers_json_verified": true,
-          "wire_flows_scanned": 0,
-          "wire_hop_tokens_resolved": true,
-          "wire_replay_bodies_scanned": 42,
-          "wire_schain_scanned": true
-        }
-      }
-    },
-    {
-      "app": {
-        "app_title": "Amaze GO!™",
-        "icon": "img/apps/com.oakever.arrows.webp",
-        "platform": "ios",
-        "publisher": "Oakever Games",
-        "store_age_band": "4+",
-        "store_id": "com.oakever.arrows"
-      },
-      "blame_edge_ids": [
-        "e:med:applovin_max__ex:applovin_exchange",
-        "e:ex:applovin_exchange__dsp:moloco.com"
-      ],
-      "blame_node_ids": [
-        "med:applovin_max",
-        "ex:applovin_exchange",
-        "dsp:moloco.com"
-      ],
-      "brand": "Golden Wild Reels",
-      "capture_channel": "programmatic_byte_verified",
       "card_id": "prog_33cd429cfda1",
       "category_id": "A13_deceptive_scam",
       "category_label": "Slot Cash Lure",
@@ -8468,7 +8468,7 @@
         "dsp:moloco.com",
         "cr:prog_33cd429cfda1"
       ],
-      "observed_cpm_usd": 0.9719,
+      "observed_cpm_usd": 0.9716,
       "occurrences": 1511,
       "provenance_label": "Verified Scale Match",
       "sha256": "33cd429cfda114de35f7510c15f68d3ba1debdd500eb536fb65273a21a7d3cb2",
@@ -8483,7 +8483,7 @@
             "cdn-f.adsmoloco.com",
             "mcdn.adsmoloco.com"
           ],
-          "clearing_cpm_usd": 0.9719,
+          "clearing_cpm_usd": 0.9716,
           "creative_id": "fq2Vi22s5ci0tHur:i:tYrSZav7KYU2Armx",
           "dsp_seat_id": "111434",
           "network_name": "APPLOVIN_EXCHANGE",
@@ -8524,7 +8524,7 @@
           },
           {
             "asi": "moloco.com",
-            "clearing_cpm_usd": 0.9719,
+            "clearing_cpm_usd": 0.9716,
             "domain": "moloco.com",
             "hop": 3,
             "hp": 1,
@@ -8732,7 +8732,7 @@
         "dsp:moloco.com",
         "cr:prog_c596375bdcc3"
       ],
-      "observed_cpm_usd": 0.9634,
+      "observed_cpm_usd": 0.9631,
       "occurrences": 1511,
       "provenance_label": "Verified Scale Match",
       "sha256": "c596375bdcc3746569ce50229e59bba4f08f9b7c7e1a5e042d33c28c108e42d2",
@@ -8747,7 +8747,7 @@
             "cdn-f.adsmoloco.com",
             "mcdn.adsmoloco.com"
           ],
-          "clearing_cpm_usd": 0.9634,
+          "clearing_cpm_usd": 0.9631,
           "creative_id": "Ipo7tuJPnFSDGaNz:i:CDRyPgiOUwTQE43s",
           "dsp_seat_id": "111434",
           "network_name": "APPLOVIN_EXCHANGE",
@@ -8788,7 +8788,7 @@
           },
           {
             "asi": "moloco.com",
-            "clearing_cpm_usd": 0.9634,
+            "clearing_cpm_usd": 0.9631,
             "domain": "moloco.com",
             "hop": 3,
             "hp": 1,
@@ -8996,7 +8996,7 @@
         "dsp:moloco.com",
         "cr:prog_3e8d0970e79f"
       ],
-      "observed_cpm_usd": 0.9719,
+      "observed_cpm_usd": 0.9716,
       "occurrences": 1511,
       "provenance_label": "Verified Scale Match",
       "sha256": "3e8d0970e79f30171c1fad823efa0393f386b9fc82f1338510c247884c4e6e82",
@@ -9011,7 +9011,7 @@
             "cdn-f.adsmoloco.com",
             "mcdn.adsmoloco.com"
           ],
-          "clearing_cpm_usd": 0.9719,
+          "clearing_cpm_usd": 0.9716,
           "creative_id": "Ipo7tuJPnFSDGaNz:i:vbQnQwDBznwlawH9",
           "dsp_seat_id": "111434",
           "network_name": "APPLOVIN_EXCHANGE",
@@ -9052,7 +9052,7 @@
           },
           {
             "asi": "moloco.com",
-            "clearing_cpm_usd": 0.9719,
+            "clearing_cpm_usd": 0.9716,
             "domain": "moloco.com",
             "hop": 3,
             "hp": 1,
@@ -9260,7 +9260,7 @@
         "dsp:moloco.com",
         "cr:prog_cc0490cb3526"
       ],
-      "observed_cpm_usd": 0.969,
+      "observed_cpm_usd": 0.9687,
       "occurrences": 1511,
       "provenance_label": "Verified Scale Match",
       "sha256": "cc0490cb35260946c9018baca5b30319bb5fb55e472e6de2f8814aebdc2df4d0",
@@ -9275,7 +9275,7 @@
             "cdn-f.adsmoloco.com",
             "mcdn.adsmoloco.com"
           ],
-          "clearing_cpm_usd": 0.969,
+          "clearing_cpm_usd": 0.9687,
           "creative_id": "EpzI2RbZf4qYG1Bm:i:TEflcYhmOMbxY5dN",
           "dsp_seat_id": "111434",
           "network_name": "APPLOVIN_EXCHANGE",
@@ -9316,7 +9316,7 @@
           },
           {
             "asi": "moloco.com",
-            "clearing_cpm_usd": 0.969,
+            "clearing_cpm_usd": 0.9687,
             "domain": "moloco.com",
             "hop": 3,
             "hp": 1,
@@ -9524,7 +9524,7 @@
         "dsp:moloco.com",
         "cr:prog_464fcd3429f1"
       ],
-      "observed_cpm_usd": 0.9691,
+      "observed_cpm_usd": 0.9688,
       "occurrences": 1511,
       "provenance_label": "Verified Scale Match",
       "sha256": "464fcd3429f11e6447e46913719df97491dcddbb467a3d5ed875ea0ed804b9d6",
@@ -9539,7 +9539,7 @@
             "cdn-f.adsmoloco.com",
             "mcdn.adsmoloco.com"
           ],
-          "clearing_cpm_usd": 0.9691,
+          "clearing_cpm_usd": 0.9688,
           "creative_id": "fq2Vi22s5ci0tHur:i:SY6GtFivCy6vGTjt",
           "dsp_seat_id": "111434",
           "network_name": "APPLOVIN_EXCHANGE",
@@ -9580,7 +9580,7 @@
           },
           {
             "asi": "moloco.com",
-            "clearing_cpm_usd": 0.9691,
+            "clearing_cpm_usd": 0.9688,
             "domain": "moloco.com",
             "hop": 3,
             "hp": 1,
@@ -9788,7 +9788,7 @@
         "dsp:moloco.com",
         "cr:prog_596362f7cb9d"
       ],
-      "observed_cpm_usd": 0.9375,
+      "observed_cpm_usd": 0.9373,
       "occurrences": 1511,
       "provenance_label": "Verified Scale Match",
       "sha256": "596362f7cb9d2fcf6ff8319f2119e43536e7113f49f31f3147f4a73778fc2c48",
@@ -9803,7 +9803,7 @@
             "cdn-f.adsmoloco.com",
             "mcdn.adsmoloco.com"
           ],
-          "clearing_cpm_usd": 0.9375,
+          "clearing_cpm_usd": 0.9373,
           "creative_id": "Ipo7tuJPnFSDGaNz:i:wuqy8MrKmENel2yO",
           "dsp_seat_id": "111434",
           "network_name": "APPLOVIN_EXCHANGE",
@@ -9844,7 +9844,7 @@
           },
           {
             "asi": "moloco.com",
-            "clearing_cpm_usd": 0.9375,
+            "clearing_cpm_usd": 0.9373,
             "domain": "moloco.com",
             "hop": 3,
             "hp": 1,
@@ -74617,7 +74617,7 @@
         "dsp:moloco.com",
         "cr:prog_f16f27fe3f69"
       ],
-      "observed_cpm_usd": 0.0986,
+      "observed_cpm_usd": 0.1006,
       "occurrences": 10,
       "provenance_label": "Verified Scale Match",
       "sha256": "f16f27fe3f693dabf9bae70129e502701f6421dfcbc8d72ce1a072bf87da99b7",
@@ -74632,7 +74632,7 @@
             "cdn-f.adsmoloco.com",
             "mcdn.adsmoloco.com"
           ],
-          "clearing_cpm_usd": 0.0986,
+          "clearing_cpm_usd": 0.1006,
           "creative_id": "bbgMfkyXuRZQ5VFN:i:yAYKGnTByykusy6y",
           "dsp_seat_id": "111434",
           "network_name": "APPLOVIN_EXCHANGE",
@@ -74673,7 +74673,7 @@
           },
           {
             "asi": "moloco.com",
-            "clearing_cpm_usd": 0.0986,
+            "clearing_cpm_usd": 0.1006,
             "domain": "moloco.com",
             "hop": 3,
             "hp": 1,
@@ -87641,7 +87641,7 @@
         "dsp:moloco.com",
         "cr:prog_d1428455c231"
       ],
-      "observed_cpm_usd": 0.0986,
+      "observed_cpm_usd": 0.1018,
       "occurrences": 7,
       "provenance_label": "Verified Scale Match",
       "sha256": "d1428455c23106f9a8713c72d35d67f43f096f6cade16c0046e684dced94bf23",
@@ -87656,7 +87656,7 @@
             "cdn-f.adsmoloco.com",
             "mcdn.adsmoloco.com"
           ],
-          "clearing_cpm_usd": 0.0986,
+          "clearing_cpm_usd": 0.1018,
           "creative_id": "bbgMfkyXuRZQ5VFN:i:KxfWl6Jvte82rGwb",
           "dsp_seat_id": "111434",
           "network_name": "APPLOVIN_EXCHANGE",
@@ -87697,7 +87697,7 @@
           },
           {
             "asi": "moloco.com",
-            "clearing_cpm_usd": 0.0986,
+            "clearing_cpm_usd": 0.1018,
             "domain": "moloco.com",
             "hop": 3,
             "hp": 1,
@@ -87905,7 +87905,7 @@
         "dsp:moloco.com",
         "cr:prog_9040ab564294"
       ],
-      "observed_cpm_usd": 0.0986,
+      "observed_cpm_usd": 0.1018,
       "occurrences": 7,
       "provenance_label": "Verified Scale Match",
       "sha256": "9040ab564294fbb5ae9869bae8d52ebb4df73a5199e5c71fa0c2a10b6f900981",
@@ -87920,7 +87920,7 @@
             "cdn-f.adsmoloco.com",
             "mcdn.adsmoloco.com"
           ],
-          "clearing_cpm_usd": 0.0986,
+          "clearing_cpm_usd": 0.1018,
           "creative_id": "bbgMfkyXuRZQ5VFN:i:KxfWl6Jvte82rGwb",
           "dsp_seat_id": "111434",
           "network_name": "APPLOVIN_EXCHANGE",
@@ -87961,7 +87961,7 @@
           },
           {
             "asi": "moloco.com",
-            "clearing_cpm_usd": 0.0986,
+            "clearing_cpm_usd": 0.1018,
             "domain": "moloco.com",
             "hop": 3,
             "hp": 1,
@@ -550860,7 +550860,7 @@
       "label": "Toddler App Sent Kids’ Flag OFF"
     }
   ],
-  "generated_utc": "2026-12-29T10:30:41Z",
+  "generated_utc": "2026-12-29T12:32:26Z",
   "graph": {
     "edges": [
       {
@@ -552321,7 +552321,7 @@
         ]
       },
       {
-        "avg_cpm_usd": 6.2143,
+        "avg_cpm_usd": 6.2144,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -552579,7 +552579,7 @@
         ],
         "id": "e:app:ios:com.oakever.arrows__med:applovin_max",
         "is_painpoint": false,
-        "occurrences": 18643,
+        "occurrences": 18649,
         "painpoint_reasons": [],
         "receipts": [
           "com.oakever.arrows__86c4fdff86f172d3__inter__residential.json",
@@ -562379,7 +562379,7 @@
         ],
         "id": "e:med:applovin_max__ex:applovin_exchange",
         "is_painpoint": true,
-        "occurrences": 221211,
+        "occurrences": 221217,
         "painpoint_reasons": [
           "AppLovin SDK v13 removed setIsAgeRestrictedUser and AppLovin Exchange performed zero server-side Everyone gating, clearing BetMGM bids.",
           "AppLovin SDK v13 removed setIsAgeRestrictedUser and AppLovin Exchange performed zero server-side Child-directed gating, clearing DraftKings bids.",
@@ -565310,7 +565310,7 @@
         ],
         "id": "e:ex:applovin_exchange__dsp:moloco.com",
         "is_painpoint": true,
-        "occurrences": 47365,
+        "occurrences": 47371,
         "painpoint_reasons": [
           "Moloco DSP (moloco.com) bid into an ungated kids’ game slot and won BetMGM (Sports Betting).",
           "Moloco DSP (moloco.com) bid into an ungated kids’ game slot and won Kalshi (Sports Betting).",
@@ -567520,7 +567520,7 @@
         ],
         "id": "e:dsp:moloco.com__cr:prog_6001c787aa59",
         "is_painpoint": false,
-        "occurrences": 3203,
+        "occurrences": 3204,
         "painpoint_reasons": [],
         "receipts": [
           "android_com.grandgames.magicsort.json",
@@ -567559,12 +567559,12 @@
           "Creative ID: fq2Vi22s5ci0tHur:i:sC8RtoC0thYOSdfS",
           "Buyer Moloco DSP (moloco.com) (seat #111434) won 1183 confirmed fill(s) for Golden Wild Reels (6757729230)",
           "Buyer Moloco DSP (moloco.com) (seat #111434) won 236 confirmed fill(s) for Golden Wild Reels (6757729230)",
-          "Buyer Moloco DSP (moloco.com) (seat #111434) won 1511 confirmed fill(s) for Golden Wild Reels (6757729230)",
+          "Buyer Moloco DSP (moloco.com) (seat #111434) won 1512 confirmed fill(s) for Golden Wild Reels (6757729230)",
           "Buyer Moloco DSP (moloco.com) (seat #111434) won 7 confirmed fill(s) for Golden Wild Reels (6757729230)"
         ]
       },
       {
-        "avg_cpm_usd": 0.8123,
+        "avg_cpm_usd": 0.8122,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -567588,7 +567588,7 @@
         ],
         "id": "e:dsp:moloco.com__cr:prog_8e27dae1c785",
         "is_painpoint": false,
-        "occurrences": 3203,
+        "occurrences": 3204,
         "painpoint_reasons": [],
         "receipts": [
           "android_com.grandgames.magicsort.json",
@@ -567621,7 +567621,7 @@
           "moloco.com"
         ],
         "wire_signals": [
-          "Buyer Moloco DSP (moloco.com) (seat #111434) won 1511 confirmed fill(s) for Golden Wild Reels (goldenwildreels.xin)",
+          "Buyer Moloco DSP (moloco.com) (seat #111434) won 1512 confirmed fill(s) for Golden Wild Reels (goldenwildreels.xin)",
           "Creative CDN: cdn-f.adsmoloco.com, mcdn.adsmoloco.com",
           "Creative SHA-256: 8e27dae1c78588b8...",
           "Creative ID: Ipo7tuJPnFSDGaNz:i:KUBY0j4RV9M3D31Z",
@@ -567656,7 +567656,7 @@
         ],
         "id": "e:dsp:moloco.com__cr:prog_16ff7b44cd72",
         "is_painpoint": false,
-        "occurrences": 3202,
+        "occurrences": 3203,
         "painpoint_reasons": [],
         "receipts": [
           "android_com.grandgames.magicsort.json",
@@ -567693,10 +567693,78 @@
           "Creative CDN: cdn-f.adsmoloco.com, mcdn.adsmoloco.com",
           "Creative SHA-256: 16ff7b44cd72ba0e...",
           "Creative ID: Ipo7tuJPnFSDGaNz:i:nMWNaFw1Gnz2oSZD",
-          "Buyer Moloco DSP (moloco.com) (seat #111434) won 1511 confirmed fill(s) for Golden Wild Reels (goldenwildreels.xin)",
+          "Buyer Moloco DSP (moloco.com) (seat #111434) won 1512 confirmed fill(s) for Golden Wild Reels (goldenwildreels.xin)",
           "Buyer Moloco DSP (moloco.com) (seat #111434) won 1183 confirmed fill(s) for Golden Wild Reels (goldenwildreels.xin)",
           "Buyer Moloco DSP (moloco.com) (seat #111434) won 6 confirmed fill(s) for Golden Wild Reels (goldenwildreels.xin)",
           "Buyer Moloco DSP (moloco.com) (seat #111434) won 236 confirmed fill(s) for Golden Wild Reels (goldenwildreels.xin)"
+        ]
+      },
+      {
+        "avg_cpm_usd": 0.8568,
+        "capture_channels": [
+          "programmatic_byte_verified"
+        ],
+        "card_ids": [
+          "prog_5d1fd1f4f732"
+        ],
+        "cards_count": 1,
+        "chain_ids": [
+          "ch:prog_5d1fd1f4f732:com.easybrain.sudoku",
+          "ch:prog_5d1fd1f4f732:com.flow.cannon-ball",
+          "ch:prog_5d1fd1f4f732:com.grandgames.magicsort",
+          "ch:prog_5d1fd1f4f732:com.nebula.mahjongtile.ios",
+          "ch:prog_5d1fd1f4f732:com.oakever.arrows"
+        ],
+        "fault_classes": [
+          "ignored_by_exchange_dsp"
+        ],
+        "from": "dsp:moloco.com",
+        "harm_groups": [
+          "gambling"
+        ],
+        "id": "e:dsp:moloco.com__cr:prog_5d1fd1f4f732",
+        "is_painpoint": false,
+        "occurrences": 3202,
+        "painpoint_reasons": [],
+        "receipts": [
+          "android_com.grandgames.magicsort.json",
+          "com.nebula.mahjongtile.ios__02b19a8525d21a36__inter__residential.json",
+          "ios_com.easybrain.sudoku.json",
+          "ios_com.flow.cannon-ball.json",
+          "ios_com.nebula.mahjongtile.ios.json",
+          "ios_com.oakever.arrows.json",
+          "live_stage2_stimulation_appless_20261129T043426Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261202T043244Z.jsonl.gz"
+        ],
+        "sessions": [],
+        "share_of_source_pct": 6.8,
+        "signal_in": "Winning bid (Moloco DSP (moloco.com))",
+        "signal_in_all": [
+          "Winning bid (Moloco DSP (moloco.com))"
+        ],
+        "signal_out": "Golden Wild Reels shown (Slot Cash Lure)",
+        "signal_out_all": [
+          "Golden Wild Reels shown (Slot Cash Lure)"
+        ],
+        "signal_state": "downstream_tainted",
+        "stage_from": 3,
+        "stage_to": 4,
+        "to": "cr:prog_5d1fd1f4f732",
+        "wire_hosts": [
+          "cdn-f.adsmoloco.com",
+          "eventfnt-us.dsp-api.moloco.com",
+          "mcdn.adsmoloco.com",
+          "moloco.com"
+        ],
+        "wire_signals": [
+          "Buyer Moloco DSP (moloco.com) (seat #111434) won 1512 confirmed fill(s) for Golden Wild Reels (6757729230)",
+          "Creative CDN: cdn-f.adsmoloco.com, mcdn.adsmoloco.com",
+          "Creative SHA-256: 5d1fd1f4f7322ae5...",
+          "Creative ID: fq2Vi22s5ci0tHur:i:tiRqVKxzDI6pCKBx",
+          "Buyer Moloco DSP (moloco.com) (seat #111434) won 1183 confirmed fill(s) for Golden Wild Reels (6757729230)",
+          "Buyer Moloco DSP (moloco.com) (seat #111434) won 235 confirmed fill(s) for Golden Wild Reels (6757729230)",
+          "Buyer Moloco DSP (moloco.com) (seat #111434) won 266 confirmed fill(s) for Golden Wild Reels (6757729230)",
+          "Buyer Moloco DSP (moloco.com) (seat #111434) won 6 confirmed fill(s) for Golden Wild Reels (6757729230)"
         ]
       },
       {
@@ -567768,7 +567836,7 @@
         ]
       },
       {
-        "avg_cpm_usd": 0.8488,
+        "avg_cpm_usd": 0.8487,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -567836,75 +567904,7 @@
         ]
       },
       {
-        "avg_cpm_usd": 0.8569,
-        "capture_channels": [
-          "programmatic_byte_verified"
-        ],
-        "card_ids": [
-          "prog_5d1fd1f4f732"
-        ],
-        "cards_count": 1,
-        "chain_ids": [
-          "ch:prog_5d1fd1f4f732:com.easybrain.sudoku",
-          "ch:prog_5d1fd1f4f732:com.flow.cannon-ball",
-          "ch:prog_5d1fd1f4f732:com.grandgames.magicsort",
-          "ch:prog_5d1fd1f4f732:com.nebula.mahjongtile.ios",
-          "ch:prog_5d1fd1f4f732:com.oakever.arrows"
-        ],
-        "fault_classes": [
-          "ignored_by_exchange_dsp"
-        ],
-        "from": "dsp:moloco.com",
-        "harm_groups": [
-          "gambling"
-        ],
-        "id": "e:dsp:moloco.com__cr:prog_5d1fd1f4f732",
-        "is_painpoint": false,
-        "occurrences": 3201,
-        "painpoint_reasons": [],
-        "receipts": [
-          "android_com.grandgames.magicsort.json",
-          "com.nebula.mahjongtile.ios__02b19a8525d21a36__inter__residential.json",
-          "ios_com.easybrain.sudoku.json",
-          "ios_com.flow.cannon-ball.json",
-          "ios_com.nebula.mahjongtile.ios.json",
-          "ios_com.oakever.arrows.json",
-          "live_stage2_stimulation_appless_20261129T043426Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261202T043244Z.jsonl.gz"
-        ],
-        "sessions": [],
-        "share_of_source_pct": 6.8,
-        "signal_in": "Winning bid (Moloco DSP (moloco.com))",
-        "signal_in_all": [
-          "Winning bid (Moloco DSP (moloco.com))"
-        ],
-        "signal_out": "Golden Wild Reels shown (Slot Cash Lure)",
-        "signal_out_all": [
-          "Golden Wild Reels shown (Slot Cash Lure)"
-        ],
-        "signal_state": "downstream_tainted",
-        "stage_from": 3,
-        "stage_to": 4,
-        "to": "cr:prog_5d1fd1f4f732",
-        "wire_hosts": [
-          "cdn-f.adsmoloco.com",
-          "eventfnt-us.dsp-api.moloco.com",
-          "mcdn.adsmoloco.com",
-          "moloco.com"
-        ],
-        "wire_signals": [
-          "Buyer Moloco DSP (moloco.com) (seat #111434) won 1511 confirmed fill(s) for Golden Wild Reels (6757729230)",
-          "Creative CDN: cdn-f.adsmoloco.com, mcdn.adsmoloco.com",
-          "Creative SHA-256: 5d1fd1f4f7322ae5...",
-          "Creative ID: fq2Vi22s5ci0tHur:i:tiRqVKxzDI6pCKBx",
-          "Buyer Moloco DSP (moloco.com) (seat #111434) won 1183 confirmed fill(s) for Golden Wild Reels (6757729230)",
-          "Buyer Moloco DSP (moloco.com) (seat #111434) won 235 confirmed fill(s) for Golden Wild Reels (6757729230)",
-          "Buyer Moloco DSP (moloco.com) (seat #111434) won 266 confirmed fill(s) for Golden Wild Reels (6757729230)",
-          "Buyer Moloco DSP (moloco.com) (seat #111434) won 6 confirmed fill(s) for Golden Wild Reels (6757729230)"
-        ]
-      },
-      {
-        "avg_cpm_usd": 0.8509,
+        "avg_cpm_usd": 0.8508,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -567972,7 +567972,7 @@
         ]
       },
       {
-        "avg_cpm_usd": 0.804,
+        "avg_cpm_usd": 0.8039,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -568063,7 +568063,7 @@
         ],
         "id": "e:dsp:moloco.com__cr:prog_b2e2939f0698",
         "is_painpoint": false,
-        "occurrences": 3196,
+        "occurrences": 3197,
         "painpoint_reasons": [],
         "receipts": [
           "android_com.grandgames.magicsort.json",
@@ -568096,7 +568096,7 @@
           "moloco.com"
         ],
         "wire_signals": [
-          "Buyer Moloco DSP (moloco.com) (seat #111434) won 1511 confirmed fill(s) for Golden Wild Reels (goldenwildreels.xin)",
+          "Buyer Moloco DSP (moloco.com) (seat #111434) won 1512 confirmed fill(s) for Golden Wild Reels (goldenwildreels.xin)",
           "Creative CDN: cdn-f.adsmoloco.com, mcdn.adsmoloco.com",
           "Creative SHA-256: b2e2939f0698eb02...",
           "Creative ID: Ipo7tuJPnFSDGaNz:i:yuEvnU7AlytVdqrk",
@@ -568106,7 +568106,7 @@
         ]
       },
       {
-        "avg_cpm_usd": 1.0232,
+        "avg_cpm_usd": 1.0231,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -568172,7 +568172,7 @@
         ]
       },
       {
-        "avg_cpm_usd": 1.0235,
+        "avg_cpm_usd": 1.0234,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -568238,7 +568238,7 @@
         ]
       },
       {
-        "avg_cpm_usd": 0.9863,
+        "avg_cpm_usd": 0.9862,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -568260,7 +568260,7 @@
         ],
         "id": "e:dsp:moloco.com__cr:prog_b5f710111d29",
         "is_painpoint": false,
-        "occurrences": 2930,
+        "occurrences": 2931,
         "painpoint_reasons": [],
         "receipts": [
           "com.nebula.mahjongtile.ios__02b19a8525d21a36__inter__residential.json",
@@ -568292,7 +568292,7 @@
           "moloco.com"
         ],
         "wire_signals": [
-          "Buyer Moloco DSP (moloco.com) (seat #111434) won 1511 confirmed fill(s) for Golden Wild Reels (goldenwildreels.xin)",
+          "Buyer Moloco DSP (moloco.com) (seat #111434) won 1512 confirmed fill(s) for Golden Wild Reels (goldenwildreels.xin)",
           "Creative CDN: cdn-f.adsmoloco.com, mcdn.adsmoloco.com",
           "Creative SHA-256: b5f710111d29c755...",
           "Creative ID: Ipo7tuJPnFSDGaNz:i:WYGdnkIRqvJDktly",
@@ -577074,7 +577074,7 @@
         ]
       },
       {
-        "avg_cpm_usd": 0.0986,
+        "avg_cpm_usd": 0.1006,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -577969,7 +577969,7 @@
         ]
       },
       {
-        "avg_cpm_usd": 0.0986,
+        "avg_cpm_usd": 0.1018,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -578088,7 +578088,7 @@
         ]
       },
       {
-        "avg_cpm_usd": 0.0986,
+        "avg_cpm_usd": 0.1018,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -604715,7 +604715,7 @@
       {
         "app_ads_txt_entries": 14235,
         "app_ads_txt_url": "https://oakevergames.com/app-ads.txt",
-        "avg_cpm_usd": 6.2143,
+        "avg_cpm_usd": 6.2144,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -604997,7 +604997,7 @@
         "id": "app:ios:com.oakever.arrows",
         "is_painpoint": false,
         "label": "Amaze GO!™",
-        "occurrences": 18643,
+        "occurrences": 18649,
         "painpoint_badge": "",
         "painpoint_reasons": [],
         "platform": "ios",
@@ -615327,7 +615327,7 @@
         "id": "med:applovin_max",
         "is_painpoint": true,
         "label": "AppLovin MAX",
-        "occurrences": 221211,
+        "occurrences": 221217,
         "painpoint_badge": "SDK v13 SWITCH REMOVED",
         "painpoint_reasons": [
           "AppLovin SDK v13 (found in 34/34 audited iOS apps including BrainGain - Brain Training) deleted the setIsAgeRestrictedUser setter, preventing apps from sending aru=true.",
@@ -618413,7 +618413,7 @@
         "id": "ex:applovin_exchange",
         "is_painpoint": true,
         "label": "AppLovin Exchange",
-        "occurrences": 221211,
+        "occurrences": 221217,
         "painpoint_badge": "NO 4+ / <13 GATING",
         "painpoint_reasons": [
           "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned BrainGain - Brain Training to Moloco DSP (moloco.com) for BetMGM (Sports Betting).",
@@ -622051,7 +622051,7 @@
         "id": "dsp:moloco.com",
         "is_painpoint": true,
         "label": "Moloco DSP (moloco.com)",
-        "occurrences": 47365,
+        "occurrences": 47371,
         "painpoint_badge": "BOUGHT KIDS’ SLOT",
         "painpoint_reasons": [
           "Moloco DSP (moloco.com) bid into an ungated kids’ game slot inside BrainGain - Brain Training and delivered a Sports Betting ad (BetMGM).",
@@ -625355,7 +625355,7 @@
       },
       {
         "adomain": "goldenwildreels.xin",
-        "avg_cpm_usd": 0.8123,
+        "avg_cpm_usd": 0.8122,
         "brand": "Golden Wild Reels",
         "capture_channel": "programmatic_byte_verified",
         "capture_channels": [
@@ -625389,7 +625389,7 @@
         "image_path": "img/creatives/8e27dae1c78588b828e56233a10afca38605738d7d708a42fbbe78cfd9897d21.jpg",
         "is_painpoint": false,
         "label": "Golden Wild Reels",
-        "occurrences": 3203,
+        "occurrences": 3204,
         "painpoint_badge": "",
         "painpoint_reasons": [],
         "provenance_label": "Verified Scale Match",
@@ -625470,7 +625470,7 @@
         "image_path": "img/creatives/6001c787aa59be1e6cd812dc81522a0f2c1d974146cb104ccf039f7f5b5fc333.jpg",
         "is_painpoint": false,
         "label": "Golden Wild Reels",
-        "occurrences": 3203,
+        "occurrences": 3204,
         "painpoint_badge": "",
         "painpoint_reasons": [],
         "provenance_label": "Verified Scale Match",
@@ -625551,7 +625551,7 @@
         "image_path": "img/creatives/16ff7b44cd72ba0e54673c58244a433da7b93e2962beb8dc9d96056eb866775b.jpg",
         "is_painpoint": false,
         "label": "Golden Wild Reels",
-        "occurrences": 3202,
+        "occurrences": 3203,
         "painpoint_badge": "",
         "painpoint_reasons": [],
         "provenance_label": "Verified Scale Match",
@@ -625598,7 +625598,7 @@
       },
       {
         "adomain": "6757729230",
-        "avg_cpm_usd": 0.8569,
+        "avg_cpm_usd": 0.8568,
         "brand": "Golden Wild Reels",
         "capture_channel": "programmatic_byte_verified",
         "capture_channels": [
@@ -625632,7 +625632,7 @@
         "image_path": "img/creatives/5d1fd1f4f7322ae5fc6aa680f1e3eab0f9bb0709a684bf84221149426562eaac.jpg",
         "is_painpoint": false,
         "label": "Golden Wild Reels",
-        "occurrences": 3201,
+        "occurrences": 3202,
         "painpoint_badge": "",
         "painpoint_reasons": [],
         "provenance_label": "Verified Scale Match",
@@ -625679,7 +625679,7 @@
       },
       {
         "adomain": "goldenwildreels.xin",
-        "avg_cpm_usd": 0.8509,
+        "avg_cpm_usd": 0.8508,
         "brand": "Golden Wild Reels",
         "capture_channel": "programmatic_byte_verified",
         "capture_channels": [
@@ -625760,7 +625760,7 @@
       },
       {
         "adomain": "oceanrichslotsgame.xin",
-        "avg_cpm_usd": 0.804,
+        "avg_cpm_usd": 0.8039,
         "brand": "Golden Wild Reels",
         "capture_channel": "programmatic_byte_verified",
         "capture_channels": [
@@ -625922,7 +625922,7 @@
       },
       {
         "adomain": "goldenwildreels.xin",
-        "avg_cpm_usd": 0.8488,
+        "avg_cpm_usd": 0.8487,
         "brand": "Golden Wild Reels",
         "capture_channel": "programmatic_byte_verified",
         "capture_channels": [
@@ -626036,7 +626036,7 @@
         "image_path": "img/creatives/b2e2939f0698eb025b84b699d900601f03086dcba714a55fbe27358b0c539bea.jpg",
         "is_painpoint": false,
         "label": "Golden Wild Reels",
-        "occurrences": 3196,
+        "occurrences": 3197,
         "painpoint_badge": "",
         "painpoint_reasons": [],
         "provenance_label": "Verified Scale Match",
@@ -626082,7 +626082,7 @@
       },
       {
         "adomain": "6757729230",
-        "avg_cpm_usd": 1.0232,
+        "avg_cpm_usd": 1.0231,
         "brand": "Golden Wild Reels",
         "capture_channel": "programmatic_byte_verified",
         "capture_channels": [
@@ -626161,7 +626161,7 @@
       },
       {
         "adomain": "goldenwildreels.xin",
-        "avg_cpm_usd": 1.0235,
+        "avg_cpm_usd": 1.0234,
         "brand": "Golden Wild Reels",
         "capture_channel": "programmatic_byte_verified",
         "capture_channels": [
@@ -626240,7 +626240,7 @@
       },
       {
         "adomain": "goldenwildreels.xin",
-        "avg_cpm_usd": 0.9863,
+        "avg_cpm_usd": 0.9862,
         "brand": "Golden Wild Reels",
         "capture_channel": "programmatic_byte_verified",
         "capture_channels": [
@@ -626272,7 +626272,7 @@
         "image_path": "img/creatives/b5f710111d29c755d37c43826d7b7f70756af837a50c0133d7866684060b12f6.jpg",
         "is_painpoint": false,
         "label": "Golden Wild Reels",
-        "occurrences": 2930,
+        "occurrences": 2931,
         "painpoint_badge": "",
         "painpoint_reasons": [],
         "provenance_label": "Verified Scale Match",
@@ -637745,7 +637745,7 @@
       },
       {
         "adomain": "poly-casino.com",
-        "avg_cpm_usd": 0.0986,
+        "avg_cpm_usd": 0.1006,
         "brand": "Poly Casino",
         "capture_channel": "programmatic_byte_verified",
         "capture_channels": [
@@ -638877,7 +638877,7 @@
       },
       {
         "adomain": "poly-casino.com",
-        "avg_cpm_usd": 0.0986,
+        "avg_cpm_usd": 0.1018,
         "brand": "Poly Casino",
         "capture_channel": "programmatic_byte_verified",
         "capture_channels": [
@@ -638946,7 +638946,7 @@
       },
       {
         "adomain": "poly-casino.com",
-        "avg_cpm_usd": 0.0986,
+        "avg_cpm_usd": 0.1018,
         "brand": "Poly Casino",
         "capture_channel": "programmatic_byte_verified",
         "capture_channels": [
@@ -670483,7 +670483,7 @@
     "occurrences_by_fault": {
       "false_flag_and_mediation_override": 241,
       "false_or_missing_flag_by_app": 63,
-      "ignored_by_exchange_dsp": 221211
+      "ignored_by_exchange_dsp": 221217
     },
     "painpoint_edges": 33,
     "painpoint_nodes": 32,
@@ -670552,7 +670552,7 @@
     },
     "total_edges": 722,
     "total_nodes": 720,
-    "total_occurrences": 221515
+    "total_occurrences": 221521
   },
   "supply_chain_schema": "kidadlens-ad-schain/1"
 }
