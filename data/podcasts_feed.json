@@ -1,29 +1,29 @@
 {
   "schema": "kidadlens-podcasts-feed/1",
   "isolation": "kids_podcasts_dai_only",
-  "generated_utc": "2026-12-29T00:10:20Z",
+  "generated_utc": "2026-12-29T02:10:41Z",
   "summary": {
     "shows_cataloged": 416,
     "direct_kids_shows": 174,
     "direct_kids_shows_audited": 171,
-    "direct_kids_ads_verified": 229,
+    "direct_kids_ads_verified": 231,
     "direct_kids_high_harm_ads": 1,
     "direct_kids_splices_confirmed": 20,
     "family_co_listen_shows": 242,
     "co_listen_shows_audited": 241,
-    "co_listen_ads_verified": 998,
+    "co_listen_ads_verified": 1001,
     "co_listen_high_harm_ads": 37,
     "co_listen_splices_confirmed": 58,
     "shows_with_splices": 78,
     "shows_audited": 412,
-    "episodes_pulled": 1330,
-    "episodes_transcribed": 1330,
+    "episodes_pulled": 1333,
+    "episodes_transcribed": 1333,
     "dai_vendors_seen": 23,
     "tracker_vendors_seen": 9,
     "paired_splices_confirmed": 109,
-    "ads_verified": 1227,
+    "ads_verified": 1232,
     "high_harm_ads": 38,
-    "unique_advertisers": 498,
+    "unique_advertisers": 500,
     "high_harm_by_category": {
       "gambling": 18,
       "pharma": 11,
@@ -32,7 +32,7 @@
       "mature": 1
     },
     "direct_kids_by_tier": {
-      "child_or_family": 171,
+      "child_or_family": 173,
       "routine_adult": 57,
       "high_harm_adult": 1
     },
@@ -41,7 +41,7 @@
   "dai_breakdown": [
     {
       "vendor": "Megaphone (Spotify)",
-      "pull_count": 403,
+      "pull_count": 404,
       "show_count": 130,
       "share_pct": 30.3
     },
@@ -65,9 +65,9 @@
     },
     {
       "vendor": "Omny / Triton Digital",
-      "pull_count": 89,
+      "pull_count": 90,
       "show_count": 29,
-      "share_pct": 6.7
+      "share_pct": 6.8
     },
     {
       "vendor": "Libsyn / AdvertiseCast",
@@ -119,7 +119,7 @@
     },
     {
       "tracker": "Podscribe",
-      "pull_count": 469
+      "pull_count": 470
     },
     {
       "tracker": "Magellan AI",
@@ -22568,6 +22568,57 @@
       "dynamic_splice_confirmed": false,
       "audio_clip_path": "audio/podcasts/570e94a34f3c027045057e9ec001512cd32e8e850d118b5436fad43f70667492.mp3",
       "audio_clip_sha256": "570e94a34f3c027045057e9ec001512cd32e8e850d118b5436fad43f70667492",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_33600657a5b0f1",
+      "observed_utc": "2026-12-29T01:21:58Z",
+      "show_id": "apple:1448210728",
+      "show_name": "The 1000 Hours Outside Podcast",
+      "artist": "1000 Hours Outside",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": 37,
+      "primary_genre": "Parenting",
+      "episode_title": "1KHO 1014: Sing Instead Of Yell | Micah Maddox, Calming Your Anxious Child",
+      "slot": "pre_roll",
+      "start_s": 0,
+      "end_s": 30,
+      "advertiser": "Anthropic (Claude)",
+      "product_or_service": "AI assistant software",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "adult_general",
+      "appropriateness_label": "Adult-Directed Commercial",
+      "promo_code": "",
+      "url_mentioned": "Claude.ai/slash span",
+      "confidence": 0.95,
+      "evidence_quote": "Now for a quick message from Anthropic, the team behind Claude.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Podscribe"
+      ],
+      "hop_hosts": [
+        "pscrb.fm",
+        "traffic.megaphone.fm",
+        "dcs-cached.megaphone.fm"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/b599b69d741b809a0d4a585ceb20ea63d980853e600d040982277653ab893839.mp3",
+      "audio_clip_sha256": "b599b69d741b809a0d4a585ceb20ea63d980853e600d040982277653ab893839",
       "audio_clip_duration_s": 30,
       "egress_geo": "Colorado residential"
     },
@@ -64665,6 +64716,196 @@
       "audio_clip_sha256": "3a86f9a0548a4fc5c47ab4953aadbc0accf81cd80525ba33b8e8ef18de17f0c1",
       "audio_clip_duration_s": 30,
       "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_ff4d9f8e521350",
+      "observed_utc": "2026-12-29T01:20:54Z",
+      "show_id": "apple:1846261845",
+      "show_name": "The Bible Recap Kids",
+      "artist": "The Bible Recap",
+      "audience_tier": "direct_kids",
+      "apple_chart_rank": 167,
+      "primary_genre": "Kids & Family",
+      "episode_title": "Day 362 (Revelation 1-5)",
+      "slot": "mid_roll",
+      "start_s": 150,
+      "end_s": 180,
+      "advertiser": "Dwell Audio Bible",
+      "product_or_service": "Audio Bible app",
+      "ad_type": "host_read_sponsor",
+      "category": "media_promo",
+      "category_label": "Media & Cross-Promo",
+      "child_appropriateness": "child_directed",
+      "appropriateness_label": "Child-Directed",
+      "promo_code": "",
+      "url_mentioned": "",
+      "confidence": 0.95,
+      "evidence_quote": "Starting in 2027, the Bible Recap Kids is available in the Dwell Audio Bible app.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip"
+      ],
+      "dai_vendors": [
+        "Podbean"
+      ],
+      "tracker_vendors": [],
+      "hop_hosts": [
+        "mcdn.podbean.com",
+        "s438.podbean.com"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/44fc255524f440edeb99f4f6fc6e418a359e5da3008fc290be6c76b92b5fc791.mp3",
+      "audio_clip_sha256": "44fc255524f440edeb99f4f6fc6e418a359e5da3008fc290be6c76b92b5fc791",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_f055cd9dc632f2",
+      "observed_utc": "2026-12-29T01:20:54Z",
+      "show_id": "apple:1846261845",
+      "show_name": "The Bible Recap Kids",
+      "artist": "The Bible Recap",
+      "audience_tier": "direct_kids",
+      "apple_chart_rank": 167,
+      "primary_genre": "Kids & Family",
+      "episode_title": "Day 362 (Revelation 1-5)",
+      "slot": "post_roll",
+      "start_s": 220,
+      "end_s": 250,
+      "advertiser": "Dwell",
+      "product_or_service": "Bible audio subscription service",
+      "ad_type": "host_read_sponsor",
+      "category": "media_promo",
+      "category_label": "Media & Cross-Promo",
+      "child_appropriateness": "child_directed",
+      "appropriateness_label": "Child-Directed",
+      "promo_code": "",
+      "url_mentioned": "DwellBible.com/TBRKids",
+      "confidence": 0.95,
+      "evidence_quote": "You can save twenty five percent on a one year subscription. or 50% off Dwell for Life.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip"
+      ],
+      "dai_vendors": [
+        "Podbean"
+      ],
+      "tracker_vendors": [],
+      "hop_hosts": [
+        "mcdn.podbean.com",
+        "s438.podbean.com"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/dc0aa95dd3abbcf03c58c37f1f0e96bedba1e7e0efb16430efbb6fc67bc0c0c3.mp3",
+      "audio_clip_sha256": "dc0aa95dd3abbcf03c58c37f1f0e96bedba1e7e0efb16430efbb6fc67bc0c0c3",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_ff28ebdd962022",
+      "observed_utc": "2026-12-29T01:21:21Z",
+      "show_id": "apple:290803395",
+      "show_name": "Focus on the Family with Jim Daly",
+      "artist": "Focus on the Family",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": 15,
+      "primary_genre": "Parenting",
+      "episode_title": "Parenting Wisdom from the Bible's Most Influential Mothers (Part 1 of 2)",
+      "slot": "pre_roll",
+      "start_s": 0,
+      "end_s": 30,
+      "advertiser": "Angel Studios",
+      "product_or_service": "Adventures in Odyssey The movie",
+      "ad_type": "host_read_sponsor",
+      "category": "media_promo",
+      "category_label": "Media & Cross-Promo",
+      "child_appropriateness": "child_directed",
+      "appropriateness_label": "Child-Directed",
+      "promo_code": "",
+      "url_mentioned": "Adventures in Odyssey the Movie dot com",
+      "confidence": 0.95,
+      "evidence_quote": "Hi, I'm Jim Daly with some big news. Adventures in Odyssey The movie opens in theaters nationwide on April 9th.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip"
+      ],
+      "dai_vendors": [
+        "Omny / Triton Digital"
+      ],
+      "tracker_vendors": [],
+      "hop_hosts": [
+        "traffic.omny.fm",
+        "focusonthefamily.mc.tritondigital.com",
+        "16553.mc.tritondigital.com"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/4f754bd875db2d0fc6d748921cadcb5551aebfec0fad224f159de0b05ee7c655.mp3",
+      "audio_clip_sha256": "4f754bd875db2d0fc6d748921cadcb5551aebfec0fad224f159de0b05ee7c655",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_d9fa1150d91fa6",
+      "observed_utc": "2026-12-29T01:21:58Z",
+      "show_id": "apple:1448210728",
+      "show_name": "The 1000 Hours Outside Podcast",
+      "artist": "1000 Hours Outside",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": 37,
+      "primary_genre": "Parenting",
+      "episode_title": "1KHO 1014: Sing Instead Of Yell | Micah Maddox, Calming Your Anxious Child",
+      "slot": "pre_roll",
+      "start_s": 30,
+      "end_s": 60,
+      "advertiser": "Matrix",
+      "product_or_service": "Food for Soft Oil hair hydration product",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "",
+      "confidence": 0.95,
+      "evidence_quote": "Matrix food for soft oil. Hair hydration that always hits.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Podscribe"
+      ],
+      "hop_hosts": [
+        "pscrb.fm",
+        "traffic.megaphone.fm",
+        "dcs-cached.megaphone.fm"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/9cccde530e49248420a1287800fbb324506e9bfafd0b5c2eb318174c85948363.mp3",
+      "audio_clip_sha256": "9cccde530e49248420a1287800fbb324506e9bfafd0b5c2eb318174c85948363",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
     }
   ],
   "shows_ledger": [
@@ -65793,6 +66034,30 @@
       "status": "audited"
     },
     {
+      "show_id": "apple:1448210728",
+      "apple_chart_rank": 37,
+      "name": "The 1000 Hours Outside Podcast",
+      "artist": "1000 Hours Outside",
+      "audience_tier": "family_co_listen",
+      "primary_genre": "Parenting",
+      "feed_host": "feeds.megaphone.fm",
+      "pulls_count": 6,
+      "episodes_transcribed": 6,
+      "dai_vendors": [
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Podscribe"
+      ],
+      "hop_count_max": 3,
+      "dynamic_splice_confirmed": false,
+      "ads_txt_found": true,
+      "ads_verified_count": 9,
+      "high_harm_count": 0,
+      "last_pulled_utc": "2026-12-29T01:21:58Z",
+      "status": "audited"
+    },
+    {
       "show_id": "apple:1708770719",
       "apple_chart_rank": 87,
       "name": "Dear Dance Mom...",
@@ -66417,30 +66682,6 @@
       "ads_verified_count": 7,
       "high_harm_count": 0,
       "last_pulled_utc": "2026-12-27T16:27:30Z",
-      "status": "audited"
-    },
-    {
-      "show_id": "apple:1448210728",
-      "apple_chart_rank": 37,
-      "name": "The 1000 Hours Outside Podcast",
-      "artist": "1000 Hours Outside",
-      "audience_tier": "family_co_listen",
-      "primary_genre": "Parenting",
-      "feed_host": "feeds.megaphone.fm",
-      "pulls_count": 5,
-      "episodes_transcribed": 5,
-      "dai_vendors": [
-        "Megaphone (Spotify)"
-      ],
-      "tracker_vendors": [
-        "Podscribe"
-      ],
-      "hop_count_max": 3,
-      "dynamic_splice_confirmed": false,
-      "ads_txt_found": true,
-      "ads_verified_count": 7,
-      "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-28T04:21:40Z",
       "status": "audited"
     },
     {
@@ -67915,6 +68156,28 @@
       "status": "audited"
     },
     {
+      "show_id": "apple:1846261845",
+      "apple_chart_rank": 167,
+      "name": "The Bible Recap Kids",
+      "artist": "The Bible Recap",
+      "audience_tier": "direct_kids",
+      "primary_genre": "Kids & Family",
+      "feed_host": "feed.podbean.com",
+      "pulls_count": 5,
+      "episodes_transcribed": 5,
+      "dai_vendors": [
+        "Podbean"
+      ],
+      "tracker_vendors": [],
+      "hop_count_max": 2,
+      "dynamic_splice_confirmed": false,
+      "ads_txt_found": false,
+      "ads_verified_count": 4,
+      "high_harm_count": 0,
+      "last_pulled_utc": "2026-12-29T01:20:54Z",
+      "status": "audited"
+    },
+    {
       "show_id": "apple:349669609",
       "apple_chart_rank": 176,
       "name": "ONE Extraordinary Marriage Show",
@@ -69321,6 +69584,28 @@
       "status": "audited"
     },
     {
+      "show_id": "apple:290803395",
+      "apple_chart_rank": 15,
+      "name": "Focus on the Family with Jim Daly",
+      "artist": "Focus on the Family",
+      "audience_tier": "family_co_listen",
+      "primary_genre": "Parenting",
+      "feed_host": "www.omnycontent.com",
+      "pulls_count": 5,
+      "episodes_transcribed": 5,
+      "dai_vendors": [
+        "Omny / Triton Digital"
+      ],
+      "tracker_vendors": [],
+      "hop_count_max": 3,
+      "dynamic_splice_confirmed": false,
+      "ads_txt_found": false,
+      "ads_verified_count": 2,
+      "high_harm_count": 0,
+      "last_pulled_utc": "2026-12-29T01:21:21Z",
+      "status": "audited"
+    },
+    {
       "show_id": "apple:1504895463",
       "apple_chart_rank": 17,
       "name": "Terrestrials",
@@ -69586,28 +69871,6 @@
       "ads_verified_count": 2,
       "high_harm_count": 0,
       "last_pulled_utc": "2026-12-19T03:52:20Z",
-      "status": "audited"
-    },
-    {
-      "show_id": "apple:1846261845",
-      "apple_chart_rank": 167,
-      "name": "The Bible Recap Kids",
-      "artist": "The Bible Recap",
-      "audience_tier": "direct_kids",
-      "primary_genre": "Kids & Family",
-      "feed_host": "feed.podbean.com",
-      "pulls_count": 4,
-      "episodes_transcribed": 4,
-      "dai_vendors": [
-        "Podbean"
-      ],
-      "tracker_vendors": [],
-      "hop_count_max": 2,
-      "dynamic_splice_confirmed": false,
-      "ads_txt_found": false,
-      "ads_verified_count": 2,
-      "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-27T07:22:51Z",
       "status": "audited"
     },
     {
@@ -70106,28 +70369,6 @@
       "ads_verified_count": 1,
       "high_harm_count": 0,
       "last_pulled_utc": "2026-12-24T01:23:31Z",
-      "status": "audited"
-    },
-    {
-      "show_id": "apple:290803395",
-      "apple_chart_rank": 15,
-      "name": "Focus on the Family with Jim Daly",
-      "artist": "Focus on the Family",
-      "audience_tier": "family_co_listen",
-      "primary_genre": "Parenting",
-      "feed_host": "www.omnycontent.com",
-      "pulls_count": 4,
-      "episodes_transcribed": 4,
-      "dai_vendors": [
-        "Omny / Triton Digital"
-      ],
-      "tracker_vendors": [],
-      "hop_count_max": 3,
-      "dynamic_splice_confirmed": false,
-      "ads_txt_found": false,
-      "ads_verified_count": 1,
-      "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-27T07:22:41Z",
       "status": "audited"
     },
     {
@@ -74654,9 +74895,9 @@
     "scope_note": "KidAdLens audits ranked US Kids & Family podcasts as a strictly isolated third measurement plane. Episodes are pulled over Colorado residential egress, tracing every HTTP redirect hop, DAI server, measurement prefix tracker, and publisher ads.txt file. Audio is transcribed on CPU (Parakeet TDT) and verified on open-weights Dual-GPU models. Nothing here mixes with mobile kids’ app seals or 13+ social captures.",
     "chart_eyebrow": "Podcast Ad-Tech Supply Chain",
     "chart_title": "Dynamic Ad Insertion (DAI) & hosting servers observed across kids’ podcast pulls",
-    "chart_sub": "Share of 1330 Colorado episode pulls routed through each DAI or hosting vendor. 109 episodes showed cryptographic byte differences on immediate paired re-pulls, proving server-side dynamic ad insertion.",
+    "chart_sub": "Share of 1333 Colorado episode pulls routed through each DAI or hosting vendor. 109 episodes showed cryptographic byte differences on immediate paired re-pulls, proving server-side dynamic ad insertion.",
     "chart_footer": "Source: KidAdLens CU Boulder Kids’ Podcasts DAI Audit (Colorado residential egress). Observed HTTP redirect hops & audio pulls only — no individual listener data.",
-    "cards_empty": "No corroborated commercial audio ad clips have cleared the >=2-plane gate across 412 audited shows and 1330 Colorado residential episode pulls (1330 transcribed) yet. DAI vendor chains, redirect hops, and paired dynamic-splice proofs are published in the ledger below.",
+    "cards_empty": "No corroborated commercial audio ad clips have cleared the >=2-plane gate across 412 audited shows and 1333 Colorado residential episode pulls (1333 transcribed) yet. DAI vendor chains, redirect hops, and paired dynamic-splice proofs are published in the ledger below.",
     "zeros_note": "Measured zeros are published explicitly with exact denominators. DAI rotates creatives dynamically across time and geography."
   }
 }
