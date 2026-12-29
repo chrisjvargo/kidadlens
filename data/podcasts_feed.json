@@ -1,7 +1,7 @@
 {
   "schema": "kidadlens-podcasts-feed/1",
   "isolation": "kids_podcasts_dai_only",
-  "generated_utc": "2026-12-28T22:10:29Z",
+  "generated_utc": "2026-12-29T00:10:20Z",
   "summary": {
     "shows_cataloged": 416,
     "direct_kids_shows": 174,
@@ -11,19 +11,19 @@
     "direct_kids_splices_confirmed": 20,
     "family_co_listen_shows": 242,
     "co_listen_shows_audited": 241,
-    "co_listen_ads_verified": 992,
+    "co_listen_ads_verified": 998,
     "co_listen_high_harm_ads": 37,
     "co_listen_splices_confirmed": 58,
     "shows_with_splices": 78,
     "shows_audited": 412,
-    "episodes_pulled": 1321,
-    "episodes_transcribed": 1321,
+    "episodes_pulled": 1330,
+    "episodes_transcribed": 1330,
     "dai_vendors_seen": 23,
     "tracker_vendors_seen": 9,
     "paired_splices_confirmed": 109,
-    "ads_verified": 1221,
+    "ads_verified": 1227,
     "high_harm_ads": 38,
-    "unique_advertisers": 497,
+    "unique_advertisers": 498,
     "high_harm_by_category": {
       "gambling": 18,
       "pharma": 11,
@@ -41,19 +41,19 @@
   "dai_breakdown": [
     {
       "vendor": "Megaphone (Spotify)",
-      "pull_count": 400,
+      "pull_count": 403,
       "show_count": 130,
       "share_pct": 30.3
     },
     {
       "vendor": "Simplecast (SiriusXM)",
-      "pull_count": 201,
+      "pull_count": 202,
       "show_count": 61,
       "share_pct": 15.2
     },
     {
       "vendor": "Anchor / Spotify",
-      "pull_count": 153,
+      "pull_count": 154,
       "show_count": 51,
       "share_pct": 11.6
     },
@@ -61,11 +61,11 @@
       "vendor": "ART19 (Amazon/Wondery)",
       "pull_count": 117,
       "show_count": 36,
-      "share_pct": 8.9
+      "share_pct": 8.8
     },
     {
       "vendor": "Omny / Triton Digital",
-      "pull_count": 88,
+      "pull_count": 89,
       "show_count": 29,
       "share_pct": 6.7
     },
@@ -91,7 +91,7 @@
       "vendor": "Buzzsprout",
       "pull_count": 43,
       "show_count": 12,
-      "share_pct": 3.3
+      "share_pct": 3.2
     },
     {
       "vendor": "PRX / Dovetail",
@@ -115,23 +115,23 @@
   "tracker_breakdown": [
     {
       "tracker": "Podtrac",
-      "pull_count": 544
+      "pull_count": 547
     },
     {
       "tracker": "Podscribe",
-      "pull_count": 467
+      "pull_count": 469
     },
     {
       "tracker": "Magellan AI",
-      "pull_count": 346
+      "pull_count": 347
     },
     {
       "tracker": "Podsights (Spotify)",
-      "pull_count": 251
+      "pull_count": 254
     },
     {
       "tracker": "Swap.fm",
-      "pull_count": 165
+      "pull_count": 166
     },
     {
       "tracker": "Claritas",
@@ -22516,6 +22516,58 @@
       "dynamic_splice_confirmed": false,
       "audio_clip_path": "audio/podcasts/8426d60ac389ca218824de8a135faae718447b8846ccdd8de9d3e63a0c792633.mp3",
       "audio_clip_sha256": "8426d60ac389ca218824de8a135faae718447b8846ccdd8de9d3e63a0c792633",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_6f6e49898c37e4",
+      "observed_utc": "2026-12-28T22:21:26Z",
+      "show_id": "apple:1191011680",
+      "show_name": "Awesome Etiquette",
+      "artist": "The Emily Post Institute",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": 193,
+      "primary_genre": "Kids & Family",
+      "episode_title": "Episode 642 - Thank You Feels Good",
+      "slot": "pre_roll",
+      "start_s": 0,
+      "end_s": 30,
+      "advertiser": "Anthropic (Claude)",
+      "product_or_service": "AI assistant software",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "adult_general",
+      "appropriateness_label": "Adult-Directed Commercial",
+      "promo_code": "",
+      "url_mentioned": "Claude.ai slash span",
+      "confidence": 0.95,
+      "evidence_quote": "Now for a quick message from Anthropic, the team behind Claude.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Podscribe"
+      ],
+      "hop_hosts": [
+        "p.podderapp.com",
+        "pscrb.fm",
+        "traffic.megaphone.fm",
+        "dcs-cached.megaphone.fm"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/570e94a34f3c027045057e9ec001512cd32e8e850d118b5436fad43f70667492.mp3",
+      "audio_clip_sha256": "570e94a34f3c027045057e9ec001512cd32e8e850d118b5436fad43f70667492",
       "audio_clip_duration_s": 30,
       "egress_geo": "Colorado residential"
     },
@@ -64344,6 +64396,275 @@
       "audio_clip_sha256": "54d31a7c62025a83d47b4c81c9d8d0dc3f563dd33cff053c1079a9fca146a2a7",
       "audio_clip_duration_s": 30,
       "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_55f4991aa4fc87",
+      "observed_utc": "2026-12-28T22:21:31Z",
+      "show_id": "apple:75462585",
+      "show_name": "NBC Nightly News with Tom Llamas",
+      "artist": "NBC News",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "Politics",
+      "episode_title": "Sunday, December 27, 2026",
+      "slot": "pre_roll",
+      "start_s": 0,
+      "end_s": 30,
+      "advertiser": "Simon Malls",
+      "product_or_service": "Shopping centers and premium outlets",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "Simon.com",
+      "confidence": 0.95,
+      "evidence_quote": "This season, check everyone off your list at Simon Malls and Premium Outlets.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Simplecast (SiriusXM)"
+      ],
+      "tracker_vendors": [
+        "Podtrac",
+        "Podsights (Spotify)",
+        "Swap.fm"
+      ],
+      "hop_hosts": [
+        "dts.podtrac.com",
+        "pdst.fm",
+        "tracking.swap.fm",
+        "nbcnews.simplecastaudio.com",
+        "nbcnews.simplecastaudio.com"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/a8ec74665710c1242b6281aef343737d004973fc672b333a60164cded94f9f3e.mp3",
+      "audio_clip_sha256": "a8ec74665710c1242b6281aef343737d004973fc672b333a60164cded94f9f3e",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_f50b1d37271167",
+      "observed_utc": "2026-12-28T22:21:34Z",
+      "show_id": "apple:1587763116",
+      "show_name": "Body Bags with Joseph Scott Morgan",
+      "artist": "CrimeOnline and iHeartPodcasts",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "True Crime",
+      "episode_title": "Mom and 5 Kids Die In Fire: Fiance Father Accused of Arson",
+      "slot": "mid_roll",
+      "start_s": 60,
+      "end_s": 90,
+      "advertiser": "TruthPlus",
+      "product_or_service": "Christmas movies streaming service",
+      "ad_type": "dai_commercial",
+      "category": "media_promo",
+      "category_label": "Media & Cross-Promo",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "TruthPlus.tv",
+      "confidence": 0.95,
+      "evidence_quote": "At TruthPlus.tv. TruthPlus, Christmas movies all season long.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip"
+      ],
+      "dai_vendors": [
+        "Omny / Triton Digital"
+      ],
+      "tracker_vendors": [
+        "Podtrac",
+        "Podscribe",
+        "Magellan AI"
+      ],
+      "hop_hosts": [
+        "podtrac.com",
+        "pscrb.fm",
+        "mgln.ai",
+        "traffic.omny.fm",
+        "iheartmedia.mc.tritondigital.com",
+        "28243.mc.tritondigital.com"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/25f927cd0473a04008de5d3ed137cbb02bc61f4384d9d10d9b91b211284f6e11.mp3",
+      "audio_clip_sha256": "25f927cd0473a04008de5d3ed137cbb02bc61f4384d9d10d9b91b211284f6e11",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_b6ed73420ac55b",
+      "observed_utc": "2026-12-28T22:21:34Z",
+      "show_id": "apple:1587763116",
+      "show_name": "Body Bags with Joseph Scott Morgan",
+      "artist": "CrimeOnline and iHeartPodcasts",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "True Crime",
+      "episode_title": "Mom and 5 Kids Die In Fire: Fiance Father Accused of Arson",
+      "slot": "mid_roll",
+      "start_s": 120,
+      "end_s": 150,
+      "advertiser": "NFL Shop",
+      "product_or_service": "Officially licensed NFL gear including jerseys, t-shirts, and headwear",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "nflshop.com",
+      "confidence": 0.95,
+      "evidence_quote": "Pride in style. To shop now, go to nflshop.com.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip"
+      ],
+      "dai_vendors": [
+        "Omny / Triton Digital"
+      ],
+      "tracker_vendors": [
+        "Podtrac",
+        "Podscribe",
+        "Magellan AI"
+      ],
+      "hop_hosts": [
+        "podtrac.com",
+        "pscrb.fm",
+        "mgln.ai",
+        "traffic.omny.fm",
+        "iheartmedia.mc.tritondigital.com",
+        "28243.mc.tritondigital.com"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/93f1d49e0458d70913a605fa7bdc1019272bdba8216e039ebc74365d784131eb.mp3",
+      "audio_clip_sha256": "93f1d49e0458d70913a605fa7bdc1019272bdba8216e039ebc74365d784131eb",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_2813f8bbe4f6b0",
+      "observed_utc": "2026-12-28T22:21:35Z",
+      "show_id": "apple:1303660358",
+      "show_name": "The Fox News Rundown",
+      "artist": "FOX News Podcasts",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "Politics",
+      "episode_title": "How American Churches—and Faith—Are Changing",
+      "slot": "pre_roll",
+      "start_s": 0,
+      "end_s": 30,
+      "advertiser": "Chevron",
+      "product_or_service": "Oil and gas energy production facilities",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "Colorado.chevron.com",
+      "confidence": 0.95,
+      "evidence_quote": "Learn more about what our people do at Colorado.chevron.com.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Podtrac",
+        "Podsights (Spotify)"
+      ],
+      "hop_hosts": [
+        "www.podtrac.com",
+        "pdst.fm",
+        "traffic.megaphone.fm",
+        "dcs-cached.megaphone.fm"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/dde234f65135c66b5c3abb576c503800daffd80c6c3874cbd2f0d44286335a1c.mp3",
+      "audio_clip_sha256": "dde234f65135c66b5c3abb576c503800daffd80c6c3874cbd2f0d44286335a1c",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_8fa098973482d6",
+      "observed_utc": "2026-12-28T22:21:35Z",
+      "show_id": "apple:1303660358",
+      "show_name": "The Fox News Rundown",
+      "artist": "FOX News Podcasts",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "Politics",
+      "episode_title": "How American Churches—and Faith—Are Changing",
+      "slot": "pre_roll",
+      "start_s": 30,
+      "end_s": 60,
+      "advertiser": "Energy Tailgate",
+      "product_or_service": "Podcast series about energy",
+      "ad_type": "dai_commercial",
+      "category": "media_promo",
+      "category_label": "Media & Cross-Promo",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "Fox News dot com",
+      "confidence": 0.95,
+      "evidence_quote": "I'm Tanner Faust and the Energy Tailgate is back with straight talk about the energy our world depends on.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Podtrac",
+        "Podsights (Spotify)"
+      ],
+      "hop_hosts": [
+        "www.podtrac.com",
+        "pdst.fm",
+        "traffic.megaphone.fm",
+        "dcs-cached.megaphone.fm"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/3a86f9a0548a4fc5c47ab4953aadbc0accf81cd80525ba33b8e8ef18de17f0c1.mp3",
+      "audio_clip_sha256": "3a86f9a0548a4fc5c47ab4953aadbc0accf81cd80525ba33b8e8ef18de17f0c1",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
     }
   ],
   "shows_ledger": [
@@ -65494,6 +65815,32 @@
       "status": "audited"
     },
     {
+      "show_id": "apple:1587763116",
+      "apple_chart_rank": null,
+      "name": "Body Bags with Joseph Scott Morgan",
+      "artist": "CrimeOnline and iHeartPodcasts",
+      "audience_tier": "family_co_listen",
+      "primary_genre": "True Crime",
+      "feed_host": "www.omnycontent.com",
+      "pulls_count": 3,
+      "episodes_transcribed": 3,
+      "dai_vendors": [
+        "Omny / Triton Digital"
+      ],
+      "tracker_vendors": [
+        "Podtrac",
+        "Podscribe",
+        "Magellan AI"
+      ],
+      "hop_count_max": 6,
+      "dynamic_splice_confirmed": false,
+      "ads_txt_found": false,
+      "ads_verified_count": 9,
+      "high_harm_count": 0,
+      "last_pulled_utc": "2026-12-28T22:21:34Z",
+      "status": "audited"
+    },
+    {
       "show_id": "apple:1794450472",
       "apple_chart_rank": null,
       "name": "Bulwark Takes",
@@ -66124,32 +66471,6 @@
       "status": "audited"
     },
     {
-      "show_id": "apple:1587763116",
-      "apple_chart_rank": null,
-      "name": "Body Bags with Joseph Scott Morgan",
-      "artist": "CrimeOnline and iHeartPodcasts",
-      "audience_tier": "family_co_listen",
-      "primary_genre": "True Crime",
-      "feed_host": "www.omnycontent.com",
-      "pulls_count": 2,
-      "episodes_transcribed": 2,
-      "dai_vendors": [
-        "Omny / Triton Digital"
-      ],
-      "tracker_vendors": [
-        "Podtrac",
-        "Podscribe",
-        "Magellan AI"
-      ],
-      "hop_count_max": 6,
-      "dynamic_splice_confirmed": false,
-      "ads_txt_found": false,
-      "ads_verified_count": 7,
-      "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-27T06:29:12Z",
-      "status": "audited"
-    },
-    {
       "show_id": "apple:1633301179",
       "apple_chart_rank": null,
       "name": "Countdown with Keith Olbermann",
@@ -66245,6 +66566,31 @@
       "ads_verified_count": 7,
       "high_harm_count": 0,
       "last_pulled_utc": "2026-12-28T16:29:54Z",
+      "status": "audited"
+    },
+    {
+      "show_id": "apple:1303660358",
+      "apple_chart_rank": null,
+      "name": "The Fox News Rundown",
+      "artist": "FOX News Podcasts",
+      "audience_tier": "family_co_listen",
+      "primary_genre": "Politics",
+      "feed_host": "feeds.megaphone.fm",
+      "pulls_count": 5,
+      "episodes_transcribed": 5,
+      "dai_vendors": [
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Podtrac",
+        "Podsights (Spotify)"
+      ],
+      "hop_count_max": 4,
+      "dynamic_splice_confirmed": false,
+      "ads_txt_found": true,
+      "ads_verified_count": 7,
+      "high_harm_count": 0,
+      "last_pulled_utc": "2026-12-28T22:21:35Z",
       "status": "audited"
     },
     {
@@ -66835,6 +67181,32 @@
       "status": "audited"
     },
     {
+      "show_id": "apple:75462585",
+      "apple_chart_rank": null,
+      "name": "NBC Nightly News with Tom Llamas",
+      "artist": "NBC News",
+      "audience_tier": "family_co_listen",
+      "primary_genre": "Politics",
+      "feed_host": "podcastfeeds.nbcnews.com",
+      "pulls_count": 3,
+      "episodes_transcribed": 3,
+      "dai_vendors": [
+        "Simplecast (SiriusXM)"
+      ],
+      "tracker_vendors": [
+        "Podtrac",
+        "Podsights (Spotify)",
+        "Swap.fm"
+      ],
+      "hop_count_max": 5,
+      "dynamic_splice_confirmed": true,
+      "ads_txt_found": true,
+      "ads_verified_count": 5,
+      "high_harm_count": 0,
+      "last_pulled_utc": "2026-12-28T22:21:31Z",
+      "status": "audited"
+    },
+    {
       "show_id": "apple:402050558",
       "apple_chart_rank": null,
       "name": "The David Pakman Show",
@@ -67158,31 +67530,6 @@
       "status": "audited"
     },
     {
-      "show_id": "apple:1303660358",
-      "apple_chart_rank": null,
-      "name": "The Fox News Rundown",
-      "artist": "FOX News Podcasts",
-      "audience_tier": "family_co_listen",
-      "primary_genre": "Politics",
-      "feed_host": "feeds.megaphone.fm",
-      "pulls_count": 4,
-      "episodes_transcribed": 4,
-      "dai_vendors": [
-        "Megaphone (Spotify)"
-      ],
-      "tracker_vendors": [
-        "Podtrac",
-        "Podsights (Spotify)"
-      ],
-      "hop_count_max": 4,
-      "dynamic_splice_confirmed": false,
-      "ads_txt_found": true,
-      "ads_verified_count": 5,
-      "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-28T01:24:06Z",
-      "status": "audited"
-    },
-    {
       "show_id": "apple:6824268626",
       "apple_chart_rank": null,
       "name": "The Gilded Rage",
@@ -67420,32 +67767,6 @@
       "ads_verified_count": 4,
       "high_harm_count": 0,
       "last_pulled_utc": "2026-12-27T16:22:37Z",
-      "status": "audited"
-    },
-    {
-      "show_id": "apple:75462585",
-      "apple_chart_rank": null,
-      "name": "NBC Nightly News with Tom Llamas",
-      "artist": "NBC News",
-      "audience_tier": "family_co_listen",
-      "primary_genre": "Politics",
-      "feed_host": "podcastfeeds.nbcnews.com",
-      "pulls_count": 2,
-      "episodes_transcribed": 2,
-      "dai_vendors": [
-        "Simplecast (SiriusXM)"
-      ],
-      "tracker_vendors": [
-        "Podtrac",
-        "Podsights (Spotify)",
-        "Swap.fm"
-      ],
-      "hop_count_max": 5,
-      "dynamic_splice_confirmed": true,
-      "ads_txt_found": true,
-      "ads_verified_count": 4,
-      "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-27T06:29:51Z",
       "status": "audited"
     },
     {
@@ -67994,6 +68315,30 @@
       "status": "audited"
     },
     {
+      "show_id": "apple:1191011680",
+      "apple_chart_rank": 193,
+      "name": "Awesome Etiquette",
+      "artist": "The Emily Post Institute",
+      "audience_tier": "family_co_listen",
+      "primary_genre": "Kids & Family",
+      "feed_host": "feeds.megaphone.fm",
+      "pulls_count": 3,
+      "episodes_transcribed": 3,
+      "dai_vendors": [
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Podscribe"
+      ],
+      "hop_count_max": 4,
+      "dynamic_splice_confirmed": true,
+      "ads_txt_found": true,
+      "ads_verified_count": 3,
+      "high_harm_count": 0,
+      "last_pulled_utc": "2026-12-28T22:21:26Z",
+      "status": "audited"
+    },
+    {
       "show_id": "apple:1461511691",
       "apple_chart_rank": null,
       "name": "American Nightmares: The Canal Murders",
@@ -68127,8 +68472,8 @@
       "audience_tier": "family_co_listen",
       "primary_genre": "Daily News",
       "feed_host": "feeds.megaphone.fm",
-      "pulls_count": 3,
-      "episodes_transcribed": 3,
+      "pulls_count": 4,
+      "episodes_transcribed": 4,
       "dai_vendors": [
         "Megaphone (Spotify)"
       ],
@@ -68140,7 +68485,7 @@
       "ads_txt_found": true,
       "ads_verified_count": 3,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-28T01:23:17Z",
+      "last_pulled_utc": "2026-12-28T22:21:36Z",
       "status": "audited"
     },
     {
@@ -68497,8 +68842,8 @@
       "audience_tier": "family_co_listen",
       "primary_genre": "News",
       "feed_host": "anchor.fm",
-      "pulls_count": 2,
-      "episodes_transcribed": 2,
+      "pulls_count": 3,
+      "episodes_transcribed": 3,
       "dai_vendors": [
         "Anchor / Spotify",
         "Megaphone (Spotify)"
@@ -68509,7 +68854,7 @@
       "ads_txt_found": false,
       "ads_verified_count": 3,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-27T06:29:40Z",
+      "last_pulled_utc": "2026-12-28T22:22:39Z",
       "status": "audited"
     },
     {
@@ -68906,30 +69251,6 @@
       "ads_verified_count": 2,
       "high_harm_count": 0,
       "last_pulled_utc": "2026-12-25T10:23:10Z",
-      "status": "audited"
-    },
-    {
-      "show_id": "apple:1191011680",
-      "apple_chart_rank": 193,
-      "name": "Awesome Etiquette",
-      "artist": "The Emily Post Institute",
-      "audience_tier": "family_co_listen",
-      "primary_genre": "Kids & Family",
-      "feed_host": "feeds.megaphone.fm",
-      "pulls_count": 2,
-      "episodes_transcribed": 2,
-      "dai_vendors": [
-        "Megaphone (Spotify)"
-      ],
-      "tracker_vendors": [
-        "Podscribe"
-      ],
-      "hop_count_max": 4,
-      "dynamic_splice_confirmed": true,
-      "ads_txt_found": true,
-      "ads_verified_count": 2,
-      "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-27T06:27:26Z",
       "status": "audited"
     },
     {
@@ -73036,8 +73357,8 @@
       "audience_tier": "direct_kids",
       "primary_genre": "Stories for Kids",
       "feed_host": "api-audiodata.babybus.com",
-      "pulls_count": 2,
-      "episodes_transcribed": 2,
+      "pulls_count": 4,
+      "episodes_transcribed": 4,
       "dai_vendors": [],
       "tracker_vendors": [],
       "hop_count_max": 2,
@@ -73045,7 +73366,7 @@
       "ads_txt_found": true,
       "ads_verified_count": 0,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-27T06:25:51Z",
+      "last_pulled_utc": "2026-12-28T22:21:48Z",
       "status": "audited"
     },
     {
@@ -73351,8 +73672,8 @@
       "audience_tier": "family_co_listen",
       "primary_genre": "News Commentary",
       "feed_host": "rss.beehiiv.com",
-      "pulls_count": 2,
-      "episodes_transcribed": 2,
+      "pulls_count": 3,
+      "episodes_transcribed": 3,
       "dai_vendors": [],
       "tracker_vendors": [],
       "hop_count_max": 1,
@@ -73360,7 +73681,7 @@
       "ads_txt_found": false,
       "ads_verified_count": 0,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-27T06:27:55Z",
+      "last_pulled_utc": "2026-12-28T22:21:44Z",
       "status": "audited"
     },
     {
@@ -74333,9 +74654,9 @@
     "scope_note": "KidAdLens audits ranked US Kids & Family podcasts as a strictly isolated third measurement plane. Episodes are pulled over Colorado residential egress, tracing every HTTP redirect hop, DAI server, measurement prefix tracker, and publisher ads.txt file. Audio is transcribed on CPU (Parakeet TDT) and verified on open-weights Dual-GPU models. Nothing here mixes with mobile kids’ app seals or 13+ social captures.",
     "chart_eyebrow": "Podcast Ad-Tech Supply Chain",
     "chart_title": "Dynamic Ad Insertion (DAI) & hosting servers observed across kids’ podcast pulls",
-    "chart_sub": "Share of 1321 Colorado episode pulls routed through each DAI or hosting vendor. 109 episodes showed cryptographic byte differences on immediate paired re-pulls, proving server-side dynamic ad insertion.",
+    "chart_sub": "Share of 1330 Colorado episode pulls routed through each DAI or hosting vendor. 109 episodes showed cryptographic byte differences on immediate paired re-pulls, proving server-side dynamic ad insertion.",
     "chart_footer": "Source: KidAdLens CU Boulder Kids’ Podcasts DAI Audit (Colorado residential egress). Observed HTTP redirect hops & audio pulls only — no individual listener data.",
-    "cards_empty": "No corroborated commercial audio ad clips have cleared the >=2-plane gate across 412 audited shows and 1321 Colorado residential episode pulls (1321 transcribed) yet. DAI vendor chains, redirect hops, and paired dynamic-splice proofs are published in the ledger below.",
+    "cards_empty": "No corroborated commercial audio ad clips have cleared the >=2-plane gate across 412 audited shows and 1330 Colorado residential episode pulls (1330 transcribed) yet. DAI vendor chains, redirect hops, and paired dynamic-splice proofs are published in the ledger below.",
     "zeros_note": "Measured zeros are published explicitly with exact denominators. DAI rotates creatives dynamically across time and geography."
   }
 }

@@ -1,21 +1,21 @@
 {
   "schema": "kidadlens-datasets-manifest/1",
-  "generated_utc": "2026-12-28T22:20:12Z",
+  "generated_utc": "2026-12-29T00:22:50Z",
   "privacy_boundary": "No individual impression data are released. Like Pew Research Center's public-use files, KidAdLens withholds raw impression logs, device traces, and personally identifiable records—publishing only verified aggregate app-, creative-, network-, and auction-level datasets ready for independent replication.",
   "codebook": "datasets/kidadlens_codebook.md",
   "citation_bib": "datasets/kidadlens_citation.bib",
-  "version": "v2026-12-28",
+  "version": "v2026-12-29",
   "license": "CC-BY-4.0",
-  "bibtex": "@misc{vargo_rahman_2026_kidadlens,\n  author       = {Vargo, Christopher J. and Rahman, Md Shahedur},\n  title        = {KidAdLens Public Children's Advertising and COPPA Audit Datasets},\n  howpublished = {University of Colorado Boulder, College of Communication, Media, Design and Information},\n  year         = {2026},\n  version      = {v2026-12-28},\n  license      = {CC-BY-4.0},\n  url          = {https://chrisjvargo.com/kidadlens/datasets/v2026-12-28/},\n  note         = {Snapshot 2026-12-28; CC BY 4.0; aggregate public audit datasets}\n}",
-  "apa_citation": "Vargo, C. J., & Rahman, M. S. (2026). KidAdLens public children's advertising and COPPA audit datasets (v2026-12-28) [Data set]. University of Colorado Boulder, College of Communication, Media, Design and Information. https://chrisjvargo.com/kidadlens/datasets/v2026-12-28/ (CC BY 4.0)",
+  "bibtex": "@misc{vargo_rahman_2026_kidadlens,\n  author       = {Vargo, Christopher J. and Rahman, Md Shahedur},\n  title        = {KidAdLens Public Children's Advertising and COPPA Audit Datasets},\n  howpublished = {University of Colorado Boulder, College of Communication, Media, Design and Information},\n  year         = {2026},\n  version      = {v2026-12-29},\n  license      = {CC-BY-4.0},\n  url          = {https://chrisjvargo.com/kidadlens/datasets/v2026-12-29/},\n  note         = {Snapshot 2026-12-29; CC BY 4.0; aggregate public audit datasets}\n}",
+  "apa_citation": "Vargo, C. J., & Rahman, M. S. (2026). KidAdLens public children's advertising and COPPA audit datasets (v2026-12-29) [Data set]. University of Colorado Boulder, College of Communication, Media, Design and Information. https://chrisjvargo.com/kidadlens/datasets/v2026-12-29/ (CC BY 4.0)",
   "datasets": [
     {
       "id": "kidadlens_verified_findings",
       "title": "Verified Inappropriate Ads in Kids' Games",
       "description": "Every byte-verified gambling, alcohol, cannabis, crypto, loan, and explicit creative caught in child-rated apps, with ad-network chain and measured CPM where disclosed.",
       "unit_of_analysis": "Unique verified creative card (aggregate across apps; no raw impression logs)",
-      "version": "v2026-12-28",
-      "row_count": 616,
+      "version": "v2026-12-29",
+      "row_count": 613,
       "fields": [
         "card_id",
         "known_issue_id",
@@ -40,17 +40,17 @@
       ],
       "csv": "datasets/kidadlens_verified_findings.csv",
       "json": "datasets/kidadlens_verified_findings.json",
-      "csv_bytes": 264186,
-      "json_bytes": 590391,
-      "csv_sha256": "b4590f7999eb545def8df1e2e5d146913208dbdd10854c64db9f23272a52ddf0",
-      "json_sha256": "917debcb2c55b7b3002504b9da0955b366270b8ebb2673c2ec86d65ae1a566fd"
+      "csv_bytes": 261730,
+      "json_bytes": 586354,
+      "csv_sha256": "57fece1e114d9dc47ecbbd3d8df79cc25ad6564dc70c56fedbac4bb98f5d38d4",
+      "json_sha256": "94bc36ed74ef03be72467236fa054628da051dcd84f6809b7f5b5f7ec36fa68f"
     },
     {
       "id": "kidadlens_app_store_scores",
       "title": "Google Play & Apple App Store Kids' App Ecosystem Scorecard",
       "description": "App-level safety, COPPA privacy, SDK density, and creative audit status across our core Colorado-prioritized kids' apps (Google Play & Apple App Store).",
       "unit_of_analysis": "Mobile application (aggregate scores; unscored apps explicitly marked 'unscored')",
-      "version": "v2026-12-28",
+      "version": "v2026-12-29",
       "row_count": 761,
       "fields": [
         "platform",
@@ -82,15 +82,15 @@
       "json": "datasets/kidadlens_app_store_scores.json",
       "csv_bytes": 154212,
       "json_bytes": 663420,
-      "csv_sha256": "0aaee622d07ab8660726eebc95e30a559f0af852f0f18f26b854a02ce4cc5efb",
-      "json_sha256": "7ac75b168d11fc97e73fd1d1db89c35027c9eff41d9cdf93446a1802b260c4aa"
+      "csv_sha256": "1803c78496d4b20a9fe669d6aad31256a9d6b2e3ae7d5b471417b0790a9599d1",
+      "json_sha256": "9f0a544d498269c4611af3d2114361636965707226cbcf0be4974fa688a9adcf"
     },
     {
       "id": "kidadlens_ad_economy_summary",
       "title": "Kids' Mobile Ad Economy — Real Auction CPM Benchmarks",
       "description": "Aggregated winning CPM bids (USD per 1,000 impressions) by ad network, ad format, and child-safety tier, strictly excluding static waterfall floors.",
       "unit_of_analysis": "Network / ad-format aggregate (no individual auction or impression rows)",
-      "version": "v2026-12-28",
+      "version": "v2026-12-29",
       "row_count": 15,
       "fields": [
         "dimension",
@@ -106,14 +106,14 @@
       "csv_bytes": 1036,
       "json_bytes": 4651,
       "csv_sha256": "473229f13ce24dce6c249cf7861122a958f22e339bc5b9c4793615795ffdc57b",
-      "json_sha256": "70de6bd7847c52bbc77d1116e22cd0e773672d605d241f4077669291eba17e9e"
+      "json_sha256": "d6bc64820f8a7d35a8c43deaebe180b01ae6f547080714de3d87c7bda6fe08c4"
     },
     {
       "id": "kidadlens_economy_model_coefficients",
       "title": "Kids' Ad Economy Regression & Within-Target Fixed-Effects Model Coefficients",
       "description": "Unpenalized mobile log(CPM) OLS coefficients (HC3 SEs & 1,000-draw bootstrap 95% CIs) plus fitted within-target fixed-effects log(CPM) estimates (SE, t-stat, p-value, 95% CI, cluster counts) across in-app mobile, kids' web companion, and US web benchmark planes.",
       "unit_of_analysis": "Fitted model parameter row",
-      "version": "v2026-12-28",
+      "version": "v2026-12-29",
       "row_count": 27,
       "fields": [
         "model_id",
@@ -135,16 +135,16 @@
       "json": "datasets/kidadlens_economy_model_coefficients.json",
       "csv_bytes": 8805,
       "json_bytes": 18049,
-      "csv_sha256": "5340fc8a7458b351f41fc95e7de8956dde4a82e1fca4071966b66a78e7833fca",
-      "json_sha256": "5638c0e818b129f18f444a55d090970461c1a9478cff161d9044cb23629961b0"
+      "csv_sha256": "4a6fbe79039bb9578e86b045ae7cf8da5a1f09d7dd27074e569c003574f64d04",
+      "json_sha256": "8ede5d811fb39ae0dbff3be8347b8487802641287ba7ad44ba175e317c3881db"
     },
     {
       "id": "kidadlens_coppa_network_paths",
       "title": "COPPA Child-Safety Signal & Per-Ad Programmatic Supply Paths (IAB schain)",
       "description": "Verified app-to-mediation-to-exchange-to-DSP supply chains for every confirmed inappropriate ad, enriched with IAB app-ads.txt / sellers.json verification, buyer seat IDs, CDN/tracker hosts, and explicit S2S opacity flags (complete=0).",
       "unit_of_analysis": "Unique verified delivery path (aggregate occurrence count; no individual session logs)",
-      "version": "v2026-12-28",
-      "row_count": 2120,
+      "version": "v2026-12-29",
+      "row_count": 2090,
       "fields": [
         "chain_id",
         "known_issue_id",
@@ -176,17 +176,17 @@
       ],
       "csv": "datasets/kidadlens_coppa_network_paths.csv",
       "json": "datasets/kidadlens_coppa_network_paths.json",
-      "csv_bytes": 1888348,
-      "json_bytes": 3433765,
-      "csv_sha256": "4c781e7a16810880d5f55260a927b2bb8a981122255ad0e8e26deeccc8f3c55d",
-      "json_sha256": "fe76376e47a446e378603fa5a0e69cc9c85cd6d875433c757141b1c2f3a58d0e"
+      "csv_bytes": 1862240,
+      "json_bytes": 3385817,
+      "csv_sha256": "5c11d52f288b09252855008395d66383f2647a1c5bf4a5899425cc48abc3fc19",
+      "json_sha256": "8bcd6fc2ff0b70fb45a0cfc60afc4e65558090448ab25d6aea0afe1934f51531"
     },
     {
       "id": "kidadlens_frontier_cpm_signals",
       "title": "Deep Measurement Expansion — Auction CPM by Plane & Child-Flag Posture",
       "description": "Aggregate winning bid CPM statistics separated strictly by measurement plane (In-App Mobile vs Web Companion/Benchmark) and child-flag posture.",
       "unit_of_analysis": "Plane / signal-posture aggregate (no individual bid logs)",
-      "version": "v2026-12-28",
+      "version": "v2026-12-29",
       "row_count": 10,
       "fields": [
         "plane",
@@ -200,17 +200,17 @@
       ],
       "csv": "datasets/kidadlens_frontier_cpm_signals.csv",
       "json": "datasets/kidadlens_frontier_cpm_signals.json",
-      "csv_bytes": 997,
-      "json_bytes": 3788,
-      "csv_sha256": "01ec82c9b7334bb4c26117190ca5ede8c34e23d985f0a2dc5242acaba581fd3f",
-      "json_sha256": "a6425274c1a1299279860dfd9725d2394303ee73aa120df2b4d8b40170ee2551"
+      "csv_bytes": 1000,
+      "json_bytes": 3791,
+      "csv_sha256": "f9f7034230c6901438c9437d8a8e828903a534c53b6822eeb0c83ae0a3a47b8c",
+      "json_sha256": "29823a5416e9310a5a9e29782ce40a306afd9489c3fcb042bcbf7a8f7a2f1ba4"
     },
     {
       "id": "kidadlens_frontier_consent_rates",
       "title": "Deep Measurement Expansion — Multi-Hop Privacy & Consent Signal Rates",
       "description": "Aggregate distribution of GDPR, TCF v2, Colorado GPP, and US Privacy signal presence across clean, banner-ignoring test runs.",
       "unit_of_analysis": "Plane / signal posture aggregate",
-      "version": "v2026-12-28",
+      "version": "v2026-12-29",
       "row_count": 12,
       "fields": [
         "plane",
@@ -222,15 +222,15 @@
       "json": "datasets/kidadlens_frontier_consent_rates.json",
       "csv_bytes": 512,
       "json_bytes": 2637,
-      "csv_sha256": "a98c0885c4e87e82fbc35f70151c7e06dcf4b9bd904eca80eb012034655b9fa1",
-      "json_sha256": "89dd824b7660ba1f02afc4c23a496235a3da635e41434c2e517bb0930e21eb36"
+      "csv_sha256": "5431c2fb3be02ad87f14cf9441b82adc77bd59717a63b085ad091acd44ec3a85",
+      "json_sha256": "9c41031898db86ef2df41379dd0778bf9c7eb706eefe12d82d39a0b907a6fe4d"
     },
     {
       "id": "kidadlens_frontier_colorado_gpc",
       "title": "Deep Measurement Expansion — Colorado Universal Opt-Out (GPC) A/B Panel",
       "description": "Matched clean-room browser comparisons (Sec-GPC off vs. on) from Colorado across kids' companion sites and US ad-supported benchmark domains.",
       "unit_of_analysis": "Domain-level paired A/B aggregate (no cookies or IDs published)",
-      "version": "v2026-12-28",
+      "version": "v2026-12-29",
       "row_count": 471,
       "fields": [
         "plane",
@@ -246,17 +246,17 @@
       ],
       "csv": "datasets/kidadlens_frontier_colorado_gpc.csv",
       "json": "datasets/kidadlens_frontier_colorado_gpc.json",
-      "csv_bytes": 53435,
-      "json_bytes": 190401,
-      "csv_sha256": "115a5044c7f23baa17245feb0115277ee9de46c8f6b7505265869a2ee0469db9",
-      "json_sha256": "25ae73335866556c25aa604c6222157c26a7a11a28b63421c8069807ef7e4a77"
+      "csv_bytes": 53434,
+      "json_bytes": 190400,
+      "csv_sha256": "17888f6370dbde7f33c6b01ca6140e55f9551956ac9961828dae2bf6e42a6f1d",
+      "json_sha256": "738aba780986ca0a7bd02707379be06dbc4f418b251fc771408eb9219af6ba3e"
     },
     {
       "id": "kidadlens_frontier_identity_assertions",
       "title": "Deep Measurement Expansion — Unauthenticated Identity Assertions (AdCOM atype / mm)",
       "description": "Aggregate counts of identifier types (device vs. person-level atype=3) and match-method declarations (authenticated vs. inferred) sent for never-logged-in probes.",
       "unit_of_analysis": "Plane / AdCOM code aggregate (zero raw or hashed IDs released)",
-      "version": "v2026-12-28",
+      "version": "v2026-12-29",
       "row_count": 30,
       "fields": [
         "plane",
@@ -271,15 +271,15 @@
       "json": "datasets/kidadlens_frontier_identity_assertions.json",
       "csv_bytes": 2710,
       "json_bytes": 8852,
-      "csv_sha256": "2c458daff0343ad4224614d60f5b5d5b2be21c009048bd57d8102a4d1be5ba25",
-      "json_sha256": "4ec9bb0c3265dde7632958e5263ec7a95903ec1dee620ee1e01573a729871c27"
+      "csv_sha256": "685a226593036bb1ace35e2d2a5cd6d6b2097e130e06cf3fb1510afff997b45b",
+      "json_sha256": "d2aefe4d719336fb6984bdf63dd370c4c3049475f1a2da8d90abfcd08e2a0461"
     },
     {
       "id": "kidadlens_frontier_adtech_asns",
       "title": "Deep Measurement Expansion — Ad-Tech Server Infrastructure (ASN & Country)",
       "description": "Aggregate counts of remote ad-tech and CDN server networks (ASN and country) observed during clean-room Colorado web sweeps, resolved 100% offline via local GeoLite2 and IP2Location LITE databases (zero IPs released).",
       "unit_of_analysis": "Plane / ASN aggregate (zero raw IPs or session rows)",
-      "version": "v2026-12-28",
+      "version": "v2026-12-29",
       "row_count": 100,
       "fields": [
         "plane",
@@ -294,15 +294,15 @@
       "json": "datasets/kidadlens_frontier_adtech_asns.json",
       "csv_bytes": 8498,
       "json_bytes": 28223,
-      "csv_sha256": "573b70ddbfcf2827373034b0f9d35121538ce8f09ae4b10045b052c515d0e4c0",
-      "json_sha256": "ac48d6dd2e7eeecb64cb1de5905a60be053c4d72ba2ea4ba1b89849c02a73e0c"
+      "csv_sha256": "a440b4a73946564ebcf537505973a73ec99cc6451199627b5885d357a4df9bac",
+      "json_sha256": "c8467dbc8f5c3de25442d11dd607691529e51c9140da2f3f9b54fa2ec173ed27"
     },
     {
       "id": "kidadlens_frontier_deceptive_ux",
       "title": "Deep Measurement Expansion — Deceptive Ad UX, Pop-Under & Layering Telemetry",
       "description": "Aggregate counts of pop-unders, tab-unders, ad-frame stacking, invisible click shields, deceptive close controls, and background SDK ad-refresh timers, strictly separated by measurement plane and verification tier.",
       "unit_of_analysis": "Plane / evidence-tier / UX-pattern / SDK aggregate (zero individual impression logs)",
-      "version": "v2026-12-28",
+      "version": "v2026-12-29",
       "row_count": 37,
       "fields": [
         "plane",
@@ -319,15 +319,15 @@
       "json": "datasets/kidadlens_frontier_deceptive_ux.json",
       "csv_bytes": 6554,
       "json_bytes": 15829,
-      "csv_sha256": "179943eee27a83152e324fc81d5807b9b7ed8334bb3270d7ebb5ba23ed4139d8",
-      "json_sha256": "e871cf0a8bb4925e9fc2b2d6be22726f95dd00fbe7c157dbcf76e59c58287ac0"
+      "csv_sha256": "6e68f57dc695179bed7fd7e0999ca357818361ad350f231724fb324505b4de3c",
+      "json_sha256": "3b99d791ea07dc0db05795392418c7ef2bf9adc6a4909256750d47cbffccf8fa"
     },
     {
       "id": "kidadlens_podcast_dai_ledger",
       "title": "Kids' Podcasts Dynamic Ad Insertion (DAI) Ledger",
       "description": "Show-level DAI vendors, HTTP redirect hop counts, paired dynamic-splice proofs, publisher ads.txt checks, and corroborated ad counts across ranked US Kids & Family podcasts.",
       "unit_of_analysis": "Ranked US Kids & Family podcast show (isolated third measurement plane; Colorado residential egress)",
-      "version": "v2026-12-28",
+      "version": "v2026-12-29",
       "row_count": 416,
       "fields": [
         "apple_chart_rank",
@@ -352,15 +352,15 @@
       "json": "datasets/kidadlens_podcast_dai_ledger.json",
       "csv_bytes": 79446,
       "json_bytes": 265799,
-      "csv_sha256": "b7a27a6e10880f57dc249252e9d013a8f54ee501644b25c0b83bd4b3a52e680a",
-      "json_sha256": "0f11414e7a800fc072ab9c960aeabfbab60de6d22fb4d5df2c7eedfdcc8a6d9c"
+      "csv_sha256": "f605b88b3ffc22d12f1207ca01fb2d22bbe0797e4c2ba821d3c5045ab039451d",
+      "json_sha256": "805122a7b4514386aa7a41224cf1fa18e2f3f49c57e07ff912033b526beea8fa"
     },
     {
       "id": "kidadlens_social_observations",
       "title": "13+ Social Platform Lab Observations (Instagram & TikTok)",
       "description": "Platform-level lab capture sessions, network flows scanned, Dual-GPU VLM frames screened, verified ad counts, and static COPPA code findings (strictly isolated adult research persona).",
       "unit_of_analysis": "13+ social platform aggregate summary (never mixed with mobile kids' app seals)",
-      "version": "v2026-12-28",
+      "version": "v2026-12-29",
       "row_count": 2,
       "fields": [
         "platform",
@@ -378,16 +378,16 @@
       "json": "datasets/kidadlens_social_observations.json",
       "csv_bytes": 344,
       "json_bytes": 1737,
-      "csv_sha256": "2b6121c54dd3af7184c3c01d237b4d1aaf4fb04d85f99a83d6edc82788e87c0b",
-      "json_sha256": "496f574900200b0b9753404532c66bba45818b4db950a321d249705f88caea66"
+      "csv_sha256": "37c5526175b11037f473cc161c75e986e70856744e2f632179eba58a1a3b7c53",
+      "json_sha256": "9b2528501d6dad8214227ec413c924ec4242d12f541caa793f2cc6bd150ffa5d"
     },
     {
       "id": "kidadlens_podcast_ad_clips",
       "title": "Kids' & Family Podcasts — Verified Audio Ad Clips",
       "description": "Flat clip-level table of corroborated podcast audio ads stratified strictly by audience_tier (direct_kids vs family_co_listen).",
       "unit_of_analysis": "Corroborated podcast audio ad clip (isolated audio plane)",
-      "version": "v2026-12-28",
-      "row_count": 1221,
+      "version": "v2026-12-29",
+      "row_count": 1227,
       "fields": [
         "card_id",
         "observed_utc",
@@ -407,17 +407,17 @@
       ],
       "csv": "datasets/kidadlens_podcast_ad_clips.csv",
       "json": "datasets/kidadlens_podcast_ad_clips.json",
-      "csv_bytes": 364242,
-      "json_bytes": 817429,
-      "csv_sha256": "2b31bd7282ea48df93b508dc385084afd5f754a1010e588df7ef94ea81e4e5e4",
-      "json_sha256": "9fa74ef7a7f3d5afc92387b886aa42936d4cca8ca20146dca651a5c04add2a06"
+      "csv_bytes": 365979,
+      "json_bytes": 821390,
+      "csv_sha256": "0a5e28755d2a36e4f89481bca1bc5d13114f205b39dff9f44ccba4df09333c2d",
+      "json_sha256": "b56bdb514d3af466fabb473fbccc030537c26a6d12bf8ba1103f1fe8d3649ca1"
     },
     {
       "id": "kidadlens_social_ad_cards",
       "title": "13+ Social Platform Lab Observations — Ad Cards & Static Code Findings",
       "description": "Flat row-level table of unique verified 13+ social research-account ad placements and static APK COPPA code findings (never mixed with kids' app seals).",
       "unit_of_analysis": "Unique observed 13+ social ad placement or static APK code finding",
-      "version": "v2026-12-28",
+      "version": "v2026-12-29",
       "row_count": 38,
       "fields": [
         "record_type",
@@ -436,10 +436,10 @@
       "csv_bytes": 7876,
       "json_bytes": 18102,
       "csv_sha256": "130f1e66a44116107cb39abe5949cd9535177ae6fb5d42e338b850f238582cf7",
-      "json_sha256": "997a80aab3760046f9cad28958b185594d6613214508d2fee4ea3540ed6b5fe3"
+      "json_sha256": "8b4cfd12767a1cf1aee7df266320268c80f8ced7c7f8445f9c2d88194371daa3"
     }
   ],
-  "archive_url": "https://chrisjvargo.com/kidadlens/datasets/v2026-12-28/",
+  "archive_url": "https://chrisjvargo.com/kidadlens/datasets/v2026-12-29/",
   "changelog": "datasets/CHANGELOG.md",
   "replication_script": "datasets/REPLICATION.md",
   "doi_status": "Persistent dated snapshot hosted at archive_url; Zenodo archival DOI planned at v1.0 release.",
