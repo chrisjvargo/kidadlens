@@ -1,12 +1,12 @@
 {
   "schema": "kidadlens-podcasts-feed/1",
   "isolation": "kids_podcasts_dai_only",
-  "generated_utc": "2026-12-30T19:10:31Z",
+  "generated_utc": "2026-12-30T20:10:31Z",
   "summary": {
     "shows_cataloged": 416,
     "direct_kids_shows": 174,
     "direct_kids_shows_audited": 171,
-    "direct_kids_ads_verified": 247,
+    "direct_kids_ads_verified": 248,
     "direct_kids_high_harm_ads": 4,
     "direct_kids_splices_confirmed": 25,
     "family_co_listen_shows": 242,
@@ -16,12 +16,12 @@
     "co_listen_splices_confirmed": 70,
     "shows_with_splices": 95,
     "shows_audited": 413,
-    "episodes_pulled": 1556,
-    "episodes_transcribed": 1556,
+    "episodes_pulled": 1560,
+    "episodes_transcribed": 1560,
     "dai_vendors_seen": 23,
     "tracker_vendors_seen": 9,
     "paired_splices_confirmed": 160,
-    "ads_verified": 1446,
+    "ads_verified": 1447,
     "high_harm_ads": 53,
     "unique_advertisers": 569,
     "high_harm_by_category": {
@@ -32,7 +32,7 @@
       "mature": 2
     },
     "direct_kids_by_tier": {
-      "child_or_family": 182,
+      "child_or_family": 183,
       "routine_adult": 61,
       "high_harm_adult": 4
     },
@@ -43,31 +43,31 @@
       "vendor": "Megaphone (Spotify)",
       "pull_count": 467,
       "show_count": 130,
-      "share_pct": 30.0
+      "share_pct": 29.9
     },
     {
       "vendor": "Simplecast (SiriusXM)",
-      "pull_count": 239,
+      "pull_count": 240,
       "show_count": 61,
       "share_pct": 15.4
     },
     {
       "vendor": "Anchor / Spotify",
-      "pull_count": 184,
+      "pull_count": 186,
       "show_count": 51,
-      "share_pct": 11.8
+      "share_pct": 11.9
     },
     {
       "vendor": "ART19 (Amazon/Wondery)",
       "pull_count": 127,
       "show_count": 36,
-      "share_pct": 8.2
+      "share_pct": 8.1
     },
     {
       "vendor": "Omny / Triton Digital",
-      "pull_count": 111,
+      "pull_count": 112,
       "show_count": 29,
-      "share_pct": 7.1
+      "share_pct": 7.2
     },
     {
       "vendor": "Libsyn / AdvertiseCast",
@@ -119,7 +119,7 @@
     },
     {
       "tracker": "Podscribe",
-      "pull_count": 560
+      "pull_count": 561
     },
     {
       "tracker": "Magellan AI",
@@ -135,7 +135,7 @@
     },
     {
       "tracker": "Claritas",
-      "pull_count": 117
+      "pull_count": 118
     },
     {
       "tracker": "OP3",
@@ -76351,6 +76351,52 @@
       "audio_clip_sha256": "e46d55949855e99765bc3e199c4c8d3340e70c79dee868fd25ccf33aac5c0894",
       "audio_clip_duration_s": 30,
       "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_abda0267fc9f3e",
+      "observed_utc": "2026-12-30T19:20:45Z",
+      "show_id": "apple:1846261845",
+      "show_name": "The Bible Recap Kids",
+      "artist": "The Bible Recap",
+      "audience_tier": "direct_kids",
+      "apple_chart_rank": 167,
+      "primary_genre": "Kids & Family",
+      "episode_title": "Day 364 (Revelation 12-18)",
+      "slot": "post_roll",
+      "start_s": 213,
+      "end_s": 243,
+      "advertiser": "Dwell",
+      "product_or_service": "Bible audio subscription service",
+      "ad_type": "host_read_sponsor",
+      "category": "media_promo",
+      "category_label": "Media & Cross-Promo",
+      "child_appropriateness": "child_directed",
+      "appropriateness_label": "Child-Directed",
+      "promo_code": "",
+      "url_mentioned": "Dwell Bible.com forward slash TBR Kids",
+      "confidence": 0.95,
+      "evidence_quote": "save 25% on a one-year subscription or 50% off Dwell for Life",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip"
+      ],
+      "dai_vendors": [
+        "Podbean"
+      ],
+      "tracker_vendors": [],
+      "hop_hosts": [
+        "mcdn.podbean.com",
+        "s372.podbean.com"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/2aa554f53951c6cae7395c6a191f9054c0657342743d0930ef2964e1935f0a90.mp3",
+      "audio_clip_sha256": "2aa554f53951c6cae7395c6a191f9054c0657342743d0930ef2964e1935f0a90",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
     }
   ],
   "shows_ledger": [
@@ -79013,6 +79059,28 @@
       "status": "audited"
     },
     {
+      "show_id": "apple:1846261845",
+      "apple_chart_rank": 167,
+      "name": "The Bible Recap Kids",
+      "artist": "The Bible Recap",
+      "audience_tier": "direct_kids",
+      "primary_genre": "Kids & Family",
+      "feed_host": "feed.podbean.com",
+      "pulls_count": 7,
+      "episodes_transcribed": 7,
+      "dai_vendors": [
+        "Podbean"
+      ],
+      "tracker_vendors": [],
+      "hop_count_max": 2,
+      "dynamic_splice_confirmed": false,
+      "ads_txt_found": false,
+      "ads_verified_count": 6,
+      "high_harm_count": 0,
+      "last_pulled_utc": "2026-12-30T19:20:45Z",
+      "status": "audited"
+    },
+    {
       "show_id": "apple:987967575",
       "apple_chart_rank": null,
       "name": "20/20",
@@ -79308,28 +79376,6 @@
       "ads_verified_count": 5,
       "high_harm_count": 0,
       "last_pulled_utc": "2026-12-19T03:49:55Z",
-      "status": "audited"
-    },
-    {
-      "show_id": "apple:1846261845",
-      "apple_chart_rank": 167,
-      "name": "The Bible Recap Kids",
-      "artist": "The Bible Recap",
-      "audience_tier": "direct_kids",
-      "primary_genre": "Kids & Family",
-      "feed_host": "feed.podbean.com",
-      "pulls_count": 6,
-      "episodes_transcribed": 6,
-      "dai_vendors": [
-        "Podbean"
-      ],
-      "tracker_vendors": [],
-      "hop_count_max": 2,
-      "dynamic_splice_confirmed": false,
-      "ads_txt_found": false,
-      "ads_verified_count": 5,
-      "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-29T22:21:25Z",
       "status": "audited"
     },
     {
@@ -81212,8 +81258,8 @@
       "audience_tier": "family_co_listen",
       "primary_genre": "Parenting",
       "feed_host": "www.omnycontent.com",
-      "pulls_count": 5,
-      "episodes_transcribed": 5,
+      "pulls_count": 6,
+      "episodes_transcribed": 6,
       "dai_vendors": [
         "Omny / Triton Digital"
       ],
@@ -81223,7 +81269,7 @@
       "ads_txt_found": false,
       "ads_verified_count": 2,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-29T01:21:21Z",
+      "last_pulled_utc": "2026-12-30T19:22:37Z",
       "status": "audited"
     },
     {
@@ -81973,8 +82019,8 @@
       "audience_tier": "family_co_listen",
       "primary_genre": "Parenting",
       "feed_host": "feeds.simplecast.com",
-      "pulls_count": 2,
-      "episodes_transcribed": 2,
+      "pulls_count": 3,
+      "episodes_transcribed": 3,
       "dai_vendors": [
         "Simplecast (SiriusXM)",
         "Anchor / Spotify"
@@ -81988,7 +82034,7 @@
       "ads_txt_found": false,
       "ads_verified_count": 1,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-27T07:21:16Z",
+      "last_pulled_utc": "2026-12-30T19:22:28Z",
       "status": "audited"
     },
     {
@@ -84166,8 +84212,8 @@
       "audience_tier": "direct_kids",
       "primary_genre": "Stories for Kids",
       "feed_host": "anchor.fm",
-      "pulls_count": 2,
-      "episodes_transcribed": 2,
+      "pulls_count": 3,
+      "episodes_transcribed": 3,
       "dai_vendors": [
         "Anchor / Spotify"
       ],
@@ -84177,7 +84223,7 @@
       "ads_txt_found": false,
       "ads_verified_count": 0,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-18T22:15:09Z",
+      "last_pulled_utc": "2026-12-30T19:20:44Z",
       "status": "audited"
     },
     {
@@ -86345,9 +86391,9 @@
     "scope_note": "KidAdLens audits ranked US Kids & Family podcasts as a strictly isolated third measurement plane. Episodes are pulled over Colorado residential egress, tracing every HTTP redirect hop, DAI server, measurement prefix tracker, and publisher ads.txt file. Audio is transcribed on CPU (Parakeet TDT) and verified on open-weights Dual-GPU models. Nothing here mixes with mobile kids’ app seals or 13+ social captures.",
     "chart_eyebrow": "Podcast Ad-Tech Supply Chain",
     "chart_title": "Dynamic Ad Insertion (DAI) & hosting servers observed across kids’ podcast pulls",
-    "chart_sub": "Share of 1556 Colorado episode pulls routed through each DAI or hosting vendor. 160 episodes showed cryptographic byte differences on immediate paired re-pulls, proving server-side dynamic ad insertion.",
+    "chart_sub": "Share of 1560 Colorado episode pulls routed through each DAI or hosting vendor. 160 episodes showed cryptographic byte differences on immediate paired re-pulls, proving server-side dynamic ad insertion.",
     "chart_footer": "Source: KidAdLens CU Boulder Kids’ Podcasts DAI Audit (Colorado residential egress). Observed HTTP redirect hops & audio pulls only — no individual listener data.",
-    "cards_empty": "No corroborated commercial audio ad clips have cleared the >=2-plane gate across 413 audited shows and 1556 Colorado residential episode pulls (1556 transcribed) yet. DAI vendor chains, redirect hops, and paired dynamic-splice proofs are published in the ledger below.",
+    "cards_empty": "No corroborated commercial audio ad clips have cleared the >=2-plane gate across 413 audited shows and 1560 Colorado residential episode pulls (1560 transcribed) yet. DAI vendor chains, redirect hops, and paired dynamic-splice proofs are published in the ledger below.",
     "zeros_note": "Measured zeros are published explicitly with exact denominators. DAI rotates creatives dynamically across time and geography."
   }
 }
