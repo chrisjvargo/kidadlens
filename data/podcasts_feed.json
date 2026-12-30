@@ -1,7 +1,7 @@
 {
   "schema": "kidadlens-podcasts-feed/1",
   "isolation": "kids_podcasts_dai_only",
-  "generated_utc": "2026-12-30T16:42:20Z",
+  "generated_utc": "2026-12-30T18:40:16Z",
   "summary": {
     "shows_cataloged": 416,
     "direct_kids_shows": 174,
@@ -11,7 +11,7 @@
     "direct_kids_splices_confirmed": 25,
     "family_co_listen_shows": 242,
     "co_listen_shows_audited": 242,
-    "co_listen_ads_verified": 1198,
+    "co_listen_ads_verified": 1199,
     "co_listen_high_harm_ads": 49,
     "co_listen_splices_confirmed": 70,
     "shows_with_splices": 95,
@@ -21,7 +21,7 @@
     "dai_vendors_seen": 23,
     "tracker_vendors_seen": 9,
     "paired_splices_confirmed": 160,
-    "ads_verified": 1445,
+    "ads_verified": 1446,
     "high_harm_ads": 53,
     "unique_advertisers": 569,
     "high_harm_by_category": {
@@ -76302,6 +76302,55 @@
       "audio_clip_sha256": "95e0cf293f00b2bb18d614b1571d764a8b1b607de86bfc70ab9ec5624b4a4059",
       "audio_clip_duration_s": 30,
       "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_23316081d546f2",
+      "observed_utc": "2026-12-30T16:25:12Z",
+      "show_id": "apple:1547404042",
+      "show_name": "The Times of Israel Daily Briefing",
+      "artist": "The Times of Israel",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "News",
+      "episode_title": "From Vance to Democrats, Israel’s new government engages with Washington",
+      "slot": "mid_roll",
+      "start_s": 60,
+      "end_s": 90,
+      "advertiser": "TenGov",
+      "product_or_service": "Charitable organization providing practical help to vulnerable families in Israel",
+      "ad_type": "host_read_sponsor",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "",
+      "confidence": 0.95,
+      "evidence_quote": "Every day TenGov works with social workers and trusted community partners across Israel to provide practical help to vulnerable.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Omny / Triton Digital"
+      ],
+      "tracker_vendors": [],
+      "hop_hosts": [
+        "traffic.omny.fm",
+        "omny-us.pdn.tritondigital.com",
+        "omny-us.pdn.tritondigital.com"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/e46d55949855e99765bc3e199c4c8d3340e70c79dee868fd25ccf33aac5c0894.mp3",
+      "audio_clip_sha256": "e46d55949855e99765bc3e199c4c8d3340e70c79dee868fd25ccf33aac5c0894",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
     }
   ],
   "shows_ledger": [
@@ -78129,6 +78178,28 @@
       "status": "audited"
     },
     {
+      "show_id": "apple:1547404042",
+      "apple_chart_rank": null,
+      "name": "The Times of Israel Daily Briefing",
+      "artist": "The Times of Israel",
+      "audience_tier": "family_co_listen",
+      "primary_genre": "News",
+      "feed_host": "www.omnycontent.com",
+      "pulls_count": 5,
+      "episodes_transcribed": 5,
+      "dai_vendors": [
+        "Omny / Triton Digital"
+      ],
+      "tracker_vendors": [],
+      "hop_count_max": 3,
+      "dynamic_splice_confirmed": false,
+      "ads_txt_found": true,
+      "ads_verified_count": 9,
+      "high_harm_count": 0,
+      "last_pulled_utc": "2026-12-30T16:25:12Z",
+      "status": "audited"
+    },
+    {
       "show_id": "apple:948976028",
       "apple_chart_rank": 24,
       "name": "Stories Podcast: A Bedtime Show for Kids of All Ages",
@@ -78406,28 +78477,6 @@
       "ads_verified_count": 8,
       "high_harm_count": 0,
       "last_pulled_utc": "2026-12-30T10:27:08Z",
-      "status": "audited"
-    },
-    {
-      "show_id": "apple:1547404042",
-      "apple_chart_rank": null,
-      "name": "The Times of Israel Daily Briefing",
-      "artist": "The Times of Israel",
-      "audience_tier": "family_co_listen",
-      "primary_genre": "News",
-      "feed_host": "www.omnycontent.com",
-      "pulls_count": 5,
-      "episodes_transcribed": 5,
-      "dai_vendors": [
-        "Omny / Triton Digital"
-      ],
-      "tracker_vendors": [],
-      "hop_count_max": 3,
-      "dynamic_splice_confirmed": false,
-      "ads_txt_found": true,
-      "ads_verified_count": 8,
-      "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-30T16:25:12Z",
       "status": "audited"
     },
     {
