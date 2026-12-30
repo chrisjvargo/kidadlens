@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-known-issues/1",
-  "generated_utc": "2026-12-30T08:50:24Z",
+  "generated_utc": "2026-12-30T10:52:08Z",
   "public_base_url": "https://chrisjvargo.com/kidadlens",
   "source_schemas": {
     "vendor_forensics": "kidadlens-vendor-forensics-public/1",
@@ -43606,7 +43606,7 @@
       "scope": "deep_frontier_lakehouse_telemetry",
       "scope_label": "Deep Frontier Lakehouse · Identity, CPA GPC & Dark-Pattern UX",
       "title": "Inside the Shadow Ad Stack: Fake Identity IDs, Ignored Opt-Outs, and Dark Patterns",
-      "short_summary": "Across 8,277,351 network transactions (121,591 probes, keeping mobile in-app strictly separate from web), KidAdLens measured 61,132 unauthenticated person-level EIDs, 166 of 471 paired sites ignoring Colorado Privacy Act GPC opt-outs, 4,989 stacked in-app ad frames, and 293,434 offshore transactions across 47 countries.",
+      "short_summary": "Across 8,277,351 network transactions (121,865 probes, keeping mobile in-app strictly separate from web), KidAdLens measured 61,132 unauthenticated person-level EIDs, 166 of 471 paired sites ignoring Colorado Privacy Act GPC opt-outs, 4,995 stacked in-app ad frames, and 293,434 offshore transactions across 47 countries.",
       "primary_vendor": "Shadow Identity Graph (Optable/MediaWallah/UID2) · AdTech SDKs",
       "buyer_dsps": [
         "yahoo.com",
@@ -43709,10 +43709,10 @@
         }
       ],
       "key_metrics": {
-        "lakehouse_transactions": "8,277,351 across 121,591 scans",
+        "lakehouse_transactions": "8,277,351 across 121,865 scans",
         "person_level_eids": "61,132 hits (45,142 inferred mm=5)",
         "colorado_gpc_defiance": "166/471 ignored (Wilcoxon p < 1e-10)",
-        "in_app_stacked_ads": "4,989 verified frames · 2,859 close-button audits",
+        "in_app_stacked_ads": "4,995 verified frames · 2,859 close-button audits",
         "offshore_transactions": "293,434 (3.55%) across 47 countries"
       },
       "card_count": 12,
