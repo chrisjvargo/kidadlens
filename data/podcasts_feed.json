@@ -1,7 +1,7 @@
 {
   "schema": "kidadlens-podcasts-feed/1",
   "isolation": "kids_podcasts_dai_only",
-  "generated_utc": "2026-12-30T04:43:01Z",
+  "generated_utc": "2026-12-30T06:40:13Z",
   "summary": {
     "shows_cataloged": 416,
     "direct_kids_shows": 174,
@@ -11,7 +11,7 @@
     "direct_kids_splices_confirmed": 20,
     "family_co_listen_shows": 242,
     "co_listen_shows_audited": 242,
-    "co_listen_ads_verified": 1168,
+    "co_listen_ads_verified": 1169,
     "co_listen_high_harm_ads": 46,
     "co_listen_splices_confirmed": 66,
     "shows_with_splices": 86,
@@ -21,7 +21,7 @@
     "dai_vendors_seen": 23,
     "tracker_vendors_seen": 9,
     "paired_splices_confirmed": 144,
-    "ads_verified": 1406,
+    "ads_verified": 1407,
     "high_harm_ads": 50,
     "unique_advertisers": 555,
     "high_harm_by_category": {
@@ -25752,6 +25752,63 @@
       "dynamic_splice_confirmed": false,
       "audio_clip_path": "audio/podcasts/7c47025a3b1df1c34f992fe822df9ab023479df91e675a6af2a7684ff2bf7c8b.mp3",
       "audio_clip_sha256": "7c47025a3b1df1c34f992fe822df9ab023479df91e675a6af2a7684ff2bf7c8b",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_b40f1fa129720a",
+      "observed_utc": "2026-12-30T04:30:12Z",
+      "show_id": "apple:1513765512",
+      "show_name": "The Prosecutors",
+      "artist": "PodcastOne",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "True Crime",
+      "episode_title": "409. A Holly Jolly Christmas Party",
+      "slot": "pre_roll",
+      "start_s": 30,
+      "end_s": 60,
+      "advertiser": "Autodesk",
+      "product_or_service": "Autodesk Revit",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "adult_general",
+      "appropriateness_label": "Adult-Directed Commercial",
+      "promo_code": "",
+      "url_mentioned": "Autodesk.com",
+      "confidence": 0.95,
+      "evidence_quote": "Learn more about Revit at Autodesk.com. That's Autodesk.com.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Anchor / Spotify",
+        "ART19 (Amazon/Wondery)"
+      ],
+      "tracker_vendors": [
+        "Podtrac",
+        "Claritas",
+        "Podscribe"
+      ],
+      "hop_hosts": [
+        "dts.podtrac.com",
+        "prfx.byspotify.com",
+        "claritaspod.com",
+        "arttrk.com",
+        "pscrb.fm",
+        "rss.art19.com"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/2a87340c0735aa02415911f89c715f14e13649d02f88af6f4a24704d4398c419.mp3",
+      "audio_clip_sha256": "2a87340c0735aa02415911f89c715f14e13649d02f88af6f4a24704d4398c419",
       "audio_clip_duration_s": 30,
       "egress_geo": "Colorado residential"
     },
@@ -75634,6 +75691,33 @@
       "status": "audited"
     },
     {
+      "show_id": "apple:1513765512",
+      "apple_chart_rank": null,
+      "name": "The Prosecutors",
+      "artist": "PodcastOne",
+      "audience_tier": "family_co_listen",
+      "primary_genre": "True Crime",
+      "feed_host": "rss.pdrl.fm",
+      "pulls_count": 5,
+      "episodes_transcribed": 5,
+      "dai_vendors": [
+        "Anchor / Spotify",
+        "ART19 (Amazon/Wondery)"
+      ],
+      "tracker_vendors": [
+        "Podtrac",
+        "Claritas",
+        "Podscribe"
+      ],
+      "hop_count_max": 8,
+      "dynamic_splice_confirmed": false,
+      "ads_txt_found": true,
+      "ads_verified_count": 10,
+      "high_harm_count": 0,
+      "last_pulled_utc": "2026-12-30T04:30:12Z",
+      "status": "audited"
+    },
+    {
       "show_id": "apple:1603986433",
       "apple_chart_rank": 32,
       "name": "Trivia for Kids",
@@ -75928,33 +76012,6 @@
       "ads_verified_count": 9,
       "high_harm_count": 0,
       "last_pulled_utc": "2026-12-27T13:42:56Z",
-      "status": "audited"
-    },
-    {
-      "show_id": "apple:1513765512",
-      "apple_chart_rank": null,
-      "name": "The Prosecutors",
-      "artist": "PodcastOne",
-      "audience_tier": "family_co_listen",
-      "primary_genre": "True Crime",
-      "feed_host": "rss.pdrl.fm",
-      "pulls_count": 5,
-      "episodes_transcribed": 5,
-      "dai_vendors": [
-        "Anchor / Spotify",
-        "ART19 (Amazon/Wondery)"
-      ],
-      "tracker_vendors": [
-        "Podtrac",
-        "Claritas",
-        "Podscribe"
-      ],
-      "hop_count_max": 8,
-      "dynamic_splice_confirmed": false,
-      "ads_txt_found": true,
-      "ads_verified_count": 9,
-      "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-30T04:30:12Z",
       "status": "audited"
     },
     {
