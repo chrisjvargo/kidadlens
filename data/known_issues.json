@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-known-issues/1",
-  "generated_utc": "2026-12-30T20:18:26Z",
+  "generated_utc": "2026-12-30T22:20:17Z",
   "public_base_url": "https://chrisjvargo.com/kidadlens",
   "source_schemas": {
     "vendor_forensics": "kidadlens-vendor-forensics-public/1",
@@ -5230,6 +5230,8 @@
     "ch:prog_672629738156:com.goodland.slimeart": "KI-001",
     "ch:prog_db00327bec4d:com.crazylabs.acrylic.nails": "KI-001",
     "ch:prog_f601df7e67bf:com.JindoBlu.OfflineGames": "KI-001",
+    "ch:prog_aafb89dbb1eb:com.hp.kpop.parkour.obby3d.escape": "KI-001",
+    "ch:prog_f5ab064e5cb6:com.hp.kpop.parkour.obby3d.escape": "KI-001",
     "ch:prog_430d8f1df456:com.flow.cannon-ball": "KI-001",
     "ch:prog_6013dedb43c7:com.flow.cannon-ball": "KI-001",
     "ch:prog_f25cc003bad7:com.flow.cannon-ball": "KI-001",
@@ -5287,7 +5289,6 @@
     "ch:prog_c7ed46966d57:com.JindoBlu.OfflineGames": "KI-001",
     "ch:prog_c47ff947ee8a:com.robtopx.geometrydashsubzero": "KI-001",
     "ch:prog_aafb89dbb1eb:com.fidgettrading.game": "KI-001",
-    "ch:prog_aafb89dbb1eb:com.hp.kpop.parkour.obby3d.escape": "KI-001",
     "ch:prog_4fb94450575a:com.grandgames.catblockjam": "KI-001",
     "ch:prog_6f6fe7e49989:com.colorgame.cookingworld": "KI-001",
     "ch:prog_fce3b8e4133b:com.gamovation.tileclub": "KI-001",
@@ -5299,7 +5300,6 @@
     "ch:prog_f601df7e67bf:com.crazylabs.acrylic.nails": "KI-001",
     "ch:prog_f601df7e67bf:com.robtopx.geometrydashsubzero": "KI-001",
     "ch:prog_f5ab064e5cb6:com.fidgettrading.game": "KI-001",
-    "ch:prog_f5ab064e5cb6:com.hp.kpop.parkour.obby3d.escape": "KI-001",
     "ch:prog_854c62a0f503:com.flow.cannon-ball": "KI-001",
     "ch:prog_f16f27fe3f69:com.oakever.arrows": "KI-001",
     "ch:prog_2edce926ea0b:com.momwillbeproud.artworkout.v3": "KI-001",
@@ -8168,6 +8168,8 @@
         "ch:prog_672629738156:com.goodland.slimeart",
         "ch:prog_db00327bec4d:com.crazylabs.acrylic.nails",
         "ch:prog_f601df7e67bf:com.JindoBlu.OfflineGames",
+        "ch:prog_aafb89dbb1eb:com.hp.kpop.parkour.obby3d.escape",
+        "ch:prog_f5ab064e5cb6:com.hp.kpop.parkour.obby3d.escape",
         "ch:prog_430d8f1df456:com.flow.cannon-ball",
         "ch:prog_6013dedb43c7:com.flow.cannon-ball",
         "ch:prog_f25cc003bad7:com.flow.cannon-ball",
@@ -8225,7 +8227,6 @@
         "ch:prog_c7ed46966d57:com.JindoBlu.OfflineGames",
         "ch:prog_c47ff947ee8a:com.robtopx.geometrydashsubzero",
         "ch:prog_aafb89dbb1eb:com.fidgettrading.game",
-        "ch:prog_aafb89dbb1eb:com.hp.kpop.parkour.obby3d.escape",
         "ch:prog_4fb94450575a:com.grandgames.catblockjam",
         "ch:prog_6f6fe7e49989:com.colorgame.cookingworld",
         "ch:prog_fce3b8e4133b:com.gamovation.tileclub",
@@ -8237,7 +8238,6 @@
         "ch:prog_f601df7e67bf:com.crazylabs.acrylic.nails",
         "ch:prog_f601df7e67bf:com.robtopx.geometrydashsubzero",
         "ch:prog_f5ab064e5cb6:com.fidgettrading.game",
-        "ch:prog_f5ab064e5cb6:com.hp.kpop.parkour.obby3d.escape",
         "ch:prog_854c62a0f503:com.flow.cannon-ball",
         "ch:prog_f16f27fe3f69:com.oakever.arrows",
         "ch:prog_2edce926ea0b:com.momwillbeproud.artworkout.v3",
@@ -43606,7 +43606,7 @@
       "scope": "deep_frontier_lakehouse_telemetry",
       "scope_label": "Deep Frontier Lakehouse · Identity, CPA GPC & Dark-Pattern UX",
       "title": "Inside the Shadow Ad Stack: Fake Identity IDs, Ignored Opt-Outs, and Dark Patterns",
-      "short_summary": "Across 8,377,665 network transactions (123,786 probes, keeping mobile in-app strictly separate from web), KidAdLens measured 61,900 unauthenticated person-level EIDs, 166 of 471 paired sites ignoring Colorado Privacy Act GPC opt-outs, 5,040 stacked in-app ad frames, and 296,256 offshore transactions across 47 countries.",
+      "short_summary": "Across 8,394,589 network transactions (124,200 probes, keeping mobile in-app strictly separate from web), KidAdLens measured 61,900 unauthenticated person-level EIDs, 166 of 471 paired sites ignoring Colorado Privacy Act GPC opt-outs, 5,054 stacked in-app ad frames, and 296,615 offshore transactions across 47 countries.",
       "primary_vendor": "Shadow Identity Graph (Optable/MediaWallah/UID2) · AdTech SDKs",
       "buyer_dsps": [
         "yahoo.com",
@@ -43709,11 +43709,11 @@
         }
       ],
       "key_metrics": {
-        "lakehouse_transactions": "8,377,665 across 123,786 scans",
+        "lakehouse_transactions": "8,394,589 across 124,200 scans",
         "person_level_eids": "61,900 hits (47,778 inferred mm=5)",
         "colorado_gpc_defiance": "166/471 ignored (Wilcoxon p < 1e-10)",
-        "in_app_stacked_ads": "5,040 verified frames · 2,901 close-button audits",
-        "offshore_transactions": "296,256 (3.54%) across 47 countries"
+        "in_app_stacked_ads": "5,054 verified frames · 2,912 close-button audits",
+        "offshore_transactions": "296,615 (3.54%) across 47 countries"
       },
       "card_count": 12,
       "chain_count": 1431,
