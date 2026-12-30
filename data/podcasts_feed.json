@@ -1,7 +1,7 @@
 {
   "schema": "kidadlens-podcasts-feed/1",
   "isolation": "kids_podcasts_dai_only",
-  "generated_utc": "2026-12-30T06:40:13Z",
+  "generated_utc": "2026-12-30T08:40:50Z",
   "summary": {
     "shows_cataloged": 416,
     "direct_kids_shows": 174,
@@ -11,19 +11,19 @@
     "direct_kids_splices_confirmed": 20,
     "family_co_listen_shows": 242,
     "co_listen_shows_audited": 242,
-    "co_listen_ads_verified": 1169,
+    "co_listen_ads_verified": 1176,
     "co_listen_high_harm_ads": 46,
-    "co_listen_splices_confirmed": 66,
-    "shows_with_splices": 86,
+    "co_listen_splices_confirmed": 69,
+    "shows_with_splices": 89,
     "shows_audited": 413,
-    "episodes_pulled": 1495,
-    "episodes_transcribed": 1495,
+    "episodes_pulled": 1506,
+    "episodes_transcribed": 1506,
     "dai_vendors_seen": 23,
     "tracker_vendors_seen": 9,
-    "paired_splices_confirmed": 144,
-    "ads_verified": 1407,
+    "paired_splices_confirmed": 151,
+    "ads_verified": 1414,
     "high_harm_ads": 50,
-    "unique_advertisers": 555,
+    "unique_advertisers": 557,
     "high_harm_by_category": {
       "gambling": 23,
       "pharma": 13,
@@ -41,21 +41,21 @@
   "dai_breakdown": [
     {
       "vendor": "Megaphone (Spotify)",
-      "pull_count": 452,
+      "pull_count": 457,
       "show_count": 130,
-      "share_pct": 30.2
+      "share_pct": 30.3
     },
     {
       "vendor": "Simplecast (SiriusXM)",
-      "pull_count": 229,
+      "pull_count": 232,
       "show_count": 61,
-      "share_pct": 15.3
+      "share_pct": 15.4
     },
     {
       "vendor": "Anchor / Spotify",
-      "pull_count": 175,
+      "pull_count": 177,
       "show_count": 51,
-      "share_pct": 11.7
+      "share_pct": 11.8
     },
     {
       "vendor": "ART19 (Amazon/Wondery)",
@@ -77,9 +77,9 @@
     },
     {
       "vendor": "Audioboom",
-      "pull_count": 63,
+      "pull_count": 65,
       "show_count": 19,
-      "share_pct": 4.2
+      "share_pct": 4.3
     },
     {
       "vendor": "Spreaker / iHeart",
@@ -95,8 +95,14 @@
     },
     {
       "vendor": "NPR",
-      "pull_count": 30,
+      "pull_count": 31,
       "show_count": 5,
+      "share_pct": 2.1
+    },
+    {
+      "vendor": "Acast",
+      "pull_count": 30,
+      "show_count": 10,
       "share_pct": 2.0
     },
     {
@@ -104,30 +110,24 @@
       "pull_count": 29,
       "show_count": 11,
       "share_pct": 1.9
-    },
-    {
-      "vendor": "RedCircle",
-      "pull_count": 29,
-      "show_count": 6,
-      "share_pct": 1.9
     }
   ],
   "tracker_breakdown": [
     {
       "tracker": "Podtrac",
-      "pull_count": 641
+      "pull_count": 650
     },
     {
       "tracker": "Podscribe",
-      "pull_count": 542
+      "pull_count": 546
     },
     {
       "tracker": "Magellan AI",
-      "pull_count": 409
+      "pull_count": 413
     },
     {
       "tracker": "Podsights (Spotify)",
-      "pull_count": 306
+      "pull_count": 312
     },
     {
       "tracker": "Swap.fm",
@@ -1056,59 +1056,6 @@
       "dynamic_splice_confirmed": false,
       "audio_clip_path": "audio/podcasts/d6ae5ef807c602ba14c145beb237c40253976958fce2bf34a53d0962c32405ff.mp3",
       "audio_clip_sha256": "d6ae5ef807c602ba14c145beb237c40253976958fce2bf34a53d0962c32405ff",
-      "audio_clip_duration_s": 30,
-      "egress_geo": "Colorado residential"
-    },
-    {
-      "card_id": "podcard_8a251362711b04",
-      "observed_utc": "2026-12-19T04:19:16Z",
-      "show_id": "apple:1432242042",
-      "show_name": "The Lets Read Podcast",
-      "artist": "Audioboom Studios",
-      "audience_tier": "family_co_listen",
-      "apple_chart_rank": null,
-      "primary_genre": "True Crime",
-      "episode_title": "377: THE SEARCH & RESCUE MISSION THAT GAVE ME PTSD | 8 TERRIFYING True Scary Stories | EP 362",
-      "slot": "pre_roll",
-      "start_s": 30,
-      "end_s": 60,
-      "advertiser": "Warframe",
-      "product_or_service": "Video game",
-      "ad_type": "dai_commercial",
-      "category": "mature_entertainment",
-      "category_label": "Mature Entertainment",
-      "child_appropriateness": "high_harm_adult",
-      "appropriateness_label": "High-Harm Adult Product",
-      "promo_code": "",
-      "url_mentioned": "",
-      "confidence": 0.95,
-      "evidence_quote": "Take to the origin system in Warframe. Claiming unimaginable power to defend the innocent.",
-      "planes": [
-        "dai_wire_chain",
-        "asr_audio_clip"
-      ],
-      "plane_labels": [
-        "Live Ad Swap Confirmed",
-        "Verified Audio Clip"
-      ],
-      "dai_vendors": [
-        "Audioboom"
-      ],
-      "tracker_vendors": [
-        "Podscribe",
-        "Podtrac"
-      ],
-      "hop_hosts": [
-        "clrtpod.com",
-        "pscrb.fm",
-        "dts.podtrac.com",
-        "audioboom.com",
-        "d11untcg2uthr3.cloudfront.net",
-        "d11untcg2uthr3.cloudfront.net"
-      ],
-      "dynamic_splice_confirmed": false,
-      "audio_clip_path": "audio/podcasts/a686afe96dfef06a0a7fd3cda661e33dfa62cd17847e288c1c9c7976a2d42a0e.mp3",
-      "audio_clip_sha256": "a686afe96dfef06a0a7fd3cda661e33dfa62cd17847e288c1c9c7976a2d42a0e",
       "audio_clip_duration_s": 30,
       "egress_geo": "Colorado residential"
     },
@@ -2823,6 +2770,61 @@
       "dynamic_splice_confirmed": false,
       "audio_clip_path": "audio/podcasts/bd512c5848ee7d39d5bc51fd9e168172eecec1a565df03aa41b577bbb194c5e2.mp3",
       "audio_clip_sha256": "bd512c5848ee7d39d5bc51fd9e168172eecec1a565df03aa41b577bbb194c5e2",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_795ebfd5c5b637",
+      "observed_utc": "2026-12-30T07:23:54Z",
+      "show_id": "apple:1432242042",
+      "show_name": "The Lets Read Podcast",
+      "artist": "Audioboom Studios",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "True Crime",
+      "episode_title": "379: I WILL NEVER HOUSESIT AGAIN | 7 TERRIFYING True Scary Stories / Rain Ambience | EP 364",
+      "slot": "pre_roll",
+      "start_s": 0,
+      "end_s": 30,
+      "advertiser": "Warframe",
+      "product_or_service": "Video game update featuring new star system Tau",
+      "ad_type": "dai_commercial",
+      "category": "mature_entertainment",
+      "category_label": "Mature Entertainment",
+      "child_appropriateness": "high_harm_adult",
+      "appropriateness_label": "High-Harm Adult Product",
+      "promo_code": "",
+      "url_mentioned": "",
+      "confidence": 0.95,
+      "evidence_quote": "Take to the origin system in Warframe. Claiming unimaginable power to defend the innocent.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "paired_splice_diff"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Paired Splice Diff"
+      ],
+      "dai_vendors": [
+        "Audioboom"
+      ],
+      "tracker_vendors": [
+        "Podscribe",
+        "Podtrac"
+      ],
+      "hop_hosts": [
+        "clrtpod.com",
+        "pscrb.fm",
+        "dts.podtrac.com",
+        "audioboom.com",
+        "d11untcg2uthr3.cloudfront.net",
+        "d11untcg2uthr3.cloudfront.net"
+      ],
+      "dynamic_splice_confirmed": true,
+      "audio_clip_path": "audio/podcasts/16f3f710e15f8b9a28449b09b42f31cb6f1fce1dc778ba5b1bec60796acecddb.mp3",
+      "audio_clip_sha256": "16f3f710e15f8b9a28449b09b42f31cb6f1fce1dc778ba5b1bec60796acecddb",
       "audio_clip_duration_s": 30,
       "egress_geo": "Colorado residential"
     },
@@ -18791,58 +18793,6 @@
       "egress_geo": "Colorado residential"
     },
     {
-      "card_id": "podcard_708be44e22eb84",
-      "observed_utc": "2026-12-27T16:24:40Z",
-      "show_id": "apple:1503226625",
-      "show_name": "Consider This from NPR",
-      "artist": "NPR",
-      "audience_tier": "family_co_listen",
-      "apple_chart_rank": null,
-      "primary_genre": "Daily News",
-      "episode_title": "Understanding the Feast of the Seven Fishes, an Italian American Christmas tradition",
-      "slot": "pre_roll",
-      "start_s": 30,
-      "end_s": 60,
-      "advertiser": "WISE",
-      "product_or_service": "Money management and international transfers",
-      "ad_type": "dai_commercial",
-      "category": "finance_credit",
-      "category_label": "Finance, Crypto & Credit",
-      "child_appropriateness": "adult_general",
-      "appropriateness_label": "Adult-Directed Commercial",
-      "promo_code": "",
-      "url_mentioned": "",
-      "confidence": 0.95,
-      "evidence_quote": "This message comes from WISE, the smart way to manage your money around the world.",
-      "planes": [
-        "dai_wire_chain",
-        "asr_audio_clip"
-      ],
-      "plane_labels": [
-        "Live Ad Swap Confirmed",
-        "Verified Audio Clip"
-      ],
-      "dai_vendors": [
-        "NPR",
-        "Anchor / Spotify",
-        "Simplecast (SiriusXM)"
-      ],
-      "tracker_vendors": [
-        "Podtrac"
-      ],
-      "hop_hosts": [
-        "prfx.byspotify.com",
-        "play.podtrac.com",
-        "npr.simplecastaudio.com",
-        "npr.simplecastaudio.com"
-      ],
-      "dynamic_splice_confirmed": false,
-      "audio_clip_path": "audio/podcasts/f150f3f27917b931b46b050faea0308e73a8cbf9ba6103c704d905fbb57fb85a.mp3",
-      "audio_clip_sha256": "f150f3f27917b931b46b050faea0308e73a8cbf9ba6103c704d905fbb57fb85a",
-      "audio_clip_duration_s": 30,
-      "egress_geo": "Colorado residential"
-    },
-    {
       "card_id": "podcard_6b5fd5edba8551",
       "observed_utc": "2026-12-27T16:24:40Z",
       "show_id": "apple:1503226625",
@@ -25809,6 +25759,171 @@
       "dynamic_splice_confirmed": false,
       "audio_clip_path": "audio/podcasts/2a87340c0735aa02415911f89c715f14e13649d02f88af6f4a24704d4398c419.mp3",
       "audio_clip_sha256": "2a87340c0735aa02415911f89c715f14e13649d02f88af6f4a24704d4398c419",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_43186d5ee23ccc",
+      "observed_utc": "2026-12-30T07:23:39Z",
+      "show_id": "apple:1258635512",
+      "show_name": "Radio Atlantic",
+      "artist": "The Atlantic",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "Politics",
+      "episode_title": "The Year That Changed American Politics",
+      "slot": "pre_roll",
+      "start_s": 0,
+      "end_s": 30,
+      "advertiser": "Crypto Watchdog",
+      "product_or_service": "Crypto fraud prevention and awareness service",
+      "ad_type": "dai_commercial",
+      "category": "finance_credit",
+      "category_label": "Finance, Crypto & Credit",
+      "child_appropriateness": "adult_general",
+      "appropriateness_label": "Adult-Directed Commercial",
+      "promo_code": "",
+      "url_mentioned": "",
+      "confidence": 0.95,
+      "evidence_quote": "Pay for by Crypto Watchdog.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "paired_splice_diff",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Paired Splice Diff",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Podtrac",
+        "Podsights (Spotify)"
+      ],
+      "hop_hosts": [
+        "www.podtrac.com",
+        "pdst.fm",
+        "traffic.megaphone.fm",
+        "dcs-cached.megaphone.fm"
+      ],
+      "dynamic_splice_confirmed": true,
+      "audio_clip_path": "audio/podcasts/6b617782d0d822d479c375247ec42da394e94cc38c8885e0c452ed0001ca54d7.mp3",
+      "audio_clip_sha256": "6b617782d0d822d479c375247ec42da394e94cc38c8885e0c452ed0001ca54d7",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_1532b3a3e37a9b",
+      "observed_utc": "2026-12-30T07:23:40Z",
+      "show_id": "apple:121534955",
+      "show_name": "On Point with Meghna Chakrabarti",
+      "artist": "WBUR",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "News",
+      "episode_title": "The 'hotshot' life",
+      "slot": "pre_roll",
+      "start_s": 0,
+      "end_s": 30,
+      "advertiser": "PayPal",
+      "product_or_service": "Pay in 4 / Buy Now Pay Later",
+      "ad_type": "dai_commercial",
+      "category": "finance_credit",
+      "category_label": "Finance, Crypto & Credit",
+      "child_appropriateness": "adult_general",
+      "appropriateness_label": "Adult-Directed Commercial",
+      "promo_code": "",
+      "url_mentioned": "",
+      "confidence": 0.95,
+      "evidence_quote": "The good news? PayPal gives you the flexibility to pay now or pay later at checkout.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "paired_splice_diff"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Paired Splice Diff"
+      ],
+      "dai_vendors": [
+        "WBUR",
+        "Anchor / Spotify",
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Magellan AI",
+        "Podscribe"
+      ],
+      "hop_hosts": [
+        "mgln.ai",
+        "pscrb.fm",
+        "prfx.byspotify.com",
+        "traffic.megaphone.fm",
+        "dcs-cached.megaphone.fm"
+      ],
+      "dynamic_splice_confirmed": true,
+      "audio_clip_path": "audio/podcasts/4c4f469de3a9076f742b147a86581b4840058e4300af835dc6468619238a8dbf.mp3",
+      "audio_clip_sha256": "4c4f469de3a9076f742b147a86581b4840058e4300af835dc6468619238a8dbf",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_b88077ea3fdafd",
+      "observed_utc": "2026-12-30T07:23:42Z",
+      "show_id": "apple:1503226625",
+      "show_name": "Consider This from NPR",
+      "artist": "NPR",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "Daily News",
+      "episode_title": "Were the U.S. strikes on Cuba a violation of international law?",
+      "slot": "mid_roll",
+      "start_s": 90,
+      "end_s": 120,
+      "advertiser": "WISE",
+      "product_or_service": "International money transfer and currency management service",
+      "ad_type": "dai_commercial",
+      "category": "finance_credit",
+      "category_label": "Finance, Crypto & Credit",
+      "child_appropriateness": "adult_general",
+      "appropriateness_label": "Adult-Directed Commercial",
+      "promo_code": "",
+      "url_mentioned": "",
+      "confidence": 0.95,
+      "evidence_quote": "This message comes from WISE, the smart way to manage your money around the world.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "paired_splice_diff"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Paired Splice Diff"
+      ],
+      "dai_vendors": [
+        "NPR",
+        "Anchor / Spotify",
+        "Simplecast (SiriusXM)"
+      ],
+      "tracker_vendors": [
+        "Podtrac"
+      ],
+      "hop_hosts": [
+        "prfx.byspotify.com",
+        "play.podtrac.com",
+        "npr.simplecastaudio.com",
+        "npr.simplecastaudio.com"
+      ],
+      "dynamic_splice_confirmed": true,
+      "audio_clip_path": "audio/podcasts/c408bad08ba923109ac8f3f48174a9bea2657430fb2d97acff2e35e7148d4b93.mp3",
+      "audio_clip_sha256": "c408bad08ba923109ac8f3f48174a9bea2657430fb2d97acff2e35e7148d4b93",
       "audio_clip_duration_s": 30,
       "egress_geo": "Colorado residential"
     },
@@ -61387,59 +61502,6 @@
       "egress_geo": "Colorado residential"
     },
     {
-      "card_id": "podcard_18b02b08e41c42",
-      "observed_utc": "2026-12-27T13:42:56Z",
-      "show_id": "apple:1647085571",
-      "show_name": "The Next Level",
-      "artist": "The Bulwark",
-      "audience_tier": "family_co_listen",
-      "apple_chart_rank": null,
-      "primary_genre": "Politics",
-      "episode_title": "1146: TPUSA’s Speed Dating Event Was Everything You’d Imagine | The Next Level",
-      "slot": "pre_roll",
-      "start_s": 30,
-      "end_s": 60,
-      "advertiser": "Chevy",
-      "product_or_service": "Chevy trucks including Silverado 1500, Colorado, and Silverado HD",
-      "ad_type": "dai_commercial",
-      "category": "consumer_retail",
-      "category_label": "General Consumer & Retail",
-      "child_appropriateness": "family_general",
-      "appropriateness_label": "General Family / Parent",
-      "promo_code": "",
-      "url_mentioned": "",
-      "confidence": 0.95,
-      "evidence_quote": "Chevy people know when life demands more, it also offers more.",
-      "planes": [
-        "dai_wire_chain",
-        "asr_audio_clip"
-      ],
-      "plane_labels": [
-        "Live Ad Swap Confirmed",
-        "Verified Audio Clip"
-      ],
-      "dai_vendors": [
-        "Audioboom"
-      ],
-      "tracker_vendors": [
-        "Podscribe",
-        "Podtrac"
-      ],
-      "hop_hosts": [
-        "clrtpod.com",
-        "pscrb.fm",
-        "dts.podtrac.com",
-        "audioboom.com",
-        "d11untcg2uthr3.cloudfront.net",
-        "d11untcg2uthr3.cloudfront.net"
-      ],
-      "dynamic_splice_confirmed": false,
-      "audio_clip_path": "audio/podcasts/da848665558fe5ce1f595a83ba2ca7681c524103fe15a3926fa8039d7de46827.mp3",
-      "audio_clip_sha256": "da848665558fe5ce1f595a83ba2ca7681c524103fe15a3926fa8039d7de46827",
-      "audio_clip_duration_s": 30,
-      "egress_geo": "Colorado residential"
-    },
-    {
       "card_id": "podcard_f11dabc77fa9d9",
       "observed_utc": "2026-12-27T16:22:37Z",
       "show_id": "apple:1535403320",
@@ -70079,59 +70141,6 @@
       "egress_geo": "Colorado residential"
     },
     {
-      "card_id": "podcard_e11aed4be463b8",
-      "observed_utc": "2026-12-29T10:24:29Z",
-      "show_id": "apple:1212380212",
-      "show_name": "The Five",
-      "artist": "FOX News Podcasts",
-      "audience_tier": "family_co_listen",
-      "apple_chart_rank": null,
-      "primary_genre": "Politics",
-      "episode_title": "“Direct Threat”",
-      "slot": "pre_roll",
-      "start_s": 30,
-      "end_s": 60,
-      "advertiser": "Chevron",
-      "product_or_service": "Energy production and corporate brand awareness",
-      "ad_type": "dai_commercial",
-      "category": "consumer_retail",
-      "category_label": "General Consumer & Retail",
-      "child_appropriateness": "family_general",
-      "appropriateness_label": "General Family / Parent",
-      "promo_code": "",
-      "url_mentioned": "Colorado.chevron.com",
-      "confidence": 0.95,
-      "evidence_quote": "Learn more about what our people do at Colorado.chevron.com.",
-      "planes": [
-        "dai_wire_chain",
-        "asr_audio_clip",
-        "supply_chain_verified"
-      ],
-      "plane_labels": [
-        "Live Ad Swap Confirmed",
-        "Verified Audio Clip",
-        "Supply Chain Verified"
-      ],
-      "dai_vendors": [
-        "Megaphone (Spotify)"
-      ],
-      "tracker_vendors": [
-        "Podtrac",
-        "Podsights (Spotify)"
-      ],
-      "hop_hosts": [
-        "www.podtrac.com",
-        "pdst.fm",
-        "traffic.megaphone.fm",
-        "dcs-cached.megaphone.fm"
-      ],
-      "dynamic_splice_confirmed": false,
-      "audio_clip_path": "audio/podcasts/266f9360c34e1f88d54303cc6cb1b96aea37e1cbbd13a8cbd1f34654f5caf266.mp3",
-      "audio_clip_sha256": "266f9360c34e1f88d54303cc6cb1b96aea37e1cbbd13a8cbd1f34654f5caf266",
-      "audio_clip_duration_s": 30,
-      "egress_geo": "Colorado residential"
-    },
-    {
       "card_id": "podcard_dcfa863d41c681",
       "observed_utc": "2026-12-29T10:24:30Z",
       "show_id": "apple:1566731706",
@@ -74240,6 +74249,393 @@
       "audio_clip_sha256": "87d6099e0c6cfb93a32767b376deafd3b25fe7960e9e3e08079c1250baf43b90",
       "audio_clip_duration_s": 30,
       "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_24c0bb726bae05",
+      "observed_utc": "2026-12-30T07:23:29Z",
+      "show_id": "apple:1314170606",
+      "show_name": "All In with Chris Hayes",
+      "artist": "MS NOW, Chris Hayes",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "Politics",
+      "episode_title": "Trump’s Cuba Strike, Migrant Fallout and Democratic Oversight",
+      "slot": "pre_roll",
+      "start_s": 0,
+      "end_s": 30,
+      "advertiser": "Meta",
+      "product_or_service": "Corporate investment and facility building in El Paso",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "Meta.com slash building El Paso",
+      "confidence": 0.95,
+      "evidence_quote": "Coming here to meta, it gave me the opportunity. Meta. We don't just build here, we invest here.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "paired_splice_diff",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Paired Splice Diff",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Simplecast (SiriusXM)"
+      ],
+      "tracker_vendors": [
+        "Magellan AI",
+        "Podtrac",
+        "Podsights (Spotify)"
+      ],
+      "hop_hosts": [
+        "mgln.ai",
+        "dts.podtrac.com",
+        "pdst.fm",
+        "injector.simplecastaudio.com",
+        "injector.simplecastaudio.com"
+      ],
+      "dynamic_splice_confirmed": true,
+      "audio_clip_path": "audio/podcasts/b60425e78b6a04841cd4f92fc32303b9935d1d5bd5cd40f9818c020c1bc38b15.mp3",
+      "audio_clip_sha256": "b60425e78b6a04841cd4f92fc32303b9935d1d5bd5cd40f9818c020c1bc38b15",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_effa682f565a4e",
+      "observed_utc": "2026-12-30T07:23:37Z",
+      "show_id": "apple:1647085571",
+      "show_name": "The Next Level",
+      "artist": "The Bulwark",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "Politics",
+      "episode_title": "1148: Trump Is Daring Congress to End His Presidency",
+      "slot": "pre_roll",
+      "start_s": 0,
+      "end_s": 30,
+      "advertiser": "Chevy",
+      "product_or_service": "Chevy Trucks (Silverado 1500, Colorado, Silverado HD)",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "",
+      "confidence": 1.0,
+      "evidence_quote": "Chevy people know when life demands more, it also offers more.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "paired_splice_diff"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Paired Splice Diff"
+      ],
+      "dai_vendors": [
+        "Audioboom"
+      ],
+      "tracker_vendors": [
+        "Podscribe",
+        "Podtrac"
+      ],
+      "hop_hosts": [
+        "clrtpod.com",
+        "pscrb.fm",
+        "dts.podtrac.com",
+        "audioboom.com",
+        "d11untcg2uthr3.cloudfront.net",
+        "d11untcg2uthr3.cloudfront.net"
+      ],
+      "dynamic_splice_confirmed": true,
+      "audio_clip_path": "audio/podcasts/e9060dbcdbe44671724a48182326230f892c7d1016cca212d7595010f2f6d938.mp3",
+      "audio_clip_sha256": "e9060dbcdbe44671724a48182326230f892c7d1016cca212d7595010f2f6d938",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_32cb6ce31122f2",
+      "observed_utc": "2026-12-30T07:23:37Z",
+      "show_id": "apple:1647085571",
+      "show_name": "The Next Level",
+      "artist": "The Bulwark",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "Politics",
+      "episode_title": "1148: Trump Is Daring Congress to End His Presidency",
+      "slot": "pre_roll",
+      "start_s": 30,
+      "end_s": 60,
+      "advertiser": "Mazda",
+      "product_or_service": "Automobiles (CX-50, CX-5, CX-90)",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "",
+      "confidence": 0.95,
+      "evidence_quote": "Deep Powers here with McDonald Mazda. Colorado, when it comes to your family safety, why settle for anything less than the best?",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "paired_splice_diff"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Paired Splice Diff"
+      ],
+      "dai_vendors": [
+        "Audioboom"
+      ],
+      "tracker_vendors": [
+        "Podscribe",
+        "Podtrac"
+      ],
+      "hop_hosts": [
+        "clrtpod.com",
+        "pscrb.fm",
+        "dts.podtrac.com",
+        "audioboom.com",
+        "d11untcg2uthr3.cloudfront.net",
+        "d11untcg2uthr3.cloudfront.net"
+      ],
+      "dynamic_splice_confirmed": true,
+      "audio_clip_path": "audio/podcasts/85115a5c0c2c48675333aead48eb9a1f2428c659b65a9ce1fa19f79bf557943f.mp3",
+      "audio_clip_sha256": "85115a5c0c2c48675333aead48eb9a1f2428c659b65a9ce1fa19f79bf557943f",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_1ec6b9ad7f4670",
+      "observed_utc": "2026-12-30T07:23:39Z",
+      "show_id": "apple:1258635512",
+      "show_name": "Radio Atlantic",
+      "artist": "The Atlantic",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "Politics",
+      "episode_title": "The Year That Changed American Politics",
+      "slot": "pre_roll",
+      "start_s": 30,
+      "end_s": 60,
+      "advertiser": "GiveDirectly",
+      "product_or_service": "Nonprofit cash transfer service for families in extreme poverty",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "givdirectly.org/slash Atlantic",
+      "confidence": 0.95,
+      "evidence_quote": "Give directly is a nonprofit that lets you send cash to families in extreme poverty, no strings attached.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "paired_splice_diff",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Paired Splice Diff",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Podtrac",
+        "Podsights (Spotify)"
+      ],
+      "hop_hosts": [
+        "www.podtrac.com",
+        "pdst.fm",
+        "traffic.megaphone.fm",
+        "dcs-cached.megaphone.fm"
+      ],
+      "dynamic_splice_confirmed": true,
+      "audio_clip_path": "audio/podcasts/cb76fca1cf178b3f639d2d00f71e2b74459cf7ec44a5f364085750f35d07a519.mp3",
+      "audio_clip_sha256": "cb76fca1cf178b3f639d2d00f71e2b74459cf7ec44a5f364085750f35d07a519",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_a1a4845a545ba2",
+      "observed_utc": "2026-12-30T07:23:40Z",
+      "show_id": "apple:121534955",
+      "show_name": "On Point with Meghna Chakrabarti",
+      "artist": "WBUR",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "News",
+      "episode_title": "The 'hotshot' life",
+      "slot": "mid_roll",
+      "start_s": 60,
+      "end_s": 90,
+      "advertiser": "Visible",
+      "product_or_service": "Wireless phone plans",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "HOLIDAYHAC",
+      "url_mentioned": "Visible.com",
+      "confidence": 0.95,
+      "evidence_quote": "plans start at $19 a month for one year on the Visible Plan with promo code HOLIDAYHAC",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "paired_splice_diff"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Paired Splice Diff"
+      ],
+      "dai_vendors": [
+        "WBUR",
+        "Anchor / Spotify",
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Magellan AI",
+        "Podscribe"
+      ],
+      "hop_hosts": [
+        "mgln.ai",
+        "pscrb.fm",
+        "prfx.byspotify.com",
+        "traffic.megaphone.fm",
+        "dcs-cached.megaphone.fm"
+      ],
+      "dynamic_splice_confirmed": true,
+      "audio_clip_path": "audio/podcasts/ad1c999a25d05de28e094f7f304b085cfacb8be46827bd60a42264b81908b04f.mp3",
+      "audio_clip_sha256": "ad1c999a25d05de28e094f7f304b085cfacb8be46827bd60a42264b81908b04f",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_e2c3dc5841f3f9",
+      "observed_utc": "2026-12-30T07:23:42Z",
+      "show_id": "apple:1503226625",
+      "show_name": "Consider This from NPR",
+      "artist": "NPR",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "Daily News",
+      "episode_title": "Were the U.S. strikes on Cuba a violation of international law?",
+      "slot": "mid_roll",
+      "start_s": 120,
+      "end_s": 150,
+      "advertiser": "Rosetta Stone",
+      "product_or_service": "Language learning platform",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "rosettastone.com",
+      "confidence": 0.95,
+      "evidence_quote": "This message comes from Rosetta Stone, offering an alternative approach to language learning.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "paired_splice_diff"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Paired Splice Diff"
+      ],
+      "dai_vendors": [
+        "NPR",
+        "Anchor / Spotify",
+        "Simplecast (SiriusXM)"
+      ],
+      "tracker_vendors": [
+        "Podtrac"
+      ],
+      "hop_hosts": [
+        "prfx.byspotify.com",
+        "play.podtrac.com",
+        "npr.simplecastaudio.com",
+        "npr.simplecastaudio.com"
+      ],
+      "dynamic_splice_confirmed": true,
+      "audio_clip_path": "audio/podcasts/f555df6971ce736ea4d9311152c3bba80f797d8bcd9008ff89c1d94f877cced0.mp3",
+      "audio_clip_sha256": "f555df6971ce736ea4d9311152c3bba80f797d8bcd9008ff89c1d94f877cced0",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_968b8015e1176c",
+      "observed_utc": "2026-12-30T07:23:44Z",
+      "show_id": "apple:1212380212",
+      "show_name": "The Five",
+      "artist": "FOX News Podcasts",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "Politics",
+      "episode_title": "Split On Strikes",
+      "slot": "pre_roll",
+      "start_s": 0,
+      "end_s": 30,
+      "advertiser": "Chevron",
+      "product_or_service": "Energy and fuel services",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "Colorado.chevron.com",
+      "confidence": 0.95,
+      "evidence_quote": "Learn more about what our people do at Colorado.chevron.com.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "paired_splice_diff",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Paired Splice Diff",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Podtrac",
+        "Podsights (Spotify)"
+      ],
+      "hop_hosts": [
+        "www.podtrac.com",
+        "pdst.fm",
+        "traffic.megaphone.fm",
+        "dcs-cached.megaphone.fm"
+      ],
+      "dynamic_splice_confirmed": true,
+      "audio_clip_path": "audio/podcasts/60df963d0cc5010ab92deb4161ad73110375162e4b755bbf96b5c0765bfa415c.mp3",
+      "audio_clip_sha256": "60df963d0cc5010ab92deb4161ad73110375162e4b755bbf96b5c0765bfa415c",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
     }
   ],
   "shows_ledger": [
@@ -74375,8 +74771,8 @@
       "audience_tier": "family_co_listen",
       "primary_genre": "Daily News",
       "feed_host": "feeds.npr.org",
-      "pulls_count": 5,
-      "episodes_transcribed": 5,
+      "pulls_count": 6,
+      "episodes_transcribed": 6,
       "dai_vendors": [
         "NPR",
         "Anchor / Spotify",
@@ -74388,9 +74784,9 @@
       "hop_count_max": 4,
       "dynamic_splice_confirmed": true,
       "ads_txt_found": false,
-      "ads_verified_count": 12,
+      "ads_verified_count": 13,
       "high_harm_count": 2,
-      "last_pulled_utc": "2026-12-29T10:24:30Z",
+      "last_pulled_utc": "2026-12-30T07:23:42Z",
       "status": "audited"
     },
     {
@@ -75003,8 +75399,8 @@
       "audience_tier": "family_co_listen",
       "primary_genre": "True Crime",
       "feed_host": "audioboom.com",
-      "pulls_count": 3,
-      "episodes_transcribed": 3,
+      "pulls_count": 4,
+      "episodes_transcribed": 4,
       "dai_vendors": [
         "Audioboom"
       ],
@@ -75017,7 +75413,7 @@
       "ads_txt_found": true,
       "ads_verified_count": 5,
       "high_harm_count": 1,
-      "last_pulled_utc": "2026-12-27T16:22:41Z",
+      "last_pulled_utc": "2026-12-30T07:23:54Z",
       "status": "audited"
     },
     {
@@ -75612,6 +76008,33 @@
       "status": "audited"
     },
     {
+      "show_id": "apple:121534955",
+      "apple_chart_rank": null,
+      "name": "On Point with Meghna Chakrabarti",
+      "artist": "WBUR",
+      "audience_tier": "family_co_listen",
+      "primary_genre": "News",
+      "feed_host": "rss.wbur.org",
+      "pulls_count": 6,
+      "episodes_transcribed": 6,
+      "dai_vendors": [
+        "WBUR",
+        "Anchor / Spotify",
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Magellan AI",
+        "Podscribe"
+      ],
+      "hop_count_max": 5,
+      "dynamic_splice_confirmed": true,
+      "ads_txt_found": true,
+      "ads_verified_count": 10,
+      "high_harm_count": 0,
+      "last_pulled_utc": "2026-12-30T07:23:40Z",
+      "status": "audited"
+    },
+    {
       "show_id": "apple:6831815263",
       "apple_chart_rank": null,
       "name": "Reporter & The Spy",
@@ -75633,6 +76056,31 @@
       "ads_verified_count": 10,
       "high_harm_count": 0,
       "last_pulled_utc": "2026-12-29T04:23:12Z",
+      "status": "audited"
+    },
+    {
+      "show_id": "apple:1647085571",
+      "apple_chart_rank": null,
+      "name": "The Next Level",
+      "artist": "The Bulwark",
+      "audience_tier": "family_co_listen",
+      "primary_genre": "Politics",
+      "feed_host": "audioboom.com",
+      "pulls_count": 5,
+      "episodes_transcribed": 5,
+      "dai_vendors": [
+        "Audioboom"
+      ],
+      "tracker_vendors": [
+        "Podscribe",
+        "Podtrac"
+      ],
+      "hop_count_max": 6,
+      "dynamic_splice_confirmed": true,
+      "ads_txt_found": false,
+      "ads_verified_count": 10,
+      "high_harm_count": 0,
+      "last_pulled_utc": "2026-12-30T07:23:37Z",
       "status": "audited"
     },
     {
@@ -75990,31 +76438,6 @@
       "status": "audited"
     },
     {
-      "show_id": "apple:1647085571",
-      "apple_chart_rank": null,
-      "name": "The Next Level",
-      "artist": "The Bulwark",
-      "audience_tier": "family_co_listen",
-      "primary_genre": "Politics",
-      "feed_host": "audioboom.com",
-      "pulls_count": 4,
-      "episodes_transcribed": 4,
-      "dai_vendors": [
-        "Audioboom"
-      ],
-      "tracker_vendors": [
-        "Podscribe",
-        "Podtrac"
-      ],
-      "hop_count_max": 6,
-      "dynamic_splice_confirmed": false,
-      "ads_txt_found": false,
-      "ads_verified_count": 9,
-      "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-27T13:42:56Z",
-      "status": "audited"
-    },
-    {
       "show_id": "apple:948976028",
       "apple_chart_rank": 24,
       "name": "Stories Podcast: A Bedtime Show for Kids of All Ages",
@@ -76082,33 +76505,6 @@
       "ads_verified_count": 8,
       "high_harm_count": 0,
       "last_pulled_utc": "2026-12-27T16:22:55Z",
-      "status": "audited"
-    },
-    {
-      "show_id": "apple:121534955",
-      "apple_chart_rank": null,
-      "name": "On Point with Meghna Chakrabarti",
-      "artist": "WBUR",
-      "audience_tier": "family_co_listen",
-      "primary_genre": "News",
-      "feed_host": "rss.wbur.org",
-      "pulls_count": 5,
-      "episodes_transcribed": 5,
-      "dai_vendors": [
-        "WBUR",
-        "Anchor / Spotify",
-        "Megaphone (Spotify)"
-      ],
-      "tracker_vendors": [
-        "Magellan AI",
-        "Podscribe"
-      ],
-      "hop_count_max": 5,
-      "dynamic_splice_confirmed": true,
-      "ads_txt_found": true,
-      "ads_verified_count": 8,
-      "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-29T10:24:25Z",
       "status": "audited"
     },
     {
@@ -76392,6 +76788,31 @@
       "status": "audited"
     },
     {
+      "show_id": "apple:1258635512",
+      "apple_chart_rank": null,
+      "name": "Radio Atlantic",
+      "artist": "The Atlantic",
+      "audience_tier": "family_co_listen",
+      "primary_genre": "Politics",
+      "feed_host": "feeds.megaphone.fm",
+      "pulls_count": 4,
+      "episodes_transcribed": 4,
+      "dai_vendors": [
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Podtrac",
+        "Podsights (Spotify)"
+      ],
+      "hop_count_max": 4,
+      "dynamic_splice_confirmed": true,
+      "ads_txt_found": true,
+      "ads_verified_count": 7,
+      "high_harm_count": 0,
+      "last_pulled_utc": "2026-12-30T07:23:39Z",
+      "status": "audited"
+    },
+    {
       "show_id": "apple:1774505095",
       "apple_chart_rank": null,
       "name": "Raging Moderates with Scott Galloway and Jessica Tarlov",
@@ -76399,8 +76820,8 @@
       "audience_tier": "family_co_listen",
       "primary_genre": "Politics",
       "feed_host": "feeds.megaphone.fm",
-      "pulls_count": 4,
-      "episodes_transcribed": 4,
+      "pulls_count": 5,
+      "episodes_transcribed": 5,
       "dai_vendors": [
         "Megaphone (Spotify)"
       ],
@@ -76415,7 +76836,7 @@
       "ads_txt_found": false,
       "ads_verified_count": 7,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-29T10:25:51Z",
+      "last_pulled_utc": "2026-12-30T07:25:34Z",
       "status": "audited"
     },
     {
@@ -76651,6 +77072,32 @@
       "status": "audited"
     },
     {
+      "show_id": "apple:1314170606",
+      "apple_chart_rank": null,
+      "name": "All In with Chris Hayes",
+      "artist": "MS NOW, Chris Hayes",
+      "audience_tier": "family_co_listen",
+      "primary_genre": "Politics",
+      "feed_host": "feeds.simplecast.com",
+      "pulls_count": 5,
+      "episodes_transcribed": 5,
+      "dai_vendors": [
+        "Simplecast (SiriusXM)"
+      ],
+      "tracker_vendors": [
+        "Magellan AI",
+        "Podtrac",
+        "Podsights (Spotify)"
+      ],
+      "hop_count_max": 5,
+      "dynamic_splice_confirmed": true,
+      "ads_txt_found": true,
+      "ads_verified_count": 6,
+      "high_harm_count": 0,
+      "last_pulled_utc": "2026-12-30T07:25:41Z",
+      "status": "audited"
+    },
+    {
       "show_id": "apple:1679657705",
       "apple_chart_rank": null,
       "name": "Main Justice",
@@ -76707,8 +77154,8 @@
       "audience_tier": "family_co_listen",
       "primary_genre": "Politics",
       "feed_host": "feeds.megaphone.fm",
-      "pulls_count": 5,
-      "episodes_transcribed": 5,
+      "pulls_count": 6,
+      "episodes_transcribed": 6,
       "dai_vendors": [
         "Megaphone (Spotify)"
       ],
@@ -76721,7 +77168,7 @@
       "ads_txt_found": true,
       "ads_verified_count": 6,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-29T10:24:29Z",
+      "last_pulled_utc": "2026-12-30T07:23:44Z",
       "status": "audited"
     },
     {
@@ -77147,32 +77594,6 @@
       "status": "audited"
     },
     {
-      "show_id": "apple:1314170606",
-      "apple_chart_rank": null,
-      "name": "All In with Chris Hayes",
-      "artist": "MS NOW, Chris Hayes",
-      "audience_tier": "family_co_listen",
-      "primary_genre": "Politics",
-      "feed_host": "feeds.simplecast.com",
-      "pulls_count": 3,
-      "episodes_transcribed": 3,
-      "dai_vendors": [
-        "Simplecast (SiriusXM)"
-      ],
-      "tracker_vendors": [
-        "Magellan AI",
-        "Podtrac",
-        "Podsights (Spotify)"
-      ],
-      "hop_count_max": 5,
-      "dynamic_splice_confirmed": false,
-      "ads_txt_found": true,
-      "ads_verified_count": 5,
-      "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-27T13:40:59Z",
-      "status": "audited"
-    },
-    {
       "show_id": "apple:1896563878",
       "apple_chart_rank": null,
       "name": "Bobbsey Twins on the Deep Blue Sea",
@@ -77240,31 +77661,6 @@
       "ads_verified_count": 5,
       "high_harm_count": 0,
       "last_pulled_utc": "2026-12-27T16:29:31Z",
-      "status": "audited"
-    },
-    {
-      "show_id": "apple:1258635512",
-      "apple_chart_rank": null,
-      "name": "Radio Atlantic",
-      "artist": "The Atlantic",
-      "audience_tier": "family_co_listen",
-      "primary_genre": "Politics",
-      "feed_host": "feeds.megaphone.fm",
-      "pulls_count": 3,
-      "episodes_transcribed": 3,
-      "dai_vendors": [
-        "Megaphone (Spotify)"
-      ],
-      "tracker_vendors": [
-        "Podtrac",
-        "Podsights (Spotify)"
-      ],
-      "hop_count_max": 4,
-      "dynamic_splice_confirmed": false,
-      "ads_txt_found": true,
-      "ads_verified_count": 5,
-      "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-29T10:25:51Z",
       "status": "audited"
     },
     {
@@ -83487,8 +83883,8 @@
       "audience_tier": "family_co_listen",
       "primary_genre": "Daily News",
       "feed_host": "feeds.megaphone.fm",
-      "pulls_count": 3,
-      "episodes_transcribed": 3,
+      "pulls_count": 4,
+      "episodes_transcribed": 4,
       "dai_vendors": [
         "Megaphone (Spotify)"
       ],
@@ -83501,7 +83897,7 @@
       "ads_txt_found": true,
       "ads_verified_count": 0,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-29T10:28:21Z",
+      "last_pulled_utc": "2026-12-30T07:27:10Z",
       "status": "audited"
     },
     {
@@ -83729,8 +84125,8 @@
       "audience_tier": "family_co_listen",
       "primary_genre": "Daily News",
       "feed_host": "www.pbs.org",
-      "pulls_count": 5,
-      "episodes_transcribed": 5,
+      "pulls_count": 6,
+      "episodes_transcribed": 6,
       "dai_vendors": [
         "Acast"
       ],
@@ -83740,7 +84136,7 @@
       "ads_txt_found": false,
       "ads_verified_count": 0,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-29T10:28:36Z",
+      "last_pulled_utc": "2026-12-30T07:27:12Z",
       "status": "audited"
     },
     {
@@ -84234,9 +84630,9 @@
     "scope_note": "KidAdLens audits ranked US Kids & Family podcasts as a strictly isolated third measurement plane. Episodes are pulled over Colorado residential egress, tracing every HTTP redirect hop, DAI server, measurement prefix tracker, and publisher ads.txt file. Audio is transcribed on CPU (Parakeet TDT) and verified on open-weights Dual-GPU models. Nothing here mixes with mobile kids’ app seals or 13+ social captures.",
     "chart_eyebrow": "Podcast Ad-Tech Supply Chain",
     "chart_title": "Dynamic Ad Insertion (DAI) & hosting servers observed across kids’ podcast pulls",
-    "chart_sub": "Share of 1495 Colorado episode pulls routed through each DAI or hosting vendor. 144 episodes showed cryptographic byte differences on immediate paired re-pulls, proving server-side dynamic ad insertion.",
+    "chart_sub": "Share of 1506 Colorado episode pulls routed through each DAI or hosting vendor. 151 episodes showed cryptographic byte differences on immediate paired re-pulls, proving server-side dynamic ad insertion.",
     "chart_footer": "Source: KidAdLens CU Boulder Kids’ Podcasts DAI Audit (Colorado residential egress). Observed HTTP redirect hops & audio pulls only — no individual listener data.",
-    "cards_empty": "No corroborated commercial audio ad clips have cleared the >=2-plane gate across 413 audited shows and 1495 Colorado residential episode pulls (1495 transcribed) yet. DAI vendor chains, redirect hops, and paired dynamic-splice proofs are published in the ledger below.",
+    "cards_empty": "No corroborated commercial audio ad clips have cleared the >=2-plane gate across 413 audited shows and 1506 Colorado residential episode pulls (1506 transcribed) yet. DAI vendor chains, redirect hops, and paired dynamic-splice proofs are published in the ledger below.",
     "zeros_note": "Measured zeros are published explicitly with exact denominators. DAI rotates creatives dynamically across time and geography."
   }
 }
