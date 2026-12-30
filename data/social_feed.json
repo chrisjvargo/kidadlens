@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-social-feed/1",
-  "generated_utc": "2026-12-29T22:35:35Z",
+  "generated_utc": "2026-12-30T00:39:52Z",
   "platforms": [
     {
       "id": "tiktok",
@@ -18,16 +18,16 @@
     }
   ],
   "summary": {
-    "ads_seen": 39,
+    "ads_seen": 40,
     "replay_fills": 0,
     "unique_advertisers": 25,
     "categories": 3,
     "code_findings": 2,
     "alcohol_ads": 4,
-    "gambling_ads": 1,
+    "gambling_ads": 2,
     "other_restricted_ads": 0,
     "baseline_ads": 34,
-    "flagged_harm_ads": 5
+    "flagged_harm_ads": 6
   },
   "cards": [
     {
@@ -86,6 +86,21 @@
       "image_path": "img/social/e764244cca312c9f245218ade6534ae86a7e9ff4b664d021407899f5421b1b48.jpg",
       "tier": "social:account-natural",
       "seen_at": "2026-12-20T00:36:07+00:00",
+      "apps": [
+        "Instagram"
+      ]
+    },
+    {
+      "card_id": "soccard_38521822f4f48b",
+      "platform": "instagram",
+      "brand": "fanduel",
+      "display_brand": "FanDuel (Sportsbook · 21+)",
+      "caption": "Paid sportsbook promotion inside a @bleacherreport sports Story — observed on our adult-registered (21+) CU Boulder lab account on Instagram (a 13+ platform), showing how 21+ gambling promotions enter mainstream sports feeds.",
+      "category_id": "gambling",
+      "is_harm_restricted": true,
+      "image_path": "img/social/38521822f4f48b5467157f05c49270e97ac67fa299f57651703f85f51c3ead42.jpg",
+      "tier": "social:account-natural",
+      "seen_at": "2026-12-29T22:35:30+00:00",
       "apps": [
         "Instagram"
       ]
@@ -645,12 +660,12 @@
     {
       "platform": "both",
       "surface": "reproduced ad calls",
-      "statement": "No duplicated ad calls have been reproduced yet from 138 lab-account sessions and 30,301 network flows scanned so far. Any future row will read 'reproduced request, not a child impression'."
+      "statement": "No duplicated ad calls have been reproduced yet from 139 lab-account sessions and 30,553 network flows scanned so far. Any future row will read 'reproduced request, not a child impression'."
     }
   ],
   "labels": {
     "eyebrow": "Social Platform Ad Safety · Lab Research Account",
-    "account_note": "Observed on one adult-registered (21+) CU Boulder researcher account on Instagram (a 13+ platform) — showing what paid alcohol promotions look like inside mainstream sports Stories if a child shares a parent’s feed or enters an adult birth year. No child account or device was used, encrypted app traffic hid most ad payloads (limiting readable captures to n = 39), and nothing here joins the kids’ app exhibits.",
+    "account_note": "Observed on one adult-registered (21+) CU Boulder researcher account on Instagram (a 13+ platform) — showing what paid alcohol promotions look like inside mainstream sports Stories if a child shares a parent’s feed or enters an adult birth year. No child account or device was used, encrypted app traffic hid most ad payloads (limiting readable captures to n = 40), and nothing here joins the kids’ app exhibits.",
     "status_in_progress": "instrumentation in progress",
     "account_label": "CU Boulder lab research account",
     "tiers": {
@@ -669,7 +684,7 @@
     "platforms_heading": "Platforms under lab study",
     "chart_eyebrow": "Aggregate only",
     "chart_title": "Ad categories observed on the adult (21+) Instagram lab account",
-    "chart_headline": "5 age-restricted ads (Alcohol, Gambling & betting) and 34 general-audience baseline ads observed on our adult (21+) lab account on Instagram (a 13+ app) (n = 39; small-sample descriptive snapshot, not population-representative).",
+    "chart_headline": "6 age-restricted ads (Alcohol, Gambling & betting) and 34 general-audience baseline ads observed on our adult (21+) lab account on Instagram (a 13+ app) (n = 40; small-sample descriptive snapshot, not population-representative).",
     "chart_source": "Source: KidAdLens, University of Colorado Boulder (CMDI / APRD) · Lab research account observations.",
     "chart_footer": "Source: KidAdLens, University of Colorado Boulder (CMDI / APRD) · Observation window: Dec 2026 · Adult-registered (21+) lab account on 13+ Instagram · No individual impression data.",
     "cards_heading": "Ads observed on the adult (21+) Instagram lab account",
@@ -683,12 +698,12 @@
   },
   "sources": {
     "coverage": {
-      "sessions": 138,
-      "flows_scanned": 30301,
-      "frames_captured": 5034,
-      "frames_vlm_screened": 4792,
-      "clips_captured": 298,
-      "tls_pinned_rejects": 1286,
+      "sessions": 139,
+      "flows_scanned": 30553,
+      "frames_captured": 5082,
+      "frames_vlm_screened": 4853,
+      "clips_captured": 301,
+      "tls_pinned_rejects": 1287,
       "ui_sponsored_cues": 48,
       "by_platform": {
         "tiktok": {
@@ -701,12 +716,12 @@
           "ui_sponsored_cues": 0
         },
         "instagram": {
-          "sessions": 138,
-          "flows_scanned": 30301,
-          "frames_captured": 5034,
-          "frames_vlm_screened": 4792,
-          "clips_captured": 298,
-          "tls_pinned_rejects": 1286,
+          "sessions": 139,
+          "flows_scanned": 30553,
+          "frames_captured": 5082,
+          "frames_vlm_screened": 4853,
+          "clips_captured": 301,
+          "tls_pinned_rejects": 1287,
           "ui_sponsored_cues": 48
         }
       }

@@ -1,27 +1,27 @@
 {
   "schema": "kidadlens-podcasts-feed/1",
   "isolation": "kids_podcasts_dai_only",
-  "generated_utc": "2026-12-29T22:10:28Z",
+  "generated_utc": "2026-12-30T00:40:43Z",
   "summary": {
     "shows_cataloged": 416,
     "direct_kids_shows": 174,
     "direct_kids_shows_audited": 171,
-    "direct_kids_ads_verified": 237,
+    "direct_kids_ads_verified": 238,
     "direct_kids_high_harm_ads": 4,
     "direct_kids_splices_confirmed": 20,
     "family_co_listen_shows": 242,
-    "co_listen_shows_audited": 241,
-    "co_listen_ads_verified": 1098,
+    "co_listen_shows_audited": 242,
+    "co_listen_ads_verified": 1104,
     "co_listen_high_harm_ads": 45,
-    "co_listen_splices_confirmed": 63,
-    "shows_with_splices": 83,
-    "shows_audited": 412,
-    "episodes_pulled": 1438,
-    "episodes_transcribed": 1438,
+    "co_listen_splices_confirmed": 65,
+    "shows_with_splices": 85,
+    "shows_audited": 413,
+    "episodes_pulled": 1443,
+    "episodes_transcribed": 1443,
     "dai_vendors_seen": 23,
     "tracker_vendors_seen": 9,
-    "paired_splices_confirmed": 129,
-    "ads_verified": 1335,
+    "paired_splices_confirmed": 131,
+    "ads_verified": 1342,
     "high_harm_ads": 49,
     "unique_advertisers": 531,
     "high_harm_by_category": {
@@ -32,7 +32,7 @@
       "mature": 2
     },
     "direct_kids_by_tier": {
-      "child_or_family": 175,
+      "child_or_family": 176,
       "routine_adult": 58,
       "high_harm_adult": 4
     },
@@ -41,7 +41,7 @@
   "dai_breakdown": [
     {
       "vendor": "Megaphone (Spotify)",
-      "pull_count": 437,
+      "pull_count": 439,
       "show_count": 130,
       "share_pct": 30.4
     },
@@ -53,9 +53,9 @@
     },
     {
       "vendor": "Anchor / Spotify",
-      "pull_count": 166,
+      "pull_count": 167,
       "show_count": 51,
-      "share_pct": 11.5
+      "share_pct": 11.6
     },
     {
       "vendor": "ART19 (Amazon/Wondery)",
@@ -77,9 +77,9 @@
     },
     {
       "vendor": "Audioboom",
-      "pull_count": 59,
-      "show_count": 18,
-      "share_pct": 4.1
+      "pull_count": 61,
+      "show_count": 19,
+      "share_pct": 4.2
     },
     {
       "vendor": "Spreaker / iHeart",
@@ -115,27 +115,27 @@
   "tracker_breakdown": [
     {
       "tracker": "Podtrac",
-      "pull_count": 603
+      "pull_count": 605
     },
     {
       "tracker": "Podscribe",
-      "pull_count": 511
+      "pull_count": 514
     },
     {
       "tracker": "Magellan AI",
-      "pull_count": 385
+      "pull_count": 386
     },
     {
       "tracker": "Podsights (Spotify)",
-      "pull_count": 283
+      "pull_count": 284
     },
     {
       "tracker": "Swap.fm",
-      "pull_count": 175
+      "pull_count": 176
     },
     {
       "tracker": "Claritas",
-      "pull_count": 105
+      "pull_count": 106
     },
     {
       "tracker": "OP3",
@@ -24618,6 +24618,117 @@
       "dynamic_splice_confirmed": false,
       "audio_clip_path": "audio/podcasts/e0016f49fd76e615d0b9118af4ad6689afdfa523312f77fd5e0ff6723998ab1a.mp3",
       "audio_clip_sha256": "e0016f49fd76e615d0b9118af4ad6689afdfa523312f77fd5e0ff6723998ab1a",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_7ab54193d6403d",
+      "observed_utc": "2026-12-29T22:20:29Z",
+      "show_id": "apple:6807470569",
+      "show_name": "Receipts with Catherine Rampell",
+      "artist": "The Bulwark",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "Business News",
+      "episode_title": "30: Americans Are Giving Up on Dating—but Lust Is Big Business (w/ Jeremy Pope & Hannah Wohl)",
+      "slot": "pre_roll",
+      "start_s": 0,
+      "end_s": 30,
+      "advertiser": "Orderly Meds",
+      "product_or_service": "Telehealth service for GLP-1 weight loss medications",
+      "ad_type": "dai_commercial",
+      "category": "pharma_telehealth",
+      "category_label": "Pharma & Telehealth",
+      "child_appropriateness": "adult_general",
+      "appropriateness_label": "Adult-Directed Commercial",
+      "promo_code": "",
+      "url_mentioned": "orderly meds dot com",
+      "confidence": 1.0,
+      "evidence_quote": "Orderly Meds makes it easy to get started with personalized support along the way.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "paired_splice_diff"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Paired Splice Diff"
+      ],
+      "dai_vendors": [
+        "Audioboom"
+      ],
+      "tracker_vendors": [
+        "Podscribe",
+        "Podtrac"
+      ],
+      "hop_hosts": [
+        "pscrb.fm",
+        "clrtpod.com",
+        "dts.podtrac.com",
+        "audioboom.com",
+        "d11untcg2uthr3.cloudfront.net",
+        "d11untcg2uthr3.cloudfront.net"
+      ],
+      "dynamic_splice_confirmed": true,
+      "audio_clip_path": "audio/podcasts/a8590d8769437b8de2584f616c6d9e0e67962b7be670f7da8211578149e8106e.mp3",
+      "audio_clip_sha256": "a8590d8769437b8de2584f616c6d9e0e67962b7be670f7da8211578149e8106e",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_5ac7f67b0387d3",
+      "observed_utc": "2026-12-29T22:22:51Z",
+      "show_id": "apple:1737442386",
+      "show_name": "Two Parents & A Podcast",
+      "artist": "Alex & Harrison Fugman",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": 47,
+      "primary_genre": "Parenting",
+      "episode_title": "Q&A: Our 2026 peaks and pits, \"no gifts, please\" & our #1 piece of advice before giving birth",
+      "slot": "pre_roll",
+      "start_s": 30,
+      "end_s": 60,
+      "advertiser": "PayPal",
+      "product_or_service": "Pay in 4 installment payment service",
+      "ad_type": "dai_commercial",
+      "category": "finance_credit",
+      "category_label": "Finance, Crypto & Credit",
+      "child_appropriateness": "adult_general",
+      "appropriateness_label": "Adult-Directed Commercial",
+      "promo_code": "",
+      "url_mentioned": "PayPal.com/payinfor",
+      "confidence": 1.0,
+      "evidence_quote": "PayPal gives you the flexibility to pay now or pay later at checkout. When you pay in four, there's no interest",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip"
+      ],
+      "dai_vendors": [
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Podsights (Spotify)",
+        "Podscribe",
+        "Magellan AI",
+        "Swap.fm",
+        "Claritas"
+      ],
+      "hop_hosts": [
+        "pdst.fm",
+        "pscrb.fm",
+        "mgln.ai",
+        "clrtpod.com",
+        "pdrl.fm",
+        "tracking.swap.fm"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/d6318fd6e3ea8ab36d926311e0797eea7ab215baf16c08f8a57113b6281f9506.mp3",
+      "audio_clip_sha256": "d6318fd6e3ea8ab36d926311e0797eea7ab215baf16c08f8a57113b6281f9506",
       "audio_clip_duration_s": 30,
       "egress_geo": "Colorado residential"
     },
@@ -70370,6 +70481,258 @@
       "audio_clip_sha256": "bf6356377f648ab5897bf64188414b8ac35f146719418a75666a8415d5d0ac67",
       "audio_clip_duration_s": 30,
       "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_ad33fd37e76297",
+      "observed_utc": "2026-12-29T22:20:29Z",
+      "show_id": "apple:6807470569",
+      "show_name": "Receipts with Catherine Rampell",
+      "artist": "The Bulwark",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "Business News",
+      "episode_title": "30: Americans Are Giving Up on Dating—but Lust Is Big Business (w/ Jeremy Pope & Hannah Wohl)",
+      "slot": "pre_roll",
+      "start_s": 30,
+      "end_s": 60,
+      "advertiser": "Kate Farms",
+      "product_or_service": "Plant-based nutrition shakes for kids and adults",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "PLANT20",
+      "url_mentioned": "KateFarms.com",
+      "confidence": 1.0,
+      "evidence_quote": "New KateFarms customers get 20% off with code PLANT20 at KateFarms.com.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "paired_splice_diff"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Paired Splice Diff"
+      ],
+      "dai_vendors": [
+        "Audioboom"
+      ],
+      "tracker_vendors": [
+        "Podscribe",
+        "Podtrac"
+      ],
+      "hop_hosts": [
+        "pscrb.fm",
+        "clrtpod.com",
+        "dts.podtrac.com",
+        "audioboom.com",
+        "d11untcg2uthr3.cloudfront.net",
+        "d11untcg2uthr3.cloudfront.net"
+      ],
+      "dynamic_splice_confirmed": true,
+      "audio_clip_path": "audio/podcasts/c16ed6b5fea3ba3e3f07091f135e05af1136ff6a6782d9d11ea3750332d6624d.mp3",
+      "audio_clip_sha256": "c16ed6b5fea3ba3e3f07091f135e05af1136ff6a6782d9d11ea3750332d6624d",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_f036b29fc576fe",
+      "observed_utc": "2026-12-29T22:20:30Z",
+      "show_id": "apple:6790245635",
+      "show_name": "John Kiriakou's Briefing Room",
+      "artist": "John Kiriakou",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "News",
+      "episode_title": "Don't Mess With Cuba – The CIA Learned That the Hard Way | Episode 51",
+      "slot": "pre_roll",
+      "start_s": 30,
+      "end_s": 60,
+      "advertiser": "Simply",
+      "product_or_service": "Simply juices and fruit drinks",
+      "ad_type": "dai_commercial",
+      "category": "kids_family_brand",
+      "category_label": "Kids & Family Brands",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "",
+      "confidence": 0.95,
+      "evidence_quote": "Crafted with real fruit, simply juices and fruit drinks make any holiday drink effortless",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "paired_splice_diff"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Paired Splice Diff"
+      ],
+      "dai_vendors": [
+        "Anchor / Spotify",
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [],
+      "hop_hosts": [
+        "traffic.megaphone.fm",
+        "dcs-cached.megaphone.fm"
+      ],
+      "dynamic_splice_confirmed": true,
+      "audio_clip_path": "audio/podcasts/452bc69ead9010fe3f92b0534864f39a1d5a6f9915c18d35592cceaa25db7e56.mp3",
+      "audio_clip_sha256": "452bc69ead9010fe3f92b0534864f39a1d5a6f9915c18d35592cceaa25db7e56",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_3fab3764e5cc6c",
+      "observed_utc": "2026-12-29T22:20:30Z",
+      "show_id": "apple:6790245635",
+      "show_name": "John Kiriakou's Briefing Room",
+      "artist": "John Kiriakou",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "News",
+      "episode_title": "Don't Mess With Cuba – The CIA Learned That the Hard Way | Episode 51",
+      "slot": "pre_roll",
+      "start_s": 0,
+      "end_s": 30,
+      "advertiser": "Nordstrom Rack",
+      "product_or_service": "Retail clothing and accessories clearance sale",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "NordstromRack.com",
+      "confidence": 0.95,
+      "evidence_quote": "Get ready, cause Clear the Rack is on at your Nordstrom Rack store.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "paired_splice_diff"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Paired Splice Diff"
+      ],
+      "dai_vendors": [
+        "Anchor / Spotify",
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [],
+      "hop_hosts": [
+        "traffic.megaphone.fm",
+        "dcs-cached.megaphone.fm"
+      ],
+      "dynamic_splice_confirmed": true,
+      "audio_clip_path": "audio/podcasts/c705bfd280f284c1c85e18607993a860a7db2706781de5c45e23a05df49d3a05.mp3",
+      "audio_clip_sha256": "c705bfd280f284c1c85e18607993a860a7db2706781de5c45e23a05df49d3a05",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_5e064d8c470c2c",
+      "observed_utc": "2026-12-29T22:21:25Z",
+      "show_id": "apple:1846261845",
+      "show_name": "The Bible Recap Kids",
+      "artist": "The Bible Recap",
+      "audience_tier": "direct_kids",
+      "apple_chart_rank": 167,
+      "primary_genre": "Kids & Family",
+      "episode_title": "Day 363 (Revelation 6-11)",
+      "slot": "mid_roll",
+      "start_s": 150,
+      "end_s": 180,
+      "advertiser": "Dwell Audio Bible",
+      "product_or_service": "Audio Bible app with automatic scripture and commentary playback",
+      "ad_type": "host_read_sponsor",
+      "category": "media_promo",
+      "category_label": "Media & Cross-Promo",
+      "child_appropriateness": "child_directed",
+      "appropriateness_label": "Child-Directed",
+      "promo_code": "",
+      "url_mentioned": "",
+      "confidence": 0.95,
+      "evidence_quote": "the Bible Recap Kids is available in the Dwell Audio Bible app",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip"
+      ],
+      "dai_vendors": [
+        "Podbean"
+      ],
+      "tracker_vendors": [],
+      "hop_hosts": [
+        "mcdn.podbean.com",
+        "s438.podbean.com"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/d484c1d146742d388497161818e764ebb227d53c86cf7dbd9dbb3fa077569d5d.mp3",
+      "audio_clip_sha256": "d484c1d146742d388497161818e764ebb227d53c86cf7dbd9dbb3fa077569d5d",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_1c95acc83226bb",
+      "observed_utc": "2026-12-29T22:23:43Z",
+      "show_id": "apple:6807470569",
+      "show_name": "Receipts with Catherine Rampell",
+      "artist": "The Bulwark",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "Business News",
+      "episode_title": "32: Trump’s Most Dangerous Operative Hides in Plain Sight (w/ JVL) | Receipts",
+      "slot": "pre_roll",
+      "start_s": 0,
+      "end_s": 30,
+      "advertiser": "Meta",
+      "product_or_service": "Industry youth standards for social media platforms",
+      "ad_type": "dai_commercial",
+      "category": "media_promo",
+      "category_label": "Media & Cross-Promo",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "Meta.com slash teensafety",
+      "confidence": 0.95,
+      "evidence_quote": "We urge you to adopt Meta's new industry youth standards. Together we can empower parents And support teens.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip"
+      ],
+      "dai_vendors": [
+        "Audioboom"
+      ],
+      "tracker_vendors": [
+        "Podscribe",
+        "Podtrac"
+      ],
+      "hop_hosts": [
+        "pscrb.fm",
+        "clrtpod.com",
+        "dts.podtrac.com",
+        "audioboom.com",
+        "d11untcg2uthr3.cloudfront.net",
+        "d11untcg2uthr3.cloudfront.net"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/43c65a69193a7737f03f48115c36342eb569d3592ef1a586cfb9c527707cf0df.mp3",
+      "audio_clip_sha256": "43c65a69193a7737f03f48115c36342eb569d3592ef1a586cfb9c527707cf0df",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
     }
   ],
   "shows_ledger": [
@@ -71718,6 +72081,34 @@
       "status": "audited"
     },
     {
+      "show_id": "apple:1737442386",
+      "apple_chart_rank": 47,
+      "name": "Two Parents & A Podcast",
+      "artist": "Alex & Harrison Fugman",
+      "audience_tier": "family_co_listen",
+      "primary_genre": "Parenting",
+      "feed_host": "rss.pdrl.fm",
+      "pulls_count": 5,
+      "episodes_transcribed": 5,
+      "dai_vendors": [
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Podsights (Spotify)",
+        "Podscribe",
+        "Magellan AI",
+        "Swap.fm",
+        "Claritas"
+      ],
+      "hop_count_max": 11,
+      "dynamic_splice_confirmed": false,
+      "ads_txt_found": false,
+      "ads_verified_count": 9,
+      "high_harm_count": 0,
+      "last_pulled_utc": "2026-12-29T22:22:51Z",
+      "status": "audited"
+    },
+    {
       "show_id": "apple:1708770719",
       "apple_chart_rank": 87,
       "name": "Dear Dance Mom...",
@@ -72188,34 +72579,6 @@
       "ads_verified_count": 8,
       "high_harm_count": 0,
       "last_pulled_utc": "2026-12-29T07:31:14Z",
-      "status": "audited"
-    },
-    {
-      "show_id": "apple:1737442386",
-      "apple_chart_rank": 47,
-      "name": "Two Parents & A Podcast",
-      "artist": "Alex & Harrison Fugman",
-      "audience_tier": "family_co_listen",
-      "primary_genre": "Parenting",
-      "feed_host": "rss.pdrl.fm",
-      "pulls_count": 4,
-      "episodes_transcribed": 4,
-      "dai_vendors": [
-        "Megaphone (Spotify)"
-      ],
-      "tracker_vendors": [
-        "Podsights (Spotify)",
-        "Podscribe",
-        "Magellan AI",
-        "Swap.fm",
-        "Claritas"
-      ],
-      "hop_count_max": 11,
-      "dynamic_splice_confirmed": false,
-      "ads_txt_found": false,
-      "ads_verified_count": 8,
-      "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-27T07:25:16Z",
       "status": "audited"
     },
     {
@@ -73134,6 +73497,29 @@
       "status": "audited"
     },
     {
+      "show_id": "apple:6790245635",
+      "apple_chart_rank": null,
+      "name": "John Kiriakou's Briefing Room",
+      "artist": "John Kiriakou",
+      "audience_tier": "family_co_listen",
+      "primary_genre": "News",
+      "feed_host": "anchor.fm",
+      "pulls_count": 4,
+      "episodes_transcribed": 4,
+      "dai_vendors": [
+        "Anchor / Spotify",
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [],
+      "hop_count_max": 2,
+      "dynamic_splice_confirmed": true,
+      "ads_txt_found": false,
+      "ads_verified_count": 5,
+      "high_harm_count": 0,
+      "last_pulled_utc": "2026-12-29T22:20:30Z",
+      "status": "audited"
+    },
+    {
       "show_id": "apple:1739138143",
       "apple_chart_rank": 84,
       "name": "Mysteries About True Histories (M.A.T.H.)",
@@ -73180,6 +73566,28 @@
       "ads_verified_count": 5,
       "high_harm_count": 0,
       "last_pulled_utc": "2026-12-19T03:49:55Z",
+      "status": "audited"
+    },
+    {
+      "show_id": "apple:1846261845",
+      "apple_chart_rank": 167,
+      "name": "The Bible Recap Kids",
+      "artist": "The Bible Recap",
+      "audience_tier": "direct_kids",
+      "primary_genre": "Kids & Family",
+      "feed_host": "feed.podbean.com",
+      "pulls_count": 6,
+      "episodes_transcribed": 6,
+      "dai_vendors": [
+        "Podbean"
+      ],
+      "tracker_vendors": [],
+      "hop_count_max": 2,
+      "dynamic_splice_confirmed": false,
+      "ads_txt_found": false,
+      "ads_verified_count": 5,
+      "high_harm_count": 0,
+      "last_pulled_utc": "2026-12-29T22:21:25Z",
       "status": "audited"
     },
     {
@@ -73813,28 +74221,6 @@
       "status": "audited"
     },
     {
-      "show_id": "apple:1846261845",
-      "apple_chart_rank": 167,
-      "name": "The Bible Recap Kids",
-      "artist": "The Bible Recap",
-      "audience_tier": "direct_kids",
-      "primary_genre": "Kids & Family",
-      "feed_host": "feed.podbean.com",
-      "pulls_count": 5,
-      "episodes_transcribed": 5,
-      "dai_vendors": [
-        "Podbean"
-      ],
-      "tracker_vendors": [],
-      "hop_count_max": 2,
-      "dynamic_splice_confirmed": false,
-      "ads_txt_found": false,
-      "ads_verified_count": 4,
-      "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-29T01:20:54Z",
-      "status": "audited"
-    },
-    {
       "show_id": "apple:349669609",
       "apple_chart_rank": 176,
       "name": "ONE Extraordinary Marriage Show",
@@ -74262,6 +74648,31 @@
       "status": "audited"
     },
     {
+      "show_id": "apple:6807470569",
+      "apple_chart_rank": null,
+      "name": "Receipts with Catherine Rampell",
+      "artist": "The Bulwark",
+      "audience_tier": "family_co_listen",
+      "primary_genre": "Business News",
+      "feed_host": "audioboom.com",
+      "pulls_count": 2,
+      "episodes_transcribed": 2,
+      "dai_vendors": [
+        "Audioboom"
+      ],
+      "tracker_vendors": [
+        "Podscribe",
+        "Podtrac"
+      ],
+      "hop_count_max": 6,
+      "dynamic_splice_confirmed": true,
+      "ads_txt_found": false,
+      "ads_verified_count": 3,
+      "high_harm_count": 0,
+      "last_pulled_utc": "2026-12-29T22:23:43Z",
+      "status": "audited"
+    },
+    {
       "show_id": "apple:1665219519",
       "apple_chart_rank": null,
       "name": "Reuters World News",
@@ -74654,29 +75065,6 @@
       "ads_verified_count": 3,
       "high_harm_count": 0,
       "last_pulled_utc": "2026-12-19T04:32:06Z",
-      "status": "audited"
-    },
-    {
-      "show_id": "apple:6790245635",
-      "apple_chart_rank": null,
-      "name": "John Kiriakou's Briefing Room",
-      "artist": "John Kiriakou",
-      "audience_tier": "family_co_listen",
-      "primary_genre": "News",
-      "feed_host": "anchor.fm",
-      "pulls_count": 3,
-      "episodes_transcribed": 3,
-      "dai_vendors": [
-        "Anchor / Spotify",
-        "Megaphone (Spotify)"
-      ],
-      "tracker_vendors": [],
-      "hop_count_max": 2,
-      "dynamic_splice_confirmed": false,
-      "ads_txt_found": false,
-      "ads_verified_count": 3,
-      "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-28T22:22:39Z",
       "status": "audited"
     },
     {
@@ -80308,26 +80696,6 @@
       "status": "cataloged"
     },
     {
-      "show_id": "apple:6807470569",
-      "apple_chart_rank": null,
-      "name": "Receipts with Catherine Rampell",
-      "artist": "The Bulwark",
-      "audience_tier": "family_co_listen",
-      "primary_genre": "Business News",
-      "feed_host": "audioboom.com",
-      "pulls_count": 0,
-      "episodes_transcribed": 0,
-      "dai_vendors": [],
-      "tracker_vendors": [],
-      "hop_count_max": 0,
-      "dynamic_splice_confirmed": false,
-      "ads_txt_found": false,
-      "ads_verified_count": 0,
-      "high_harm_count": 0,
-      "last_pulled_utc": "",
-      "status": "cataloged"
-    },
-    {
       "show_id": "apple:6838421011",
       "apple_chart_rank": null,
       "name": "Sleep Tight Stories - Bedtime Stories for Kids",
@@ -80351,7 +80719,7 @@
   "measured_zeros": [
     {
       "surface": "Shows with zero verified ads in current Colorado pulls",
-      "statement": "163 of 412 audited shows had 0 verified commercial ads inserted during these Colorado residential pulls. Public radio and subscription-backed shows frequently serve sponsor-free audio or house promos; DAI-enabled feeds may serve different ads on subsequent pulls."
+      "statement": "163 of 413 audited shows had 0 verified commercial ads inserted during these Colorado residential pulls. Public radio and subscription-backed shows frequently serve sponsor-free audio or house promos; DAI-enabled feeds may serve different ads on subsequent pulls."
     }
   ],
   "labels": {
@@ -80359,9 +80727,9 @@
     "scope_note": "KidAdLens audits ranked US Kids & Family podcasts as a strictly isolated third measurement plane. Episodes are pulled over Colorado residential egress, tracing every HTTP redirect hop, DAI server, measurement prefix tracker, and publisher ads.txt file. Audio is transcribed on CPU (Parakeet TDT) and verified on open-weights Dual-GPU models. Nothing here mixes with mobile kids’ app seals or 13+ social captures.",
     "chart_eyebrow": "Podcast Ad-Tech Supply Chain",
     "chart_title": "Dynamic Ad Insertion (DAI) & hosting servers observed across kids’ podcast pulls",
-    "chart_sub": "Share of 1438 Colorado episode pulls routed through each DAI or hosting vendor. 129 episodes showed cryptographic byte differences on immediate paired re-pulls, proving server-side dynamic ad insertion.",
+    "chart_sub": "Share of 1443 Colorado episode pulls routed through each DAI or hosting vendor. 131 episodes showed cryptographic byte differences on immediate paired re-pulls, proving server-side dynamic ad insertion.",
     "chart_footer": "Source: KidAdLens CU Boulder Kids’ Podcasts DAI Audit (Colorado residential egress). Observed HTTP redirect hops & audio pulls only — no individual listener data.",
-    "cards_empty": "No corroborated commercial audio ad clips have cleared the >=2-plane gate across 412 audited shows and 1438 Colorado residential episode pulls (1438 transcribed) yet. DAI vendor chains, redirect hops, and paired dynamic-splice proofs are published in the ledger below.",
+    "cards_empty": "No corroborated commercial audio ad clips have cleared the >=2-plane gate across 413 audited shows and 1443 Colorado residential episode pulls (1443 transcribed) yet. DAI vendor chains, redirect hops, and paired dynamic-splice proofs are published in the ledger below.",
     "zeros_note": "Measured zeros are published explicitly with exact denominators. DAI rotates creatives dynamically across time and geography."
   }
 }
