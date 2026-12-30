@@ -1,7 +1,7 @@
 {
   "schema": "kidadlens-podcasts-feed/1",
   "isolation": "kids_podcasts_dai_only",
-  "generated_utc": "2026-12-30T14:40:29Z",
+  "generated_utc": "2026-12-30T16:42:20Z",
   "summary": {
     "shows_cataloged": 416,
     "direct_kids_shows": 174,
@@ -11,19 +11,19 @@
     "direct_kids_splices_confirmed": 25,
     "family_co_listen_shows": 242,
     "co_listen_shows_audited": 242,
-    "co_listen_ads_verified": 1190,
+    "co_listen_ads_verified": 1198,
     "co_listen_high_harm_ads": 49,
-    "co_listen_splices_confirmed": 69,
-    "shows_with_splices": 94,
+    "co_listen_splices_confirmed": 70,
+    "shows_with_splices": 95,
     "shows_audited": 413,
-    "episodes_pulled": 1542,
-    "episodes_transcribed": 1542,
+    "episodes_pulled": 1556,
+    "episodes_transcribed": 1556,
     "dai_vendors_seen": 23,
     "tracker_vendors_seen": 9,
-    "paired_splices_confirmed": 158,
-    "ads_verified": 1437,
+    "paired_splices_confirmed": 160,
+    "ads_verified": 1445,
     "high_harm_ads": 53,
-    "unique_advertisers": 567,
+    "unique_advertisers": 569,
     "high_harm_by_category": {
       "gambling": 26,
       "pharma": 13,
@@ -41,31 +41,31 @@
   "dai_breakdown": [
     {
       "vendor": "Megaphone (Spotify)",
-      "pull_count": 464,
+      "pull_count": 467,
       "show_count": 130,
-      "share_pct": 30.1
+      "share_pct": 30.0
     },
     {
       "vendor": "Simplecast (SiriusXM)",
-      "pull_count": 235,
+      "pull_count": 239,
       "show_count": 61,
-      "share_pct": 15.2
+      "share_pct": 15.4
     },
     {
       "vendor": "Anchor / Spotify",
-      "pull_count": 181,
+      "pull_count": 184,
       "show_count": 51,
-      "share_pct": 11.7
+      "share_pct": 11.8
     },
     {
       "vendor": "ART19 (Amazon/Wondery)",
-      "pull_count": 126,
+      "pull_count": 127,
       "show_count": 36,
       "share_pct": 8.2
     },
     {
       "vendor": "Omny / Triton Digital",
-      "pull_count": 110,
+      "pull_count": 111,
       "show_count": 29,
       "share_pct": 7.1
     },
@@ -79,7 +79,7 @@
       "vendor": "Audioboom",
       "pull_count": 66,
       "show_count": 19,
-      "share_pct": 4.3
+      "share_pct": 4.2
     },
     {
       "vendor": "Spreaker / iHeart",
@@ -94,15 +94,15 @@
       "share_pct": 3.2
     },
     {
+      "vendor": "NPR",
+      "pull_count": 33,
+      "show_count": 5,
+      "share_pct": 2.1
+    },
+    {
       "vendor": "PRX / Dovetail",
       "pull_count": 31,
       "show_count": 11,
-      "share_pct": 2.0
-    },
-    {
-      "vendor": "NPR",
-      "pull_count": 31,
-      "show_count": 5,
       "share_pct": 2.0
     },
     {
@@ -115,7 +115,7 @@
   "tracker_breakdown": [
     {
       "tracker": "Podtrac",
-      "pull_count": 665
+      "pull_count": 671
     },
     {
       "tracker": "Podscribe",
@@ -127,11 +127,11 @@
     },
     {
       "tracker": "Podsights (Spotify)",
-      "pull_count": 318
+      "pull_count": 322
     },
     {
       "tracker": "Swap.fm",
-      "pull_count": 184
+      "pull_count": 186
     },
     {
       "tracker": "Claritas",
@@ -26408,6 +26408,111 @@
       "dynamic_splice_confirmed": false,
       "audio_clip_path": "audio/podcasts/ae2986d500fb623dcf07e0cf3f3606292495f7b3842a6859ff5541e586112ab9.mp3",
       "audio_clip_sha256": "ae2986d500fb623dcf07e0cf3f3606292495f7b3842a6859ff5541e586112ab9",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_233509f569d96c",
+      "observed_utc": "2026-12-30T16:22:02Z",
+      "show_id": "apple:121493675",
+      "show_name": "NPR News Now",
+      "artist": "NPR",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "Daily News",
+      "episode_title": "11am ET, December 30 | The latest headlines from NPR",
+      "slot": "pre_roll",
+      "start_s": 0,
+      "end_s": 30,
+      "advertiser": "Schwab",
+      "product_or_service": "self-directed investing to full service wealth management",
+      "ad_type": "dai_commercial",
+      "category": "finance_banking",
+      "category_label": "Banking & Investing",
+      "child_appropriateness": "adult_general",
+      "appropriateness_label": "Adult-Directed Commercial",
+      "promo_code": "",
+      "url_mentioned": "",
+      "confidence": 1.0,
+      "evidence_quote": "This message comes from Schwab. At Schwab, you can get everything from self-directed investing",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "paired_splice_diff"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Paired Splice Diff"
+      ],
+      "dai_vendors": [
+        "NPR",
+        "Anchor / Spotify",
+        "Simplecast (SiriusXM)"
+      ],
+      "tracker_vendors": [
+        "Podtrac"
+      ],
+      "hop_hosts": [
+        "prfx.byspotify.com",
+        "play.podtrac.com",
+        "npr.simplecastaudio.com",
+        "npr.simplecastaudio.com"
+      ],
+      "dynamic_splice_confirmed": true,
+      "audio_clip_path": "audio/podcasts/3586a0ed0c249cae4523d7a51b63f2af6e3aeea80d80a8040eb49c3a5ec37125.mp3",
+      "audio_clip_sha256": "3586a0ed0c249cae4523d7a51b63f2af6e3aeea80d80a8040eb49c3a5ec37125",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_20f426c0407e3f",
+      "observed_utc": "2026-12-30T16:23:58Z",
+      "show_id": "apple:1665219519",
+      "show_name": "Reuters World News",
+      "artist": "Reuters",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "Daily News",
+      "episode_title": "Cuba, Israeli intelligence and a holy Chow",
+      "slot": "mid_roll",
+      "start_s": 60,
+      "end_s": 90,
+      "advertiser": "The Shield of America",
+      "product_or_service": "Alliance to protect supply chains, defend critical infrastructure, and secure essential resources",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "adult_general",
+      "appropriateness_label": "Adult-Directed Commercial",
+      "promo_code": "",
+      "url_mentioned": "",
+      "confidence": 0.95,
+      "evidence_quote": "The shield of America is the first ever alliance of its kind to protect our Supply chains.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Podsights (Spotify)"
+      ],
+      "hop_hosts": [
+        "pdst.fm",
+        "traffic.megaphone.fm",
+        "dcs-cached.megaphone.fm"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/543021bfcb9d5907610ce6ba95784b6c3fb7ff991650387b253fd847a2726da1.mp3",
+      "audio_clip_sha256": "543021bfcb9d5907610ce6ba95784b6c3fb7ff991650387b253fd847a2726da1",
       "audio_clip_duration_s": 30,
       "egress_geo": "Colorado residential"
     },
@@ -75883,6 +75988,320 @@
       "audio_clip_sha256": "26b0b5729d179fffc4e8267114209c2744e55e169deea0fae85abbd4b59da380",
       "audio_clip_duration_s": 30,
       "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_5fd4fe6f1bc713",
+      "observed_utc": "2026-12-30T16:22:02Z",
+      "show_id": "apple:6843000375",
+      "show_name": "The Jeweler",
+      "artist": "NBC News",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "True Crime",
+      "episode_title": "The Shifting Tides",
+      "slot": "pre_roll",
+      "start_s": 0,
+      "end_s": 30,
+      "advertiser": "ASPCA",
+      "product_or_service": "Animal rescue, rehabilitation, and adoption services",
+      "ad_type": "dai_commercial",
+      "category": "kids_family_brand",
+      "category_label": "Kids & Family Brands",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "aspca.org/we-go-there",
+      "confidence": 0.95,
+      "evidence_quote": "For 160 years, the ASPCA has been creating a better world for animals. Join us at aspca.org slash we go there.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "paired_splice_diff",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Paired Splice Diff",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Simplecast (SiriusXM)"
+      ],
+      "tracker_vendors": [
+        "Podtrac",
+        "Swap.fm"
+      ],
+      "hop_hosts": [
+        "dts.podtrac.com",
+        "tracking.swap.fm",
+        "nbcnews.simplecastaudio.com",
+        "nbcnews.simplecastaudio.com"
+      ],
+      "dynamic_splice_confirmed": true,
+      "audio_clip_path": "audio/podcasts/f153c321b11b3360ba6c676da28aff0b1473f33601f8afcc48b6771dd8d14193.mp3",
+      "audio_clip_sha256": "f153c321b11b3360ba6c676da28aff0b1473f33601f8afcc48b6771dd8d14193",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_f3c1b58cfb0a2c",
+      "observed_utc": "2026-12-30T16:22:02Z",
+      "show_id": "apple:6843000375",
+      "show_name": "The Jeweler",
+      "artist": "NBC News",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "True Crime",
+      "episode_title": "The Shifting Tides",
+      "slot": "pre_roll",
+      "start_s": 30,
+      "end_s": 60,
+      "advertiser": "Mazda",
+      "product_or_service": "Automobiles (Mazda SUVs and cars)",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "MazdaUSA.com",
+      "confidence": 1.0,
+      "evidence_quote": "At Mazda, we think about safety all year long, because the same engineering that makes every Mazda a joy to drive",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "paired_splice_diff",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Paired Splice Diff",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Simplecast (SiriusXM)"
+      ],
+      "tracker_vendors": [
+        "Podtrac",
+        "Swap.fm"
+      ],
+      "hop_hosts": [
+        "dts.podtrac.com",
+        "tracking.swap.fm",
+        "nbcnews.simplecastaudio.com",
+        "nbcnews.simplecastaudio.com"
+      ],
+      "dynamic_splice_confirmed": true,
+      "audio_clip_path": "audio/podcasts/df8e5a88389204e20fc6f543335a01858c716a0c3135e24892115e397b27c47a.mp3",
+      "audio_clip_sha256": "df8e5a88389204e20fc6f543335a01858c716a0c3135e24892115e397b27c47a",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_3cae644d7f0a9f",
+      "observed_utc": "2026-12-30T16:23:52Z",
+      "show_id": "apple:1495251160",
+      "show_name": "John Solomon Reports",
+      "artist": "John Solomon",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "Politics",
+      "episode_title": "Rep. Mario Díaz-Balart Says Failing to Strike Cuba Would Have Been ‘Gross Negligence,’ Calls for End of Communist Regime",
+      "slot": "pre_roll",
+      "start_s": 0,
+      "end_s": 30,
+      "advertiser": "Ghostbed",
+      "product_or_service": "Mattresses and engineered sleep systems",
+      "ad_type": "host_read_sponsor",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "",
+      "confidence": 0.95,
+      "evidence_quote": "Hey folks, a word from one of our great sponsors, Ghostbed.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "ART19 (Amazon/Wondery)"
+      ],
+      "tracker_vendors": [],
+      "hop_hosts": [
+        "rss.art19.com",
+        "rss.art19.com",
+        "content.production.cdn.art19.com"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/2c09cf00c080583ccaedbcc2bf7d0989941a78356b8e1031585bcf0168f999a6.mp3",
+      "audio_clip_sha256": "2c09cf00c080583ccaedbcc2bf7d0989941a78356b8e1031585bcf0168f999a6",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_c7a6540ac9aedf",
+      "observed_utc": "2026-12-30T16:23:52Z",
+      "show_id": "apple:1495251160",
+      "show_name": "John Solomon Reports",
+      "artist": "John Solomon",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "Politics",
+      "episode_title": "Rep. Mario Díaz-Balart Says Failing to Strike Cuba Would Have Been ‘Gross Negligence,’ Calls for End of Communist Regime",
+      "slot": "mid_roll",
+      "start_s": 60,
+      "end_s": 90,
+      "advertiser": "Native Hydrate",
+      "product_or_service": "Hydration supplement with amino acids and electrolytes",
+      "ad_type": "host_read_sponsor",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "nativehydrate.com/justnews",
+      "confidence": 0.95,
+      "evidence_quote": "That's why I personally like And use native hydrate.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "ART19 (Amazon/Wondery)"
+      ],
+      "tracker_vendors": [],
+      "hop_hosts": [
+        "rss.art19.com",
+        "rss.art19.com",
+        "content.production.cdn.art19.com"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/9d3ad4f57f3279f6607b5614c7d4951ba79988d31441d2e857c4c91be8195d96.mp3",
+      "audio_clip_sha256": "9d3ad4f57f3279f6607b5614c7d4951ba79988d31441d2e857c4c91be8195d96",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_f95b5cf7e95761",
+      "observed_utc": "2026-12-30T16:23:58Z",
+      "show_id": "apple:1665219519",
+      "show_name": "Reuters World News",
+      "artist": "Reuters",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "Daily News",
+      "episode_title": "Cuba, Israeli intelligence and a holy Chow",
+      "slot": "pre_roll",
+      "start_s": 30,
+      "end_s": 60,
+      "advertiser": "The Energy Tailgate",
+      "product_or_service": "Podcast about energy topics",
+      "ad_type": "dai_commercial",
+      "category": "media_promo",
+      "category_label": "Media & Cross-Promo",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "",
+      "confidence": 0.95,
+      "evidence_quote": "I'm Tanner Faust and the Energy Tailgate is back. With straight talk about the energy",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Podsights (Spotify)"
+      ],
+      "hop_hosts": [
+        "pdst.fm",
+        "traffic.megaphone.fm",
+        "dcs-cached.megaphone.fm"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/8dee8e863105d8644c81bb16f45f746664efed8890436989d684c43b7cd03109.mp3",
+      "audio_clip_sha256": "8dee8e863105d8644c81bb16f45f746664efed8890436989d684c43b7cd03109",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_154da2f45277eb",
+      "observed_utc": "2026-12-30T16:24:21Z",
+      "show_id": "apple:75462585",
+      "show_name": "NBC Nightly News with Tom Llamas",
+      "artist": "NBC News",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "Politics",
+      "episode_title": "Tuesday, December 29, 2026",
+      "slot": "pre_roll",
+      "start_s": 0,
+      "end_s": 30,
+      "advertiser": "Meta",
+      "product_or_service": "Industry youth standards and teen safety resources",
+      "ad_type": "dai_commercial",
+      "category": "media_promo",
+      "category_label": "Media & Cross-Promo",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "Meta.com/Teensafety",
+      "confidence": 0.95,
+      "evidence_quote": "We urge you to adopt Meta's new industry youth standards. Together we can empower parents. And support teens.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Simplecast (SiriusXM)"
+      ],
+      "tracker_vendors": [
+        "Podtrac",
+        "Podsights (Spotify)",
+        "Swap.fm"
+      ],
+      "hop_hosts": [
+        "dts.podtrac.com",
+        "pdst.fm",
+        "tracking.swap.fm",
+        "nbcnews.simplecastaudio.com",
+        "nbcnews.simplecastaudio.com"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/95e0cf293f00b2bb18d614b1571d764a8b1b607de86bfc70ab9ec5624b4a4059.mp3",
+      "audio_clip_sha256": "95e0cf293f00b2bb18d614b1571d764a8b1b607de86bfc70ab9ec5624b4a4059",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
     }
   ],
   "shows_ledger": [
@@ -75938,6 +76357,31 @@
       "status": "audited"
     },
     {
+      "show_id": "apple:6843000375",
+      "apple_chart_rank": null,
+      "name": "The Jeweler",
+      "artist": "NBC News",
+      "audience_tier": "family_co_listen",
+      "primary_genre": "True Crime",
+      "feed_host": "feeds.simplecast.com",
+      "pulls_count": 6,
+      "episodes_transcribed": 6,
+      "dai_vendors": [
+        "Simplecast (SiriusXM)"
+      ],
+      "tracker_vendors": [
+        "Podtrac",
+        "Swap.fm"
+      ],
+      "hop_count_max": 4,
+      "dynamic_splice_confirmed": true,
+      "ads_txt_found": true,
+      "ads_verified_count": 11,
+      "high_harm_count": 3,
+      "last_pulled_utc": "2026-12-30T16:22:02Z",
+      "status": "audited"
+    },
+    {
       "show_id": "apple:1192761536",
       "apple_chart_rank": null,
       "name": "Pod Save America",
@@ -75961,31 +76405,6 @@
       "ads_verified_count": 9,
       "high_harm_count": 3,
       "last_pulled_utc": "2026-12-29T07:25:20Z",
-      "status": "audited"
-    },
-    {
-      "show_id": "apple:6843000375",
-      "apple_chart_rank": null,
-      "name": "The Jeweler",
-      "artist": "NBC News",
-      "audience_tier": "family_co_listen",
-      "primary_genre": "True Crime",
-      "feed_host": "feeds.simplecast.com",
-      "pulls_count": 5,
-      "episodes_transcribed": 5,
-      "dai_vendors": [
-        "Simplecast (SiriusXM)"
-      ],
-      "tracker_vendors": [
-        "Podtrac",
-        "Swap.fm"
-      ],
-      "hop_count_max": 4,
-      "dynamic_splice_confirmed": true,
-      "ads_txt_found": true,
-      "ads_verified_count": 9,
-      "high_harm_count": 3,
-      "last_pulled_utc": "2026-12-28T16:24:41Z",
       "status": "audited"
     },
     {
@@ -77107,6 +77526,28 @@
       "status": "audited"
     },
     {
+      "show_id": "apple:1495251160",
+      "apple_chart_rank": null,
+      "name": "John Solomon Reports",
+      "artist": "John Solomon",
+      "audience_tier": "family_co_listen",
+      "primary_genre": "Politics",
+      "feed_host": "rss.art19.com",
+      "pulls_count": 5,
+      "episodes_transcribed": 5,
+      "dai_vendors": [
+        "ART19 (Amazon/Wondery)"
+      ],
+      "tracker_vendors": [],
+      "hop_count_max": 3,
+      "dynamic_splice_confirmed": false,
+      "ads_txt_found": true,
+      "ads_verified_count": 11,
+      "high_harm_count": 0,
+      "last_pulled_utc": "2026-12-30T16:23:52Z",
+      "status": "audited"
+    },
+    {
       "show_id": "apple:356157099",
       "apple_chart_rank": null,
       "name": "Newshour",
@@ -77614,28 +78055,6 @@
       "status": "audited"
     },
     {
-      "show_id": "apple:1495251160",
-      "apple_chart_rank": null,
-      "name": "John Solomon Reports",
-      "artist": "John Solomon",
-      "audience_tier": "family_co_listen",
-      "primary_genre": "Politics",
-      "feed_host": "rss.art19.com",
-      "pulls_count": 4,
-      "episodes_transcribed": 4,
-      "dai_vendors": [
-        "ART19 (Amazon/Wondery)"
-      ],
-      "tracker_vendors": [],
-      "hop_count_max": 3,
-      "dynamic_splice_confirmed": false,
-      "ads_txt_found": true,
-      "ads_verified_count": 9,
-      "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-29T19:23:38Z",
-      "status": "audited"
-    },
-    {
       "show_id": "apple:1608813794",
       "apple_chart_rank": null,
       "name": "MrBallen Podcast: Strange, Dark & Mysterious Stories",
@@ -77777,6 +78196,32 @@
       "ads_verified_count": 8,
       "high_harm_count": 0,
       "last_pulled_utc": "2026-12-27T16:22:55Z",
+      "status": "audited"
+    },
+    {
+      "show_id": "apple:75462585",
+      "apple_chart_rank": null,
+      "name": "NBC Nightly News with Tom Llamas",
+      "artist": "NBC News",
+      "audience_tier": "family_co_listen",
+      "primary_genre": "Politics",
+      "feed_host": "podcastfeeds.nbcnews.com",
+      "pulls_count": 5,
+      "episodes_transcribed": 5,
+      "dai_vendors": [
+        "Simplecast (SiriusXM)"
+      ],
+      "tracker_vendors": [
+        "Podtrac",
+        "Podsights (Spotify)",
+        "Swap.fm"
+      ],
+      "hop_count_max": 5,
+      "dynamic_splice_confirmed": true,
+      "ads_txt_found": true,
+      "ads_verified_count": 8,
+      "high_harm_count": 0,
+      "last_pulled_utc": "2026-12-30T16:24:21Z",
       "status": "audited"
     },
     {
@@ -77971,8 +78416,8 @@
       "audience_tier": "family_co_listen",
       "primary_genre": "News",
       "feed_host": "www.omnycontent.com",
-      "pulls_count": 4,
-      "episodes_transcribed": 4,
+      "pulls_count": 5,
+      "episodes_transcribed": 5,
       "dai_vendors": [
         "Omny / Triton Digital"
       ],
@@ -77982,7 +78427,7 @@
       "ads_txt_found": true,
       "ads_verified_count": 8,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-29T19:25:22Z",
+      "last_pulled_utc": "2026-12-30T16:25:12Z",
       "status": "audited"
     },
     {
@@ -78034,32 +78479,6 @@
       "ads_verified_count": 7,
       "high_harm_count": 0,
       "last_pulled_utc": "2026-12-30T01:22:10Z",
-      "status": "audited"
-    },
-    {
-      "show_id": "apple:75462585",
-      "apple_chart_rank": null,
-      "name": "NBC Nightly News with Tom Llamas",
-      "artist": "NBC News",
-      "audience_tier": "family_co_listen",
-      "primary_genre": "Politics",
-      "feed_host": "podcastfeeds.nbcnews.com",
-      "pulls_count": 4,
-      "episodes_transcribed": 4,
-      "dai_vendors": [
-        "Simplecast (SiriusXM)"
-      ],
-      "tracker_vendors": [
-        "Podtrac",
-        "Podsights (Spotify)",
-        "Swap.fm"
-      ],
-      "hop_count_max": 5,
-      "dynamic_splice_confirmed": true,
-      "ads_txt_found": true,
-      "ads_verified_count": 7,
-      "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-29T19:23:32Z",
       "status": "audited"
     },
     {
@@ -78251,8 +78670,8 @@
       "audience_tier": "family_co_listen",
       "primary_genre": "Politics",
       "feed_host": "feeds.megaphone.fm",
-      "pulls_count": 7,
-      "episodes_transcribed": 7,
+      "pulls_count": 9,
+      "episodes_transcribed": 9,
       "dai_vendors": [
         "Megaphone (Spotify)"
       ],
@@ -78265,7 +78684,7 @@
       "ads_txt_found": true,
       "ads_verified_count": 7,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-29T19:24:39Z",
+      "last_pulled_utc": "2026-12-30T16:24:36Z",
       "status": "audited"
     },
     {
@@ -78767,6 +79186,30 @@
       "ads_verified_count": 5,
       "high_harm_count": 0,
       "last_pulled_utc": "2026-12-29T22:20:30Z",
+      "status": "audited"
+    },
+    {
+      "show_id": "apple:1665219519",
+      "apple_chart_rank": null,
+      "name": "Reuters World News",
+      "artist": "Reuters",
+      "audience_tier": "family_co_listen",
+      "primary_genre": "Daily News",
+      "feed_host": "feeds.megaphone.fm",
+      "pulls_count": 6,
+      "episodes_transcribed": 6,
+      "dai_vendors": [
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Podsights (Spotify)"
+      ],
+      "hop_count_max": 3,
+      "dynamic_splice_confirmed": true,
+      "ads_txt_found": true,
+      "ads_verified_count": 5,
+      "high_harm_count": 0,
+      "last_pulled_utc": "2026-12-30T16:23:58Z",
       "status": "audited"
     },
     {
@@ -79954,30 +80397,6 @@
       "status": "audited"
     },
     {
-      "show_id": "apple:1665219519",
-      "apple_chart_rank": null,
-      "name": "Reuters World News",
-      "artist": "Reuters",
-      "audience_tier": "family_co_listen",
-      "primary_genre": "Daily News",
-      "feed_host": "feeds.megaphone.fm",
-      "pulls_count": 5,
-      "episodes_transcribed": 5,
-      "dai_vendors": [
-        "Megaphone (Spotify)"
-      ],
-      "tracker_vendors": [
-        "Podsights (Spotify)"
-      ],
-      "hop_count_max": 3,
-      "dynamic_splice_confirmed": true,
-      "ads_txt_found": true,
-      "ads_verified_count": 3,
-      "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-29T19:23:35Z",
-      "status": "audited"
-    },
-    {
       "show_id": "apple:1891413273",
       "apple_chart_rank": null,
       "name": "The Slippery",
@@ -80686,6 +81105,32 @@
       "ads_verified_count": 2,
       "high_harm_count": 0,
       "last_pulled_utc": "2026-12-19T07:21:25Z",
+      "status": "audited"
+    },
+    {
+      "show_id": "apple:121493675",
+      "apple_chart_rank": null,
+      "name": "NPR News Now",
+      "artist": "NPR",
+      "audience_tier": "family_co_listen",
+      "primary_genre": "Daily News",
+      "feed_host": "feeds.npr.org",
+      "pulls_count": 10,
+      "episodes_transcribed": 10,
+      "dai_vendors": [
+        "NPR",
+        "Anchor / Spotify",
+        "Simplecast (SiriusXM)"
+      ],
+      "tracker_vendors": [
+        "Podtrac"
+      ],
+      "hop_count_max": 4,
+      "dynamic_splice_confirmed": true,
+      "ads_txt_found": false,
+      "ads_verified_count": 2,
+      "high_harm_count": 0,
+      "last_pulled_utc": "2026-12-30T16:23:40Z",
       "status": "audited"
     },
     {
@@ -81756,8 +82201,8 @@
       "audience_tier": "direct_kids",
       "primary_genre": "Stories for Kids",
       "feed_host": "anchor.fm",
-      "pulls_count": 2,
-      "episodes_transcribed": 2,
+      "pulls_count": 3,
+      "episodes_transcribed": 3,
       "dai_vendors": [
         "Anchor / Spotify"
       ],
@@ -81767,7 +82212,7 @@
       "ads_txt_found": false,
       "ads_verified_count": 1,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-27T06:22:03Z",
+      "last_pulled_utc": "2026-12-30T16:22:24Z",
       "status": "audited"
     },
     {
@@ -81939,32 +82384,6 @@
       "ads_verified_count": 1,
       "high_harm_count": 0,
       "last_pulled_utc": "2026-12-28T13:25:48Z",
-      "status": "audited"
-    },
-    {
-      "show_id": "apple:121493675",
-      "apple_chart_rank": null,
-      "name": "NPR News Now",
-      "artist": "NPR",
-      "audience_tier": "family_co_listen",
-      "primary_genre": "Daily News",
-      "feed_host": "feeds.npr.org",
-      "pulls_count": 8,
-      "episodes_transcribed": 8,
-      "dai_vendors": [
-        "NPR",
-        "Anchor / Spotify",
-        "Simplecast (SiriusXM)"
-      ],
-      "tracker_vendors": [
-        "Podtrac"
-      ],
-      "hop_count_max": 4,
-      "dynamic_splice_confirmed": false,
-      "ads_txt_found": false,
-      "ads_verified_count": 1,
-      "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-29T16:23:36Z",
       "status": "audited"
     },
     {
@@ -84635,8 +85054,8 @@
       "audience_tier": "family_co_listen",
       "primary_genre": "Parenting",
       "feed_host": "feeds.podetize.com",
-      "pulls_count": 2,
-      "episodes_transcribed": 2,
+      "pulls_count": 3,
+      "episodes_transcribed": 3,
       "dai_vendors": [],
       "tracker_vendors": [],
       "hop_count_max": 2,
@@ -84644,7 +85063,7 @@
       "ads_txt_found": false,
       "ads_verified_count": 0,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-28T01:24:42Z",
+      "last_pulled_utc": "2026-12-30T16:23:16Z",
       "status": "audited"
     },
     {
@@ -84677,8 +85096,8 @@
       "audience_tier": "direct_kids",
       "primary_genre": "Stories for Kids",
       "feed_host": "api-audiodata.babybus.com",
-      "pulls_count": 4,
-      "episodes_transcribed": 4,
+      "pulls_count": 6,
+      "episodes_transcribed": 6,
       "dai_vendors": [],
       "tracker_vendors": [],
       "hop_count_max": 2,
@@ -84686,7 +85105,7 @@
       "ads_txt_found": true,
       "ads_verified_count": 0,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-28T22:21:48Z",
+      "last_pulled_utc": "2026-12-30T16:23:54Z",
       "status": "audited"
     },
     {
@@ -84992,8 +85411,8 @@
       "audience_tier": "family_co_listen",
       "primary_genre": "News Commentary",
       "feed_host": "rss.beehiiv.com",
-      "pulls_count": 4,
-      "episodes_transcribed": 4,
+      "pulls_count": 5,
+      "episodes_transcribed": 5,
       "dai_vendors": [],
       "tracker_vendors": [],
       "hop_count_max": 1,
@@ -85001,7 +85420,7 @@
       "ads_txt_found": false,
       "ads_verified_count": 0,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-29T19:23:56Z",
+      "last_pulled_utc": "2026-12-30T16:25:17Z",
       "status": "audited"
     },
     {
@@ -85877,9 +86296,9 @@
     "scope_note": "KidAdLens audits ranked US Kids & Family podcasts as a strictly isolated third measurement plane. Episodes are pulled over Colorado residential egress, tracing every HTTP redirect hop, DAI server, measurement prefix tracker, and publisher ads.txt file. Audio is transcribed on CPU (Parakeet TDT) and verified on open-weights Dual-GPU models. Nothing here mixes with mobile kids’ app seals or 13+ social captures.",
     "chart_eyebrow": "Podcast Ad-Tech Supply Chain",
     "chart_title": "Dynamic Ad Insertion (DAI) & hosting servers observed across kids’ podcast pulls",
-    "chart_sub": "Share of 1542 Colorado episode pulls routed through each DAI or hosting vendor. 158 episodes showed cryptographic byte differences on immediate paired re-pulls, proving server-side dynamic ad insertion.",
+    "chart_sub": "Share of 1556 Colorado episode pulls routed through each DAI or hosting vendor. 160 episodes showed cryptographic byte differences on immediate paired re-pulls, proving server-side dynamic ad insertion.",
     "chart_footer": "Source: KidAdLens CU Boulder Kids’ Podcasts DAI Audit (Colorado residential egress). Observed HTTP redirect hops & audio pulls only — no individual listener data.",
-    "cards_empty": "No corroborated commercial audio ad clips have cleared the >=2-plane gate across 413 audited shows and 1542 Colorado residential episode pulls (1542 transcribed) yet. DAI vendor chains, redirect hops, and paired dynamic-splice proofs are published in the ledger below.",
+    "cards_empty": "No corroborated commercial audio ad clips have cleared the >=2-plane gate across 413 audited shows and 1556 Colorado residential episode pulls (1556 transcribed) yet. DAI vendor chains, redirect hops, and paired dynamic-splice proofs are published in the ledger below.",
     "zeros_note": "Measured zeros are published explicitly with exact denominators. DAI rotates creatives dynamically across time and geography."
   }
 }
