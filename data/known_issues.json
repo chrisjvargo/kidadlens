@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-known-issues/1",
-  "generated_utc": "2026-12-31T14:31:08Z",
+  "generated_utc": "2026-12-31T16:31:38Z",
   "public_base_url": "https://chrisjvargo.com/kidadlens",
   "source_schemas": {
     "vendor_forensics": "kidadlens-vendor-forensics-public/1",
@@ -5065,9 +5065,9 @@
     "ch:prog_c596375bdcc3:com.oakever.arrows": "KI-001",
     "ch:prog_3e8d0970e79f:com.oakever.arrows": "KI-001",
     "ch:prog_cc0490cb3526:com.oakever.arrows": "KI-001",
-    "ch:prog_75f0e7a9ab66:com.gamovation.tileclub": "KI-001",
     "ch:prog_464fcd3429f1:com.oakever.arrows": "KI-001",
     "ch:prog_596362f7cb9d:com.oakever.arrows": "KI-001",
+    "ch:prog_75f0e7a9ab66:com.gamovation.tileclub": "KI-001",
     "ch:prog_b0fc19e9ade7:brain.training.games.puzzle.iq.test.logic.memory": "KI-001",
     "ch:prog_b0fc19e9ade7:com.trophygames.farmmanager": "KI-001",
     "ch:prog_260a04058686:com.nebula.mahjongtile.ios": "KI-001",
@@ -8016,9 +8016,9 @@
         "ch:prog_c596375bdcc3:com.oakever.arrows",
         "ch:prog_3e8d0970e79f:com.oakever.arrows",
         "ch:prog_cc0490cb3526:com.oakever.arrows",
-        "ch:prog_75f0e7a9ab66:com.gamovation.tileclub",
         "ch:prog_464fcd3429f1:com.oakever.arrows",
         "ch:prog_596362f7cb9d:com.oakever.arrows",
+        "ch:prog_75f0e7a9ab66:com.gamovation.tileclub",
         "ch:prog_b0fc19e9ade7:brain.training.games.puzzle.iq.test.logic.memory",
         "ch:prog_b0fc19e9ade7:com.trophygames.farmmanager",
         "ch:prog_260a04058686:com.nebula.mahjongtile.ios",
@@ -43748,7 +43748,7 @@
       "scope": "deep_frontier_lakehouse_telemetry",
       "scope_label": "Deep Frontier Lakehouse · Identity, CPA GPC & Dark-Pattern UX",
       "title": "Inside the Shadow Ad Stack: Fake Identity IDs, Ignored Opt-Outs, and Dark Patterns",
-      "short_summary": "Across 8,567,545 network transactions (127,427 probes, keeping mobile in-app strictly separate from web), KidAdLens measured 62,134 unauthenticated person-level EIDs, 166 of 471 paired sites ignoring Colorado Privacy Act GPC opt-outs, 5,187 stacked in-app ad frames, and 302,286 offshore transactions across 47 countries.",
+      "short_summary": "Across 8,588,213 network transactions (127,841 probes, keeping mobile in-app strictly separate from web), KidAdLens measured 62,473 unauthenticated person-level EIDs, 166 of 471 paired sites ignoring Colorado Privacy Act GPC opt-outs, 5,217 stacked in-app ad frames, and 303,313 offshore transactions across 47 countries.",
       "primary_vendor": "Shadow Identity Graph (Optable/MediaWallah/UID2) · AdTech SDKs",
       "buyer_dsps": [
         "yahoo.com",
@@ -43851,11 +43851,11 @@
         }
       ],
       "key_metrics": {
-        "lakehouse_transactions": "8,567,545 across 127,427 scans",
-        "person_level_eids": "62,134 hits (48,226 inferred mm=5)",
+        "lakehouse_transactions": "8,588,213 across 127,841 scans",
+        "person_level_eids": "62,473 hits (48,226 inferred mm=5)",
         "colorado_gpc_defiance": "166/471 ignored (Wilcoxon p < 1e-10)",
-        "in_app_stacked_ads": "5,187 verified frames · 3,021 close-button audits",
-        "offshore_transactions": "302,286 (3.53%) across 47 countries"
+        "in_app_stacked_ads": "5,217 verified frames · 3,037 close-button audits",
+        "offshore_transactions": "303,313 (3.54%) across 47 countries"
       },
       "card_count": 12,
       "chain_count": 1434,
