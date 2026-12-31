@@ -1,11 +1,11 @@
 {
   "schema": "kidadlens-public-dataset/kidadlens_verified_findings/1",
-  "generated_utc": "2026-12-31T08:27:49Z",
+  "generated_utc": "2026-12-31T10:27:55Z",
   "privacy_boundary": "No individual impression data are released. Like Pew Research Center's public-use files, KidAdLens withholds raw impression logs, device traces, and personally identifiable records—publishing only verified aggregate app-, creative-, network-, and auction-level datasets ready for independent replication.",
   "source": "KidAdLens — University of Colorado Boulder (CMDI / APRD)",
   "license": "CC BY 4.0 (Creative Commons Attribution 4.0 International)",
   "ethical_use_note": "Attribution required; non-binding academic norm: do not use for child profiling or ad targeting.",
-  "row_count": 624,
+  "row_count": 625,
   "fields": [
     "card_id",
     "known_issue_id",
@@ -4912,6 +4912,28 @@
       "measured_cpm_usd": 0.0922,
       "verification_channel": "Verified Scale Match",
       "creative_sha256_prefix": "af51833c3e7905a8"
+    },
+    {
+      "card_id": "prog_da8736ad4b56",
+      "known_issue_id": "KI-001",
+      "brand": "Poly Casino",
+      "advertiser_domain": "poly-casino.com",
+      "harm_domain": "Gambling & Casinos",
+      "category": "Online Casino",
+      "age_gate": "21+",
+      "severity": "critical",
+      "apps_observed": "Amaze GO!™",
+      "store_ids": "com.oakever.arrows",
+      "platforms": "ios",
+      "store_age_ratings": "12+",
+      "ad_exchange": "AppLovin Exchange",
+      "buyer_dsp": "moloco.com",
+      "mediation_sdk": "AppLovin MAX v13",
+      "failure_mechanism": "SDK v13 removed child switch",
+      "responsible_party_short": "AppLovin + moloco.com",
+      "measured_cpm_usd": 0.114,
+      "verification_channel": "Verified Scale Match",
+      "creative_sha256_prefix": "da8736ad4b56c93f"
     },
     {
       "card_id": "prog_ef29a644f1e8",
