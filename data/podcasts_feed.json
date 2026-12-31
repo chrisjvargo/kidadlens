@@ -1,7 +1,7 @@
 {
   "schema": "kidadlens-podcasts-feed/1",
   "isolation": "kids_podcasts_dai_only",
-  "generated_utc": "2026-12-31T16:10:24Z",
+  "generated_utc": "2026-12-31T18:10:34Z",
   "summary": {
     "shows_cataloged": 416,
     "direct_kids_shows": 174,
@@ -11,19 +11,19 @@
     "direct_kids_splices_confirmed": 25,
     "family_co_listen_shows": 242,
     "co_listen_shows_audited": 242,
-    "co_listen_ads_verified": 1300,
+    "co_listen_ads_verified": 1304,
     "co_listen_high_harm_ads": 51,
     "co_listen_splices_confirmed": 70,
     "shows_with_splices": 95,
     "shows_audited": 413,
-    "episodes_pulled": 1667,
-    "episodes_transcribed": 1667,
+    "episodes_pulled": 1678,
+    "episodes_transcribed": 1678,
     "dai_vendors_seen": 23,
     "tracker_vendors_seen": 9,
     "paired_splices_confirmed": 181,
-    "ads_verified": 1556,
+    "ads_verified": 1560,
     "high_harm_ads": 56,
-    "unique_advertisers": 594,
+    "unique_advertisers": 595,
     "high_harm_by_category": {
       "gambling": 26,
       "pharma": 14,
@@ -41,31 +41,31 @@
   "dai_breakdown": [
     {
       "vendor": "Megaphone (Spotify)",
-      "pull_count": 494,
+      "pull_count": 496,
       "show_count": 130,
       "share_pct": 29.6
     },
     {
       "vendor": "Simplecast (SiriusXM)",
-      "pull_count": 262,
+      "pull_count": 264,
       "show_count": 61,
       "share_pct": 15.7
     },
     {
       "vendor": "Anchor / Spotify",
-      "pull_count": 202,
+      "pull_count": 204,
       "show_count": 51,
-      "share_pct": 12.1
+      "share_pct": 12.2
     },
     {
       "vendor": "ART19 (Amazon/Wondery)",
       "pull_count": 133,
       "show_count": 36,
-      "share_pct": 8.0
+      "share_pct": 7.9
     },
     {
       "vendor": "Omny / Triton Digital",
-      "pull_count": 128,
+      "pull_count": 130,
       "show_count": 29,
       "share_pct": 7.7
     },
@@ -77,7 +77,7 @@
     },
     {
       "vendor": "Audioboom",
-      "pull_count": 70,
+      "pull_count": 71,
       "show_count": 19,
       "share_pct": 4.2
     },
@@ -95,31 +95,31 @@
     },
     {
       "vendor": "NPR",
-      "pull_count": 38,
+      "pull_count": 40,
       "show_count": 5,
-      "share_pct": 2.3
+      "share_pct": 2.4
+    },
+    {
+      "vendor": "Acast",
+      "pull_count": 34,
+      "show_count": 10,
+      "share_pct": 2.0
     },
     {
       "vendor": "PRX / Dovetail",
       "pull_count": 32,
       "show_count": 11,
       "share_pct": 1.9
-    },
-    {
-      "vendor": "Acast",
-      "pull_count": 32,
-      "show_count": 10,
-      "share_pct": 1.9
     }
   ],
   "tracker_breakdown": [
     {
       "tracker": "Podtrac",
-      "pull_count": 734
+      "pull_count": 737
     },
     {
       "tracker": "Podscribe",
-      "pull_count": 607
+      "pull_count": 610
     },
     {
       "tracker": "Magellan AI",
@@ -28616,6 +28616,57 @@
       "dynamic_splice_confirmed": false,
       "audio_clip_path": "audio/podcasts/12d9953493a8230cf987bc51598b7adb4e48b5e68a0668190234484f48d00418.mp3",
       "audio_clip_sha256": "12d9953493a8230cf987bc51598b7adb4e48b5e68a0668190234484f48d00418",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_7343684aea6395",
+      "observed_utc": "2026-12-31T16:23:47Z",
+      "show_id": "apple:1448210728",
+      "show_name": "The 1000 Hours Outside Podcast",
+      "artist": "1000 Hours Outside",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": 37,
+      "primary_genre": "Parenting",
+      "episode_title": "1KHO 1016:  You Are Not Stuck With Your Attachment Style | Dr. Thais Gibson, The New Attachment Theory",
+      "slot": "pre_roll",
+      "start_s": 0,
+      "end_s": 30,
+      "advertiser": "Shane Company",
+      "product_or_service": "Engagement rings and jewelry services",
+      "ad_type": "host_read_sponsor",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "adult_general",
+      "appropriateness_label": "Adult-Directed Commercial",
+      "promo_code": "",
+      "url_mentioned": "Shankow.com",
+      "confidence": 0.95,
+      "evidence_quote": "Hi. I'm Tanner, your friend and jeweler at Shane Company.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Podscribe"
+      ],
+      "hop_hosts": [
+        "pscrb.fm",
+        "traffic.megaphone.fm",
+        "dcs-cached.megaphone.fm"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/b6947919aa69ceda0e59c597dd630505fd659ac499d40ed9e441f1d4d196685c.mp3",
+      "audio_clip_sha256": "b6947919aa69ceda0e59c597dd630505fd659ac499d40ed9e441f1d4d196685c",
       "audio_clip_duration_s": 30,
       "egress_geo": "Colorado residential"
     },
@@ -82269,6 +82320,159 @@
       "audio_clip_sha256": "1dde76e3a25aa41a0ae7e4d0d57ca086196f2845b4bd07f42e831f668a38b34e",
       "audio_clip_duration_s": 30,
       "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_7ae1b550721882",
+      "observed_utc": "2026-12-31T16:23:00Z",
+      "show_id": "apple:1448210728",
+      "show_name": "The 1000 Hours Outside Podcast",
+      "artist": "1000 Hours Outside",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": 37,
+      "primary_genre": "Parenting",
+      "episode_title": "1KHO 1017: Efficiency Is Not The Measure Of Everything | Andrew McDiarmid,  The Human Adventure",
+      "slot": "pre_roll",
+      "start_s": 30,
+      "end_s": 60,
+      "advertiser": "Shane Company",
+      "product_or_service": "Jewelry and engagement rings",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "Shankow.com",
+      "confidence": 0.95,
+      "evidence_quote": "Your friend and jeweller at Shane Company. As jewelry consultants, we help customers find their dream engagement ring",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Podscribe"
+      ],
+      "hop_hosts": [
+        "pscrb.fm",
+        "traffic.megaphone.fm",
+        "dcs-cached.megaphone.fm"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/5a43cb2fbed81d72d06458b0f75404abbcf41e549edad8eb679995761a68abcb.mp3",
+      "audio_clip_sha256": "5a43cb2fbed81d72d06458b0f75404abbcf41e549edad8eb679995761a68abcb",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_1b24e5c744a66e",
+      "observed_utc": "2026-12-31T16:23:00Z",
+      "show_id": "apple:1448210728",
+      "show_name": "The 1000 Hours Outside Podcast",
+      "artist": "1000 Hours Outside",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": 37,
+      "primary_genre": "Parenting",
+      "episode_title": "1KHO 1017: Efficiency Is Not The Measure Of Everything | Andrew McDiarmid,  The Human Adventure",
+      "slot": "pre_roll",
+      "start_s": 0,
+      "end_s": 30,
+      "advertiser": "Coach",
+      "product_or_service": "Live music tour experiences and personalized Spotify playlists",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "coach.com",
+      "confidence": 0.95,
+      "evidence_quote": "Countries here, Coach and Spotify are teaming up to bring music and style together.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Podscribe"
+      ],
+      "hop_hosts": [
+        "pscrb.fm",
+        "traffic.megaphone.fm",
+        "dcs-cached.megaphone.fm"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/6ae577d4ded69bde0a63a330f52ca15787fdb295b4d0326de0836d69a61e7370.mp3",
+      "audio_clip_sha256": "6ae577d4ded69bde0a63a330f52ca15787fdb295b4d0326de0836d69a61e7370",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_74ad415ca7429a",
+      "observed_utc": "2026-12-31T16:23:47Z",
+      "show_id": "apple:1448210728",
+      "show_name": "The 1000 Hours Outside Podcast",
+      "artist": "1000 Hours Outside",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": 37,
+      "primary_genre": "Parenting",
+      "episode_title": "1KHO 1016:  You Are Not Stuck With Your Attachment Style | Dr. Thais Gibson, The New Attachment Theory",
+      "slot": "pre_roll",
+      "start_s": 30,
+      "end_s": 60,
+      "advertiser": "Feeding America",
+      "product_or_service": "Charitable donation for holiday food assistance",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "feedingamerica.org/holiday",
+      "confidence": 0.95,
+      "evidence_quote": "For families hunger this holiday, your generosity could mean one less difficult choice.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Podscribe"
+      ],
+      "hop_hosts": [
+        "pscrb.fm",
+        "traffic.megaphone.fm",
+        "dcs-cached.megaphone.fm"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/3b10854ec924f6ce584a9506c2aa45f93f592d350e7f10aef35eb911da0d65f7.mp3",
+      "audio_clip_sha256": "3b10854ec924f6ce584a9506c2aa45f93f592d350e7f10aef35eb911da0d65f7",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
     }
   ],
   "shows_ledger": [
@@ -83426,6 +83630,30 @@
       "status": "audited"
     },
     {
+      "show_id": "apple:1448210728",
+      "apple_chart_rank": 37,
+      "name": "The 1000 Hours Outside Podcast",
+      "artist": "1000 Hours Outside",
+      "audience_tier": "family_co_listen",
+      "primary_genre": "Parenting",
+      "feed_host": "feeds.megaphone.fm",
+      "pulls_count": 8,
+      "episodes_transcribed": 8,
+      "dai_vendors": [
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Podscribe"
+      ],
+      "hop_count_max": 3,
+      "dynamic_splice_confirmed": false,
+      "ads_txt_found": true,
+      "ads_verified_count": 13,
+      "high_harm_count": 0,
+      "last_pulled_utc": "2026-12-31T16:23:47Z",
+      "status": "audited"
+    },
+    {
       "show_id": "apple:1664528555",
       "apple_chart_rank": 76,
       "name": "M Is for Mama Podcast",
@@ -84069,30 +84297,6 @@
       "ads_verified_count": 9,
       "high_harm_count": 0,
       "last_pulled_utc": "2026-12-31T13:22:23Z",
-      "status": "audited"
-    },
-    {
-      "show_id": "apple:1448210728",
-      "apple_chart_rank": 37,
-      "name": "The 1000 Hours Outside Podcast",
-      "artist": "1000 Hours Outside",
-      "audience_tier": "family_co_listen",
-      "primary_genre": "Parenting",
-      "feed_host": "feeds.megaphone.fm",
-      "pulls_count": 6,
-      "episodes_transcribed": 6,
-      "dai_vendors": [
-        "Megaphone (Spotify)"
-      ],
-      "tracker_vendors": [
-        "Podscribe"
-      ],
-      "hop_count_max": 3,
-      "dynamic_splice_confirmed": false,
-      "ads_txt_found": true,
-      "ads_verified_count": 9,
-      "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-29T01:21:58Z",
       "status": "audited"
     },
     {
@@ -85034,8 +85238,8 @@
       "audience_tier": "direct_kids",
       "primary_genre": "Kids & Family",
       "feed_host": "feed.podbean.com",
-      "pulls_count": 7,
-      "episodes_transcribed": 7,
+      "pulls_count": 9,
+      "episodes_transcribed": 9,
       "dai_vendors": [
         "Podbean"
       ],
@@ -85045,7 +85249,7 @@
       "ads_txt_found": false,
       "ads_verified_count": 6,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-30T19:20:45Z",
+      "last_pulled_utc": "2026-12-31T16:21:45Z",
       "status": "audited"
     },
     {
@@ -87082,8 +87286,8 @@
       "audience_tier": "family_co_listen",
       "primary_genre": "Daily News",
       "feed_host": "feeds.npr.org",
-      "pulls_count": 10,
-      "episodes_transcribed": 10,
+      "pulls_count": 12,
+      "episodes_transcribed": 12,
       "dai_vendors": [
         "NPR",
         "Anchor / Spotify",
@@ -87097,7 +87301,7 @@
       "ads_txt_found": false,
       "ads_verified_count": 2,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-30T16:23:40Z",
+      "last_pulled_utc": "2026-12-31T16:22:37Z",
       "status": "audited"
     },
     {
@@ -87130,8 +87334,8 @@
       "audience_tier": "family_co_listen",
       "primary_genre": "Parenting",
       "feed_host": "www.omnycontent.com",
-      "pulls_count": 6,
-      "episodes_transcribed": 6,
+      "pulls_count": 8,
+      "episodes_transcribed": 8,
       "dai_vendors": [
         "Omny / Triton Digital"
       ],
@@ -87141,7 +87345,7 @@
       "ads_txt_found": false,
       "ads_verified_count": 2,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-30T19:22:37Z",
+      "last_pulled_utc": "2026-12-31T16:23:22Z",
       "status": "audited"
     },
     {
@@ -87743,8 +87947,8 @@
       "audience_tier": "family_co_listen",
       "primary_genre": "Kids & Family",
       "feed_host": "audioboom.com",
-      "pulls_count": 3,
-      "episodes_transcribed": 3,
+      "pulls_count": 4,
+      "episodes_transcribed": 4,
       "dai_vendors": [
         "Audioboom"
       ],
@@ -87757,7 +87961,7 @@
       "ads_txt_found": true,
       "ads_verified_count": 1,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-27T07:21:46Z",
+      "last_pulled_utc": "2026-12-31T16:22:14Z",
       "status": "audited"
     },
     {
@@ -88938,8 +89142,8 @@
       "audience_tier": "family_co_listen",
       "primary_genre": "Kids & Family",
       "feed_host": "feeds.acast.com",
-      "pulls_count": 3,
-      "episodes_transcribed": 3,
+      "pulls_count": 4,
+      "episodes_transcribed": 4,
       "dai_vendors": [
         "Acast"
       ],
@@ -88949,7 +89153,7 @@
       "ads_txt_found": true,
       "ads_verified_count": 0,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-27T07:23:45Z",
+      "last_pulled_utc": "2026-12-31T16:22:14Z",
       "status": "audited"
     },
     {
@@ -91103,8 +91307,8 @@
       "audience_tier": "direct_kids",
       "primary_genre": "Parenting",
       "feed_host": "feeds.acast.com",
-      "pulls_count": 2,
-      "episodes_transcribed": 2,
+      "pulls_count": 3,
+      "episodes_transcribed": 3,
       "dai_vendors": [
         "Acast"
       ],
@@ -91114,7 +91318,7 @@
       "ads_txt_found": false,
       "ads_verified_count": 0,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-18T22:16:35Z",
+      "last_pulled_utc": "2026-12-31T16:21:20Z",
       "status": "audited"
     },
     {
@@ -92263,9 +92467,9 @@
     "scope_note": "KidAdLens audits ranked US Kids & Family podcasts as a strictly isolated third measurement plane. Episodes are pulled over Colorado residential egress, tracing every HTTP redirect hop, DAI server, measurement prefix tracker, and publisher ads.txt file. Audio is transcribed on CPU (Parakeet TDT) and verified on open-weights Dual-GPU models. Nothing here mixes with mobile kids’ app seals or 13+ social captures.",
     "chart_eyebrow": "Podcast Ad-Tech Supply Chain",
     "chart_title": "Dynamic Ad Insertion (DAI) & hosting servers observed across kids’ podcast pulls",
-    "chart_sub": "Share of 1667 Colorado episode pulls routed through each DAI or hosting vendor. 181 episodes showed cryptographic byte differences on immediate paired re-pulls, proving server-side dynamic ad insertion.",
+    "chart_sub": "Share of 1678 Colorado episode pulls routed through each DAI or hosting vendor. 181 episodes showed cryptographic byte differences on immediate paired re-pulls, proving server-side dynamic ad insertion.",
     "chart_footer": "Source: KidAdLens CU Boulder Kids’ Podcasts DAI Audit (Colorado residential egress). Observed HTTP redirect hops & audio pulls only — no individual listener data.",
-    "cards_empty": "No corroborated commercial audio ad clips have cleared the >=2-plane gate across 413 audited shows and 1667 Colorado residential episode pulls (1667 transcribed) yet. DAI vendor chains, redirect hops, and paired dynamic-splice proofs are published in the ledger below.",
+    "cards_empty": "No corroborated commercial audio ad clips have cleared the >=2-plane gate across 413 audited shows and 1678 Colorado residential episode pulls (1678 transcribed) yet. DAI vendor chains, redirect hops, and paired dynamic-splice proofs are published in the ledger below.",
     "zeros_note": "Measured zeros are published explicitly with exact denominators. DAI rotates creatives dynamically across time and geography."
   }
 }
