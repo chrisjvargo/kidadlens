@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-known-issues/1",
-  "generated_utc": "2026-12-31T00:20:34Z",
+  "generated_utc": "2026-12-31T02:23:16Z",
   "public_base_url": "https://chrisjvargo.com/kidadlens",
   "source_schemas": {
     "vendor_forensics": "kidadlens-vendor-forensics-public/1",
@@ -5660,6 +5660,7 @@
     "ch:prog_f89c09086f79:com.grandgames.magicsort": "KI-001",
     "ch:prog_f89c09086f79:com.robtopx.geometrydashworld": "KI-001",
     "ch:prog_aafb89dbb1eb:com.oakever.meowdoku": "KI-001",
+    "ch:prog_f5ab064e5cb6:com.oakever.meowdoku": "KI-001",
     "ch:virt_27a5ac32b2fa:com.kiloo.subwaysurf": "KI-003",
     "ch:virt_12f7a7d4623e:com.kiloo.subwaysurf": "KI-002",
     "ch:prog_243ee8485ba4:com.momwillbeproud.artworkout.v3": "KI-001",
@@ -7056,7 +7057,6 @@
     "ch:prog_f5ab064e5cb6:com.gismart.realdrum2free": "KI-001",
     "ch:prog_f5ab064e5cb6:com.colorgame.cookingworld": "KI-001",
     "ch:prog_f5ab064e5cb6:brain.training.games.puzzle.iq.test.logic.memory": "KI-001",
-    "ch:prog_f5ab064e5cb6:com.oakever.meowdoku": "KI-001",
     "ch:prog_f5ab064e5cb6:com.JindoBlu.OfflineGames": "KI-001",
     "ch:prog_f5ab064e5cb6:com.escape.tsunami.obby.running": "KI-001",
     "ch:virt_d59483a205e6:cm.gsmarena.school.minigames.teacher.simulator": "KI-003",
@@ -8597,6 +8597,7 @@
         "ch:prog_f89c09086f79:com.grandgames.magicsort",
         "ch:prog_f89c09086f79:com.robtopx.geometrydashworld",
         "ch:prog_aafb89dbb1eb:com.oakever.meowdoku",
+        "ch:prog_f5ab064e5cb6:com.oakever.meowdoku",
         "ch:prog_243ee8485ba4:com.momwillbeproud.artworkout.v3",
         "ch:prog_4e030b407ad5:com.oakever.meowdoku",
         "ch:prog_6c3afef626b3:com.oakever.meowdoku",
@@ -9991,7 +9992,6 @@
         "ch:prog_f5ab064e5cb6:com.gismart.realdrum2free",
         "ch:prog_f5ab064e5cb6:com.colorgame.cookingworld",
         "ch:prog_f5ab064e5cb6:brain.training.games.puzzle.iq.test.logic.memory",
-        "ch:prog_f5ab064e5cb6:com.oakever.meowdoku",
         "ch:prog_f5ab064e5cb6:com.JindoBlu.OfflineGames",
         "ch:prog_f5ab064e5cb6:com.escape.tsunami.obby.running"
       ],
@@ -43606,7 +43606,7 @@
       "scope": "deep_frontier_lakehouse_telemetry",
       "scope_label": "Deep Frontier Lakehouse · Identity, CPA GPC & Dark-Pattern UX",
       "title": "Inside the Shadow Ad Stack: Fake Identity IDs, Ignored Opt-Outs, and Dark Patterns",
-      "short_summary": "Across 8,410,476 network transactions (124,508 probes, keeping mobile in-app strictly separate from web), KidAdLens measured 61,901 unauthenticated person-level EIDs, 166 of 471 paired sites ignoring Colorado Privacy Act GPC opt-outs, 5,055 stacked in-app ad frames, and 296,903 offshore transactions across 47 countries.",
+      "short_summary": "Across 8,442,321 network transactions (124,945 probes, keeping mobile in-app strictly separate from web), KidAdLens measured 61,968 unauthenticated person-level EIDs, 166 of 471 paired sites ignoring Colorado Privacy Act GPC opt-outs, 5,070 stacked in-app ad frames, and 298,345 offshore transactions across 47 countries.",
       "primary_vendor": "Shadow Identity Graph (Optable/MediaWallah/UID2) · AdTech SDKs",
       "buyer_dsps": [
         "yahoo.com",
@@ -43709,11 +43709,11 @@
         }
       ],
       "key_metrics": {
-        "lakehouse_transactions": "8,410,476 across 124,508 scans",
-        "person_level_eids": "61,901 hits (47,778 inferred mm=5)",
+        "lakehouse_transactions": "8,442,321 across 124,945 scans",
+        "person_level_eids": "61,968 hits (47,778 inferred mm=5)",
         "colorado_gpc_defiance": "166/471 ignored (Wilcoxon p < 1e-10)",
-        "in_app_stacked_ads": "5,055 verified frames · 2,922 close-button audits",
-        "offshore_transactions": "296,903 (3.54%) across 47 countries"
+        "in_app_stacked_ads": "5,070 verified frames · 2,933 close-button audits",
+        "offshore_transactions": "298,345 (3.54%) across 47 countries"
       },
       "card_count": 12,
       "chain_count": 1431,
