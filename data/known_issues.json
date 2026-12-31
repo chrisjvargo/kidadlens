@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-known-issues/1",
-  "generated_utc": "2026-12-31T06:28:01Z",
+  "generated_utc": "2026-12-31T08:27:49Z",
   "public_base_url": "https://chrisjvargo.com/kidadlens",
   "source_schemas": {
     "vendor_forensics": "kidadlens-vendor-forensics-public/1",
@@ -43650,7 +43650,7 @@
       "scope": "deep_frontier_lakehouse_telemetry",
       "scope_label": "Deep Frontier Lakehouse · Identity, CPA GPC & Dark-Pattern UX",
       "title": "Inside the Shadow Ad Stack: Fake Identity IDs, Ignored Opt-Outs, and Dark Patterns",
-      "short_summary": "Across 8,484,278 network transactions (125,791 probes, keeping mobile in-app strictly separate from web), KidAdLens measured 62,020 unauthenticated person-level EIDs, 166 of 471 paired sites ignoring Colorado Privacy Act GPC opt-outs, 5,123 stacked in-app ad frames, and 299,769 offshore transactions across 47 countries.",
+      "short_summary": "Across 8,500,279 network transactions (126,172 probes, keeping mobile in-app strictly separate from web), KidAdLens measured 62,020 unauthenticated person-level EIDs, 166 of 471 paired sites ignoring Colorado Privacy Act GPC opt-outs, 5,134 stacked in-app ad frames, and 300,021 offshore transactions across 47 countries.",
       "primary_vendor": "Shadow Identity Graph (Optable/MediaWallah/UID2) · AdTech SDKs",
       "buyer_dsps": [
         "yahoo.com",
@@ -43753,11 +43753,11 @@
         }
       ],
       "key_metrics": {
-        "lakehouse_transactions": "8,484,278 across 125,791 scans",
+        "lakehouse_transactions": "8,500,279 across 126,172 scans",
         "person_level_eids": "62,020 hits (48,016 inferred mm=5)",
         "colorado_gpc_defiance": "166/471 ignored (Wilcoxon p < 1e-10)",
-        "in_app_stacked_ads": "5,123 verified frames · 2,973 close-button audits",
-        "offshore_transactions": "299,769 (3.54%) across 47 countries"
+        "in_app_stacked_ads": "5,134 verified frames · 2,982 close-button audits",
+        "offshore_transactions": "300,021 (3.54%) across 47 countries"
       },
       "card_count": 12,
       "chain_count": 1431,
