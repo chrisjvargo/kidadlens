@@ -72123,270 +72123,6 @@
     },
     {
       "app": {
-        "app_title": "Amaze GO!™",
-        "icon": "img/apps/com.oakever.arrows.webp",
-        "platform": "ios",
-        "publisher": "Oakever Games",
-        "store_age_band": "4+",
-        "store_id": "com.oakever.arrows"
-      },
-      "blame_edge_ids": [
-        "e:med:applovin_max__ex:applovin_exchange",
-        "e:ex:applovin_exchange__dsp:moloco.com"
-      ],
-      "blame_node_ids": [
-        "med:applovin_max",
-        "ex:applovin_exchange",
-        "dsp:moloco.com"
-      ],
-      "brand": "Poly Casino",
-      "capture_channel": "programmatic_byte_verified",
-      "card_id": "prog_f16f27fe3f69",
-      "category_id": "A2_casino_gaming",
-      "category_label": "Online Casino",
-      "chain_id": "ch:prog_f16f27fe3f69:com.oakever.arrows",
-      "edge_ids": [
-        "e:app:ios:com.oakever.arrows__med:applovin_max",
-        "e:med:applovin_max__ex:applovin_exchange",
-        "e:ex:applovin_exchange__dsp:moloco.com",
-        "e:dsp:moloco.com__cr:prog_f16f27fe3f69"
-      ],
-      "evidence": {
-        "coppa_finding_classes": [
-          "C7_IL2CPP_AD_SDK_ZERO_COPPA_SETTERS",
-          "C8_APPLOVIN_MISSING_AGE_RESTRICTED_SETTER"
-        ],
-        "findings_anchor": "index.html#card-prog_f16f27fe3f69",
-        "run_id": "",
-        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
-      },
-      "fault_class": "ignored_by_exchange_dsp",
-      "fault_label": "AppLovin SDK v13 Safety-Switch Trap · Open Exchange Auction",
-      "harm_group": "gambling",
-      "harm_group_label": "Gambling & Casino",
-      "headline": "Poly Casino (21+ Online Casino) in Amaze GO!™",
-      "hops": [
-        {
-          "label": "Amaze GO!™",
-          "node_id": "app:ios:com.oakever.arrows",
-          "signal_in": "App Store 4+ kids’ listing",
-          "signal_out": "Ships AppLovin SDK v13 (child-flag setter deleted)",
-          "stage": 0,
-          "status": "downstream_tainted",
-          "wire_evidence": [
-            "App Store age rating: 4+",
-            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-            "app-ads.txt verified (https://oakevergames.com/app-ads.txt, 14,235 lines)"
-          ],
-          "wire_hosts": [
-            "ms.applovin.com"
-          ]
-        },
-        {
-          "label": "AppLovin MAX",
-          "node_id": "med:applovin_max",
-          "painpoint_badge": "SDK v13 SWITCH REMOVED",
-          "painpoint_reason": "AppLovin SDK v13 (found in 34/34 audited iOS apps including Amaze GO!™) deleted the setIsAgeRestrictedUser setter, preventing apps from sending aru=true.",
-          "signal_in": "Kids’ app request from Amaze GO!™ (4+)",
-          "signal_out": "No aru=true switch in SDK v13 — routed to open auction",
-          "stage": 1,
-          "status": "painpoint",
-          "wire_evidence": [
-            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
-            "Waterfall: Default Waterfall · Ad Unit: 3b6c5ffa998e1375",
-            "settings.icd=true is a server response constant (304/304 probes incl. 49/49 adult aru=false), not a client COPPA signal"
-          ],
-          "wire_hosts": [
-            "ms.applovin.com/1.0/mediate"
-          ]
-        },
-        {
-          "label": "AppLovin Exchange",
-          "node_id": "ex:applovin_exchange",
-          "painpoint_badge": "NO 4+ / <13 GATING",
-          "painpoint_reason": "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned Amaze GO!™ to Moloco DSP (moloco.com) for Poly Casino (Online Casino).",
-          "signal_in": "Omitted aru · App Store ID known via StoreKit",
-          "signal_out": "NO 4+/<13 GATING — sold slot to Moloco DSP (moloco.com) for Online Casino",
-          "stage": 2,
-          "status": "painpoint",
-          "wire_evidence": [
-            "Cleared 11 confirmed Poly Casino fill(s) with zero server-side App Store 4+ gating",
-            "Controlled counterfactual (304 live probes): aru=true -> 0/117 fills (p=7.00e-11) with verbatim AppLovin code 2061: 'APPLOVIN_EXCHANGE: Adnetwork removed from waterfall because request is ARU and network does not follow age rules'",
-            "IAB sellers.json verified: DIRECT seller_id=4f7f6e1482da86889889147fc44b1a3a (OAKEVER GAMES PTE. LTD., PUBLISHER)",
-            "Winning Buyer: Moloco DSP (moloco.com) (seat #111434) @ $0.10 CPM"
-          ],
-          "wire_hosts": [
-            "ms.applovin.com",
-            "a4.applovin.com"
-          ]
-        },
-        {
-          "label": "Moloco DSP (moloco.com)",
-          "node_id": "dsp:moloco.com",
-          "painpoint_badge": "BOUGHT KIDS’ SLOT",
-          "painpoint_reason": "Moloco DSP (moloco.com) bid into an ungated kids’ game slot inside Amaze GO!™ and delivered a Online Casino ad (Poly Casino).",
-          "signal_in": "Ungated kids’ game slot inside Amaze GO!™",
-          "signal_out": "Bid & served Poly Casino (Online Casino) at $0.10 per 1k views",
-          "stage": 3,
-          "status": "painpoint",
-          "wire_evidence": [
-            "Buyer Moloco DSP (moloco.com) (seat #111434) won 11 confirmed fill(s) for Poly Casino (poly-casino.com)",
-            "Creative CDN: cdn-f.adsmoloco.com, mcdn.adsmoloco.com"
-          ],
-          "wire_hosts": [
-            "moloco.com",
-            "cdn-f.adsmoloco.com",
-            "mcdn.adsmoloco.com"
-          ]
-        },
-        {
-          "label": "Poly Casino",
-          "node_id": "cr:prog_f16f27fe3f69",
-          "signal_in": "Delivered by Moloco DSP (moloco.com) via AppLovin Exchange",
-          "signal_out": "Shown inside Amaze GO!™ (4+)",
-          "stage": 4,
-          "status": "downstream_tainted",
-          "wire_evidence": [
-            "Creative SHA-256: f16f27fe3f693dab...",
-            "Creative ID: bbgMfkyXuRZQ5VFN:i:yAYKGnTByykusy6y",
-            "Category: Online Casino",
-            "Advertiser domain: poly-casino.com"
-          ],
-          "wire_hosts": [
-            "cdn-f.adsmoloco.com",
-            "mcdn.adsmoloco.com"
-          ]
-        }
-      ],
-      "image_path": "img/creatives/f16f27fe3f693dabf9bae70129e502701f6421dfcbc8d72ce1a072bf87da99b7.jpg",
-      "known_issue_id": "KI-001",
-      "node_ids": [
-        "app:ios:com.oakever.arrows",
-        "med:applovin_max",
-        "ex:applovin_exchange",
-        "dsp:moloco.com",
-        "cr:prog_f16f27fe3f69"
-      ],
-      "observed_cpm_usd": 0.1021,
-      "occurrences": 11,
-      "provenance_label": "Verified Scale Match",
-      "sha256": "f16f27fe3f693dabf9bae70129e502701f6421dfcbc8d72ce1a072bf87da99b7",
-      "supply_chain": {
-        "chain_id": "ch:prog_f16f27fe3f69:com.oakever.arrows",
-        "delivery_artifacts": {
-          "ad_format": "inter",
-          "ad_unit_id": "3b6c5ffa998e1375",
-          "adomain": "poly-casino.com",
-          "advertised_store_id": null,
-          "cdn_hosts": [
-            "cdn-f.adsmoloco.com",
-            "mcdn.adsmoloco.com"
-          ],
-          "clearing_cpm_usd": 0.1021,
-          "creative_id": "bbgMfkyXuRZQ5VFN:i:yAYKGnTByykusy6y",
-          "dsp_seat_id": "111434",
-          "network_name": "APPLOVIN_EXCHANGE",
-          "skadnetwork_id": null,
-          "tracker_hosts": [],
-          "waterfall": "Default Waterfall"
-        },
-        "hops_detailed": [
-          {
-            "app_ads_txt_entries": 14235,
-            "app_ads_txt_url": "https://oakevergames.com/app-ads.txt",
-            "app_title": "Amaze GO!™",
-            "asi": "oakevergames.com",
-            "domain": "oakevergames.com",
-            "hop": 1,
-            "hp": 1,
-            "name": "Oakever Games",
-            "platform": "ios",
-            "role": "publisher",
-            "sid": "com.oakever.arrows",
-            "verified_via": "app_store+app-ads.txt"
-          },
-          {
-            "ad_unit_id": "3b6c5ffa998e1375",
-            "asi": "applovin.com",
-            "domain": "learnings.ai",
-            "exchange_label": "AppLovin Exchange",
-            "hop": 2,
-            "hp": 1,
-            "name": "OAKEVER GAMES PTE. LTD.",
-            "relationship": "DIRECT",
-            "role": "mediation_exchange",
-            "seller_type": "PUBLISHER",
-            "sellers_json_verified": true,
-            "sid": "4f7f6e1482da86889889147fc44b1a3a",
-            "verified_via": "wire+app-ads.txt+sellers.json",
-            "waterfall": "Default Waterfall"
-          },
-          {
-            "asi": "moloco.com",
-            "clearing_cpm_usd": 0.1021,
-            "domain": "moloco.com",
-            "hop": 3,
-            "hp": 1,
-            "name": "Moloco DSP (moloco.com)",
-            "role": "dsp_buyer",
-            "sid": "seat#111434",
-            "verified_via": "wire:bid_response"
-          }
-        ],
-        "schain": {
-          "complete": 0,
-          "nodes": [
-            {
-              "asi": "oakevergames.com",
-              "domain": "oakevergames.com",
-              "hp": 1,
-              "name": "Oakever Games",
-              "sid": "com.oakever.arrows"
-            },
-            {
-              "asi": "applovin.com",
-              "domain": "learnings.ai",
-              "hp": 1,
-              "name": "OAKEVER GAMES PTE. LTD.",
-              "sid": "4f7f6e1482da86889889147fc44b1a3a"
-            },
-            {
-              "asi": "moloco.com",
-              "domain": "moloco.com",
-              "hp": 1,
-              "name": "Moloco DSP (moloco.com)",
-              "sid": "seat#111434"
-            }
-          ],
-          "ver": "1.0"
-        },
-        "schema": "kidadlens-ad-schain/1",
-        "transparency": {
-          "app_ads_txt_total_entries": 14235,
-          "app_ads_txt_url": "https://oakevergames.com/app-ads.txt",
-          "app_ads_txt_verified": true,
-          "buyer_dsp_resolved": true,
-          "buyer_type": "third_party_dsp",
-          "developer_domain": "oakevergames.com",
-          "direct_seller_id": "4f7f6e1482da86889889147fc44b1a3a",
-          "iab_schain_on_wire": false,
-          "legal_seller_name": "OAKEVER GAMES PTE. LTD.",
-          "mediating_ssp_sellers_json_verified": true,
-          "relationship": "DIRECT",
-          "s2s_opacity_boundary": "Client-side wire + IAB app-ads.txt/sellers.json reconstruction (complete=0): winning DSP (moloco.com) is verified on the wire, but any intermediate S2S reseller hops between AppLovin Exchange and moloco.com are not transmitted to the handset.",
-          "seller_domain": "learnings.ai",
-          "seller_type": "PUBLISHER",
-          "sellers_json_status": "verified_legal_entity",
-          "sellers_json_verified": true,
-          "wire_flows_scanned": 0,
-          "wire_hop_tokens_resolved": true,
-          "wire_replay_bodies_scanned": 42,
-          "wire_schain_scanned": true
-        }
-      }
-    },
-    {
-      "app": {
         "app_title": "Baking Games: Cooking Games",
         "icon": "",
         "platform": "android",
@@ -75253,6 +74989,270 @@
           "wire_flows_scanned": 0,
           "wire_hop_tokens_resolved": true,
           "wire_replay_bodies_scanned": 16,
+          "wire_schain_scanned": true
+        }
+      }
+    },
+    {
+      "app": {
+        "app_title": "Amaze GO!™",
+        "icon": "img/apps/com.oakever.arrows.webp",
+        "platform": "ios",
+        "publisher": "Oakever Games",
+        "store_age_band": "4+",
+        "store_id": "com.oakever.arrows"
+      },
+      "blame_edge_ids": [
+        "e:med:applovin_max__ex:applovin_exchange",
+        "e:ex:applovin_exchange__dsp:moloco.com"
+      ],
+      "blame_node_ids": [
+        "med:applovin_max",
+        "ex:applovin_exchange",
+        "dsp:moloco.com"
+      ],
+      "brand": "Poly Casino",
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_f16f27fe3f69",
+      "category_id": "A2_casino_gaming",
+      "category_label": "Online Casino",
+      "chain_id": "ch:prog_f16f27fe3f69:com.oakever.arrows",
+      "edge_ids": [
+        "e:app:ios:com.oakever.arrows__med:applovin_max",
+        "e:med:applovin_max__ex:applovin_exchange",
+        "e:ex:applovin_exchange__dsp:moloco.com",
+        "e:dsp:moloco.com__cr:prog_f16f27fe3f69"
+      ],
+      "evidence": {
+        "coppa_finding_classes": [
+          "C7_IL2CPP_AD_SDK_ZERO_COPPA_SETTERS",
+          "C8_APPLOVIN_MISSING_AGE_RESTRICTED_SETTER"
+        ],
+        "findings_anchor": "index.html#card-prog_f16f27fe3f69",
+        "run_id": "",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "fault_class": "ignored_by_exchange_dsp",
+      "fault_label": "AppLovin SDK v13 Safety-Switch Trap · Open Exchange Auction",
+      "harm_group": "gambling",
+      "harm_group_label": "Gambling & Casino",
+      "headline": "Poly Casino (21+ Online Casino) in Amaze GO!™",
+      "hops": [
+        {
+          "label": "Amaze GO!™",
+          "node_id": "app:ios:com.oakever.arrows",
+          "signal_in": "App Store 4+ kids’ listing",
+          "signal_out": "Ships AppLovin SDK v13 (child-flag setter deleted)",
+          "stage": 0,
+          "status": "downstream_tainted",
+          "wire_evidence": [
+            "App Store age rating: 4+",
+            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
+            "app-ads.txt verified (https://oakevergames.com/app-ads.txt, 14,235 lines)"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com"
+          ]
+        },
+        {
+          "label": "AppLovin MAX",
+          "node_id": "med:applovin_max",
+          "painpoint_badge": "SDK v13 SWITCH REMOVED",
+          "painpoint_reason": "AppLovin SDK v13 (found in 34/34 audited iOS apps including Amaze GO!™) deleted the setIsAgeRestrictedUser setter, preventing apps from sending aru=true.",
+          "signal_in": "Kids’ app request from Amaze GO!™ (4+)",
+          "signal_out": "No aru=true switch in SDK v13 — routed to open auction",
+          "stage": 1,
+          "status": "painpoint",
+          "wire_evidence": [
+            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
+            "Waterfall: Default Waterfall · Ad Unit: 3b6c5ffa998e1375",
+            "settings.icd=true is a server response constant (304/304 probes incl. 49/49 adult aru=false), not a client COPPA signal"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com/1.0/mediate"
+          ]
+        },
+        {
+          "label": "AppLovin Exchange",
+          "node_id": "ex:applovin_exchange",
+          "painpoint_badge": "NO 4+ / <13 GATING",
+          "painpoint_reason": "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned Amaze GO!™ to Moloco DSP (moloco.com) for Poly Casino (Online Casino).",
+          "signal_in": "Omitted aru · App Store ID known via StoreKit",
+          "signal_out": "NO 4+/<13 GATING — sold slot to Moloco DSP (moloco.com) for Online Casino",
+          "stage": 2,
+          "status": "painpoint",
+          "wire_evidence": [
+            "Cleared 10 confirmed Poly Casino fill(s) with zero server-side App Store 4+ gating",
+            "Controlled counterfactual (304 live probes): aru=true -> 0/117 fills (p=7.00e-11) with verbatim AppLovin code 2061: 'APPLOVIN_EXCHANGE: Adnetwork removed from waterfall because request is ARU and network does not follow age rules'",
+            "IAB sellers.json verified: DIRECT seller_id=4f7f6e1482da86889889147fc44b1a3a (OAKEVER GAMES PTE. LTD., PUBLISHER)",
+            "Winning Buyer: Moloco DSP (moloco.com) (seat #111434) @ $0.10 CPM"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com",
+            "a4.applovin.com"
+          ]
+        },
+        {
+          "label": "Moloco DSP (moloco.com)",
+          "node_id": "dsp:moloco.com",
+          "painpoint_badge": "BOUGHT KIDS’ SLOT",
+          "painpoint_reason": "Moloco DSP (moloco.com) bid into an ungated kids’ game slot inside Amaze GO!™ and delivered a Online Casino ad (Poly Casino).",
+          "signal_in": "Ungated kids’ game slot inside Amaze GO!™",
+          "signal_out": "Bid & served Poly Casino (Online Casino) at $0.10 per 1k views",
+          "stage": 3,
+          "status": "painpoint",
+          "wire_evidence": [
+            "Buyer Moloco DSP (moloco.com) (seat #111434) won 10 confirmed fill(s) for Poly Casino (poly-casino.com)",
+            "Creative CDN: cdn-f.adsmoloco.com, mcdn.adsmoloco.com"
+          ],
+          "wire_hosts": [
+            "moloco.com",
+            "cdn-f.adsmoloco.com",
+            "mcdn.adsmoloco.com"
+          ]
+        },
+        {
+          "label": "Poly Casino",
+          "node_id": "cr:prog_f16f27fe3f69",
+          "signal_in": "Delivered by Moloco DSP (moloco.com) via AppLovin Exchange",
+          "signal_out": "Shown inside Amaze GO!™ (4+)",
+          "stage": 4,
+          "status": "downstream_tainted",
+          "wire_evidence": [
+            "Creative SHA-256: f16f27fe3f693dab...",
+            "Creative ID: bbgMfkyXuRZQ5VFN:i:yAYKGnTByykusy6y",
+            "Category: Online Casino",
+            "Advertiser domain: poly-casino.com"
+          ],
+          "wire_hosts": [
+            "cdn-f.adsmoloco.com",
+            "mcdn.adsmoloco.com"
+          ]
+        }
+      ],
+      "image_path": "img/creatives/f16f27fe3f693dabf9bae70129e502701f6421dfcbc8d72ce1a072bf87da99b7.jpg",
+      "known_issue_id": "KI-001",
+      "node_ids": [
+        "app:ios:com.oakever.arrows",
+        "med:applovin_max",
+        "ex:applovin_exchange",
+        "dsp:moloco.com",
+        "cr:prog_f16f27fe3f69"
+      ],
+      "observed_cpm_usd": 0.1021,
+      "occurrences": 10,
+      "provenance_label": "Verified Scale Match",
+      "sha256": "f16f27fe3f693dabf9bae70129e502701f6421dfcbc8d72ce1a072bf87da99b7",
+      "supply_chain": {
+        "chain_id": "ch:prog_f16f27fe3f69:com.oakever.arrows",
+        "delivery_artifacts": {
+          "ad_format": "inter",
+          "ad_unit_id": "3b6c5ffa998e1375",
+          "adomain": "poly-casino.com",
+          "advertised_store_id": null,
+          "cdn_hosts": [
+            "cdn-f.adsmoloco.com",
+            "mcdn.adsmoloco.com"
+          ],
+          "clearing_cpm_usd": 0.1021,
+          "creative_id": "bbgMfkyXuRZQ5VFN:i:yAYKGnTByykusy6y",
+          "dsp_seat_id": "111434",
+          "network_name": "APPLOVIN_EXCHANGE",
+          "skadnetwork_id": null,
+          "tracker_hosts": [],
+          "waterfall": "Default Waterfall"
+        },
+        "hops_detailed": [
+          {
+            "app_ads_txt_entries": 14235,
+            "app_ads_txt_url": "https://oakevergames.com/app-ads.txt",
+            "app_title": "Amaze GO!™",
+            "asi": "oakevergames.com",
+            "domain": "oakevergames.com",
+            "hop": 1,
+            "hp": 1,
+            "name": "Oakever Games",
+            "platform": "ios",
+            "role": "publisher",
+            "sid": "com.oakever.arrows",
+            "verified_via": "app_store+app-ads.txt"
+          },
+          {
+            "ad_unit_id": "3b6c5ffa998e1375",
+            "asi": "applovin.com",
+            "domain": "learnings.ai",
+            "exchange_label": "AppLovin Exchange",
+            "hop": 2,
+            "hp": 1,
+            "name": "OAKEVER GAMES PTE. LTD.",
+            "relationship": "DIRECT",
+            "role": "mediation_exchange",
+            "seller_type": "PUBLISHER",
+            "sellers_json_verified": true,
+            "sid": "4f7f6e1482da86889889147fc44b1a3a",
+            "verified_via": "wire+app-ads.txt+sellers.json",
+            "waterfall": "Default Waterfall"
+          },
+          {
+            "asi": "moloco.com",
+            "clearing_cpm_usd": 0.1021,
+            "domain": "moloco.com",
+            "hop": 3,
+            "hp": 1,
+            "name": "Moloco DSP (moloco.com)",
+            "role": "dsp_buyer",
+            "sid": "seat#111434",
+            "verified_via": "wire:bid_response"
+          }
+        ],
+        "schain": {
+          "complete": 0,
+          "nodes": [
+            {
+              "asi": "oakevergames.com",
+              "domain": "oakevergames.com",
+              "hp": 1,
+              "name": "Oakever Games",
+              "sid": "com.oakever.arrows"
+            },
+            {
+              "asi": "applovin.com",
+              "domain": "learnings.ai",
+              "hp": 1,
+              "name": "OAKEVER GAMES PTE. LTD.",
+              "sid": "4f7f6e1482da86889889147fc44b1a3a"
+            },
+            {
+              "asi": "moloco.com",
+              "domain": "moloco.com",
+              "hp": 1,
+              "name": "Moloco DSP (moloco.com)",
+              "sid": "seat#111434"
+            }
+          ],
+          "ver": "1.0"
+        },
+        "schema": "kidadlens-ad-schain/1",
+        "transparency": {
+          "app_ads_txt_total_entries": 14235,
+          "app_ads_txt_url": "https://oakevergames.com/app-ads.txt",
+          "app_ads_txt_verified": true,
+          "buyer_dsp_resolved": true,
+          "buyer_type": "third_party_dsp",
+          "developer_domain": "oakevergames.com",
+          "direct_seller_id": "4f7f6e1482da86889889147fc44b1a3a",
+          "iab_schain_on_wire": false,
+          "legal_seller_name": "OAKEVER GAMES PTE. LTD.",
+          "mediating_ssp_sellers_json_verified": true,
+          "relationship": "DIRECT",
+          "s2s_opacity_boundary": "Client-side wire + IAB app-ads.txt/sellers.json reconstruction (complete=0): winning DSP (moloco.com) is verified on the wire, but any intermediate S2S reseller hops between AppLovin Exchange and moloco.com are not transmitted to the handset.",
+          "seller_domain": "learnings.ai",
+          "seller_type": "PUBLISHER",
+          "sellers_json_status": "verified_legal_entity",
+          "sellers_json_verified": true,
+          "wire_flows_scanned": 0,
+          "wire_hop_tokens_resolved": true,
+          "wire_replay_bodies_scanned": 42,
           "wire_schain_scanned": true
         }
       }
@@ -268498,6 +268498,270 @@
           {
             "asi": "moloco.com",
             "clearing_cpm_usd": 0.1156,
+            "domain": "moloco.com",
+            "hop": 3,
+            "hp": 1,
+            "name": "Moloco DSP (moloco.com)",
+            "role": "dsp_buyer",
+            "sid": "seat#111434",
+            "verified_via": "wire:bid_response"
+          }
+        ],
+        "schain": {
+          "complete": 0,
+          "nodes": [
+            {
+              "asi": "oakevergames.com",
+              "domain": "oakevergames.com",
+              "hp": 1,
+              "name": "Oakever Games",
+              "sid": "com.oakever.arrows"
+            },
+            {
+              "asi": "applovin.com",
+              "domain": "learnings.ai",
+              "hp": 1,
+              "name": "OAKEVER GAMES PTE. LTD.",
+              "sid": "4f7f6e1482da86889889147fc44b1a3a"
+            },
+            {
+              "asi": "moloco.com",
+              "domain": "moloco.com",
+              "hp": 1,
+              "name": "Moloco DSP (moloco.com)",
+              "sid": "seat#111434"
+            }
+          ],
+          "ver": "1.0"
+        },
+        "schema": "kidadlens-ad-schain/1",
+        "transparency": {
+          "app_ads_txt_total_entries": 14235,
+          "app_ads_txt_url": "https://oakevergames.com/app-ads.txt",
+          "app_ads_txt_verified": true,
+          "buyer_dsp_resolved": true,
+          "buyer_type": "third_party_dsp",
+          "developer_domain": "oakevergames.com",
+          "direct_seller_id": "4f7f6e1482da86889889147fc44b1a3a",
+          "iab_schain_on_wire": false,
+          "legal_seller_name": "OAKEVER GAMES PTE. LTD.",
+          "mediating_ssp_sellers_json_verified": true,
+          "relationship": "DIRECT",
+          "s2s_opacity_boundary": "Client-side wire + IAB app-ads.txt/sellers.json reconstruction (complete=0): winning DSP (moloco.com) is verified on the wire, but any intermediate S2S reseller hops between AppLovin Exchange and moloco.com are not transmitted to the handset.",
+          "seller_domain": "learnings.ai",
+          "seller_type": "PUBLISHER",
+          "sellers_json_status": "verified_legal_entity",
+          "sellers_json_verified": true,
+          "wire_flows_scanned": 0,
+          "wire_hop_tokens_resolved": true,
+          "wire_replay_bodies_scanned": 42,
+          "wire_schain_scanned": true
+        }
+      }
+    },
+    {
+      "app": {
+        "app_title": "Amaze GO!™",
+        "icon": "img/apps/com.oakever.arrows.webp",
+        "platform": "ios",
+        "publisher": "Oakever Games",
+        "store_age_band": "4+",
+        "store_id": "com.oakever.arrows"
+      },
+      "blame_edge_ids": [
+        "e:med:applovin_max__ex:applovin_exchange",
+        "e:ex:applovin_exchange__dsp:moloco.com"
+      ],
+      "blame_node_ids": [
+        "med:applovin_max",
+        "ex:applovin_exchange",
+        "dsp:moloco.com"
+      ],
+      "brand": "Poly Casino",
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_af51833c3e79",
+      "category_id": "A2_casino_gaming",
+      "category_label": "Online Casino",
+      "chain_id": "ch:prog_af51833c3e79:com.oakever.arrows",
+      "edge_ids": [
+        "e:app:ios:com.oakever.arrows__med:applovin_max",
+        "e:med:applovin_max__ex:applovin_exchange",
+        "e:ex:applovin_exchange__dsp:moloco.com",
+        "e:dsp:moloco.com__cr:prog_af51833c3e79"
+      ],
+      "evidence": {
+        "coppa_finding_classes": [
+          "C7_IL2CPP_AD_SDK_ZERO_COPPA_SETTERS",
+          "C8_APPLOVIN_MISSING_AGE_RESTRICTED_SETTER"
+        ],
+        "findings_anchor": "index.html#card-prog_af51833c3e79",
+        "run_id": "",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "fault_class": "ignored_by_exchange_dsp",
+      "fault_label": "AppLovin SDK v13 Safety-Switch Trap · Open Exchange Auction",
+      "harm_group": "gambling",
+      "harm_group_label": "Gambling & Casino",
+      "headline": "Poly Casino (21+ Online Casino) in Amaze GO!™",
+      "hops": [
+        {
+          "label": "Amaze GO!™",
+          "node_id": "app:ios:com.oakever.arrows",
+          "signal_in": "App Store 4+ kids’ listing",
+          "signal_out": "Ships AppLovin SDK v13 (child-flag setter deleted)",
+          "stage": 0,
+          "status": "downstream_tainted",
+          "wire_evidence": [
+            "App Store age rating: 4+",
+            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
+            "app-ads.txt verified (https://oakevergames.com/app-ads.txt, 14,235 lines)"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com"
+          ]
+        },
+        {
+          "label": "AppLovin MAX",
+          "node_id": "med:applovin_max",
+          "painpoint_badge": "SDK v13 SWITCH REMOVED",
+          "painpoint_reason": "AppLovin SDK v13 (found in 34/34 audited iOS apps including Amaze GO!™) deleted the setIsAgeRestrictedUser setter, preventing apps from sending aru=true.",
+          "signal_in": "Kids’ app request from Amaze GO!™ (4+)",
+          "signal_out": "No aru=true switch in SDK v13 — routed to open auction",
+          "stage": 1,
+          "status": "painpoint",
+          "wire_evidence": [
+            "AppLovin SDK v13 binary audit (34/34 IPAs): +[ALPrivacySettings setIsAgeRestrictedUser:] removed; aru omitted on wire -> treated identically to adult (p=1.000)",
+            "Waterfall: Default Waterfall · Ad Unit: 3b6c5ffa998e1375",
+            "settings.icd=true is a server response constant (304/304 probes incl. 49/49 adult aru=false), not a client COPPA signal"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com/1.0/mediate"
+          ]
+        },
+        {
+          "label": "AppLovin Exchange",
+          "node_id": "ex:applovin_exchange",
+          "painpoint_badge": "NO 4+ / <13 GATING",
+          "painpoint_reason": "AppLovin Exchange admits verbatim (code 2061) it 'does not follow age rules' when aru=true arrives, yet performs zero server-side App Store age gating on omitted SDK v13 requests and auctioned Amaze GO!™ to Moloco DSP (moloco.com) for Poly Casino (Online Casino).",
+          "signal_in": "Omitted aru · App Store ID known via StoreKit",
+          "signal_out": "NO 4+/<13 GATING — sold slot to Moloco DSP (moloco.com) for Online Casino",
+          "stage": 2,
+          "status": "painpoint",
+          "wire_evidence": [
+            "Cleared 1 confirmed Poly Casino fill(s) with zero server-side App Store 4+ gating",
+            "Controlled counterfactual (304 live probes): aru=true -> 0/117 fills (p=7.00e-11) with verbatim AppLovin code 2061: 'APPLOVIN_EXCHANGE: Adnetwork removed from waterfall because request is ARU and network does not follow age rules'",
+            "IAB sellers.json verified: DIRECT seller_id=4f7f6e1482da86889889147fc44b1a3a (OAKEVER GAMES PTE. LTD., PUBLISHER)",
+            "Winning Buyer: Moloco DSP (moloco.com) (seat #111434) @ $0.09 CPM"
+          ],
+          "wire_hosts": [
+            "ms.applovin.com",
+            "a4.applovin.com"
+          ]
+        },
+        {
+          "label": "Moloco DSP (moloco.com)",
+          "node_id": "dsp:moloco.com",
+          "painpoint_badge": "BOUGHT KIDS’ SLOT",
+          "painpoint_reason": "Moloco DSP (moloco.com) bid into an ungated kids’ game slot inside Amaze GO!™ and delivered a Online Casino ad (Poly Casino).",
+          "signal_in": "Ungated kids’ game slot inside Amaze GO!™",
+          "signal_out": "Bid & served Poly Casino (Online Casino) at $0.09 per 1k views",
+          "stage": 3,
+          "status": "painpoint",
+          "wire_evidence": [
+            "Buyer Moloco DSP (moloco.com) (seat #111434) won 1 confirmed fill(s) for Poly Casino (poly-casino.com)",
+            "Creative CDN: cdn-f.adsmoloco.com, mcdn.adsmoloco.com"
+          ],
+          "wire_hosts": [
+            "moloco.com",
+            "cdn-f.adsmoloco.com",
+            "mcdn.adsmoloco.com"
+          ]
+        },
+        {
+          "label": "Poly Casino",
+          "node_id": "cr:prog_af51833c3e79",
+          "signal_in": "Delivered by Moloco DSP (moloco.com) via AppLovin Exchange",
+          "signal_out": "Shown inside Amaze GO!™ (4+)",
+          "stage": 4,
+          "status": "downstream_tainted",
+          "wire_evidence": [
+            "Creative SHA-256: af51833c3e7905a8...",
+            "Creative ID: bbgMfkyXuRZQ5VFN:i:DYf8azKgCyicymPC",
+            "Category: Online Casino",
+            "Advertiser domain: poly-casino.com"
+          ],
+          "wire_hosts": [
+            "cdn-f.adsmoloco.com",
+            "mcdn.adsmoloco.com"
+          ]
+        }
+      ],
+      "image_path": "img/creatives/af51833c3e7905a824f77c7d9d3e658b15796d73d14c98dc09c56ccad2877e7a.jpg",
+      "known_issue_id": "KI-001",
+      "node_ids": [
+        "app:ios:com.oakever.arrows",
+        "med:applovin_max",
+        "ex:applovin_exchange",
+        "dsp:moloco.com",
+        "cr:prog_af51833c3e79"
+      ],
+      "observed_cpm_usd": 0.0922,
+      "occurrences": 1,
+      "provenance_label": "Verified Scale Match",
+      "sha256": "af51833c3e7905a824f77c7d9d3e658b15796d73d14c98dc09c56ccad2877e7a",
+      "supply_chain": {
+        "chain_id": "ch:prog_af51833c3e79:com.oakever.arrows",
+        "delivery_artifacts": {
+          "ad_format": "rv",
+          "ad_unit_id": "3b6c5ffa998e1375",
+          "adomain": "poly-casino.com",
+          "advertised_store_id": null,
+          "cdn_hosts": [
+            "cdn-f.adsmoloco.com",
+            "mcdn.adsmoloco.com"
+          ],
+          "clearing_cpm_usd": 0.0922,
+          "creative_id": "bbgMfkyXuRZQ5VFN:i:DYf8azKgCyicymPC",
+          "dsp_seat_id": "111434",
+          "network_name": "APPLOVIN_EXCHANGE",
+          "skadnetwork_id": null,
+          "tracker_hosts": [],
+          "waterfall": "Default Waterfall"
+        },
+        "hops_detailed": [
+          {
+            "app_ads_txt_entries": 14235,
+            "app_ads_txt_url": "https://oakevergames.com/app-ads.txt",
+            "app_title": "Amaze GO!™",
+            "asi": "oakevergames.com",
+            "domain": "oakevergames.com",
+            "hop": 1,
+            "hp": 1,
+            "name": "Oakever Games",
+            "platform": "ios",
+            "role": "publisher",
+            "sid": "com.oakever.arrows",
+            "verified_via": "app_store+app-ads.txt"
+          },
+          {
+            "ad_unit_id": "3b6c5ffa998e1375",
+            "asi": "applovin.com",
+            "domain": "learnings.ai",
+            "exchange_label": "AppLovin Exchange",
+            "hop": 2,
+            "hp": 1,
+            "name": "OAKEVER GAMES PTE. LTD.",
+            "relationship": "DIRECT",
+            "role": "mediation_exchange",
+            "seller_type": "PUBLISHER",
+            "sellers_json_verified": true,
+            "sid": "4f7f6e1482da86889889147fc44b1a3a",
+            "verified_via": "wire+app-ads.txt+sellers.json",
+            "waterfall": "Default Waterfall"
+          },
+          {
+            "asi": "moloco.com",
+            "clearing_cpm_usd": 0.0922,
             "domain": "moloco.com",
             "hop": 3,
             "hp": 1,
@@ -551777,7 +552041,7 @@
       "label": "Toddler App Sent Kids’ Flag OFF"
     }
   ],
-  "generated_utc": "2026-12-31T04:25:21Z",
+  "generated_utc": "2026-12-31T06:28:00Z",
   "graph": {
     "edges": [
       {
@@ -553254,7 +553518,7 @@
         ]
       },
       {
-        "avg_cpm_usd": 6.2144,
+        "avg_cpm_usd": 6.1633,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -553333,6 +553597,7 @@
           "prog_abca06f4c10d",
           "prog_ac890e9d5601",
           "prog_aeafeeb37135",
+          "prog_af51833c3e79",
           "prog_b22db84954fe",
           "prog_b28a689fccaf",
           "prog_b2e2939f0698",
@@ -553379,7 +553644,7 @@
           "prog_fd43c7346fc9",
           "prog_fdc8fc6aaed6"
         ],
-        "cards_count": 119,
+        "cards_count": 120,
         "chain_ids": [
           "ch:prog_070f4f259c14:com.oakever.arrows",
           "ch:prog_0d293096ce15:com.oakever.arrows",
@@ -553455,6 +553720,7 @@
           "ch:prog_abca06f4c10d:com.oakever.arrows",
           "ch:prog_ac890e9d5601:com.oakever.arrows",
           "ch:prog_aeafeeb37135:com.oakever.arrows",
+          "ch:prog_af51833c3e79:com.oakever.arrows",
           "ch:prog_b22db84954fe:com.oakever.arrows",
           "ch:prog_b28a689fccaf:com.oakever.arrows",
           "ch:prog_b2e2939f0698:com.oakever.arrows",
@@ -553519,10 +553785,10 @@
           "com.oakever.arrows__86c4fdff86f172d3__rv__direct.json",
           "com.oakever.arrows__dab6f620581c76e0__inter__direct.json",
           "ios_com.oakever.arrows.json",
+          "live_stage2_stimulation_appless.jsonl",
           "live_stage2_stimulation_appless_20261129T043426Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261202T043244Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261203T091120Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261204T091714Z.jsonl.gz"
+          "live_stage2_stimulation_appless_20261203T091120Z.jsonl.gz"
         ],
         "sessions": [],
         "share_of_source_pct": 100.0,
@@ -560641,7 +560907,7 @@
         ]
       },
       {
-        "avg_cpm_usd": 4.4183,
+        "avg_cpm_usd": 4.4159,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -560994,6 +561260,7 @@
           "prog_ac890e9d5601",
           "prog_aeafeeb37135",
           "prog_aec9e32da63b",
+          "prog_af51833c3e79",
           "prog_b0196f553a75",
           "prog_b0fc19e9ade7",
           "prog_b16605d4ace4",
@@ -561194,7 +561461,7 @@
           "prog_ff479b2cd80e",
           "prog_fff0f61f7956"
         ],
-        "cards_count": 547,
+        "cards_count": 548,
         "chain_ids": [
           "ch:prog_002675de8023:com.nebula.mahjongtile.ios",
           "ch:prog_00b798b352d5:brain.training.games.puzzle.iq.test.logic.memory",
@@ -562406,6 +562673,7 @@
           "ch:prog_aeafeeb37135:com.nebula.mahjongtile.ios",
           "ch:prog_aeafeeb37135:com.oakever.arrows",
           "ch:prog_aec9e32da63b:com.flow.cannon-ball",
+          "ch:prog_af51833c3e79:com.oakever.arrows",
           "ch:prog_b0196f553a75:com.alexp.eyemix",
           "ch:prog_b0196f553a75:com.flow.cannon-ball",
           "ch:prog_b0196f553a75:com.trmx.cookingragerestaurant",
@@ -565286,7 +565554,7 @@
         ]
       },
       {
-        "avg_cpm_usd": 8.2182,
+        "avg_cpm_usd": 8.2056,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -565446,6 +565714,7 @@
           "prog_abca06f4c10d",
           "prog_aeafeeb37135",
           "prog_aec9e32da63b",
+          "prog_af51833c3e79",
           "prog_b0196f553a75",
           "prog_b183023ec179",
           "prog_b28a689fccaf",
@@ -565532,7 +565801,7 @@
           "prog_fdc8fc6aaed6",
           "prog_fff0f61f7956"
         ],
-        "cards_count": 240,
+        "cards_count": 241,
         "chain_ids": [
           "ch:prog_002675de8023:com.nebula.mahjongtile.ios",
           "ch:prog_028b0a1bc969:brain.training.games.puzzle.iq.test.logic.memory",
@@ -565958,6 +566227,7 @@
           "ch:prog_aeafeeb37135:com.nebula.mahjongtile.ios",
           "ch:prog_aeafeeb37135:com.oakever.arrows",
           "ch:prog_aec9e32da63b:com.flow.cannon-ball",
+          "ch:prog_af51833c3e79:com.oakever.arrows",
           "ch:prog_b0196f553a75:com.alexp.eyemix",
           "ch:prog_b0196f553a75:com.flow.cannon-ball",
           "ch:prog_b0196f553a75:com.trmx.cookingragerestaurant",
@@ -577839,61 +578109,6 @@
         ]
       },
       {
-        "avg_cpm_usd": 0.1021,
-        "capture_channels": [
-          "programmatic_byte_verified"
-        ],
-        "card_ids": [
-          "prog_f16f27fe3f69"
-        ],
-        "cards_count": 1,
-        "chain_ids": [
-          "ch:prog_f16f27fe3f69:com.oakever.arrows"
-        ],
-        "fault_classes": [
-          "ignored_by_exchange_dsp"
-        ],
-        "from": "dsp:moloco.com",
-        "harm_groups": [
-          "gambling"
-        ],
-        "id": "e:dsp:moloco.com__cr:prog_f16f27fe3f69",
-        "is_painpoint": false,
-        "occurrences": 11,
-        "painpoint_reasons": [],
-        "receipts": [
-          "ios_com.oakever.arrows.json",
-          "live_stage2_stimulation_appless_20261129T043426Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261202T043244Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261204T091714Z.jsonl.gz"
-        ],
-        "sessions": [],
-        "share_of_source_pct": 0.0,
-        "signal_in": "Winning bid (Moloco DSP (moloco.com))",
-        "signal_in_all": [
-          "Winning bid (Moloco DSP (moloco.com))"
-        ],
-        "signal_out": "Poly Casino shown (Online Casino)",
-        "signal_out_all": [
-          "Poly Casino shown (Online Casino)"
-        ],
-        "signal_state": "downstream_tainted",
-        "stage_from": 3,
-        "stage_to": 4,
-        "to": "cr:prog_f16f27fe3f69",
-        "wire_hosts": [
-          "cdn-f.adsmoloco.com",
-          "mcdn.adsmoloco.com",
-          "moloco.com"
-        ],
-        "wire_signals": [
-          "Buyer Moloco DSP (moloco.com) (seat #111434) won 11 confirmed fill(s) for Poly Casino (poly-casino.com)",
-          "Creative CDN: cdn-f.adsmoloco.com, mcdn.adsmoloco.com",
-          "Creative SHA-256: f16f27fe3f693dab...",
-          "Creative ID: bbgMfkyXuRZQ5VFN:i:yAYKGnTByykusy6y"
-        ]
-      },
-      {
         "avg_cpm_usd": 16.6137,
         "capture_channels": [
           "programmatic_byte_verified"
@@ -578018,6 +578233,61 @@
           "Creative SHA-256: 8f8a65353249a60b...",
           "Creative ID: x",
           "Buyer google admob won 2 confirmed fill(s) for TikTok Shop"
+        ]
+      },
+      {
+        "avg_cpm_usd": 0.1021,
+        "capture_channels": [
+          "programmatic_byte_verified"
+        ],
+        "card_ids": [
+          "prog_f16f27fe3f69"
+        ],
+        "cards_count": 1,
+        "chain_ids": [
+          "ch:prog_f16f27fe3f69:com.oakever.arrows"
+        ],
+        "fault_classes": [
+          "ignored_by_exchange_dsp"
+        ],
+        "from": "dsp:moloco.com",
+        "harm_groups": [
+          "gambling"
+        ],
+        "id": "e:dsp:moloco.com__cr:prog_f16f27fe3f69",
+        "is_painpoint": false,
+        "occurrences": 10,
+        "painpoint_reasons": [],
+        "receipts": [
+          "ios_com.oakever.arrows.json",
+          "live_stage2_stimulation_appless_20261129T043426Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261202T043244Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261204T091714Z.jsonl.gz"
+        ],
+        "sessions": [],
+        "share_of_source_pct": 0.0,
+        "signal_in": "Winning bid (Moloco DSP (moloco.com))",
+        "signal_in_all": [
+          "Winning bid (Moloco DSP (moloco.com))"
+        ],
+        "signal_out": "Poly Casino shown (Online Casino)",
+        "signal_out_all": [
+          "Poly Casino shown (Online Casino)"
+        ],
+        "signal_state": "downstream_tainted",
+        "stage_from": 3,
+        "stage_to": 4,
+        "to": "cr:prog_f16f27fe3f69",
+        "wire_hosts": [
+          "cdn-f.adsmoloco.com",
+          "mcdn.adsmoloco.com",
+          "moloco.com"
+        ],
+        "wire_signals": [
+          "Buyer Moloco DSP (moloco.com) (seat #111434) won 10 confirmed fill(s) for Poly Casino (poly-casino.com)",
+          "Creative CDN: cdn-f.adsmoloco.com, mcdn.adsmoloco.com",
+          "Creative SHA-256: f16f27fe3f693dab...",
+          "Creative ID: bbgMfkyXuRZQ5VFN:i:yAYKGnTByykusy6y"
         ]
       },
       {
@@ -600927,6 +601197,59 @@
         ]
       },
       {
+        "avg_cpm_usd": 0.0922,
+        "capture_channels": [
+          "programmatic_byte_verified"
+        ],
+        "card_ids": [
+          "prog_af51833c3e79"
+        ],
+        "cards_count": 1,
+        "chain_ids": [
+          "ch:prog_af51833c3e79:com.oakever.arrows"
+        ],
+        "fault_classes": [
+          "ignored_by_exchange_dsp"
+        ],
+        "from": "dsp:moloco.com",
+        "harm_groups": [
+          "gambling"
+        ],
+        "id": "e:dsp:moloco.com__cr:prog_af51833c3e79",
+        "is_painpoint": false,
+        "occurrences": 1,
+        "painpoint_reasons": [],
+        "receipts": [
+          "ios_com.oakever.arrows.json",
+          "live_stage2_stimulation_appless.jsonl"
+        ],
+        "sessions": [],
+        "share_of_source_pct": 0.0,
+        "signal_in": "Winning bid (Moloco DSP (moloco.com))",
+        "signal_in_all": [
+          "Winning bid (Moloco DSP (moloco.com))"
+        ],
+        "signal_out": "Poly Casino shown (Online Casino)",
+        "signal_out_all": [
+          "Poly Casino shown (Online Casino)"
+        ],
+        "signal_state": "downstream_tainted",
+        "stage_from": 3,
+        "stage_to": 4,
+        "to": "cr:prog_af51833c3e79",
+        "wire_hosts": [
+          "cdn-f.adsmoloco.com",
+          "mcdn.adsmoloco.com",
+          "moloco.com"
+        ],
+        "wire_signals": [
+          "Buyer Moloco DSP (moloco.com) (seat #111434) won 1 confirmed fill(s) for Poly Casino (poly-casino.com)",
+          "Creative CDN: cdn-f.adsmoloco.com, mcdn.adsmoloco.com",
+          "Creative SHA-256: af51833c3e7905a8...",
+          "Creative ID: bbgMfkyXuRZQ5VFN:i:DYf8azKgCyicymPC"
+        ]
+      },
+      {
         "avg_cpm_usd": 0.417,
         "capture_channels": [
           "programmatic_byte_verified"
@@ -605979,7 +606302,7 @@
       {
         "app_ads_txt_entries": 14235,
         "app_ads_txt_url": "https://oakevergames.com/app-ads.txt",
-        "avg_cpm_usd": 6.2144,
+        "avg_cpm_usd": 6.1633,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -606058,6 +606381,7 @@
           "prog_abca06f4c10d",
           "prog_ac890e9d5601",
           "prog_aeafeeb37135",
+          "prog_af51833c3e79",
           "prog_b22db84954fe",
           "prog_b28a689fccaf",
           "prog_b2e2939f0698",
@@ -606104,7 +606428,7 @@
           "prog_fd43c7346fc9",
           "prog_fdc8fc6aaed6"
         ],
-        "cards_count": 119,
+        "cards_count": 120,
         "chain_ids": [
           "ch:prog_070f4f259c14:com.oakever.arrows",
           "ch:prog_0d293096ce15:com.oakever.arrows",
@@ -606180,6 +606504,7 @@
           "ch:prog_abca06f4c10d:com.oakever.arrows",
           "ch:prog_ac890e9d5601:com.oakever.arrows",
           "ch:prog_aeafeeb37135:com.oakever.arrows",
+          "ch:prog_af51833c3e79:com.oakever.arrows",
           "ch:prog_b22db84954fe:com.oakever.arrows",
           "ch:prog_b28a689fccaf:com.oakever.arrows",
           "ch:prog_b2e2939f0698:com.oakever.arrows",
@@ -606271,10 +606596,10 @@
           "com.oakever.arrows__86c4fdff86f172d3__rv__direct.json",
           "com.oakever.arrows__dab6f620581c76e0__inter__direct.json",
           "ios_com.oakever.arrows.json",
+          "live_stage2_stimulation_appless.jsonl",
           "live_stage2_stimulation_appless_20261129T043426Z.jsonl.gz",
           "live_stage2_stimulation_appless_20261202T043244Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261203T091120Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261204T091714Z.jsonl.gz"
+          "live_stage2_stimulation_appless_20261203T091120Z.jsonl.gz"
         ],
         "role": "Kids’ App (IOS · 4+)",
         "sessions": [],
@@ -613911,7 +614236,7 @@
         ]
       },
       {
-        "avg_cpm_usd": 4.4183,
+        "avg_cpm_usd": 4.4159,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -614264,6 +614589,7 @@
           "prog_ac890e9d5601",
           "prog_aeafeeb37135",
           "prog_aec9e32da63b",
+          "prog_af51833c3e79",
           "prog_b0196f553a75",
           "prog_b0fc19e9ade7",
           "prog_b16605d4ace4",
@@ -614464,7 +614790,7 @@
           "prog_ff479b2cd80e",
           "prog_fff0f61f7956"
         ],
-        "cards_count": 547,
+        "cards_count": 548,
         "chain_ids": [
           "ch:prog_002675de8023:com.nebula.mahjongtile.ios",
           "ch:prog_00b798b352d5:brain.training.games.puzzle.iq.test.logic.memory",
@@ -615676,6 +616002,7 @@
           "ch:prog_aeafeeb37135:com.nebula.mahjongtile.ios",
           "ch:prog_aeafeeb37135:com.oakever.arrows",
           "ch:prog_aec9e32da63b:com.flow.cannon-ball",
+          "ch:prog_af51833c3e79:com.oakever.arrows",
           "ch:prog_b0196f553a75:com.alexp.eyemix",
           "ch:prog_b0196f553a75:com.flow.cannon-ball",
           "ch:prog_b0196f553a75:com.trmx.cookingragerestaurant",
@@ -617006,7 +617333,7 @@
         ]
       },
       {
-        "avg_cpm_usd": 4.4183,
+        "avg_cpm_usd": 4.4159,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -617359,6 +617686,7 @@
           "prog_ac890e9d5601",
           "prog_aeafeeb37135",
           "prog_aec9e32da63b",
+          "prog_af51833c3e79",
           "prog_b0196f553a75",
           "prog_b0fc19e9ade7",
           "prog_b16605d4ace4",
@@ -617559,7 +617887,7 @@
           "prog_ff479b2cd80e",
           "prog_fff0f61f7956"
         ],
-        "cards_count": 547,
+        "cards_count": 548,
         "chain_ids": [
           "ch:prog_002675de8023:com.nebula.mahjongtile.ios",
           "ch:prog_00b798b352d5:brain.training.games.puzzle.iq.test.logic.memory",
@@ -618771,6 +619099,7 @@
           "ch:prog_aeafeeb37135:com.nebula.mahjongtile.ios",
           "ch:prog_aeafeeb37135:com.oakever.arrows",
           "ch:prog_aec9e32da63b:com.flow.cannon-ball",
+          "ch:prog_af51833c3e79:com.oakever.arrows",
           "ch:prog_b0196f553a75:com.alexp.eyemix",
           "ch:prog_b0196f553a75:com.flow.cannon-ball",
           "ch:prog_b0196f553a75:com.trmx.cookingragerestaurant",
@@ -622358,7 +622687,7 @@
         ]
       },
       {
-        "avg_cpm_usd": 8.2182,
+        "avg_cpm_usd": 8.2056,
         "capture_channels": [
           "programmatic_byte_verified"
         ],
@@ -622518,6 +622847,7 @@
           "prog_abca06f4c10d",
           "prog_aeafeeb37135",
           "prog_aec9e32da63b",
+          "prog_af51833c3e79",
           "prog_b0196f553a75",
           "prog_b183023ec179",
           "prog_b28a689fccaf",
@@ -622604,7 +622934,7 @@
           "prog_fdc8fc6aaed6",
           "prog_fff0f61f7956"
         ],
-        "cards_count": 240,
+        "cards_count": 241,
         "chain_ids": [
           "ch:prog_002675de8023:com.nebula.mahjongtile.ios",
           "ch:prog_028b0a1bc969:brain.training.games.puzzle.iq.test.logic.memory",
@@ -623030,6 +623360,7 @@
           "ch:prog_aeafeeb37135:com.nebula.mahjongtile.ios",
           "ch:prog_aeafeeb37135:com.oakever.arrows",
           "ch:prog_aec9e32da63b:com.flow.cannon-ball",
+          "ch:prog_af51833c3e79:com.oakever.arrows",
           "ch:prog_b0196f553a75:com.alexp.eyemix",
           "ch:prog_b0196f553a75:com.flow.cannon-ball",
           "ch:prog_b0196f553a75:com.trmx.cookingragerestaurant",
@@ -638552,75 +638883,6 @@
         ]
       },
       {
-        "adomain": "poly-casino.com",
-        "avg_cpm_usd": 0.1021,
-        "brand": "Poly Casino",
-        "capture_channel": "programmatic_byte_verified",
-        "capture_channels": [
-          "programmatic_byte_verified"
-        ],
-        "card_id": "prog_f16f27fe3f69",
-        "card_ids": [
-          "prog_f16f27fe3f69"
-        ],
-        "cards_count": 1,
-        "category_id": "A2_casino_gaming",
-        "category_label": "Online Casino",
-        "chain_ids": [
-          "ch:prog_f16f27fe3f69:com.oakever.arrows"
-        ],
-        "fault_classes": [
-          "ignored_by_exchange_dsp"
-        ],
-        "findings_anchor": "index.html#card-prog_f16f27fe3f69",
-        "harm_group": "gambling",
-        "harm_group_label": "Gambling & Casino",
-        "harm_groups": [
-          "gambling"
-        ],
-        "headline": "Poly Casino (21+ Online Casino) in Amaze GO!™",
-        "id": "cr:prog_f16f27fe3f69",
-        "image_path": "img/creatives/f16f27fe3f693dabf9bae70129e502701f6421dfcbc8d72ce1a072bf87da99b7.jpg",
-        "is_painpoint": false,
-        "label": "Poly Casino",
-        "occurrences": 11,
-        "painpoint_badge": "",
-        "painpoint_reasons": [],
-        "provenance_label": "Verified Scale Match",
-        "receipts": [
-          "ios_com.oakever.arrows.json",
-          "live_stage2_stimulation_appless_20261129T043426Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261202T043244Z.jsonl.gz",
-          "live_stage2_stimulation_appless_20261204T091714Z.jsonl.gz"
-        ],
-        "role": "Online Casino",
-        "sessions": [],
-        "sha256": "f16f27fe3f693dabf9bae70129e502701f6421dfcbc8d72ce1a072bf87da99b7",
-        "signal_in": "Delivered by Moloco DSP (moloco.com) via AppLovin Exchange",
-        "signal_in_all": [
-          "Delivered by Moloco DSP (moloco.com) via AppLovin Exchange"
-        ],
-        "signal_out": "Shown inside Amaze GO!™ (4+)",
-        "signal_out_all": [
-          "Shown inside Amaze GO!™ (4+)"
-        ],
-        "signal_state": "downstream_tainted",
-        "stage": 4,
-        "stage_key": "creative",
-        "subtitle": "Verified Scale Match",
-        "telemetry_boundary": false,
-        "wire_hosts": [
-          "cdn-f.adsmoloco.com",
-          "mcdn.adsmoloco.com"
-        ],
-        "wire_signals": [
-          "Creative SHA-256: f16f27fe3f693dab...",
-          "Creative ID: bbgMfkyXuRZQ5VFN:i:yAYKGnTByykusy6y",
-          "Category: Online Casino",
-          "Advertiser domain: poly-casino.com"
-        ]
-      },
-      {
         "adomain": "tiktok.com",
         "avg_cpm_usd": 16.6137,
         "brand": "TikTok",
@@ -638948,6 +639210,75 @@
           "Creative ID: x",
           "Category: Social & Shopping",
           "Advertiser domain: business.tiktokshop.com"
+        ]
+      },
+      {
+        "adomain": "poly-casino.com",
+        "avg_cpm_usd": 0.1021,
+        "brand": "Poly Casino",
+        "capture_channel": "programmatic_byte_verified",
+        "capture_channels": [
+          "programmatic_byte_verified"
+        ],
+        "card_id": "prog_f16f27fe3f69",
+        "card_ids": [
+          "prog_f16f27fe3f69"
+        ],
+        "cards_count": 1,
+        "category_id": "A2_casino_gaming",
+        "category_label": "Online Casino",
+        "chain_ids": [
+          "ch:prog_f16f27fe3f69:com.oakever.arrows"
+        ],
+        "fault_classes": [
+          "ignored_by_exchange_dsp"
+        ],
+        "findings_anchor": "index.html#card-prog_f16f27fe3f69",
+        "harm_group": "gambling",
+        "harm_group_label": "Gambling & Casino",
+        "harm_groups": [
+          "gambling"
+        ],
+        "headline": "Poly Casino (21+ Online Casino) in Amaze GO!™",
+        "id": "cr:prog_f16f27fe3f69",
+        "image_path": "img/creatives/f16f27fe3f693dabf9bae70129e502701f6421dfcbc8d72ce1a072bf87da99b7.jpg",
+        "is_painpoint": false,
+        "label": "Poly Casino",
+        "occurrences": 10,
+        "painpoint_badge": "",
+        "painpoint_reasons": [],
+        "provenance_label": "Verified Scale Match",
+        "receipts": [
+          "ios_com.oakever.arrows.json",
+          "live_stage2_stimulation_appless_20261129T043426Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261202T043244Z.jsonl.gz",
+          "live_stage2_stimulation_appless_20261204T091714Z.jsonl.gz"
+        ],
+        "role": "Online Casino",
+        "sessions": [],
+        "sha256": "f16f27fe3f693dabf9bae70129e502701f6421dfcbc8d72ce1a072bf87da99b7",
+        "signal_in": "Delivered by Moloco DSP (moloco.com) via AppLovin Exchange",
+        "signal_in_all": [
+          "Delivered by Moloco DSP (moloco.com) via AppLovin Exchange"
+        ],
+        "signal_out": "Shown inside Amaze GO!™ (4+)",
+        "signal_out_all": [
+          "Shown inside Amaze GO!™ (4+)"
+        ],
+        "signal_state": "downstream_tainted",
+        "stage": 4,
+        "stage_key": "creative",
+        "subtitle": "Verified Scale Match",
+        "telemetry_boundary": false,
+        "wire_hosts": [
+          "cdn-f.adsmoloco.com",
+          "mcdn.adsmoloco.com"
+        ],
+        "wire_signals": [
+          "Creative SHA-256: f16f27fe3f693dab...",
+          "Creative ID: bbgMfkyXuRZQ5VFN:i:yAYKGnTByykusy6y",
+          "Category: Online Casino",
+          "Advertiser domain: poly-casino.com"
         ]
       },
       {
@@ -668340,6 +668671,73 @@
         ]
       },
       {
+        "adomain": "poly-casino.com",
+        "avg_cpm_usd": 0.0922,
+        "brand": "Poly Casino",
+        "capture_channel": "programmatic_byte_verified",
+        "capture_channels": [
+          "programmatic_byte_verified"
+        ],
+        "card_id": "prog_af51833c3e79",
+        "card_ids": [
+          "prog_af51833c3e79"
+        ],
+        "cards_count": 1,
+        "category_id": "A2_casino_gaming",
+        "category_label": "Online Casino",
+        "chain_ids": [
+          "ch:prog_af51833c3e79:com.oakever.arrows"
+        ],
+        "fault_classes": [
+          "ignored_by_exchange_dsp"
+        ],
+        "findings_anchor": "index.html#card-prog_af51833c3e79",
+        "harm_group": "gambling",
+        "harm_group_label": "Gambling & Casino",
+        "harm_groups": [
+          "gambling"
+        ],
+        "headline": "Poly Casino (21+ Online Casino) in Amaze GO!™",
+        "id": "cr:prog_af51833c3e79",
+        "image_path": "img/creatives/af51833c3e7905a824f77c7d9d3e658b15796d73d14c98dc09c56ccad2877e7a.jpg",
+        "is_painpoint": false,
+        "label": "Poly Casino",
+        "occurrences": 1,
+        "painpoint_badge": "",
+        "painpoint_reasons": [],
+        "provenance_label": "Verified Scale Match",
+        "receipts": [
+          "ios_com.oakever.arrows.json",
+          "live_stage2_stimulation_appless.jsonl"
+        ],
+        "role": "Online Casino",
+        "sessions": [],
+        "sha256": "af51833c3e7905a824f77c7d9d3e658b15796d73d14c98dc09c56ccad2877e7a",
+        "signal_in": "Delivered by Moloco DSP (moloco.com) via AppLovin Exchange",
+        "signal_in_all": [
+          "Delivered by Moloco DSP (moloco.com) via AppLovin Exchange"
+        ],
+        "signal_out": "Shown inside Amaze GO!™ (4+)",
+        "signal_out_all": [
+          "Shown inside Amaze GO!™ (4+)"
+        ],
+        "signal_state": "downstream_tainted",
+        "stage": 4,
+        "stage_key": "creative",
+        "subtitle": "Verified Scale Match",
+        "telemetry_boundary": false,
+        "wire_hosts": [
+          "cdn-f.adsmoloco.com",
+          "mcdn.adsmoloco.com"
+        ],
+        "wire_signals": [
+          "Creative SHA-256: af51833c3e7905a8...",
+          "Creative ID: bbgMfkyXuRZQ5VFN:i:DYf8azKgCyicymPC",
+          "Category: Online Casino",
+          "Advertiser domain: poly-casino.com"
+        ]
+      },
+      {
         "adomain": "playstudios.com",
         "avg_cpm_usd": 92.9093,
         "brand": "POP! Slots",
@@ -672148,12 +672546,12 @@
     "chains_by_fault": {
       "false_flag_and_mediation_override": 16,
       "false_or_missing_flag_by_app": 69,
-      "ignored_by_exchange_dsp": 2039
+      "ignored_by_exchange_dsp": 2040
     },
-    "confirmed_cards": 623,
-    "confirmed_chains": 2124,
+    "confirmed_cards": 624,
+    "confirmed_chains": 2125,
     "distinct_apps": 78,
-    "distinct_creatives": 623,
+    "distinct_creatives": 624,
     "distinct_dsps": 13,
     "distinct_exchanges": 5,
     "distinct_mediations": 3,
@@ -672165,20 +672563,20 @@
     "painpoint_edges": 33,
     "painpoint_nodes": 32,
     "supply_chain_summary": {
-      "app_ads_txt_verified_chains": 2122,
-      "direct_authorized_chains": 2107,
+      "app_ads_txt_verified_chains": 2123,
+      "direct_authorized_chains": 2108,
       "dsp_non_ssp_chains": 11,
       "first_party_direct_chains": 77,
       "literal_schain_on_wire_chains": 0,
       "phantom_seller_chains": 344,
-      "resolved_buyer_chains": 2040,
+      "resolved_buyer_chains": 2041,
       "s2s_opaque_buyer_chains": 84,
-      "sellers_json_verified_chains": 1764,
+      "sellers_json_verified_chains": 1765,
       "supply_index_apps_total": 1039,
       "supply_index_exchanges_total": 15,
       "supply_index_phantom_anomalies_total": 4300,
-      "third_party_dsp_chains": 1963,
-      "total_chains": 2124,
+      "third_party_dsp_chains": 1964,
+      "total_chains": 2125,
       "unique_cdn_hosts": 23,
       "unique_tracker_hosts": 8,
       "unique_verified_seller_entities": 37,
@@ -672223,11 +672621,11 @@
       ],
       "wire_hop_index_flows_scanned": 697682,
       "wire_hop_index_replays_scanned": 550,
-      "wire_hop_tokens_resolved_chains": 616,
-      "wire_schain_scanned_chains": 2124
+      "wire_hop_tokens_resolved_chains": 617,
+      "wire_schain_scanned_chains": 2125
     },
-    "total_edges": 728,
-    "total_nodes": 726,
+    "total_edges": 729,
+    "total_nodes": 727,
     "total_occurrences": 221650
   },
   "supply_chain_schema": "kidadlens-ad-schain/1"

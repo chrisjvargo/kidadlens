@@ -23222,6 +23222,102 @@
     },
     {
       "ad_network": "AppLovin Exchange",
+      "adomain": "poly-casino.com",
+      "advertiser": {
+        "brand": "Poly Casino",
+        "domain": "poly-casino.com",
+        "raw_brand": "Poly Casino",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Amaze GO!™",
+          "icon": "img/apps/store1k/ios__com.oakever.arrows.webp",
+          "platform": "ios",
+          "publisher": "Oakever Games",
+          "receipt_file": "ios_com.oakever.arrows.json",
+          "store_age_rating": "12+",
+          "store_id": "com.oakever.arrows",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
+      "brand": "Poly Casino",
+      "buyer_dsp": "moloco.com",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_af51833c3e79",
+      "category_id": "A2_casino_gaming",
+      "category_label": "Online Casino",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "moloco.com",
+        "cpm_usd": 0.0922,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "moloco.com"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + moloco.com",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "21+",
+        "category_id": "A2_casino_gaming",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "online_casino",
+        "type_label": "Online Casino"
+      },
+      "headline": "Poly Casino (21+ Online Casino) in Amaze GO!™",
+      "image_path": "img/creatives/af51833c3e7905a824f77c7d9d3e658b15796d73d14c98dc09c56ccad2877e7a.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 6.4,
+        "height": 100,
+        "shape": "banner",
+        "width": 640
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 0.0922,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Poly Casino",
+      "sha256": "af51833c3e7905a824f77c7d9d3e658b15796d73d14c98dc09c56ccad2877e7a",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "rv",
+        "ad_unit_id": "3b6c5ffa998e1375",
+        "cdn_host": "cdn-f.adsmoloco.com",
+        "creative_id": "bbgMfkyXuRZQ5VFN:i:DYf8azKgCyicymPC",
+        "creative_sha256": "af51833c3e7905a824f77c7d9d3e658b15796d73d14c98dc09c56ccad2877e7a",
+        "dsp_id": "111434",
+        "network_name": "APPLOVIN_EXCHANGE",
+        "reproduced_utc": "2026-12-31T04:00:19Z",
+        "response_sha256": "7554f7a5aace9249ed883bf2f6df9d05e02d2b7d8e799268b5805931ec906d7f",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Amaze GO!™ ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Poly Casino.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Amaze GO!™ (Oakever Games; AppLovin SDK v13) · Advertiser: Poly Casino",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Poly Casino (~$0.09 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
       "adomain": "playstudios.com",
       "advertiser": {
         "brand": "Popi Slots",
@@ -73843,21 +73939,21 @@
       "why_it_happened": "Decrypted traffic shows Subway Surfers, City Firefighter Heroes 3D, and 2 more routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
     }
   ],
-  "generated_utc": "2026-12-31T03:53:05Z",
+  "generated_utc": "2026-12-31T06:26:23Z",
   "policy": "verify_it_or_out_byte_for_byte",
   "schema": "kidadlens-reconciled-public-cards/2",
   "summary": {
     "distinct_apps_affected": 78,
-    "newly_caught_stage2_cards": 544,
-    "programmatic_byte_verified_cards": 547,
+    "newly_caught_stage2_cards": 545,
+    "programmatic_byte_verified_cards": 548,
     "quarantined_unverified_cards": 91,
-    "total_published_cards": 623,
+    "total_published_cards": 624,
     "virtualized_in_game_cards": 76
   },
   "taxonomy": {
     "harm_domains": [
       {
-        "count": 404,
+        "count": 405,
         "id": "gambling",
         "label": "Gambling & Casinos",
         "short_label": "Gambling",
@@ -73894,7 +73990,7 @@
     ],
     "known_issues": [
       {
-        "count": 547,
+        "count": 548,
         "id": "KI-001",
         "label": "SDK v13 removed child switch",
         "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
