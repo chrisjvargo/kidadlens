@@ -1,13 +1,13 @@
 {
   "schema": "kidadlens-podcasts-feed/1",
   "isolation": "kids_podcasts_dai_only",
-  "generated_utc": "2026-12-31T10:10:18Z",
+  "generated_utc": "2026-12-31T12:10:35Z",
   "summary": {
     "shows_cataloged": 416,
     "direct_kids_shows": 174,
     "direct_kids_shows_audited": 171,
-    "direct_kids_ads_verified": 249,
-    "direct_kids_high_harm_ads": 4,
+    "direct_kids_ads_verified": 256,
+    "direct_kids_high_harm_ads": 5,
     "direct_kids_splices_confirmed": 25,
     "family_co_listen_shows": 242,
     "co_listen_shows_audited": 242,
@@ -16,52 +16,52 @@
     "co_listen_splices_confirmed": 70,
     "shows_with_splices": 95,
     "shows_audited": 413,
-    "episodes_pulled": 1648,
-    "episodes_transcribed": 1648,
+    "episodes_pulled": 1658,
+    "episodes_transcribed": 1658,
     "dai_vendors_seen": 23,
     "tracker_vendors_seen": 9,
-    "paired_splices_confirmed": 179,
-    "ads_verified": 1543,
-    "high_harm_ads": 55,
-    "unique_advertisers": 591,
+    "paired_splices_confirmed": 181,
+    "ads_verified": 1550,
+    "high_harm_ads": 56,
+    "unique_advertisers": 593,
     "high_harm_by_category": {
       "gambling": 26,
-      "pharma": 13,
+      "pharma": 14,
       "alcohol": 12,
       "tobacco_nicotine": 2,
       "mature": 2
     },
     "direct_kids_by_tier": {
-      "child_or_family": 183,
-      "routine_adult": 62,
-      "high_harm_adult": 4
+      "child_or_family": 186,
+      "routine_adult": 65,
+      "high_harm_adult": 5
     },
     "ads_txt_verified_publishers": 63
   },
   "dai_breakdown": [
     {
       "vendor": "Megaphone (Spotify)",
-      "pull_count": 489,
+      "pull_count": 491,
       "show_count": 130,
-      "share_pct": 29.7
+      "share_pct": 29.6
     },
     {
       "vendor": "Simplecast (SiriusXM)",
-      "pull_count": 260,
+      "pull_count": 261,
       "show_count": 61,
-      "share_pct": 15.8
+      "share_pct": 15.7
     },
     {
       "vendor": "Anchor / Spotify",
       "pull_count": 202,
       "show_count": 51,
-      "share_pct": 12.3
+      "share_pct": 12.2
     },
     {
       "vendor": "ART19 (Amazon/Wondery)",
-      "pull_count": 131,
+      "pull_count": 132,
       "show_count": 36,
-      "share_pct": 7.9
+      "share_pct": 8.0
     },
     {
       "vendor": "Omny / Triton Digital",
@@ -71,7 +71,7 @@
     },
     {
       "vendor": "Libsyn / AdvertiseCast",
-      "pull_count": 71,
+      "pull_count": 72,
       "show_count": 16,
       "share_pct": 4.3
     },
@@ -83,15 +83,15 @@
     },
     {
       "vendor": "Spreaker / iHeart",
-      "pull_count": 55,
+      "pull_count": 58,
       "show_count": 10,
-      "share_pct": 3.3
+      "share_pct": 3.5
     },
     {
       "vendor": "Buzzsprout",
-      "pull_count": 52,
+      "pull_count": 54,
       "show_count": 12,
-      "share_pct": 3.2
+      "share_pct": 3.3
     },
     {
       "vendor": "NPR",
@@ -115,27 +115,27 @@
   "tracker_breakdown": [
     {
       "tracker": "Podtrac",
-      "pull_count": 722
+      "pull_count": 728
     },
     {
       "tracker": "Podscribe",
-      "pull_count": 604
+      "pull_count": 605
     },
     {
       "tracker": "Magellan AI",
-      "pull_count": 463
+      "pull_count": 465
     },
     {
       "tracker": "Podsights (Spotify)",
-      "pull_count": 347
+      "pull_count": 348
     },
     {
       "tracker": "Swap.fm",
-      "pull_count": 194
+      "pull_count": 195
     },
     {
       "tracker": "Claritas",
-      "pull_count": 126
+      "pull_count": 127
     },
     {
       "tracker": "OP3",
@@ -3104,6 +3104,59 @@
       "dynamic_splice_confirmed": true,
       "audio_clip_path": "audio/podcasts/ed567064fd4b1f33e6730e97036df81f4309fb865fc6683a1699dfb555e1d5dd.mp3",
       "audio_clip_sha256": "ed567064fd4b1f33e6730e97036df81f4309fb865fc6683a1699dfb555e1d5dd",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_714a6a2619e117",
+      "observed_utc": "2026-12-31T10:20:44Z",
+      "show_id": "apple:1746567248",
+      "show_name": "Smologies with Alie Ward",
+      "artist": "Alie Ward",
+      "audience_tier": "direct_kids",
+      "apple_chart_rank": 55,
+      "primary_genre": "Education for Kids",
+      "episode_title": "CABINS with Dale Mulfinger",
+      "slot": "pre_roll",
+      "start_s": 30,
+      "end_s": 60,
+      "advertiser": "Addyi",
+      "product_or_service": "Prescription medicine for women under 65 with hypoactive low sexual desire disorder",
+      "ad_type": "dai_commercial",
+      "category": "pharma_telehealth",
+      "category_label": "Pharma & Telehealth",
+      "child_appropriateness": "high_harm_adult",
+      "appropriateness_label": "High-Harm Adult Product",
+      "promo_code": "",
+      "url_mentioned": "",
+      "confidence": 1.0,
+      "evidence_quote": "Meet Addyi, the little pink pill. Addyi is a prescription medicine for women under 65",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "paired_splice_diff",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Paired Splice Diff",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Simplecast (SiriusXM)"
+      ],
+      "tracker_vendors": [
+        "Podtrac"
+      ],
+      "hop_hosts": [
+        "dts.podtrac.com",
+        "stitcher.simplecastaudio.com",
+        "stitcher.simplecastaudio.com"
+      ],
+      "dynamic_splice_confirmed": true,
+      "audio_clip_path": "audio/podcasts/bb82f7bdf2476473b3e2a262ed32e2262d4c66d6d8d1ad00e68dff6243f31efd.mp3",
+      "audio_clip_sha256": "bb82f7bdf2476473b3e2a262ed32e2262d4c66d6d8d1ad00e68dff6243f31efd",
       "audio_clip_duration_s": 30,
       "egress_geo": "Colorado residential"
     },
@@ -28352,6 +28405,163 @@
       "dynamic_splice_confirmed": false,
       "audio_clip_path": "audio/podcasts/41c841103fc824daa77f1572d83a6a2f4074ef350433dd6d9b186b1fe0a8c8f5.mp3",
       "audio_clip_sha256": "41c841103fc824daa77f1572d83a6a2f4074ef350433dd6d9b186b1fe0a8c8f5",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_58f7b45b98a268",
+      "observed_utc": "2026-12-31T10:20:41Z",
+      "show_id": "apple:1603986433",
+      "show_name": "Trivia for Kids",
+      "artist": "KRCreative",
+      "audience_tier": "direct_kids",
+      "apple_chart_rank": 32,
+      "primary_genre": "Education for Kids",
+      "episode_title": "Movie Soundtracks, Dangerous Animals, Plants & Flowers, Rhyme Time, and Goodbye 2026 Trivia Quiz",
+      "slot": "pre_roll",
+      "start_s": 30,
+      "end_s": 60,
+      "advertiser": "Orderly Meds",
+      "product_or_service": "Telehealth service for GLP-1 weight loss medications",
+      "ad_type": "dai_commercial",
+      "category": "otc_wellness",
+      "category_label": "OTC Health & Wellness (Non-Rx)",
+      "child_appropriateness": "adult_general",
+      "appropriateness_label": "Parent / Adult Sponsor (Non-Restricted)",
+      "promo_code": "",
+      "url_mentioned": "orderlymeds.com",
+      "confidence": 1.0,
+      "evidence_quote": "Orderly Meds makes it easy to get started with personalized support along the way.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "paired_splice_diff"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Paired Splice Diff"
+      ],
+      "dai_vendors": [
+        "Libsyn / AdvertiseCast"
+      ],
+      "tracker_vendors": [
+        "Podtrac",
+        "Magellan AI"
+      ],
+      "hop_hosts": [
+        "dts.podtrac.com",
+        "mgln.ai",
+        "traffic.libsyn.com",
+        "delivery-edge.libsyn.com"
+      ],
+      "dynamic_splice_confirmed": true,
+      "audio_clip_path": "audio/podcasts/ac350198083c545deafd72289bf8530834d5d1013ca1afc55d6596b4395ad8b3.mp3",
+      "audio_clip_sha256": "ac350198083c545deafd72289bf8530834d5d1013ca1afc55d6596b4395ad8b3",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_187d6d019a0397",
+      "observed_utc": "2026-12-31T10:23:29Z",
+      "show_id": "apple:1896805104",
+      "show_name": "Bobbsey Twins on the Deep Blue Sea",
+      "artist": "Laura Lee Hope",
+      "audience_tier": "direct_kids",
+      "apple_chart_rank": null,
+      "primary_genre": "Books",
+      "episode_title": "Bobbsey Twins at Home-Laura Lee Hope",
+      "slot": "mid_roll",
+      "start_s": 90,
+      "end_s": 120,
+      "advertiser": "Hotels.com",
+      "product_or_service": "Hotel booking service with free cancellation on Select Hotels",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "adult_general",
+      "appropriateness_label": "Parent / Adult Sponsor (Non-Restricted)",
+      "promo_code": "",
+      "url_mentioned": "",
+      "confidence": 0.95,
+      "evidence_quote": "With Hotels.com, you get free cancellation on Select Hotels.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Spreaker / iHeart"
+      ],
+      "tracker_vendors": [
+        "Podtrac"
+      ],
+      "hop_hosts": [
+        "dts.podtrac.com",
+        "api.spreaker.com",
+        "d1bxy2pveef3fq.cloudfront.net",
+        "d1bxy2pveef3fq.cloudfront.net"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/4336836354d3689868b38106a5bb5ceb90e9bddf3bae3740e5e5cb81d2a08fe5.mp3",
+      "audio_clip_sha256": "4336836354d3689868b38106a5bb5ceb90e9bddf3bae3740e5e5cb81d2a08fe5",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_35568cebddd570",
+      "observed_utc": "2026-12-31T10:24:23Z",
+      "show_id": "apple:1896805104",
+      "show_name": "Bobbsey Twins on the Deep Blue Sea",
+      "artist": "Laura Lee Hope",
+      "audience_tier": "direct_kids",
+      "apple_chart_rank": null,
+      "primary_genre": "Books",
+      "episode_title": "Haunted Ship - Kate Marion Tucker",
+      "slot": "pre_roll",
+      "start_s": 0,
+      "end_s": 30,
+      "advertiser": "Patriot Software",
+      "product_or_service": "Payroll software for businesses",
+      "ad_type": "host_read_sponsor",
+      "category": "finance_banking",
+      "category_label": "Banking & Investing",
+      "child_appropriateness": "adult_general",
+      "appropriateness_label": "Parent / Adult Sponsor (Non-Restricted)",
+      "promo_code": "",
+      "url_mentioned": "patriotsoftware.com",
+      "confidence": 1.0,
+      "evidence_quote": "Mike Kappel here, Patriot Software's founder. My third successful business employed over 30,000 W-2 employees",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Spreaker / iHeart"
+      ],
+      "tracker_vendors": [
+        "Podtrac"
+      ],
+      "hop_hosts": [
+        "dts.podtrac.com",
+        "api.spreaker.com",
+        "d1bxy2pveef3fq.cloudfront.net",
+        "d1bxy2pveef3fq.cloudfront.net"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/233f5734f3b49c1f79fe646da8627d3207f9db31bae5f8fc2a1fdedd3f595cb0.mp3",
+      "audio_clip_sha256": "233f5734f3b49c1f79fe646da8627d3207f9db31bae5f8fc2a1fdedd3f595cb0",
       "audio_clip_duration_s": 30,
       "egress_geo": "Colorado residential"
     },
@@ -81584,6 +81794,164 @@
       "audio_clip_sha256": "6b8feb79c4ac2a5e97cea37e14c1b28ab01c421f5d1d30189d2ffc58eebccfb1",
       "audio_clip_duration_s": 30,
       "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_607b3d4deb950f",
+      "observed_utc": "2026-12-31T10:20:41Z",
+      "show_id": "apple:1603986433",
+      "show_name": "Trivia for Kids",
+      "artist": "KRCreative",
+      "audience_tier": "direct_kids",
+      "apple_chart_rank": 32,
+      "primary_genre": "Education for Kids",
+      "episode_title": "Movie Soundtracks, Dangerous Animals, Plants & Flowers, Rhyme Time, and Goodbye 2026 Trivia Quiz",
+      "slot": "mid_roll",
+      "start_s": 60,
+      "end_s": 90,
+      "advertiser": "Instacart",
+      "product_or_service": "Grocery delivery service",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "",
+      "confidence": 1.0,
+      "evidence_quote": "Game day is here. And with Instacart. You never have to miss a play for a snack run again.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "paired_splice_diff"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Paired Splice Diff"
+      ],
+      "dai_vendors": [
+        "Libsyn / AdvertiseCast"
+      ],
+      "tracker_vendors": [
+        "Podtrac",
+        "Magellan AI"
+      ],
+      "hop_hosts": [
+        "dts.podtrac.com",
+        "mgln.ai",
+        "traffic.libsyn.com",
+        "delivery-edge.libsyn.com"
+      ],
+      "dynamic_splice_confirmed": true,
+      "audio_clip_path": "audio/podcasts/a77165b494f60e0623c94475b695997069f86dc53ec54cf3d3adf1c9843aab2e.mp3",
+      "audio_clip_sha256": "a77165b494f60e0623c94475b695997069f86dc53ec54cf3d3adf1c9843aab2e",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_d86c33a0d84109",
+      "observed_utc": "2026-12-31T10:20:44Z",
+      "show_id": "apple:1746567248",
+      "show_name": "Smologies with Alie Ward",
+      "artist": "Alie Ward",
+      "audience_tier": "direct_kids",
+      "apple_chart_rank": 55,
+      "primary_genre": "Education for Kids",
+      "episode_title": "CABINS with Dale Mulfinger",
+      "slot": "pre_roll",
+      "start_s": 0,
+      "end_s": 30,
+      "advertiser": "Patagonia",
+      "product_or_service": "Outdoor apparel and gear",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "patagonia.com",
+      "confidence": 0.95,
+      "evidence_quote": "See how we do it at patagonia.com Let's go, girls.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "paired_splice_diff",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Paired Splice Diff",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Simplecast (SiriusXM)"
+      ],
+      "tracker_vendors": [
+        "Podtrac"
+      ],
+      "hop_hosts": [
+        "dts.podtrac.com",
+        "stitcher.simplecastaudio.com",
+        "stitcher.simplecastaudio.com"
+      ],
+      "dynamic_splice_confirmed": true,
+      "audio_clip_path": "audio/podcasts/ca60a2e8b2ac216fac91adb033fd382f193c2acb52a8a51eae13bf983cb88e84.mp3",
+      "audio_clip_sha256": "ca60a2e8b2ac216fac91adb033fd382f193c2acb52a8a51eae13bf983cb88e84",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_ae0aecbdcda3ca",
+      "observed_utc": "2026-12-31T10:23:29Z",
+      "show_id": "apple:1896805104",
+      "show_name": "Bobbsey Twins on the Deep Blue Sea",
+      "artist": "Laura Lee Hope",
+      "audience_tier": "direct_kids",
+      "apple_chart_rank": null,
+      "primary_genre": "Books",
+      "episode_title": "Bobbsey Twins at Home-Laura Lee Hope",
+      "slot": "pre_roll",
+      "start_s": 0,
+      "end_s": 30,
+      "advertiser": "Whisker",
+      "product_or_service": "Whisker Litter Robot",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "",
+      "confidence": 0.95,
+      "evidence_quote": "Toes. Which is why you need the whisker litter robot. The whisker litter robot automatically cycles after every use",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Spreaker / iHeart"
+      ],
+      "tracker_vendors": [
+        "Podtrac"
+      ],
+      "hop_hosts": [
+        "dts.podtrac.com",
+        "api.spreaker.com",
+        "d1bxy2pveef3fq.cloudfront.net",
+        "d1bxy2pveef3fq.cloudfront.net"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/e58866c97f954d871ef3c24e7226a611e81b9c0a15d6d2a33a6b1d0121565137.mp3",
+      "audio_clip_sha256": "e58866c97f954d871ef3c24e7226a611e81b9c0a15d6d2a33a6b1d0121565137",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
     }
   ],
   "shows_ledger": [
@@ -81816,6 +82184,30 @@
       "status": "audited"
     },
     {
+      "show_id": "apple:1746567248",
+      "apple_chart_rank": 55,
+      "name": "Smologies with Alie Ward",
+      "artist": "Alie Ward",
+      "audience_tier": "direct_kids",
+      "primary_genre": "Education for Kids",
+      "feed_host": "feeds.simplecast.com",
+      "pulls_count": 6,
+      "episodes_transcribed": 6,
+      "dai_vendors": [
+        "Simplecast (SiriusXM)"
+      ],
+      "tracker_vendors": [
+        "Podtrac"
+      ],
+      "hop_count_max": 3,
+      "dynamic_splice_confirmed": true,
+      "ads_txt_found": true,
+      "ads_verified_count": 9,
+      "high_harm_count": 2,
+      "last_pulled_utc": "2026-12-31T10:20:44Z",
+      "status": "audited"
+    },
+    {
       "show_id": "apple:1241386674",
       "apple_chart_rank": null,
       "name": "Cold Case Files",
@@ -81919,8 +82311,8 @@
       "audience_tier": "direct_kids",
       "primary_genre": "Books",
       "feed_host": "www.spreaker.com",
-      "pulls_count": 11,
-      "episodes_transcribed": 11,
+      "pulls_count": 13,
+      "episodes_transcribed": 13,
       "dai_vendors": [
         "Spreaker / iHeart"
       ],
@@ -81930,9 +82322,9 @@
       "hop_count_max": 4,
       "dynamic_splice_confirmed": false,
       "ads_txt_found": true,
-      "ads_verified_count": 21,
+      "ads_verified_count": 24,
       "high_harm_count": 1,
-      "last_pulled_utc": "2026-12-30T13:26:08Z",
+      "last_pulled_utc": "2026-12-31T10:24:23Z",
       "status": "audited"
     },
     {
@@ -82185,30 +82577,6 @@
       "ads_verified_count": 8,
       "high_harm_count": 1,
       "last_pulled_utc": "2026-12-30T04:21:22Z",
-      "status": "audited"
-    },
-    {
-      "show_id": "apple:1746567248",
-      "apple_chart_rank": 55,
-      "name": "Smologies with Alie Ward",
-      "artist": "Alie Ward",
-      "audience_tier": "direct_kids",
-      "primary_genre": "Education for Kids",
-      "feed_host": "feeds.simplecast.com",
-      "pulls_count": 5,
-      "episodes_transcribed": 5,
-      "dai_vendors": [
-        "Simplecast (SiriusXM)"
-      ],
-      "tracker_vendors": [
-        "Podtrac"
-      ],
-      "hop_count_max": 3,
-      "dynamic_splice_confirmed": true,
-      "ads_txt_found": true,
-      "ads_verified_count": 7,
-      "high_harm_count": 1,
-      "last_pulled_utc": "2026-12-24T10:20:35Z",
       "status": "audited"
     },
     {
@@ -82838,6 +83206,31 @@
       "status": "audited"
     },
     {
+      "show_id": "apple:1603986433",
+      "apple_chart_rank": 32,
+      "name": "Trivia for Kids",
+      "artist": "KRCreative",
+      "audience_tier": "direct_kids",
+      "primary_genre": "Education for Kids",
+      "feed_host": "rss.pdrl.fm",
+      "pulls_count": 6,
+      "episodes_transcribed": 6,
+      "dai_vendors": [
+        "Libsyn / AdvertiseCast"
+      ],
+      "tracker_vendors": [
+        "Podtrac",
+        "Magellan AI"
+      ],
+      "hop_count_max": 4,
+      "dynamic_splice_confirmed": true,
+      "ads_txt_found": false,
+      "ads_verified_count": 11,
+      "high_harm_count": 0,
+      "last_pulled_utc": "2026-12-31T10:20:41Z",
+      "status": "audited"
+    },
+    {
       "show_id": "apple:258965905",
       "apple_chart_rank": 113,
       "name": "Dragnet",
@@ -83260,31 +83653,6 @@
       "ads_verified_count": 10,
       "high_harm_count": 0,
       "last_pulled_utc": "2026-12-30T22:28:29Z",
-      "status": "audited"
-    },
-    {
-      "show_id": "apple:1603986433",
-      "apple_chart_rank": 32,
-      "name": "Trivia for Kids",
-      "artist": "KRCreative",
-      "audience_tier": "direct_kids",
-      "primary_genre": "Education for Kids",
-      "feed_host": "rss.pdrl.fm",
-      "pulls_count": 5,
-      "episodes_transcribed": 5,
-      "dai_vendors": [
-        "Libsyn / AdvertiseCast"
-      ],
-      "tracker_vendors": [
-        "Podtrac",
-        "Magellan AI"
-      ],
-      "hop_count_max": 4,
-      "dynamic_splice_confirmed": true,
-      "ads_txt_found": false,
-      "ads_verified_count": 9,
-      "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-24T07:23:18Z",
       "status": "audited"
     },
     {
@@ -84501,8 +84869,8 @@
       "audience_tier": "direct_kids",
       "primary_genre": "Kids & Family",
       "feed_host": "feeds.megaphone.fm",
-      "pulls_count": 4,
-      "episodes_transcribed": 4,
+      "pulls_count": 5,
+      "episodes_transcribed": 5,
       "dai_vendors": [
         "Megaphone (Spotify)"
       ],
@@ -84518,7 +84886,7 @@
       "ads_txt_found": false,
       "ads_verified_count": 5,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-24T10:20:25Z",
+      "last_pulled_utc": "2026-12-31T10:20:36Z",
       "status": "audited"
     },
     {
@@ -84677,8 +85045,8 @@
       "audience_tier": "direct_kids",
       "primary_genre": "Education for Kids",
       "feed_host": "feeds.megaphone.fm",
-      "pulls_count": 3,
-      "episodes_transcribed": 3,
+      "pulls_count": 4,
+      "episodes_transcribed": 4,
       "dai_vendors": [
         "Megaphone (Spotify)"
       ],
@@ -84690,7 +85058,7 @@
       "ads_txt_found": false,
       "ads_verified_count": 5,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-24T07:23:27Z",
+      "last_pulled_utc": "2026-12-31T10:21:01Z",
       "status": "audited"
     },
     {
@@ -87486,8 +87854,8 @@
       "audience_tier": "direct_kids",
       "primary_genre": "Kids & Family",
       "feed_host": "rss.buzzsprout.com",
-      "pulls_count": 9,
-      "episodes_transcribed": 9,
+      "pulls_count": 10,
+      "episodes_transcribed": 10,
       "dai_vendors": [
         "Buzzsprout"
       ],
@@ -87497,7 +87865,7 @@
       "ads_txt_found": true,
       "ads_verified_count": 1,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-30T13:25:14Z",
+      "last_pulled_utc": "2026-12-31T10:22:45Z",
       "status": "audited"
     },
     {
@@ -88497,8 +88865,8 @@
       "audience_tier": "direct_kids",
       "primary_genre": "Stories for Kids",
       "feed_host": "www.spreaker.com",
-      "pulls_count": 5,
-      "episodes_transcribed": 5,
+      "pulls_count": 6,
+      "episodes_transcribed": 6,
       "dai_vendors": [
         "Spreaker / iHeart"
       ],
@@ -88510,7 +88878,7 @@
       "ads_txt_found": false,
       "ads_verified_count": 0,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-24T07:23:20Z",
+      "last_pulled_utc": "2026-12-31T10:20:43Z",
       "status": "audited"
     },
     {
@@ -89234,8 +89602,8 @@
       "audience_tier": "direct_kids",
       "primary_genre": "Education for Kids",
       "feed_host": "rss.art19.com",
-      "pulls_count": 3,
-      "episodes_transcribed": 3,
+      "pulls_count": 4,
+      "episodes_transcribed": 4,
       "dai_vendors": [
         "ART19 (Amazon/Wondery)"
       ],
@@ -89245,7 +89613,7 @@
       "ads_txt_found": true,
       "ads_verified_count": 0,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-24T10:20:53Z",
+      "last_pulled_utc": "2026-12-31T10:22:23Z",
       "status": "audited"
     },
     {
@@ -89575,8 +89943,8 @@
       "audience_tier": "direct_kids",
       "primary_genre": "Kids & Family",
       "feed_host": "rss.buzzsprout.com",
-      "pulls_count": 9,
-      "episodes_transcribed": 9,
+      "pulls_count": 10,
+      "episodes_transcribed": 10,
       "dai_vendors": [
         "Buzzsprout"
       ],
@@ -89586,7 +89954,7 @@
       "ads_txt_found": false,
       "ads_verified_count": 0,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-30T13:25:17Z",
+      "last_pulled_utc": "2026-12-31T10:22:39Z",
       "status": "audited"
     },
     {
@@ -91578,9 +91946,9 @@
     "scope_note": "KidAdLens audits ranked US Kids & Family podcasts as a strictly isolated third measurement plane. Episodes are pulled over Colorado residential egress, tracing every HTTP redirect hop, DAI server, measurement prefix tracker, and publisher ads.txt file. Audio is transcribed on CPU (Parakeet TDT) and verified on open-weights Dual-GPU models. Nothing here mixes with mobile kids’ app seals or 13+ social captures.",
     "chart_eyebrow": "Podcast Ad-Tech Supply Chain",
     "chart_title": "Dynamic Ad Insertion (DAI) & hosting servers observed across kids’ podcast pulls",
-    "chart_sub": "Share of 1648 Colorado episode pulls routed through each DAI or hosting vendor. 179 episodes showed cryptographic byte differences on immediate paired re-pulls, proving server-side dynamic ad insertion.",
+    "chart_sub": "Share of 1658 Colorado episode pulls routed through each DAI or hosting vendor. 181 episodes showed cryptographic byte differences on immediate paired re-pulls, proving server-side dynamic ad insertion.",
     "chart_footer": "Source: KidAdLens CU Boulder Kids’ Podcasts DAI Audit (Colorado residential egress). Observed HTTP redirect hops & audio pulls only — no individual listener data.",
-    "cards_empty": "No corroborated commercial audio ad clips have cleared the >=2-plane gate across 413 audited shows and 1648 Colorado residential episode pulls (1648 transcribed) yet. DAI vendor chains, redirect hops, and paired dynamic-splice proofs are published in the ledger below.",
+    "cards_empty": "No corroborated commercial audio ad clips have cleared the >=2-plane gate across 413 audited shows and 1658 Colorado residential episode pulls (1658 transcribed) yet. DAI vendor chains, redirect hops, and paired dynamic-splice proofs are published in the ledger below.",
     "zeros_note": "Measured zeros are published explicitly with exact denominators. DAI rotates creatives dynamically across time and geography."
   }
 }
