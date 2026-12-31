@@ -1,7 +1,7 @@
 {
   "schema": "kidadlens-podcasts-feed/1",
   "isolation": "kids_podcasts_dai_only",
-  "generated_utc": "2026-12-31T12:10:35Z",
+  "generated_utc": "2026-12-31T14:10:21Z",
   "summary": {
     "shows_cataloged": 416,
     "direct_kids_shows": 174,
@@ -11,19 +11,19 @@
     "direct_kids_splices_confirmed": 25,
     "family_co_listen_shows": 242,
     "co_listen_shows_audited": 242,
-    "co_listen_ads_verified": 1294,
+    "co_listen_ads_verified": 1300,
     "co_listen_high_harm_ads": 51,
     "co_listen_splices_confirmed": 70,
     "shows_with_splices": 95,
     "shows_audited": 413,
-    "episodes_pulled": 1658,
-    "episodes_transcribed": 1658,
+    "episodes_pulled": 1667,
+    "episodes_transcribed": 1667,
     "dai_vendors_seen": 23,
     "tracker_vendors_seen": 9,
     "paired_splices_confirmed": 181,
-    "ads_verified": 1550,
+    "ads_verified": 1556,
     "high_harm_ads": 56,
-    "unique_advertisers": 593,
+    "unique_advertisers": 594,
     "high_harm_by_category": {
       "gambling": 26,
       "pharma": 14,
@@ -41,13 +41,13 @@
   "dai_breakdown": [
     {
       "vendor": "Megaphone (Spotify)",
-      "pull_count": 491,
+      "pull_count": 494,
       "show_count": 130,
       "share_pct": 29.6
     },
     {
       "vendor": "Simplecast (SiriusXM)",
-      "pull_count": 261,
+      "pull_count": 262,
       "show_count": 61,
       "share_pct": 15.7
     },
@@ -55,25 +55,25 @@
       "vendor": "Anchor / Spotify",
       "pull_count": 202,
       "show_count": 51,
-      "share_pct": 12.2
+      "share_pct": 12.1
     },
     {
       "vendor": "ART19 (Amazon/Wondery)",
-      "pull_count": 132,
+      "pull_count": 133,
       "show_count": 36,
       "share_pct": 8.0
     },
     {
       "vendor": "Omny / Triton Digital",
-      "pull_count": 126,
+      "pull_count": 128,
       "show_count": 29,
-      "share_pct": 7.6
+      "share_pct": 7.7
     },
     {
       "vendor": "Libsyn / AdvertiseCast",
-      "pull_count": 72,
+      "pull_count": 73,
       "show_count": 16,
-      "share_pct": 4.3
+      "share_pct": 4.4
     },
     {
       "vendor": "Audioboom",
@@ -91,7 +91,7 @@
       "vendor": "Buzzsprout",
       "pull_count": 54,
       "show_count": 12,
-      "share_pct": 3.3
+      "share_pct": 3.2
     },
     {
       "vendor": "NPR",
@@ -100,38 +100,38 @@
       "share_pct": 2.3
     },
     {
-      "vendor": "Acast",
+      "vendor": "PRX / Dovetail",
       "pull_count": 32,
-      "show_count": 10,
+      "show_count": 11,
       "share_pct": 1.9
     },
     {
-      "vendor": "PRX / Dovetail",
-      "pull_count": 31,
-      "show_count": 11,
+      "vendor": "Acast",
+      "pull_count": 32,
+      "show_count": 10,
       "share_pct": 1.9
     }
   ],
   "tracker_breakdown": [
     {
       "tracker": "Podtrac",
-      "pull_count": 728
+      "pull_count": 734
     },
     {
       "tracker": "Podscribe",
-      "pull_count": 605
+      "pull_count": 607
     },
     {
       "tracker": "Magellan AI",
-      "pull_count": 465
+      "pull_count": 466
     },
     {
       "tracker": "Podsights (Spotify)",
-      "pull_count": 348
+      "pull_count": 352
     },
     {
       "tracker": "Swap.fm",
-      "pull_count": 195
+      "pull_count": 197
     },
     {
       "tracker": "Claritas",
@@ -28562,6 +28562,60 @@
       "dynamic_splice_confirmed": false,
       "audio_clip_path": "audio/podcasts/233f5734f3b49c1f79fe646da8627d3207f9db31bae5f8fc2a1fdedd3f595cb0.mp3",
       "audio_clip_sha256": "233f5734f3b49c1f79fe646da8627d3207f9db31bae5f8fc2a1fdedd3f595cb0",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_ef1e9903b76493",
+      "observed_utc": "2026-12-31T13:22:37Z",
+      "show_id": "apple:1587763116",
+      "show_name": "Body Bags with Joseph Scott Morgan",
+      "artist": "CrimeOnline and iHeartPodcasts",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "True Crime",
+      "episode_title": "UNSOLVED! The Black Dahlia Case: Murder, Dismembered, Posed | Part 1",
+      "slot": "pre_roll",
+      "start_s": 0,
+      "end_s": 30,
+      "advertiser": "Truth Social",
+      "product_or_service": "Social media platform with vertical video feed",
+      "ad_type": "dai_commercial",
+      "category": "media_promo",
+      "category_label": "Media & Cross-Promo",
+      "child_appropriateness": "adult_general",
+      "appropriateness_label": "Adult-Directed Commercial",
+      "promo_code": "",
+      "url_mentioned": "",
+      "confidence": 0.95,
+      "evidence_quote": "Check out the watch tab on Truth Social, a vertical video feed built for real conversation.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip"
+      ],
+      "dai_vendors": [
+        "Omny / Triton Digital"
+      ],
+      "tracker_vendors": [
+        "Podtrac",
+        "Podscribe",
+        "Magellan AI"
+      ],
+      "hop_hosts": [
+        "podtrac.com",
+        "pscrb.fm",
+        "mgln.ai",
+        "traffic.omny.fm",
+        "iheartmedia.mc.tritondigital.com",
+        "26033.mc.tritondigital.com"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/12d9953493a8230cf987bc51598b7adb4e48b5e68a0668190234484f48d00418.mp3",
+      "audio_clip_sha256": "12d9953493a8230cf987bc51598b7adb4e48b5e68a0668190234484f48d00418",
       "audio_clip_duration_s": 30,
       "egress_geo": "Colorado residential"
     },
@@ -81952,6 +82006,269 @@
       "audio_clip_sha256": "e58866c97f954d871ef3c24e7226a611e81b9c0a15d6d2a33a6b1d0121565137",
       "audio_clip_duration_s": 30,
       "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_54179dd8d17b1f",
+      "observed_utc": "2026-12-31T13:22:19Z",
+      "show_id": "apple:1665219519",
+      "show_name": "Reuters World News",
+      "artist": "Reuters",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "Daily News",
+      "episode_title": "Luxury gaffes, copper tariffs, Epstein and Dune III",
+      "slot": "mid_roll",
+      "start_s": 60,
+      "end_s": 90,
+      "advertiser": "Ronald McDonald House",
+      "product_or_service": "Charitable organization providing housing for families of sick children",
+      "ad_type": "dai_commercial",
+      "category": "kids_family_brand",
+      "category_label": "Kids & Family Brands",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "Ronald McDonald House dot org",
+      "confidence": 0.95,
+      "evidence_quote": "Donate today at Ronald McDonald House dot org.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Podsights (Spotify)"
+      ],
+      "hop_hosts": [
+        "pdst.fm",
+        "traffic.megaphone.fm",
+        "dcs-cached.megaphone.fm"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/fa6fef98b73d4145c5b03c14451569d595ebb850a46f7d9557e2c9af3473e2bb.mp3",
+      "audio_clip_sha256": "fa6fef98b73d4145c5b03c14451569d595ebb850a46f7d9557e2c9af3473e2bb",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_1ca15d0c8b5758",
+      "observed_utc": "2026-12-31T13:22:23Z",
+      "show_id": "apple:75462585",
+      "show_name": "NBC Nightly News with Tom Llamas",
+      "artist": "NBC News",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "Politics",
+      "episode_title": "Wednesday, December 30, 2026",
+      "slot": "pre_roll",
+      "start_s": 0,
+      "end_s": 30,
+      "advertiser": "Woop",
+      "product_or_service": "wearable health and fitness coach",
+      "ad_type": "host_read_sponsor",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "join.woop.com/seriousXM",
+      "confidence": 0.95,
+      "evidence_quote": "This episode is brought to you by Woop, the wearable health and fitness coach",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Simplecast (SiriusXM)"
+      ],
+      "tracker_vendors": [
+        "Podtrac",
+        "Podsights (Spotify)",
+        "Swap.fm"
+      ],
+      "hop_hosts": [
+        "dts.podtrac.com",
+        "pdst.fm",
+        "tracking.swap.fm",
+        "nbcnews.simplecastaudio.com",
+        "nbcnews.simplecastaudio.com"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/6ea2c729ae544a4085da87337c1a82056235a7933c03acd49315b3bb067202d5.mp3",
+      "audio_clip_sha256": "6ea2c729ae544a4085da87337c1a82056235a7933c03acd49315b3bb067202d5",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_40ca3e092a0484",
+      "observed_utc": "2026-12-31T13:22:28Z",
+      "show_id": "apple:1547404042",
+      "show_name": "The Times of Israel Daily Briefing",
+      "artist": "The Times of Israel",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "News",
+      "episode_title": "From Cuba to Iran, is Israeli intel driving Trump's policy?",
+      "slot": "mid_roll",
+      "start_s": 90,
+      "end_s": 120,
+      "advertiser": "Birthright Israel Foundation",
+      "product_or_service": "Donations to fund trips for Jewish kids to experience Israel",
+      "ad_type": "dai_commercial",
+      "category": "kids_family_brand",
+      "category_label": "Kids & Family Brands",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "org",
+      "confidence": 0.95,
+      "evidence_quote": "So please donate to Birthright Israel Foundation. That one trip changes everything. org.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Omny / Triton Digital"
+      ],
+      "tracker_vendors": [],
+      "hop_hosts": [
+        "traffic.omny.fm",
+        "omny-us.pdn.tritondigital.com",
+        "omny-us.pdn.tritondigital.com"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/a134a2f2820fd2b863bbf087df69e0d462266e144a6cda1df4b9319deea75b35.mp3",
+      "audio_clip_sha256": "a134a2f2820fd2b863bbf087df69e0d462266e144a6cda1df4b9319deea75b35",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_d41a9e7c976426",
+      "observed_utc": "2026-12-31T13:22:37Z",
+      "show_id": "apple:1587763116",
+      "show_name": "Body Bags with Joseph Scott Morgan",
+      "artist": "CrimeOnline and iHeartPodcasts",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "True Crime",
+      "episode_title": "UNSOLVED! The Black Dahlia Case: Murder, Dismembered, Posed | Part 1",
+      "slot": "mid_roll",
+      "start_s": 120,
+      "end_s": 150,
+      "advertiser": "Visio",
+      "product_or_service": "Soundbars",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "Walmart.com",
+      "confidence": 0.95,
+      "evidence_quote": "Head to Walmart or Walmart.com and choose your Visio soundbar today.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip"
+      ],
+      "dai_vendors": [
+        "Omny / Triton Digital"
+      ],
+      "tracker_vendors": [
+        "Podtrac",
+        "Podscribe",
+        "Magellan AI"
+      ],
+      "hop_hosts": [
+        "podtrac.com",
+        "pscrb.fm",
+        "mgln.ai",
+        "traffic.omny.fm",
+        "iheartmedia.mc.tritondigital.com",
+        "26033.mc.tritondigital.com"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/44f45ed181dff1076cda9f4fa0154ee40e8003228a83bc96d0f464bcd227fcf7.mp3",
+      "audio_clip_sha256": "44f45ed181dff1076cda9f4fa0154ee40e8003228a83bc96d0f464bcd227fcf7",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_3fc6dcf3c9c1bf",
+      "observed_utc": "2026-12-31T13:22:37Z",
+      "show_id": "apple:1587763116",
+      "show_name": "Body Bags with Joseph Scott Morgan",
+      "artist": "CrimeOnline and iHeartPodcasts",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "True Crime",
+      "episode_title": "UNSOLVED! The Black Dahlia Case: Murder, Dismembered, Posed | Part 1",
+      "slot": "mid_roll",
+      "start_s": 60,
+      "end_s": 90,
+      "advertiser": "Barbecue United",
+      "product_or_service": "Barbecue World Cup and Expo in Las Vegas",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "barbecueunited.com",
+      "confidence": 0.95,
+      "evidence_quote": "Don't miss the ultimate barbecue weekend in Las Vegas. April 8th to 11th, 2027, the first ever Barbecue World Cup and Expo",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip"
+      ],
+      "dai_vendors": [
+        "Omny / Triton Digital"
+      ],
+      "tracker_vendors": [
+        "Podtrac",
+        "Podscribe",
+        "Magellan AI"
+      ],
+      "hop_hosts": [
+        "podtrac.com",
+        "pscrb.fm",
+        "mgln.ai",
+        "traffic.omny.fm",
+        "iheartmedia.mc.tritondigital.com",
+        "26033.mc.tritondigital.com"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/1dde76e3a25aa41a0ae7e4d0d57ca086196f2845b4bd07f42e831f668a38b34e.mp3",
+      "audio_clip_sha256": "1dde76e3a25aa41a0ae7e4d0d57ca086196f2845b4bd07f42e831f668a38b34e",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
     }
   ],
   "shows_ledger": [
@@ -83181,6 +83498,32 @@
       "status": "audited"
     },
     {
+      "show_id": "apple:1587763116",
+      "apple_chart_rank": null,
+      "name": "Body Bags with Joseph Scott Morgan",
+      "artist": "CrimeOnline and iHeartPodcasts",
+      "audience_tier": "family_co_listen",
+      "primary_genre": "True Crime",
+      "feed_host": "www.omnycontent.com",
+      "pulls_count": 4,
+      "episodes_transcribed": 4,
+      "dai_vendors": [
+        "Omny / Triton Digital"
+      ],
+      "tracker_vendors": [
+        "Podtrac",
+        "Podscribe",
+        "Magellan AI"
+      ],
+      "hop_count_max": 6,
+      "dynamic_splice_confirmed": false,
+      "ads_txt_found": false,
+      "ads_verified_count": 12,
+      "high_harm_count": 0,
+      "last_pulled_utc": "2026-12-31T13:22:37Z",
+      "status": "audited"
+    },
+    {
       "show_id": "apple:1517954480",
       "apple_chart_rank": null,
       "name": "Rotten Mango",
@@ -83311,8 +83654,8 @@
       "audience_tier": "family_co_listen",
       "primary_genre": "Politics",
       "feed_host": "rss.art19.com",
-      "pulls_count": 5,
-      "episodes_transcribed": 5,
+      "pulls_count": 6,
+      "episodes_transcribed": 6,
       "dai_vendors": [
         "ART19 (Amazon/Wondery)"
       ],
@@ -83322,7 +83665,7 @@
       "ads_txt_found": true,
       "ads_verified_count": 11,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-30T16:23:52Z",
+      "last_pulled_utc": "2026-12-31T13:22:13Z",
       "status": "audited"
     },
     {
@@ -83629,6 +83972,28 @@
       "status": "audited"
     },
     {
+      "show_id": "apple:1547404042",
+      "apple_chart_rank": null,
+      "name": "The Times of Israel Daily Briefing",
+      "artist": "The Times of Israel",
+      "audience_tier": "family_co_listen",
+      "primary_genre": "News",
+      "feed_host": "www.omnycontent.com",
+      "pulls_count": 6,
+      "episodes_transcribed": 6,
+      "dai_vendors": [
+        "Omny / Triton Digital"
+      ],
+      "tracker_vendors": [],
+      "hop_count_max": 3,
+      "dynamic_splice_confirmed": false,
+      "ads_txt_found": true,
+      "ads_verified_count": 10,
+      "high_harm_count": 0,
+      "last_pulled_utc": "2026-12-31T13:22:28Z",
+      "status": "audited"
+    },
+    {
       "show_id": "apple:1346207297",
       "apple_chart_rank": null,
       "name": "Today, Explained",
@@ -83678,6 +84043,32 @@
       "ads_verified_count": 9,
       "high_harm_count": 0,
       "last_pulled_utc": "2026-12-30T10:26:28Z",
+      "status": "audited"
+    },
+    {
+      "show_id": "apple:75462585",
+      "apple_chart_rank": null,
+      "name": "NBC Nightly News with Tom Llamas",
+      "artist": "NBC News",
+      "audience_tier": "family_co_listen",
+      "primary_genre": "Politics",
+      "feed_host": "podcastfeeds.nbcnews.com",
+      "pulls_count": 6,
+      "episodes_transcribed": 6,
+      "dai_vendors": [
+        "Simplecast (SiriusXM)"
+      ],
+      "tracker_vendors": [
+        "Podtrac",
+        "Podsights (Spotify)",
+        "Swap.fm"
+      ],
+      "hop_count_max": 5,
+      "dynamic_splice_confirmed": true,
+      "ads_txt_found": true,
+      "ads_verified_count": 9,
+      "high_harm_count": 0,
+      "last_pulled_utc": "2026-12-31T13:22:23Z",
       "status": "audited"
     },
     {
@@ -83779,32 +84170,6 @@
       "status": "audited"
     },
     {
-      "show_id": "apple:1587763116",
-      "apple_chart_rank": null,
-      "name": "Body Bags with Joseph Scott Morgan",
-      "artist": "CrimeOnline and iHeartPodcasts",
-      "audience_tier": "family_co_listen",
-      "primary_genre": "True Crime",
-      "feed_host": "www.omnycontent.com",
-      "pulls_count": 3,
-      "episodes_transcribed": 3,
-      "dai_vendors": [
-        "Omny / Triton Digital"
-      ],
-      "tracker_vendors": [
-        "Podtrac",
-        "Podscribe",
-        "Magellan AI"
-      ],
-      "hop_count_max": 6,
-      "dynamic_splice_confirmed": false,
-      "ads_txt_found": false,
-      "ads_verified_count": 9,
-      "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-28T22:21:34Z",
-      "status": "audited"
-    },
-    {
       "show_id": "apple:809264944",
       "apple_chart_rank": null,
       "name": "Criminal",
@@ -83879,28 +84244,6 @@
       "ads_verified_count": 9,
       "high_harm_count": 0,
       "last_pulled_utc": "2026-12-31T01:33:34Z",
-      "status": "audited"
-    },
-    {
-      "show_id": "apple:1547404042",
-      "apple_chart_rank": null,
-      "name": "The Times of Israel Daily Briefing",
-      "artist": "The Times of Israel",
-      "audience_tier": "family_co_listen",
-      "primary_genre": "News",
-      "feed_host": "www.omnycontent.com",
-      "pulls_count": 5,
-      "episodes_transcribed": 5,
-      "dai_vendors": [
-        "Omny / Triton Digital"
-      ],
-      "tracker_vendors": [],
-      "hop_count_max": 3,
-      "dynamic_splice_confirmed": false,
-      "ads_txt_found": true,
-      "ads_verified_count": 9,
-      "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-30T16:25:12Z",
       "status": "audited"
     },
     {
@@ -83998,32 +84341,6 @@
       "ads_verified_count": 8,
       "high_harm_count": 0,
       "last_pulled_utc": "2026-12-27T16:22:55Z",
-      "status": "audited"
-    },
-    {
-      "show_id": "apple:75462585",
-      "apple_chart_rank": null,
-      "name": "NBC Nightly News with Tom Llamas",
-      "artist": "NBC News",
-      "audience_tier": "family_co_listen",
-      "primary_genre": "Politics",
-      "feed_host": "podcastfeeds.nbcnews.com",
-      "pulls_count": 5,
-      "episodes_transcribed": 5,
-      "dai_vendors": [
-        "Simplecast (SiriusXM)"
-      ],
-      "tracker_vendors": [
-        "Podtrac",
-        "Podsights (Spotify)",
-        "Swap.fm"
-      ],
-      "hop_count_max": 5,
-      "dynamic_splice_confirmed": true,
-      "ads_txt_found": true,
-      "ads_verified_count": 8,
-      "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-30T16:24:21Z",
       "status": "audited"
     },
     {
@@ -84447,8 +84764,8 @@
       "audience_tier": "family_co_listen",
       "primary_genre": "Politics",
       "feed_host": "feeds.megaphone.fm",
-      "pulls_count": 9,
-      "episodes_transcribed": 9,
+      "pulls_count": 11,
+      "episodes_transcribed": 11,
       "dai_vendors": [
         "Megaphone (Spotify)"
       ],
@@ -84461,7 +84778,7 @@
       "ads_txt_found": true,
       "ads_verified_count": 7,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-30T16:24:36Z",
+      "last_pulled_utc": "2026-12-31T13:23:18Z",
       "status": "audited"
     },
     {
@@ -84557,6 +84874,30 @@
       "ads_verified_count": 6,
       "high_harm_count": 0,
       "last_pulled_utc": "2026-12-27T16:27:53Z",
+      "status": "audited"
+    },
+    {
+      "show_id": "apple:1665219519",
+      "apple_chart_rank": null,
+      "name": "Reuters World News",
+      "artist": "Reuters",
+      "audience_tier": "family_co_listen",
+      "primary_genre": "Daily News",
+      "feed_host": "feeds.megaphone.fm",
+      "pulls_count": 7,
+      "episodes_transcribed": 7,
+      "dai_vendors": [
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Podsights (Spotify)"
+      ],
+      "hop_count_max": 3,
+      "dynamic_splice_confirmed": true,
+      "ads_txt_found": true,
+      "ads_verified_count": 6,
+      "high_harm_count": 0,
+      "last_pulled_utc": "2026-12-31T13:22:19Z",
       "status": "audited"
     },
     {
@@ -85014,30 +85355,6 @@
       "status": "audited"
     },
     {
-      "show_id": "apple:1665219519",
-      "apple_chart_rank": null,
-      "name": "Reuters World News",
-      "artist": "Reuters",
-      "audience_tier": "family_co_listen",
-      "primary_genre": "Daily News",
-      "feed_host": "feeds.megaphone.fm",
-      "pulls_count": 6,
-      "episodes_transcribed": 6,
-      "dai_vendors": [
-        "Megaphone (Spotify)"
-      ],
-      "tracker_vendors": [
-        "Podsights (Spotify)"
-      ],
-      "hop_count_max": 3,
-      "dynamic_splice_confirmed": true,
-      "ads_txt_found": true,
-      "ads_verified_count": 5,
-      "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-30T16:23:58Z",
-      "status": "audited"
-    },
-    {
       "show_id": "apple:1739138143",
       "apple_chart_rank": 84,
       "name": "Mysteries About True Histories (M.A.T.H.)",
@@ -85140,8 +85457,8 @@
       "audience_tier": "family_co_listen",
       "primary_genre": "News",
       "feed_host": "feeds.revealradio.org",
-      "pulls_count": 2,
-      "episodes_transcribed": 2,
+      "pulls_count": 3,
+      "episodes_transcribed": 3,
       "dai_vendors": [
         "Blubrry",
         "PRX / Dovetail"
@@ -85156,7 +85473,7 @@
       "ads_txt_found": false,
       "ads_verified_count": 5,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-27T06:29:57Z",
+      "last_pulled_utc": "2026-12-31T13:22:41Z",
       "status": "audited"
     },
     {
@@ -88436,8 +88753,8 @@
       "audience_tier": "family_co_listen",
       "primary_genre": "Daily News",
       "feed_host": "www.democracynow.org",
-      "pulls_count": 6,
-      "episodes_transcribed": 6,
+      "pulls_count": 7,
+      "episodes_transcribed": 7,
       "dai_vendors": [
         "Libsyn / AdvertiseCast"
       ],
@@ -88449,7 +88766,7 @@
       "ads_txt_found": false,
       "ads_verified_count": 0,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-30T13:21:40Z",
+      "last_pulled_utc": "2026-12-31T13:21:17Z",
       "status": "audited"
     },
     {
@@ -91946,9 +92263,9 @@
     "scope_note": "KidAdLens audits ranked US Kids & Family podcasts as a strictly isolated third measurement plane. Episodes are pulled over Colorado residential egress, tracing every HTTP redirect hop, DAI server, measurement prefix tracker, and publisher ads.txt file. Audio is transcribed on CPU (Parakeet TDT) and verified on open-weights Dual-GPU models. Nothing here mixes with mobile kids’ app seals or 13+ social captures.",
     "chart_eyebrow": "Podcast Ad-Tech Supply Chain",
     "chart_title": "Dynamic Ad Insertion (DAI) & hosting servers observed across kids’ podcast pulls",
-    "chart_sub": "Share of 1658 Colorado episode pulls routed through each DAI or hosting vendor. 181 episodes showed cryptographic byte differences on immediate paired re-pulls, proving server-side dynamic ad insertion.",
+    "chart_sub": "Share of 1667 Colorado episode pulls routed through each DAI or hosting vendor. 181 episodes showed cryptographic byte differences on immediate paired re-pulls, proving server-side dynamic ad insertion.",
     "chart_footer": "Source: KidAdLens CU Boulder Kids’ Podcasts DAI Audit (Colorado residential egress). Observed HTTP redirect hops & audio pulls only — no individual listener data.",
-    "cards_empty": "No corroborated commercial audio ad clips have cleared the >=2-plane gate across 413 audited shows and 1658 Colorado residential episode pulls (1658 transcribed) yet. DAI vendor chains, redirect hops, and paired dynamic-splice proofs are published in the ledger below.",
+    "cards_empty": "No corroborated commercial audio ad clips have cleared the >=2-plane gate across 413 audited shows and 1667 Colorado residential episode pulls (1667 transcribed) yet. DAI vendor chains, redirect hops, and paired dynamic-splice proofs are published in the ledger below.",
     "zeros_note": "Measured zeros are published explicitly with exact denominators. DAI rotates creatives dynamically across time and geography."
   }
 }
