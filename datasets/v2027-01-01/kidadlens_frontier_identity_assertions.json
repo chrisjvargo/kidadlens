@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-public-dataset/kidadlens_frontier_identity_assertions/1",
-  "generated_utc": "2027-01-01T10:42:57Z",
+  "generated_utc": "2027-01-01T12:43:36Z",
   "privacy_boundary": "No individual impression data are released. Like Pew Research Center's public-use files, KidAdLens withholds raw impression logs, device traces, and personally identifiable records—publishing only verified aggregate app-, creative-, network-, and auction-level datasets ready for independent replication.",
   "source": "KidAdLens — University of Colorado Boulder (CMDI / APRD)",
   "license": "CC BY 4.0 (Creative Commons Attribution 4.0 International)",
@@ -22,8 +22,8 @@
       "direction": "bid_request",
       "atype": "browser_device",
       "match_method_mm": "unknown",
-      "occurrences": 125139,
-      "distinct_ids_aggregate": 4950
+      "occurrences": 125148,
+      "distinct_ids_aggregate": 4953
     },
     {
       "plane": "web_benchmark",
@@ -58,8 +58,8 @@
       "direction": "bid_request",
       "atype": "in_app_device",
       "match_method_mm": "no_match",
-      "occurrences": 21584,
-      "distinct_ids_aggregate": 21172
+      "occurrences": 21591,
+      "distinct_ids_aggregate": 21176
     },
     {
       "plane": "web_benchmark",
@@ -291,7 +291,7 @@
       "plane_label": "US Ad-Supported Web Benchmark",
       "direction": "bid_request",
       "atype": "undeclared",
-      "match_method_mm": "authenticated",
+      "match_method_mm": "inference",
       "occurrences": 2,
       "distinct_ids_aggregate": 1
     },
@@ -300,7 +300,7 @@
       "plane_label": "US Ad-Supported Web Benchmark",
       "direction": "bid_request",
       "atype": "undeclared",
-      "match_method_mm": "inference",
+      "match_method_mm": "authenticated",
       "occurrences": 2,
       "distinct_ids_aggregate": 1
     }
