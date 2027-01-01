@@ -1,29 +1,29 @@
 {
   "schema": "kidadlens-podcasts-feed/1",
   "isolation": "kids_podcasts_dai_only",
-  "generated_utc": "2027-01-01T02:10:20Z",
+  "generated_utc": "2027-01-01T04:41:52Z",
   "summary": {
     "shows_cataloged": 416,
     "direct_kids_shows": 174,
     "direct_kids_shows_audited": 171,
-    "direct_kids_ads_verified": 256,
+    "direct_kids_ads_verified": 257,
     "direct_kids_high_harm_ads": 5,
     "direct_kids_splices_confirmed": 25,
     "family_co_listen_shows": 242,
     "co_listen_shows_audited": 242,
-    "co_listen_ads_verified": 1356,
+    "co_listen_ads_verified": 1361,
     "co_listen_high_harm_ads": 55,
     "co_listen_splices_confirmed": 71,
     "shows_with_splices": 96,
     "shows_audited": 413,
-    "episodes_pulled": 1736,
-    "episodes_transcribed": 1736,
+    "episodes_pulled": 1747,
+    "episodes_transcribed": 1747,
     "dai_vendors_seen": 23,
     "tracker_vendors_seen": 9,
-    "paired_splices_confirmed": 195,
-    "ads_verified": 1612,
+    "paired_splices_confirmed": 197,
+    "ads_verified": 1618,
     "high_harm_ads": 60,
-    "unique_advertisers": 609,
+    "unique_advertisers": 611,
     "high_harm_by_category": {
       "gambling": 26,
       "pharma": 14,
@@ -32,7 +32,7 @@
       "mature": 2
     },
     "direct_kids_by_tier": {
-      "child_or_family": 186,
+      "child_or_family": 187,
       "routine_adult": 65,
       "high_harm_adult": 5
     },
@@ -41,27 +41,27 @@
   "dai_breakdown": [
     {
       "vendor": "Megaphone (Spotify)",
-      "pull_count": 510,
+      "pull_count": 514,
       "show_count": 130,
       "share_pct": 29.4
     },
     {
       "vendor": "Simplecast (SiriusXM)",
-      "pull_count": 277,
+      "pull_count": 281,
       "show_count": 61,
-      "share_pct": 16.0
+      "share_pct": 16.1
     },
     {
       "vendor": "Anchor / Spotify",
-      "pull_count": 213,
+      "pull_count": 214,
       "show_count": 51,
-      "share_pct": 12.3
+      "share_pct": 12.2
     },
     {
       "vendor": "Omny / Triton Digital",
-      "pull_count": 139,
+      "pull_count": 141,
       "show_count": 29,
-      "share_pct": 8.0
+      "share_pct": 8.1
     },
     {
       "vendor": "ART19 (Amazon/Wondery)",
@@ -71,7 +71,7 @@
     },
     {
       "vendor": "Libsyn / AdvertiseCast",
-      "pull_count": 74,
+      "pull_count": 75,
       "show_count": 16,
       "share_pct": 4.3
     },
@@ -85,7 +85,7 @@
       "vendor": "Spreaker / iHeart",
       "pull_count": 60,
       "show_count": 10,
-      "share_pct": 3.5
+      "share_pct": 3.4
     },
     {
       "vendor": "Buzzsprout",
@@ -95,7 +95,7 @@
     },
     {
       "vendor": "NPR",
-      "pull_count": 43,
+      "pull_count": 44,
       "show_count": 5,
       "share_pct": 2.5
     },
@@ -115,23 +115,23 @@
   "tracker_breakdown": [
     {
       "tracker": "Podtrac",
-      "pull_count": 768
+      "pull_count": 773
     },
     {
       "tracker": "Podscribe",
-      "pull_count": 635
+      "pull_count": 642
     },
     {
       "tracker": "Magellan AI",
-      "pull_count": 489
+      "pull_count": 497
     },
     {
       "tracker": "Podsights (Spotify)",
-      "pull_count": 367
+      "pull_count": 371
     },
     {
       "tracker": "Swap.fm",
-      "pull_count": 201
+      "pull_count": 204
     },
     {
       "tracker": "Claritas",
@@ -29464,6 +29464,116 @@
       "dynamic_splice_confirmed": false,
       "audio_clip_path": "audio/podcasts/1917d3012490c373df0a6f91b8f66f6a2b5ff21006e59cc16a10620b3a7758d7.mp3",
       "audio_clip_sha256": "1917d3012490c373df0a6f91b8f66f6a2b5ff21006e59cc16a10620b3a7758d7",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_ba628250f44c76",
+      "observed_utc": "2027-01-01T04:26:14Z",
+      "show_id": "apple:1188724250",
+      "show_name": "1A",
+      "artist": "NPR",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "News",
+      "episode_title": "Pending: Uncertainty And Modern Dating",
+      "slot": "mid_roll",
+      "start_s": 90,
+      "end_s": 120,
+      "advertiser": "Edward Jones",
+      "product_or_service": "Financial advisory services",
+      "ad_type": "host_read_sponsor",
+      "category": "finance_credit",
+      "category_label": "Finance, Crypto & Credit",
+      "child_appropriateness": "adult_general",
+      "appropriateness_label": "Adult-Directed Commercial",
+      "promo_code": "",
+      "url_mentioned": "",
+      "confidence": 0.95,
+      "evidence_quote": "This message comes from Edward Jones. Do you have the right financial advisor?",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip"
+      ],
+      "dai_vendors": [
+        "NPR",
+        "Anchor / Spotify",
+        "Simplecast (SiriusXM)"
+      ],
+      "tracker_vendors": [
+        "Podtrac"
+      ],
+      "hop_hosts": [
+        "prfx.byspotify.com",
+        "play.podtrac.com",
+        "npr.simplecastaudio.com",
+        "npr.simplecastaudio.com"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/5f9c3955e93978d6c018261a8ad03ea4a03b916f1fb3b6ba917e32718c477a28.mp3",
+      "audio_clip_sha256": "5f9c3955e93978d6c018261a8ad03ea4a03b916f1fb3b6ba917e32718c477a28",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_e1d55d3de40c48",
+      "observed_utc": "2027-01-01T04:26:42Z",
+      "show_id": "apple:1050430296",
+      "show_name": "The New Yorker Radio Hour",
+      "artist": "WNYC Studios and The New Yorker",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "Politics",
+      "episode_title": "The Indie-Rock Legends Pixies Perform Live at The New Yorker Festival",
+      "slot": "pre_roll",
+      "start_s": 0,
+      "end_s": 30,
+      "advertiser": "Anthropic (Claude)",
+      "product_or_service": "AI assistant software",
+      "ad_type": "host_read_sponsor",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "adult_general",
+      "appropriateness_label": "Adult-Directed Commercial",
+      "promo_code": "",
+      "url_mentioned": "",
+      "confidence": 0.95,
+      "evidence_quote": "The New Yorker Radio Hour is supported by Anthropic, the team behind Claude.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Simplecast (SiriusXM)"
+      ],
+      "tracker_vendors": [
+        "Podscribe",
+        "Magellan AI",
+        "Swap.fm",
+        "Podsights (Spotify)",
+        "Podtrac"
+      ],
+      "hop_hosts": [
+        "pscrb.fm",
+        "mgln.ai",
+        "tracking.swap.fm",
+        "pdrl.fm",
+        "pdst.fm",
+        "dts.podtrac.com"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/0b49677f655a22afaa04785e65288171d40f96173b670eb18b04ec6e7d280ed8.mp3",
+      "audio_clip_sha256": "0b49677f655a22afaa04785e65288171d40f96173b670eb18b04ec6e7d280ed8",
       "audio_clip_duration_s": 30,
       "egress_geo": "Colorado residential"
     },
@@ -85246,6 +85356,227 @@
       "audio_clip_sha256": "9b779adcbf593592440e1f7e24ca23236ffa3473916fadd20eb437b150584cc1",
       "audio_clip_duration_s": 30,
       "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_b74e5c53924688",
+      "observed_utc": "2027-01-01T04:26:09Z",
+      "show_id": "apple:1498106610",
+      "show_name": "The Clay Travis and Buck Sexton Show",
+      "artist": "iHeartPodcasts",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "Daily News",
+      "episode_title": "Nation States: 5 Global Flashpoints to Watch in 2027",
+      "slot": "mid_roll",
+      "start_s": 150,
+      "end_s": 180,
+      "advertiser": "Hotels.com",
+      "product_or_service": "Hotel booking service with membership benefits",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "",
+      "confidence": 0.95,
+      "evidence_quote": "Becoming a member means paying less for the same stay. Join Hotels.com. And book now.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip"
+      ],
+      "dai_vendors": [
+        "Omny / Triton Digital"
+      ],
+      "tracker_vendors": [
+        "Podtrac",
+        "Podscribe",
+        "Magellan AI",
+        "Podsights (Spotify)"
+      ],
+      "hop_hosts": [
+        "podtrac.com",
+        "pscrb.fm",
+        "arttrk.com",
+        "mgln.ai",
+        "pdst.fm",
+        "traffic.omny.fm"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/160aa5c1c3f34dc5ecdd465ea8597c1c2630a316e6456cae4e23fd9cda0fd780.mp3",
+      "audio_clip_sha256": "160aa5c1c3f34dc5ecdd465ea8597c1c2630a316e6456cae4e23fd9cda0fd780",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_d85ad14376bcfe",
+      "observed_utc": "2027-01-01T04:26:09Z",
+      "show_id": "apple:1498106610",
+      "show_name": "The Clay Travis and Buck Sexton Show",
+      "artist": "iHeartPodcasts",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "Daily News",
+      "episode_title": "Nation States: 5 Global Flashpoints to Watch in 2027",
+      "slot": "mid_roll",
+      "start_s": 90,
+      "end_s": 120,
+      "advertiser": "Vrbo",
+      "product_or_service": "Vacation rentals",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "",
+      "confidence": 0.95,
+      "evidence_quote": "When you book early with Verbo, not only do you get first pick of the best vacation rentals",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip"
+      ],
+      "dai_vendors": [
+        "Omny / Triton Digital"
+      ],
+      "tracker_vendors": [
+        "Podtrac",
+        "Podscribe",
+        "Magellan AI",
+        "Podsights (Spotify)"
+      ],
+      "hop_hosts": [
+        "podtrac.com",
+        "pscrb.fm",
+        "arttrk.com",
+        "mgln.ai",
+        "pdst.fm",
+        "traffic.omny.fm"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/94982295cf29b7becd698a6e95e9f5498b848da3d196486d0b328570a3290e54.mp3",
+      "audio_clip_sha256": "94982295cf29b7becd698a6e95e9f5498b848da3d196486d0b328570a3290e54",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_23708c6c8ced0f",
+      "observed_utc": "2027-01-01T04:26:09Z",
+      "show_id": "apple:1498106610",
+      "show_name": "The Clay Travis and Buck Sexton Show",
+      "artist": "iHeartPodcasts",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "Daily News",
+      "episode_title": "Nation States: 5 Global Flashpoints to Watch in 2027",
+      "slot": "mid_roll",
+      "start_s": 120,
+      "end_s": 150,
+      "advertiser": "Penguin Random House Audio",
+      "product_or_service": "Audiobooks",
+      "ad_type": "dai_commercial",
+      "category": "media_promo",
+      "category_label": "Media & Cross-Promo",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "",
+      "confidence": 0.95,
+      "evidence_quote": "Magic to your to-do list with audiobooks from Penguin Random House Audio.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip"
+      ],
+      "dai_vendors": [
+        "Omny / Triton Digital"
+      ],
+      "tracker_vendors": [
+        "Podtrac",
+        "Podscribe",
+        "Magellan AI",
+        "Podsights (Spotify)"
+      ],
+      "hop_hosts": [
+        "podtrac.com",
+        "pscrb.fm",
+        "arttrk.com",
+        "mgln.ai",
+        "pdst.fm",
+        "traffic.omny.fm"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/9a62b1fb81d3b30d374273156b2b3a99a35ed5bad337a8d7004a2e9137ec455e.mp3",
+      "audio_clip_sha256": "9a62b1fb81d3b30d374273156b2b3a99a35ed5bad337a8d7004a2e9137ec455e",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_3a4db2b41563e4",
+      "observed_utc": "2027-01-01T04:26:32Z",
+      "show_id": "apple:1533462141",
+      "show_name": "Who Smarted? - Educational Podcast for Kids",
+      "artist": "Atomic Audio",
+      "audience_tier": "direct_kids",
+      "apple_chart_rank": 19,
+      "primary_genre": "Education for Kids",
+      "episode_title": "🎉 Who Smarted? LIVE: Just $20! Showtimes for families all around the world 🌍",
+      "slot": "pre_roll",
+      "start_s": 30,
+      "end_s": 60,
+      "advertiser": "IXL",
+      "product_or_service": "Online learning platform with adaptive practice and progress reports",
+      "ad_type": "host_read_sponsor",
+      "category": "kids_family_brand",
+      "category_label": "Kids & Family Brands",
+      "child_appropriateness": "child_directed",
+      "appropriateness_label": "Child-Directed",
+      "promo_code": "",
+      "url_mentioned": "",
+      "confidence": 0.95,
+      "evidence_quote": "How much IXL has helped so many smarty pants, homeschoolers, and traditional classroom kids makes me so happy to recommend it.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Magellan AI",
+        "Podscribe",
+        "Swap.fm"
+      ],
+      "hop_hosts": [
+        "pdrl.fm",
+        "mgln.ai",
+        "pscrb.fm",
+        "tracking.swap.fm",
+        "traffic.megaphone.fm",
+        "dcs-cached.megaphone.fm"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/86c9dd11ee259301b9103b2e19ebff22a74dc7f19776474008437fb6ee948c5f.mp3",
+      "audio_clip_sha256": "86c9dd11ee259301b9103b2e19ebff22a74dc7f19776474008437fb6ee948c5f",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
     }
   ],
   "shows_ledger": [
@@ -85257,8 +85588,8 @@
       "audience_tier": "family_co_listen",
       "primary_genre": "Daily News",
       "feed_host": "www.omnycontent.com",
-      "pulls_count": 10,
-      "episodes_transcribed": 10,
+      "pulls_count": 12,
+      "episodes_transcribed": 12,
       "dai_vendors": [
         "Omny / Triton Digital"
       ],
@@ -85271,9 +85602,9 @@
       "hop_count_max": 8,
       "dynamic_splice_confirmed": true,
       "ads_txt_found": false,
-      "ads_verified_count": 42,
+      "ads_verified_count": 45,
       "high_harm_count": 4,
-      "last_pulled_utc": "2026-12-31T07:29:27Z",
+      "last_pulled_utc": "2027-01-01T04:27:17Z",
       "status": "audited"
     },
     {
@@ -86427,6 +86758,32 @@
       "status": "audited"
     },
     {
+      "show_id": "apple:1188724250",
+      "apple_chart_rank": null,
+      "name": "1A",
+      "artist": "NPR",
+      "audience_tier": "family_co_listen",
+      "primary_genre": "News",
+      "feed_host": "feeds.npr.org",
+      "pulls_count": 8,
+      "episodes_transcribed": 8,
+      "dai_vendors": [
+        "NPR",
+        "Anchor / Spotify",
+        "Simplecast (SiriusXM)"
+      ],
+      "tracker_vendors": [
+        "Podtrac"
+      ],
+      "hop_count_max": 4,
+      "dynamic_splice_confirmed": false,
+      "ads_txt_found": false,
+      "ads_verified_count": 15,
+      "high_harm_count": 0,
+      "last_pulled_utc": "2027-01-01T04:26:14Z",
+      "status": "audited"
+    },
+    {
       "show_id": "apple:1447684472",
       "apple_chart_rank": null,
       "name": "The Bulwark Daily",
@@ -86450,32 +86807,6 @@
       "ads_verified_count": 15,
       "high_harm_count": 0,
       "last_pulled_utc": "2026-12-31T22:31:02Z",
-      "status": "audited"
-    },
-    {
-      "show_id": "apple:1188724250",
-      "apple_chart_rank": null,
-      "name": "1A",
-      "artist": "NPR",
-      "audience_tier": "family_co_listen",
-      "primary_genre": "News",
-      "feed_host": "feeds.npr.org",
-      "pulls_count": 7,
-      "episodes_transcribed": 7,
-      "dai_vendors": [
-        "NPR",
-        "Anchor / Spotify",
-        "Simplecast (SiriusXM)"
-      ],
-      "tracker_vendors": [
-        "Podtrac"
-      ],
-      "hop_count_max": 4,
-      "dynamic_splice_confirmed": false,
-      "ads_txt_found": false,
-      "ads_verified_count": 14,
-      "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-31T07:28:32Z",
       "status": "audited"
     },
     {
@@ -86695,6 +87026,32 @@
       "status": "audited"
     },
     {
+      "show_id": "apple:1533462141",
+      "apple_chart_rank": 19,
+      "name": "Who Smarted? - Educational Podcast for Kids",
+      "artist": "Atomic Audio",
+      "audience_tier": "direct_kids",
+      "primary_genre": "Education for Kids",
+      "feed_host": "feeds.megaphone.fm",
+      "pulls_count": 9,
+      "episodes_transcribed": 9,
+      "dai_vendors": [
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Magellan AI",
+        "Podscribe",
+        "Swap.fm"
+      ],
+      "hop_count_max": 6,
+      "dynamic_splice_confirmed": true,
+      "ads_txt_found": true,
+      "ads_verified_count": 11,
+      "high_harm_count": 0,
+      "last_pulled_utc": "2027-01-01T04:26:32Z",
+      "status": "audited"
+    },
+    {
       "show_id": "apple:1603986433",
       "apple_chart_rank": 32,
       "name": "Trivia for Kids",
@@ -86895,32 +87252,6 @@
       "ads_verified_count": 11,
       "high_harm_count": 0,
       "last_pulled_utc": "2026-12-31T22:30:28Z",
-      "status": "audited"
-    },
-    {
-      "show_id": "apple:1533462141",
-      "apple_chart_rank": 19,
-      "name": "Who Smarted? - Educational Podcast for Kids",
-      "artist": "Atomic Audio",
-      "audience_tier": "direct_kids",
-      "primary_genre": "Education for Kids",
-      "feed_host": "feeds.megaphone.fm",
-      "pulls_count": 7,
-      "episodes_transcribed": 7,
-      "dai_vendors": [
-        "Megaphone (Spotify)"
-      ],
-      "tracker_vendors": [
-        "Magellan AI",
-        "Podscribe",
-        "Swap.fm"
-      ],
-      "hop_count_max": 6,
-      "dynamic_splice_confirmed": true,
-      "ads_txt_found": true,
-      "ads_verified_count": 10,
-      "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-30T10:23:02Z",
       "status": "audited"
     },
     {
@@ -87323,6 +87654,34 @@
       "status": "audited"
     },
     {
+      "show_id": "apple:1050430296",
+      "apple_chart_rank": null,
+      "name": "The New Yorker Radio Hour",
+      "artist": "WNYC Studios and The New Yorker",
+      "audience_tier": "family_co_listen",
+      "primary_genre": "Politics",
+      "feed_host": "feeds.simplecast.com",
+      "pulls_count": 6,
+      "episodes_transcribed": 6,
+      "dai_vendors": [
+        "Simplecast (SiriusXM)"
+      ],
+      "tracker_vendors": [
+        "Podscribe",
+        "Magellan AI",
+        "Swap.fm",
+        "Podsights (Spotify)",
+        "Podtrac"
+      ],
+      "hop_count_max": 8,
+      "dynamic_splice_confirmed": false,
+      "ads_txt_found": true,
+      "ads_verified_count": 9,
+      "high_harm_count": 0,
+      "last_pulled_utc": "2027-01-01T04:26:42Z",
+      "status": "audited"
+    },
+    {
       "show_id": "apple:948976028",
       "apple_chart_rank": 24,
       "name": "Stories Podcast: A Bedtime Show for Kids of All Ages",
@@ -87556,34 +87915,6 @@
       "ads_verified_count": 8,
       "high_harm_count": 0,
       "last_pulled_utc": "2026-12-31T19:26:22Z",
-      "status": "audited"
-    },
-    {
-      "show_id": "apple:1050430296",
-      "apple_chart_rank": null,
-      "name": "The New Yorker Radio Hour",
-      "artist": "WNYC Studios and The New Yorker",
-      "audience_tier": "family_co_listen",
-      "primary_genre": "Politics",
-      "feed_host": "feeds.simplecast.com",
-      "pulls_count": 5,
-      "episodes_transcribed": 5,
-      "dai_vendors": [
-        "Simplecast (SiriusXM)"
-      ],
-      "tracker_vendors": [
-        "Podscribe",
-        "Magellan AI",
-        "Swap.fm",
-        "Podsights (Spotify)",
-        "Podtrac"
-      ],
-      "hop_count_max": 8,
-      "dynamic_splice_confirmed": false,
-      "ads_txt_found": true,
-      "ads_verified_count": 8,
-      "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-30T10:27:08Z",
       "status": "audited"
     },
     {
@@ -89155,8 +89486,8 @@
       "audience_tier": "family_co_listen",
       "primary_genre": "News",
       "feed_host": "feeds.simplecast.com",
-      "pulls_count": 5,
-      "episodes_transcribed": 5,
+      "pulls_count": 6,
+      "episodes_transcribed": 6,
       "dai_vendors": [
         "Simplecast (SiriusXM)"
       ],
@@ -89171,7 +89502,7 @@
       "ads_txt_found": true,
       "ads_verified_count": 4,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-31T07:28:14Z",
+      "last_pulled_utc": "2027-01-01T04:26:51Z",
       "status": "audited"
     },
     {
@@ -89918,8 +90249,8 @@
       "audience_tier": "direct_kids",
       "primary_genre": "Stories for Kids",
       "feed_host": "feeds.megaphone.fm",
-      "pulls_count": 8,
-      "episodes_transcribed": 8,
+      "pulls_count": 9,
+      "episodes_transcribed": 9,
       "dai_vendors": [
         "Megaphone (Spotify)"
       ],
@@ -89929,7 +90260,7 @@
       "ads_txt_found": false,
       "ads_verified_count": 2,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-31T07:24:22Z",
+      "last_pulled_utc": "2027-01-01T04:23:31Z",
       "status": "audited"
     },
     {
@@ -90252,8 +90583,8 @@
       "audience_tier": "direct_kids",
       "primary_genre": "Education for Kids",
       "feed_host": "feeds.megaphone.fm",
-      "pulls_count": 6,
-      "episodes_transcribed": 6,
+      "pulls_count": 7,
+      "episodes_transcribed": 7,
       "dai_vendors": [
         "Megaphone (Spotify)"
       ],
@@ -90265,7 +90596,7 @@
       "ads_txt_found": true,
       "ads_verified_count": 2,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-28T16:27:07Z",
+      "last_pulled_utc": "2027-01-01T04:23:41Z",
       "status": "audited"
     },
     {
@@ -90770,8 +91101,8 @@
       "audience_tier": "direct_kids",
       "primary_genre": "Stories for Kids",
       "feed_host": "feeds.simplecast.com",
-      "pulls_count": 9,
-      "episodes_transcribed": 9,
+      "pulls_count": 10,
+      "episodes_transcribed": 10,
       "dai_vendors": [
         "Simplecast (SiriusXM)"
       ],
@@ -90784,7 +91115,7 @@
       "ads_txt_found": false,
       "ads_verified_count": 1,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-31T07:25:18Z",
+      "last_pulled_utc": "2027-01-01T04:23:58Z",
       "status": "audited"
     },
     {
@@ -92777,8 +93108,8 @@
       "audience_tier": "direct_kids",
       "primary_genre": "Education for Kids",
       "feed_host": "rss.libsyn.com",
-      "pulls_count": 5,
-      "episodes_transcribed": 5,
+      "pulls_count": 6,
+      "episodes_transcribed": 6,
       "dai_vendors": [
         "Libsyn / AdvertiseCast"
       ],
@@ -92788,7 +93119,7 @@
       "ads_txt_found": false,
       "ads_verified_count": 0,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-29T13:23:53Z",
+      "last_pulled_utc": "2027-01-01T04:24:31Z",
       "status": "audited"
     },
     {
@@ -95240,9 +95571,9 @@
     "scope_note": "KidAdLens audits ranked US Kids & Family podcasts as a strictly isolated third measurement plane. Episodes are pulled over Colorado residential egress, tracing every HTTP redirect hop, DAI server, measurement prefix tracker, and publisher ads.txt file. Audio is transcribed on CPU (Parakeet TDT) and verified on open-weights Dual-GPU models. Nothing here mixes with mobile kids’ app seals or 13+ social captures.",
     "chart_eyebrow": "Podcast Ad-Tech Supply Chain",
     "chart_title": "Dynamic Ad Insertion (DAI) & hosting servers observed across kids’ podcast pulls",
-    "chart_sub": "Share of 1736 Colorado episode pulls routed through each DAI or hosting vendor. 195 episodes showed cryptographic byte differences on immediate paired re-pulls, proving server-side dynamic ad insertion.",
+    "chart_sub": "Share of 1747 Colorado episode pulls routed through each DAI or hosting vendor. 197 episodes showed cryptographic byte differences on immediate paired re-pulls, proving server-side dynamic ad insertion.",
     "chart_footer": "Source: KidAdLens CU Boulder Kids’ Podcasts DAI Audit (Colorado residential egress). Observed HTTP redirect hops & audio pulls only — no individual listener data.",
-    "cards_empty": "No corroborated commercial audio ad clips have cleared the >=2-plane gate across 413 audited shows and 1736 Colorado residential episode pulls (1736 transcribed) yet. DAI vendor chains, redirect hops, and paired dynamic-splice proofs are published in the ledger below.",
+    "cards_empty": "No corroborated commercial audio ad clips have cleared the >=2-plane gate across 413 audited shows and 1747 Colorado residential episode pulls (1747 transcribed) yet. DAI vendor chains, redirect hops, and paired dynamic-splice proofs are published in the ledger below.",
     "zeros_note": "Measured zeros are published explicitly with exact denominators. DAI rotates creatives dynamically across time and geography."
   }
 }
