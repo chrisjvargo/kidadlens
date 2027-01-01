@@ -1,7 +1,7 @@
 {
   "schema": "kidadlens-podcasts-feed/1",
   "isolation": "kids_podcasts_dai_only",
-  "generated_utc": "2027-01-01T08:40:29Z",
+  "generated_utc": "2027-01-01T10:41:09Z",
   "summary": {
     "shows_cataloged": 416,
     "direct_kids_shows": 174,
@@ -11,19 +11,19 @@
     "direct_kids_splices_confirmed": 25,
     "family_co_listen_shows": 242,
     "co_listen_shows_audited": 242,
-    "co_listen_ads_verified": 1365,
+    "co_listen_ads_verified": 1367,
     "co_listen_high_harm_ads": 57,
     "co_listen_splices_confirmed": 72,
     "shows_with_splices": 97,
     "shows_audited": 413,
-    "episodes_pulled": 1755,
-    "episodes_transcribed": 1755,
+    "episodes_pulled": 1765,
+    "episodes_transcribed": 1765,
     "dai_vendors_seen": 23,
     "tracker_vendors_seen": 9,
     "paired_splices_confirmed": 198,
-    "ads_verified": 1625,
+    "ads_verified": 1627,
     "high_harm_ads": 63,
-    "unique_advertisers": 613,
+    "unique_advertisers": 614,
     "high_harm_by_category": {
       "gambling": 28,
       "pharma": 14,
@@ -41,39 +41,39 @@
   "dai_breakdown": [
     {
       "vendor": "Megaphone (Spotify)",
-      "pull_count": 516,
+      "pull_count": 519,
       "show_count": 130,
       "share_pct": 29.4
     },
     {
       "vendor": "Simplecast (SiriusXM)",
-      "pull_count": 281,
+      "pull_count": 282,
       "show_count": 61,
       "share_pct": 16.0
     },
     {
       "vendor": "Anchor / Spotify",
-      "pull_count": 215,
+      "pull_count": 216,
       "show_count": 51,
-      "share_pct": 12.3
+      "share_pct": 12.2
     },
     {
       "vendor": "Omny / Triton Digital",
-      "pull_count": 141,
+      "pull_count": 142,
       "show_count": 29,
       "share_pct": 8.0
     },
     {
       "vendor": "ART19 (Amazon/Wondery)",
-      "pull_count": 137,
+      "pull_count": 139,
       "show_count": 36,
-      "share_pct": 7.8
+      "share_pct": 7.9
     },
     {
       "vendor": "Libsyn / AdvertiseCast",
       "pull_count": 75,
       "show_count": 16,
-      "share_pct": 4.3
+      "share_pct": 4.2
     },
     {
       "vendor": "Audioboom",
@@ -103,7 +103,7 @@
       "vendor": "Acast",
       "pull_count": 36,
       "show_count": 10,
-      "share_pct": 2.1
+      "share_pct": 2.0
     },
     {
       "vendor": "PRX / Dovetail",
@@ -115,7 +115,7 @@
   "tracker_breakdown": [
     {
       "tracker": "Podtrac",
-      "pull_count": 776
+      "pull_count": 781
     },
     {
       "tracker": "Podscribe",
@@ -123,15 +123,15 @@
     },
     {
       "tracker": "Magellan AI",
-      "pull_count": 497
+      "pull_count": 498
     },
     {
       "tracker": "Podsights (Spotify)",
-      "pull_count": 372
+      "pull_count": 376
     },
     {
       "tracker": "Swap.fm",
-      "pull_count": 204
+      "pull_count": 206
     },
     {
       "tracker": "Claritas",
@@ -29842,6 +29842,59 @@
       "dynamic_splice_confirmed": false,
       "audio_clip_path": "audio/podcasts/5a3c3f75a7edcd56e6790161553fe7f828ec90bab6128e7ff23836c3a0d2a2b5.mp3",
       "audio_clip_sha256": "5a3c3f75a7edcd56e6790161553fe7f828ec90bab6128e7ff23836c3a0d2a2b5",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_8fb4a329fd28f7",
+      "observed_utc": "2027-01-01T10:22:18Z",
+      "show_id": "apple:1303660358",
+      "show_name": "The Fox News Rundown",
+      "artist": "FOX News Podcasts",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "Politics",
+      "episode_title": "New Hope In The New Year For The Fight Against Cancer",
+      "slot": "pre_roll",
+      "start_s": 30,
+      "end_s": 60,
+      "advertiser": "Ollie",
+      "product_or_service": "Women's Multivitamin",
+      "ad_type": "host_read_sponsor",
+      "category": "pharma_telehealth",
+      "category_label": "Pharma & Telehealth",
+      "child_appropriateness": "adult_general",
+      "appropriateness_label": "Adult-Directed Commercial",
+      "promo_code": "",
+      "url_mentioned": "ollie.com",
+      "confidence": 0.95,
+      "evidence_quote": "That's why my mornings start with Ollie Woman's Multi. It's formulated with key nutrients to meet my needs.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Podtrac",
+        "Podsights (Spotify)"
+      ],
+      "hop_hosts": [
+        "www.podtrac.com",
+        "pdst.fm",
+        "traffic.megaphone.fm",
+        "dcs-cached.megaphone.fm"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/5ec6b7978b20b22eb464eed243364c43dde62effe8b9be3d3d67bb34e5a29fcf.mp3",
+      "audio_clip_sha256": "5ec6b7978b20b22eb464eed243364c43dde62effe8b9be3d3d67bb34e5a29fcf",
       "audio_clip_duration_s": 30,
       "egress_geo": "Colorado residential"
     },
@@ -85959,6 +86012,59 @@
       "audio_clip_sha256": "6607583fa7e7341c1ad756b8f84af7c3935a4abbf71afaea48ccc9fc26459040",
       "audio_clip_duration_s": 30,
       "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_3e57d06f55ca55",
+      "observed_utc": "2027-01-01T10:22:18Z",
+      "show_id": "apple:1303660358",
+      "show_name": "The Fox News Rundown",
+      "artist": "FOX News Podcasts",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": null,
+      "primary_genre": "Politics",
+      "episode_title": "New Hope In The New Year For The Fight Against Cancer",
+      "slot": "pre_roll",
+      "start_s": 0,
+      "end_s": 30,
+      "advertiser": "Target",
+      "product_or_service": "Clothing, shoes, beauty products, and toys",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "",
+      "confidence": 0.95,
+      "evidence_quote": "The Target Clearance event is here, and you can score great deals up to 50% off.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Podtrac",
+        "Podsights (Spotify)"
+      ],
+      "hop_hosts": [
+        "www.podtrac.com",
+        "pdst.fm",
+        "traffic.megaphone.fm",
+        "dcs-cached.megaphone.fm"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/a2c974e46db27e95b4a9970ef804ea59db77765a279d4a17bd2c160f768eafe3.mp3",
+      "audio_clip_sha256": "a2c974e46db27e95b4a9970ef804ea59db77765a279d4a17bd2c160f768eafe3",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
     }
   ],
   "shows_ledger": [
@@ -87542,8 +87648,8 @@
       "audience_tier": "family_co_listen",
       "primary_genre": "Politics",
       "feed_host": "rss.art19.com",
-      "pulls_count": 6,
-      "episodes_transcribed": 6,
+      "pulls_count": 7,
+      "episodes_transcribed": 7,
       "dai_vendors": [
         "ART19 (Amazon/Wondery)"
       ],
@@ -87553,7 +87659,7 @@
       "ads_txt_found": true,
       "ads_verified_count": 11,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-31T13:22:13Z",
+      "last_pulled_utc": "2027-01-01T10:22:52Z",
       "status": "audited"
     },
     {
@@ -87845,8 +87951,8 @@
       "audience_tier": "family_co_listen",
       "primary_genre": "News",
       "feed_host": "www.omnycontent.com",
-      "pulls_count": 6,
-      "episodes_transcribed": 6,
+      "pulls_count": 7,
+      "episodes_transcribed": 7,
       "dai_vendors": [
         "Omny / Triton Digital"
       ],
@@ -87856,7 +87962,7 @@
       "ads_txt_found": true,
       "ads_verified_count": 10,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-31T13:22:28Z",
+      "last_pulled_utc": "2027-01-01T10:23:12Z",
       "status": "audited"
     },
     {
@@ -87919,8 +88025,8 @@
       "audience_tier": "family_co_listen",
       "primary_genre": "Politics",
       "feed_host": "podcastfeeds.nbcnews.com",
-      "pulls_count": 6,
-      "episodes_transcribed": 6,
+      "pulls_count": 7,
+      "episodes_transcribed": 7,
       "dai_vendors": [
         "Simplecast (SiriusXM)"
       ],
@@ -87934,7 +88040,7 @@
       "ads_txt_found": true,
       "ads_verified_count": 9,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-31T13:22:23Z",
+      "last_pulled_utc": "2027-01-01T10:22:47Z",
       "status": "audited"
     },
     {
@@ -88036,6 +88142,31 @@
       "ads_verified_count": 9,
       "high_harm_count": 0,
       "last_pulled_utc": "2026-12-27T13:39:51Z",
+      "status": "audited"
+    },
+    {
+      "show_id": "apple:1303660358",
+      "apple_chart_rank": null,
+      "name": "The Fox News Rundown",
+      "artist": "FOX News Podcasts",
+      "audience_tier": "family_co_listen",
+      "primary_genre": "Politics",
+      "feed_host": "feeds.megaphone.fm",
+      "pulls_count": 13,
+      "episodes_transcribed": 13,
+      "dai_vendors": [
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Podtrac",
+        "Podsights (Spotify)"
+      ],
+      "hop_count_max": 4,
+      "dynamic_splice_confirmed": false,
+      "ads_txt_found": true,
+      "ads_verified_count": 9,
+      "high_harm_count": 0,
+      "last_pulled_utc": "2027-01-01T10:23:30Z",
       "status": "audited"
     },
     {
@@ -88546,31 +88677,6 @@
       "ads_verified_count": 7,
       "high_harm_count": 0,
       "last_pulled_utc": "2026-12-28T16:29:54Z",
-      "status": "audited"
-    },
-    {
-      "show_id": "apple:1303660358",
-      "apple_chart_rank": null,
-      "name": "The Fox News Rundown",
-      "artist": "FOX News Podcasts",
-      "audience_tier": "family_co_listen",
-      "primary_genre": "Politics",
-      "feed_host": "feeds.megaphone.fm",
-      "pulls_count": 11,
-      "episodes_transcribed": 11,
-      "dai_vendors": [
-        "Megaphone (Spotify)"
-      ],
-      "tracker_vendors": [
-        "Podtrac",
-        "Podsights (Spotify)"
-      ],
-      "hop_count_max": 4,
-      "dynamic_splice_confirmed": false,
-      "ads_txt_found": true,
-      "ads_verified_count": 7,
-      "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-31T13:23:18Z",
       "status": "audited"
     },
     {
@@ -91016,8 +91122,8 @@
       "audience_tier": "direct_kids",
       "primary_genre": "Kids & Family",
       "feed_host": "rss.pdrl.fm",
-      "pulls_count": 2,
-      "episodes_transcribed": 2,
+      "pulls_count": 3,
+      "episodes_transcribed": 3,
       "dai_vendors": [
         "Megaphone (Spotify)"
       ],
@@ -91032,7 +91138,7 @@
       "ads_txt_found": false,
       "ads_verified_count": 2,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-18T22:06:07Z",
+      "last_pulled_utc": "2027-01-01T10:20:53Z",
       "status": "audited"
     },
     {
@@ -91883,8 +91989,8 @@
       "audience_tier": "direct_kids",
       "primary_genre": "Stories for Kids",
       "feed_host": "anchor.fm",
-      "pulls_count": 3,
-      "episodes_transcribed": 3,
+      "pulls_count": 4,
+      "episodes_transcribed": 4,
       "dai_vendors": [
         "Anchor / Spotify"
       ],
@@ -91894,7 +92000,7 @@
       "ads_txt_found": false,
       "ads_verified_count": 1,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-30T16:22:24Z",
+      "last_pulled_utc": "2027-01-01T10:20:51Z",
       "status": "audited"
     },
     {
@@ -92762,8 +92868,8 @@
       "audience_tier": "direct_kids",
       "primary_genre": "Stories for Kids",
       "feed_host": "feed.firstory.me",
-      "pulls_count": 3,
-      "episodes_transcribed": 3,
+      "pulls_count": 4,
+      "episodes_transcribed": 4,
       "dai_vendors": [],
       "tracker_vendors": [],
       "hop_count_max": 2,
@@ -92771,7 +92877,7 @@
       "ads_txt_found": false,
       "ads_verified_count": 0,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-25T16:22:02Z",
+      "last_pulled_utc": "2027-01-01T10:20:43Z",
       "status": "audited"
     },
     {
@@ -92989,8 +93095,8 @@
       "audience_tier": "direct_kids",
       "primary_genre": "Education for Kids",
       "feed_host": "rss.art19.com",
-      "pulls_count": 4,
-      "episodes_transcribed": 4,
+      "pulls_count": 5,
+      "episodes_transcribed": 5,
       "dai_vendors": [
         "ART19 (Amazon/Wondery)"
       ],
@@ -93002,7 +93108,7 @@
       "ads_txt_found": true,
       "ads_verified_count": 0,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-18T19:43:12Z",
+      "last_pulled_utc": "2027-01-01T10:20:46Z",
       "status": "audited"
     },
     {
@@ -94753,8 +94859,8 @@
       "audience_tier": "direct_kids",
       "primary_genre": "Stories for Kids",
       "feed_host": "api-audiodata.babybus.com",
-      "pulls_count": 6,
-      "episodes_transcribed": 6,
+      "pulls_count": 7,
+      "episodes_transcribed": 7,
       "dai_vendors": [],
       "tracker_vendors": [],
       "hop_count_max": 2,
@@ -94762,7 +94868,7 @@
       "ads_txt_found": true,
       "ads_verified_count": 0,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-30T16:23:54Z",
+      "last_pulled_utc": "2027-01-01T10:21:25Z",
       "status": "audited"
     },
     {
@@ -95953,9 +96059,9 @@
     "scope_note": "KidAdLens audits ranked US Kids & Family podcasts as a strictly isolated third measurement plane. Episodes are pulled over Colorado residential egress, tracing every HTTP redirect hop, DAI server, measurement prefix tracker, and publisher ads.txt file. Audio is transcribed on CPU (Parakeet TDT) and verified on open-weights Dual-GPU models. Nothing here mixes with mobile kids’ app seals or 13+ social captures.",
     "chart_eyebrow": "Podcast Ad-Tech Supply Chain",
     "chart_title": "Dynamic Ad Insertion (DAI) & hosting servers observed across kids’ podcast pulls",
-    "chart_sub": "Share of 1755 Colorado episode pulls routed through each DAI or hosting vendor. 198 episodes showed cryptographic byte differences on immediate paired re-pulls, proving server-side dynamic ad insertion.",
+    "chart_sub": "Share of 1765 Colorado episode pulls routed through each DAI or hosting vendor. 198 episodes showed cryptographic byte differences on immediate paired re-pulls, proving server-side dynamic ad insertion.",
     "chart_footer": "Source: KidAdLens CU Boulder Kids’ Podcasts DAI Audit (Colorado residential egress). Observed HTTP redirect hops & audio pulls only — no individual listener data.",
-    "cards_empty": "No corroborated commercial audio ad clips have cleared the >=2-plane gate across 413 audited shows and 1755 Colorado residential episode pulls (1755 transcribed) yet. DAI vendor chains, redirect hops, and paired dynamic-splice proofs are published in the ledger below.",
+    "cards_empty": "No corroborated commercial audio ad clips have cleared the >=2-plane gate across 413 audited shows and 1765 Colorado residential episode pulls (1765 transcribed) yet. DAI vendor chains, redirect hops, and paired dynamic-splice proofs are published in the ledger below.",
     "zeros_note": "Measured zeros are published explicitly with exact denominators. DAI rotates creatives dynamically across time and geography."
   }
 }

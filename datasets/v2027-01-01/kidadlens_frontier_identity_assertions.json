@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-public-dataset/kidadlens_frontier_identity_assertions/1",
-  "generated_utc": "2027-01-01T08:42:38Z",
+  "generated_utc": "2027-01-01T10:42:57Z",
   "privacy_boundary": "No individual impression data are released. Like Pew Research Center's public-use files, KidAdLens withholds raw impression logs, device traces, and personally identifiable records—publishing only verified aggregate app-, creative-, network-, and auction-level datasets ready for independent replication.",
   "source": "KidAdLens — University of Colorado Boulder (CMDI / APRD)",
   "license": "CC BY 4.0 (Creative Commons Attribution 4.0 International)",
@@ -49,8 +49,8 @@
       "direction": "bid_request",
       "atype": "browser_device",
       "match_method_mm": "unknown",
-      "occurrences": 23051,
-      "distinct_ids_aggregate": 2663
+      "occurrences": 23229,
+      "distinct_ids_aggregate": 2679
     },
     {
       "plane": "in_app_mobile",
@@ -121,7 +121,7 @@
       "direction": "bid_request",
       "atype": "in_app_device",
       "match_method_mm": "unknown",
-      "occurrences": 1044,
+      "occurrences": 1046,
       "distinct_ids_aggregate": 2
     },
     {
@@ -154,20 +154,20 @@
     {
       "plane": "web_companion",
       "plane_label": "Kids’ Web & App Companion Sites",
+      "direction": "win_notice",
+      "atype": "browser_device",
+      "match_method_mm": "unknown",
+      "occurrences": 650,
+      "distinct_ids_aggregate": 36
+    },
+    {
+      "plane": "web_companion",
+      "plane_label": "Kids’ Web & App Companion Sites",
       "direction": "identity_reply",
       "atype": "person_level",
       "match_method_mm": "inference",
       "occurrences": 646,
       "distinct_ids_aggregate": 607
-    },
-    {
-      "plane": "web_companion",
-      "plane_label": "Kids’ Web & App Companion Sites",
-      "direction": "win_notice",
-      "atype": "browser_device",
-      "match_method_mm": "unknown",
-      "occurrences": 643,
-      "distinct_ids_aggregate": 36
     },
     {
       "plane": "web_companion",
