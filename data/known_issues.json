@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-known-issues/1",
-  "generated_utc": "2026-12-31T22:36:18Z",
+  "generated_utc": "2027-01-01T00:37:50Z",
   "public_base_url": "https://chrisjvargo.com/kidadlens",
   "source_schemas": {
     "vendor_forensics": "kidadlens-vendor-forensics-public/1",
@@ -5443,6 +5443,7 @@
     "ch:prog_23b182b71c1e:ball.sort.water.color.hoop.stack.puzzle": "KI-001",
     "ch:prog_1615a9bd03aa:com.colorgame.cookingworld": "KI-001",
     "ch:prog_aafb89dbb1eb:com.oakever.meowdoku": "KI-001",
+    "ch:prog_f5ab064e5cb6:com.oakever.meowdoku": "KI-001",
     "ch:prog_4e030b407ad5:com.oakever.arrows": "KI-001",
     "ch:prog_e77c352df2ec:com.oakever.meowdoku": "KI-001",
     "ch:prog_d4ea8229c775:com.JindoBlu.OfflineGames": "KI-001",
@@ -5482,7 +5483,6 @@
     "ch:prog_23b182b71c1e:bubble.shooter.pop.marble.cannon.match.color.three.puzzle.game": "KI-001",
     "ch:prog_7965517d0762:brain.training.games.puzzle.iq.test.logic.memory": "KI-001",
     "ch:prog_8affa1cd162d:brain.training.games.puzzle.iq.test.logic.memory": "KI-001",
-    "ch:prog_f5ab064e5cb6:com.oakever.meowdoku": "KI-001",
     "ch:virt_4554fb033329:com.kiloo.subwaysurf": "KI-002",
     "ch:prog_16f19615f052:com.momwillbeproud.artworkout.v3": "KI-001",
     "ch:prog_a40b40fa5497:com.momwillbeproud.artworkout.v3": "KI-001",
@@ -8391,6 +8391,7 @@
         "ch:prog_23b182b71c1e:ball.sort.water.color.hoop.stack.puzzle",
         "ch:prog_1615a9bd03aa:com.colorgame.cookingworld",
         "ch:prog_aafb89dbb1eb:com.oakever.meowdoku",
+        "ch:prog_f5ab064e5cb6:com.oakever.meowdoku",
         "ch:prog_4e030b407ad5:com.oakever.arrows",
         "ch:prog_e77c352df2ec:com.oakever.meowdoku",
         "ch:prog_d4ea8229c775:com.JindoBlu.OfflineGames",
@@ -8430,7 +8431,6 @@
         "ch:prog_23b182b71c1e:bubble.shooter.pop.marble.cannon.match.color.three.puzzle.game",
         "ch:prog_7965517d0762:brain.training.games.puzzle.iq.test.logic.memory",
         "ch:prog_8affa1cd162d:brain.training.games.puzzle.iq.test.logic.memory",
-        "ch:prog_f5ab064e5cb6:com.oakever.meowdoku",
         "ch:prog_16f19615f052:com.momwillbeproud.artworkout.v3",
         "ch:prog_a40b40fa5497:com.momwillbeproud.artworkout.v3",
         "ch:prog_32753046e43a:com.grandgames.magicsort",
@@ -43748,7 +43748,7 @@
       "scope": "deep_frontier_lakehouse_telemetry",
       "scope_label": "Deep Frontier Lakehouse · Identity, CPA GPC & Dark-Pattern UX",
       "title": "Inside the Shadow Ad Stack: Fake Identity IDs, Ignored Opt-Outs, and Dark Patterns",
-      "short_summary": "Across 8,635,193 network transactions (129,082 probes, keeping mobile in-app strictly separate from web), KidAdLens measured 62,617 unauthenticated person-level EIDs, 166 of 471 paired sites ignoring Colorado Privacy Act GPC opt-outs, 5,280 stacked in-app ad frames, and 304,148 offshore transactions across 47 countries.",
+      "short_summary": "Across 8,643,746 network transactions (129,414 probes, keeping mobile in-app strictly separate from web), KidAdLens measured 62,617 unauthenticated person-level EIDs, 166 of 471 paired sites ignoring Colorado Privacy Act GPC opt-outs, 5,302 stacked in-app ad frames, and 304,394 offshore transactions across 47 countries.",
       "primary_vendor": "Shadow Identity Graph (Optable/MediaWallah/UID2) · AdTech SDKs",
       "buyer_dsps": [
         "yahoo.com",
@@ -43851,11 +43851,11 @@
         }
       ],
       "key_metrics": {
-        "lakehouse_transactions": "8,635,193 across 129,082 scans",
+        "lakehouse_transactions": "8,643,746 across 129,414 scans",
         "person_level_eids": "62,617 hits (48,226 inferred mm=5)",
         "colorado_gpc_defiance": "166/471 ignored (Wilcoxon p < 1e-10)",
-        "in_app_stacked_ads": "5,280 verified frames · 3,073 close-button audits",
-        "offshore_transactions": "304,148 (3.53%) across 47 countries"
+        "in_app_stacked_ads": "5,302 verified frames · 3,075 close-button audits",
+        "offshore_transactions": "304,394 (3.53%) across 47 countries"
       },
       "card_count": 12,
       "chain_count": 1434,
