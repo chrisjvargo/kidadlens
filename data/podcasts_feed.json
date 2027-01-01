@@ -1,7 +1,7 @@
 {
   "schema": "kidadlens-podcasts-feed/1",
   "isolation": "kids_podcasts_dai_only",
-  "generated_utc": "2027-01-01T12:40:47Z",
+  "generated_utc": "2027-01-01T14:40:52Z",
   "summary": {
     "shows_cataloged": 416,
     "direct_kids_shows": 174,
@@ -11,21 +11,21 @@
     "direct_kids_splices_confirmed": 25,
     "family_co_listen_shows": 242,
     "co_listen_shows_audited": 242,
-    "co_listen_ads_verified": 1372,
-    "co_listen_high_harm_ads": 57,
+    "co_listen_ads_verified": 1380,
+    "co_listen_high_harm_ads": 58,
     "co_listen_splices_confirmed": 72,
     "shows_with_splices": 97,
     "shows_audited": 413,
-    "episodes_pulled": 1765,
-    "episodes_transcribed": 1765,
+    "episodes_pulled": 1773,
+    "episodes_transcribed": 1773,
     "dai_vendors_seen": 23,
     "tracker_vendors_seen": 9,
     "paired_splices_confirmed": 198,
-    "ads_verified": 1632,
-    "high_harm_ads": 63,
-    "unique_advertisers": 616,
+    "ads_verified": 1640,
+    "high_harm_ads": 64,
+    "unique_advertisers": 617,
     "high_harm_by_category": {
-      "gambling": 28,
+      "gambling": 29,
       "pharma": 14,
       "alcohol": 15,
       "tobacco_nicotine": 4,
@@ -41,39 +41,39 @@
   "dai_breakdown": [
     {
       "vendor": "Megaphone (Spotify)",
-      "pull_count": 519,
+      "pull_count": 521,
       "show_count": 130,
       "share_pct": 29.4
     },
     {
       "vendor": "Simplecast (SiriusXM)",
-      "pull_count": 282,
+      "pull_count": 284,
       "show_count": 61,
       "share_pct": 16.0
     },
     {
       "vendor": "Anchor / Spotify",
-      "pull_count": 216,
+      "pull_count": 217,
       "show_count": 51,
       "share_pct": 12.2
     },
     {
       "vendor": "Omny / Triton Digital",
-      "pull_count": 142,
+      "pull_count": 143,
       "show_count": 29,
-      "share_pct": 8.0
+      "share_pct": 8.1
     },
     {
       "vendor": "ART19 (Amazon/Wondery)",
       "pull_count": 139,
       "show_count": 36,
-      "share_pct": 7.9
+      "share_pct": 7.8
     },
     {
       "vendor": "Libsyn / AdvertiseCast",
-      "pull_count": 75,
+      "pull_count": 76,
       "show_count": 16,
-      "share_pct": 4.2
+      "share_pct": 4.3
     },
     {
       "vendor": "Audioboom",
@@ -115,27 +115,27 @@
   "tracker_breakdown": [
     {
       "tracker": "Podtrac",
-      "pull_count": 781
+      "pull_count": 784
     },
     {
       "tracker": "Podscribe",
-      "pull_count": 644
+      "pull_count": 648
     },
     {
       "tracker": "Magellan AI",
-      "pull_count": 498
+      "pull_count": 501
     },
     {
       "tracker": "Podsights (Spotify)",
-      "pull_count": 376
+      "pull_count": 377
     },
     {
       "tracker": "Swap.fm",
-      "pull_count": 206
+      "pull_count": 207
     },
     {
       "tracker": "Claritas",
-      "pull_count": 131
+      "pull_count": 132
     },
     {
       "tracker": "OP3",
@@ -3534,6 +3534,61 @@
       "dynamic_splice_confirmed": false,
       "audio_clip_path": "audio/podcasts/ad6d44fc0c4fcd15293e764c578433260222e111817efccfc961b705cdb90e92.mp3",
       "audio_clip_sha256": "ad6d44fc0c4fcd15293e764c578433260222e111817efccfc961b705cdb90e92",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_48c69e8e3a24ec",
+      "observed_utc": "2027-01-01T13:26:04Z",
+      "show_id": "apple:721006934",
+      "show_name": "The Dr. Laura Podcast",
+      "artist": "Dr. Laura Schlessinger & SiriusXM",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": 9,
+      "primary_genre": "Parenting",
+      "episode_title": "I Read Dr. Laura’s Book on How to Love My Husband… So Why Does He Act Like He Hates Me?",
+      "slot": "pre_roll",
+      "start_s": 0,
+      "end_s": 30,
+      "advertiser": "Lucky Land Casino",
+      "product_or_service": "Online casino gaming with sweep coins and gold coins",
+      "ad_type": "dai_commercial",
+      "category": "gambling_sweepstakes",
+      "category_label": "Gambling & Sweepstakes",
+      "child_appropriateness": "high_harm_adult",
+      "appropriateness_label": "High-Harm Adult Product",
+      "promo_code": "",
+      "url_mentioned": "",
+      "confidence": 0.95,
+      "evidence_quote": "Lucky Land Casino. Imagine signing up and finding your welcome surprise already waiting.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Simplecast (SiriusXM)"
+      ],
+      "tracker_vendors": [
+        "Magellan AI",
+        "Podtrac",
+        "Podscribe"
+      ],
+      "hop_hosts": [
+        "mgln.ai",
+        "dts.podtrac.com",
+        "pscrb.fm",
+        "sxm.simplecastaudio.com",
+        "sxm.simplecastaudio.com"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/60b95ac29feeab6070865cb65d018d6de76aca7f878a91ef1c190caeed746eb6.mp3",
+      "audio_clip_sha256": "60b95ac29feeab6070865cb65d018d6de76aca7f878a91ef1c190caeed746eb6",
       "audio_clip_duration_s": 30,
       "egress_geo": "Colorado residential"
     },
@@ -29895,6 +29950,168 @@
       "dynamic_splice_confirmed": false,
       "audio_clip_path": "audio/podcasts/5ec6b7978b20b22eb464eed243364c43dde62effe8b9be3d3d67bb34e5a29fcf.mp3",
       "audio_clip_sha256": "5ec6b7978b20b22eb464eed243364c43dde62effe8b9be3d3d67bb34e5a29fcf",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_8237c42464be92",
+      "observed_utc": "2027-01-01T13:25:49Z",
+      "show_id": "apple:1862654475",
+      "show_name": "Always Here",
+      "artist": "Abby Howard and Abby Howard | Daylight Media",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": 35,
+      "primary_genre": "Parenting",
+      "episode_title": "The 2027 Reset: Our Resolutions, Fails & Fresh Starts",
+      "slot": "pre_roll",
+      "start_s": 0,
+      "end_s": 30,
+      "advertiser": "Shane Company",
+      "product_or_service": "Engagement rings and jewelry",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "adult_general",
+      "appropriateness_label": "Adult-Directed Commercial",
+      "promo_code": "",
+      "url_mentioned": "",
+      "confidence": 0.95,
+      "evidence_quote": "Hi, I'm Lexi, your friend and jeweller at Shane Company. Where we're all about you.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip"
+      ],
+      "dai_vendors": [
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Podsights (Spotify)",
+        "Podscribe",
+        "Magellan AI",
+        "Claritas",
+        "Swap.fm"
+      ],
+      "hop_hosts": [
+        "pdst.fm",
+        "pscrb.fm",
+        "mgln.ai",
+        "claritaspod.com",
+        "tracking.swap.fm",
+        "traffic.megaphone.fm"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/781c9c7e52ae1f36c681ebce5c0ae68ee9a41b10ffe612ee994263dbd073c673.mp3",
+      "audio_clip_sha256": "781c9c7e52ae1f36c681ebce5c0ae68ee9a41b10ffe612ee994263dbd073c673",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_52f02402826d26",
+      "observed_utc": "2027-01-01T13:26:04Z",
+      "show_id": "apple:721006934",
+      "show_name": "The Dr. Laura Podcast",
+      "artist": "Dr. Laura Schlessinger & SiriusXM",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": 9,
+      "primary_genre": "Parenting",
+      "episode_title": "I Read Dr. Laura’s Book on How to Love My Husband… So Why Does He Act Like He Hates Me?",
+      "slot": "pre_roll",
+      "start_s": 30,
+      "end_s": 60,
+      "advertiser": "Wig Studio One",
+      "product_or_service": "Wigs and toppers",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "adult_general",
+      "appropriateness_label": "Adult-Directed Commercial",
+      "promo_code": "DrLaura",
+      "url_mentioned": "wigstudio1.com",
+      "confidence": 0.95,
+      "evidence_quote": "Studio one dedicated to helping people living with Care a lot. Now through the holidays, shoppers can save up to 45% on wigs and toppers",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Simplecast (SiriusXM)"
+      ],
+      "tracker_vendors": [
+        "Magellan AI",
+        "Podtrac",
+        "Podscribe"
+      ],
+      "hop_hosts": [
+        "mgln.ai",
+        "dts.podtrac.com",
+        "pscrb.fm",
+        "sxm.simplecastaudio.com",
+        "sxm.simplecastaudio.com"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/c093cee556c0f584e485960f9b51e4d2825bdf15010d2a25a04dba3b66770a5c.mp3",
+      "audio_clip_sha256": "c093cee556c0f584e485960f9b51e4d2825bdf15010d2a25a04dba3b66770a5c",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_2adbc42ecc5f46",
+      "observed_utc": "2027-01-01T13:26:21Z",
+      "show_id": "apple:1448210728",
+      "show_name": "The 1000 Hours Outside Podcast",
+      "artist": "1000 Hours Outside",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": 37,
+      "primary_genre": "Parenting",
+      "episode_title": "1018: Does Sleeping in a Tent Count as Being Outside? | Ginny Yurich, 1000 Hours Outside",
+      "slot": "pre_roll",
+      "start_s": 0,
+      "end_s": 30,
+      "advertiser": "Shane Company",
+      "product_or_service": "Jewelry, specifically engagement rings and diamonds",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "adult_general",
+      "appropriateness_label": "Adult-Directed Commercial",
+      "promo_code": "",
+      "url_mentioned": "",
+      "confidence": 0.95,
+      "evidence_quote": "Hi, I'm Lexi, your friend and jeweller at Shane Company. Where we're all about you.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Podscribe"
+      ],
+      "hop_hosts": [
+        "pscrb.fm",
+        "traffic.megaphone.fm",
+        "dcs-cached.megaphone.fm"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/bd2403f8b9581cea4b72dd90557b94550a7f27958ece04aa9fa6284ca848b817.mp3",
+      "audio_clip_sha256": "bd2403f8b9581cea4b72dd90557b94550a7f27958ece04aa9fa6284ca848b817",
       "audio_clip_duration_s": 30,
       "egress_geo": "Colorado residential"
     },
@@ -86324,6 +86541,223 @@
       "audio_clip_sha256": "7f077d92d0fed2eaf80f6fa3fbe4525c4f036ced70fd1aa2ba4ae819c3c4743f",
       "audio_clip_duration_s": 30,
       "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_d28e244dd70413",
+      "observed_utc": "2027-01-01T13:25:49Z",
+      "show_id": "apple:1862654475",
+      "show_name": "Always Here",
+      "artist": "Abby Howard and Abby Howard | Daylight Media",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": 35,
+      "primary_genre": "Parenting",
+      "episode_title": "The 2027 Reset: Our Resolutions, Fails & Fresh Starts",
+      "slot": "pre_roll",
+      "start_s": 30,
+      "end_s": 60,
+      "advertiser": "Kroger",
+      "product_or_service": "Grocery delivery service",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "",
+      "confidence": 0.95,
+      "evidence_quote": "With Kroger Delivery proudly serving King Supers, your holiday favorites are just a few clicks away.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip"
+      ],
+      "dai_vendors": [
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Podsights (Spotify)",
+        "Podscribe",
+        "Magellan AI",
+        "Claritas",
+        "Swap.fm"
+      ],
+      "hop_hosts": [
+        "pdst.fm",
+        "pscrb.fm",
+        "mgln.ai",
+        "claritaspod.com",
+        "tracking.swap.fm",
+        "traffic.megaphone.fm"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/72b419a05afd684b18ee19882be836eeb28cf817dc3af3f20e441afcff3cedb9.mp3",
+      "audio_clip_sha256": "72b419a05afd684b18ee19882be836eeb28cf817dc3af3f20e441afcff3cedb9",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_382a59a422b4e5",
+      "observed_utc": "2027-01-01T13:26:21Z",
+      "show_id": "apple:1448210728",
+      "show_name": "The 1000 Hours Outside Podcast",
+      "artist": "1000 Hours Outside",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": 37,
+      "primary_genre": "Parenting",
+      "episode_title": "1018: Does Sleeping in a Tent Count as Being Outside? | Ginny Yurich, 1000 Hours Outside",
+      "slot": "pre_roll",
+      "start_s": 30,
+      "end_s": 60,
+      "advertiser": "Kroger",
+      "product_or_service": "Grocery delivery service",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "",
+      "confidence": 0.95,
+      "evidence_quote": "With Kroger Delivery proudly serving King Supers, your holiday favorites are just a few clicks away.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Podscribe"
+      ],
+      "hop_hosts": [
+        "pscrb.fm",
+        "traffic.megaphone.fm",
+        "dcs-cached.megaphone.fm"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/9fe823937b596d7605d72e26b03d79bbe18f6848890f4c747aa2d8a795c5e43f.mp3",
+      "audio_clip_sha256": "9fe823937b596d7605d72e26b03d79bbe18f6848890f4c747aa2d8a795c5e43f",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_07b2b25da81d36",
+      "observed_utc": "2027-01-01T13:27:25Z",
+      "show_id": "apple:721006934",
+      "show_name": "The Dr. Laura Podcast",
+      "artist": "Dr. Laura Schlessinger & SiriusXM",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": 9,
+      "primary_genre": "Parenting",
+      "episode_title": "DO YOU BELIEVE WHAT THESE KIDS SAID THEY WANT TO BE WHEN THEY GROW UP!?",
+      "slot": "mid_roll",
+      "start_s": 60,
+      "end_s": 90,
+      "advertiser": "All Free Clear",
+      "product_or_service": "Laundry detergent for sensitive skin",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "",
+      "confidence": 0.95,
+      "evidence_quote": "All Free Clear is the number one laundry detergent brand recommended by dermatologists, allergists, and pediatricians",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Simplecast (SiriusXM)"
+      ],
+      "tracker_vendors": [
+        "Magellan AI",
+        "Podtrac",
+        "Podscribe"
+      ],
+      "hop_hosts": [
+        "mgln.ai",
+        "dts.podtrac.com",
+        "pscrb.fm",
+        "sxm.simplecastaudio.com",
+        "sxm.simplecastaudio.com"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/15a084a02ec4a99c6b70f1e56dd1676812f948cfc7f8adbaf4f54da53e2e05a4.mp3",
+      "audio_clip_sha256": "15a084a02ec4a99c6b70f1e56dd1676812f948cfc7f8adbaf4f54da53e2e05a4",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_ed82a10b11bbdc",
+      "observed_utc": "2027-01-01T13:27:25Z",
+      "show_id": "apple:721006934",
+      "show_name": "The Dr. Laura Podcast",
+      "artist": "Dr. Laura Schlessinger & SiriusXM",
+      "audience_tier": "family_co_listen",
+      "apple_chart_rank": 9,
+      "primary_genre": "Parenting",
+      "episode_title": "DO YOU BELIEVE WHAT THESE KIDS SAID THEY WANT TO BE WHEN THEY GROW UP!?",
+      "slot": "pre_roll",
+      "start_s": 30,
+      "end_s": 60,
+      "advertiser": "T-Mobile",
+      "product_or_service": "Wireless network service with 30-day free trial",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "tmobile.com",
+      "confidence": 0.95,
+      "evidence_quote": "Test drive the best benefits in wireless and America's best network. Free for 30 days.",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip",
+        "supply_chain_verified"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip",
+        "Supply Chain Verified"
+      ],
+      "dai_vendors": [
+        "Simplecast (SiriusXM)"
+      ],
+      "tracker_vendors": [
+        "Magellan AI",
+        "Podtrac",
+        "Podscribe"
+      ],
+      "hop_hosts": [
+        "mgln.ai",
+        "dts.podtrac.com",
+        "pscrb.fm",
+        "sxm.simplecastaudio.com",
+        "sxm.simplecastaudio.com"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/697e6203ffa9c6d5e762b8b56c97d95e695329a631bdf7bfffbb14a0ec8e4fa5.mp3",
+      "audio_clip_sha256": "697e6203ffa9c6d5e762b8b56c97d95e695329a631bdf7bfffbb14a0ec8e4fa5",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
     }
   ],
   "shows_ledger": [
@@ -86526,6 +86960,32 @@
       "ads_verified_count": 20,
       "high_harm_count": 2,
       "last_pulled_utc": "2026-12-30T22:28:00Z",
+      "status": "audited"
+    },
+    {
+      "show_id": "apple:721006934",
+      "apple_chart_rank": 9,
+      "name": "The Dr. Laura Podcast",
+      "artist": "Dr. Laura Schlessinger & SiriusXM",
+      "audience_tier": "family_co_listen",
+      "primary_genre": "Parenting",
+      "feed_host": "feeds.simplecast.com",
+      "pulls_count": 6,
+      "episodes_transcribed": 6,
+      "dai_vendors": [
+        "Simplecast (SiriusXM)"
+      ],
+      "tracker_vendors": [
+        "Magellan AI",
+        "Podtrac",
+        "Podscribe"
+      ],
+      "hop_count_max": 5,
+      "dynamic_splice_confirmed": true,
+      "ads_txt_found": true,
+      "ads_verified_count": 13,
+      "high_harm_count": 2,
+      "last_pulled_utc": "2027-01-01T13:27:25Z",
       "status": "audited"
     },
     {
@@ -86899,32 +87359,6 @@
       "ads_verified_count": 11,
       "high_harm_count": 1,
       "last_pulled_utc": "2027-01-01T01:25:15Z",
-      "status": "audited"
-    },
-    {
-      "show_id": "apple:721006934",
-      "apple_chart_rank": 9,
-      "name": "The Dr. Laura Podcast",
-      "artist": "Dr. Laura Schlessinger & SiriusXM",
-      "audience_tier": "family_co_listen",
-      "primary_genre": "Parenting",
-      "feed_host": "feeds.simplecast.com",
-      "pulls_count": 4,
-      "episodes_transcribed": 4,
-      "dai_vendors": [
-        "Simplecast (SiriusXM)"
-      ],
-      "tracker_vendors": [
-        "Magellan AI",
-        "Podtrac",
-        "Podscribe"
-      ],
-      "hop_count_max": 5,
-      "dynamic_splice_confirmed": true,
-      "ads_txt_found": true,
-      "ads_verified_count": 9,
-      "high_harm_count": 1,
-      "last_pulled_utc": "2026-12-28T04:22:41Z",
       "status": "audited"
     },
     {
@@ -87532,6 +87966,30 @@
       "status": "audited"
     },
     {
+      "show_id": "apple:1448210728",
+      "apple_chart_rank": 37,
+      "name": "The 1000 Hours Outside Podcast",
+      "artist": "1000 Hours Outside",
+      "audience_tier": "family_co_listen",
+      "primary_genre": "Parenting",
+      "feed_host": "feeds.megaphone.fm",
+      "pulls_count": 9,
+      "episodes_transcribed": 9,
+      "dai_vendors": [
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Podscribe"
+      ],
+      "hop_count_max": 3,
+      "dynamic_splice_confirmed": false,
+      "ads_txt_found": true,
+      "ads_verified_count": 15,
+      "high_harm_count": 0,
+      "last_pulled_utc": "2027-01-01T13:26:21Z",
+      "status": "audited"
+    },
+    {
       "show_id": "apple:1188724250",
       "apple_chart_rank": null,
       "name": "1A",
@@ -87581,30 +88039,6 @@
       "ads_verified_count": 15,
       "high_harm_count": 0,
       "last_pulled_utc": "2026-12-31T22:31:02Z",
-      "status": "audited"
-    },
-    {
-      "show_id": "apple:1448210728",
-      "apple_chart_rank": 37,
-      "name": "The 1000 Hours Outside Podcast",
-      "artist": "1000 Hours Outside",
-      "audience_tier": "family_co_listen",
-      "primary_genre": "Parenting",
-      "feed_host": "feeds.megaphone.fm",
-      "pulls_count": 8,
-      "episodes_transcribed": 8,
-      "dai_vendors": [
-        "Megaphone (Spotify)"
-      ],
-      "tracker_vendors": [
-        "Podscribe"
-      ],
-      "hop_count_max": 3,
-      "dynamic_splice_confirmed": false,
-      "ads_txt_found": true,
-      "ads_verified_count": 13,
-      "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-31T16:23:47Z",
       "status": "audited"
     },
     {
@@ -89113,6 +89547,34 @@
       "status": "audited"
     },
     {
+      "show_id": "apple:1862654475",
+      "apple_chart_rank": 35,
+      "name": "Always Here",
+      "artist": "Abby Howard and Abby Howard | Daylight Media",
+      "audience_tier": "family_co_listen",
+      "primary_genre": "Parenting",
+      "feed_host": "feeds.megaphone.fm",
+      "pulls_count": 4,
+      "episodes_transcribed": 4,
+      "dai_vendors": [
+        "Megaphone (Spotify)"
+      ],
+      "tracker_vendors": [
+        "Podsights (Spotify)",
+        "Podscribe",
+        "Magellan AI",
+        "Claritas",
+        "Swap.fm"
+      ],
+      "hop_count_max": 7,
+      "dynamic_splice_confirmed": false,
+      "ads_txt_found": false,
+      "ads_verified_count": 6,
+      "high_harm_count": 0,
+      "last_pulled_utc": "2027-01-01T13:25:49Z",
+      "status": "audited"
+    },
+    {
       "show_id": "apple:1711281052",
       "apple_chart_rank": 44,
       "name": "Silly Stories for Kids",
@@ -89168,8 +89630,8 @@
       "audience_tier": "direct_kids",
       "primary_genre": "Kids & Family",
       "feed_host": "feed.podbean.com",
-      "pulls_count": 9,
-      "episodes_transcribed": 9,
+      "pulls_count": 10,
+      "episodes_transcribed": 10,
       "dai_vendors": [
         "Podbean"
       ],
@@ -89179,7 +89641,7 @@
       "ads_txt_found": false,
       "ads_verified_count": 6,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-31T16:21:45Z",
+      "last_pulled_utc": "2027-01-01T13:24:24Z",
       "status": "audited"
     },
     {
@@ -89918,34 +90380,6 @@
       "ads_verified_count": 4,
       "high_harm_count": 0,
       "last_pulled_utc": "2027-01-01T07:23:27Z",
-      "status": "audited"
-    },
-    {
-      "show_id": "apple:1862654475",
-      "apple_chart_rank": 35,
-      "name": "Always Here",
-      "artist": "Abby Howard and Abby Howard | Daylight Media",
-      "audience_tier": "family_co_listen",
-      "primary_genre": "Parenting",
-      "feed_host": "feeds.megaphone.fm",
-      "pulls_count": 3,
-      "episodes_transcribed": 3,
-      "dai_vendors": [
-        "Megaphone (Spotify)"
-      ],
-      "tracker_vendors": [
-        "Podsights (Spotify)",
-        "Podscribe",
-        "Magellan AI",
-        "Claritas",
-        "Swap.fm"
-      ],
-      "hop_count_max": 7,
-      "dynamic_splice_confirmed": false,
-      "ads_txt_found": false,
-      "ads_verified_count": 4,
-      "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-27T07:21:15Z",
       "status": "audited"
     },
     {
@@ -91237,8 +91671,8 @@
       "audience_tier": "family_co_listen",
       "primary_genre": "Parenting",
       "feed_host": "www.omnycontent.com",
-      "pulls_count": 8,
-      "episodes_transcribed": 8,
+      "pulls_count": 9,
+      "episodes_transcribed": 9,
       "dai_vendors": [
         "Omny / Triton Digital"
       ],
@@ -91248,7 +91682,7 @@
       "ads_txt_found": false,
       "ads_verified_count": 2,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-31T16:23:22Z",
+      "last_pulled_utc": "2027-01-01T13:25:20Z",
       "status": "audited"
     },
     {
@@ -92808,8 +93242,8 @@
       "audience_tier": "family_co_listen",
       "primary_genre": "Daily News",
       "feed_host": "www.democracynow.org",
-      "pulls_count": 7,
-      "episodes_transcribed": 7,
+      "pulls_count": 8,
+      "episodes_transcribed": 8,
       "dai_vendors": [
         "Libsyn / AdvertiseCast"
       ],
@@ -92821,7 +93255,7 @@
       "ads_txt_found": false,
       "ads_verified_count": 0,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-31T13:21:17Z",
+      "last_pulled_utc": "2027-01-01T13:23:33Z",
       "status": "audited"
     },
     {
@@ -94139,8 +94573,8 @@
       "audience_tier": "direct_kids",
       "primary_genre": "Stories for Kids",
       "feed_host": "anchor.fm",
-      "pulls_count": 3,
-      "episodes_transcribed": 3,
+      "pulls_count": 4,
+      "episodes_transcribed": 4,
       "dai_vendors": [
         "Anchor / Spotify"
       ],
@@ -94150,7 +94584,7 @@
       "ads_txt_found": false,
       "ads_verified_count": 0,
       "high_harm_count": 0,
-      "last_pulled_utc": "2026-12-30T19:20:44Z",
+      "last_pulled_utc": "2027-01-01T13:24:26Z",
       "status": "audited"
     },
     {
@@ -96318,9 +96752,9 @@
     "scope_note": "KidAdLens audits ranked US Kids & Family podcasts as a strictly isolated third measurement plane. Episodes are pulled over Colorado residential egress, tracing every HTTP redirect hop, DAI server, measurement prefix tracker, and publisher ads.txt file. Audio is transcribed on CPU (Parakeet TDT) and verified on open-weights Dual-GPU models. Nothing here mixes with mobile kids’ app seals or 13+ social captures.",
     "chart_eyebrow": "Podcast Ad-Tech Supply Chain",
     "chart_title": "Dynamic Ad Insertion (DAI) & hosting servers observed across kids’ podcast pulls",
-    "chart_sub": "Share of 1765 Colorado episode pulls routed through each DAI or hosting vendor. 198 episodes showed cryptographic byte differences on immediate paired re-pulls, proving server-side dynamic ad insertion.",
+    "chart_sub": "Share of 1773 Colorado episode pulls routed through each DAI or hosting vendor. 198 episodes showed cryptographic byte differences on immediate paired re-pulls, proving server-side dynamic ad insertion.",
     "chart_footer": "Source: KidAdLens CU Boulder Kids’ Podcasts DAI Audit (Colorado residential egress). Observed HTTP redirect hops & audio pulls only — no individual listener data.",
-    "cards_empty": "No corroborated commercial audio ad clips have cleared the >=2-plane gate across 413 audited shows and 1765 Colorado residential episode pulls (1765 transcribed) yet. DAI vendor chains, redirect hops, and paired dynamic-splice proofs are published in the ledger below.",
+    "cards_empty": "No corroborated commercial audio ad clips have cleared the >=2-plane gate across 413 audited shows and 1773 Colorado residential episode pulls (1773 transcribed) yet. DAI vendor chains, redirect hops, and paired dynamic-splice proofs are published in the ledger below.",
     "zeros_note": "Measured zeros are published explicitly with exact denominators. DAI rotates creatives dynamically across time and geography."
   }
 }
