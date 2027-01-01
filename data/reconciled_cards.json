@@ -16593,6 +16593,102 @@
       },
       "apps": [
         {
+          "app_title": "Obby Escape Keyboard Parkour",
+          "icon": "img/apps/store1k/android__com.escape.tsunami.obby.running.webp",
+          "platform": "android",
+          "publisher": "Null Talisman Studios",
+          "receipt_file": "android_com.escape.tsunami.obby.running.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.escape.tsunami.obby.running",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
+      "brand": "My Vegas Slots",
+      "buyer_dsp": "moloco.com",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_19d8ba745f0c",
+      "category_id": "A2_casino_gaming",
+      "category_label": "Online Casino",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "moloco.com",
+        "cpm_usd": 0.015,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "moloco.com"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + moloco.com",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "21+",
+        "category_id": "A2_casino_gaming",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "online_casino",
+        "type_label": "Online Casino"
+      },
+      "headline": "My Vegas Slots (21+ Online Casino) in Obby Escape Keyboard Parkour",
+      "image_path": "img/creatives/19d8ba745f0c51bff9fe595cef691f81a790387b77ff0cb6168ec76971485529.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 1.2,
+        "height": 250,
+        "shape": "square",
+        "width": 300
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 0.015,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "My Vegas Slots",
+      "sha256": "19d8ba745f0c51bff9fe595cef691f81a790387b77ff0cb6168ec76971485529",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "inter",
+        "ad_unit_id": "be04b9a3467214db",
+        "cdn_host": "cdn-f.adsmoloco.com",
+        "creative_id": "ybxEDJDMB8lB3jQW:a:h1ZlgqA0BaF49t2S",
+        "creative_sha256": "19d8ba745f0c51bff9fe595cef691f81a790387b77ff0cb6168ec76971485529",
+        "dsp_id": "111434",
+        "network_name": "APPLOVIN_EXCHANGE",
+        "reproduced_utc": "2027-01-01T17:54:59Z",
+        "response_sha256": "af8ba6ea7c2bc1c67e9a8989818930c3a09b49477e736cea1e00bfa11caf5006",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Obby Escape Keyboard Parkour ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for My Vegas Slots.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Obby Escape Keyboard Parkour (Null Talisman Studios; AppLovin SDK v13) · Advertiser: My Vegas Slots",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won My Vegas Slots (~$0.01 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "playstudios.com",
+      "advertiser": {
+        "brand": "My Vegas Slots",
+        "domain": "playstudios.com",
+        "raw_brand": "My Vegas Slots",
+        "subtitle": null
+      },
+      "apps": [
+        {
           "app_title": "BrainGain - Brain Training",
           "icon": "img/apps/store1k/android__brain.training.games.puzzle.iq.test.logic.memory.webp",
           "platform": "android",
@@ -17287,6 +17383,102 @@
       "whats_broken": "BrainGain - Brain Training ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for My Vegas Slots.",
       "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: BrainGain - Brain Training (AIBY Inc.; AppLovin SDK v13) · Advertiser: My Vegas Slots",
       "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won My Vegas Slots (~$0.78 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "playstudios.com",
+      "advertiser": {
+        "brand": "My Vegas Slots",
+        "domain": "playstudios.com",
+        "raw_brand": "My Vegas Slots",
+        "subtitle": null
+      },
+      "apps": [
+        {
+          "app_title": "Obby Escape Keyboard Parkour",
+          "icon": "img/apps/store1k/android__com.escape.tsunami.obby.running.webp",
+          "platform": "android",
+          "publisher": "Null Talisman Studios",
+          "receipt_file": "android_com.escape.tsunami.obby.running.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.escape.tsunami.obby.running",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
+      "brand": "My Vegas Slots",
+      "buyer_dsp": "moloco.com",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_8bb4a875a2e0",
+      "category_id": "A2_casino_gaming",
+      "category_label": "Online Casino",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "moloco.com",
+        "cpm_usd": 0.015,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "moloco.com"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + moloco.com",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "21+",
+        "category_id": "A2_casino_gaming",
+        "domain_id": "gambling",
+        "domain_label": "Gambling & Casinos",
+        "domain_short_label": "Gambling",
+        "severity": "critical",
+        "tone": "crimson",
+        "type_id": "online_casino",
+        "type_label": "Online Casino"
+      },
+      "headline": "My Vegas Slots (21+ Online Casino) in Obby Escape Keyboard Parkour",
+      "image_path": "img/creatives/8bb4a875a2e0acf53925caac38ebd86b77bfda278120f907369b4f3695de494e.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 1.2,
+        "height": 500,
+        "shape": "square",
+        "width": 600
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 0.015,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "My Vegas Slots",
+      "sha256": "8bb4a875a2e0acf53925caac38ebd86b77bfda278120f907369b4f3695de494e",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "inter",
+        "ad_unit_id": "be04b9a3467214db",
+        "cdn_host": "cdn-f.adsmoloco.com",
+        "creative_id": "ybxEDJDMB8lB3jQW:a:h1ZlgqA0BaF49t2S",
+        "creative_sha256": "8bb4a875a2e0acf53925caac38ebd86b77bfda278120f907369b4f3695de494e",
+        "dsp_id": "111434",
+        "network_name": "APPLOVIN_EXCHANGE",
+        "reproduced_utc": "2027-01-01T17:55:02Z",
+        "response_sha256": "af8ba6ea7c2bc1c67e9a8989818930c3a09b49477e736cea1e00bfa11caf5006",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Obby Escape Keyboard Parkour ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for My Vegas Slots.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Obby Escape Keyboard Parkour (Null Talisman Studios; AppLovin SDK v13) · Advertiser: My Vegas Slots",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won My Vegas Slots (~$0.01 CPM)."
     },
     {
       "ad_network": "AppLovin Exchange",
@@ -74705,21 +74897,21 @@
       "why_it_happened": "Decrypted traffic shows Subway Surfers, City Firefighter Heroes 3D, and 2 more routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
     }
   ],
-  "generated_utc": "2027-01-01T18:34:05Z",
+  "generated_utc": "2027-01-01T20:29:02Z",
   "policy": "verify_it_or_out_byte_for_byte",
   "schema": "kidadlens-reconciled-public-cards/2",
   "summary": {
     "distinct_apps_affected": 81,
-    "newly_caught_stage2_cards": 548,
-    "programmatic_byte_verified_cards": 551,
+    "newly_caught_stage2_cards": 550,
+    "programmatic_byte_verified_cards": 553,
     "quarantined_unverified_cards": 91,
-    "total_published_cards": 627,
+    "total_published_cards": 629,
     "virtualized_in_game_cards": 76
   },
   "taxonomy": {
     "harm_domains": [
       {
-        "count": 406,
+        "count": 408,
         "id": "gambling",
         "label": "Gambling & Casinos",
         "short_label": "Gambling",
@@ -74756,7 +74948,7 @@
     ],
     "known_issues": [
       {
-        "count": 551,
+        "count": 553,
         "id": "KI-001",
         "label": "SDK v13 removed child switch",
         "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
