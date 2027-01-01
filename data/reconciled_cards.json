@@ -54092,6 +54092,198 @@
       "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, Verve (verve.com) won Zeta (~$0.02 CPM)."
     },
     {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "zeta-ai.io",
+      "advertiser": {
+        "brand": "Zeta",
+        "domain": "zeta-ai.io",
+        "raw_brand": "Zeta",
+        "subtitle": "Sexualized AI-character chat"
+      },
+      "apps": [
+        {
+          "app_title": "Obby Escape Keyboard Parkour",
+          "icon": "img/apps/store1k/android__com.escape.tsunami.obby.running.webp",
+          "platform": "android",
+          "publisher": "Null Talisman Studios",
+          "receipt_file": "android_com.escape.tsunami.obby.running.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.escape.tsunami.obby.running",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
+      "brand": "Zeta",
+      "buyer_dsp": "moloco.com",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_d8bd56dc4982",
+      "category_id": "A6_adult_obscene",
+      "category_label": "Adult AI Chat",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "moloco.com",
+        "cpm_usd": 0.0083,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "moloco.com"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + moloco.com",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "17+",
+        "category_id": "A6_adult_obscene",
+        "domain_id": "mature",
+        "domain_label": "Adult & Mature",
+        "domain_short_label": "Adult & Mature",
+        "severity": "critical",
+        "tone": "plum",
+        "type_id": "adult_ai_chat",
+        "type_label": "Adult AI Chat"
+      },
+      "headline": "Zeta (17+ Adult AI Chat) in Obby Escape Keyboard Parkour",
+      "image_path": "img/creatives/d8bd56dc49826296082c3371101751126fd57edcefb19a4fcbb88d77fb4d278d.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 1.2,
+        "height": 250,
+        "shape": "square",
+        "width": 300
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 0.0083,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Zeta",
+      "sha256": "d8bd56dc49826296082c3371101751126fd57edcefb19a4fcbb88d77fb4d278d",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "inter",
+        "ad_unit_id": "be04b9a3467214db",
+        "cdn_host": "cdn-f.adsmoloco.com",
+        "creative_id": "Pf8FREuVXApyalCB:a:Bud0TywFONf6vB7c",
+        "creative_sha256": "d8bd56dc49826296082c3371101751126fd57edcefb19a4fcbb88d77fb4d278d",
+        "dsp_id": "111434",
+        "network_name": "APPLOVIN_EXCHANGE",
+        "reproduced_utc": "2027-01-01T17:54:58Z",
+        "response_sha256": "02e8219acec0805be7671f06134d4823fd5b689b264c4a44da24fbae524a631d",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Obby Escape Keyboard Parkour ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Zeta.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Obby Escape Keyboard Parkour (Null Talisman Studios; AppLovin SDK v13) · Advertiser: Zeta",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Zeta (~$0.01 CPM)."
+    },
+    {
+      "ad_network": "AppLovin Exchange",
+      "adomain": "zeta-ai.io",
+      "advertiser": {
+        "brand": "Zeta",
+        "domain": "zeta-ai.io",
+        "raw_brand": "Zeta",
+        "subtitle": "Sexualized AI-character chat"
+      },
+      "apps": [
+        {
+          "app_title": "Obby Escape Keyboard Parkour",
+          "icon": "img/apps/store1k/android__com.escape.tsunami.obby.running.webp",
+          "platform": "android",
+          "publisher": "Null Talisman Studios",
+          "receipt_file": "android_com.escape.tsunami.obby.running.json",
+          "store_age_rating": "Everyone",
+          "store_id": "com.escape.tsunami.obby.running",
+          "verified_chains": 25
+        }
+      ],
+      "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
+      "brand": "Zeta",
+      "buyer_dsp": "moloco.com",
+      "byte_verified": true,
+      "capture_channel": "programmatic_byte_verified",
+      "card_id": "prog_cc20ba1a548d",
+      "category_id": "A6_adult_obscene",
+      "category_label": "Adult AI Chat",
+      "coppa_fault_class": "ignored_by_exchange_dsp",
+      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
+      "delivery": {
+        "buyer_dsp": "moloco.com",
+        "cpm_usd": 0.0083,
+        "exchange": "AppLovin Exchange",
+        "exchange_short": "AppLovin",
+        "mediation": "AppLovin MAX v13",
+        "route_tokens": [
+          "MAX v13",
+          "AppLovin",
+          "moloco.com"
+        ]
+      },
+      "failure": {
+        "code": "SDK_SWITCH_REMOVED",
+        "fault_class": "ignored_by_exchange_dsp",
+        "known_issue_id": "KI-001",
+        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+        "responsible_short": "AppLovin + moloco.com",
+        "short_label": "SDK v13 removed child switch",
+        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+        "wire_fact": "aru omitted · code 2061 bypassed"
+      },
+      "harm": {
+        "age_gate": "17+",
+        "category_id": "A6_adult_obscene",
+        "domain_id": "mature",
+        "domain_label": "Adult & Mature",
+        "domain_short_label": "Adult & Mature",
+        "severity": "critical",
+        "tone": "plum",
+        "type_id": "adult_ai_chat",
+        "type_label": "Adult AI Chat"
+      },
+      "headline": "Zeta (17+ Adult AI Chat) in Obby Escape Keyboard Parkour",
+      "image_path": "img/creatives/cc20ba1a548d8a64b1ba4887dbc4711862b95318ddf967244974e1e3ce465b4a.jpg",
+      "known_issue_id": "KI-001",
+      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
+      "media": {
+        "aspect_ratio": 1.2,
+        "height": 500,
+        "shape": "square",
+        "width": 600
+      },
+      "newly_caught_stage2": true,
+      "observed_cpm_usd": 0.0083,
+      "provenance_label": "Verified Scale Match",
+      "raw_brand": "Zeta",
+      "sha256": "cc20ba1a548d8a64b1ba4887dbc4711862b95318ddf967244974e1e3ce465b4a",
+      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
+      "technical_proof": {
+        "ad_format": "inter",
+        "ad_unit_id": "be04b9a3467214db",
+        "cdn_host": "cdn-f.adsmoloco.com",
+        "creative_id": "Pf8FREuVXApyalCB:a:Bud0TywFONf6vB7c",
+        "creative_sha256": "cc20ba1a548d8a64b1ba4887dbc4711862b95318ddf967244974e1e3ce465b4a",
+        "dsp_id": "111434",
+        "network_name": "APPLOVIN_EXCHANGE",
+        "reproduced_utc": "2027-01-01T17:54:58Z",
+        "response_sha256": "02e8219acec0805be7671f06134d4823fd5b689b264c4a44da24fbae524a631d",
+        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
+      },
+      "whats_broken": "Obby Escape Keyboard Parkour ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for Zeta.",
+      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Obby Escape Keyboard Parkour (Null Talisman Studios; AppLovin SDK v13) · Advertiser: Zeta",
+      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won Zeta (~$0.01 CPM)."
+    },
+    {
       "ad_network": "Google",
       "advertiser": {
         "brand": "Major Clout",
@@ -74513,15 +74705,15 @@
       "why_it_happened": "Decrypted traffic shows Subway Surfers, City Firefighter Heroes 3D, and 2 more routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
     }
   ],
-  "generated_utc": "2027-01-01T16:28:42Z",
+  "generated_utc": "2027-01-01T18:34:05Z",
   "policy": "verify_it_or_out_byte_for_byte",
   "schema": "kidadlens-reconciled-public-cards/2",
   "summary": {
     "distinct_apps_affected": 81,
-    "newly_caught_stage2_cards": 546,
-    "programmatic_byte_verified_cards": 549,
+    "newly_caught_stage2_cards": 548,
+    "programmatic_byte_verified_cards": 551,
     "quarantined_unverified_cards": 91,
-    "total_published_cards": 625,
+    "total_published_cards": 627,
     "virtualized_in_game_cards": 76
   },
   "taxonomy": {
@@ -74548,7 +74740,7 @@
         "tone": "amber"
       },
       {
-        "count": 24,
+        "count": 26,
         "id": "mature",
         "label": "Adult & Mature",
         "short_label": "Adult & Mature",
@@ -74564,7 +74756,7 @@
     ],
     "known_issues": [
       {
-        "count": 549,
+        "count": 551,
         "id": "KI-001",
         "label": "SDK v13 removed child switch",
         "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"
