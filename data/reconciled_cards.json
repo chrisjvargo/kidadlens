@@ -14739,102 +14739,6 @@
       "ad_network": "AppLovin Exchange",
       "adomain": "modo.us",
       "advertiser": {
-        "brand": "MGM Casino",
-        "domain": "modo.us",
-        "raw_brand": "MGM Casino",
-        "subtitle": null
-      },
-      "apps": [
-        {
-          "app_title": "Smash Fest!",
-          "icon": "img/apps/store1k/ios__com.flow.cannon-ball.webp",
-          "platform": "ios",
-          "publisher": "Flow Studio",
-          "receipt_file": "ios_com.flow.cannon-ball.json",
-          "store_age_rating": "4+",
-          "store_id": "com.flow.cannon-ball",
-          "verified_chains": 16
-        }
-      ],
-      "blame_owner": "AppLovin Exchange & moloco.com (shared with SDK v13 app)",
-      "brand": "MGM Casino",
-      "buyer_dsp": "moloco.com",
-      "byte_verified": true,
-      "capture_channel": "programmatic_byte_verified",
-      "card_id": "prog_fcbaa2f127f2",
-      "category_id": "A2_casino_gaming",
-      "category_label": "Online Casino",
-      "coppa_fault_class": "ignored_by_exchange_dsp",
-      "coppa_signal_badge": "Broken Safety Switch (SDK v13)",
-      "delivery": {
-        "buyer_dsp": "moloco.com",
-        "cpm_usd": 0.8047,
-        "exchange": "AppLovin Exchange",
-        "exchange_short": "AppLovin",
-        "mediation": "AppLovin MAX v13",
-        "route_tokens": [
-          "MAX v13",
-          "AppLovin",
-          "moloco.com"
-        ]
-      },
-      "failure": {
-        "code": "SDK_SWITCH_REMOVED",
-        "fault_class": "ignored_by_exchange_dsp",
-        "known_issue_id": "KI-001",
-        "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
-        "responsible_short": "AppLovin + moloco.com",
-        "short_label": "SDK v13 removed child switch",
-        "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
-        "wire_fact": "aru omitted · code 2061 bypassed"
-      },
-      "harm": {
-        "age_gate": "21+",
-        "category_id": "A2_casino_gaming",
-        "domain_id": "gambling",
-        "domain_label": "Gambling & Casinos",
-        "domain_short_label": "Gambling",
-        "severity": "critical",
-        "tone": "crimson",
-        "type_id": "online_casino",
-        "type_label": "Online Casino"
-      },
-      "headline": "MGM Casino (21+ Online Casino) in Smash Fest!",
-      "image_path": "img/creatives/fcbaa2f127f28ccd223730b7ed5aaf31e2c3cd7e99b10ff9f9643fe868871c7d.jpg",
-      "known_issue_id": "KI-001",
-      "known_issue_label": "Known Issue #1 · AppLovin SDK v13 Safety-Switch Trap",
-      "media": {
-        "aspect_ratio": 6.4,
-        "height": 50,
-        "shape": "banner",
-        "width": 320
-      },
-      "newly_caught_stage2": true,
-      "observed_cpm_usd": 0.8047,
-      "provenance_label": "Verified Scale Match",
-      "raw_brand": "MGM Casino",
-      "sha256": "fcbaa2f127f28ccd223730b7ed5aaf31e2c3cd7e99b10ff9f9643fe868871c7d",
-      "story_slug": "story-001-applovin-exchange-open-auction-kids-apps",
-      "technical_proof": {
-        "ad_format": "inter",
-        "ad_unit_id": "dedbcf920b0a69bf",
-        "cdn_host": "cdn-f.adsmoloco.com",
-        "creative_id": "h5OpTzQzpLk5DmM7:i:rwNfWNZnMdbuY33q",
-        "creative_sha256": "fcbaa2f127f28ccd223730b7ed5aaf31e2c3cd7e99b10ff9f9643fe868871c7d",
-        "dsp_id": "111434",
-        "network_name": "APPLOVIN_EXCHANGE",
-        "reproduced_utc": "2026-12-16T10:16:28Z",
-        "response_sha256": "e55019cd49aa3b7d170368f8e95f6664268a4e8155b53b916f9d3b0244ca059b",
-        "verification_method": "Live Stage 2 byte-verified AppLovin MAX stimulation (ms.applovin.com/1.0/mediate)"
-      },
-      "whats_broken": "Smash Fest! ships AppLovin SDK v13 (which removed the child-flag switch) while AppLovin Exchange runs zero App Store age-rating checks and let moloco.com buy the slot for MGM Casino.",
-      "who_is_responsible": "Primary Blame: AppLovin Exchange & moloco.com · Host App: Smash Fest! (Flow Studio; AppLovin SDK v13) · Advertiser: MGM Casino",
-      "why_it_happened": "Across 304 controlled tests, AppLovin blocked 100% of fills (0/117) when aru=true arrived, admitting its exchange “does not follow age rules” (code 2061). With SDK v13 omitting aru, moloco.com won MGM Casino (~$0.80 CPM)."
-    },
-    {
-      "ad_network": "AppLovin Exchange",
-      "adomain": "modo.us",
-      "advertiser": {
         "brand": "Modo Casino",
         "domain": "modo.us",
         "raw_brand": "Modo Casino",
@@ -74897,21 +74801,21 @@
       "why_it_happened": "Decrypted traffic shows Subway Surfers, City Firefighter Heroes 3D, and 2 more routes unverified-age profiles onto its adult LevelPlay key with coppa=false and persistent tracking IDs, while Unity LevelPlay labeled 70/70 controlled child-flagged probes “NON COPPA - Targeted Ads”."
     }
   ],
-  "generated_utc": "2027-01-01T20:29:02Z",
+  "generated_utc": "2027-01-01T22:28:26Z",
   "policy": "verify_it_or_out_byte_for_byte",
   "schema": "kidadlens-reconciled-public-cards/2",
   "summary": {
     "distinct_apps_affected": 81,
-    "newly_caught_stage2_cards": 550,
-    "programmatic_byte_verified_cards": 553,
+    "newly_caught_stage2_cards": 549,
+    "programmatic_byte_verified_cards": 552,
     "quarantined_unverified_cards": 91,
-    "total_published_cards": 629,
+    "total_published_cards": 628,
     "virtualized_in_game_cards": 76
   },
   "taxonomy": {
     "harm_domains": [
       {
-        "count": 408,
+        "count": 407,
         "id": "gambling",
         "label": "Gambling & Casinos",
         "short_label": "Gambling",
@@ -74948,7 +74852,7 @@
     ],
     "known_issues": [
       {
-        "count": 553,
+        "count": 552,
         "id": "KI-001",
         "label": "SDK v13 removed child switch",
         "story_slug": "story-001-applovin-exchange-open-auction-kids-apps"

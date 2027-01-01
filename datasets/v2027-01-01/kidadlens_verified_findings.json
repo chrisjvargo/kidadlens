@@ -1,11 +1,11 @@
 {
   "schema": "kidadlens-public-dataset/kidadlens_verified_findings/1",
-  "generated_utc": "2027-01-01T20:49:41Z",
+  "generated_utc": "2027-01-01T22:51:43Z",
   "privacy_boundary": "No individual impression data are released. Like Pew Research Center's public-use files, KidAdLens withholds raw impression logs, device traces, and personally identifiable records—publishing only verified aggregate app-, creative-, network-, and auction-level datasets ready for independent replication.",
   "source": "KidAdLens — University of Colorado Boulder (CMDI / APRD)",
   "license": "CC BY 4.0 (Creative Commons Attribution 4.0 International)",
   "ethical_use_note": "Attribution required; non-binding academic norm: do not use for child profiling or ad targeting.",
-  "row_count": 629,
+  "row_count": 628,
   "fields": [
     "card_id",
     "known_issue_id",
@@ -3284,28 +3284,6 @@
       "measured_cpm_usd": 0.8375,
       "verification_channel": "Verified Scale Match",
       "creative_sha256_prefix": "57003e3f40758119"
-    },
-    {
-      "card_id": "prog_fcbaa2f127f2",
-      "known_issue_id": "KI-001",
-      "brand": "MGM Casino",
-      "advertiser_domain": "modo.us",
-      "harm_domain": "Gambling & Casinos",
-      "category": "Online Casino",
-      "age_gate": "21+",
-      "severity": "critical",
-      "apps_observed": "Smash Fest!",
-      "store_ids": "com.flow.cannon-ball",
-      "platforms": "ios",
-      "store_age_ratings": "4+",
-      "ad_exchange": "AppLovin Exchange",
-      "buyer_dsp": "moloco.com",
-      "mediation_sdk": "AppLovin MAX v13",
-      "failure_mechanism": "SDK v13 removed child switch",
-      "responsible_party_short": "AppLovin + moloco.com",
-      "measured_cpm_usd": 0.8047,
-      "verification_channel": "Verified Scale Match",
-      "creative_sha256_prefix": "fcbaa2f127f28ccd"
     },
     {
       "card_id": "prog_37285a3f42de",
