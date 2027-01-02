@@ -1,6 +1,6 @@
 {
   "schema": "kidadlens-known-issues/1",
-  "generated_utc": "2027-01-01T22:51:43Z",
+  "generated_utc": "2027-01-02T00:54:28Z",
   "public_base_url": "https://chrisjvargo.com/kidadlens",
   "source_schemas": {
     "vendor_forensics": "kidadlens-vendor-forensics-public/1",
@@ -5240,11 +5240,11 @@
     "ch:prog_75f0e7a9ab66:brain.training.games.puzzle.iq.test.logic.memory": "KI-001",
     "ch:prog_37285a3f42de:com.flow.cannon-ball": "KI-001",
     "ch:prog_7755cf2204c1:com.flow.cannon-ball": "KI-001",
+    "ch:prog_a18e93c7b644:com.flow.cannon-ball": "KI-001",
+    "ch:prog_c59d436f2b38:com.flow.cannon-ball": "KI-001",
     "ch:prog_f33f7983081f:com.JindoBlu.Antistress": "KI-001",
     "ch:prog_696b3e5ea17a:com.funspace.balloonbounce": "KI-001",
     "ch:prog_70ff15f28f9d:easy.sudoku.puzzle.solver.free": "KI-001",
-    "ch:prog_a18e93c7b644:com.flow.cannon-ball": "KI-001",
-    "ch:prog_c59d436f2b38:com.flow.cannon-ball": "KI-001",
     "ch:prog_430d8f1df456:com.flow.cannon-ball": "KI-001",
     "ch:prog_6013dedb43c7:com.flow.cannon-ball": "KI-001",
     "ch:prog_f25cc003bad7:com.flow.cannon-ball": "KI-001",
@@ -8236,11 +8236,11 @@
         "ch:prog_75f0e7a9ab66:brain.training.games.puzzle.iq.test.logic.memory",
         "ch:prog_37285a3f42de:com.flow.cannon-ball",
         "ch:prog_7755cf2204c1:com.flow.cannon-ball",
+        "ch:prog_a18e93c7b644:com.flow.cannon-ball",
+        "ch:prog_c59d436f2b38:com.flow.cannon-ball",
         "ch:prog_f33f7983081f:com.JindoBlu.Antistress",
         "ch:prog_696b3e5ea17a:com.funspace.balloonbounce",
         "ch:prog_70ff15f28f9d:easy.sudoku.puzzle.solver.free",
-        "ch:prog_a18e93c7b644:com.flow.cannon-ball",
-        "ch:prog_c59d436f2b38:com.flow.cannon-ball",
         "ch:prog_430d8f1df456:com.flow.cannon-ball",
         "ch:prog_6013dedb43c7:com.flow.cannon-ball",
         "ch:prog_f25cc003bad7:com.flow.cannon-ball",
@@ -44256,7 +44256,7 @@
       "scope": "deep_frontier_lakehouse_telemetry",
       "scope_label": "Deep Frontier Lakehouse · Identity, CPA GPC & Dark-Pattern UX",
       "title": "Inside the Shadow Ad Stack: Fake Identity IDs, Ignored Opt-Outs, and Dark Patterns",
-      "short_summary": "Across 8,869,353 network transactions (133,874 probes, keeping mobile in-app strictly separate from web), KidAdLens measured 63,083 unauthenticated person-level EIDs, 166 of 471 paired sites ignoring Colorado Privacy Act GPC opt-outs, 5,517 stacked in-app ad frames, and 311,774 offshore transactions across 47 countries.",
+      "short_summary": "Across 8,881,025 network transactions (134,229 probes, keeping mobile in-app strictly separate from web), KidAdLens measured 63,386 unauthenticated person-level EIDs, 166 of 471 paired sites ignoring Colorado Privacy Act GPC opt-outs, 5,531 stacked in-app ad frames, and 312,126 offshore transactions across 47 countries.",
       "primary_vendor": "Shadow Identity Graph (Optable/MediaWallah/UID2) · AdTech SDKs",
       "buyer_dsps": [
         "yahoo.com",
@@ -44359,11 +44359,11 @@
         }
       ],
       "key_metrics": {
-        "lakehouse_transactions": "8,869,353 across 133,874 scans",
-        "person_level_eids": "63,083 hits (48,226 inferred mm=5)",
+        "lakehouse_transactions": "8,881,025 across 134,229 scans",
+        "person_level_eids": "63,386 hits (48,450 inferred mm=5)",
         "colorado_gpc_defiance": "166/471 ignored (Wilcoxon p < 1e-10)",
-        "in_app_stacked_ads": "5,517 verified frames · 3,212 close-button audits",
-        "offshore_transactions": "311,774 (3.52%) across 47 countries"
+        "in_app_stacked_ads": "5,531 verified frames · 3,217 close-button audits",
+        "offshore_transactions": "312,126 (3.52%) across 47 countries"
       },
       "card_count": 12,
       "chain_count": 1434,
