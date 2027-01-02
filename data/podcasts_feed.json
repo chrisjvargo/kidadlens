@@ -1,12 +1,12 @@
 {
   "schema": "kidadlens-podcasts-feed/1",
   "isolation": "kids_podcasts_dai_only",
-  "generated_utc": "2027-01-02T04:41:18Z",
+  "generated_utc": "2027-01-02T06:40:34Z",
   "summary": {
     "shows_cataloged": 416,
     "direct_kids_shows": 174,
     "direct_kids_shows_audited": 171,
-    "direct_kids_ads_verified": 134,
+    "direct_kids_ads_verified": 135,
     "direct_kids_high_harm_ads": 6,
     "direct_kids_splices_confirmed": 27,
     "family_co_listen_shows": 242,
@@ -21,9 +21,9 @@
     "dai_vendors_seen": 23,
     "tracker_vendors_seen": 9,
     "paired_splices_confirmed": 209,
-    "ads_verified": 1231,
+    "ads_verified": 1232,
     "high_harm_ads": 51,
-    "unique_advertisers": 494,
+    "unique_advertisers": 495,
     "high_harm_by_category": {
       "gambling": 25,
       "pharma": 10,
@@ -32,7 +32,7 @@
       "mature": 2
     },
     "direct_kids_by_tier": {
-      "child_or_family": 91,
+      "child_or_family": 92,
       "routine_adult": 37,
       "high_harm_adult": 6
     },
@@ -65302,6 +65302,56 @@
       "audio_clip_sha256": "8bb73e70c8fb772a8b68213bd4270ddcc6950341c5d73faf13cb6986864cedf2",
       "audio_clip_duration_s": 30,
       "egress_geo": "Colorado residential"
+    },
+    {
+      "card_id": "podcard_f5d1fe81e14c2d",
+      "observed_utc": "2027-01-02T04:22:57Z",
+      "show_id": "apple:1896805104",
+      "show_name": "Bobbsey Twins on the Deep Blue Sea",
+      "artist": "Laura Lee Hope",
+      "audience_tier": "direct_kids",
+      "apple_chart_rank": null,
+      "primary_genre": "Books",
+      "episode_title": "Outdoor Girls at Ocean View - Laura Lee Hope",
+      "slot": "mid_roll",
+      "start_s": 60,
+      "end_s": 90,
+      "advertiser": "King Supers Fresh",
+      "product_or_service": "Grocery delivery service",
+      "ad_type": "dai_commercial",
+      "category": "consumer_retail",
+      "category_label": "General Consumer & Retail",
+      "child_appropriateness": "family_general",
+      "appropriateness_label": "General Family / Parent",
+      "promo_code": "",
+      "url_mentioned": "",
+      "confidence": 0.95,
+      "evidence_quote": "Easy way to save on everything from fresh ingredients to seasonal favorites, all picked with care and delivered to your door",
+      "planes": [
+        "dai_wire_chain",
+        "asr_audio_clip"
+      ],
+      "plane_labels": [
+        "Live Ad Swap Confirmed",
+        "Verified Audio Clip"
+      ],
+      "dai_vendors": [
+        "Spreaker / iHeart"
+      ],
+      "tracker_vendors": [
+        "Podtrac"
+      ],
+      "hop_hosts": [
+        "dts.podtrac.com",
+        "api.spreaker.com",
+        "d1bxy2pveef3fq.cloudfront.net",
+        "d1bxy2pveef3fq.cloudfront.net"
+      ],
+      "dynamic_splice_confirmed": false,
+      "audio_clip_path": "audio/podcasts/a4efff303a8a9d573983f1d266b09e4bb7f134c7ee4217f250fe6f71f46bc228.mp3",
+      "audio_clip_sha256": "a4efff303a8a9d573983f1d266b09e4bb7f134c7ee4217f250fe6f71f46bc228",
+      "audio_clip_duration_s": 30,
+      "egress_geo": "Colorado residential"
     }
   ],
   "shows_ledger": [
@@ -65450,7 +65500,7 @@
       "hop_count_max": 4,
       "dynamic_splice_confirmed": false,
       "ads_txt_found": true,
-      "ads_verified_count": 23,
+      "ads_verified_count": 24,
       "high_harm_count": 2,
       "last_pulled_utc": "2027-01-02T04:22:57Z",
       "status": "audited"
